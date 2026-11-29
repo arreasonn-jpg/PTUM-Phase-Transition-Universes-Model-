@@ -3321,7 +3321,7 @@ The pre-threshold audit remains finite-band, sampled-time and first-order WKB on
 
 ## 2026-11-29 sampled pre-threshold mode-grid convergence
 
-Exact code head \`bb04e3ba37fed9079f5426f71c58802b0a0b3d63\` passed workflow [46255281118](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46255281118). The new \`converge_prethreshold_mode_stability\` helper and strict-JSON CLI audit compare four output-grid resolutions for the same integrated single-field background.
+Exact code head `bb04e3ba37fed9079f5426f71c58802b0a0b3d63` passed workflow [46255281118](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46255281118). The new `converge_prethreshold_mode_stability` helper and strict-JSON CLI audit compare four output-grid resolutions for the same integrated single-field background.
 
 Configuration: V0 = 10^64 GeV^4, Phi_initial = 1.5 Phi_c, tau_end = 10, output grids Nt = (1001, 2001, 4001, 8001), 16 logarithmic comoving modes with 50 <= k/mu <= 500, rtol = 2e-9, atol = 1e-11, and a predeclared 2% final-grid relative-change threshold. The resolved pre-threshold sample counts are (12, 24, 48, 96).
 
@@ -3334,7 +3334,7 @@ Configuration: V0 = 10^64 GeV^4, Phi_initial = 1.5 Phi_c, tau_end = 10, output g
 
 All supplied modes remained physically stable, had positive canonical frequency, and met the declared first-order WKB parameter threshold throughout the sampled pre-threshold interval at every resolution. The maximum Hubble-interpolation consistency error at the finest resolution was 1.614e-8. The audit also fails closed if the band contains a mode without a valid canonical/WKB measure, if resolution profiles are unordered, or if fewer than two resolutions are supplied.
 
-Strict JSON artifact SHA-256: \`4524189f8e804b89eb6a826b8164d5bb8c7b2879a35907f4b80385d5cf816b25\`. Workflow results: **255 Python tests passed**; two-scale smoke **4/4 integrations passed**; bare-WKB 11-grid audit, finite-band free-field oracle, CLASS/Cobaya archive inventory, and 49-page LaTeX build passed. The full 100-row waterfall scan and both scan-convergence jobs were skipped because this commit did not change the homogeneous simulation equations.
+Strict JSON artifact SHA-256: `4524189f8e804b89eb6a826b8164d5bb8c7b2879a35907f4b80385d5cf816b25`. Workflow results: **255 Python tests passed**; two-scale smoke **4/4 integrations passed**; bare-WKB 11-grid audit, finite-band free-field oracle, CLASS/Cobaya archive inventory, and 49-page LaTeX build passed. The full 100-row waterfall scan and both scan-convergence jobs were skipped because this commit did not change the homogeneous simulation equations.
 
 This is an output-time-grid convergence result for a **finite prescribed comoving band** on a single-field background. It is not a continuum-time theorem, all-k stability proof, fourth-order/Hadamard state, physical quantum seed, inhomogeneous threshold-crossing simulation, interacting renormalization, or quantum backreaction. The background is not evolved with the mode stress. Gate 2 remains **PARTIAL**; Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
 
