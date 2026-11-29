@@ -3270,3 +3270,29 @@ and the geometric curvature-squared term
 The decomposition is checked against the original matrix heat-kernel coefficient; the flat limit is checked against R0.4; field derivatives of both the full beta density and \(B_R\) are checked against finite differences; and the conformal \(\Xi=\mathbf1/6\) limit removes the \(R_E\) and \(R_E^2\) terms. Four new regression tests cover these identities and invalid inputs.
 
 This is a bulk scalar-loop beta-density only. It does not solve the running of \(\xi_i\), integrate the RG flow, choose the EFT cutoff/operator truncation or finite matching conditions, include total-derivative boundary/initial-state terms, add SM/gauge/fermion/graviton loops, or calculate a CTP stress/force/backreaction. It is not a physical cosmological prediction. Gate 5 remains NOT MET.
+
+
+## 2026-11-29 finite-band pre-threshold mode-stability audit
+
+Added `audit_prethreshold_mode_stability` to `ptum_waterfall_modes.py`.
+For the canonical variable X_k=a^(3/2)psi_k it evaluates
+Omega_k^2=(k/a)^2+m_eff^2-3*Hdot/2-9*H^2/4 separately from
+the physical damped-field coefficient (k/a)^2+m_eff^2. The
+one-sided threshold endpoint is included in the canonical-frequency
+test with m_eff^2(Phi_c)=0 imposed exactly from the model definition.
+The helper reports a sampled-time lower k threshold, per-mode
+first-order WKB adiabaticity, and the physical mass-sign result.
+
+The regression suite adds four cases: low-k versus high-k canonical
+stability, detection of a pre-threshold tachyonic mass even when a
+large k keeps the finite-band frequency positive, malformed input
+rejection, and the actual inflation-derived background. Initial-state
+and pre-threshold adiabaticity tolerances are separate inputs.
+
+This is a finite-band sampled-grid diagnostic, not a continuum
+stability theorem or a quantum initial-state prescription. The
+existing first-order WKB initializer, psi-bar=0 prescribed background,
+absence of mode backreaction, and lack of nonlinear rescattering are
+unchanged. Gate 2 remains PARTIAL; Gate 5 remains NOT MET; Gate 10
+remains PARTIAL pending exact-head CI and the outstanding physics and
+reproducibility requirements.
