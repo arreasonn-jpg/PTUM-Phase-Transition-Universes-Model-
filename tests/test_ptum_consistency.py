@@ -6343,3 +6343,95 @@ def test_ptum_scalar_curved_one_loop_beta_rejects_nonfinite_curvature_inputs():
             params.Phi_c, 0.0, params,
             **{**common, "xi_phi": np.nan}
         )
+
+
+def test_waterfall_prehreshold_audit_separates_physical_and_canonical_stability():
+    from ptum_waterfall_modes import audit_prethreshold_mode_stability
+
+    tau = np.linspace(0.0, 2.0, 201)
+    hubble_value = 0.05
+    scale_factor = np.exp(hubble_value * tau)
+    mass_squared = 4.0 - 5.0 * tau
+    background = {
+        "tau": tau,
+        "scale_factor": scale_factor,
+        "hubble_over_mu": np.full_like(tau, hubble_value),
+        "effective_mass_sq_over_mu2": mass_squared,
+        "threshold_crossing_tau": 0.8,
+    }
+
+    result = audit_prethreshold_mode_stability(
+        background, [0.05, 10.0], max_initial_adiabaticity=0.1
+    )
+
+    assert result["effective_mass_squared_positive_prethreshold"] is True
+    assert result["all_modes_in_supplied_band_physically_stable_prethreshold"] is True
+    assert result["all_modes_in_supplied_band_physical_frequency_positive_prethreshold"] is True
+    assert result["minimum_k_over_mu_for_positive_canonical_frequency_entire_prehistory"] > 0.05
+    low_k, high_k = result["modes"]
+    assert low_k["canonical_frequency_positive_prethreshold"] is False
+    assert low_k["initial_canonical_frequency_squared_over_mu2"] > 0.0
+    assert low_k["initial_first_order_wkb_valid"] is False
+    assert high_k["canonical_frequency_positive_prethreshold"] is True
+    assert high_k["initial_first_order_wkb_valid"] is True
+    assert high_k["maximum_first_order_adiabaticity_prethreshold"] < 0.1
+    assert result["finite_k_band_only"] is True
+    assert result["continuum_all_k_stability_claimed"] is False
+
+
+def test_waterfall_prehreshold_audit_does_not_hide_an_early_tachyonic_mass_with_large_k():
+    from ptum_waterfall_modes import audit_prethreshold_mode_stability
+
+    tau = np.linspace(0.0, 2.0, 201)
+    background = {
+        "tau": tau,
+        "scale_factor": np.exp(0.02 * tau),
+        "hubble_over_mu": np.full_like(tau, 0.02),
+        "effective_mass_sq_over_mu2": np.where(tau < 1.0, -0.1, -1.0),
+        "threshold_crossing_tau": 1.0,
+    }
+    result = audit_prethreshold_mode_stability(background, [10.0])
+
+    assert result["effective_mass_squared_positive_prethreshold"] is False
+    assert result["modes"][0]["physical_frequency_positive_prethreshold"] is True
+    assert result["all_modes_in_supplied_band_physically_stable_prethreshold"] is False
+
+
+def test_waterfall_prehreshold_audit_rejects_invalid_band_and_crossing():
+    from ptum_waterfall_modes import audit_prethreshold_mode_stability
+
+    tau = np.linspace(0.0, 2.0, 21)
+    background = {
+        "tau": tau,
+        "scale_factor": np.exp(0.01 * tau),
+        "hubble_over_mu": np.full_like(tau, 0.01),
+        "effective_mass_sq_over_mu2": np.where(tau < 1.0, 1.0, -1.0),
+        "threshold_crossing_tau": 1.0,
+    }
+    with pytest.raises(ValueError, match="strictly increasing"):
+        audit_prethreshold_mode_stability(background, [1.0, 0.5])
+    with pytest.raises(ValueError, match="threshold_crossing_tau"):
+        audit_prethreshold_mode_stability(
+            {**background, "threshold_crossing_tau": 3.0}, [1.0]
+        )
+
+
+def test_exact_waterfall_background_has_a_finite_stable_prehreshold_k_band():
+    from ptum_waterfall_modes import (
+        audit_prethreshold_mode_stability,
+        build_waterfall_background,
+    )
+
+    params = PTUMParameters(V0=1.0e64)
+    background = build_waterfall_background(
+        params, start_fraction=0.05, t_end_mu=10.0, n_points=1001
+    )
+    result = audit_prethreshold_mode_stability(
+        background, np.geomspace(10.0, 100.0, 4)
+    )
+
+    assert result["effective_mass_squared_positive_prethreshold"] is True
+    assert result["all_modes_in_supplied_band_physically_stable_prethreshold"] is True
+    assert result["all_modes_in_supplied_band_canonical_frequency_positive_prethreshold"] is True
+    assert result["minimum_k_over_mu_for_positive_canonical_frequency_entire_prehistory"] < 10.0
+    assert result["max_hubble_interpolation_consistency_error"] < 5.0e-2
