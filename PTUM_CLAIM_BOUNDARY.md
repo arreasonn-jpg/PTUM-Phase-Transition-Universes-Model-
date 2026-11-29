@@ -1904,3 +1904,44 @@ and the geometric curvature-squared term
 The decomposition is checked against the original matrix heat-kernel coefficient; the flat limit is checked against R0.4; field derivatives of both the full beta density and \(B_R\) are checked against finite differences; and the conformal \(\Xi=\mathbf1/6\) limit removes the \(R_E\) and \(R_E^2\) terms. Four new regression tests cover these identities and invalid inputs.
 
 This is a bulk scalar-loop beta-density only. It does not solve the running of \(\xi_i\), integrate the RG flow, choose the EFT cutoff/operator truncation or finite matching conditions, include total-derivative boundary/initial-state terms, add SM/gauge/fermion/graviton loops, or calculate a CTP stress/force/backreaction. It is not a physical cosmological prediction. Gate 5 remains NOT MET.
+
+
+## 2026-11-29 finite-band pre-threshold mode-stability boundary
+
+`audit_prethreshold_mode_stability` in `ptum_waterfall_modes.py` now audits
+the sampled pre-threshold interval and the one-sided threshold limit for a
+user-supplied finite comoving-k grid. It separates the physical mode
+coefficient
+
+\[
+\omega_{\rm phys,k}^2=k^2/a^2+m_{\rm eff}^2
+\]
+
+from the canonical oscillator coefficient for
+`X_k=a^(3/2) psi_k`,
+
+\[
+\Omega_k^2=\omega_{\rm phys,k}^2
+-\frac32\dot H-\frac94H^2.
+\]
+
+The first-order WKB diagnostic is
+`epsilon_k=abs(dot(Omega_k))/Omega_k^2`. The sampled lower bound on
+`k` is computed from the maximum of
+`a^2*(3*Hdot/2+9*H^2/4-m_eff^2)` over the sampled interval plus the
+threshold endpoint, where the model definition enforces
+`m_eff^2(Phi_c)=0`. This is a sampled-grid threshold, not a proof between
+time samples. A low-k canonical-frequency failure is not mislabeled as
+a tachyonic physical mass instability.
+
+The four new regressions include a low-k/high-k split, an early tachyonic
+mass that remains flagged even when a large k keeps the finite-band
+physical frequency positive, malformed inputs, and the actual
+inflation-derived background. The output explicitly records
+`finite_k_band_only=true`, `continuum_all_k_stability_claimed=false`,
+`quantum_backreaction_included=false`, and `initial_state_order=first_order_WKB`.
+
+This is a numerical diagnostic only. It does not upgrade Gate 2 beyond
+PARTIAL and does not close Gate 5: no UV-complete/Hadamard initial state,
+renormalized mode stress/force, self-consistent background, nonlinear
+rescattering, or continuum all-k convergence is supplied.
