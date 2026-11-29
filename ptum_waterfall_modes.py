@@ -608,8 +608,11 @@ def converge_prethreshold_mode_stability(
             raise ValueError("all background resolutions must cover the same time interval")
 
     def finite_max(values):
-        selected = [float(value) for value in values if value is not None]
-        if not selected or not np.all(np.isfinite(selected)):
+        supplied = tuple(values)
+        if (not supplied or any(value is None for value in supplied)):
+            return None
+        selected = [float(value) for value in supplied]
+        if not np.all(np.isfinite(selected)):
             return None
         return float(max(selected))
 

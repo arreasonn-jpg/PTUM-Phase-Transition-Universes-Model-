@@ -6478,3 +6478,25 @@ def test_prethreshold_mode_grid_convergence_rejects_unordered_profiles():
     with pytest.raises(ValueError, match="at least two background resolutions"):
         converge_prethreshold_mode_stability([profile(201)], [10.0, 20.0])
 
+def test_prethreshold_mode_grid_convergence_fails_closed_when_band_has_invalid_wkb_modes():
+    from ptum_waterfall_modes import converge_prethreshold_mode_stability
+
+    def profile(n_points):
+        tau = np.linspace(0.0, 2.0, n_points)
+        return {
+            "tau": tau,
+            "scale_factor": np.exp(0.05 * tau),
+            "hubble_over_mu": np.full_like(tau, 0.05),
+            "effective_mass_sq_over_mu2": 4.0 - 5.0 * tau,
+            "threshold_crossing_tau": 0.8,
+        }
+
+    result = converge_prethreshold_mode_stability(
+        [profile(201), profile(401)], [0.05, 10.0]
+    )
+    assert result["stability_flags_unchanged"] is True
+    assert result["profile_summaries"][-1][
+        "all_modes_in_supplied_band_canonical_frequency_positive_prethreshold"
+    ] is False
+    assert result["sampled_time_grid_converged"] is False
+
