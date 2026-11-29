@@ -316,6 +316,7 @@ def audit_prethreshold_mode_stability(
     k_over_mu_values: Iterable[float],
     *,
     max_initial_adiabaticity: float = 0.1,
+    max_prethreshold_adiabaticity: float = 0.1,
     background_consistency_tolerance: float = 5.0e-2,
 ) -> dict[str, object]:
     """Audit physical and canonical mode stability before the waterfall.
@@ -377,7 +378,11 @@ def audit_prethreshold_mode_stability(
             or crossing <= tau[0] or crossing > tau[-1]):
         raise ValueError("threshold_crossing_tau must lie inside the background")
     thresholds = np.asarray(
-        [max_initial_adiabaticity, background_consistency_tolerance],
+        [
+            max_initial_adiabaticity,
+            max_prethreshold_adiabaticity,
+            background_consistency_tolerance,
+        ],
         dtype=float,
     )
     if (not np.all(np.isfinite(thresholds))
@@ -522,7 +527,7 @@ def audit_prethreshold_mode_stability(
             np.all(canonical_positive)
             and all(
                 value is not None
-                and value <= max_initial_adiabaticity
+                and value <= max_prethreshold_adiabaticity
                 for value in maximum_adiabaticity
             )
         ),
@@ -536,6 +541,7 @@ def audit_prethreshold_mode_stability(
         "threshold_mass_squared_set_by_exact_model_definition_over_mu2": 0.0,
         "max_hubble_interpolation_consistency_error": hubble_consistency_error,
         "max_initial_adiabaticity": float(max_initial_adiabaticity),
+        "max_prethreshold_adiabaticity": float(max_prethreshold_adiabaticity),
         "modes": rows,
         "finite_k_band_only": True,
         "continuum_all_k_stability_claimed": False,
