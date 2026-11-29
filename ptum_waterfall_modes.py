@@ -384,24 +384,31 @@ def audit_prethreshold_mode_stability(
     pre_mask = tau < crossing
     if np.count_nonzero(pre_mask) < 3:
         raise ValueError("at least three sampled points are required before crossing")
-    tau_pre = tau[pre_mask]
-    mass_pre = mass_sq[pre_mask]
+    tau_open = tau[pre_mask]
+    mass_open = mass_sq[pre_mask]
 
     log_a_spline = CubicSpline(tau, np.log(scale_factor), extrapolate=False)
     mass_spline = CubicSpline(tau, mass_sq, extrapolate=False)
+    # Include the one-sided threshold limit in the canonical-frequency
+    # audit. Omitting it would let the final pre-crossing sample hide an
+    # infrared Omega_k^2 zero immediately before m_eff^2 reaches zero.
+    tau_pre = np.concatenate([tau_open, np.asarray([crossing])])
+    mass_pre = np.asarray(mass_spline(tau_pre), dtype=float)
+    h_open = np.asarray(log_a_spline.derivative()(tau_open), dtype=float)
     h_pre = np.asarray(log_a_spline.derivative()(tau_pre), dtype=float)
     hdot_pre = np.asarray(log_a_spline.derivative(2)(tau_pre), dtype=float)
     hddot_pre = np.asarray(log_a_spline.derivative(3)(tau_pre), dtype=float)
     mass_dot_pre = np.asarray(mass_spline.derivative()(tau_pre), dtype=float)
+    a_open = np.exp(np.asarray(log_a_spline(tau_open), dtype=float))
     a_pre = np.exp(np.asarray(log_a_spline(tau_pre), dtype=float))
 
     hubble_scale = max(
-        float(np.max(np.abs(h_pre))),
+        float(np.max(np.abs(h_open))),
         float(np.max(np.abs(hubble[pre_mask]))),
         1.0e-12 / float(tau[-1] - tau[0]),
     )
     hubble_consistency_error = float(
-        np.max(np.abs(h_pre - hubble[pre_mask])) / hubble_scale
+        np.max(np.abs(h_open - hubble[pre_mask])) / hubble_scale
     )
     if hubble_consistency_error > background_consistency_tolerance:
         raise ValueError(
@@ -411,11 +418,12 @@ def audit_prethreshold_mode_stability(
 
     expansion_shift = 1.5 * hdot_pre + 2.25 * h_pre**2
     canonical_offset = mass_pre - expansion_shift
-    k2_over_a2 = k_values[:, None] ** 2 / a_pre[None, :] ** 2
-    physical_frequency_sq = k2_over_a2 + mass_pre[None, :]
-    canonical_frequency_sq = k2_over_a2 + canonical_offset[None, :]
+    k2_over_a2_open = k_values[:, None] ** 2 / a_open[None, :] ** 2
+    k2_over_a2_pre = k_values[:, None] ** 2 / a_pre[None, :] ** 2
+    physical_frequency_sq = k2_over_a2_open + mass_open[None, :]
+    canonical_frequency_sq = k2_over_a2_pre + canonical_offset[None, :]
     canonical_frequency_dot = (
-        -2.0 * h_pre[None, :] * k2_over_a2
+        -2.0 * h_pre[None, :] * k2_over_a2_pre
         + mass_dot_pre[None, :]
         - 1.5 * hddot_pre[None, :]
         - 4.5 * h_pre[None, :] * hdot_pre[None, :]
@@ -489,8 +497,8 @@ def audit_prethreshold_mode_stability(
             float(tau_pre[0]), float(tau_pre[-1])
         ],
         "threshold_crossing_tau": crossing,
-        "prethreshold_sample_count": int(tau_pre.size),
-        "minimum_effective_mass_squared_over_mu2": float(np.min(mass_pre)),
+        "prethreshold_sample_count": int(tau_open.size),
+        "minimum_effective_mass_squared_over_mu2": float(np.min(mass_open)),
         "effective_mass_squared_positive_prethreshold": mass_positive,
         "all_modes_in_supplied_band_physically_stable_prethreshold": bool(
             mass_positive and np.all(physical_positive)
