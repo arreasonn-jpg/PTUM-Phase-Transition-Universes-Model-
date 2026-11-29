@@ -6345,7 +6345,7 @@ def test_ptum_scalar_curved_one_loop_beta_rejects_nonfinite_curvature_inputs():
         )
 
 
-def test_waterfall_prehreshold_audit_separates_physical_and_canonical_stability():
+def test_waterfall_prethreshold_audit_separates_physical_and_canonical_stability():
     from ptum_waterfall_modes import audit_prethreshold_mode_stability
 
     tau = np.linspace(0.0, 2.0, 201)
@@ -6379,7 +6379,7 @@ def test_waterfall_prehreshold_audit_separates_physical_and_canonical_stability(
     assert result["continuum_all_k_stability_claimed"] is False
 
 
-def test_waterfall_prehreshold_audit_does_not_hide_an_early_tachyonic_mass_with_large_k():
+def test_waterfall_prethreshold_audit_does_not_hide_an_early_tachyonic_mass_with_large_k():
     from ptum_waterfall_modes import audit_prethreshold_mode_stability
 
     tau = np.linspace(0.0, 2.0, 201)
@@ -6397,7 +6397,7 @@ def test_waterfall_prehreshold_audit_does_not_hide_an_early_tachyonic_mass_with_
     assert result["all_modes_in_supplied_band_physically_stable_prethreshold"] is False
 
 
-def test_waterfall_prehreshold_audit_rejects_invalid_band_and_crossing():
+def test_waterfall_prethreshold_audit_rejects_invalid_band_and_crossing():
     from ptum_waterfall_modes import audit_prethreshold_mode_stability
 
     tau = np.linspace(0.0, 2.0, 21)
@@ -6416,7 +6416,7 @@ def test_waterfall_prehreshold_audit_rejects_invalid_band_and_crossing():
         )
 
 
-def test_exact_waterfall_background_has_a_finite_stable_prehreshold_k_band():
+def test_exact_waterfall_background_has_a_finite_stable_prethreshold_k_band():
     from ptum_waterfall_modes import (
         audit_prethreshold_mode_stability,
         build_waterfall_background,
