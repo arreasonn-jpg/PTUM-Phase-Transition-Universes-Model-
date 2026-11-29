@@ -3161,3 +3161,28 @@ truncation, renormalization-scale boundary data and finite matching
 conditions remain unspecified; curvature, SM gauge/fermion and
 gravitational running, boundary terms and real-time CTP backreaction
 are not included. Gate 5 remains **NOT MET**.
+
+
+
+
+### R0.5: retained scalar heat-kernel total derivative
+
+For the Euclidean Laplace-type operator
+\[
+D_E=-\nabla_E^2\mathbf 1+\mathcal H(\Phi,\psi)+\Xi R_E,
+\]
+the local four-dimensional coefficient also contains
+\[
+a_{2,\mathrm{tot}}
+=-\frac16\Box_E\operatorname{tr}\mathcal H
++\left(\frac{N}{30}-\frac{\operatorname{tr}\Xi}{6}\right)\Box_E R_E
+=\nabla_\mu J^\mu,
+\]
+with
+\[
+J^\mu=-\frac16\nabla^\mu\operatorname{tr}\mathcal H
++\left(\frac{N}{30}-\frac{\operatorname{tr}\Xi}{6}\right)\nabla^\mu R_E.
+\]
+The new ptum_scalar_heat_kernel_a2_total_derivative helper evaluates this term for the actual two-field PTUM Hessian. It computes \(\Box\operatorname{tr}\mathcal H\) by the analytic field-space chain rule, accepts an explicit positive-definite Euclidean metric and covariant field/curvature jets, and returns both the local divergence and its current. The regressions compare the chain rule and current divergence against independent central finite differences on a nontrivial constant Euclidean metric and verify the \(N/180\) conformal-curvature coefficient for \(N=2\).
+
+This is the previously omitted local bulk total-derivative part of the Gaussian scalar heat-kernel coefficient. It does not integrate the boundary flux, derive boundary heat-kernel coefficients or initial-state counterterms, choose finite renormalization conditions, calculate a CTP finite part, include SM/gauge/fermion/graviton loops, or compute a renormalized stress/force. The local coefficient can be combined with the already implemented bulk term, but it is not a complete boundary-value or in-in effective action. Gate 5 remains NOT MET.

@@ -6005,3 +6005,161 @@ def test_ptum_scalar_potential_one_loop_beta_and_gradients_match_finite_differen
         assert result["assumptions"]["scalar_loops_only"] is True
         assert result["assumptions"]["curvature_beta_functions_included"] is False
         assert result["assumptions"]["finite_renormalization_conditions_selected"] is False
+
+
+def test_ptum_scalar_heat_kernel_total_derivative_matches_local_current_divergence():
+    from ptum_renormalization import (
+        ptum_scalar_heat_kernel_a2_total_derivative,
+        ptum_scalar_hessian,
+    )
+
+    params = PTUMParameters(V0=1.0e56)
+    phi0 = 0.80 * params.Phi_c
+    psi0 = 0.35 * params.psi_0
+    scale = params.m_psi
+    metric = np.diag([2.0, 0.5, 1.5, 1.0])
+    inverse_metric = np.linalg.inv(metric)
+
+    gx, gy = 0.07 * M_PL, -0.03 * M_PL
+    bx, by = 0.02 * M_PL, -0.01 * M_PL
+    hx, hy = 0.04 * psi0, -0.02 * psi0
+    cx, cy = 0.03 * psi0, 0.01 * psi0
+    rx, ry = 0.30 * params.m_psi**2, -0.10 * params.m_psi**2
+    rxx, ryy = 0.20 * params.m_psi**2, 0.03 * params.m_psi**2
+    xi_phi, xi_psi = 0.0, 0.25
+
+    def evaluate(y, z):
+        phi = phi0 + gx*y + gy*z + 0.5*(bx*y*y + by*z*z)
+        psi = psi0 + hx*y + hy*z + 0.5*(cx*y*y + cy*z*z)
+        grad_phi = scale * np.array([gx + bx*y, gy + by*z, 0.0, 0.0])
+        grad_psi = scale * np.array([hx + cx*y, hy + cy*z, 0.0, 0.0])
+        grad_ricci = scale * np.array(
+            [rx + rxx*y, ry + ryy*z, 0.0, 0.0]
+        )
+        box_phi = scale**2 * (
+            inverse_metric[0, 0]*bx + inverse_metric[1, 1]*by
+        )
+        box_psi = scale**2 * (
+            inverse_metric[0, 0]*cx + inverse_metric[1, 1]*cy
+        )
+        box_ricci = scale**2 * (
+            inverse_metric[0, 0]*rxx + inverse_metric[1, 1]*ryy
+        )
+        return ptum_scalar_heat_kernel_a2_total_derivative(
+            phi,
+            psi,
+            params,
+            xi_phi=xi_phi,
+            xi_psi=xi_psi,
+            metric_euclidean=metric,
+            grad_phi_covector_euclidean_gev2=grad_phi,
+            grad_psi_covector_euclidean_gev2=grad_psi,
+            grad_ricci_scalar_covector_euclidean_gev3=grad_ricci,
+            box_phi_gev3=box_phi,
+            box_psi_gev3=box_psi,
+            box_ricci_scalar_gev4=box_ricci,
+        )
+
+    def trace_hessian(y, z):
+        phi = phi0 + gx*y + gy*z + 0.5*(bx*y*y + by*z*z)
+        psi = psi0 + hx*y + hy*z + 0.5*(cx*y*y + cy*z*z)
+        return float(np.trace(ptum_scalar_hessian(phi, psi, params)))
+
+    origin = evaluate(0.0, 0.0)
+    h = 1.0e-3
+    f0 = trace_hessian(0.0, 0.0)
+    d2_y = (
+        trace_hessian(h, 0.0) + trace_hessian(-h, 0.0) - 2.0*f0
+    ) / h**2
+    d2_z = (
+        trace_hessian(0.0, h) + trace_hessian(0.0, -h) - 2.0*f0
+    ) / h**2
+    box_trace_fd = scale**2 * (
+        inverse_metric[0, 0]*d2_y + inverse_metric[1, 1]*d2_z
+    )
+    assert origin["box_trace_hessian_GeV4"] == pytest.approx(
+        box_trace_fd, rel=2.0e-7
+    )
+
+    j0_plus = evaluate(h, 0.0)[
+        "total_derivative_current_contravariant_GeV3"
+    ][0]
+    j0_minus = evaluate(-h, 0.0)[
+        "total_derivative_current_contravariant_GeV3"
+    ][0]
+    j1_plus = evaluate(0.0, h)[
+        "total_derivative_current_contravariant_GeV3"
+    ][1]
+    j1_minus = evaluate(0.0, -h)[
+        "total_derivative_current_contravariant_GeV3"
+    ][1]
+    divergence_fd = scale * (
+        (j0_plus - j0_minus)/(2.0*h)
+        + (j1_plus - j1_minus)/(2.0*h)
+    )
+    assert origin["a2_total_derivative_GeV4"] == pytest.approx(
+        divergence_fd, rel=2.0e-7
+    )
+    assert origin["assumptions"]["boundary_flux_current_returned"] is True
+    assert origin["assumptions"]["boundary_integral_evaluated"] is False
+    assert origin["assumptions"]["physical_prediction"] is False
+
+
+def test_ptum_scalar_heat_kernel_total_derivative_conformal_curvature_limit():
+    from ptum_renormalization import ptum_scalar_heat_kernel_a2_total_derivative
+
+    params = PTUMParameters(V0=1.0e56)
+    box_ricci = 3.0e40
+    zeros = np.zeros(4)
+    result = ptum_scalar_heat_kernel_a2_total_derivative(
+        1.1 * params.Phi_c,
+        0.0,
+        params,
+        xi_phi=1.0/6.0,
+        xi_psi=1.0/6.0,
+        metric_euclidean=np.eye(4),
+        grad_phi_covector_euclidean_gev2=zeros,
+        grad_psi_covector_euclidean_gev2=zeros,
+        grad_ricci_scalar_covector_euclidean_gev3=zeros,
+        box_phi_gev3=0.0,
+        box_psi_gev3=0.0,
+        box_ricci_scalar_gev4=box_ricci,
+    )
+    assert result["ricci_box_coefficient"] == pytest.approx(1.0/90.0)
+    assert result["a2_total_derivative_GeV4"] == pytest.approx(
+        box_ricci / 90.0
+    )
+    assert result["box_trace_hessian_GeV4"] == pytest.approx(0.0)
+
+
+def test_ptum_scalar_heat_kernel_total_derivative_rejects_invalid_geometry_and_jets():
+    from ptum_renormalization import ptum_scalar_heat_kernel_a2_total_derivative
+
+    params = PTUMParameters(V0=1.0e56)
+    zeros = np.zeros(4)
+    common = dict(
+        xi_phi=0.0,
+        xi_psi=0.0,
+        metric_euclidean=np.eye(4),
+        grad_phi_covector_euclidean_gev2=zeros,
+        grad_psi_covector_euclidean_gev2=zeros,
+        grad_ricci_scalar_covector_euclidean_gev3=zeros,
+        box_phi_gev3=0.0,
+        box_psi_gev3=0.0,
+        box_ricci_scalar_gev4=0.0,
+    )
+    with pytest.raises(ValueError, match="positive definite"):
+        ptum_scalar_heat_kernel_a2_total_derivative(
+            params.Phi_c, 0.0, params,
+            **{**common, "metric_euclidean": np.diag([1.0, 1.0, 1.0, -1.0])}
+        )
+    with pytest.raises(ValueError, match="finite four-vector"):
+        ptum_scalar_heat_kernel_a2_total_derivative(
+            params.Phi_c, 0.0, params,
+            **{**common, "grad_phi_covector_euclidean_gev2": np.zeros(3)}
+        )
+    with pytest.raises(ValueError, match="box_psi_gev3"):
+        ptum_scalar_heat_kernel_a2_total_derivative(
+            params.Phi_c, 0.0, params,
+            **{**common, "box_psi_gev3": np.nan}
+        )

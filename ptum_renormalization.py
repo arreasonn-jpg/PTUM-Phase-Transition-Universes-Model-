@@ -1081,3 +1081,204 @@ def ptum_scalar_potential_one_loop_beta(
             "physical_PTUM_prediction": False,
         },
     }
+
+
+def ptum_scalar_heat_kernel_a2_total_derivative(
+    Phi: float,
+    psi: float,
+    params: PTUMParameters,
+    *,
+    xi_phi: float,
+    xi_psi: float,
+    metric_euclidean: np.ndarray,
+    grad_phi_covector_euclidean_gev2: np.ndarray,
+    grad_psi_covector_euclidean_gev2: np.ndarray,
+    grad_ricci_scalar_covector_euclidean_gev3: np.ndarray,
+    box_phi_gev3: float,
+    box_psi_gev3: float,
+    box_ricci_scalar_gev4: float,
+) -> dict[str, object]:
+    """Return the retained local total-derivative part of the scalar a_2.
+
+    The Euclidean Laplace-type operator is
+        D_E = -nabla_E^2 I + H(Phi,psi) + Xi R_E.
+    In four dimensions its local coefficient contains
+        a_2,tot = -1/6 Box tr(H)
+                  + (N/30 - tr(Xi)/6) Box R_E
+                = nabla_mu J^mu,
+        J^mu = -1/6 nabla^mu tr(H)
+               + (N/30 - tr(Xi)/6) nabla^mu R_E.
+
+    This routine evaluates the exact chain rule for the trace of the
+    Hessian of the PTUM plateau potential. The metric and all jets are
+    Euclidean/covariant inputs. It returns the local divergence and its
+    current, but does not integrate the current over a boundary or add
+    boundary/initial-surface heat-kernel coefficients.
+    """
+    phi = _finite_real_scalar("Phi", Phi)
+    waterfall = _finite_real_scalar("psi", psi)
+    xi_phi_value = _finite_real_scalar("xi_phi", xi_phi)
+    xi_psi_value = _finite_real_scalar("xi_psi", xi_psi)
+    box_phi = _finite_real_scalar("box_phi_gev3", box_phi_gev3)
+    box_psi = _finite_real_scalar("box_psi_gev3", box_psi_gev3)
+    box_ricci = _finite_real_scalar(
+        "box_ricci_scalar_gev4", box_ricci_scalar_gev4
+    )
+
+    # Reuse the action-matched Hessian validator for model-parameter and
+    # background-domain checks before differentiating its trace.
+    ptum_scalar_hessian(phi, waterfall, params)
+
+    raw_metric = np.asarray(metric_euclidean)
+    if raw_metric.dtype.kind not in "iuf":
+        raise ValueError("metric_euclidean must contain finite real components")
+    metric = np.asarray(raw_metric, dtype=float)
+    if metric.shape != (4, 4) or not np.all(np.isfinite(metric)):
+        raise ValueError("metric_euclidean must be a finite 4x4 matrix")
+    metric_scale = max(1.0, float(np.max(np.abs(metric))))
+    if not np.allclose(
+        metric, metric.T, rtol=0.0, atol=1.0e-12 * metric_scale
+    ):
+        raise ValueError("metric_euclidean must be symmetric")
+    try:
+        np.linalg.cholesky(metric)
+        inverse_metric = np.linalg.inv(metric)
+    except np.linalg.LinAlgError as exc:
+        raise ValueError("metric_euclidean must be positive definite") from exc
+
+    def covector(name: str, value: np.ndarray) -> np.ndarray:
+        raw = np.asarray(value)
+        if raw.dtype.kind not in "iuf":
+            raise ValueError(f"{name} must contain finite real components")
+        result = np.asarray(raw, dtype=float)
+        if result.shape != (4,) or not np.all(np.isfinite(result)):
+            raise ValueError(f"{name} must be a finite four-vector")
+        return result
+
+    grad_phi = covector(
+        "grad_phi_covector_euclidean_gev2",
+        grad_phi_covector_euclidean_gev2,
+    )
+    grad_psi = covector(
+        "grad_psi_covector_euclidean_gev2",
+        grad_psi_covector_euclidean_gev2,
+    )
+    grad_ricci = covector(
+        "grad_ricci_scalar_covector_euclidean_gev3",
+        grad_ricci_scalar_covector_euclidean_gev3,
+    )
+
+    lam_phi = float(params.lambda_phi)
+    x = lam_phi * (phi / M_PL) ** 2
+    exponential = float(np.exp(-x))
+    c_psi = float(params.alpha * params.m_psi**2 / params.E_th**2)
+    d_psi = c_psi + 3.0 * float(params.lambda_psi)
+
+    # tr(H) = V_eff''(Phi) + m_eff^2(Phi)
+    #         + (c_psi + 3 lambda_psi) psi^2.
+    # Its first and second field derivatives are analytic.
+    u_third = (
+        -4.0 * params.V0 * lam_phi**2 * phi / M_PL**4
+        * exponential * (3.0 - 2.0 * x)
+    )
+    u_fourth = (
+        -4.0 * params.V0 * lam_phi**2 / M_PL**4
+        * exponential * (3.0 - 12.0 * x + 4.0 * x**2)
+    )
+    d_trace_dphi = u_third + 2.0 * c_psi * phi
+    d_trace_dpsi = 2.0 * d_psi * waterfall
+    d2_trace_dphi2 = u_fourth + 2.0 * c_psi
+    d2_trace_dpsi2 = 2.0 * d_psi
+
+    grad_phi_squared = float(grad_phi @ inverse_metric @ grad_phi)
+    grad_psi_squared = float(grad_psi @ inverse_metric @ grad_psi)
+    box_trace_hessian = (
+        d_trace_dphi * box_phi
+        + d_trace_dpsi * box_psi
+        + d2_trace_dphi2 * grad_phi_squared
+        + d2_trace_dpsi2 * grad_psi_squared
+    )
+
+    field_count = 2.0
+    ricci_box_coefficient = (
+        field_count / 30.0 - (xi_phi_value + xi_psi_value) / 6.0
+    )
+    total_derivative = (
+        -box_trace_hessian / 6.0
+        + ricci_box_coefficient * box_ricci
+    )
+    grad_trace_covector = (
+        d_trace_dphi * grad_phi + d_trace_dpsi * grad_psi
+    )
+    current_covector = (
+        -grad_trace_covector / 6.0
+        + ricci_box_coefficient * grad_ricci
+    )
+    current_contravariant = inverse_metric @ current_covector
+
+    values = np.asarray(
+        [
+            d_trace_dphi,
+            d_trace_dpsi,
+            d2_trace_dphi2,
+            d2_trace_dpsi2,
+            grad_phi_squared,
+            grad_psi_squared,
+            box_trace_hessian,
+            ricci_box_coefficient,
+            total_derivative,
+        ]
+        + current_covector.tolist()
+        + current_contravariant.tolist(),
+        dtype=float,
+    )
+    if not np.all(np.isfinite(values)):
+        raise FloatingPointError(
+            "scalar heat-kernel total-derivative contribution is non-finite"
+        )
+
+    return {
+        "a2_total_derivative_GeV4": float(total_derivative),
+        "box_trace_hessian_GeV4": float(box_trace_hessian),
+        "ricci_box_coefficient": float(ricci_box_coefficient),
+        "trace_hessian_field_gradient_GeV1": {
+            "Phi": float(d_trace_dphi),
+            "psi": float(d_trace_dpsi),
+        },
+        "trace_hessian_field_hessian_dimensionless": {
+            "PhiPhi": float(d2_trace_dphi2),
+            "psipsi": float(d2_trace_dpsi2),
+            "Phipsi": 0.0,
+        },
+        "field_gradient_norms_GeV4": {
+            "Phi": grad_phi_squared,
+            "psi": grad_psi_squared,
+        },
+        "total_derivative_current_covector_GeV3": current_covector.tolist(),
+        "total_derivative_current_contravariant_GeV3": (
+            current_contravariant.tolist()
+        ),
+        "euclidean_metric_determinant": float(np.linalg.det(metric)),
+        "operator_convention": (
+            "D_E=-nabla_E^2 I+Hessian(V)+Xi*R_E"
+        ),
+        "local_heat_kernel_identity": (
+            "a2_total=-Box(tr(H))/6"
+            "+(N/30-tr(Xi)/6)*Box(R_E)=nabla_mu(J^mu)"
+        ),
+        "assumptions": {
+            "two_real_scalar_fields": True,
+            "same_tree_level_PTUM_hessian_as_bulk_a2": True,
+            "euclidean_positive_definite_metric": True,
+            "covariant_total_derivative_retained_locally": True,
+            "boundary_flux_current_returned": True,
+            "boundary_integral_evaluated": False,
+            "boundary_and_initial_surface_heat_kernel_terms_included": False,
+            "dimensional_regularization_pole_prefactor_applied": False,
+            "finite_renormalization_conditions_selected": False,
+            "renormalized_stress_tensor_computed": False,
+            "real_time_CTP_finite_part_computed": False,
+            "self_consistent_backreaction_computed": False,
+            "physical_prediction": False,
+        },
+    }
