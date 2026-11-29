@@ -3305,3 +3305,17 @@ The regression fixture now starts at (1.5\Phi_c) and uses 4,001 samples over the
 
 Gate 2 remains **PARTIAL**: this finite-band sampled WKB check is not a continuum all-mode stability proof or a self-consistent quantum initial-state/backreaction calculation. Gate 10 remains **PARTIAL** pending a fresh exact-head full regression/build verification and the remaining clean-room reproducibility work.
 
+## 2026-11-29 exact-head pre-threshold audit verification
+
+Commit `9ec5df29ed73d9f336a1974b56821910b4e3e64b`; workflow [46254503202](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46254503202) completed successfully.
+
+- **253/253 Python regressions passed.** The previously failing pre-threshold integration case now uses a resolved stable interval, and a separate regression confirms that fewer than three pre-crossing samples are rejected. No WKB or solver tolerance was relaxed.
+- **Two-scale smoke: 4/4 integrations passed, zero failures.** Strict JSON artifact SHA-256: `105e3c4e1e560ba5d292da7ca476b50e0e308fe9088fa4641e2b48e21d4766f6`. The exact threshold is `Phi_c/M_Pl=0.9862280831209068`; all rows state `quantum_vacuum_seeded=false`. Maximum chain-rule continuity residual is (3.3603\times10^{-12}). The coarse-grid finite-difference residual reaches (3.7233\times10^{-2}), so it is not substituted for the chain-rule conservation diagnostic. This four-row smoke contains no quartic-classifier pass and is not a re-run of the 100-row scan.
+- **Bare-WKB UV audit: 11 grids passed.** The high-cutoff slope is 3.8822733 and the fixed-spacing volume-density spread is (2.381\times10^{-13}). JSON SHA-256: `260730f3857d1b65433cd131f8c7256c006c85b69f63c8b2e6c8b5ea9447493749`. Zero-point energy remains; no vacuum subtraction, counterterms or continuum-limit claim is made.
+- **Finite-band adiabatic free-field oracle passed.** JSON SHA-256: `83c82117e93b7188a9e5a65ec1a6f51eaefa81c68c0732908a8e0d2ccd475633`. This is a Minkowski squeezed-state quadrature control, not a PTUM waterfall prediction or backreaction result.
+- **CLASS/Cobaya archive inventory passed.** The inspected `PTUM.zip` has SHA-256 `d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac`; it contains no candidate CLASS patch/source, production Cobaya YAML, pinned dependency lock, chains, or likelihood/data bundle. No posterior was reproduced.
+- **Manuscript built to 49 pages.** Final LaTeX pass: 87 Underfull hboxes, zero Overfull hboxes, zero final-pass warnings and zero unresolved references/citations. The first pass emitted forward-reference warnings that the subsequent pass resolved.
+- The 100-row waterfall scan, targeted scan-convergence and paired full-grid convergence jobs were skipped because this commit changes only regression setup and documentation.
+
+The pre-threshold audit remains finite-band, sampled-time and first-order WKB only. It does not establish continuum all-mode stability, a Hadamard/UV-complete initial state, quantum stress/force backreaction, rescattering or a renormalized waterfall. Gate 2 remains **PARTIAL**; Gate 5 and Gate 6 remain **NOT MET**; Gate 9 remains **NOT MET**; Gate 10 remains **PARTIAL** because clean-room reproducibility and warning cleanup are incomplete. The homogeneous 100-row evidence remains attached to its earlier exact simulation source head and is not reasserted here.
+
