@@ -548,3 +548,174 @@ def audit_prethreshold_mode_stability(
         "quantum_backreaction_included": False,
         "initial_state_order": "first_order_WKB",
     }
+
+def converge_prethreshold_mode_stability(
+    backgrounds: Iterable[dict[str, object]],
+    k_over_mu_values: Iterable[float],
+    *,
+    relative_tolerance: float = 2.0e-2,
+    max_initial_adiabaticity: float = 0.1,
+    max_prethreshold_adiabaticity: float = 0.1,
+    background_consistency_tolerance: float = 5.0e-2,
+) -> dict[str, object]:
+    """Check sampled-time-grid convergence of the finite-band pre-threshold audit.
+
+    The supplied backgrounds must describe the same physical interval and be
+    ordered from coarsest to finest pre-threshold sampling. This compares the
+    sampled threshold time, the sampled canonical-frequency k bound, and the
+    sampled first-order WKB measures. It is not a continuum-time or all-k
+    certificate and does not upgrade the prescribed-background calculation
+    into a self-consistent quantum evolution.
+    """
+    profiles = tuple(backgrounds)
+    if len(profiles) < 2:
+        raise ValueError("at least two background resolutions are required")
+    if (not np.isfinite(relative_tolerance) or relative_tolerance <= 0.0
+            or not np.isfinite(background_consistency_tolerance)
+            or background_consistency_tolerance <= 0.0):
+        raise ValueError("convergence and background tolerances must be finite and positive")
+    try:
+        k_values = tuple(k_over_mu_values)
+    except TypeError as exc:
+        raise ValueError("k_over_mu_values must be an iterable of real momenta") from exc
+
+    audits = []
+    sample_counts = []
+    time_bounds = []
+    for background in profiles:
+        audit = audit_prethreshold_mode_stability(
+            background,
+            k_values,
+            max_initial_adiabaticity=max_initial_adiabaticity,
+            max_prethreshold_adiabaticity=max_prethreshold_adiabaticity,
+            background_consistency_tolerance=background_consistency_tolerance,
+        )
+        tau = np.asarray(background["tau"], dtype=float)
+        time_bounds.append((float(tau[0]), float(tau[-1])))
+        audits.append(audit)
+        sample_counts.append(int(audit["prethreshold_sample_count"]))
+
+    if any(b <= a for a, b in zip(sample_counts[:-1], sample_counts[1:])):
+        raise ValueError(
+            "backgrounds must be ordered by strictly increasing pre-threshold sample resolution"
+        )
+    reference_bounds = time_bounds[0]
+    for bounds in time_bounds[1:]:
+        if not (
+            np.isclose(bounds[0], reference_bounds[0], rtol=1.0e-12, atol=1.0e-12)
+            and np.isclose(bounds[1], reference_bounds[1], rtol=1.0e-12, atol=1.0e-12)
+        ):
+            raise ValueError("all background resolutions must cover the same time interval")
+
+    def finite_max(values):
+        selected = [float(value) for value in values if value is not None]
+        if not selected or not np.all(np.isfinite(selected)):
+            return None
+        return float(max(selected))
+
+    metric_series = {
+        "threshold_crossing_tau": [
+            float(audit["threshold_crossing_tau"]) for audit in audits
+        ],
+        "minimum_k_over_mu": [
+            float(audit[
+                "minimum_k_over_mu_for_positive_canonical_frequency_on_sampled_prehistory"
+            ]) for audit in audits
+        ],
+        "maximum_initial_first_order_adiabaticity": [
+            finite_max([
+                row["initial_first_order_adiabaticity"]
+                for row in audit["modes"]
+            ]) for audit in audits
+        ],
+        "maximum_prehistory_first_order_adiabaticity": [
+            finite_max([
+                row["maximum_first_order_adiabaticity_prethreshold"]
+                for row in audit["modes"]
+            ]) for audit in audits
+        ],
+    }
+
+    relative_changes = {}
+    for name, values in metric_series.items():
+        changes = []
+        for previous, current in zip(values[:-1], values[1:]):
+            if previous is None or current is None:
+                changes.append(None)
+            else:
+                scale = max(abs(previous), abs(current), np.finfo(float).tiny)
+                changes.append(float(abs(current - previous) / scale))
+        relative_changes[name] = changes
+
+    flag_names = (
+        "effective_mass_squared_positive_prethreshold",
+        "all_modes_in_supplied_band_physically_stable_prethreshold",
+        "all_modes_in_supplied_band_canonical_frequency_positive_prethreshold",
+        "all_modes_in_supplied_band_initially_first_order_adiabatic",
+        "all_modes_in_supplied_band_first_order_adiabatic_throughout_prethreshold",
+    )
+    flag_rows = [
+        {name: bool(audit[name]) for name in flag_names}
+        for audit in audits
+    ]
+    stability_flags_unchanged = all(
+        row == flag_rows[0] for row in flag_rows[1:]
+    )
+    final_relative_changes = {
+        name: (changes[-1] if changes else None)
+        for name, changes in relative_changes.items()
+    }
+    finite_metrics = all(
+        value is not None and np.isfinite(value)
+        for values in metric_series.values()
+        for value in values
+    )
+    final_changes_pass = all(
+        value is not None and value <= relative_tolerance
+        for value in final_relative_changes.values()
+    )
+    background_consistency_pass = all(
+        audit["max_hubble_interpolation_consistency_error"]
+        <= background_consistency_tolerance
+        for audit in audits
+    )
+    sampled_time_grid_converged = bool(
+        finite_metrics
+        and stability_flags_unchanged
+        and final_changes_pass
+        and background_consistency_pass
+    )
+
+    summaries = []
+    for audit, flags in zip(audits, flag_rows):
+        summaries.append({
+            "prethreshold_sample_count": audit["prethreshold_sample_count"],
+            "threshold_crossing_tau": audit["threshold_crossing_tau"],
+            "minimum_k_over_mu": (
+                audit[
+                    "minimum_k_over_mu_for_positive_canonical_frequency_on_sampled_prehistory"
+                ]
+            ),
+            "maximum_hubble_interpolation_consistency_error": (
+                audit["max_hubble_interpolation_consistency_error"]
+            ),
+            **flags,
+        })
+
+    return {
+        "prethreshold_sample_counts": sample_counts,
+        "profile_summaries": summaries,
+        "metric_series": metric_series,
+        "successive_relative_changes": relative_changes,
+        "final_relative_changes": final_relative_changes,
+        "relative_tolerance": float(relative_tolerance),
+        "stability_flags_unchanged": stability_flags_unchanged,
+        "background_consistency_pass": background_consistency_pass,
+        "sampled_time_grid_converged": sampled_time_grid_converged,
+        "finite_k_band_only": True,
+        "sampled_time_grid_only": True,
+        "continuum_all_k_stability_claimed": False,
+        "quantum_backreaction_included": False,
+        "initial_state_order": "first_order_WKB",
+    }
+

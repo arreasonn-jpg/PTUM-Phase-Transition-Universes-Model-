@@ -6426,25 +6426,55 @@ def test_waterfall_prethreshold_audit_rejects_invalid_band_and_crossing():
         )
 
 
-def test_exact_waterfall_background_has_a_finite_stable_prethreshold_k_band():
+def test_exact_waterfall_background_prethreshold_audit_converges_with_output_grid():
     from ptum_waterfall_modes import (
-        audit_prethreshold_mode_stability,
         build_waterfall_background,
+        converge_prethreshold_mode_stability,
     )
 
     params = PTUMParameters(V0=1.0e64)
-    # Resolve a genuine pre-threshold interval on the sampled grid. The
-    # audit deliberately fails closed when fewer than three samples precede
-    # the crossing, rather than weakening its WKB sampling requirement.
-    background = build_waterfall_background(
-        params, start_fraction=0.5, t_end_mu=10.0, n_points=4001
-    )
-    result = audit_prethreshold_mode_stability(
-        background, np.geomspace(10.0, 100.0, 4)
+    backgrounds = [
+        build_waterfall_background(
+            params, start_fraction=0.5, t_end_mu=10.0, n_points=n_points
+        )
+        for n_points in (1001, 2001, 4001)
+    ]
+    result = converge_prethreshold_mode_stability(
+        backgrounds,
+        np.geomspace(10.0, 100.0, 4),
+        relative_tolerance=2.0e-2,
     )
 
-    assert result["effective_mass_squared_positive_prethreshold"] is True
-    assert result["all_modes_in_supplied_band_physically_stable_prethreshold"] is True
-    assert result["all_modes_in_supplied_band_canonical_frequency_positive_prethreshold"] is True
-    assert result["minimum_k_over_mu_for_positive_canonical_frequency_on_sampled_prehistory"] < 10.0
-    assert result["max_hubble_interpolation_consistency_error"] < 5.0e-2
+    assert result["sampled_time_grid_converged"] is True
+    assert result["stability_flags_unchanged"] is True
+    assert result["prethreshold_sample_counts"][0] < result["prethreshold_sample_counts"][1]
+    assert result["prethreshold_sample_counts"][1] < result["prethreshold_sample_counts"][2]
+    finest = result["profile_summaries"][-1]
+    assert finest["effective_mass_squared_positive_prethreshold"] is True
+    assert finest["all_modes_in_supplied_band_physically_stable_prethreshold"] is True
+    assert finest["all_modes_in_supplied_band_canonical_frequency_positive_prethreshold"] is True
+    assert finest["minimum_k_over_mu"] < 10.0
+    assert finest["maximum_hubble_interpolation_consistency_error"] < 5.0e-2
+    assert result["continuum_all_k_stability_claimed"] is False
+    assert result["quantum_backreaction_included"] is False
+
+def test_prethreshold_mode_grid_convergence_rejects_unordered_profiles():
+    from ptum_waterfall_modes import converge_prethreshold_mode_stability
+
+    def profile(n_points):
+        tau = np.linspace(0.0, 2.0, n_points)
+        return {
+            "tau": tau,
+            "scale_factor": np.exp(0.01 * tau),
+            "hubble_over_mu": np.full_like(tau, 0.01),
+            "effective_mass_sq_over_mu2": 2.0 * (1.0 - tau),
+            "threshold_crossing_tau": 1.0,
+        }
+
+    with pytest.raises(ValueError, match="strictly increasing"):
+        converge_prethreshold_mode_stability(
+            [profile(401), profile(201)], [10.0, 20.0]
+        )
+    with pytest.raises(ValueError, match="at least two background resolutions"):
+        converge_prethreshold_mode_stability([profile(201)], [10.0, 20.0])
+
