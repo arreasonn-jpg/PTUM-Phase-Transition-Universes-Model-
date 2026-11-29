@@ -1676,70 +1676,131 @@ near-\(\Lambda\) behavior is not confined to a fine-tuned point.
 
 \subsection{Dark-sector evolution function}
 
-Using the CLASS best-fit background solution we define the
-dark-energy fraction
+For a homogeneous background, define the dark-energy fraction within
+the dark sector by
 \begin{equation}
 \gamma(z)
 \equiv
-\frac{\rho_{\rm DE}(z)}{\rho_{\rm DM}(z)+\rho_{\rm DE}(z)}.
+\frac{\rho_{\rm DE}(z)}
+{\rho_{\rm DM}(z)+\rho_{\rm DE}(z)}.
 \end{equation}
-The numerical evolution is accurately described by
+This definition does not include baryons, photons, neutrinos, or the
+proxy-fluid component in its denominator.
+
+For pressureless dark matter and a cosmological constant, with no
+energy transfer between the dark matter and dark energy sectors,
 \begin{equation}
-\gamma(z)
-=\frac{1}{1+c\,(1+z)^3},
+\gamma_{\Lambda{\rm CDM}}(z)
+=\frac{1}{1+c(1+z)^3},
 \qquad
-c=\frac{\rho_{{\rm DM},0}}{\rho_{{\rm DE},0}},
+c=\frac{\rho_{{\rm DM},0}}{\rho_{{\rm DE},0}}.
 \label{eq:gamma}
 \end{equation}
-with best-fit value \(c=0.3854\), yielding \(\gamma(0)=0.722\).
-The analytic form is reported to be verified against the full CLASS
-output at the level of numerical precision (residuals
-\(|\Delta\gamma/\gamma|<10^{-14}\) across \(z=0\)--\(5\))
-\emph{(author-reported; CLASS output not yet public)}.
+Equation~\eqref{eq:gamma} is an exact identity under these assumptions.
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=0.85\columnwidth]{fig_gamma_z_numerical_vs_analytic.pdf}
-\caption{The PTUM dark-sector evolution function \(\gamma(z)\)
-compared with the CLASS numerical solution. The analytic
-form~\eqref{eq:gamma} is reported to match the Boltzmann output within
-machine precision across the full redshift range shown.
-\textbf{Note:} This figure is author-reported as regenerated from the
-final CLASS/Cobaya chain release with the best-fit value
-\(c=0.3854\), \(\gamma(0)=0.722\) reported in the text; the chains are
-not yet public.}
-\label{fig:gamma}
-\end{figure}
+For an uncoupled dynamical dark-energy component, the continuity
+equation gives
+\begin{equation}
+\begin{aligned}
+f_{\rm DE}(z)
+&=\exp\left[
+3\int_0^z
+\frac{1+w_{\rm DE}(z')}{1+z'}\,dz'
+\right],\\
+\rho_{\rm DE}(z)
+&=\rho_{{\rm DE},0}f_{\rm DE}(z).
+\end{aligned}
+\end{equation}
+Only in this uncoupled case does the fraction take the form
+\begin{equation}
+\gamma_{\rm uncoupled}(z)
+=\frac{1}{
+1+c(1+z)^3/f_{\rm DE}(z)
+}.
+\end{equation}
+This expression is not the general interacting-PTUM solution.
+
+In the interacting PTUM dark sector, the background densities must
+instead be evolved together:
+\begin{align}
+\dot\rho_{\rm DM}+3H\rho_{\rm DM}
+&=Q_{\rm DM},\\
+\dot\rho_{\rm DE}
++3H(1+w_{\rm DE})\rho_{\rm DE}
+&=Q_{\rm DE},\\
+Q_{\rm DM}+Q_{\rm DE}&=0.
+\end{align}
+For the interaction specified in
+Section~\ref{sec:dm_de_interaction}, the homogeneous transfer terms
+are
+\begin{equation}
+Q_{\rm DM}
+=2g_{\rm DM}\chi^2\Phi_{\rm res}\dot\Phi_{\rm res},
+\qquad
+Q_{\rm DE}=-Q_{\rm DM},
+\end{equation}
+subject to the field and fluid conventions stated there. The
+interacting fraction is then calculated from the jointly evolved
+densities:
+\begin{equation}
+\gamma_{\rm PTUM}(z)
+=
+\frac{\rho_{\rm DE}(z)}
+{\rho_{\rm DM}(z)+\rho_{\rm DE}(z)}.
+\end{equation}
+A numerical PTUM curve requires an explicit background trajectory,
+initial conditions, and a converged integration of this coupled
+system. It is not inferred from the uncoupled expression above.
+
+For the author-reported value \(c=0.3854\), direct substitution into
+the exact \(\Lambda\)CDM identity gives
+\(\gamma_{\Lambda{\rm CDM}}(0)=1/(1+0.3854)=0.721813\).
+The provenance of this input value has not yet been independently
+reproduced from public CLASS/Cobaya chains or configuration files.
+The previously reported relative residual
+\(|\Delta\gamma/\gamma|<10^{-14}\) is therefore retained only as
+an algebraic \(\Lambda\)CDM-limit consistency statement; it is not
+evidence of a reproduced CLASS calculation or of the interacting
+PTUM evolution.
+
+% The previous gamma comparison figure is temporarily omitted.
+% Its CLASS and PTUM curves could not be tied to reproducible source
+% data or a verified plotting script. A reference-only figure may be
+% restored after its data and generation script are audited.
 
 \subsection{\(\Lambda\)CDM limit of the dark sector}
 \label{sec:lcdm_limit}
 
-The PTUM dark sector reduces to \(\Lambda\)CDM in a well-defined
-parameter limit, as an algebraic property of the effective-fluid
-description:
+The effective dark-sector equations recover the exact
+\(\Lambda\)CDM background only when all of the following conditions
+hold simultaneously:
 \begin{itemize}
-\item \textbf{pfd off:} \(\Delta N_{\rm fluid}\to0\) removes the proxy-fluid
-component entirely; the Boltzmann system then contains only CDM,
-baryons, photons, neutrinos, and the residual DE sector.
-\item \textbf{DE as cosmological constant:} in the viable region of
-the \((\kappa,\lambda_{\rm res})\) plane where \(1+w_{\rm DE}<0.01\)
-(89.6\% of the scanned space, author-reported scan), the residual
-field is slow-rolling with \(w_{\rm DE}\approx-1\), i.e.\ an effective
-cosmological constant.
-\item \textbf{DM--DE decoupling condition:} the interaction is
-negligible only where the dimensionless diagnostic
-\(\mathcal{R}_{\rm int}\) in Section~\ref{sec:dm_de_interaction}
-is much smaller than unity. The earlier numerical bound has been
-withdrawn pending evaluation on an explicit background trajectory.
+\item \textbf{Proxy-fluid switched off:}
+\(\Delta N_{\rm fluid}=0\).
+\item \textbf{Pressureless dark matter:}
+\(p_{\rm DM}=0\), with the standard
+\(\rho_{\rm DM}\propto a^{-3}\) dilution law.
+\item \textbf{Cosmological-constant dark energy:}
+\(w_{\rm DE}=-1\) exactly and
+\(\rho_{\rm DE}=\mathrm{constant}\).
+\item \textbf{No net dark-sector energy transfer:}
+\(Q_{\rm DM}=Q_{\rm DE}=0\) along the entire background
+trajectory, not merely at one instant.
 \end{itemize}
-In this limit the background and perturbation equations are exactly
-those of \(\Lambda\)CDM with \(N_{\rm eff}=3.044\), which is the
-reference model used for the model-comparison statistics in
-Section~\ref{sec:mcmc}. The reported \(\Delta\chi^2=+0.26\) and
-\(\Delta\mathrm{AIC}=2.26\) (author-reported) are consistent with this
-limit: PTUM is not distinguishable from \(\Lambda\)CDM at current
-data precision, as expected for a model that contains \(\Lambda\)CDM
-as a limit.
+The conditions \(1+w_{\rm DE}<0.01\) and
+\(\mathcal R_{\rm int}\ll1\) describe approximate near-\(\Lambda\)
+behavior and approximate decoupling, respectively. They do not by
+themselves establish the exact limit. In particular, the interaction
+must be evaluated on an explicit background trajectory before
+late-time decoupling can be claimed.
+
+The reported values
+\(\Delta\chi^2=+0.26\) and
+\(\Delta\mathrm{AIC}=2.26\) remain author-reported model-comparison
+results. They are not an independent demonstration that the
+interacting PTUM background reaches the exact \(\Lambda\)CDM limit.
+The CLASS/Cobaya configurations, modified code, and chains are
+required for independent reproduction.
 
 \subsection{Post-creation energy partition}
 
@@ -2569,7 +2630,7 @@ claim of negligible expansion are withdrawn. In the threshold-matched benchmark,
 estimate gives $3H_{c,V}/(2\mu)\simeq3.50$. Including the exact
 kinetic contribution at $\epsilon_H=1$ raises the endpoint value to
 $3H_c/(2\mu)\simeq4.29$, corresponding to $H_c/\mu\simeq2.84$.
-Thus even the nominal interval $\mu^{-1}$ is not short compared with
+The quoted ratios $3.50$, $4.29$, and the plateau value $25$ are evaluated at the tachyonic reference point $\Phi/\Phi_c\simeq0.973$, giving $\mu\simeq2.32\times10^{12}\,$GeV. The code's default evaluation at $\Phi/\Phi_c=1.01$ gives $\mu\simeq1.42\times10^{12}\,$GeV; the plateau value gives $\mu\simeq1.0\times10^{13}\,$GeV. All three reference choices yield $3H/(2\mu)>1$; the benchmark is robustly overdamped. Thus even the nominal interval $\mu^{-1}$ is not short compared with
 the Hubble time. The actual discharge duration and scale-factor growth
 must be obtained from the coupled background solution; the frozen
 short-time approximation is not justified for this benchmark.
