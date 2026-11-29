@@ -7,7 +7,7 @@ This file defines the evidence required before PTUM can be called scientifically
 | Gate | Required evidence for 10/10 | Current status |
 |---|---|---|
 | 1. Complete action and conventions | One explicit covariant action; fixed metric/sign conventions; all fields, dimensions, gauge representations, potentials, couplings, real/complex field choices and symmetry-breaking structure specified | **MET (classical tree-level EFT)**. The minimally coupled Einstein + PTUM + chiral-SM action, field representations, canonical dimensions, Higgs and Yukawa potentials, dimension-five PTUM operators, and the explicit ψ/Φ_res symmetry scope are specified. The manuscript now displays the exact per-generation SU(3)^3, SU(3)^2U(1), SU(2)^2U(1), U(1)^3 and mixed gravitational-U(1) anomaly sums; a Fraction-based registry audit checks these and the even-doublet SU(2) Witten condition. Quantum/UV completion remains outside this gate and open separately |
-| 2. Inflation-to-waterfall connection | Exact inflation endpoint; threshold crossing in the same coupled background; stability of all modes before crossing; quantum seed prescription | **PARTIAL**. The wrapper initializes from the integrated single-field inflationary trajectory at Phi=(1+start_fraction)Phi_c and evolves the expanding psi-bar=0 invariant background through Phi_c. Linear psi_k modes are initialized in a first-order adiabatic vacuum in the stable phase and evolved through tachyonic intervals with Wronskian and adiabaticity checks; the exact-head regression verifies that the initial field and velocity match the inflationary trajectory. This is not a self-consistent coupled quantum background: mode stress/force does not backreact, all-mode stability and an IR/UV-complete initial-state prescription across all relevant modes is not demonstrated, and nonlinear rescattering/SM sources are absent |
+| 2. Inflation-to-waterfall connection | Exact inflation endpoint; threshold crossing in the same coupled background; stability of all modes before crossing; quantum seed prescription | **PARTIAL**. The wrapper initializes from the integrated single-field inflationary trajectory at Phi=(1+start_fraction)Phi_c and evolves the expanding psi-bar=0 invariant background through Phi_c. Linear psi_k modes are initialized in a first-order adiabatic vacuum in the stable phase and evolved through tachyonic intervals with Wronskian and adiabaticity checks; the exact-head regression verifies that the initial field and velocity match the inflationary trajectory. A new finite-band pre-threshold audit now evaluates the physical mass/frequency and the canonical X_k=a^(3/2)psi_k frequency separately, includes the one-sided threshold limit, reports the sampled k_min required for positive canonical frequency, and exposes per-mode first-order adiabaticity. It distinguishes a low-k canonical-WKB failure caused by expansion from a physical tachyonic mass instability. This is not a self-consistent coupled quantum background: the audit is only on a supplied finite k-grid and sampled time grid, mode stress/force does not backreact, continuum all-mode stability and an IR/UV-complete initial-state prescription are not demonstrated, and nonlinear rescattering/SM sources are absent |
 | 3. Hilbert tensors and conservation | Every sector tensor derived from the same action; all Q_i^nu derived; sum of currents cancels; numerical conservation converges independently with solver tolerance and timestep | **PARTIAL**. The classical tree-level gauge, Higgs, chiral-fermion and PTUM Hilbert tensors and all interaction currents are now written from one action; the current solver does not evolve SM fields, and full-sector numerical conservation/timestep-tolerance convergence is not yet demonstrated |
 | 4. Background numerical solution | Stable expanding-FRW integration; positivity/domain checks; independent energy and continuity diagnostics with robust background-energy normalization; timestep and solver-tolerance convergence | **MET for the homogeneous two-field post-threshold background domain**. Exact simulation source head \texttt{b388bfe371b46b229266320a4a3edc9812a65e18}: 100/100 baseline trajectories and the paired 500/500 integration, 400-comparison study passed. All 100 output-grid comparisons passed; every finite-difference continuity residual decreased on the 4,001-to-256,001 grid refinement (median observed order 0.9906; minimum reduction factor 1.3797). Successive tolerance refinements passed 98/100, 99/100, and 100/100; three intermediate comparisons exceeded strict limits but were resolved by subsequent refinement. State/classification error envelopes were monotonic, all 100 regime flags and metric-availability patterns were unchanged across five profiles, and the finest adjacent comparison passed 100/100. This gate remains limited to homogeneous post-threshold equations and does not close Gates 2 or 5 |
 | 5. Waterfall/tachyonic dynamics | Inhomogeneous mode evolution, correct vacuum initial conditions, lattice or validated mode treatment, backreaction, rescattering and defect-topology analysis | **NOT MET**. The real-\(\psi\) scalar truncation has a \(\mathbb Z_2\) domain-wall risk. The analytic bias helper now reports the required linearized source relative to the spinodal and flags when it exceeds the declared small-bias fraction. A free-field finite-band audit now verifies Wronskian normalization and IR/UV/grid convergence in a squeezed Minkowski control. The R0.3 scalar heat-kernel helper differentiates the two-field UV-pole residue with respect to both real fields, compares matrix-trace and expanded-operator derivatives, and tests the real-psi Z2 parity. R0.4 adds the flat-space scalar-only MS-bar beta functional for the actual non-polynomial PTUM potential, with field gradients and a polynomial-control-limit cross-check. Neither helper selects the EFT truncation or finite matching conditions, integrates the RG flow, or supplies a renormalized force or PTUM waterfall calculation. The Wilson coefficient, renormalized SM condensate, thermal history, self-consistent quantum backreaction and defect-network dynamics remain unspecified |
@@ -2910,3 +2910,42 @@ and the geometric curvature-squared term
 The decomposition is checked against the original matrix heat-kernel coefficient; the flat limit is checked against R0.4; field derivatives of both the full beta density and \(B_R\) are checked against finite differences; and the conformal \(\Xi=\mathbf1/6\) limit removes the \(R_E\) and \(R_E^2\) terms. Four new regression tests cover these identities and invalid inputs.
 
 This is a bulk scalar-loop beta-density only. It does not solve the running of \(\xi_i\), integrate the RG flow, choose the EFT cutoff/operator truncation or finite matching conditions, include total-derivative boundary/initial-state terms, add SM/gauge/fermion/graviton loops, or calculate a CTP stress/force/backreaction. It is not a physical cosmological prediction. Gate 5 remains NOT MET.
+
+
+## 2026-11-29 finite-band pre-threshold mode-stability audit
+
+The new `audit_prethreshold_mode_stability` helper in
+`ptum_waterfall_modes.py` evaluates the stable side of the actual
+single-field inflation-to-waterfall background. For the canonical
+variable X_k=a^(3/2) psi_k, it checks
+
+\[
+\Omega_k^2=\frac{k^2}{a^2}+m_{\rm eff}^2
+-\frac32\dot H-\frac94H^2,
+\qquad
+\epsilon_k=\frac{|\dot\Omega_k|}{\Omega_k^2}
+=\frac{|\dot Q_k|}{2Q_k^{3/2}},
+\quad Q_k=\Omega_k^2.
+\]
+
+The physical frequency (k/a)^2+m_eff^2 is reported separately
+from Omega_k^2. This matters because expansion can make the
+canonical oscillator frequency non-positive for an infrared mode even
+when the physical mass is still positive. The threshold endpoint is
+included in the one-sided canonical-frequency audit with
+m_eff^2(Phi_c)=0 imposed from the model definition.
+
+Four regressions cover: (i) the distinction between physical stability
+and canonical WKB positivity, including a low-k failure and a high-k
+control; (ii) an early tachyonic mass that cannot be hidden by choosing
+a large k; (iii) invalid grids/crossing times; and (iv) the actual
+inflation-derived waterfall background. The reported k threshold is a
+maximum over the supplied sampled time grid, not a continuous-time
+certificate. The audit is finite-band and first-order WKB only.
+
+No initial-state order, quantum seed, counterterm, background equation,
+or physical parameter was changed. The helper does not include a
+Hadamard/UV-complete state, mode stress or force backreaction, nonlinear
+rescattering, or a continuum all-k proof. Gate 2 remains **PARTIAL**;
+Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL** until exact-head
+tests/CI and the remaining reproducibility and warning requirements pass.
