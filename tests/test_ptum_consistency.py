@@ -1021,7 +1021,7 @@ def test_waterfall_background_crosses_threshold_from_stable_phase():
 
     params = PTUMParameters(V0=1.0e64)
     background = build_waterfall_background(
-        params, start_fraction=0.05, t_end_mu=10.0, n_points=1001
+        params, start_fraction=0.05, t_end_mu=1.0, n_points=1001
     )
     mass_sq = background["effective_mass_sq_over_mu2"]
     assert mass_sq[0] > 0.0
