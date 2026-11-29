@@ -306,3 +306,35 @@ no vacuum-subtraction or continuum-limit claim. The new finite-band
 control is not a PTUM waterfall, interacting renormalization,
 self-consistent backreaction or relic calculation. PTUM.zip and the
 independent CLASS/Cobaya package remain unverified.
+
+
+
+
+## 2026-11-29 exact PTUM.zip content inspection
+
+The archive-inventory job in workflow 46250263155 ran on source head
+65e6c28533fc2397828b5eee61d556fe4521de12 and uploaded artifact
+15259012371. The outer inventory artifact SHA-256 is
+8a9de4d0fcf8cf032b7d81e183f7a59c9873c06cb4542ccb463a0dd8d2580a60;
+the inventory JSON SHA-256 is
+286699c629bab94c1afe9e4852357d4a9c4fdfe30138df8d8dc57f60aa1572bb.
+
+The nested PTUM.zip is 6,248,335 bytes, has SHA-256
+d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac,
+passes ZIP CRC validation, and contains 38 non-directory entries. Its
+contents are manuscript/source and PDF files, figures, LaTeX logs and
+auxiliary outputs, journal class files, cover-letter/highlights material,
+and the existing audit/manifest/claim-boundary notes. The complete
+entry list was inspected. The archive contains no CLASS patch/diff/source,
+no production Cobaya YAML, no pinned dependency lock, no MCMC chain,
+no raw likelihood/data bundle, and no CLASS commit metadata. Every
+candidate group in the machine-readable inventory is empty.
+
+The audit scope is explicitly inventory-only:
+patch_applied=false, class_built=false, cobaya_executed=false, and
+posterior_independently_reproduced=false. This is now direct evidence
+about the contents of this exact archive snapshot, rather than an
+uninspected-archive statement. It does not prove that external or private
+copies do not exist. Gate 9 remains NOT MET; the exact upstream CLASS
+commit/patch, complete Cobaya inputs and likelihood data, and rerunnable
+chains are still required.

@@ -95,3 +95,23 @@ free-field control only; it is not a PTUM waterfall, interacting
 renormalization, backreaction or a relic prediction. The full 100-row
 scan and paired convergence jobs were skipped because the homogeneous
 simulation source was unchanged.
+
+
+
+
+## 2026-11-29 PTUM.zip content inspection
+
+The current PTUM.zip was inspected through the exact-head archive
+inventory artifact from workflow 46250263155. It is a valid ZIP with
+38 non-directory entries, size 6,248,335 bytes, and SHA-256
+d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac.
+The contents are manuscript, figures, LaTeX outputs/logs, journal class
+files, and project notes. The archive inventory identifies no CLASS
+patch/diff/source, Cobaya YAML, pinned dependency lock, chain, raw
+likelihood/data bundle, or CLASS commit metadata; all CLASS/Cobaya
+candidate groups are empty.
+
+The archive audit is inventory-only. It did not apply a patch, build
+CLASS, execute Cobaya, or reproduce a posterior. This exact archive
+snapshot therefore does not satisfy Gate 9. External/private source
+packages are not ruled out by this repository inspection.

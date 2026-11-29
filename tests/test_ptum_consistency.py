@@ -5507,17 +5507,17 @@ def test_reproducibility_inventory_keeps_ptum_archive_and_class_pipeline_unverif
     normalized_notes = " ".join(notes.split())
     normalized_manifest = " ".join(manifest.split())
     for phrase in (
-        "2026-11-27 exact-head repository and CI audit",
-        "PTUM.zip (6,248,335 bytes)",
-        "archive exists, but its contents remain unverified",
-        "no individually reviewable CLASS patch",
-        "production Cobaya YAML",
+        "2026-11-29 exact PTUM.zip content inspection",
+        "PTUM.zip SHA-256: d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac",
+        "38 non-directory entries",
+        "No CLASS patch or diff, Cobaya YAML, MCMC chain, raw likelihood/data bundle, or pinned dependency lock",
         "Gate 9 remains NOT MET",
-        "227 Python tests passed",
-        "full 100-row scan, full-grid convergence and scan-convergence jobs",
+        "244 Python tests passed",
+        "full 100-row scan and paired convergence jobs were skipped",
     ):
         assert phrase in normalized_notes
-    assert "internal contents are unverified" in normalized_manifest
+    assert "archive content was inspected" in normalized_manifest
+    assert "all CLASS/Cobaya candidate groups are empty" in normalized_manifest
     assert "No individually reviewable CLASS patch" in normalized_manifest
 
 
@@ -6163,3 +6163,29 @@ def test_ptum_scalar_heat_kernel_total_derivative_rejects_invalid_geometry_and_j
             params.Phi_c, 0.0, params,
             **{**common, "box_psi_gev3": np.nan}
         )
+
+
+def test_tracked_ptum_zip_archive_inventory_is_pinned_and_contains_no_class_cobaya_inputs():
+    from pathlib import Path
+    from ptum_class_cobaya_archive_audit import audit_archive
+
+    report = audit_archive(Path("PTUM.zip"))
+    assert report["archive_valid"] is True
+    assert report["crc_test_passed"] is True
+    assert report["archive_size_bytes"] == 6_248_335
+    assert report["archive_sha256"] == (
+        "d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac"
+    )
+    assert report["entry_count"] == 38
+    assert report["candidate_groups"]
+    assert all(not candidates for candidates in report["candidate_groups"].values())
+    assert report["commit_hash_evidence"] == []
+    assert report["reproduction_checklist"]["candidate_input_categories_present"] is False
+    assert report["reproduction_checklist"]["independent_reproduction_verified"] is False
+    assert report["scope"] == {
+        "inventory_only": True,
+        "patch_applied": False,
+        "class_built": False,
+        "cobaya_executed": False,
+        "posterior_independently_reproduced": False,
+    }

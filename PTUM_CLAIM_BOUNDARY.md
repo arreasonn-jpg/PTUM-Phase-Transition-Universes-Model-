@@ -1820,3 +1820,32 @@ J^\mu=-\frac16\nabla^\mu\operatorname{tr}\mathcal H
 The new ptum_scalar_heat_kernel_a2_total_derivative helper evaluates this term for the actual two-field PTUM Hessian. It computes \(\Box\operatorname{tr}\mathcal H\) by the analytic field-space chain rule, accepts an explicit positive-definite Euclidean metric and covariant field/curvature jets, and returns both the local divergence and its current. The regressions compare the chain rule and current divergence against independent central finite differences on a nontrivial constant Euclidean metric and verify the \(N/180\) conformal-curvature coefficient for \(N=2\).
 
 This is the previously omitted local bulk total-derivative part of the Gaussian scalar heat-kernel coefficient. It does not integrate the boundary flux, derive boundary heat-kernel coefficients or initial-state counterterms, choose finite renormalization conditions, calculate a CTP finite part, include SM/gauge/fermion/graviton loops, or compute a renormalized stress/force. The local coefficient can be combined with the already implemented bulk term, but it is not a complete boundary-value or in-in effective action. Gate 5 remains NOT MET.
+
+
+
+
+## 2026-11-29 exact-head R0.5 and archive-inspection evidence
+
+Workflow [46250263155](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46250263155) on exact head
+65e6c28533fc2397828b5eee61d556fe4521de12 completed successfully:
+- 244 Python regression tests passed, including three R0.5 total-derivative tests.
+- The four-trajectory two-scale smoke scan passed 4/4 with zero failed integrations.
+- The 11-grid bare-WKB lattice UV audit and the free-field finite-band IR/UV/grid convergence audit passed.
+- The CLASS/Cobaya archive inventory job passed and uploaded artifact 15259012371.
+- The manuscript built to 49 pages. On the final LaTeX pass there were zero Overfull hboxes, 87 Underfull hboxes, and no unresolved references/citations or final-pass LaTeX warnings.
+- The 100-row scan and paired scan-convergence jobs were skipped because the homogeneous simulation source was unchanged; this run does not revalidate those long jobs.
+
+The PTUM.zip archive in the inventory artifact was directly inspected: 38 non-directory entries, 6,248,335 bytes, SHA-256
+d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac.
+It contains manuscript, figures, LaTeX outputs/logs, class files and notes,
+but no CLASS patch/diff/source, production Cobaya YAML, pinned dependency
+lock, MCMC chain, raw likelihood/data bundle or CLASS commit metadata.
+All candidate groups are empty. The audit explicitly did not apply a
+patch, build CLASS, execute Cobaya or reproduce a posterior. Gate 9
+therefore remains NOT MET.
+
+R0.5 adds the local scalar heat-kernel total-derivative contribution and
+its boundary current, but does not evaluate boundary/initial-surface
+functionals or the real-time CTP finite part. Gate 5 remains NOT MET.
+Gate 10 remains PARTIAL because the final PDF still has 87 Underfull
+hboxes and this run skipped the long scan/convergence jobs.
