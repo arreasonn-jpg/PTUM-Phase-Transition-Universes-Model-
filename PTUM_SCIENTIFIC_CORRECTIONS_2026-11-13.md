@@ -3236,3 +3236,37 @@ input candidates. The archive audit remains inventory-only and does not
 apply a patch, build CLASS, execute Cobaya, or reproduce a posterior.
 Gate 9 remains NOT MET. Gate 5 remains NOT MET. Gate 10 remains PARTIAL
 because 87 Underfull hboxes persist and the long scan jobs were skipped.
+
+
+
+
+### R0.6: curved-space scalar beta-density decomposition
+
+The new ptum_scalar_curved_one_loop_beta helper evaluates the bulk one-loop
+MS-bar scalar beta density from the same two-real-scalar Euclidean Hessian:
+\[
+\beta_{\mathcal L}^{(1)}=\frac{a_2}{16\pi^2}
+=\beta_{V,\mathrm{flat}}+
+R_E\,B_R(\Phi,\psi)+R_E^2 B_{R^2}
++\beta_{\mathrm{geom}}.
+\]
+It exposes the field-dependent coefficient
+\[
+B_R=\frac{1}{16\pi^2}
+\operatorname{tr}\!\left[\mathcal H
+\left(\Xi-\frac16\mathbf1\right)\right],
+\]
+the constant \(R_E^2\) coefficient
+\[
+B_{R^2}=\frac{1}{32\pi^2}
+\operatorname{tr}\!\left(\Xi-\frac16\mathbf1\right)^2,
+\]
+and the geometric curvature-squared term
+\[
+\beta_{\mathrm{geom}}=
+\frac{N}{2880\pi^2}
+(R_{\mu\nu\rho\sigma}^2-R_{\mu\nu}^2).
+\]
+The decomposition is checked against the original matrix heat-kernel coefficient; the flat limit is checked against R0.4; field derivatives of both the full beta density and \(B_R\) are checked against finite differences; and the conformal \(\Xi=\mathbf1/6\) limit removes the \(R_E\) and \(R_E^2\) terms. Four new regression tests cover these identities and invalid inputs.
+
+This is a bulk scalar-loop beta-density only. It does not solve the running of \(\xi_i\), integrate the RG flow, choose the EFT cutoff/operator truncation or finite matching conditions, include total-derivative boundary/initial-state terms, add SM/gauge/fermion/graviton loops, or calculate a CTP stress/force/backreaction. It is not a physical cosmological prediction. Gate 5 remains NOT MET.

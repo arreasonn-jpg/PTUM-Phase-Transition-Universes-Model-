@@ -6193,3 +6193,153 @@ def test_tracked_ptum_zip_archive_inventory_is_pinned_and_contains_no_class_coba
         "cobaya_executed": False,
         "posterior_independently_reproduced": False,
     }
+
+
+def test_ptum_scalar_curved_one_loop_beta_decomposition_and_flat_limit():
+    from ptum_renormalization import (
+        ptum_scalar_curved_one_loop_beta,
+        ptum_scalar_potential_one_loop_beta,
+    )
+
+    params = PTUMParameters(V0=1.0e56)
+    phi = 0.82 * params.Phi_c
+    psi = 0.30 * params.psi_0
+    xi_phi, xi_psi = 0.0, 0.25
+    curved = ptum_scalar_curved_one_loop_beta(
+        phi,
+        psi,
+        params,
+        xi_phi=xi_phi,
+        xi_psi=xi_psi,
+        ricci_scalar_gev2=1.7e26,
+        riemann_squared_gev4=3.2e52,
+        ricci_tensor_squared_gev4=1.1e52,
+    )
+    reconstructed = (
+        curved["beta_flat_potential_GeV4"]
+        + curved["beta_R_term_GeV4"]
+        + curved["beta_R2_term_GeV4"]
+        + curved["beta_geometric_curvature_squared_GeV4"]
+    )
+    assert curved["beta_curved_scalar_one_loop_GeV4"] == pytest.approx(
+        reconstructed, rel=5.0e-13
+    )
+    assert curved["decomposition_relative_residual"] < 5.0e-13
+
+    flat = ptum_scalar_curved_one_loop_beta(
+        phi,
+        psi,
+        params,
+        xi_phi=xi_phi,
+        xi_psi=xi_psi,
+        ricci_scalar_gev2=0.0,
+        riemann_squared_gev4=0.0,
+        ricci_tensor_squared_gev4=0.0,
+    )
+    existing_flat = ptum_scalar_potential_one_loop_beta(phi, psi, params)
+    assert flat["beta_curved_scalar_one_loop_GeV4"] == pytest.approx(
+        existing_flat["beta_V_scalar_one_loop_GeV4"], rel=5.0e-13
+    )
+    assert flat["beta_R_term_GeV4"] == pytest.approx(0.0)
+    assert flat["beta_R2_term_GeV4"] == pytest.approx(0.0)
+    assert flat["beta_geometric_curvature_squared_GeV4"] == pytest.approx(0.0)
+
+
+def test_ptum_scalar_curved_one_loop_beta_R_coefficient_gradients_match_finite_differences():
+    from ptum_renormalization import ptum_scalar_curved_one_loop_beta
+
+    params = PTUMParameters(V0=1.0e56)
+    phi = 0.79 * params.Phi_c
+    psi = 0.33 * params.psi_0
+    xi_phi, xi_psi = 0.03, 0.29
+
+    def evaluate(p, s):
+        return ptum_scalar_curved_one_loop_beta(
+            p,
+            s,
+            params,
+            xi_phi=xi_phi,
+            xi_psi=xi_psi,
+            ricci_scalar_gev2=1.0e25,
+            riemann_squared_gev4=2.0e50,
+            ricci_tensor_squared_gev4=0.7e50,
+        )
+
+    result = evaluate(phi, psi)
+    h_phi = 1.0e-5 * M_PL
+    h_psi = 1.0e-5 * params.psi_0
+    fd_phi = (
+        evaluate(phi + h_phi, psi)["beta_R_coefficient_GeV2"]
+        - evaluate(phi - h_phi, psi)["beta_R_coefficient_GeV2"]
+    ) / (2.0 * h_phi)
+    fd_psi = (
+        evaluate(phi, psi + h_psi)["beta_R_coefficient_GeV2"]
+        - evaluate(phi, psi - h_psi)["beta_R_coefficient_GeV2"]
+    ) / (2.0 * h_psi)
+    fd_total_phi = (
+        evaluate(phi + h_phi, psi)["beta_curved_scalar_one_loop_GeV4"]
+        - evaluate(phi - h_phi, psi)["beta_curved_scalar_one_loop_GeV4"]
+    ) / (2.0 * h_phi)
+    fd_total_psi = (
+        evaluate(phi, psi + h_psi)["beta_curved_scalar_one_loop_GeV4"]
+        - evaluate(phi, psi - h_psi)["beta_curved_scalar_one_loop_GeV4"]
+    ) / (2.0 * h_psi)
+
+    assert result["d_beta_R_coefficient_dPhi_GeV1"] == pytest.approx(
+        fd_phi, rel=2.0e-6, abs=1.0e-280
+    )
+    assert result["d_beta_R_coefficient_dpsi_GeV1"] == pytest.approx(
+        fd_psi, rel=2.0e-6, abs=1.0e-280
+    )
+    assert result["d_beta_curved_dPhi_GeV3"] == pytest.approx(
+        fd_total_phi, rel=2.0e-6, abs=1.0e-280
+    )
+    assert result["d_beta_curved_dpsi_GeV3"] == pytest.approx(
+        fd_total_psi, rel=2.0e-6, abs=1.0e-280
+    )
+
+
+def test_ptum_scalar_curved_one_loop_beta_conformal_curvature_limit():
+    from ptum_renormalization import ptum_scalar_curved_one_loop_beta
+
+    params = PTUMParameters(V0=1.0e56)
+    result = ptum_scalar_curved_one_loop_beta(
+        1.1 * params.Phi_c,
+        0.0,
+        params,
+        xi_phi=1.0/6.0,
+        xi_psi=1.0/6.0,
+        ricci_scalar_gev2=2.0e25,
+        riemann_squared_gev4=3.0e50,
+        ricci_tensor_squared_gev4=1.0e50,
+    )
+    assert result["beta_R_coefficient_GeV2"] == pytest.approx(0.0)
+    assert result["beta_R2_coefficient_dimensionless"] == pytest.approx(0.0)
+    assert result["beta_curved_scalar_one_loop_GeV4"] == pytest.approx(
+        result["beta_flat_potential_GeV4"]
+        + result["beta_geometric_curvature_squared_GeV4"],
+        rel=5.0e-13,
+    )
+
+
+def test_ptum_scalar_curved_one_loop_beta_rejects_nonfinite_curvature_inputs():
+    from ptum_renormalization import ptum_scalar_curved_one_loop_beta
+
+    params = PTUMParameters(V0=1.0e56)
+    common = dict(
+        xi_phi=0.0,
+        xi_psi=0.0,
+        ricci_scalar_gev2=0.0,
+        riemann_squared_gev4=0.0,
+        ricci_tensor_squared_gev4=0.0,
+    )
+    with pytest.raises(ValueError, match="ricci_scalar_gev2"):
+        ptum_scalar_curved_one_loop_beta(
+            params.Phi_c, 0.0, params,
+            **{**common, "ricci_scalar_gev2": np.nan}
+        )
+    with pytest.raises(ValueError, match="xi_phi"):
+        ptum_scalar_curved_one_loop_beta(
+            params.Phi_c, 0.0, params,
+            **{**common, "xi_phi": np.nan}
+        )

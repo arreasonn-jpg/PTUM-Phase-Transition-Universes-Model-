@@ -1284,3 +1284,216 @@ def ptum_scalar_heat_kernel_a2_total_derivative(
             "physical_prediction": False,
         },
     }
+
+
+def ptum_scalar_curved_one_loop_beta(
+    Phi: float,
+    psi: float,
+    params: PTUMParameters,
+    *,
+    xi_phi: float,
+    xi_psi: float,
+    ricci_scalar_gev2: float,
+    riemann_squared_gev4: float,
+    ricci_tensor_squared_gev4: float,
+) -> dict[str, object]:
+    """Return the bulk curved-space scalar one-loop MS-bar beta density.
+
+    For the two-real-scalar Euclidean operator
+        D_E = -nabla_E^2 I + H + Xi R_E,
+    the bulk heat-kernel coefficient is
+        a_2 = 1/2 tr[(H + (Xi-I/6)R_E)^2]
+              + N/180 (Riemann^2 - RicciTensor^2).
+    The beta-density convention used by the flat-space routine is
+        beta_L^(1) = a_2/(16*pi^2).
+
+    The result is decomposed into the flat potential, the field-dependent
+    coefficient multiplying R_E, the coefficient multiplying R_E^2, and
+    the purely geometric curvature-squared term. It is a local bulk
+    functional, modulo covariant total derivatives; it is not an
+    integrated RG flow or a complete EFT renormalization prescription.
+    """
+    phi = _finite_real_scalar("Phi", Phi)
+    waterfall = _finite_real_scalar("psi", psi)
+    xi_phi_value = _finite_real_scalar("xi_phi", xi_phi)
+    xi_psi_value = _finite_real_scalar("xi_psi", xi_psi)
+    ricci = _finite_real_scalar("ricci_scalar_gev2", ricci_scalar_gev2)
+    riemann_sq = _finite_real_scalar(
+        "riemann_squared_gev4", riemann_squared_gev4
+    )
+    ricci_tensor_sq = _finite_real_scalar(
+        "ricci_tensor_squared_gev4", ricci_tensor_squared_gev4
+    )
+
+    hessian = ptum_scalar_hessian(phi, waterfall, params)
+    a2_result = ptum_scalar_heat_kernel_a2(
+        phi,
+        waterfall,
+        params,
+        xi_phi=xi_phi_value,
+        xi_psi=xi_psi_value,
+        ricci_scalar_gev2=ricci,
+        riemann_squared_gev4=riemann_sq,
+        ricci_tensor_squared_gev4=ricci_tensor_sq,
+    )
+    derivatives = ptum_scalar_heat_kernel_a2_field_derivatives(
+        phi,
+        waterfall,
+        params,
+        xi_phi=xi_phi_value,
+        xi_psi=xi_psi_value,
+        ricci_scalar_gev2=ricci,
+        riemann_squared_gev4=riemann_sq,
+        ricci_tensor_squared_gev4=ricci_tensor_sq,
+    )
+
+    loop_factor = 1.0 / (16.0 * np.pi**2)
+    delta_xi_phi = xi_phi_value - 1.0 / 6.0
+    delta_xi_psi = xi_psi_value - 1.0 / 6.0
+    n_fields = 2.0
+
+    beta_flat = float(np.trace(hessian @ hessian)) / (32.0 * np.pi**2)
+    beta_R_coefficient = loop_factor * (
+        delta_xi_phi * float(hessian[0, 0])
+        + delta_xi_psi * float(hessian[1, 1])
+    )
+    beta_R2_coefficient = (
+        delta_xi_phi**2 + delta_xi_psi**2
+    ) / (32.0 * np.pi**2)
+    beta_geometry = (
+        n_fields / 180.0 * (riemann_sq - ricci_tensor_sq) * loop_factor
+    )
+    beta_R_term = beta_R_coefficient * ricci
+    beta_R2_term = beta_R2_coefficient * ricci**2
+    beta_total_from_decomposition = (
+        beta_flat + beta_R_term + beta_R2_term + beta_geometry
+    )
+    beta_total_from_heat_kernel = (
+        float(a2_result["a2_bulk_GeV4"]) * loop_factor
+    )
+    identity_scale = max(
+        abs(beta_total_from_decomposition),
+        abs(beta_total_from_heat_kernel),
+        np.finfo(float).tiny,
+    )
+    identity_residual = abs(
+        beta_total_from_decomposition - beta_total_from_heat_kernel
+    ) / identity_scale
+
+    lam_phi = float(params.lambda_phi)
+    x = lam_phi * (phi / M_PL) ** 2
+    exponential = float(np.exp(-x))
+    c_psi = float(params.alpha * params.m_psi**2 / params.E_th**2)
+    lam_psi = float(params.lambda_psi)
+    u_third = (
+        -4.0 * params.V0 * lam_phi**2 * phi / M_PL**4
+        * exponential * (3.0 - 2.0 * x)
+    )
+    u_fourth = (
+        -4.0 * params.V0 * lam_phi**2 / M_PL**4
+        * exponential * (3.0 - 12.0 * x + 4.0 * x**2)
+    )
+    d_beta_R_dphi = loop_factor * (
+        delta_xi_phi * u_third
+        + delta_xi_psi * 2.0 * c_psi * phi
+    )
+    d_beta_R_dpsi = loop_factor * (
+        delta_xi_phi * 2.0 * c_psi * waterfall
+        + delta_xi_psi * 6.0 * lam_psi * waterfall
+    )
+    d2_beta_R_dphi2 = loop_factor * (
+        delta_xi_phi * u_fourth + delta_xi_psi * 2.0 * c_psi
+    )
+    d2_beta_R_dpsi2 = loop_factor * (
+        delta_xi_phi * 2.0 * c_psi
+        + delta_xi_psi * 6.0 * lam_psi
+    )
+
+    d_beta_total_dphi = (
+        float(derivatives["d_a2_dPhi_GeV3"]) * loop_factor
+    )
+    d_beta_total_dpsi = (
+        float(derivatives["d_a2_dpsi_GeV3"]) * loop_factor
+    )
+    values = np.asarray(
+        [
+            beta_flat,
+            beta_R_coefficient,
+            beta_R2_coefficient,
+            beta_geometry,
+            beta_R_term,
+            beta_R2_term,
+            beta_total_from_decomposition,
+            beta_total_from_heat_kernel,
+            identity_residual,
+            d_beta_R_dphi,
+            d_beta_R_dpsi,
+            d2_beta_R_dphi2,
+            d2_beta_R_dpsi2,
+            d_beta_total_dphi,
+            d_beta_total_dpsi,
+        ],
+        dtype=float,
+    )
+    if not np.all(np.isfinite(values)):
+        raise FloatingPointError("PTUM curved-space scalar beta density is non-finite")
+    if identity_residual > 5.0e-13:
+        raise ArithmeticError(
+            "curved-space beta decomposition and heat-kernel coefficient disagree: "
+            f"relative residual {identity_residual:.6g}"
+        )
+
+    return {
+        "beta_curved_scalar_one_loop_GeV4": float(
+            beta_total_from_heat_kernel
+        ),
+        "beta_flat_potential_GeV4": float(beta_flat),
+        "beta_R_coefficient_GeV2": float(beta_R_coefficient),
+        "beta_R_term_GeV4": float(beta_R_term),
+        "beta_R2_coefficient_dimensionless": float(beta_R2_coefficient),
+        "beta_R2_term_GeV4": float(beta_R2_term),
+        "beta_geometric_curvature_squared_GeV4": float(beta_geometry),
+        "d_beta_curved_dPhi_GeV3": float(d_beta_total_dphi),
+        "d_beta_curved_dpsi_GeV3": float(d_beta_total_dpsi),
+        "d_beta_R_coefficient_dPhi_GeV1": float(d_beta_R_dphi),
+        "d_beta_R_coefficient_dpsi_GeV1": float(d_beta_R_dpsi),
+        "d2_beta_R_coefficient_dPhi2_dimensionless": float(
+            d2_beta_R_dphi2
+        ),
+        "d2_beta_R_coefficient_dpsi2_dimensionless": float(
+            d2_beta_R_dpsi2
+        ),
+        "beta_from_heat_kernel_GeV4": float(beta_total_from_heat_kernel),
+        "beta_from_operator_decomposition_GeV4": float(
+            beta_total_from_decomposition
+        ),
+        "decomposition_relative_residual": float(identity_residual),
+        "scalar_hessian_GeV2": hessian.tolist(),
+        "beta_definition": "beta_L = mu_R * dL_E/dmu_R in MS-bar",
+        "loop_order": 1,
+        "field_basis": ["Phi", "psi"],
+        "curvature_invariants_held_fixed_under_field_derivatives": True,
+        "operator_scope": (
+            "bulk local curved-space scalar beta density from the "
+            "two-real-scalar Gaussian determinant, modulo covariant total derivatives"
+        ),
+        "assumptions": {
+            "same_tree_level_hessian_as_PTUM_action": True,
+            "scalar_loops_only": True,
+            "flat_and_curvature_dependent_terms_included": True,
+            "field_dependent_R_coefficient_included": True,
+            "R_squared_and_geometric_curvature_terms_included": True,
+            "covariant_total_derivatives_included": False,
+            "boundary_and_initial_surface_terms_included": False,
+            "sm_gauge_and_fermion_loops_included": False,
+            "graviton_loops_included": False,
+            "running_of_xi_parameters_solved": False,
+            "rg_flow_integrated": False,
+            "eft_cutoff_selected": False,
+            "renormalization_scale_boundary_values_supplied": False,
+            "finite_renormalization_conditions_selected": False,
+            "full_eft_operator_truncation_selected": False,
+            "real_time_ctp_backreaction_computed": False,
+            "physical_PTUM_prediction": False,
+        },
+    }
