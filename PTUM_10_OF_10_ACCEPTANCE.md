@@ -2991,3 +2991,31 @@ Strict JSON artifact SHA-256: `4524189f8e804b89eb6a826b8164d5bb8c7b2879a35907f4b
 
 This is an output-time-grid convergence result for a **finite prescribed comoving band** on a single-field background. It is not a continuum-time theorem, all-k stability proof, fourth-order/Hadamard state, physical quantum seed, inhomogeneous threshold-crossing simulation, interacting renormalization, or quantum backreaction. The background is not evolved with the mode stress. Gate 2 remains **PARTIAL**; Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
 
+## 2026-11-29 current-branch verification of the exact-endpoint 100-row scan
+
+The full scan and paired convergence artifacts from workflow 45592679131 were re-opened and parsed with non-standard JSON constants rejected. Their homogeneous simulation source remains the current source: the blob SHA values at current branch head 049ad772af510e67c1a2a9f4d1770eb5a82888c4 match exact scan source head 4590fc37825399f668098bdf3177b261e60e071f for all five files:
+
+- ptum_task1_simulation.py: f5d635a31b345ad34010ac0d0a61dd0d9804b81c
+- ptum_task1_scan.py: d903f2f9174235fd4215ad46169e5b02f41cc184
+- ptum_inflation_background.py: 007cebf4860b21e26131b8b83b32481b5fb136b0
+- ptum_scan_convergence.py: 08e8b202633ac06fd622e3c5c6618fbce885f27e
+- ptum_full_grid_convergence.py: 7b5cb3414e9a512b77c533c8babcb6ccf1782f4a
+
+The baseline artifact contains exactly 100 rows: 50 high-scale threshold-matched and 50 low-scale underdamped-control rows; all 100 integrations succeeded. Every row uses Phi_c/M_Pl = 0.9862280831209045, DOP853, rtol=1e-9, atol=1e-12, 4,001 output samples over 20 mu^-1, and quantum_vacuum_seeded=false.
+
+| Scenario | Non-quartic | Insufficient oscillation data | Quartic |
+|---|---:|---:|---:|
+| High-scale threshold-matched | 48 | 2 | 0 |
+| Low-scale underdamped control | 41 | 4 | 5 |
+| Total | 89 | 6 | 5 |
+
+All five quartic classifications occur only in the low-scale control at the largest tested classical seed, psi_init = 5 psi_0, and the smaller post-threshold offset, 0.01 Phi_c. Across those rows, Q_final = 10.6511 to 11.0710, w_final = 0.37218 to 0.37363, virial_final = 0.90607 to 0.90962, and H/omega_max = 6.865e-5 to 7.014e-5. They are not quantum-vacuum-seeded attractor evidence and none belongs to the high-scale benchmark. The quadratic virial diagnostic is unavailable in all 100 rows of the paired convergence study; it is not treated as measured.
+
+The paired full-grid study contains 500 successful integrations, zero failures, 100 unique row keys in each of five profiles, and all 400 requested comparisons. The 4,001-to-256,001 output-grid comparison passes 100/100 rows: the finite-difference FRW residual improves in every row, with median observed order 0.990593, median reduction factor 61.5445, and minimum reduction factor 1.37970. The solver-tolerance ladder is 1e-9/1e-12, 1e-10/1e-13, 1e-11/1e-14 and 1e-12/1e-15. The successive pairwise comparisons pass 98/100, 99/100 and 100/100 rows; every state and available classification error envelope decreases monotonically, all classification flags and metric availability remain unchanged, and the finest adjacent pair passes 100/100. Quadratic virial remains unavailable; Q, w and virial are available in 94/100 rows, and H/omega in 73/100.
+
+At the finest adjacent tolerance pair, maximum relative state differences are: H 6.39e-12, Phi 3.05e-11, Phi_dot 1.00e-9, psi 4.06e-9, psi_dot 1.63e-7, and rho_total 1.28e-11. The maximum chain-rule residual difference is 1.57e-10. These are homogeneous ODE comparisons, not an inhomogeneous stress-tensor conservation proof.
+
+Artifact digests: baseline strict-JSON SHA-256 625873f9d761e6df694170c33efa02dc543464f87542d75f76ff747c856764e3; baseline ZIP SHA-256 82d1771f15417d172152233fcd1c41fcec776df936b6b56dfc59f958dcc2556d; paired full-grid strict-JSON SHA-256 de97dd3d35d5c20d0ee63c00fecd1c5efa0cf3b588a3083a4c0f7838da4f5d2c; paired ZIP SHA-256 108f00e04b2b919572b0fe1c7ab2b1c14ec1a8fe8d18750a7ac6176d63eed2b5. The separate 36-run targeted convergence probe is not the historical 36-point scan and is not substituted for the 100-row paired study.
+
+The scan source files above are unchanged at the current branch head, and the exact-head scan workflow passed. The results therefore remain valid for the homogeneous two-field post-threshold equations. They do not establish the coupled threshold crossing, a quantum-vacuum initial ensemble, inhomogeneous tachyonic growth, quantum backreaction, nonlinear lattice convergence, a domain-wall scaling solution, relic abundance or perturbation-level quartic-fluid equivalence. Gate 4 remains **PARTIAL**; Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
+
