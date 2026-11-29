@@ -1925,7 +1925,7 @@ from the canonical oscillator coefficient for
 -\frac32\dot H-\frac94H^2.
 \]
 
-The first-order WKB diagnostic is
+Separate `max_initial_adiabaticity` and `max_prethreshold_adiabaticity` inputs distinguish the initial vacuum acceptance test from adiabaticity during subsequent pre-threshold evolution. The first-order WKB diagnostic is
 `epsilon_k=abs(dot(Omega_k))/Omega_k^2`. The sampled lower bound on
 `k` is computed from the maximum of
 `a^2*(3*Hdot/2+9*H^2/4-m_eff^2)` over the sampled interval plus the
