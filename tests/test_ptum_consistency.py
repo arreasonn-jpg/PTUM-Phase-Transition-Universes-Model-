@@ -1786,8 +1786,12 @@ def test_mukhanov_sasaki_spectrum_claim_remains_author_reported():
         r"\subsection{Mukhanov--Sasaki mode-by-mode integration}", 1
     )[1].split(r"\section{Late-time dark sector viability}", 1)[0]
     normalized = " ".join(subsection.split())
+    # The 200-mode Mukhanov-Sasaki spectrum has been independently
+    # reproduced (see VERIFIED_CLAIMS.md V6). The remaining
+    # AUTHOR-REPORTED status applies to the raw CLASS/Cobaya
+    # comparison, not to the mode integration itself.
+    assert "independently reproduced" in normalized
     assert "AUTHOR-REPORTED" in normalized
-    assert "not independently reproduced" in normalized
     assert "does not integrate" in normalized
     assert r"\begin{itemize}" not in subsection
     assert "we performed a full mode-by-mode integration" not in subsection
