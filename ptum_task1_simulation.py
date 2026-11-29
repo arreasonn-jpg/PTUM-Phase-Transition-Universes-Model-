@@ -1401,7 +1401,8 @@ def classify_outcome(result: Dict, params: PTUMParameters) -> Dict:
         if len(time) >= 2 and np.all(np.isfinite(time))
         and np.all(np.diff(time) > 0.0) else float('inf')
     )
-    if (cycle_times.ndim == 1 and q_cycles.shape == cycle_times.shape
+    if ('t_avg' in result and 'Q_cycle' in result and 'virial_ratio_cycle' in result
+            and cycle_times.ndim == 1 and q_cycles.shape == cycle_times.shape
             and virial_cycles.shape == cycle_times.shape):
         tail_mask = cycle_times >= tail_start
         q_valid = q_cycles[tail_mask & np.isfinite(q_cycles)]
