@@ -6361,7 +6361,9 @@ def test_waterfall_prethreshold_audit_separates_physical_and_canonical_stability
     }
 
     result = audit_prethreshold_mode_stability(
-        background, [0.05, 10.0], max_initial_adiabaticity=0.1
+        background, [0.05, 10.0],
+        max_initial_adiabaticity=0.1,
+        max_prethreshold_adiabaticity=0.01,
     )
 
     assert result["effective_mass_squared_positive_prethreshold"] is True
@@ -6374,7 +6376,8 @@ def test_waterfall_prethreshold_audit_separates_physical_and_canonical_stability
     assert low_k["initial_first_order_wkb_valid"] is False
     assert high_k["canonical_frequency_positive_prethreshold"] is True
     assert high_k["initial_first_order_wkb_valid"] is True
-    assert high_k["maximum_first_order_adiabaticity_prethreshold"] < 0.1
+    assert high_k["maximum_first_order_adiabaticity_prethreshold"] < 0.01
+    assert result["max_prethreshold_adiabaticity"] == pytest.approx(0.01)
     assert result["finite_k_band_only"] is True
     assert result["continuum_all_k_stability_claimed"] is False
 
