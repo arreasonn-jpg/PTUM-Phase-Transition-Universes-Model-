@@ -590,3 +590,24 @@ J^\mu=-\frac16\nabla^\mu\operatorname{tr}\mathcal H
 The new ptum_scalar_heat_kernel_a2_total_derivative helper evaluates this term for the actual two-field PTUM Hessian. It computes \(\Box\operatorname{tr}\mathcal H\) by the analytic field-space chain rule, accepts an explicit positive-definite Euclidean metric and covariant field/curvature jets, and returns both the local divergence and its current. The regressions compare the chain rule and current divergence against independent central finite differences on a nontrivial constant Euclidean metric and verify the \(N/180\) conformal-curvature coefficient for \(N=2\).
 
 This is the previously omitted local bulk total-derivative part of the Gaussian scalar heat-kernel coefficient. It does not integrate the boundary flux, derive boundary heat-kernel coefficients or initial-state counterterms, choose finite renormalization conditions, calculate a CTP finite part, include SM/gauge/fermion/graviton loops, or compute a renormalized stress/force. The local coefficient can be combined with the already implemented bulk term, but it is not a complete boundary-value or in-in effective action. Gate 5 remains NOT MET.
+
+
+
+
+## 2026-11-29 exact-head R0.5 and archive regression verification
+
+Exact source head 208b2e0d06ce8a7448e01d2fcf38b674d58169a4 was verified
+by workflow [46250821541](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46250821541):
+- 245 Python regression tests passed, including the local heat-kernel total-derivative/current checks and the pinned PTUM.zip inventory test.
+- The four-trajectory two-scale smoke scan passed 4/4 with zero failed integrations.
+- The 11-grid bare-WKB UV audit, finite-band free-field IR/UV/grid convergence audit, and CLASS/Cobaya archive-inventory job all passed.
+- The manuscript built to 49 pages. The final LaTeX pass had zero Overfull hboxes, 87 Underfull hboxes, and no unresolved references/citations or final-pass LaTeX warnings.
+- The 100-row scan, targeted scan-convergence and paired full-grid convergence jobs were skipped because the homogeneous simulation source was unchanged.
+
+The PTUM.zip inventory test pins the inspected 6,248,335-byte archive
+to SHA-256 d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac.
+It confirms 38 non-directory entries and no CLASS/Cobaya reproduction
+input candidates. The archive audit remains inventory-only and does not
+apply a patch, build CLASS, execute Cobaya, or reproduce a posterior.
+Gate 9 remains NOT MET. Gate 5 remains NOT MET. Gate 10 remains PARTIAL
+because 87 Underfull hboxes persist and the long scan jobs were skipped.

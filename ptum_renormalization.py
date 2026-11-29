@@ -7,9 +7,11 @@ PTUM potential. It is a UV-pole oracle, not a renormalization prescription.
 The curvature invariants passed to scalar_heat_kernel_a2 must use the same
 Euclidean Laplace-type convention as
     D_E = -nabla_E^2 I + Hessian(V) + Xi R_E.
-Covariant total derivatives and boundary/initial-surface terms are omitted.
-No finite counterterms, CTP state-dependent terms, stress tensor, or
-real-time backreaction are computed.
+The bulk coefficient helper omits covariant total derivatives. A separate
+helper returns the local scalar total-derivative contribution and its
+current, but does not integrate boundary fluxes or include boundary/
+initial-surface heat-kernel coefficients. No finite counterterms, CTP
+state-dependent terms, stress tensor, or real-time backreaction are computed.
 """
 from __future__ import annotations
 
