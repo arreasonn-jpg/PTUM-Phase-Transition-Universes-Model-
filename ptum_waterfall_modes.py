@@ -343,11 +343,14 @@ def audit_prethreshold_mode_stability(
     except (KeyError, TypeError, ValueError, OverflowError) as exc:
         raise ValueError("background is missing valid waterfall histories") from exc
 
-    raw_k = np.asarray(k_over_mu_values)
+    try:
+        raw_k = np.asarray(tuple(k_over_mu_values))
+    except TypeError as exc:
+        raise ValueError("k_over_mu_values must be an iterable of real momenta") from exc
     if raw_k.dtype.kind == "b":
         raise ValueError("k_over_mu_values must contain finite real momenta")
     try:
-        k_values = np.asarray(k_over_mu_values, dtype=float)
+        k_values = np.asarray(raw_k, dtype=float)
     except (TypeError, ValueError, OverflowError) as exc:
         raise ValueError("k_over_mu_values must contain finite real momenta") from exc
     if (k_values.ndim != 1 or k_values.size < 1
@@ -394,6 +397,9 @@ def audit_prethreshold_mode_stability(
     # infrared Omega_k^2 zero immediately before m_eff^2 reaches zero.
     tau_pre = np.concatenate([tau_open, np.asarray([crossing])])
     mass_pre = np.asarray(mass_spline(tau_pre), dtype=float)
+    # The crossing is defined by Phi=Phi_c, so m_eff^2 is exactly zero
+    # there even if the sampled mass spline has a small interpolation error.
+    mass_pre[-1] = 0.0
     h_open = np.asarray(log_a_spline.derivative()(tau_open), dtype=float)
     h_pre = np.asarray(log_a_spline.derivative()(tau_pre), dtype=float)
     hdot_pre = np.asarray(log_a_spline.derivative(2)(tau_pre), dtype=float)
@@ -526,6 +532,8 @@ def audit_prethreshold_mode_stability(
         "minimum_k_over_mu_for_positive_canonical_frequency_at_initial_time": (
             k_minimum_initial
         ),
+        "minimum_k_threshold_is_sampled_not_continuum_certified": True,
+        "threshold_mass_squared_set_by_exact_model_definition_over_mu2": 0.0,
         "max_hubble_interpolation_consistency_error": hubble_consistency_error,
         "max_initial_adiabaticity": float(max_initial_adiabaticity),
         "modes": rows,
