@@ -12,6 +12,7 @@ from typing import Iterable
 
 import numpy as np
 from scipy.integrate import solve_ivp
+from scipy.interpolate import CubicSpline
 
 from ptum_floquet import integrate_expanding_mode, integrate_expanding_spectrum
 from ptum_inflation_background import state_at_field_value
@@ -307,4 +308,221 @@ def converge_waterfall_band_resolution(
         "uv_ir_tail_converged": False,
         "finite_band_only": True,
         "number_density_unit": "mu^3",
+    }
+
+
+def audit_prethreshold_mode_stability(
+    background: dict[str, object],
+    k_over_mu_values: Iterable[float],
+    *,
+    max_initial_adiabaticity: float = 0.1,
+    background_consistency_tolerance: float = 5.0e-2,
+) -> dict[str, object]:
+    """Audit physical and canonical mode stability before the waterfall.
+
+    For X_k=a^(3/2) psi_k, the canonical oscillator is
+        X_ddot + Omega_k^2 X = 0,
+        Omega_k^2 = k^2/a^2 + m_eff^2 - 3 Hdot/2 - 9 H^2/4.
+    The physical mass term m_eff^2 and the canonical WKB frequency Omega_k^2
+    are deliberately reported separately: expansion can make Omega_k^2
+    non-positive for an infrared mode even while m_eff^2 is positive and the
+    original damped-field equation has no tachyonic mass instability.
+
+    The audit covers only the supplied finite k-grid and sampled
+    pre-threshold interval. It does not establish continuum all-k stability,
+    a Hadamard state, quantum backreaction, or nonlinear evolution.
+    """
+    try:
+        tau = np.asarray(background["tau"], dtype=float)
+        scale_factor = np.asarray(background["scale_factor"], dtype=float)
+        hubble = np.asarray(background["hubble_over_mu"], dtype=float)
+        mass_sq = np.asarray(
+            background["effective_mass_sq_over_mu2"], dtype=float
+        )
+        crossing = float(background["threshold_crossing_tau"])
+    except (KeyError, TypeError, ValueError, OverflowError) as exc:
+        raise ValueError("background is missing valid waterfall histories") from exc
+
+    raw_k = np.asarray(k_over_mu_values)
+    if raw_k.dtype.kind == "b":
+        raise ValueError("k_over_mu_values must contain finite real momenta")
+    try:
+        k_values = np.asarray(k_over_mu_values, dtype=float)
+    except (TypeError, ValueError, OverflowError) as exc:
+        raise ValueError("k_over_mu_values must contain finite real momenta") from exc
+    if (k_values.ndim != 1 or k_values.size < 1
+            or not np.all(np.isfinite(k_values))
+            or np.any(k_values < 0.0)
+            or np.any(np.diff(k_values) <= 0.0)):
+        raise ValueError(
+            "k_over_mu_values must be a finite, non-negative, strictly "
+            "increasing one-dimensional grid"
+        )
+
+    histories = (tau, scale_factor, hubble, mass_sq)
+    if any(values.ndim != 1 for values in histories):
+        raise ValueError("background histories must be one-dimensional")
+    if (tau.size < 5 or any(values.size != tau.size for values in histories[1:])
+            or not all(np.all(np.isfinite(values)) for values in histories)
+            or np.any(np.diff(tau) <= 0.0)
+            or np.any(scale_factor <= 0.0)):
+        raise ValueError(
+            "background histories must be finite, aligned, increasing, "
+            "and contain at least five samples"
+        )
+    if (not np.isfinite(crossing)
+            or crossing <= tau[0] or crossing > tau[-1]):
+        raise ValueError("threshold_crossing_tau must lie inside the background")
+    thresholds = np.asarray(
+        [max_initial_adiabaticity, background_consistency_tolerance],
+        dtype=float,
+    )
+    if (not np.all(np.isfinite(thresholds))
+            or np.any(thresholds <= 0.0)):
+        raise ValueError("adiabaticity and background tolerances must be positive")
+
+    pre_mask = tau < crossing
+    if np.count_nonzero(pre_mask) < 3:
+        raise ValueError("at least three sampled points are required before crossing")
+    tau_pre = tau[pre_mask]
+    mass_pre = mass_sq[pre_mask]
+
+    log_a_spline = CubicSpline(tau, np.log(scale_factor), extrapolate=False)
+    mass_spline = CubicSpline(tau, mass_sq, extrapolate=False)
+    h_pre = np.asarray(log_a_spline.derivative()(tau_pre), dtype=float)
+    hdot_pre = np.asarray(log_a_spline.derivative(2)(tau_pre), dtype=float)
+    hddot_pre = np.asarray(log_a_spline.derivative(3)(tau_pre), dtype=float)
+    mass_dot_pre = np.asarray(mass_spline.derivative()(tau_pre), dtype=float)
+    a_pre = np.exp(np.asarray(log_a_spline(tau_pre), dtype=float))
+
+    hubble_scale = max(
+        float(np.max(np.abs(h_pre))),
+        float(np.max(np.abs(hubble[pre_mask]))),
+        1.0e-12 / float(tau[-1] - tau[0]),
+    )
+    hubble_consistency_error = float(
+        np.max(np.abs(h_pre - hubble[pre_mask])) / hubble_scale
+    )
+    if hubble_consistency_error > background_consistency_tolerance:
+        raise ValueError(
+            "inconsistent background histories: interpolated H=a_dot/a "
+            f"differs by {hubble_consistency_error:.6g}"
+        )
+
+    expansion_shift = 1.5 * hdot_pre + 2.25 * h_pre**2
+    canonical_offset = mass_pre - expansion_shift
+    k2_over_a2 = k_values[:, None] ** 2 / a_pre[None, :] ** 2
+    physical_frequency_sq = k2_over_a2 + mass_pre[None, :]
+    canonical_frequency_sq = k2_over_a2 + canonical_offset[None, :]
+    canonical_frequency_dot = (
+        -2.0 * h_pre[None, :] * k2_over_a2
+        + mass_dot_pre[None, :]
+        - 1.5 * hddot_pre[None, :]
+        - 4.5 * h_pre[None, :] * hdot_pre[None, :]
+    )
+
+    physical_positive = np.all(physical_frequency_sq > 0.0, axis=1)
+    canonical_positive = np.all(canonical_frequency_sq > 0.0, axis=1)
+    initial_q = canonical_frequency_sq[:, 0]
+    initial_qdot = canonical_frequency_dot[:, 0]
+    initial_adiabaticity = np.full(k_values.shape, np.nan, dtype=float)
+    initial_positive = initial_q > 0.0
+    initial_adiabaticity[initial_positive] = (
+        np.abs(initial_qdot[initial_positive])
+        / (2.0 * initial_q[initial_positive] ** 1.5)
+    )
+    initial_wkb_valid = (
+        initial_positive
+        & np.isfinite(initial_adiabaticity)
+        & (initial_adiabaticity <= max_initial_adiabaticity)
+    )
+
+    maximum_adiabaticity: list[float | None] = []
+    for index in range(k_values.size):
+        if not canonical_positive[index]:
+            maximum_adiabaticity.append(None)
+            continue
+        epsilon = (
+            np.abs(canonical_frequency_dot[index])
+            / (2.0 * canonical_frequency_sq[index] ** 1.5)
+        )
+        maximum_adiabaticity.append(float(np.max(epsilon)))
+
+    required_k_squared = a_pre**2 * (
+        expansion_shift - mass_pre
+    )
+    k_minimum = float(np.sqrt(max(0.0, float(np.max(required_k_squared)))))
+    k_minimum_initial = float(
+        np.sqrt(max(0.0, float(required_k_squared[0])))
+    )
+
+    rows = []
+    for index, k_value in enumerate(k_values):
+        rows.append({
+            "k_over_mu": float(k_value),
+            "minimum_physical_frequency_squared_over_mu2": float(
+                np.min(physical_frequency_sq[index])
+            ),
+            "minimum_canonical_frequency_squared_over_mu2": float(
+                np.min(canonical_frequency_sq[index])
+            ),
+            "initial_canonical_frequency_squared_over_mu2": float(initial_q[index]),
+            "initial_first_order_adiabaticity": (
+                None if not np.isfinite(initial_adiabaticity[index])
+                else float(initial_adiabaticity[index])
+            ),
+            "maximum_first_order_adiabaticity_prethreshold": (
+                maximum_adiabaticity[index]
+            ),
+            "physical_frequency_positive_prethreshold": bool(
+                physical_positive[index]
+            ),
+            "canonical_frequency_positive_prethreshold": bool(
+                canonical_positive[index]
+            ),
+            "initial_first_order_wkb_valid": bool(initial_wkb_valid[index]),
+        })
+
+    mass_positive = bool(np.all(mass_pre > 0.0))
+    return {
+        "prethreshold_interval_tau": [
+            float(tau_pre[0]), float(tau_pre[-1])
+        ],
+        "threshold_crossing_tau": crossing,
+        "prethreshold_sample_count": int(tau_pre.size),
+        "minimum_effective_mass_squared_over_mu2": float(np.min(mass_pre)),
+        "effective_mass_squared_positive_prethreshold": mass_positive,
+        "all_modes_in_supplied_band_physically_stable_prethreshold": bool(
+            mass_positive and np.all(physical_positive)
+        ),
+        "all_modes_in_supplied_band_physical_frequency_positive_prethreshold": bool(
+            np.all(physical_positive)
+        ),
+        "all_modes_in_supplied_band_canonical_frequency_positive_prethreshold": bool(
+            np.all(canonical_positive)
+        ),
+        "all_modes_in_supplied_band_initially_first_order_adiabatic": bool(
+            np.all(initial_wkb_valid)
+        ),
+        "all_modes_in_supplied_band_first_order_adiabatic_throughout_prethreshold": bool(
+            np.all(canonical_positive)
+            and all(
+                value is not None
+                and value <= max_initial_adiabaticity
+                for value in maximum_adiabaticity
+            )
+        ),
+        "minimum_k_over_mu_for_positive_canonical_frequency_entire_prehistory": (
+            k_minimum
+        ),
+        "minimum_k_over_mu_for_positive_canonical_frequency_at_initial_time": (
+            k_minimum_initial
+        ),
+        "max_hubble_interpolation_consistency_error": hubble_consistency_error,
+        "max_initial_adiabaticity": float(max_initial_adiabaticity),
+        "modes": rows,
+        "finite_k_band_only": True,
+        "continuum_all_k_stability_claimed": False,
+        "quantum_backreaction_included": False,
+        "initial_state_order": "first_order_WKB",
     }
