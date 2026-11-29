@@ -6367,7 +6367,7 @@ def test_waterfall_prehreshold_audit_separates_physical_and_canonical_stability(
     assert result["effective_mass_squared_positive_prethreshold"] is True
     assert result["all_modes_in_supplied_band_physically_stable_prethreshold"] is True
     assert result["all_modes_in_supplied_band_physical_frequency_positive_prethreshold"] is True
-    assert result["minimum_k_over_mu_for_positive_canonical_frequency_entire_prehistory"] > 0.05
+    assert result["minimum_k_over_mu_for_positive_canonical_frequency_on_sampled_prehistory"] > 0.05
     low_k, high_k = result["modes"]
     assert low_k["canonical_frequency_positive_prethreshold"] is False
     assert low_k["initial_canonical_frequency_squared_over_mu2"] > 0.0
@@ -6433,5 +6433,5 @@ def test_exact_waterfall_background_has_a_finite_stable_prehreshold_k_band():
     assert result["effective_mass_squared_positive_prethreshold"] is True
     assert result["all_modes_in_supplied_band_physically_stable_prethreshold"] is True
     assert result["all_modes_in_supplied_band_canonical_frequency_positive_prethreshold"] is True
-    assert result["minimum_k_over_mu_for_positive_canonical_frequency_entire_prehistory"] < 10.0
+    assert result["minimum_k_over_mu_for_positive_canonical_frequency_on_sampled_prehistory"] < 10.0
     assert result["max_hubble_interpolation_consistency_error"] < 5.0e-2
