@@ -491,7 +491,7 @@ def audit_prethreshold_mode_stability(
             "initial_first_order_wkb_valid": bool(initial_wkb_valid[index]),
         })
 
-    mass_positive = bool(np.all(mass_pre > 0.0))
+    mass_positive = bool(np.all(mass_open > 0.0))
     return {
         "prethreshold_interval_tau": [
             float(tau_pre[0]), float(tau_pre[-1])
