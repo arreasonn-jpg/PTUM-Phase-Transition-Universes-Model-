@@ -2941,7 +2941,7 @@ control; (ii) an early tachyonic mass that cannot be hidden by choosing
 a large k; (iii) invalid grids/crossing times; and (iv) the actual
 inflation-derived waterfall background. The reported k threshold is a
 maximum over the supplied sampled time grid, not a continuous-time
-certificate. The audit is finite-band and first-order WKB only.
+certificate. The audit is finite-band and first-order WKB only. The initial-state adiabaticity limit and the maximum pre-threshold evolution limit are separate inputs, so an initially admissible state is not silently treated as adiabatic throughout the interval.
 
 No initial-state order, quantum seed, counterterm, background equation,
 or physical parameter was changed. The helper does not include a
