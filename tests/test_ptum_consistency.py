@@ -5510,13 +5510,17 @@ def test_reproducibility_inventory_keeps_ptum_archive_and_class_pipeline_unverif
         "2026-11-29 exact PTUM.zip content inspection",
         "PTUM.zip SHA-256: d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac",
         "38 non-directory entries",
-        "No CLASS patch or diff, Cobaya YAML, MCMC chain, raw likelihood/data bundle, or pinned dependency lock",
+        "The archive contains no CLASS patch/diff/source",
+        "no production Cobaya YAML",
+        "no MCMC chain",
+        "no pinned dependency lock",
+
         "Gate 9 remains NOT MET",
         "244 Python tests passed",
-        "full 100-row scan and paired convergence jobs were skipped",
+        "full 100-row scan and paired scan-convergence jobs were skipped",
     ):
         assert phrase in normalized_notes
-    assert "archive content was inspected" in normalized_manifest
+    assert "The current PTUM.zip was inspected" in normalized_manifest
     assert "all CLASS/Cobaya candidate groups are empty" in normalized_manifest
     assert "No individually reviewable CLASS patch" in normalized_manifest
 

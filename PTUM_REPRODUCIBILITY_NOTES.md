@@ -338,3 +338,19 @@ uninspected-archive statement. It does not prove that external or private
 copies do not exist. Gate 9 remains NOT MET; the exact upstream CLASS
 commit/patch, complete Cobaya inputs and likelihood data, and rerunnable
 chains are still required.
+
+
+
+
+### 2026-11-29 exact-head software/build check
+
+Workflow 46250263155 on exact head
+65e6c28533fc2397828b5eee61d556fe4521de12 completed successfully:
+244 Python tests passed; the two-scale smoke scan completed 4/4 with
+zero failed integrations; the 11-grid bare-WKB audit and the free-field
+finite-band IR/UV/grid convergence audit passed; and the CLASS/Cobaya
+archive-inventory job completed. The manuscript built to 49 pages.
+The final LaTeX pass had zero Overfull hboxes, 87 Underfull hboxes,
+and no unresolved references/citations or final-pass LaTeX warnings.
+The full 100-row scan and paired scan-convergence jobs were skipped
+because the homogeneous simulation source was unchanged.
