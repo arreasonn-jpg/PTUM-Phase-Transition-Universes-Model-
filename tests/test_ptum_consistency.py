@@ -5508,7 +5508,7 @@ def test_reproducibility_inventory_keeps_ptum_archive_and_class_pipeline_unverif
     normalized_manifest = " ".join(manifest.split())
     for phrase in (
         "2026-11-29 exact PTUM.zip content inspection",
-        "PTUM.zip SHA-256: d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac",
+        "has SHA-256 d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac",
         "38 non-directory entries",
         "The archive contains no CLASS patch/diff/source",
         "no production Cobaya YAML",
