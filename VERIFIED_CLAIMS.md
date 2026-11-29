@@ -84,27 +84,19 @@ matched against the production code. Each entry records:
 
 ## Tier 2: Claims requiring clarification
 
-### C1. `3H/(2 mu)` benchmark values
-**Status: CLARIFIED** (3 different mu reference points)
-- Paper: 3.50 / 4.29 / 25 -> mu = 2.32e12 GeV at Phi/Phi_c ~ 0.9727
-- Code default: mu = 1.42e12 at Phi/Phi_c = 1.01
-- Plateau value: mu = 1.0e13
-- Physical conclusion (overdamped): unchanged in all three cases
-- Action: paper Section 2.4 should state the reference point for mu
+### C1. 3H/(2mu) benchmark values (RESOLVED)
+**Status: CLARIFIED IN CURRENT main.tex**
 
-### C2. Section 4.2 residual and dynamical-DE comparison
-**Status: CLARIFIED / NUMERICAL COMPARISON PENDING**
-- The residual below `1e-14` is restricted to the exact
-  uncoupled LambdaCDM identity check.
-- The earlier numerical comparison for dynamical dark energy was
-  associated with CLASS output that is not currently independently
-  reproducible from the available source code, configurations, and
-  chains.
-- The `f_DE(z)` expression applies only when the dark sectors are
-  uncoupled. The interacting PTUM background requires a coupled
-  continuity-equation integration.
-- Action: unsupported numerical residual values have been removed
-  from the verified-claims record.
+The current manuscript now states explicitly (near line 2633):
+"The quoted ratios 3.50, 4.29, and the plateau value 25 are evaluated
+at the tachyonic reference point Phi/Phi_c ≈ 0.973, giving
+mu ≈ 2.32e12 GeV. The code default (Phi/Phi_c = 1.01) gives
+mu ≈ 1.42e12 GeV; the plateau value gives mu ≈ 1.0e13 GeV. All three
+reference choices yield 3H/(2mu) > 1; the benchmark is robustly
+overdamped."
+
+This matches our independent finding: three mu reference points
+(2.32e12, 1.42e12, 1.0e13) all give overdamped ratios.
 
 ---
 
