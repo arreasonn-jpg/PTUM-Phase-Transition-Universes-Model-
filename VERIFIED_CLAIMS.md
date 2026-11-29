@@ -46,11 +46,26 @@ matched against the production code. Each entry records:
 - Reproduced: identical SHA on Colab DOP853
 
 ### V5. Section 4.2 gamma(z) analytic form
-**Status: VERIFIED as LambdaCDM identity**
-- c = 0.3854 -> gamma(0) = 0.721813 (paper 0.722) OK
-- NOTE: "residual < 1e-14" applies only in the exact w_DE = -1 limit
-- For 1+w_DE ~ 1e-3, |Delta gamma / gamma| ~ 5e-3 (visible in CLASS)
-- Action: paper Section 4.2 should rephrase as "LambdaCDM limit check"
+**Status: PARTIALLY VERIFIED / INPUT PROVENANCE PENDING**
+- The identity
+  \(\gamma_{\Lambda\mathrm{CDM}}(z)
+  = [1+c(1+z)^3]^{-1}\)
+  follows algebraically for pressureless, uncoupled dark matter and
+  constant-density dark energy.
+- For the author-reported input `c = 0.3854`, direct arithmetic gives
+  `gamma(0) = 0.721813`.
+- The provenance of `c = 0.3854` has not been independently reproduced
+  from inspectable CLASS/Cobaya chains or configuration files.
+- The `f_DE(z)` expression applies to uncoupled dynamical dark energy
+  only. It is not the interacting PTUM solution.
+- The interacting PTUM fraction requires a jointly integrated
+  dark-matter/dark-energy background with the specified transfer terms.
+- The former CLASS residual claim is not independently reproducible
+  from the currently available repository evidence and is not retained
+  as a verified numerical result.
+- Action: the manuscript now distinguishes the exact LambdaCDM
+  identity, the uncoupled dynamical-DE case, and the interacting PTUM
+  background system.
 
 ### V6. Section 3.5 Mukhanov-Sasaki 200-mode
 **Status: VERIFIED** (Colab, independent DOP853)
@@ -77,11 +92,19 @@ matched against the production code. Each entry records:
 - Physical conclusion (overdamped): unchanged in all three cases
 - Action: paper Section 2.4 should state the reference point for mu
 
-### C2. Section 4.2 "residual < 1e-14"
-**Status: CLARIFIED** (misleading phrasing)
-- True in exact w_DE = -1 limit only
-- In viable region (1+w_DE < 0.01): residual can reach 5e-3
-- Action: rephrase as "LambdaCDM limit consistency check"
+### C2. Section 4.2 residual and dynamical-DE comparison
+**Status: CLARIFIED / NUMERICAL COMPARISON PENDING**
+- The residual below `1e-14` is restricted to the exact
+  uncoupled LambdaCDM identity check.
+- The earlier numerical comparison for dynamical dark energy was
+  associated with CLASS output that is not currently independently
+  reproducible from the available source code, configurations, and
+  chains.
+- The `f_DE(z)` expression applies only when the dark sectors are
+  uncoupled. The interacting PTUM background requires a coupled
+  continuity-equation integration.
+- Action: unsupported numerical residual values have been removed
+  from the verified-claims record.
 
 ---
 
@@ -96,31 +119,6 @@ in the paper with factor-2 + sign error. The current main.tex (line ~3963) uses:
 matching ptum_floquet.py and the physical derivation. This is now consistent.
 No action required; the earlier factor-2 finding applies only to an
 intermediate paper revision.
-**Status: FACTOR-2 ERROR + SIGN**
-
-**Paper:** q ≡ g_DM A_res^2 / omega_res^2   (positive, coefficient 1)
-**Code:**  q = -g_dm A_res^2 / (2 omega_res^2)   (negative, coefficient 1/2)
-
-Physical derivation from chi Lagrangian:
-  L = -1/2 (d chi)^2 - 1/2 m_chi^2 chi^2 - g chi^2 Phi_res^2
-  EOM: chi'' + 3H chi' + (k^2/a^2 + m_chi^2 + 2g Phi_res^2) chi = 0
-  With Phi_res = A cos(omega t):
-    2g A^2 cos^2(omega t) = g A^2 (1 + cos(2 omega t))
-  Standard Mathieu form X'' + [A_k - 2q cos(2z)] X = 0, z = omega t:
-    -2q = +g A^2 / omega^2  =>  q = -g A^2 / (2 omega^2)
-
-Conclusion: **Code matches physical derivation; paper formula has factor 2
-in the numerator (instead of 1/2) and wrong sign convention.**
-
-Impact on paper's claims:
-- Narrow-regime mu_max ~ |q|/2 estimate: paper is 2x too large
-- Broad-regime "mu_max ~ q omega/2" formula uses 2x q: also incorrect
-- PTUM benchmark (q ~ 0.1 in code's convention) — used only for illustration
-  in Discussion, no quantitative prediction depends on it
-
-Action: fix paper's q definition OR state explicitly that paper's q is
-2x the standard Mathieu q in the X'' + [A - 2q cos(2z)]X = 0 convention.
-
 ### X2. Mathieu broad-resonance formula (RESOLVED)
 **Status: CURRENT main.tex IS CORRECT**
 
