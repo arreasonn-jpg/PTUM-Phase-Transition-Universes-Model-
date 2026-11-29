@@ -526,7 +526,7 @@ def audit_prethreshold_mode_stability(
                 for value in maximum_adiabaticity
             )
         ),
-        "minimum_k_over_mu_for_positive_canonical_frequency_entire_prehistory": (
+        "minimum_k_over_mu_for_positive_canonical_frequency_on_sampled_prehistory": (
             k_minimum
         ),
         "minimum_k_over_mu_for_positive_canonical_frequency_at_initial_time": (
