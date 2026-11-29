@@ -2949,3 +2949,12 @@ Hadamard/UV-complete state, mode stress or force backreaction, nonlinear
 rescattering, or a continuum all-k proof. Gate 2 remains **PARTIAL**;
 Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL** until exact-head
 tests/CI and the remaining reproducibility and warning requirements pass.
+
+## 2026-11-29 pre-threshold audit sampling regression
+
+Exact-head workflow [46253667268](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46253667268) on `0e75f9edcd2cdc44818cdf436e73830479d2e06f` failed one Python regression (252 passed, 1 failed). The new finite-band audit correctly rejected the integration test's `start_fraction=0.05`, 10-`mu^{-1}`, 1,001-sample history because fewer than three output samples lay before the threshold. This was an under-resolved test fixture, not evidence of a physical tachyonic mass before crossing. The fail-closed audit guard was retained.
+
+The regression fixture now starts at (1.5\Phi_c) and uses 4,001 samples over the same interval, so it resolves the stable pre-threshold segment. A separate regression explicitly verifies that an under-sampled pre-threshold history is rejected. No physical tolerance, WKB criterion, model parameter or solver tolerance was relaxed. The audit, LaTeX, bare-WKB UV and CLASS/Cobaya archive-inventory jobs passed on the failed workflow; full scan/convergence jobs were skipped. The corrected exact-head CI is pending.
+
+Gate 2 remains **PARTIAL**: this finite-band sampled WKB check is not a continuum all-mode stability proof or a self-consistent quantum initial-state/backreaction calculation. Gate 10 remains **PARTIAL** pending a fresh exact-head full regression/build verification and the remaining clean-room reproducibility work.
+

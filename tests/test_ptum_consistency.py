@@ -6418,6 +6418,13 @@ def test_waterfall_prethreshold_audit_rejects_invalid_band_and_crossing():
             {**background, "threshold_crossing_tau": 3.0}, [1.0]
         )
 
+    # A near-threshold start with too few pre-crossing samples must not be
+    # silently accepted as an interval-wide sampled WKB audit.
+    with pytest.raises(ValueError, match="at least three sampled points"):
+        audit_prethreshold_mode_stability(
+            {**background, "threshold_crossing_tau": 0.1}, [1.0]
+        )
+
 
 def test_exact_waterfall_background_has_a_finite_stable_prethreshold_k_band():
     from ptum_waterfall_modes import (
@@ -6426,8 +6433,11 @@ def test_exact_waterfall_background_has_a_finite_stable_prethreshold_k_band():
     )
 
     params = PTUMParameters(V0=1.0e64)
+    # Resolve a genuine pre-threshold interval on the sampled grid. The
+    # audit deliberately fails closed when fewer than three samples precede
+    # the crossing, rather than weakening its WKB sampling requirement.
     background = build_waterfall_background(
-        params, start_fraction=0.05, t_end_mu=10.0, n_points=1001
+        params, start_fraction=0.5, t_end_mu=10.0, n_points=4001
     )
     result = audit_prethreshold_mode_stability(
         background, np.geomspace(10.0, 100.0, 4)
