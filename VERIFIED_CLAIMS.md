@@ -142,30 +142,27 @@ sustained attractor but the automated classifier reports them as quartic.
 
 Impact: paper §2.4 should acknowledge the 5 low-scale quartic-flagged rows.
 
-### V8. Waterfall mode fail-closed behavior (verified)
-**Status: VERIFIED**
+### V8. Waterfall mode integrator: rejection behavior (behavior check, not a physics verification)
+**Status: BEHAVIOR CHECK** (the code withholds results in the cases below; no physical result is verified)
+`ptum_waterfall_modes.py` at V0=1e64 (H/mu rises from 2.957 to 4.906 over the run; overdamped benchmark):
+- k/mu=1: fails with: initial canonical mode frequency is not real and positive
+- k/mu=2 and k/mu=5: fail the adiabaticity check, |Omega_dot/Omega^2| = 71.18
+Correction: an earlier version said all V0=1e64 modes fail with the frequency error; only k/mu=1 does.
+Withdrawn: the earlier V0=1e56, t_end_mu=20 claim (fuel field did not cross Phi_c). Its output was not observed in full. For V0=1e56, H/mu=2.957e-4 and threshold_tau=121.7 was reported in the longer runs, which is consistent with no crossing at t_end_mu=20 but was not checked there.
+Scope: shows that the integrator withholds results when its own checks fail. It does not show the checks are sufficient and says nothing about PTUM particle production.
 
-`ptum_waterfall_modes.py` correctly rejects:
-- V0=1e64 (overdamped, H/μ ≈ 2.96–4.91): fails with "initial canonical mode frequency is not real and positive"
-- V0=1e56 (underdamped, Φ does not reach Φ_c within t_end_mu=20): fails with "fuel field did not cross Phi_c"
 
-This matches paper §2.4: "the benchmark is strongly damped... actual discharge duration must be obtained from the coupled background solution". The mode integrator is a valid tool only in the underdamped regime; in the overdamped benchmark it fails-closed rather than returning unphysical n_k.
+### V9. Waterfall mode occupation numbers at V0=1e56 (behavior check, not a physics verification)
+**Status: BEHAVIOR CHECK**
+Setup: V0=1e56, t_end_mu=200, threshold_tau=121.7. Background is static psi=0 with no backreaction; only linear modes are evolved.
 
-### V9. Waterfall mode integrator fail-closed behavior (verified)
-**Status: VERIFIED**
+| k/mu | final canonical_freq^2 | n_k | outcome |
+|------|------------------------|-----|---------|
+| 1.0 | -2.27 (still tachyonic) | nan | withheld; Wronskian error 3.8e32 |
+| 2.0 | +0.40 | 4.11e-4 | reported by the code; adiabaticity and Wronskian values not recorded here |
+| 5.0 | +19.1 | -3e-9 | negative, so numerical noise (Wronskian tolerance is 1e-7); consistent with zero, not a production measurement |
 
-Tested with V0=1e56 (underdamped), t_end_mu=200, threshold_tau=121.7:
+Code rule (main.tex near line 747): report n_k only if the final canonical frequency is real and positive, final WKB adiabaticity < 0.1 and Wronskian drift < 1e-7. For k/mu=1 the rule correctly withheld n_k.
+Scope: linear modes on a frozen background; says nothing about backreaction or the coupled system.
 
-| k/mu | final canonical_freq^2 | n_k | status |
-|------|------------------------|-----|--------|
-| 1.0 | -2.27 (still tachyonic) | nan | fail-closed (correct) |
-| 2.0 | +0.40 (oscillatory) | 4.11e-4 | valid |
-| 5.0 | +19.1 (oscillatory) | ~0 | valid (no production) |
 
-This matches paper §2.5: "An instantaneous occupation number is
-reported only if the final canonical frequency is real and positive,
-the final WKB adiabaticity < 0.1, and Wronskian drift < 1e-7."
-
-For k/mu=1, the mode never exits the tachyonic phase (k^2/a^2 never
-exceeds |m_eff^2|) and Wronskian error ~1e32 due to exponential
-growth; n_k correctly withheld.
