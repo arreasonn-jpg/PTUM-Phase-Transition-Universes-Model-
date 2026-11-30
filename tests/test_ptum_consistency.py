@@ -6685,7 +6685,7 @@ def test_twofield_lattice_manuscript_states_volume_averaged_classical_scope():
         r"\label{eq:ptum_twofield_lattice_psi}",
         r"\label{eq:ptum_twofield_lattice_friedmann}",
         r"\label{eq:ptum_twofield_lattice_pressure}",
-        "both real fields are spatially inhomogeneous",
+        "Both real fields are spatially inhomogeneous in this extension.",
         "volume-averaged FRW source",
         "metric perturbations are not evolved",
         "classical finite-cutoff calculation",
