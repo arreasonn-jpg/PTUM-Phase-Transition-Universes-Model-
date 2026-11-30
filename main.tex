@@ -3143,27 +3143,45 @@ posterior PDF with 68\% and 95\% credible regions shaded.
 \end{figure}
 
 \subsection{Prior robustness}
-
-The constraint \(\Delta N_{\rm fluid}<0.31\) is data-driven rather
-than prior-driven. Under flat priors Uniform\([0,0.5]\),
-Uniform\([0,1]\), and Uniform\([0,3]\), the 95\% upper limit
-remains at \(0.31\)--\(0.39\), unchanged at the level of the
-posterior width. The dominant constraining dataset is the CMB
-TT+TE+EE likelihood through Silk damping at high \(\ell\); BAO and
-SN data provide geometric consistency but minimal direct sensitivity
-to \(\Delta N_{\rm fluid}\).
+The stored production configuration files (final, full\_prod,
+full\_pilot, Planck+BAO single chain) use a flat prior
+Uniform\([0,0.5]\) on \(\Delta N_{\rm fluid}\); one short test run
+used Uniform\([0,0.3]\). Reruns with Uniform\([0,1]\) or
+Uniform\([0,3]\) were not found among the stored files, and the
+statement made in earlier versions that the 95\% limit stays at
+0.31--0.39 under these priors is withdrawn. A crude extrapolation of
+the stored posterior tail (about 0.2--0.6\% of the posterior mass lies
+beyond \(\Delta N=0.5\) under an exponential-tail fit) suggests that
+removing the truncation would raise the 95\% limit by roughly
+0.003--0.010; this is an extrapolation, not a measurement, and a
+rerun with a wider prior is required to confirm it.
+The attribution of the constraint to the high-\(\ell\) CMB likelihood
+is not tested here. The pooled limits differ between data
+combinations (0.38 for Planck+BAO, 0.31 for Planck+lensing+BAO+SN;
+the former is not converged), so the data combination matters at the
+level of about 0.07.
 
 \subsection{Model comparison}
 \label{sec:tbl_6_6}
 
-The minimum \(\chi^2\) values are
+The lowest \(\chi^2\) values sampled in the stored chains (minimum
+over all rows of the four final chains of each model) are
 \(\chi^2_{\rm PTUM}=2397.22\) and
-\(\chi^2_{\Lambda{\rm CDM}}=2396.96\), giving
+\(\chi^2_{\Lambda{\rm CDM}}=2396.96\). With the difference defined as
+PTUM minus \(\Lambda\)CDM,
 \begin{equation}
-\Delta\chi^2=+0.26,\qquad \Delta{\rm AIC}=2.26.
+\Delta\chi^2_{\rm sampled}=+0.26,\qquad
+\Delta{\rm AIC}=\Delta\chi^2_{\rm sampled}+2=2.26 .
 \end{equation}
-This indicates only a weak preference for the simpler model and
-does not constitute a decisive exclusion of PTUM. The current data
+These are not best-fit values, since no minimizer was run. Because
+\(\Lambda\)CDM is nested in PTUM (\(\Delta N_{\rm fluid}=0\)), a true
+minimization would give \(\Delta\chi^2\le0\). The sampled difference is
+smaller than the spread of the per-chain minima (0.34 for
+\(\Lambda\)CDM, 0.51 for PTUM) and carries no sign interpretation.
+The comparison therefore shows no detectable improvement of the fit
+from the extra parameter, while the AIC penalty of two for that
+parameter is not offset by any sampled improvement; this does not
+constitute a decisive exclusion of PTUM. The current data
 provide a meaningful upper bound on the pfd abundance while leaving
 the model observationally viable within the parameter region studied.
 This interpretation is deliberately conservative: current data support
