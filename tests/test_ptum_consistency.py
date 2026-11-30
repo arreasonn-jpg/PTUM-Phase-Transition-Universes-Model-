@@ -1930,6 +1930,7 @@ def test_dense_cycle_integrals_are_invariant_to_output_sampling_density():
     params = PTUMParameters(lambda_psi=0.1)
     amplitude = 0.2 * params.psi_0
     phi_value = 0.99 * params.Phi_c
+    mu = params.m_psi
 
     # Analytic harmonic trajectory used as a continuous dense-output oracle.
     # The same interpolant is sampled on two very different output grids.
@@ -1938,27 +1939,27 @@ def test_dense_cycle_integrals_are_invariant_to_output_sampling_density():
             phi_value,
             0.0,
             amplitude * np.cos(tau),
-            -amplitude * np.sin(tau),
+            -mu * amplitude * np.sin(tau),
         ])
 
     # Mimic OdeSolution.ts: the adaptive solver mesh is held fixed while
     # t_eval/output sampling changes by a factor of forty.
-    dense_state.ts = np.linspace(0.0, 4.0 * np.pi, 4001)
+    dense_state.ts = np.linspace(0.0, (4.0 * np.pi + 0.5), 4001)
     scales = np.ones(4)
-    coarse_tau = np.linspace(0.0, 4.0 * np.pi, 101)
-    fine_tau = np.linspace(0.0, 4.0 * np.pi, 4001)
+    coarse_tau = np.linspace(0.0, (4.0 * np.pi + 0.5), 101)
+    fine_tau = np.linspace(0.0, (4.0 * np.pi + 0.5), 4001)
     coarse = compute_dense_cycle_diagnostics(
-        dense_state, coarse_tau, 1.0, scales, params, len(coarse_tau)
+        dense_state, coarse_tau, mu, scales, params, len(coarse_tau)
     )
     fine = compute_dense_cycle_diagnostics(
-        dense_state, fine_tau, 1.0, scales, params, len(fine_tau)
+        dense_state, fine_tau, mu, scales, params, len(fine_tau)
     )
 
     expected_q = (
         3.0 * params.lambda_psi * amplitude**2
         / (4.0 * abs(meff_sq_psi(phi_value, params)))
     )
-    expected_virial = 4.0 / (
+    expected_virial = 4.0 * mu**2 / (
         3.0 * params.lambda_psi * amplitude**2
     )
     np.testing.assert_allclose(
@@ -1982,8 +1983,8 @@ def test_dense_cycle_integrals_are_invariant_to_output_sampling_density():
     assert len(coarse["H_avg_cycle"]) == 4
     assert np.all(np.isfinite(coarse["H_avg_cycle"]))
     assert np.all(coarse["H_avg_cycle"] > 0.0)
-    assert coarse["turning_times"] == pytest.approx(
-        fine["turning_times"], abs=2.0e-10
+    assert np.asarray(coarse["turning_times"]) * mu == pytest.approx(
+        np.asarray(fine["turning_times"]) * mu, abs=2.0e-10
     )
     assert coarse["max_relative_quadrature_error"] < 1.0e-8
     assert fine["max_relative_quadrature_error"] < 1.0e-8
@@ -2009,8 +2010,8 @@ def test_dense_cycle_integrals_preserve_physical_units_when_mu_is_not_one():
             -mu * amplitude * np.sin(tau),
         ])
 
-    dense_state.ts = np.linspace(0.0, 4.0 * np.pi, 4001)
-    tau = np.linspace(0.0, 4.0 * np.pi, 101)
+    dense_state.ts = np.linspace(0.0, (4.0 * np.pi + 0.5), 4001)
+    tau = np.linspace(0.0, (4.0 * np.pi + 0.5), 101)
     result = compute_dense_cycle_diagnostics(
         dense_state, tau, mu, np.ones(4), params, len(tau)
     )
