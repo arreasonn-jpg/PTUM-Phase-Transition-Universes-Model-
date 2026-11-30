@@ -1441,6 +1441,7 @@ predictions for \(n_s\) and \(r\) fall within the
 Planck/BICEP-allowed region.
 
 \subsection{Slow-roll analysis}
+\label{sec:tbl_2_1}
 
 At tree level, the fuel potential is
 \begin{equation}
@@ -1469,6 +1470,7 @@ and \(r\ll0.036\), compatible with current
 constraints~\cite{BICEPKeck2021,Planck2018params}.
 
 \subsection{Non-Gaussianity}
+\label{sec:tbl_2_2}
 
 Because the creation sector is a canonical single-field slow-roll
 model, the non-Gaussianity parameters satisfy the Maldacena
@@ -2793,6 +2795,7 @@ only by the fact that the condensate is in the $w=1/3$ regime rather
 than $w\simeq-1$ or $w\simeq0$.
 
 \subsubsection{Adiabatic vs. effective sound speed and gauge/rest-frame distinction}
+\label{sec:tbl_4_1_3}
 
 The adiabatic sound speed $c_a^2=\dot p/\dot\rho$ and the rest-frame
 effective sound speed are distinct quantities. For an exactly
@@ -3134,6 +3137,7 @@ SN data provide geometric consistency but minimal direct sensitivity
 to \(\Delta N_{\rm fluid}\).
 
 \subsection{Model comparison}
+\label{sec:tbl_6_6}
 
 The minimum \(\chi^2\) values are
 \(\chi^2_{\rm PTUM}=2397.22\) and
@@ -3369,8 +3373,7 @@ current \(Y_p\) measurement uncertainty.
 \subsection{EFT validity}
 \label{sec:eft_validity}
 
-The PTUM EFT hierarchy \(H_*\ll V_0^{1/4}\ll M_{\rm Pl}\) holds for the plateau background when the amplitude is normalized to the assumed \(A_s=2.1\times10^{-9}\); here \(H_*\) denotes the Hubble rate at the pivot scale, \(H_*^2\simeq V_*/(3M_{\rm Pl}^2)\). With the normalization of \texttt{ptum\_ms\_modes.py} (same assumptions, \(N_*=55\)), \(V_0/M_{\rm Pl}^4\) ranges from \(7.5\times10^{-10}\) at \(\lambda_\Phi=0.02\) to \(6.2\times10^{-13}\) at \(\lambda_\Phi=5\), and \(H_*/M_{\rm Pl}\) from \(1.5\times10^{-5}\) to \(4.5\times10^{-7}\); the values \(H_*/M_{\rm Pl}\sim4\times10^{-6}\) and \(V_0/M_{\rm Pl}^4\sim10^{-10}\) quoted elsewhere correspond to \(\lambda_\Phi\approx0.1\)--\(0.2\). The hierarchy holds for all eight benchmark values of \(\lambda_\Phi\), with \(V_0^{1/4}/M_{\rm Pl}\) between \(9\times10^{-4}\) and \(5\times10^{-3}\). Whether this \(H_*\) coincides with the discharge-scale \(H_c\) of the coupled benchmark has not been checked. All couplings are perturbative
-(\(\ll4\pi\)) with margins exceeding a factor of two. For
+The PTUM EFT hierarchy \(H_*\ll V_0^{1/4}\ll M_{\rm Pl}\) holds for the plateau background when the amplitude is normalized to the assumed \(A_s=2.1\times10^{-9}\); here \(H_*\) denotes the Hubble rate at the pivot scale, \(H_*^2\simeq V_*/(3M_{\rm Pl}^2)\). With the normalization of \texttt{ptum\_ms\_modes.py} (same assumptions, \(N_*=55\)), \(V_0/M_{\rm Pl}^4\) ranges from \(7.5\times10^{-10}\) at \(\lambda_\Phi=0.02\) to \(6.2\times10^{-13}\) at \(\lambda_\Phi=5\), and \(H_*/M_{\rm Pl}\) from \(1.5\times10^{-5}\) to \(4.5\times10^{-7}\); the values \(H_*/M_{\rm Pl}\sim4\times10^{-6}\) and \(V_0/M_{\rm Pl}^4\sim10^{-10}\) quoted elsewhere correspond to \(\lambda_\Phi\approx0.1\)--\(0.2\). The hierarchy holds for all eight benchmark values of \(\lambda_\Phi\), with \(V_0^{1/4}/M_{\rm Pl}\) between \(9\times10^{-4}\) and \(5\times10^{-3}\). Whether this \(H_*\) coincides with the discharge-scale \(H_c\) of the coupled benchmark has not been checked. The couplings whose margins are quantified in Section~\ref{sec:perturbative_unitarity} lie below the naive power-counting bound \(4\pi\) by a factor of at least \(2.5\) (the largest benchmark, \(\lambda_\Phi=5\)) and at least \(12\) for the others; this is not a unitarity proof. For
 \(\lambda\lesssim0.5\) the field excursion is super-Planckian
 (a standard feature of large-field inflation models; no shift
 symmetry is assumed here, so this remains an open issue); for
@@ -3444,8 +3447,7 @@ instabilities.
 
 All dimensionless couplings in PTUM satisfy perturbative bounds:
 \begin{itemize}
-\item \(\lambda \lesssim 0.5\) (fuel potential): \(\lambda \ll 4\pi\)
-      satisfied by factor \(\gtrsim 25\).
+\item \(\lambda \lesssim 5\) (fuel potential; the largest benchmark value is \(\lambda_\Phi=5\)): \(\lambda<4\pi\) satisfied by a factor \(\gtrsim 2.5\), and by a factor \(\gtrsim 25\) for \(\lambda\lesssim0.5\).
 \item \(\lambda_\psi \lesssim 1\) (proxy quartic): \(\lambda_\psi \ll
       4\pi\) satisfied by factor \(\gtrsim 12\).
 \item \(g_{\rm DM} \lesssim 0.1\) (DM--residual coupling):
@@ -4663,26 +4665,26 @@ Symbol & Meaning & First appearance \\
 \(w\) & Equation of state parameter & Sec.~3.1 \\
 \(c_s^2\) & Sound speed squared & Sec.~3.1 \\
 \(\sigma\) & Anisotropic stress & Sec.~3.1 \\
-\(c_a^2\) & Adiabatic sound speed & Sec.~6.1.2 \\
-\(c_{\rm eff}^2\) & Effective sound speed & Sec.~6.1.2 \\
-\(Q_i\) & Background energy transfer rate & Sec.~3.5 \\
-\(Q_i^\nu\) & Covariant energy-momentum transfer & Sec.~3.5 \\
+\(c_a^2\) & Adiabatic sound speed & Sec.~\ref{sec:tbl_4_1_3} \\
+\(c_{\rm eff}^2\) & Effective sound speed & Sec.~\ref{sec:tbl_4_1_3} \\
+\(Q_i\) & Background energy transfer rate & Sec.~\ref{sec:energy_momentum_conservation} \\
+\(Q_i^\nu\) & Covariant energy-momentum transfer & Sec.~\ref{sec:energy_momentum_conservation} \\
 \(\gamma(z)\) & Dark energy fraction & Eq.~(15) \\
 \(c\) & \(\rho_{\rm DM,0}/\rho_{\rm DE,0}\) & Eq.~(15) \\
-\(n_s\) & Scalar spectral index & Sec.~4.1 \\
-\(r\) & Tensor-to-scalar ratio & Sec.~4.1 \\
-\(f_{\rm NL}\) & Non-Gaussianity parameter & Sec.~4.2 \\
-\(v_k\) & Mukhanov-Sasaki variable & Sec.~4.4 \\
-\(\mathcal{R}_k\) & Curvature perturbation & Sec.~4.4 \\
-\(\mathcal{P}_{\mathcal{R}}(k)\) & Primordial power spectrum & Sec.~4.4 \\
-\(\ln\mathcal{Z}\) & Log Bayesian evidence & Sec.~7.2 \\
+\(n_s\) & Scalar spectral index & Sec.~\ref{sec:tbl_2_1} \\
+\(r\) & Tensor-to-scalar ratio & Sec.~\ref{sec:tbl_2_1} \\
+\(f_{\rm NL}\) & Non-Gaussianity parameter & Sec.~\ref{sec:tbl_2_2} \\
+\(v_k\) & Mukhanov-Sasaki variable & Sec.~\ref{sec:mukhanov_sasaki} \\
+\(\mathcal{R}_k\) & Curvature perturbation & Sec.~\ref{sec:mukhanov_sasaki} \\
+\(\mathcal{P}_{\mathcal{R}}(k)\) & Primordial power spectrum & Sec.~\ref{sec:mukhanov_sasaki} \\
+\(\ln\mathcal{Z}\) & Log Bayesian evidence & Sec.~\ref{sec:tbl_6_6} \\
 \(R-1\) & Gelman-Rubin statistic & Sec.~7.1.3 \\
 ESS & Effective sample size & Sec.~7.1.3 \\
-\(\tau_{\rm ac}\) & Autocorrelation time & Sec.~7.1.3 \\
-\(\Lambda_{\rm EFT}\) & EFT cutoff scale & Sec.~8.4 \\
-\(H_*\) & Inflationary Hubble scale & Sec.~4.3 \\
-\(T_{\rm rh}\) & Reheating temperature & Sec.~11.1.2 \\
-\(S_{\rm com}\) & Comoving entropy & Sec.~11.1.2 \\
+\(\tau_{\rm ac}\) & Autocorrelation time & Sec.~\ref{sec:mcmc_diagnostics} \\
+\(\Lambda_{\rm EFT}\) & EFT cutoff scale & Sec.~\ref{sec:eft_cutoff} \\
+\(H_*\) & Inflationary Hubble scale & Sec.~\ref{sec:eft_validity} \\
+\(T_{\rm rh}\) & Reheating temperature & Sec.~\ref{sec:entropy_budget} \\
+\(S_{\rm com}\) & Comoving entropy & Sec.~\ref{sec:entropy_budget} \\
 \noalign{\smallskip}\hline
 \end{tabular}
 \end{table}
