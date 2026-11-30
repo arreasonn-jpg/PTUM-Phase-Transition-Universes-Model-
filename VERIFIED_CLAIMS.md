@@ -68,11 +68,18 @@ matched against the production code. Each entry records:
   background system.
 
 ### V6. Section 3.5 Mukhanov-Sasaki 200-mode
-**Status: VERIFIED** (Colab, independent DOP853)
-- n_s fit vs n_s_HF: +3.5e-4 to +5.7e-4 across 4 lambdas
-- V_0^{1/4} = 5.8e15 to 1.27e16 GeV (matches Section 3.4 range)
-- Quadratic residual < 5.2e-5 (paper: <1e-4)
-- Action: "author-reported" tag can be removed
+**Status: PARTIAL RE-IMPLEMENTATION. The authors' script was not recovered; this is not "VERIFIED".**
+- The earlier entry "VERIFIED (Colab, independent DOP853)" had no script or output in the repository and is withdrawn.
+- `ptum_ms_modes.py` (commit 21881d2) is a new re-implementation: curvature mode equation in e-fold time, 200 log-spaced modes, 1e-4 <= k <= 1 Mpc^-1, WKB start at k/(aH)=500, DOP853.
+- ASSUMPTIONS not fixed by the manuscript: A_s = 2.1e-9 (fixes V0), pivot 0.05 Mpc^-1, N_* = 55.
+- Results, 8 lambdas (0.02 ... 5), `ptum_ms_modes_results.json`:
+  n_s(fit) - n_s(first-order Hubble flow) = +3.48e-4 ... +5.75e-4.
+  V0^(1/4) = 1.27e16 GeV (lambda=0.02), 5.84e15 (0.2), 2.16e15 (5). This follows from the assumed A_s; it is not an independent amplitude check.
+- Sensitivity (lambda=0.05): N_*=50/55/60 gives 6.0/5.1/4.4e-4; shortening the k window gives 5.0-5.9e-4; pivot 0.002/0.01 gives 5.11/4.76e-4; Q0 500 vs 1000 gives no change.
+  So "agrees with +3.5e-4..+5.7e-4" holds only at the order-of-magnitude level.
+- Quadratic-fit residual of ln P: 1.5-1.7e-4 over the full window, scaling roughly as window length cubed (2.0e-5 over 4.6 e-folds).
+  The old target "<5.2e-5 (paper <1e-4)" is NOT reproduced; the manuscript does not define the quantity behind "no reported features above 1e-4", so it is not comparable.
+- Action: main.tex keeps the AUTHOR-REPORTED tag. Do not remove it.
 
 ### V7. Mathieu narrow-resonance (q << 1)
 **Status: VERIFIED** (Colab, numerical Floquet)

@@ -18,13 +18,17 @@ This closure gives a different CMB response from free-streaming radiation, but i
 
 The manuscript reports the benchmark values
 [
-Deltachi^2equivchi^2_{m PTUM}-chi^2_{Lambda{m CDM}}=+0.26,
+Deltachi^2equivchi^2_{
+m PTUM}-chi^2_{Lambda{
+m CDM}}=+0.26,
 qquad
-Delta{m AIC}=+2.26,
+Delta{
+m AIC}=+2.26,
 ]
 and
 [
-Delta N_{m fluid}<0.31quad (95% 	ext{ credibility}).
+Delta N_{
+m fluid}<0.31quad (95% 	ext{ credibility}).
 ]
 These are **author-reported, not independently reproduced**. The exact CLASS patch, production Cobaya configuration, likelihood settings, and MCMC chains are not yet available as a fully inspectable, reproducible public pipeline. Under the stated sign convention, the positive differences weakly favor the simpler (Lambda)CDM benchmark, not PTUM.
 
@@ -34,7 +38,8 @@ The observational constraint applies to the phenomenological proxy-fluid perturb
 
 The manuscript uses metric signature ((-+++)), canonical scalar kinetic terms, and the waterfall mass
 [
-m_{m eff}^2(Phi)
+m_{
+m eff}^2(Phi)
 =m_psi^2left(\frac{\alpha\Phi^2}{E_{\rm th}^2}-1\right),
 qquad
 \Phi_c=\frac{E_{\rm th}}{\sqrt\alpha}.
@@ -475,3 +480,18 @@ study. The high-scale finite-difference continuity diagnostic remains
 at percent-level magnitude; the small chain-rule continuity residual
 is a separate diagnostic and must not be conflated with it. No claim
 of a fully converged full-grid numerical study is made.
+
+## Correction note (2026-11-30): solver-scan 98/100 statements
+
+The 98/100 Radau/BDF statements above describe the scans of the source
+trees of that time. Reruns on one machine (SciPy 1.17.1, Python 3.12):
+at commit 4227a3e (before the dimensionless-variable commits) Radau and
+BDF both give 98/100, with rows 20 and 70 (zero-based) exhausting the
+1,000,000-RHS guard; at bebd0bd (Radau) and at the current source (DOP853,
+Radau, BDF) every scan completes 100/100 with no guard exhaustion and
+the three solvers give identical labels on all 100 rows (89 non_quartic,
+6 insufficient_oscillation_data, 5 quartic). Comparing the 4227a3e Radau
+rerun with the current Radau changes 7 labels (5 insufficient -> quartic,
+2 non_quartic -> insufficient); classifier and source changes are not
+separated. The commit responsible for removing the failures was not
+isolated. Row-wise CI numbers in the records above are not re-derived.

@@ -172,3 +172,13 @@ Extracted JSON SHA-256:
 This targeted study does not establish convergence of the complete
 100-row scan. It does not simulate an inhomogeneous quantum-seeded
 waterfall or establish a relic abundance.
+
+## Correction note (2026-11-30)
+
+The statement that Radau and BDF each complete 98/100 integrations
+applies to the source trees of the earlier scans (reproduced at commit
+4227a3e). At the current source all three solvers complete 100/100 with
+no RHS-guard exhaustion and identical regime labels (89/6/5). See
+PTUM_CLAIM_BOUNDARY.md, correction note of the same date, and main.tex
+Section 2.4. The Mukhanov-Sasaki 200-mode result remains author-reported;
+ptum_ms_modes.py is a partial re-implementation with stated assumptions.
