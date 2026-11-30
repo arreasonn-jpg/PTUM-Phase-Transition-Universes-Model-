@@ -62,7 +62,7 @@ def build_twofield_lattice_smoke_report() -> dict[str, object]:
     )
     report = {
         "schema": "ptum.twofield_classical_lattice_smoke",
-        "schema_version": 1,
+        "schema_version": 2,
         "initial_condition_sha256": digest.hexdigest(),
         "grid_shape": result["grid_shape"],
         "box_size_over_mu": result["box_size_over_mu"],
@@ -83,6 +83,12 @@ def build_twofield_lattice_smoke_report() -> dict[str, object]:
         ),
         "max_abs_sampled_continuity_residual_relative": (
             result["max_abs_continuity_residual_relative"]
+        ),
+        "integrated_continuity_residual_relative": (
+            result["integrated_continuity_residual_relative"]
+        ),
+        "time_integrated_energy_conservation_measured": (
+            result["time_integrated_energy_conservation_measured"]
         ),
         "initial_Phi_variance_GeV2": float(result["Phi_variance"][0]),
         "final_Phi_variance_GeV2": float(result["Phi_variance"][-1]),

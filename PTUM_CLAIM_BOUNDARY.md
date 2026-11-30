@@ -2101,3 +2101,25 @@ their ODE sources were unchanged. The manuscript remains 50 pages with
 zero Overfull hboxes and 89 Underfull hbox diagnostics; no unresolved
 references/citations or other `LaTeX Warning:` messages remain.
 
+
+
+## 2026-11-30 time-integrated continuity and wall-area diagnostics
+
+The two-field lattice now reports a trapezoidal output-grid residual for
+\(\Delta\rho+\int 3(H/\mu)(\rho+p)\,d\tau\). The artifact explicitly
+marks this as **measured** while keeping
+`time_integrated_energy_conservation_demonstrated=false\): a single
+finite-cutoff run is not a conservation proof or a timestep-convergence
+study. The smoke artifact schema is version 2.
+
+A planar periodic sign-changing slab has two walls because of periodic
+boundary conditions. A regression now checks its nearest-neighbour wall
+area density \(A/V=2/(La)\), including the \(a^{-1}\) physical dilution
+and the exact-zero-site convention. This validates only the geometric
+estimator; it does not demonstrate domain-wall network formation,
+scaling, or acceptable cosmology.
+
+Gate 5 remains **NOT MET** pending spatial/volume/timestep/ensemble
+convergence, a justified quantum initial state, renormalization,
+metric/anisotropic-stress treatment, and nonlinear defect-network
+evolution. No relic abundance or quantum waterfall claim is added.

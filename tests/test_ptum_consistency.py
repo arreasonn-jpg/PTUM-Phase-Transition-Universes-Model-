@@ -6605,7 +6605,10 @@ def test_twofield_lattice_discrete_energy_balance_with_both_fields_inhomogeneous
     assert not result["quantum_vacuum_seeded"]
     assert not result["vacuum_renormalized"]
     assert not result["continuum_limit_demonstrated"]
+    assert result["time_integrated_energy_conservation_measured"]
     assert not result["time_integrated_energy_conservation_demonstrated"]
+    assert np.isfinite(result["integrated_continuity_residual_relative"])
+    assert result["integrated_continuity_residual_relative"] < 1.0e-6
     assert np.all(np.isfinite(result["rho_total"]))
     assert np.all(np.isfinite(result["pressure_total"]))
     assert np.all(np.isfinite(result["Phi_gradient_energy_density"]))
@@ -6666,6 +6669,9 @@ def test_twofield_lattice_smoke_artifact_is_strict_json_and_claim_bounded():
     report = build_twofield_lattice_smoke_report()
     json.dumps(report, allow_nan=False)
     assert report["schema"] == "ptum.twofield_classical_lattice_smoke"
+    assert report["schema_version"] == 2
+    assert report["time_integrated_energy_conservation_measured"] is True
+    assert report["integrated_continuity_residual_relative"] < 1.0e-6
     assert report["spatially_inhomogeneous_Phi_evolved"] is True
     assert report["spatially_inhomogeneous_psi_evolved"] is True
     assert report["metric_perturbations_included"] is False
@@ -6694,3 +6700,26 @@ def test_twofield_lattice_manuscript_states_volume_averaged_classical_scope():
     assert source.count(r"\right.\nonumber\\") >= 2
     for phrase in required:
         assert phrase in source
+
+
+def test_periodic_planar_domain_wall_area_density_has_correct_physical_scaling():
+    from ptum_lattice_waterfall import _wall_area_density_over_mu
+
+    n = 8
+    box_length = 8.0
+    dx = box_length / n
+    one_dimensional = np.where(np.arange(n) < n // 2, -1.0, 1.0)
+    field = np.broadcast_to(one_dimensional[:, None, None], (n, n, n)).copy()
+
+    # Periodicity requires two parallel walls in this sign-changing slab.
+    assert _wall_area_density_over_mu(field, dx, 1.0) == pytest.approx(
+        2.0 / box_length
+    )
+    assert _wall_area_density_over_mu(field, dx, 2.0) == pytest.approx(
+        1.0 / box_length
+    )
+    field[n // 2, :, :] = 0.0
+    assert _wall_area_density_over_mu(field, dx, 1.0) == pytest.approx(
+        2.0 / box_length
+    )
+    assert _wall_area_density_over_mu(np.ones_like(field), dx, 1.0) == 0.0

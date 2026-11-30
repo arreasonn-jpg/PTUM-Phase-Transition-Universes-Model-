@@ -355,6 +355,24 @@ def run_twofield_lattice_waterfall(
     continuity_relative = np.abs(continuity_residual) / np.maximum(
         np.abs(rho_norm_history), np.finfo(float).tiny
     )
+    continuity_source = 3.0 * hubble_over_mu_history * (
+        rho_norm_history + pressure_norm_history
+    )
+    integrated_continuity_residual = (
+        float(rho_norm_history[-1] - rho_norm_history[0])
+        + float(np.sum(
+            0.5 * (continuity_source[1:] + continuity_source[:-1])
+            * np.diff(tau_eval)
+        ))
+    )
+    integrated_continuity_scale = max(
+        abs(float(rho_norm_history[0])),
+        abs(float(rho_norm_history[-1])),
+        np.finfo(float).tiny,
+    )
+    integrated_continuity_relative = (
+        abs(integrated_continuity_residual) / integrated_continuity_scale
+    )
 
     return {
         "success": True,
@@ -378,6 +396,8 @@ def run_twofield_lattice_waterfall(
         "wall_area_density_over_mu": wall_area_history,
         "continuity_residual_relative": continuity_relative,
         "max_abs_continuity_residual_relative": float(np.max(continuity_relative)),
+        "integrated_continuity_residual_normalized": integrated_continuity_residual,
+        "integrated_continuity_residual_relative": integrated_continuity_relative,
         "rhs_energy_balance_residual_relative": rhs_balance_relative_history,
         "max_abs_rhs_energy_balance_residual_relative": float(
             np.max(rhs_balance_relative_history)
@@ -403,5 +423,6 @@ def run_twofield_lattice_waterfall(
         "continuum_limit_demonstrated": False,
         "sm_sector_included": False,
         "initial_seed_interpretation": "caller_supplied_classical_two_field_configuration",
+        "time_integrated_energy_conservation_measured": True,
         "time_integrated_energy_conservation_demonstrated": False,
     }
