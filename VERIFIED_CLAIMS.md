@@ -173,3 +173,17 @@ Code rule (main.tex near line 747): report n_k only if the final canonical frequ
 Scope: linear modes on a frozen background; says nothing about backreaction or the coupled system.
 
 
+### X4. SM quantum-number arithmetic and gauge/Higgs Hilbert tensor (partial checks, scope-limited)
+**Status: PARTIAL CHECKS** (this is NOT a verification of the covariant action of Sec. 3.5.3)
+Measured:
+- `ptum_sm_charge_check.py` (standard library only; runs in CI via `tests/test_ptum_sm_charge_check.py`), table of Eq. (sm_representations):
+  grav-U(1), U(1)^3, SU(3)^2 U(1), SU(2)^2 U(1) sums are all 0; Witten count 12 (even);
+  hypercharge of Qbar H d, Qbar Htilde u, Lbar H e is 0; electric charge of both SU(2) components is 0.
+  Negative control: setting Y(u_R)=1/2 is detected (test_checks_detect_a_wrong_hypercharge).
+- `ptum_hilbert_tensor_check.py` (sympy 1.14.0, not in requirements-ci.txt; its tests are SKIPPED when sympy is missing, so CI does not run them; run locally only):
+  diagonal metric diag(-p0,g1,g2,g3), homogeneous abelian field B_1(t), real scalar h(t);
+  T^{ab} = (2/sqrt(-g)) d(sqrt(-g) L)/d g_{ab} compared with the closed gauge+Higgs formula of Eq. (sm_hilbert_tensor): the four diagonal differences are exactly 0.
+  Negative control: gauge trace coefficient 1/2 instead of 1/4 gives non-zero differences. There is no separate negative control for the Higgs part.
+Checked by hand only (not measured): fermion kinetic term and trace term of T_f, the on-shell reduction K_f = U_SM,Y + U_Y, field-strength signs, Clifford convention, dimension counting of the operators.
+NOT checked: spin-connection sign (omega is not defined in the text), non-abelian terms, off-diagonal components, g'B-H covariant-derivative coupling (h and B are independent in the script), fermion part of the tensor, conservation of the full tensor.
+Scope: arithmetic consistency of the quantum numbers and sign/normalization of the diagonal gauge and Higgs stress-energy terms in a minisuperspace. Says nothing about the full action or about reheating rates.
