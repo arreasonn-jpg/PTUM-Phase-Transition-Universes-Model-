@@ -848,7 +848,7 @@ waterfall model. The exact endpoint now gives
 $3H_c/(2\mu)\simeq4.29$ when the kinetic contribution at
 $\epsilon_H=1$ is included (the potential-only estimate is $3.50$),
 so the benchmark is strongly damped. The Radau and BDF full scans each completed 98/100 trajectories;
-the same two rows exhausted the 1,000,000-RHS engineering guard.
+the same two rows exhausted the 1,000,000-RHS engineering guard. These two failures are specific to the source tree of that scan: reruns at commit \texttt{4227a3e}, before the dimensionless-variable commits, reproduce 98/100 for both Radau and BDF, with the same two rows (indices 20 and 70, counting from zero) exhausting the guard, whereas reruns at \texttt{bebd0bd} (Radau) and at the current source (all three solvers, SciPy 1.17.1, Python 3.12) complete 100/100 with no guard exhaustion. The cause was not isolated to a single commit.
 A third DOP853 scan, launched from the PR \#2 source commit
 \texttt{bebd0bd1e5f75e31d3d0ba8dfe84a9b53293bea0}, completed all 100/100
 trajectories at unchanged $\mathrm{rtol}=10^{-9}$,
@@ -856,7 +856,7 @@ $\mathrm{atol}=10^{-12}$ and the same RHS guard. The two rows that
 exhausted the implicit-solver budgets completed under DOP853 and were
 classified non-quartic; they have no successful Radau/BDF counterpart.
 Among the 98 common successful rows, all three solvers give identical
-regime labels under the classifier of that source commit (this label comparison was not re-run with the current classifier). DOP853 and Radau final-state relative differences are
+regime labels under the classifier of that source commit (Radau and BDF at \texttt{4227a3e} also agree on all 98 rows. Comparing that Radau rerun with the current-source Radau changes seven labels, five insufficient-oscillation to quartic and two non-quartic to insufficient-oscillation; this is a combined effect of classifier and source changes that was not separated. With the current source and classifier, DOP853, Radau and BDF give identical labels on all 100 rows: 89 non-quartic, 6 insufficient-oscillation, 5 quartic). DOP853 and Radau final-state relative differences are
 at most $3.16\times10^{-9}$ in $\Phi$,
 $1.18\times10^{-7}$ in $\dot\Phi$,
 $4.77\times10^{-7}$ in $\psi$,
