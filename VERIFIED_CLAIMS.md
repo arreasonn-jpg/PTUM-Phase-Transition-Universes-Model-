@@ -176,7 +176,7 @@ Scope: linear modes on a frozen background; says nothing about backreaction or t
 ### X4. SM quantum-number arithmetic and gauge/Higgs Hilbert tensor (partial checks, scope-limited)
 **Status: PARTIAL CHECKS** (this is NOT a verification of the covariant action of Sec. 3.5.3)
 Measured:
-- `ptum_sm_charge_check.py` (standard library only; runs in CI via `tests/test_ptum_sm_charge_check.py`), table of Eq. (sm_representations):
+- `ptum_sm_charge_check.py` (standard library only; tested locally via `tests/test_ptum_sm_charge_check.py`. The CI workflow runs only `tests/test_ptum_consistency.py`, so CI does NOT run this test; corrected 2026-11-30), table of Eq. (sm_representations):
   grav-U(1), U(1)^3, SU(3)^2 U(1), SU(2)^2 U(1) sums are all 0; Witten count 12 (even);
   hypercharge of Qbar H d, Qbar Htilde u, Lbar H e is 0; electric charge of both SU(2) components is 0.
   Negative control: setting Y(u_R)=1/2 is detected (test_checks_detect_a_wrong_hypercharge).
@@ -187,3 +187,10 @@ Measured:
 Checked by hand only (not measured): fermion kinetic term and trace term of T_f, the on-shell reduction K_f = U_SM,Y + U_Y, field-strength signs, Clifford convention, dimension counting of the operators.
 NOT checked: spin-connection sign (omega is not defined in the text), non-abelian terms, off-diagonal components, g'B-H covariant-derivative coupling (h and B are independent in the script), fermion part of the tensor, conservation of the full tensor.
 Scope: arithmetic consistency of the quantum numbers and sign/normalization of the diagonal gauge and Higgs stress-energy terms in a minisuperspace. Says nothing about the full action or about reheating rates.
+
+## X5 - Spin-connection sign, H_c/mu arithmetic, slow-roll gap, CI scope (2026-11-30)
+
+- Spin connection (Eq. sm_spinor_derivative): `tests/test_ptum_spin_connection_check.py` (sympy; skipped without sympy, so not run by CI). Convention {gamma^a,gamma^b}=-2 eta^{ab}, eta=diag(-1,1,1,1), omega_{mu ab}=eta_{ac} e^c_nu nabla_mu e_b^nu. Diagonal vierbein diag(A,B,C,D)(t,x) with four arbitrary functions: omega is antisymmetric; sign -1/4 gives 0/16 violations of nabla_mu gamma^nu = 0, sign +1/4 gives 10/16. NOT tested: non-diagonal or rotated vierbeins, the fermion kinetic term, the gauge connection.
+- H_c/mu: `tests/test_hc_ratio_arithmetic.py` checks internal arithmetic only: 3.50*sqrt(1.5)=4.287 -> 4.29 and 2*4.29/3=2.86 (manuscript previously said 2.84; corrected in commit 1709935). The quoted 3.50 itself is not recomputed here.
+- Slow-roll vs Hubble-flow n_s gap: `tests/test_inflation_slowroll_gap.py` asserts the quoted range 4.9-5.8e-4 and the 1.3-1.5% r difference against the committed scan JSON (8 points). A one-off recomputation with `compute_observables` agreed with the JSON (max relative difference 0.0).
+- CI scope: `.github/workflows/ptum-scientific-tests.yml` runs `pytest tests/test_ptum_consistency.py` only. Tests in other files are local-only unless the workflow is changed. No CI run for commits after 2026-11-15 was seen on this branch (PR #11 is open).
