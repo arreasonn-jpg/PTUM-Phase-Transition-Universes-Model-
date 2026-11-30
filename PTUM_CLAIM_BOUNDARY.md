@@ -495,3 +495,26 @@ rerun with the current Radau changes 7 labels (5 insufficient -> quartic,
 2 non_quartic -> insufficient); classifier and source changes are not
 separated. The commit responsible for removing the failures was not
 isolated. Row-wise CI numbers in the records above are not re-derived.
+\n
+## Author-reported map (2026-11-30)
+
+Classification of the `author-reported` labels in `main.tex` by the evidence they depend on.
+Method: from the labels and surrounding text; no cluster below was reproduced except where stated.
+Line numbers are deliberately not used (they shifted twice in this session); regenerate with
+`grep -n -i "author-reported\|author reported" main.tex`.
+
+| # | Evidence source | Sections / claims (by name) | Missing from the repository | Status |
+|---|---|---|---|---|
+| 1 | Modified CLASS outputs | CMB residuals and lensing-potential figures, fluid vs free-streaming spectra and values, CLASS implementation details and Validation (appendix), exact LCDM recovery at Delta N_fluid = 0 (Discussion) | CLASS patch, .ini files, outputs | Tier 4 |
+| 2 | MCMC chains | posterior constraints Delta N_fluid < 0.38 / 0.31, dataset-split, binned maximum-posterior diagnostic, convergence diagnostics, isocurvature likelihood, H0 = 68.64, SH0ES 4.7 -> ~3.5 sigma, Delta chi2 = +0.26 and Delta AIC = 2.26 | Cobaya configs, chains, likelihood versions | Tier 4 |
+| 3 | PolyChord | Bayesian evidence Z | nested-sampling chains | Tier 4 |
+| 4 | Transition / lattice code | detailed isocurvature and transfer-function subsection | lattice code, modified CLASS | Tier 4 |
+| 5 | Fisher forecasts | sigma(Delta N_fluid) 0.027 (S4) and 0.012 (HD), phase-shift S/N, sigma(r), S4/HD 3-sigma thresholds (Discussion) | Fisher code, fiducials, derivatives, covariances, foreground and delensing model | Tier 4 |
+| 6 | Analytic scan (kappa, lambda_res) | 89.6% / 95.1% shares (Dark-energy sector, Discussion, Conclusion) | the authors' scan script | PARTIAL: `ptum_de_scan_reconstruction.py` gives 89.8% / 95.3% under assumptions read from the figure (window, 1+w estimate, axes); sensitive to the window edge and parameter box; figure depth not reproduced; consistent with measuring the potential maximum, not a trajectory |
+| 7 | Mukhanov-Sasaki 200-mode spectrum | primordial spectrum | the authors' solver, raw spectra | PARTIAL: `ptum_ms_modes.py` is a re-implementation, not the authors' solver |
+| 8 | Algebra with author input | gamma(0) = 0.721813 from c = 0.3854 | provenance of c | arithmetic only |
+| 9 | Phase-shift table (Table 3) | Delta N 0.05/0.1/0.2/0.31 -> 0.23/0.45/0.89/1.40 deg | derivation | my guesses did not match all four rows; unverified |
+
+Not mapped (general statements): abstract, introduction status sentence, closing summary sentences.
+Clusters 1-5 need external code (CLASS, Cobaya, PolyChord, lattice, Fisher) and cannot be opened without it.
+Clusters 1-5 and the Table 3 row were classified from labels and snippets, not from reproduction.
