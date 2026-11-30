@@ -3148,3 +3148,45 @@ Gate 5 remains **NOT MET** pending spatial/volume/timestep/ensemble
 convergence, a justified quantum initial state, renormalization,
 metric/anisotropic-stress treatment, and nonlinear defect-network
 evolution. No relic abundance or quantum waterfall claim is added.
+
+
+## 2026-11-30 exact-head integrated-continuity and planar-wall diagnostics
+
+Code head `d9573939b143c152b4233f0310e494ffd73db85f` passed workflow
+[46403099991](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46403099991):
+**261/261 Python tests** and all executed audit/smoke/build jobs passed.
+The full homogeneous 100-row waterfall scan and its convergence jobs were
+skipped because the homogeneous ODE sources were unchanged.
+
+The schema-v2 two-field smoke artifact records the trapezoidal output-grid
+continuity residual
+\[
+\frac{\left|\Delta\rho+\int 3(H/\mu)(\rho+p)\,d\tau\right|}{|\rho_{\rm initial}|}
+=4.0131094868\times10^{-14}.
+\]
+The matched discrete RHS identity residual is \(3.9653420548\times10^{-18}\);
+the sampled finite-difference continuity residual is
+\(8.1260598379\times10^{-12}\). The report sets
+`time_integrated_energy_conservation_measured=true` but deliberately keeps
+`time_integrated_energy_conservation_demonstrated=false`. These are
+short-run finite-grid diagnostics, not a timestep-converged conservation
+proof. The deterministic smoke still uses a \(4^3\) grid, \(L=8\mu^{-1}\),
+\(\tau\in[0,0.02]\), 11 output samples, and caller-supplied classical data.
+
+Strict-JSON smoke SHA-256:
+`43e5fb90ccabe3b31e35d3651daf3d9cd48fb48cf59d479508b3ab2295f47091`;
+artifact ZIP SHA-256:
+`fb03bd374579b7d012735d53049c57629270e50791ba5d4ca81ff22bd8f8124c`.
+
+A new analytic regression checks the periodic planar sign-changing slab:
+periodicity requires two walls and the nearest-neighbour estimator returns
+\(A/V=2/(La)\), including the expected \(a^{-1}\) physical dilution and
+the exact-zero-site convention. This validates the geometric estimator
+only; it does not establish wall-network formation, scaling, stability,
+or acceptable domain-wall cosmology.
+
+The manuscript built to 50 pages with zero Overfull hboxes and 89
+Underfull hbox diagnostics; no unresolved references/citations or other
+`LaTeX Warning:` messages remained. Gate 5 remains **NOT MET**; Gates 2
+and 3 remain **PARTIAL**; Gate 4 remains limited to the homogeneous
+post-threshold domain; Gate 10 remains **PARTIAL**.
