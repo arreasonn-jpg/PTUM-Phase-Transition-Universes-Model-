@@ -3019,3 +3019,41 @@ Artifact digests: baseline strict-JSON SHA-256 625873f9d761e6df694170c33efa02dc5
 
 The scan source files above are unchanged at the current branch head, and the exact-head scan workflow passed. The results therefore remain valid for the homogeneous two-field post-threshold equations. They do not establish the coupled threshold crossing, a quantum-vacuum initial ensemble, inhomogeneous tachyonic growth, quantum backreaction, nonlinear lattice convergence, a domain-wall scaling solution, relic abundance or perturbation-level quartic-fluid equivalence. Gate 4 remains **PARTIAL**; Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
 
+
+
+## 2026-11-30 two-field inhomogeneous classical lattice extension
+
+A new ptum_twofield_lattice.py solver evolves both real fields
+\(\Phi(\mathbf x,t)\) and \(\psi(\mathbf x,t)\) on a periodic cubic grid.
+The same scalar action supplies both local Euler-Lagrange equations,
+the volume-averaged energy density, and the isotropic pressure. Unlike the
+earlier prototype, \(\Phi\) is no longer constrained to be spatially
+homogeneous. Both fields have their own matched periodic Laplacian and
+forward-gradient energy, and the local \(\partial_\Phi m_{\rm eff}^2\psi^2/2\)
+force is included in the \(\Phi\) equation. The volume-averaged FRW source
+therefore includes both gradient energies and both inhomogeneous field
+kinetic energies.
+
+A deterministic \(4^3\) smoke run and regression suite are added. The
+homogeneous limit is compared directly with the previous
+ptum_lattice_waterfall.py solver. A separate two-inhomogeneous-field
+test checks finite output, expansion, nonzero gradients/variances, and
+the matched discrete RHS energy-balance identity. The smoke artifact is
+strict JSON and records the initial-condition hash and all approximation
+flags.
+
+**Claim boundary:** this is an advance in the classical nonlinear
+truncation, not a quantum result. The metric remains spatially flat FRW
+with a volume-averaged source; metric perturbations and anisotropic-stress
+backreaction are not evolved. Initial fields are caller-supplied classical
+configurations, not a renormalized vacuum ensemble. The code applies no
+vacuum subtraction or counterterms and demonstrates no continuum,
+volume, timestep, or ensemble convergence. Its RHS balance residual is
+an internal identity, while the sampled finite-difference continuity
+residual is reported separately. It does not close the quantum waterfall,
+relic, or defect-network acceptance gates.
+
+Gate 5 remains **NOT MET**. Gates 2 and 3 remain **PARTIAL**. Gate 4
+remains limited to the previously converged homogeneous post-threshold
+domain. Gate 10 remains **PARTIAL** until the exact-head CI and the
+new lattice smoke artifact are inspected.

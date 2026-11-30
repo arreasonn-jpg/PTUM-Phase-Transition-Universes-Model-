@@ -275,6 +275,32 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
 
+
+  twofield-lattice-classical-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+      - name: Install two-field lattice dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-ci.txt
+      - name: Run deterministic two-inhomogeneous-field classical lattice smoke
+        run: python ptum_twofield_lattice_smoke.py --output ptum_twofield_lattice_smoke.json
+      - name: Upload two-field lattice smoke artifact
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: ptum-twofield-classical-lattice-smoke
+          path: ptum_twofield_lattice_smoke.json
+          if-no-files-found: ignore
+          retention-days: 30
+
   class-cobaya-archive-audit:
     runs-on: ubuntu-latest
     timeout-minutes: 10

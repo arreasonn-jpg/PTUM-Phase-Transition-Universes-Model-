@@ -6500,3 +6500,184 @@ def test_prethreshold_mode_grid_convergence_fails_closed_when_band_has_invalid_w
     ] is False
     assert result["sampled_time_grid_converged"] is False
 
+
+
+def test_twofield_lattice_homogeneous_limit_matches_existing_lattice():
+    from ptum_lattice_waterfall import run_lattice_waterfall
+    from ptum_twofield_lattice import run_twofield_lattice_waterfall
+
+    params = PTUMParameters(V0=1.0e56)
+    mu = params.mu
+    phi = 0.99 * params.Phi_c
+    phi_dot = -0.005 * mu * params.Phi_c
+    psi = 0.03 * params.psi_0
+    psi_dot = 0.001 * mu * params.psi_0
+    tau = np.linspace(0.0, 0.02, 11)
+    shape = (4, 4, 4)
+
+    old = run_lattice_waterfall(
+        params,
+        Phi_initial=phi,
+        Phi_dot_initial=phi_dot,
+        psi_initial=np.full(shape, psi),
+        psi_dot_initial=np.full(shape, psi_dot),
+        box_size_over_mu=8.0,
+        tau_span=(float(tau[0]), float(tau[-1])),
+        n_output_points=len(tau),
+        rtol=1.0e-10,
+        atol=1.0e-12,
+    )
+    new = run_twofield_lattice_waterfall(
+        params,
+        Phi_initial=np.full(shape, phi),
+        Phi_dot_initial=np.full(shape, phi_dot),
+        psi_initial=np.full(shape, psi),
+        psi_dot_initial=np.full(shape, psi_dot),
+        box_size_over_mu=8.0,
+        tau_span=(float(tau[0]), float(tau[-1])),
+        n_output_points=len(tau),
+        rtol=1.0e-10,
+        atol=1.0e-12,
+    )
+
+    np.testing.assert_allclose(new["Phi"][:, 0, 0, 0], old["Phi"], rtol=2e-8)
+    np.testing.assert_allclose(new["Phi_dot"][:, 0, 0, 0], old["Phi_dot"], rtol=2e-8)
+    np.testing.assert_allclose(new["psi"][:, 0, 0, 0], old["psi"][:, 0, 0, 0], rtol=2e-8)
+    np.testing.assert_allclose(new["psi_dot"][:, 0, 0, 0], old["psi_dot"][:, 0, 0, 0], rtol=2e-8)
+    np.testing.assert_allclose(new["H"], old["H"], rtol=2e-8)
+    np.testing.assert_allclose(new["rho_total"], old["rho_total"], rtol=2e-8)
+    assert new["max_abs_rhs_energy_balance_residual_relative"] < 1.0e-11
+    assert new["spatially_inhomogeneous_Phi_evolved"] is True
+    assert new["spatially_inhomogeneous_psi_evolved"] is True
+    assert new["metric_perturbations_included"] is False
+    assert new["quantum_vacuum_seeded"] is False
+
+
+def test_twofield_lattice_discrete_energy_balance_with_both_fields_inhomogeneous():
+    from ptum_twofield_lattice import run_twofield_lattice_waterfall
+
+    params = PTUMParameters(V0=1.0e56)
+    n = 4
+    coordinate = np.arange(n, dtype=float)
+    phase = 2.0 * np.pi * coordinate / n
+    x_mode = np.cos(phase)
+    y_mode = np.cos(phase + 0.23)
+    z_mode = np.sin(phase + 0.19)
+    phi = 0.99 * params.Phi_c + 1.0e-4 * params.Phi_c * x_mode[:, None, None]
+    phi_dot = -0.005 * params.mu * params.Phi_c + 1.0e-5 * params.mu * params.Phi_c * z_mode[:, None, None]
+    psi = params.psi_0 * (0.03 * x_mode[:, None, None] + 0.01 * y_mode[None, :, None])
+    psi_dot = 0.001 * params.mu * params.psi_0 * z_mode[None, None, :]
+
+    result = run_twofield_lattice_waterfall(
+        params,
+        Phi_initial=phi,
+        Phi_dot_initial=phi_dot,
+        psi_initial=psi,
+        psi_dot_initial=psi_dot,
+        box_size_over_mu=8.0,
+        tau_span=(0.0, 0.02),
+        n_output_points=11,
+        rtol=1.0e-9,
+        atol=1.0e-11,
+    )
+
+    assert result["success"]
+    assert result["spatially_inhomogeneous_Phi_evolved"]
+    assert result["spatially_inhomogeneous_psi_evolved"]
+    assert result["backreaction_included"]
+    assert result["nonlinear_mode_coupling_included"]
+    assert result["classical_rescattering_included"]
+    assert result["volume_averaged_FRW_source"]
+    assert not result["metric_perturbations_included"]
+    assert not result["anisotropic_stress_backreaction_included"]
+    assert not result["quantum_vacuum_seeded"]
+    assert not result["vacuum_renormalized"]
+    assert not result["continuum_limit_demonstrated"]
+    assert not result["time_integrated_energy_conservation_demonstrated"]
+    assert np.all(np.isfinite(result["rho_total"]))
+    assert np.all(np.isfinite(result["pressure_total"]))
+    assert np.all(np.isfinite(result["Phi_gradient_energy_density"]))
+    assert np.all(np.isfinite(result["psi_gradient_energy_density"]))
+    assert np.max(result["Phi_gradient_energy_density"]) > 0.0
+    assert np.max(result["psi_gradient_energy_density"]) > 0.0
+    assert np.max(result["Phi_variance"]) > 0.0
+    assert np.max(result["psi_variance"]) > 0.0
+    assert np.all(np.diff(result["scale_factor"]) > 0.0)
+    assert result["max_abs_rhs_energy_balance_residual_relative"] < 1.0e-10
+
+
+def test_twofield_lattice_rejects_mismatched_nonfinite_and_underresolved_fields():
+    from ptum_twofield_lattice import run_twofield_lattice_waterfall
+
+    params = PTUMParameters(V0=1.0e56)
+    field = np.full((4, 4, 4), 0.99 * params.Phi_c)
+    velocity = np.zeros_like(field)
+    psi = np.zeros_like(field)
+    with pytest.raises(ValueError, match="identical cubic shapes"):
+        run_twofield_lattice_waterfall(
+            params,
+            Phi_initial=field,
+            Phi_dot_initial=velocity,
+            psi_initial=np.zeros((4, 4, 5)),
+            psi_dot_initial=psi,
+            box_size_over_mu=8.0,
+            tau_span=(0.0, 0.01),
+        )
+    bad = field.copy()
+    bad[0, 0, 0] = np.nan
+    with pytest.raises(ValueError, match="finite"):
+        run_twofield_lattice_waterfall(
+            params,
+            Phi_initial=bad,
+            Phi_dot_initial=velocity,
+            psi_initial=psi,
+            psi_dot_initial=psi,
+            box_size_over_mu=8.0,
+            tau_span=(0.0, 0.01),
+        )
+    with pytest.raises(ValueError, match="at least four"):
+        run_twofield_lattice_waterfall(
+            params,
+            Phi_initial=np.ones((3, 3, 3)),
+            Phi_dot_initial=np.zeros((3, 3, 3)),
+            psi_initial=np.zeros((3, 3, 3)),
+            psi_dot_initial=np.zeros((3, 3, 3)),
+            box_size_over_mu=8.0,
+            tau_span=(0.0, 0.01),
+        )
+
+
+def test_twofield_lattice_smoke_artifact_is_strict_json_and_claim_bounded():
+    import json
+    from ptum_twofield_lattice_smoke import build_twofield_lattice_smoke_report
+
+    report = build_twofield_lattice_smoke_report()
+    json.dumps(report, allow_nan=False)
+    assert report["schema"] == "ptum.twofield_classical_lattice_smoke"
+    assert report["spatially_inhomogeneous_Phi_evolved"] is True
+    assert report["spatially_inhomogeneous_psi_evolved"] is True
+    assert report["metric_perturbations_included"] is False
+    assert report["quantum_vacuum_seeded"] is False
+    assert report["vacuum_renormalized"] is False
+    assert report["physical_quantum_prediction"] is False
+    assert report["max_abs_rhs_energy_balance_residual_relative"] < 1.0e-10
+
+
+def test_twofield_lattice_manuscript_states_volume_averaged_classical_scope():
+    from pathlib import Path
+
+    source = " ".join(Path("main.tex").read_text(encoding="utf-8").split())
+    required = (
+        r"\texttt{ptum\_twofield\_lattice.py}",
+        r"\label{eq:ptum_twofield_lattice_phi}",
+        r"\label{eq:ptum_twofield_lattice_psi}",
+        r"\label{eq:ptum_twofield_lattice_friedmann}",
+        r"\label{eq:ptum_twofield_lattice_pressure}",
+        "both real fields are spatially inhomogeneous",
+        "volume-averaged FRW source",
+        "metric perturbations are not evolved",
+        "classical finite-cutoff calculation",
+        "not a renormalized quantum waterfall",
+    )
+    for phrase in required:
+        assert phrase in source

@@ -2015,3 +2015,20 @@ Artifact digests: baseline strict-JSON SHA-256 625873f9d761e6df694170c33efa02dc5
 
 The scan source files above are unchanged at the current branch head, and the exact-head scan workflow passed. The results therefore remain valid for the homogeneous two-field post-threshold equations. They do not establish the coupled threshold crossing, a quantum-vacuum initial ensemble, inhomogeneous tachyonic growth, quantum backreaction, nonlinear lattice convergence, a domain-wall scaling solution, relic abundance or perturbation-level quartic-fluid equivalence. Gate 4 remains **PARTIAL**; Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
 
+
+
+## 2026-11-30 two-field inhomogeneous lattice scope
+
+The new ptum_twofield_lattice.py implementation removes the previous
+homogeneous-\(\Phi\) restriction in the classical scalar lattice
+truncation: both \(\Phi(\mathbf x)\) and \(\psi(\mathbf x)\) are evolved
+with local nonlinear coupling and periodic gradients. The averaged
+Friedmann source includes both field gradients and kinetic terms.
+
+This does not make the lattice a quantum simulation. The spatial metric
+is still constrained to unperturbed FRW, the source is volume averaged,
+and metric perturbations/anisotropic-stress backreaction are omitted.
+Initial fields are caller-supplied classical arrays. No renormalization,
+vacuum subtraction, counterterms, continuum limit, or time-integrated
+conservation proof is claimed. The deterministic smoke artifact and
+homogeneous-limit regression are numerical engineering controls only.

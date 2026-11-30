@@ -5053,7 +5053,63 @@ records the seed, mode stability, adiabaticity diagnostics, and hashes
 of both initial arrays; the lattice solver checks this provenance but
 continues to label the subsequent evolution as classical.
 
-The prototype does not evolve $\Phi$ perturbations or the
+
+
+\paragraph{Two-field inhomogeneous classical extension.}
+The additional module \texttt{ptum\_twofield\_lattice.py} evolves both
+real fields as spatially varying configurations. With
+$\langle\cdots\rangle_V$ denoting the periodic-box average, its field
+equations are
+\begin{align}
+\ddot\Phi+3H\dot\Phi-\frac{\nabla^2\Phi}{a^2}
++V_{{\rm eff},\Phi}
++\frac12\partial_\Phi m_{\rm eff}^2(\Phi)\,\psi^2&=0,
+\label{eq:ptum_twofield_lattice_phi}\\
+\ddot\psi+3H\dot\psi-\frac{\nabla^2\psi}{a^2}
++m_{\rm eff}^2(\Phi)\psi+\lambda_\psi\psi^3&=0.
+\label{eq:ptum_twofield_lattice_psi}
+\end{align}
+The volume-averaged FRW source is computed from the same scalar action:
+\begin{align}
+3M_{\rm Pl}^2H^2
+&=\left\langle
+\frac12(\dot\Phi^2+\dot\psi^2)
++\frac{|\nabla\Phi|^2+|\nabla\psi|^2}{2a^2}
++V_{\rm eff}(\Phi)
++\frac12m_{\rm eff}^2(\Phi)\psi^2
++\frac{\lambda_\psi}{4}\psi^4
+\right\rangle_V,
+\label{eq:ptum_twofield_lattice_friedmann}\\
+p_{\rm av}
+&=\left\langle
+\frac12(\dot\Phi^2+\dot\psi^2)
+-\frac{|\nabla\Phi|^2+|\nabla\psi|^2}{6a^2}
+-V_{\rm eff}(\Phi)
+-\frac12m_{\rm eff}^2(\Phi)\psi^2
+-\frac{\lambda_\psi}{4}\psi^4
+\right\rangle_V .
+\label{eq:ptum_twofield_lattice_pressure}
+\end{align}
+The spatially averaged source retains the metric as exact spatially
+flat FRW; metric perturbations and anisotropic-stress backreaction are
+not evolved. The code evaluates the discrete energy-balance identity
+using matched periodic Laplacian/gradient operators for both fields.
+A deterministic $4^3$ smoke configuration is included in CI, and the
+homogeneous limit is regression-tested against the earlier one-field-
+inhomogeneous lattice solver.
+
+This extension adds inhomogeneous $\Phi$ dynamics and classical
+nonlinear mode coupling, but it is still a classical finite-cutoff
+calculation with caller-supplied initial fields. It does not implement
+a Hadamard quantum state, vacuum subtraction, counterterms, continuum
+or ensemble convergence, metric perturbations, SM sources, or a
+renormalized quantum waterfall. The RHS energy-balance residual is
+an internal discrete identity; the sampled finite-difference
+continuity residual is reported separately and no time-integrated
+conservation claim is made.
+
+
+The original one-field-inhomogeneous prototype does not evolve $\Phi$ perturbations or the
 SM/Higgs/fermion fields, or demonstrate lattice-spacing, volume,
 timestep, or ensemble convergence. Its nearest-neighbour wall-area
 output is a finite-grid diagnostic, not the analytic scaling area

@@ -3366,3 +3366,26 @@ Artifact digests: baseline strict-JSON SHA-256 625873f9d761e6df694170c33efa02dc5
 
 The scan source files above are unchanged at the current branch head, and the exact-head scan workflow passed. The results therefore remain valid for the homogeneous two-field post-threshold equations. They do not establish the coupled threshold crossing, a quantum-vacuum initial ensemble, inhomogeneous tachyonic growth, quantum backreaction, nonlinear lattice convergence, a domain-wall scaling solution, relic abundance or perturbation-level quartic-fluid equivalence. Gate 4 remains **PARTIAL**; Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
 
+
+
+## 2026-11-30 two-field inhomogeneous classical lattice
+
+Added ptum_twofield_lattice.py, a periodic 3-D classical solver in which
+both \(\Phi(\mathbf x,t)\) and \(\psi(\mathbf x,t)\) are inhomogeneous.
+The two field equations, averaged energy density, and isotropic pressure
+are derived from the same scalar action. The local
+\(\frac12\partial_\Phi m_{\rm eff}^2\,\psi^2\) force is retained, and the
+volume-averaged Friedmann source includes both fields' kinetic and
+gradient energies. A deterministic strict-JSON smoke runner and CI job
+are added; regression tests compare the homogeneous limit against the
+previous \(\psi\)-inhomogeneous/\(\Phi\)-homogeneous solver and check the
+two-field discrete RHS energy identity.
+
+The approximation remains classical and finite-cutoff. The metric is
+unperturbed spatially flat FRW with a volume-averaged source; metric
+perturbations and anisotropic-stress backreaction are omitted. The initial
+arrays are caller-supplied classical data, not a renormalized quantum
+vacuum. No counterterms, vacuum subtraction, continuum/volume/timestep/
+ensemble convergence, or time-integrated conservation claim is supplied.
+This does not close Gate 5 or produce relic abundance. Exact-head CI is
+required before treating the implementation as verified.
