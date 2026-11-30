@@ -3407,3 +3407,17 @@ completed successfully.
 The 50-page manuscript build exposed one overfull equation line (95.98 pt at source line 5093) and 89 underfull boxes on the final pass. The volume-averaged Friedmann and pressure equations have now been split across aligned lines without changing their algebra. A source regression checks both line breaks; exact-head LaTeX re-verification is pending.
 
 The lattice remains a caller-seeded, finite-cutoff classical scalar truncation. It does not include quantum vacuum seeds, renormalization, counterterms, metric perturbations, anisotropic-stress backreaction, SM fields, or spatial/volume/timestep/ensemble convergence. Gate 5 remains **NOT MET**; Gates 2 and 3 remain **PARTIAL**; Gate 4 remains restricted to the already-converged homogeneous post-threshold domain; Gate 10 remains **PARTIAL**.
+
+
+## 2026-11-30 exact-head re-verification of two-field lattice and manuscript equations
+
+Exact code head \`d8676182c80230ccb5df459b2949b088c5274bd2\` passed workflow
+[46401504137](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46401504137).
+
+- **260/260 Python regressions passed.** This includes the revised manuscript wording guard and a regression requiring the two volume-averaged stress equations to be line-broken.
+- The deterministic two-field classical lattice smoke passed on a \(4^3\) grid, \(L=8\,\mu^{-1}\), \(\tau\in[0,0.02]\), 11 output samples, \(rtol=10^{-9}\), \(atol=10^{-11}\), and 17 RHS evaluations. The matched discrete RHS identity residual is \(3.9653\times10^{-18}\); the sampled continuity residual is \(8.1261\times10^{-12}\). This short smoke is not a time-integrated conservation or convergence study.
+- Strict-JSON smoke SHA-256: \`6a17a607cb1783d5a795f654334bdc7cb94a0106f39ce76809790bec6f033d8f\`; smoke ZIP SHA-256: \`b6e302621af70eb80abb8cd09540e77cbf87d577f2df652f92265d84681ee453\`.
+- The pre-threshold mode-grid, bare-WKB UV, finite-band adiabatic, and CLASS/Cobaya archive-inventory jobs passed. The 100-row homogeneous waterfall scan and its two convergence jobs were skipped because the homogeneous ODE sources were unchanged.
+- The manuscript built to 50 pages. The split Friedmann/pressure equations removed the prior 95.98 pt overfull line: **zero Overfull hboxes**. The final pass still has **89 Underfull hboxes**; no final-pass unresolved references/citations or LaTeX warnings were found. PDF SHA-256: \`0e149d9176917f67a578bd1e50a095f65b270645de803e614665e8893742f4a4\`; uploaded PDF ZIP SHA-256: \`b51a4a336f7799004e135974dcb36f5d607d81c41564a6903d77cec5e1d39779\`.
+
+The two-field solver remains a finite-cutoff classical scalar truncation with caller-supplied classical initial data and a volume-averaged, unperturbed FRW metric. It has not demonstrated spatial/volume/timestep/ensemble convergence, quantum vacuum seeding, renormalization, counterterms, metric or anisotropic-stress backreaction, SM sources, or time-integrated conservation. Gate 5 remains **NOT MET**; Gates 2 and 3 remain **PARTIAL**; Gate 4 remains limited to its previously converged homogeneous post-threshold domain; Gate 10 remains **PARTIAL**.
