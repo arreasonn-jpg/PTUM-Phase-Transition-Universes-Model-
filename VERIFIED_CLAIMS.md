@@ -194,3 +194,36 @@ Scope: arithmetic consistency of the quantum numbers and sign/normalization of t
 - H_c/mu: `tests/test_hc_ratio_arithmetic.py` checks internal arithmetic only: 3.50*sqrt(1.5)=4.287 -> 4.29 and 2*4.29/3=2.86 (manuscript previously said 2.84; corrected in commit 1709935). The quoted 3.50 itself is not recomputed here.
 - Slow-roll vs Hubble-flow n_s gap: `tests/test_inflation_slowroll_gap.py` asserts the quoted range 4.9-5.8e-4 and the 1.3-1.5% r difference against `ptum_inflation_scan.json` (8 points; 7118 bytes; SHA-256 aaac8867892182f175b7d295b1290341ff423ed0389efb24bb5e3cbedb212440; force-added because `*.json` is in .gitignore; before it was tracked a clean clone failed this test, and earlier "145-147 passed" counts were working-directory results). A one-off recomputation with `compute_observables` agreed with the JSON (max relative difference 0.0).
 - CI scope: `.github/workflows/ptum-scientific-tests.yml` runs `pytest tests/test_ptum_consistency.py` only. Tests in other files are local-only unless the workflow is changed. No CI run for commits after 2026-11-15 was seen on this branch (PR #11 is open).
+
+## X6 - CLASS patch, chain recomputation, Table 3 phase (2026-12-01)
+
+Scope: local reproduction from the author's files (read-only on D:).
+No independent resampling; no physics validation of the patch.
+
+- Patch: SHA-256 370310fee44e4f84da2579960f5fa86549345d9fb6351b355aaae0276f6b71de;
+  applies to a git archive of tag v3.2.0 (aa92943e); 15/15 compared
+  source files identical to the author's build trees.
+- Author's 2026-05-02 `class` binary vs my build: TT/EE max relative
+  difference 0.0 (printed precision) at DeltaN=0, 0.1, 0.31.
+- Patched vs clean v3.2.0 at DeltaN=0: TT, EE (l<=3000) and P(k)
+  (z=0, 112 rows) difference 0.0 (printed precision).
+- l_max=5000: finite, TT>0, no errors at DeltaN=0, 0.31, 1.0.
+  This is run behaviour, not a stability proof.
+- Closure of Omega_Lambda in input.c omits Omega0_pfd:
+  H(1)/H0-1 = 1.9186e-6 (DeltaN=0.31), 6.189e-6 (DeltaN=1.0),
+  equal to Omega0_pfd/2 to three digits.
+- Initial-condition variant (pfd added to rho_r): phase change below
+  0.01 deg; does not explain the Table 3 gap.
+- Phase pfd minus free streaming, peak-position definition: 0.06-0.27
+  deg (DeltaN=0.1), 0.18-0.89 deg (0.31); Table 3 (0.45, 1.40) not
+  reproduced; definition in the paper unspecified.
+- Chains (final runs, 4 chains each): posterior means and 95% limits
+  reproduce the paper (DeltaN 95% limit 0.315 pooled, 0.297-0.332 per
+  chain); split R-hat-1 <= 0.008 (PTUM), <= 0.011 (LCDM); multivariate
+  0.013-0.022 / 0.021-0.035; ESS about 870-1050. Paper's 5e5 samples,
+  ESS 12000, R-1<0.01, rho(dN,omega_c)=-0.45 and [0,1], [0,3] prior
+  reruns are not supported (found: 0.85, +0.88 for H0 and omega_c).
+- Lowest sampled chi2 difference PTUM-LCDM +0.264 (AIC +2.264);
+  inside the per-chain spread; no best-fit run.
+- Planck+BAO production run (0.38) not converged (sampler R-1
+  0.39-0.78).

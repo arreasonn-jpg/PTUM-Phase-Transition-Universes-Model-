@@ -4495,10 +4495,7 @@ responsibility for the content of the publication.
 
 The observational predictions of PTUM are reported to be computed
 using a modified version of the Cosmic Linear Anisotropy Solving
-System (\texttt{CLASS}~v3.2.0)~\cite{Blas2011} \emph{(author-reported;
-the modified code is not yet public)}. This appendix documents the
-reported implementation; it cannot currently be used to reproduce the
-results independently.
+System (\texttt{CLASS}~v3.2.0)~\cite{Blas2011} \emph{(author-reported; the patch is in \texttt{class\_patch/}, applies to the unmodified v3.2.0 tree and was rebuilt here)}. This appendix documents the implementation as reported by the authors; independent checks are summarised in Section~\ref{app:code-availability}.
 
 \subsection{Background module}
 
@@ -4589,10 +4586,7 @@ the following checks \emph{(author-reported; the modified
 \label{app:class_validation}
 
 \textbf{Status label: reported by the authors, not independently
-reproduced;} the modified \texttt{CLASS}/\texttt{CAMB} codes and their
-outputs are not yet public, so the tests below cannot currently be
-verified by third parties. Once the code is released, the following
-validation tests are planned to ensure the robustness of the PTUM
+reproduced;} the outputs of these tests are not available, any \texttt{CAMB} implementation is not available, and the \texttt{CLASS} tests listed below were not run here, apart from the checks summarised in Section~\ref{app:code-availability}; the patch itself is in \texttt{class\_patch/}. The following validation tests are planned to ensure the robustness of the PTUM
 proxy-fluid perturbation implementation beyond the standard
 \texttt{CLASS} regression suite:
 
@@ -4789,24 +4783,9 @@ repository returned HTTP 404 through the GitHub API during the
 renamed, or otherwise inaccessible, but its contents could not be
 verified.
 
-The current repository contains a binary \texttt{PTUM.zip}, but the
-CLASS patch is not exposed as an individually reviewable source file
-in the tracked root inventory, and the archive has not been inspected
-in this review. Therefore the earlier statement that a PTUM
-\texttt{CLASS}~v3.2.0 patch is publicly available and apply-check
-verified is \textbf{unverified}. The exact patch, target CLASS commit,
-checksum, application command, and clean-tree apply log must be
-provided in an accessible source location before that claim can be
-restored.
+The \texttt{CLASS} patch is provided in \texttt{class\_patch/} (patch file, a README with the apply command, and SHA-256 checksums of the patched files). The following checks were repeated independently. The patch applies without conflicts to an unmodified \texttt{CLASS} v3.2.0 tree (commit \texttt{aa92943e}). The patched files agree with the author's build trees (15 of 15 compared files identical). The patched code builds. At \(\Delta N_{\rm fluid}=0\) it reproduces the unpatched TT and EE spectra to the printed output precision. The author's executable compiled on 2026-05-02 gives TT and EE identical to this build (difference 0.0 at printed precision) for \(\Delta N_{\rm fluid}=0\), 0.1 and 0.31. These checks show that the patch is applicable and consistent with the author's executable; they do not validate the physics of the implementation. Two properties of the source were measured. The flat closure of \(\Omega_\Lambda\) in \texttt{input.c} does not include the pfd density, so \(H(a{=}1)/H_0-1\) equals \(\Omega_{0,{\rm pfd}}/2\) to three digits (\(1.9\times10^{-6}\) at \(\Delta N_{\rm fluid}=0.31\)). The radiation density in the initial conditions omits the pfd component; adding it changes the acoustic phase by less than \(0.01^\circ\).
 
-The production-level \texttt{Cobaya} configuration files and full MCMC
-chains are not present as individually reviewable files in the current
-repository snapshot. They remain pending or external-archive items.
-Consequently, the current public package does not yet establish an
-end-to-end reproducible Bayesian pipeline. The reported observational
-constraints should be treated as author-reported until the complete
-configuration, likelihood data references, priors, chains, and
-post-processing scripts are available and independently rerun.
+The production \texttt{Cobaya} configuration files and the MCMC chains were inspected on the author's machine; they are not distributed with the repository. Posterior summaries and convergence diagnostics were recomputed from the stored chains (Section~\ref{sec:mcmc_diagnostics}). The chains were not independently resampled, and the Planck+BAO production run is not converged. The end-to-end Bayesian pipeline is therefore not reproducible from the public package, and the reported observational constraints remain author-reported until configurations, likelihood data references, chains and post-processing scripts are distributed and independently rerun.
 
 \subsection{Nonlinear lattice validation: current status}
 \label{app:lattice-status}

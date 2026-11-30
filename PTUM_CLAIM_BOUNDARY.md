@@ -505,16 +505,24 @@ Line numbers are deliberately not used (they shifted twice in this session); reg
 
 | # | Evidence source | Sections / claims (by name) | Missing from the repository | Status |
 |---|---|---|---|---|
-| 1 | Modified CLASS outputs | CMB residuals and lensing-potential figures, fluid vs free-streaming spectra and values, CLASS implementation details and Validation (appendix), exact LCDM recovery at Delta N_fluid = 0 (Discussion) | CLASS patch, .ini files, outputs | Tier 4 |
-| 2 | MCMC chains | posterior constraints Delta N_fluid < 0.38 / 0.31, dataset-split, binned maximum-posterior diagnostic, convergence diagnostics, isocurvature likelihood, H0 = 68.64, SH0ES 4.7 -> ~3.5 sigma, Delta chi2 = +0.26 and Delta AIC = 2.26 | Cobaya configs, chains, likelihood versions | Tier 4 |
-| 3 | PolyChord | Bayesian evidence Z | nested-sampling chains | Tier 4 |
+| 1 | Modified CLASS outputs | CMB residuals and lensing-potential figures, fluid vs free-streaming spectra and values, CLASS implementation details and Validation (appendix), exact LCDM recovery at Delta N_fluid = 0 (Discussion) | The CLASS output files and figures; the patch itself is in class_patch/ (local commit b3f1c91, push pending licence check) | PARTIAL: patch applies to clean v3.2.0, builds, and the author's 2026-05-02 binary gives identical TT/EE (0.0) at DeltaN=0, 0.1, 0.31; DeltaN=0 recovery of TT, EE, P(k) at printed precision; appendix claim 'Friedmann sum < 1e-12' NOT reproduced (H(1)/H0-1 = Omega0_pfd/2 = 1.9e-6 at DeltaN=0.31); figures and table values not regenerated; physics not validated |
+| 2 | MCMC chains | posterior constraints Delta N_fluid < 0.38 / 0.31, dataset-split, binned maximum-posterior diagnostic, convergence diagnostics, isocurvature likelihood, H0 = 68.64, SH0ES 4.7 -> ~3.5 sigma, Delta chi2 = +0.26 and Delta AIC = 2.26 | Cobaya YAMLs and chains exist only on the author's machine, not distributed | PARTIAL: means and limits recomputed from the stored chains (not an independent resampling); length, ESS, R-1, prior-robustness and correlation statements replaced or withdrawn; Planck+BAO (0.38) not converged; chi2 difference is a sampled-minimum difference |
+| 3 | PolyChord | Bayesian evidence Z | Nested-sampling chains and configuration | Tier 4: not examined, except that the paper's Uniform[0,3] prior statement is contradicted by the stored MCMC YAMLs ([0,0.5]) |
 | 4 | Transition / lattice code | detailed isocurvature and transfer-function subsection | lattice code, modified CLASS | Tier 4 |
 | 5 | Fisher forecasts | sigma(Delta N_fluid) 0.027 (S4) and 0.012 (HD), phase-shift S/N, sigma(r), S4/HD 3-sigma thresholds (Discussion) | Fisher code, fiducials, derivatives, covariances, foreground and delensing model | Tier 4 |
 | 6 | Analytic scan (kappa, lambda_res) | 89.6% / 95.1% shares (Dark-energy sector, Discussion, Conclusion) | the authors' scan script | PARTIAL: `ptum_de_scan_reconstruction.py` gives 89.8% / 95.3% under assumptions read from the figure (window, 1+w estimate, axes); sensitive to the window edge and parameter box; figure depth not reproduced; consistent with measuring the potential maximum, not a trajectory |
 | 7 | Mukhanov-Sasaki 200-mode spectrum | primordial spectrum | the authors' solver, raw spectra | PARTIAL: `ptum_ms_modes.py` is a re-implementation, not the authors' solver |
 | 8 | Algebra with author input | gamma(0) = 0.721813 from c = 0.3854 | provenance of c | arithmetic only |
-| 9 | Phase-shift table (Table 3) | Delta N 0.05/0.1/0.2/0.31 -> 0.23/0.45/0.89/1.40 deg | derivation | my guesses did not match all four rows; unverified |
+| 9 | Phase-shift table (Table 3) | Delta N 0.05/0.1/0.2/0.31 -> 0.23/0.45/0.89/1.40 deg | The derivation and the phase definition | NOT REPRODUCED with the patch and a peak-position definition (0.06-0.27 deg at DeltaN=0.1 and 0.18-0.89 deg at 0.31 vs table 0.45 and 1.40); definition in the text unspecified; S/N not recomputed (no Fisher code); S/N is linear in DeltaN (S4 about 15*DeltaN, HD about 30*DeltaN) |
 
 Not mapped (general statements): abstract, introduction status sentence, closing summary sentences.
 Clusters 1-5 need external code (CLASS, Cobaya, PolyChord, lattice, Fisher) and cannot be opened without it.
 Clusters 1-5 and the Table 3 row were classified from labels and snippets, not from reproduction.
+
+Update (2026-12-01): rows 1, 2, 3 and 9 were updated after the
+local checks listed in VERIFIED_CLAIMS.md, block X6. The
+sentence above that clusters 1-5 cannot be opened without
+external code no longer holds for clusters 1 and 2: the patch
+and the chains were found on the author's machine. The
+S/N values 2.8/5.2 (text) and 1.5/3.0 (table) at DeltaN=0.1
+remain unreconciled.
