@@ -2032,3 +2032,21 @@ Initial fields are caller-supplied classical arrays. No renormalization,
 vacuum subtraction, counterterms, continuum limit, or time-integrated
 conservation proof is claimed. The deterministic smoke artifact and
 homogeneous-limit regression are numerical engineering controls only.
+
+
+## 2026-11-30 exact-head two-field lattice smoke verification
+
+Commit \`e814f5d7683d48d25800dbaf67d2406868e5a14a\`; workflow
+[46401016914](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46401016914)
+completed successfully.
+
+- **260/260 Python regressions passed.**
+- The new two-field classical lattice smoke completed on a \(4^3\) periodic grid, box length \(8\,\mu^{-1}\), \(\tau\in[0,0.02]\), 11 output samples, DOP853 \(rtol=10^{-9}\), \(atol=10^{-11}\), and 17 RHS evaluations.
+- Both \(\Phi\) and \(\psi\) were spatially inhomogeneous; both gradient-energy histories and variances were finite and nonzero. The volume-averaged FRW source expanded from \(a=1\) to \(1.0000405272\).
+- The matched discrete RHS energy-balance residual was \(3.9653\times10^{-18}\); the sampled finite-difference continuity residual was \(8.1261\times10^{-12}\). These are short-interval internal/discrete diagnostics, not a time-integrated conservation or continuum proof.
+- Strict-JSON smoke artifact SHA-256: \`6a17a607cb1783d5a795f654334bdc7cb94a0106f39ce76809790bec6f033d8f\`; artifact ZIP SHA-256: \`527a4d72ea96525f087c0d0f973af37bdf81a7492df0da68b1e726df1d6f45df\`.
+- Pre-threshold mode-grid audit, bare-WKB UV audit, finite-band adiabatic oracle, CLASS/Cobaya archive inventory and LaTeX build jobs all completed successfully. The full homogeneous 100-row scan and its convergence jobs were skipped because the homogeneous simulation source was unchanged.
+
+The 50-page manuscript build exposed one overfull equation line (95.98 pt at source line 5093) and 89 underfull boxes on the final pass. The volume-averaged Friedmann and pressure equations have now been split across aligned lines without changing their algebra. A source regression checks both line breaks; exact-head LaTeX re-verification is pending.
+
+The lattice remains a caller-seeded, finite-cutoff classical scalar truncation. It does not include quantum vacuum seeds, renormalization, counterterms, metric perturbations, anisotropic-stress backreaction, SM fields, or spatial/volume/timestep/ensemble convergence. Gate 5 remains **NOT MET**; Gates 2 and 3 remain **PARTIAL**; Gate 4 remains restricted to the already-converged homogeneous post-threshold domain; Gate 10 remains **PARTIAL**.

@@ -6691,5 +6691,6 @@ def test_twofield_lattice_manuscript_states_volume_averaged_classical_scope():
         "classical finite-cutoff calculation",
         "not a renormalized quantum waterfall",
     )
+    assert source.count(r"\right.\nonumber\\") >= 2
     for phrase in required:
         assert phrase in source
