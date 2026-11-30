@@ -56,11 +56,7 @@ is $3H_*/(2\mu)\simeq25$. All indicate an overdamped benchmark, but
 the actual transition still requires the coupled background
 solution. A microscopic quartic proxy-fluid regime has not yet been
 established, so the proxy-fluid closure remains phenomenological
-pending the revised high-resolution scan and inhomogeneous dynamics. Independent verification of the plateau slow-roll predictions, the
-eight-point exact-background scan, and the 200-mode Mukhanov--Sasaki
-spectrum is provided in the accompanying repository; the Bayesian,
-BBN, and CLASS-level results remain author-reported pending public
-chains. The formulation should be read as an effective phenomenological framework rather than as a first-principles derivation of the pre-discharge background, a solution of the cosmological-constant hierarchy, or a UV completion.%
+pending the revised high-resolution scan and inhomogeneous dynamics. Independent verification of the plateau slow-roll predictions and the eight-point exact-background scan is provided in the accompanying repository; the 200-mode Mukhanov--Sasaki spectrum is author-reported, with only a partial re-implementation in the repository that depends on stated assumptions, and the Bayesian, BBN, and CLASS-level results likewise remain author-reported pending public chains. The formulation should be read as an effective phenomenological framework rather than as a first-principles derivation of the pre-discharge background, a solution of the cosmological-constant hierarchy, or a UV completion.%
 } % abstract'ın kapanış parantezi
 \PACS{
       {98.80.Cq}{Particle-theory and field-theory models of the early Universe} \and
@@ -1604,10 +1600,7 @@ GUT-adjacent regime. The EFT hierarchy is satisfied throughout the benchmark reg
 The exact homogeneous background and its Hubble-flow parameters do not
 by themselves determine the primordial scalar spectrum. A separate
 integration of the Mukhanov--Sasaki mode equation is required. The
-equations below specify that calculation; the 200-mode numerical result
-described afterwards was independently reproduced by a
-standalone DOP853 mode-by-mode integration (see the accompanying
-repository's \texttt{VERIFIED\_CLAIMS.md}, claim V6).
+equations below specify that calculation; the 200-mode numerical result described afterwards is author-reported; a partial re-implementation is described at the end of this subsection.
 
 The Mukhanov--Sasaki variable
 \(v_k=z\mathcal{R}_k\), with \(z=a\dot\Phi/H\), obeys
@@ -1646,13 +1639,13 @@ spaced modes over \(10^{-4}\leq k\leq1\ {\rm Mpc}^{-1}\) for each
 benchmark value of \(\lambda_\Phi\). They describe a nearly
 scale-invariant spectrum with a slight red tilt and no reported
 features above \(10^{-4}\). These numerical statements remain
-\emph{AUTHOR-REPORTED}: the mode solver, raw spectra, initial-condition
-files and numerical outputs are not included here. They therefore do
+\emph{AUTHOR-REPORTED}: the authors' mode solver, raw spectra, initial-condition files and numerical outputs are not included here. They therefore do
 not constitute an independently reproduced primordial-spectrum
 calculation or a CLASS/Cobaya likelihood comparison. The public
 \texttt{ptum\_inflation\_background.py} module computes homogeneous
-background and Hubble-flow quantities; it does not integrate
-Mukhanov--Sasaki mode functions.
+background and Hubble-flow quantities; it does not integrate Mukhanov--Sasaki mode functions.
+
+A separate script, \texttt{ptum\_ms\_modes.py}, with outputs in \texttt{ptum\_ms\_modes\_results.json}, integrates the curvature-perturbation mode equation in e-fold time on the exact background for 200 logarithmically spaced modes over $10^{-4}\le k\le1\,\mathrm{Mpc}^{-1}$, starting each mode from a WKB initial condition at $k/(aH)=500$. It is a re-implementation written for this repository, not the authors' solver, and it needs three inputs that the manuscript does not specify; they are assumptions here: $A_s=2.1\times10^{-9}$ to fix $V_0$, a pivot $k_*=0.05\,\mathrm{Mpc}^{-1}$, and $N_*=55$ e-folds before the end of inflation. Under these assumptions, for $\lambda_\Phi=0.02,0.05,0.1,0.2,0.5,1,2,5$, the linear coefficient of a quadratic fit of $\ln\mathcal P_{\mathcal R}$ in $\ln k$ gives a tilt that exceeds the first-order Hubble-flow $n_s$ by $3.5\times10^{-4}$ to $5.7\times10^{-4}$. This difference depends on the assumptions: for $\lambda_\Phi=0.05$ it is $6.0$, $5.1$ and $4.4\times10^{-4}$ for $N_*=50$, $55$ and $60$, and $5.0$ to $5.9\times10^{-4}$ when the $k$ window is shortened. Changing the initial-condition parameter from 500 to 1000 does not change the printed digits ($5.095\times10^{-4}$). The normalization gives $V_0^{1/4}=1.27\times10^{16}\,$GeV for $\lambda_\Phi=0.02$ and $5.8\times10^{15}\,$GeV for $\lambda_\Phi=0.2$ ($2.2\times10^{15}\,$GeV at $\lambda_\Phi=5$); this follows from the assumed $A_s$ and is not an independent check of the amplitude. The maximum deviation of $\ln\mathcal P_{\mathcal R}$ from the quadratic fit is $1.5$ to $1.7\times10^{-4}$ over the full window and falls roughly as the cube of the window length (to $2.0\times10^{-5}$ over 4.6 e-folds at $\lambda_\Phi=0.05$), as expected for a smooth cubic term; because the manuscript does not define the quantity behind ``no reported features above $10^{-4}$'', no comparison with it is made. These results neither reproduce nor replace the authors' calculation, a CLASS/Cobaya comparison, or the reported raw spectra.
 
 \section{Late-time dark sector viability}
 \label{sec:late}
