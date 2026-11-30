@@ -33,11 +33,9 @@ SHA-256 of the patched files:
     fdea1137...5d    source/input.c
     7c8634f4...22    source/perturbations.c
 
-(full 64-hex values: see the apply log of the session)
+(full 64-hex values: patched_files.sha256 in this directory)
 
-The patched tree is byte-identical (5/5 files) to the
-author's trees class_patch_build and
-class_public_pfd_perturb.
+The patched source files are byte-identical to the author's trees class_patch_build and class_public_pfd_perturb (15 of 15 compared source files).
 
 ## New parameter
 Delta_N_fluid (default 0, must be >= 0).
