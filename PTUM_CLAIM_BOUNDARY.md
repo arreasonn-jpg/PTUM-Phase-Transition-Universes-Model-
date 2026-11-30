@@ -2061,7 +2061,7 @@ Exact code head `d8676182c80230ccb5df459b2949b088c5274bd2` passed workflow
 - The deterministic two-field classical lattice smoke passed on a \(4^3\) grid, \(L=8\,\mu^{-1}\), \(\tau\in[0,0.02]\), 11 output samples, \(rtol=10^{-9}\), \(atol=10^{-11}\), and 17 RHS evaluations. The matched discrete RHS identity residual is \(3.9653\times10^{-18}\); the sampled continuity residual is \(8.1261\times10^{-12}\). This short smoke is not a time-integrated conservation or convergence study.
 - Strict-JSON smoke SHA-256: `6a17a607cb1783d5a795f654334bdc7cb94a0106f39ce76809790bec6f033d8f`; smoke ZIP SHA-256: `b6e302621af70eb80abb8cd09540e77cbf87d577f2df652f92265d84681ee453`.
 - The pre-threshold mode-grid, bare-WKB UV, finite-band adiabatic, and CLASS/Cobaya archive-inventory jobs passed. The 100-row homogeneous waterfall scan and its two convergence jobs were skipped because the homogeneous ODE sources were unchanged.
-- The manuscript built to 50 pages. The split Friedmann/pressure equations removed the prior 95.98 pt overfull line: **zero Overfull hboxes**. The final pass still has **89 Underfull hboxes**; no final-pass unresolved references/citations or LaTeX warnings were found. PDF SHA-256: `0e149d9176917f67a578bd1e50a095f65b270645de803e614665e8893742f4a4`; uploaded PDF ZIP SHA-256: `b51a4a336f7799004e135974dcb36f5d607d81c41564a6903d77cec5e1d39779`.
+- The manuscript built to 50 pages. The split Friedmann/pressure equations removed the prior 95.98 pt overfull line: **zero Overfull hboxes**. The final pass still has **89 Underfull hboxes**; no unresolved references/citations or other `LaTeX Warning:` messages; the 89 Underfull hbox diagnostics remain were found. PDF SHA-256: `0e149d9176917f67a578bd1e50a095f65b270645de803e614665e8893742f4a4`; uploaded PDF ZIP SHA-256: `b51a4a336f7799004e135974dcb36f5d607d81c41564a6903d77cec5e1d39779`.
 
 The two-field solver remains a finite-cutoff classical scalar truncation with caller-supplied classical initial data and a volume-averaged, unperturbed FRW metric. It has not demonstrated spatial/volume/timestep/ensemble convergence, quantum vacuum seeding, renormalization, counterterms, metric or anisotropic-stress backreaction, SM sources, or time-integrated conservation. Gate 5 remains **NOT MET**; Gates 2 and 3 remain **PARTIAL**; Gate 4 remains limited to its previously converged homogeneous post-threshold domain; Gate 10 remains **PARTIAL**.
 
@@ -2070,7 +2070,7 @@ The two-field solver remains a finite-cutoff classical scalar truncation with ca
 
 Documentation-head commit `9e2262e1d8419fd5df42461ded699268abda92aa` passed
 workflow [46401865336](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46401865336).
-The workflow repeated **260/260 Python tests**, the four-trajectory two-scale smoke, two-field lattice smoke, pre-threshold finite-band audit, bare-WKB UV audit, finite-band adiabatic oracle, CLASS/Cobaya archive inventory and 50-page manuscript build. All executed jobs passed; the 100-row homogeneous waterfall and its convergence jobs were skipped because their source equations were unchanged. The final LaTeX pass retained **zero Overfull hboxes**, **89 Underfull hboxes**, and no final-pass unresolved references/citations or LaTeX warnings.
+The workflow repeated **260/260 Python tests**, the four-trajectory two-scale smoke, two-field lattice smoke, pre-threshold finite-band audit, bare-WKB UV audit, finite-band adiabatic oracle, CLASS/Cobaya archive inventory and 50-page manuscript build. All executed jobs passed; the 100-row homogeneous waterfall and its convergence jobs were skipped because their source equations were unchanged. The final LaTeX pass retained **zero Overfull hboxes**, **89 Underfull hboxes**, and no unresolved references/citations or other `LaTeX Warning:` messages; the 89 Underfull hbox diagnostics remain.
 
 This is a documentation-head reproducibility check; the two-field lattice's scientific scope remains exactly as stated above. Gate 5 remains **NOT MET** and the overall project is not 10/10.
 
@@ -2083,9 +2083,21 @@ workflow [46402183589](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Un
 pre-threshold mode-grid audit, bare-WKB UV audit, finite-band adiabatic
 audit, CLASS/Cobaya archive inventory, and 50-page LaTeX build all passed.
 The final LaTeX pass had zero Overfull hboxes, 89 Underfull hboxes, and
-no final-pass unresolved references/citations or warnings. The full
+no unresolved references/citations or other `LaTeX Warning:` messages; the 89 Underfull hbox diagnostics remain. The full
 100-row homogeneous scan and its convergence jobs were skipped because
 the corresponding ODE sources were unchanged.
 
 This verifies the documentation-only head; it does not add new physical
 evidence beyond the classical two-field smoke described above.
+
+
+## 2026-11-30 final documentation-head CI status
+
+The previous documentation head `5f3ad06deb7a166b16d3199497864003e30bcd57`
+passed workflow [46402441304](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46402441304):
+260/260 Python tests and all executed smoke/audit/build jobs passed. The
+full 100-row homogeneous scan and its convergence jobs were skipped because
+their ODE sources were unchanged. The manuscript remains 50 pages with
+zero Overfull hboxes and 89 Underfull hbox diagnostics; no unresolved
+references/citations or other `LaTeX Warning:` messages remain.
+
