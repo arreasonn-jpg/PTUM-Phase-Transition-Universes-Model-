@@ -5056,8 +5056,8 @@ continues to label the subsequent evolution as classical.
 
 
 \paragraph{Two-field inhomogeneous classical extension.}
-The additional module \texttt{ptum\_twofield\_lattice.py} evolves both
-real fields as spatially varying configurations. With
+The additional module \texttt{ptum\_twofield\_lattice.py} treats both
+real fields are spatially inhomogeneous configurations on a periodic grid. With
 $\langle\cdots\rangle_V$ denoting the periodic-box average, its field
 equations are
 \begin{align}
@@ -5092,7 +5092,8 @@ p_{\rm av}
 \end{align}
 The spatially averaged source retains the metric as exact spatially
 flat FRW; metric perturbations and anisotropic-stress backreaction are
-not evolved. The code evaluates the discrete energy-balance identity
+Metric perturbations are not evolved, and anisotropic-stress backreaction
+is omitted. The code evaluates the discrete energy-balance identity
 using matched periodic Laplacian/gradient operators for both fields.
 A deterministic $4^3$ smoke configuration is included in CI, and the
 homogeneous limit is regression-tested against the earlier one-field-
@@ -5100,10 +5101,10 @@ inhomogeneous lattice solver.
 
 This extension adds inhomogeneous $\Phi$ dynamics and classical
 nonlinear mode coupling, but it is still a classical finite-cutoff
-calculation with caller-supplied initial fields. It does not implement
+classical finite-cutoff calculation with caller-supplied initial fields.
+This is not a renormalized quantum waterfall. It does not implement
 a Hadamard quantum state, vacuum subtraction, counterterms, continuum
-or ensemble convergence, metric perturbations, SM sources, or a
-renormalized quantum waterfall. The RHS energy-balance residual is
+or ensemble convergence, metric perturbations, or SM sources. The RHS energy-balance residual is
 an internal discrete identity; the sampled finite-difference
 continuity residual is reported separately and no time-integrated
 conservation claim is made.

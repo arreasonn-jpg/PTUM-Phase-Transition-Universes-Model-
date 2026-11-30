@@ -6563,10 +6563,22 @@ def test_twofield_lattice_discrete_energy_balance_with_both_fields_inhomogeneous
     x_mode = np.cos(phase)
     y_mode = np.cos(phase + 0.23)
     z_mode = np.sin(phase + 0.19)
-    phi = 0.99 * params.Phi_c + 1.0e-4 * params.Phi_c * x_mode[:, None, None]
-    phi_dot = -0.005 * params.mu * params.Phi_c + 1.0e-5 * params.mu * params.Phi_c * z_mode[:, None, None]
-    psi = params.psi_0 * (0.03 * x_mode[:, None, None] + 0.01 * y_mode[None, :, None])
-    psi_dot = 0.001 * params.mu * params.psi_0 * z_mode[None, None, :]
+    phi = np.broadcast_to(
+        0.99 * params.Phi_c + 1.0e-4 * params.Phi_c * x_mode[:, None, None],
+        (n, n, n),
+    ).copy()
+    phi_dot = np.broadcast_to(
+        -0.005 * params.mu * params.Phi_c + 1.0e-5 * params.mu * params.Phi_c * z_mode[:, None, None],
+        (n, n, n),
+    ).copy()
+    psi = np.broadcast_to(
+        params.psi_0 * (0.03 * x_mode[:, None, None] + 0.01 * y_mode[None, :, None]),
+        (n, n, n),
+    ).copy()
+    psi_dot = np.broadcast_to(
+        0.001 * params.mu * params.psi_0 * z_mode[None, None, :],
+        (n, n, n),
+    ).copy()
 
     result = run_twofield_lattice_waterfall(
         params,
@@ -6618,7 +6630,7 @@ def test_twofield_lattice_rejects_mismatched_nonfinite_and_underresolved_fields(
             params,
             Phi_initial=field,
             Phi_dot_initial=velocity,
-            psi_initial=np.zeros((4, 4, 5)),
+            psi_initial=np.zeros((6, 6, 6)),
             psi_dot_initial=psi,
             box_size_over_mu=8.0,
             tau_span=(0.0, 0.01),

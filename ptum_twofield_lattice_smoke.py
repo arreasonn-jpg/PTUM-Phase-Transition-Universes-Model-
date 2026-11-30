@@ -21,19 +21,27 @@ def build_twofield_lattice_smoke_report() -> dict[str, object]:
     x_mode = np.cos(phase)
     y_mode = np.cos(phase + 0.31)
     z_mode = np.sin(phase + 0.17)
-    phi = (
+    phi = np.broadcast_to(
         0.99 * params.Phi_c
-        + 1.0e-4 * params.Phi_c * x_mode[:, None, None]
-    )
-    phi_dot = (
+        + 1.0e-4 * params.Phi_c * x_mode[:, None, None],
+        (n, n, n),
+    ).copy()
+    phi_dot = np.broadcast_to(
         -0.005 * params.mu * params.Phi_c
-        + 1.0e-5 * params.mu * params.Phi_c * z_mode[:, None, None]
-    )
-    psi = params.psi_0 * (
-        0.03 * x_mode[:, None, None]
-        + 0.01 * y_mode[None, :, None]
-    )
-    psi_dot = 0.001 * params.mu * params.psi_0 * z_mode[None, None, :]
+        + 1.0e-5 * params.mu * params.Phi_c * z_mode[:, None, None],
+        (n, n, n),
+    ).copy()
+    psi = np.broadcast_to(
+        params.psi_0 * (
+            0.03 * x_mode[:, None, None]
+            + 0.01 * y_mode[None, :, None]
+        ),
+        (n, n, n),
+    ).copy()
+    psi_dot = np.broadcast_to(
+        0.001 * params.mu * params.psi_0 * z_mode[None, None, :],
+        (n, n, n),
+    ).copy()
 
     digest = hashlib.sha256()
     for values in (phi, phi_dot, psi, psi_dot):
