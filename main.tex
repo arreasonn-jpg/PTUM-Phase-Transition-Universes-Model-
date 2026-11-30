@@ -271,6 +271,7 @@ The fuel sector is
 \mathcal{L}_{\rm fuel}
 =-\tfrac{1}{2}g^{\mu\nu}\partial_\mu\Phi\partial_\nu\Phi
 -V_{\rm eff}(\Phi),
+\label{eq:tbl_Lfuel}
 \end{equation}
 with
 \begin{equation}
@@ -365,12 +366,14 @@ The dark-matter sector is
 =-\tfrac{1}{2}g^{\mu\nu}\partial_\mu\chi\partial_\nu\chi
 -\tfrac{1}{2}m_\chi^2\chi^2
 -g_{\rm DM}\chi^2\Phi_{\rm res}^2,
+\label{eq:tbl_LDM}
 \end{equation}
 and the dark-energy sector is
 \begin{equation}
 \mathcal{L}_{\rm DE}
 =-\tfrac{1}{2}g^{\mu\nu}\partial_\mu\Phi_{\rm res}\partial_\nu\Phi_{\rm res}
 -W(\Phi_{\rm res}),
+\label{eq:tbl_LDE}
 \end{equation}
 with
 \begin{equation}
@@ -1808,8 +1811,7 @@ The discharge energy distributes into four sectors: SM radiation
 (dominant), dark matter \(\chi\), pfd \(\psi\), and residual dark
 energy \(\Phi_{\rm res}\). The pfd fraction relative to radiation is
 \begin{equation}
-\frac{\rho_\psi}{\rho_{\rm rad}}
-=\frac{\Delta N_{\rm fluid}}{N_{\rm eff}^{\rm std}}
+\frac{\rho_\psi}{\rho_{\rm rad}} \label{eq:tbl_dNfluid} =\frac{\Delta N_{\rm fluid}}{N_{\rm eff}^{\rm std}}
 \sim3\text{--}11\%
 \quad(0.10\le\Delta N_{\rm fluid}\le0.31),
 \end{equation}
@@ -4653,24 +4655,24 @@ Equation & Quantity & Dimensions \\
 \hline\noalign{\smallskip}
 Symbol & Meaning & First appearance \\
 \noalign{\smallskip}\hline\noalign{\smallskip}
-\(\Phi\) & Fuel field (inflaton/discharge trigger) & Eq.~(1) \\
-\(\psi\) & Proxy field (pfd dark radiation) & Eq.~(2) \\
-\(\chi\) & Dark matter candidate & Eq.~(3) \\
-\(\Phi_{\rm res}\) & Residual dark energy field & Eq.~(4) \\
-\(V_0\) & Inflationary plateau height & Eq.~(1) \\
-\(\lambda\) & Fuel potential shape parameter & Eq.~(1) \\
+\(\Phi\) & Fuel field (inflaton/discharge trigger) & Eq.~\eqref{eq:tbl_Lfuel} \\
+\(\psi\) & Proxy field (pfd dark radiation) & Eq.~\eqref{eq:lact} \\
+\(\chi\) & Dark matter candidate & Eq.~\eqref{eq:tbl_LDM} \\
+\(\Phi_{\rm res}\) & Residual dark energy field & Eq.~\eqref{eq:tbl_LDE} \\
+\(V_0\) & Inflationary plateau height & Eq.~\eqref{eq:fuelpot} \\
+\(\lambda\) & Fuel potential shape parameter & Eq.~\eqref{eq:fuelpot} \\
 \(E_{\rm th}\) & Discharge threshold energy & Eq.~(7) \\
 \(\alpha\) & Threshold coupling & Eq.~(7) \\
-\(\Delta N_{\rm fluid}\) & Effective pfd fluid degrees of freedom & Eq.~(10) \\
-\(w\) & Equation of state parameter & Sec.~3.1 \\
-\(c_s^2\) & Sound speed squared & Sec.~3.1 \\
-\(\sigma\) & Anisotropic stress & Sec.~3.1 \\
+\(\Delta N_{\rm fluid}\) & Effective pfd fluid degrees of freedom & Eq.~\eqref{eq:tbl_dNfluid} \\
+\(w\) & Equation of state parameter & Eq.~\eqref{eq:pfd_signature} \\
+\(c_s^2\) & Sound speed squared & Eq.~\eqref{eq:pfd_signature} \\
+\(\sigma\) & Anisotropic stress & Eq.~\eqref{eq:pfd_signature} \\
 \(c_a^2\) & Adiabatic sound speed & Sec.~\ref{sec:tbl_4_1_3} \\
 \(c_{\rm eff}^2\) & Effective sound speed & Sec.~\ref{sec:tbl_4_1_3} \\
 \(Q_i\) & Background energy transfer rate & Sec.~\ref{sec:energy_momentum_conservation} \\
 \(Q_i^\nu\) & Covariant energy-momentum transfer & Sec.~\ref{sec:energy_momentum_conservation} \\
-\(\gamma(z)\) & Dark energy fraction & Eq.~(15) \\
-\(c\) & \(\rho_{\rm DM,0}/\rho_{\rm DE,0}\) & Eq.~(15) \\
+\(\gamma(z)\) & Dark energy fraction & Eq.~\eqref{eq:gamma} \\
+\(c\) & \(\rho_{\rm DM,0}/\rho_{\rm DE,0}\) & Eq.~\eqref{eq:gamma} \\
 \(n_s\) & Scalar spectral index & Sec.~\ref{sec:tbl_2_1} \\
 \(r\) & Tensor-to-scalar ratio & Sec.~\ref{sec:tbl_2_1} \\
 \(f_{\rm NL}\) & Non-Gaussianity parameter & Sec.~\ref{sec:tbl_2_2} \\
