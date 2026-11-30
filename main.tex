@@ -5056,8 +5056,9 @@ continues to label the subsequent evolution as classical.
 
 
 \paragraph{Two-field inhomogeneous classical extension.}
-The additional module \texttt{ptum\_twofield\_lattice.py} treats both
-real fields are spatially inhomogeneous configurations on a periodic grid. With
+The additional module \texttt{ptum\_twofield\_lattice.py} evolves
+both real fields on a periodic grid. Both real fields are spatially
+inhomogeneous in this extension. With
 $\langle\cdots\rangle_V$ denoting the periodic-box average, its field
 equations are
 \begin{align}
@@ -5090,8 +5091,8 @@ p_{\rm av}
 \right\rangle_V .
 \label{eq:ptum_twofield_lattice_pressure}
 \end{align}
-The volume-averaged source is used on a spatially flat FRW background.
-Metric perturbations are not evolved, and anisotropic-stress backreaction
+The volume-averaged source is used on a spatially flat FRW background;
+metric perturbations are not evolved, and anisotropic-stress backreaction
 is omitted. The code evaluates the discrete energy-balance identity
 using matched periodic Laplacian/gradient operators for both fields.
 A deterministic $4^3$ smoke configuration is included in CI, and the
