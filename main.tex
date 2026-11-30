@@ -3172,53 +3172,78 @@ that sector and not a statistical preference over \(\Lambda\)CDM.
 
 \subsubsection{MCMC convergence diagnostics}
 \label{sec:mcmc_diagnostics}
-
-The authors report that all PTUM MCMC chains were run with
-\texttt{Cobaya} using the Metropolis-Hastings sampler with adaptive
-proposal covariance \emph{(author-reported; chains not yet public)}.
-The following convergence diagnostics are reported for the production
-chains:
-
+The PTUM chains were run with \texttt{Cobaya} using the
+Metropolis--Hastings sampler with a learned proposal covariance.
+The chain files behind the P+L+B+S PTUM result, the
+\(\Lambda\)CDM reference and the P+B row of
+Table~\ref{tab:datasplit} were re-analysed in this revision
+(multiplicity weights expanded; first 30\% of each chain discarded
+unless stated otherwise). The numbers below are recomputed from the
+stored chains with a simple independent script. They are not an
+independent resampling of the posterior, and the chain files are
+not yet part of the repository.
 \begin{itemize}
-\item \textbf{Number of chains:} 4 independent chains per dataset
-      combination.
-\item \textbf{Chain length:} 500,000 samples per chain after
-      burn-in, giving 2,000,000 total samples.
-\item \textbf{Gelman-Rubin \(R-1\) statistic:} \(R-1 < 0.01\) for
-      all parameters including \(\Delta N_{\rm fluid}\), \(\omega_c\),
-      \(H_0\), \(n_s\), and \(\tau_{\rm reio}\). The maximum
-      \(R-1\) across all parameters is \(0.006\).
-\item \textbf{Effective sample size (ESS):} Minimum ESS \(> 5000\)
-      for all parameters. For \(\Delta N_{\rm fluid}\), ESS
-      \(\approx 12,000\) (combined chains).
-\item \textbf{Autocorrelation time:} Mean autocorrelation length
-      \(\tau_{\rm ac} \approx 40\) samples for \(\Delta N_{\rm fluid}\),
-      \(\tau_{\rm ac} \approx 25\) for standard \(\Lambda\)CDM parameters.
-\item \textbf{Burn-in:} First 100,000 samples discarded per chain
-      based on visual inspection of trace plots and the
-      \texttt{Cobaya} built-in convergence criteria.
-\item \textbf{Trace plots:} All chains show good mixing with no
-      visible trends or stuck regions. The \(\Delta N_{\rm fluid}\)
-      parameter explores the full prior range \([0, 3]\) efficiently.
-\item \textbf{Parameter correlations:} The main degeneracy is
-      between \(\Delta N_{\rm fluid}\) and \(H_0\) (correlation
-      coefficient \(\rho \approx 0.65\)), and between
-      \(\Delta N_{\rm fluid}\) and \(\omega_c\) (\(\rho \approx
-      -0.45\)). These are well-resolved by the chains.
-\item \textbf{Prior sensitivity:} Chains were re-run with
-      Uniform\([0,0.5]\), Uniform\([0,1]\), and Uniform\([0,3]\)
-      priors on \(\Delta N_{\rm fluid}\). The posterior constraints
-      are stable across all priors (95\% CL upper limit varies by
-      \(<0.08\)), confirming the result is data-driven.
+\item \textbf{Chain length:} four chains per family. Each stored
+      chain of the final PTUM and \(\Lambda\)CDM runs holds
+      \(5.3\)--\(7.3\times10^{3}\) rows (total multiplicity about
+      \(10^{4}\)--\(1.8\times10^{4}\)), and each P+B chain about
+      \(1.2\)--\(1.6\times10^{3}\) rows. An earlier version of this
+      section quoted \(5\times10^{5}\) samples per chain; that
+      figure is not supported by the stored chains.
+\item \textbf{Stopping criterion:} none of the logs reports that the
+      sampler's convergence criterion (\(R-1<0.02\)) was reached,
+      and each of the eight final-run logs records a manual keyboard
+      interruption. The last values of the sampler's own \(R-1\)
+      in the progress files are 0.050--0.064 (PTUM),
+      0.031--0.067 (\(\Lambda\)CDM) and 0.39--0.78 (P+B).
+\item \textbf{Own diagnostics:} the split-chain \(\hat R-1\) of the
+      individual parameters (30\% burn-in) is at most 0.008 (PTUM)
+      and 0.011 (\(\Lambda\)CDM) for the final runs and reaches 0.06
+      for the P+B chains. The multivariate split statistic (largest
+      eigenvalue, own implementation, not the \texttt{Cobaya}
+      routine) is 0.013--0.022 (PTUM) and 0.021--0.035
+      (\(\Lambda\)CDM), depending on burn-in. A bound
+      \(R-1<0.01\) is therefore not demonstrated.
+\item \textbf{Effective sample size:} about \(0.9\)--\(1.2\times10^{3}\)
+      per parameter for the final runs (\(\approx 960\) for
+      \(\Delta N_{\rm fluid}\)) and \(130\)--\(180\) for the P+B
+      chains (autocorrelation estimator cut at 0.05). This
+      corresponds to integrated autocorrelation lengths of order 40
+      samples for \(\Delta N_{\rm fluid}\) and 27 for the
+      \(\Lambda\)CDM parameters.
+\item \textbf{Posterior summaries:} the means and standard deviations
+      of \(\omega_b\), \(\omega_{\rm cdm}\), \(n_s\),
+      \(\tau_{\rm reio}\) and \(H_0\) quoted above, and the 95\%
+      limits \(\Delta N_{\rm fluid}<0.31\) (P+L+B+S) and
+      \(0.38\) (P+B), are reproduced from the stored chains
+      (0.315 and 0.383 without burn-in). The \(H_0\) interval is the
+      mean with 68\% highest-posterior-density bounds
+      (\(-0.84/+0.57\) without burn-in, \(-0.88/+0.52\) with 30\%
+      burn-in). The single-chain 95\% limits of the four final
+      chains range over 0.30--0.33 (0.35--0.43 for P+B), so the
+      second digit of these bounds is not statistically secure. A
+      further single-chain file labelled Planck+BAO gives 0.26.
+\item \textbf{Parameter correlations:} the weighted correlation
+      coefficients are \(\rho(\Delta N_{\rm fluid},H_0)=0.85\),
+      \(\rho(\Delta N_{\rm fluid},\omega_{\rm cdm})=+0.88\) and
+      \(\rho(\Delta N_{\rm fluid},n_s)=0.18\). Earlier values
+      (0.65 and \(-0.45\)) were not reproduced. The positive
+      \(\omega_{\rm cdm}\) correlation has the sign expected when the
+      epoch of matter--radiation equality is held fixed.
+\item \textbf{Prior:} in the six configuration files examined,
+      \(\Delta N_{\rm fluid}\) has a uniform prior on \([0,0.5]\).
+      The largest sampled value is 0.498 and 0.3--0.5\% of the
+      posterior weight lies above 0.45. Reruns with priors
+      \([0,1]\) or \([0,3]\) were not found, so the earlier
+      statements of prior independence and of a prior range
+      \([0,3]\) are withdrawn. The 95\% limit may depend weakly on
+      the truncation at 0.5.
+\item \textbf{Trace plots and burn-in:} trace plots were not
+      re-examined. The 30\% burn-in used above replaces the earlier
+      statement that the first \(10^{5}\) samples were discarded.
 \end{itemize}
-
-The chains are reported to satisfy all standard convergence criteria
-and the reported constraints are robust \emph{(author-reported; the
-chains are not yet public and these diagnostics cannot currently be
-independently checked)}. The full chains and \texttt{Cobaya}
-configuration files will be released in the reproducibility package
-(see Section~\ref{app:code-availability}).
-
+The chains and configuration files are not yet distributed with the
+repository; see Section~\ref{app:code-availability}.
 \subsection{Cosmological tensions}
 
 PTUM shifts \(H_0\) upward by
