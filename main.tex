@@ -1664,6 +1664,21 @@ the authors; the scan script is part of the pending public release)}.
 In 89.6\% of the scanned parameter space there exists a field value giving
 \(1+w_{\rm DE}<0.01\), and in 95.1\% there exists one giving
 \(1+w_{\rm DE}<0.05\).
+\emph{Reconstruction under stated assumptions.}
+The script \texttt{ptum\_de\_scan\_reconstruction.py} is not the authors' scan.
+It assumes (read from the figure, not from the text) a logarithmic grid
+\(10^{-2}\)--\(10^{1}\) in both parameters, a field window
+\(0.24\lesssim\Phi_{\rm res}\lesssim3.0\), the slow-roll estimate
+\(1+w_{\rm DE}\simeq\tfrac13(W'/W)^2\) in units \(M_{\rm Pl}=1\), no cosine term,
+and the field value \(\Phi_{\rm max}=\sqrt{\ln(1+\lambda_{\rm res}/\kappa)/\lambda_{\rm res}}\)
+clipped to the window. It gives 89.8\% and 95.3\%. These shares move by
+5--6 points if the upper window edge is changed by \(\pm0.5\) and by about
+15 points if the lower parameter bound is \(10^{-3}\), and the depth of the
+left-panel values is not reproduced. In our reading of the right panel the plotted field value
+coincides with \(\Phi_{\rm max}\) (median relative difference 2\%). At
+\(\Phi_{\rm max}\) one has \(W'=0\), an unstable maximum where a static field has
+\(1+w=0\); the statistic is therefore consistent with measuring whether this maximum
+lies in the window, and it does not show that a trajectory reaches it.
 
 \begin{figure}[t]
 \centering
