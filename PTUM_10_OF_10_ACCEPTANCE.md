@@ -3093,8 +3093,24 @@ The two-field solver remains a finite-cutoff classical scalar truncation with ca
 
 ## 2026-11-30 documentation-head CI verification
 
-Documentation-head commit \`9e2262e1d8419fd5df42461ded699268abda92aa\` passed
+Documentation-head commit `9e2262e1d8419fd5df42461ded699268abda92aa` passed
 workflow [46401865336](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46401865336).
 The workflow repeated **260/260 Python tests**, the four-trajectory two-scale smoke, two-field lattice smoke, pre-threshold finite-band audit, bare-WKB UV audit, finite-band adiabatic oracle, CLASS/Cobaya archive inventory and 50-page manuscript build. All executed jobs passed; the 100-row homogeneous waterfall and its convergence jobs were skipped because their source equations were unchanged. The final LaTeX pass retained **zero Overfull hboxes**, **89 Underfull hboxes**, and no final-pass unresolved references/citations or LaTeX warnings.
 
 This is a documentation-head reproducibility check; the two-field lattice's scientific scope remains exactly as stated above. Gate 5 remains **NOT MET** and the overall project is not 10/10.
+
+
+## 2026-11-30 follow-up documentation-head verification
+
+Documentation head `3857a58969ae941621a363aa8e20c965fca12c0d` passed
+workflow [46402183589](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46402183589):
+**260/260 Python tests**, the two-scale and two-field lattice smoke jobs,
+pre-threshold mode-grid audit, bare-WKB UV audit, finite-band adiabatic
+audit, CLASS/Cobaya archive inventory, and 50-page LaTeX build all passed.
+The final LaTeX pass had zero Overfull hboxes, 89 Underfull hboxes, and
+no final-pass unresolved references/citations or warnings. The full
+100-row homogeneous scan and its convergence jobs were skipped because
+the corresponding ODE sources were unchanged.
+
+This verifies the documentation-only head; it does not add new physical
+evidence beyond the classical two-field smoke described above.
