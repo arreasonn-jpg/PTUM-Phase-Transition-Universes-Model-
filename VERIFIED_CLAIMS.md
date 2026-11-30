@@ -227,3 +227,12 @@ No independent resampling; no physics validation of the patch.
   inside the per-chain spread; no best-fit run.
 - Planck+BAO production run (0.38) not converged (sampler R-1
   0.39-0.78).
+- Background, patched CLASS, DeltaN=0.31 pfd vs N_ur=3.354 free
+  streaming: max |H_pfd/H_fs-1| 1.9e-6 (z<1), 5.9e-7 (1<z<1000),
+  2e-13 (1e3<z<1e6), 0 above.
+- l_max=5000, DeltaN=0,0.2,...,1.0: no errors, finite, TT>0;
+  TT/TT(0) at l>2000: 0.978-1.086 (0.2) up to 0.912-1.423 (1.0).
+  Run behaviour only.
+- No PolyChord file among 249 yaml/py/sh/md/log/txt files of the
+  author's directory (CLASS source trees excluded); only mcmc
+  samplers in 26 input.yaml files.

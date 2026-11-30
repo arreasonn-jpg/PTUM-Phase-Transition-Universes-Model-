@@ -3894,7 +3894,7 @@ not yet public)}
 \cite{Handley2015a,Handley2015b} via the \texttt{Cobaya} interface.
 The nested sampling runs used 2000 live points with a stopping
 criterion of \(\Delta\ln\mathcal{Z} < 0.01\). The prior volumes
-were reported to be identical to the MCMC priors: flat priors on all standard cosmological parameters and Uniform\([0,3]\) on \(\Delta N_{\rm fluid}\) \emph{(author-reported; the stored MCMC configurations use Uniform\([0,0.5]\); PolyChord configurations and outputs were not examined here, so the quoted \([0,3]\) is not supported)}.
+were reported to be identical to the MCMC priors: flat priors on all standard cosmological parameters and Uniform\([0,3]\) on \(\Delta N_{\rm fluid}\) \emph{(author-reported; the stored MCMC configurations use Uniform\([0,0.5]\); no PolyChord configuration, output or script was found among 249 yaml, py, sh, md, log and txt files in the author's working directory, so the quoted \([0,3]\) is not supported)}.
 
 The log-evidence values are:
 \begin{align}
@@ -4558,8 +4558,7 @@ closure that defines the PTUM proxy-fluid discriminator.
 \subsection{Validation}
 
 The authors report that the implementation has been validated through
-the following checks \emph{(author-reported; the modified
-\texttt{CLASS} code is not yet public)}:
+the following checks \emph{(author-reported)}; the independent status of each item is given after the list:
 
 \begin{enumerate}
 \item \textbf{$\Lambda$CDM recovery:} Setting
@@ -4580,6 +4579,48 @@ the following checks \emph{(author-reported; the modified
       $\Delta N_{\rm eff}$ spectrum in the expected manner:
       identical background evolution but suppressed phase shift
       in $C_\ell^{TT}$ due to $\sigma=0$.
+\end{enumerate}
+
+\paragraph{Independent status of the four checks.}
+The following was measured with the patch in \texttt{class\_patch/},
+built from the unmodified v3.2.0 tree (unlensed spectra, one
+fiducial parameter set).
+\begin{enumerate}
+\item \(\Lambda\)CDM recovery: reproduced for TT and EE
+      (\(\ell\le3000\)) and for the matter power spectrum at
+      \(z=0\) (112 output rows). The maximum relative difference is
+      0.0 at the printed output precision; ``machine precision''
+      was not tested because the output files carry a limited
+      number of digits.
+\item Background consistency: not reproduced as stated. With the
+      flat closure of \(\Omega_\Lambda\) in \texttt{input.c},
+      which omits the pfd density,
+      \(H(a{=}1)/H_0-1=\Omega_{0,{\rm pfd}}/2\), that is
+      \(1.9\times10^{-6}\) at \(\Delta N_{\rm fluid}=0.31\) and
+      \(6.2\times10^{-6}\) at \(\Delta N_{\rm fluid}=1\). This is a
+      different diagnostic from the sum of the density parameters,
+      which was not evaluated. The size is far below the posterior
+      width of \(H_0\) (about 1\%).
+\item Stability: for \(\Delta N_{\rm fluid}=0,0.2,\ldots,1.0\) with
+      \(\ell_{\max}=5000\), all runs completed without error with
+      finite output and \(C_\ell^{TT}>0\). At \(\ell>2000\) the
+      ratio to the \(\Delta N_{\rm fluid}=0\) spectrum lies between
+      0.91 and 1.42 at \(\Delta N_{\rm fluid}=1\). This describes run
+      behaviour only; no accuracy-setting or convergence test was
+      made, so the absence of numerical instabilities is not
+      demonstrated beyond this.
+\item Comparison with free-streaming radiation: the comparison was
+      made against \(N_{\rm ur}\) increased by \(\Delta N\), not
+      against the \texttt{ncdm} module. For
+      \(\Delta N_{\rm fluid}=0.31\) the relative difference in
+      \(H(z)\) is \(1.9\times10^{-6}\) at \(z<1\),
+      \(5.9\times10^{-7}\) for \(1<z<1000\) and below
+      \(3\times10^{-13}\) above, so the background is identical at
+      this level for this one value. The TT spectra differ by at most
+      1.0\% (\(\Delta N=0.1\)) and 3.1\% (\(\Delta N=0.31\)). The
+      magnitudes of the peak shifts are given in the paragraph on the
+      independent check of the phase shifts; their direction was not
+      compared with the \(\sigma=0\) expectation.
 \end{enumerate}
 
 \subsubsection{Independent perturbation module tests}
