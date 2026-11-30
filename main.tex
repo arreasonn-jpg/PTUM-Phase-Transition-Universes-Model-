@@ -46,7 +46,7 @@ with a Unified Dark Sector}
 \date{}
 
 \abstract{%
-The dark sector of the standard cosmological model comprises dark matter, dark energy, and possible dark radiation, whose common origin remains unexplained. We present the Phase Transition Universes Model (PTUM), an effective discharge-based cosmological scenario in which a scalar fuel field $\Phi$ rolls toward a critical threshold and triggers a tachyonic waterfall in a proxy field $\psi$. The framework parametrizes candidate dark-matter ($\chi$), residual dark-energy-like ($\Phi_{\rm res}$), and proxy-fluid dark-radiation sectors; their microscopic production and energy partition are not yet established by the present homogeneous calculation. A falsifiable prediction of PTUM is that, \emph{within the effective linear proxy-fluid description}, the pfd component carries $w=1/3$, $c_s^2=1/3$, and zero anisotropic stress ($\sigma=0$). This produces no neutrino-induced CMB acoustic peak phase shift, distinguishing it from free-streaming dark radiation---a signature that may be tested at high significance by next-generation CMB experiments such as CMB-S4, depending on the realized pfd abundance. The authors report implementing the effective phenomenological system in \texttt{CLASS} at background and perturbation levels \emph{(modified code not yet public)}. The creation sector supports a plateau-type slow-roll phase compatible with current CMB constraints, fixing the discharge scale to $V_0^{1/4}\sim 10^{15}$--$10^{16}\,\mathrm{GeV}$. The dark-energy sector admits a broad near-$\Lambda$ viable region with $w_{\rm DE}\approx -1$. A Bayesian benchmark analysis using Planck 2018, BAO, and Pantheon+ data is reported to yield $\Delta N_{\rm fluid} < 0.31$ at $95\%$ credibility \emph{(author-reported; chains not yet public)}. Model comparison is reported to give $\Delta\chi^2\equiv\chi^2_{\rm PTUM}-\chi^2_{\Lambda\rm CDM}=+0.26$ and $\Delta\mathrm{AIC}=2.26$; current data therefore show a weak preference for $\Lambda$CDM while leaving PTUM viable as a falsifiable effective extension. The benchmark is reported to satisfy BBN bounds and elementary linear-stability checks (author-reported); full EFT control and the microscopic realization of the proxy-fluid closure remain conditional on additional calculations. \textbf{Critical caveat:} For the exact threshold match
+The dark sector of the standard cosmological model comprises dark matter, dark energy, and possible dark radiation, whose common origin remains unexplained. We present the Phase Transition Universes Model (PTUM), an effective discharge-based cosmological scenario in which a scalar fuel field $\Phi$ rolls toward a critical threshold and triggers a tachyonic waterfall in a proxy field $\psi$. The framework parametrizes candidate dark-matter ($\chi$), residual dark-energy-like ($\Phi_{\rm res}$), and proxy-fluid dark-radiation sectors; their microscopic production and energy partition are not yet established by the present homogeneous calculation. A falsifiable prediction of PTUM is that, \emph{within the effective linear proxy-fluid description}, the pfd component carries $w=1/3$, $c_s^2=1/3$, and zero anisotropic stress ($\sigma=0$). This produces no neutrino-induced CMB acoustic peak phase shift, distinguishing it from free-streaming dark radiation---a signature that may be tested at high significance by next-generation CMB experiments such as CMB-S4, depending on the realized pfd abundance. The authors report implementing the effective phenomenological system in \texttt{CLASS} at background and perturbation levels \emph{(patch in \texttt{class\_patch/}; not independently validated)}. The creation sector supports a plateau-type slow-roll phase compatible with current CMB constraints, fixing the discharge scale to $V_0^{1/4}\sim 10^{15}$--$10^{16}\,\mathrm{GeV}$. The dark-energy sector admits a broad near-$\Lambda$ viable region with $w_{\rm DE}\approx -1$. A Bayesian benchmark analysis using Planck 2018, BAO, and Pantheon+ data is reported to yield $\Delta N_{\rm fluid} < 0.31$ at $95\%$ credibility \emph{(author-reported; chains not yet public)}. Model comparison is reported to give $\Delta\chi^2\equiv\chi^2_{\rm PTUM}-\chi^2_{\Lambda\rm CDM}=+0.26$ and $\Delta\mathrm{AIC}=2.26$; current data therefore show a weak preference for $\Lambda$CDM while leaving PTUM viable as a falsifiable effective extension. The benchmark is reported to satisfy BBN bounds and elementary linear-stability checks (author-reported); full EFT control and the microscopic realization of the proxy-fluid closure remain conditional on additional calculations. \textbf{Critical caveat:} For the exact threshold match
 $\Phi_c=\Phi_{\rm end}^{(H)}\simeq0.986228M_{\rm Pl}$ at
 $\lambda_\Phi=0.02$, the potential-dominated local estimate gives
 $3H_{c,V}/(2\mu)\simeq3.50$ using the potential-only
@@ -2866,8 +2866,7 @@ Raw CMB TT and matter-power residuals were computed for
 (right) for PTUM proxy-fluid dark radiation over
 \(\Delta N_{\rm fluid}=0.01\)--\(0.20\). The response scales
 approximately linearly with \(\Delta N_{\rm fluid}\).
-\emph{(Author-reported figure; generated with the modified CLASS code,
-which is not yet public.)}}
+\emph{(Author-reported figure; generated with the modified CLASS code, whose patch is in \texttt{class\_patch/}; the figure was not regenerated here.)}}
 \label{fig:multiDN}
 \end{figure*}
 
@@ -2894,7 +2893,7 @@ reconstruction for \(\Delta N_{\rm fluid}\gtrsim0.10\).
 spectrum \(C_L^{\phi\phi}\) for PTUM relative to \(\Lambda\)CDM.
 The suppression grows with \(\Delta N_{\rm fluid}\) and reaches
 \(\sim5\%\) at \(L\sim1000\) for \(\Delta N=0.31\).
-\emph{(Author-reported figure; modified CLASS code not yet public.)}}
+\emph{(Author-reported figure; generated with the patch in \texttt{class\_patch/}; not regenerated here.)}}
 \label{fig:lensing_pp}
 \end{figure}
 
@@ -2943,7 +2942,7 @@ The predicted phase shifts are listed in
 Table~\ref{tab:phaseshift}.
 
 At fixed cosmological parameters, a systematic comparison of TT
-and EE power spectra \emph{(author-reported; modified CLASS code not yet public)} shows that the absence of the sigma-induced
+and EE power spectra \emph{(author-reported; patch in \texttt{class\_patch/}; not independently validated)} shows that the absence of the sigma-induced
 phase shift in the pfd case leads to smaller spectral distortions
 than in the free-streaming case with the same \(\Delta N\). The
 difference is dominated by the EE polarization spectrum and grows
@@ -2957,7 +2956,7 @@ the primary observational discriminator of pfd.
 \caption{Phase shift between fluid (pfd) and free-streaming dark
 radiation for representative values of \(\Delta N_{\rm fluid}\),
 together with the detection significance for CMB-S4 and CMB-HD.
-\emph{(Author-reported values; modified CLASS code not yet public.)}}
+\emph{(Author-reported values; not reproduced by an independent run, see the text below the table.)}}
 \label{tab:phaseshift}
 \centering
 \begin{tabular}{cccc}
@@ -2972,6 +2971,33 @@ together with the detection significance for CMB-S4 and CMB-HD.
 
 \end{tabular}
 \end{table}
+
+\paragraph{Independent check of the phase shifts.}
+The values in Table~\ref{tab:phaseshift} were compared with a run of
+the patched \texttt{CLASS}~v3.2.0 (patch in \texttt{class\_patch/},
+applied to the unmodified v3.2.0 tree and rebuilt). At
+\(\Delta N_{\rm fluid}=0\) the patched code reproduces the unpatched
+TT and EE spectra to the printed output precision. For the fiducial
+parameters \(\omega_b=0.02237\), \(\omega_{\rm cdm}=0.12\),
+\(h=0.6736\), \(n_s=0.9649\), \(A_s=2.1\times10^{-9}\),
+\(\tau=0.0544\), \(N_{\rm ur}=3.044\), \(\ell_{\max}=3000\)
+(unlensed), the positions of the first nine acoustic peaks of the pfd
+model were compared with those of the free-streaming model with the
+same \(\Delta N\) (added to \(N_{\rm ur}\)). Expressing the
+displacement as a fraction of the local peak spacing, with
+\(180^\circ\) per spacing, gives shifts of about
+\(0.06^\circ\)--\(0.27^\circ\) at \(\Delta N=0.1\) and
+\(0.18^\circ\)--\(0.89^\circ\) at \(\Delta N=0.31\) (TT and EE),
+generally increasing with peak number. These are smaller than the
+tabulated \(0.45^\circ\) and \(1.40^\circ\). Adding the pfd density
+to the radiation density used in the initial conditions changes the
+phase by less than \(0.01^\circ\) and does not account for the
+difference. The phase definition behind the table is not stated, and
+only these two values of \(\Delta N\) and this one definition were
+tested, so the comparison does not show that the table is wrong; it
+shows that the table is not reproduced with the available patch and
+this definition. The detection significances depend on a Fisher
+forecast that is not available here and were not recomputed.
 
 \subsection{Decision-level observational tests}
 \label{sec:decision_tests}
@@ -3787,7 +3813,7 @@ $|\Delta r|/r\sim1.3\%$--$1.5\%$, lending credibility to the
 derived discharge-scale estimates and $(n_s,r)$ predictions.
 Moreover, the modified \texttt{CLASS} implementation is reported to
 recover $\Lambda$CDM exactly in the limit $\Delta N_{\rm fluid}=0$
-\emph{(author-reported; code not yet public)}, and the perturbation
+\emph{(checked here for the TT and EE spectra to the printed output precision, using the patch in \texttt{class\_patch/})}, and the perturbation
 sector remains ghost-free and gradient-stable throughout the
 parameter region studied.
 
@@ -3868,9 +3894,7 @@ not yet public)}
 \cite{Handley2015a,Handley2015b} via the \texttt{Cobaya} interface.
 The nested sampling runs used 2000 live points with a stopping
 criterion of \(\Delta\ln\mathcal{Z} < 0.01\). The prior volumes
-were identical to the MCMC priors: flat priors on all standard
-cosmological parameters and Uniform\([0,3]\) on \(\Delta N_{\rm
-fluid}\).
+were reported to be identical to the MCMC priors: flat priors on all standard cosmological parameters and Uniform\([0,3]\) on \(\Delta N_{\rm fluid}\) \emph{(author-reported; the stored MCMC configurations use Uniform\([0,0.5]\) and no PolyChord configuration was found, so this statement is not supported)}.
 
 The log-evidence values are:
 \begin{align}
