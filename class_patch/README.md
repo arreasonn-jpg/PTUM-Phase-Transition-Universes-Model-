@@ -51,3 +51,13 @@ contents at run time were not inspected: not verified.
 
 Full SHA-256 values of the patched files:
 patched_files.sha256 (same directory).
+
+## Licence
+The lines added by this patch are offered under the MIT licence
+(file LICENSE in this directory). The patch also contains context
+lines of CLASS v3.2.0 and applies to CLASS, which is distributed by
+its authors under its own terms. The v3.2.0 tree contains no
+licence file, and the GitHub licence API reported none for
+lesgourg/class_public when checked on 2026-12-01. No permission
+beyond what upstream grants is claimed. If upstream objects, the
+patch file will be removed and only the checksums kept.

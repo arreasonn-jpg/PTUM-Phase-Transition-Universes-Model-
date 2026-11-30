@@ -32,7 +32,7 @@ jobs:
           python -m pip install -r requirements-ci.txt
           python -m pip freeze
       - name: Run PTUM regression tests
-        run: python -m pytest -q tests/test_ptum_consistency.py
+        run: python -m pytest -q tests
       - name: Run four-trajectory two-scale CI smoke scan
         if: github.event_name != 'workflow_dispatch' && !(github.event_name == 'push' && startsWith(github.ref, 'refs/heads/ptum/full-scan-'))
         run: python ptum_task1_scan.py --profile ci --output task1_parameter_scan_ci.json

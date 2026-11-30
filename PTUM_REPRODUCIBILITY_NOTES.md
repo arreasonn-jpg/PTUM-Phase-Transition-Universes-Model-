@@ -41,13 +41,9 @@ The legacy URL returned HTTP 404 through the GitHub repository API during the 20
 | Full MCMC chains | Present on the author's machine, not in the repository | Posterior summaries recomputed from the stored chains (not an independent resampling); convergence statements in the paper replaced by recomputed values; the Planck+BAO production run is not converged (sampler R-1 0.39 to 0.78) |
 
 ## 3. Current CI status
-
 The workflow is `.github/workflows/ptum-scientific-tests.yml`; its Python dependencies are pinned in `requirements-ci.txt`.
-
-Workflow run 43400134268 completed the then-current 43-test Python regression step successfully. Its LaTeX job failed because `main.tex` used `\mathscr D_\mu` without loading `mathrsfs`. The package has since been added, and regression tests now guard the package declaration and the SM Hilbert-tensor bookkeeping.
-
-The current correction branch contains 51 tests and has triggered workflow run 43405427845. At the time of this snapshot, that run is pending. The newest 51-test suite, 100-trajectory scan, and LaTeX build are therefore **not yet verified as passing**. The earlier scan attempt was cancelled when a newer commit superseded its run, and no complete scan artifact was validated.
-
+Run numbers quoted in earlier versions of this file (43400134268, 43405427845) are historical and superseded; query the current state with `gh run list --branch <branch>`.
+Until 2026-12-01 the pytest step ran only `tests/test_ptum_consistency.py`. The workflow was then changed to run the whole `tests/` directory (sympy-dependent tests are skipped because sympy is not in `requirements-ci.txt`). The first CI run after that change must be checked; a passing local run is not a CI result.
 ## 4. Requirements to make the CLASS/Cobaya claim reproducible
 
 To claim that the CLASS v3.2.0 patch is publicly available and independently applicable, the repository must expose:
