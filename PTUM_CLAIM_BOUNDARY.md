@@ -2263,3 +2263,17 @@ No result from this audit may be described as quantum vacuum seeding,
 renormalized dynamics, physical ensemble convergence, domain-wall
 network formation/scaling, rescattering, or a continuum quantum
 waterfall. Gate 5 remains **NOT MET** and Gate 10 remains **PARTIAL**.
+
+
+## 2026-12-01 action-derived transfer-current audit boundary
+
+The transfer registry now derives the interaction dimensions, each
+potential-derivative/field-gradient dimension, and the opposite sector
+current signs from the declared action assignments. It explicitly keeps
+both \(H\) and \(H^\dagger\) variations in the complex Higgs-portal
+current. Negative tests verify that a malformed conjugate-field
+dimension or duplicate Hilbert assignment is rejected.
+
+This is an exact-rational algebraic consistency layer only. It does not
+independently derive the full vierbein variation, evolve SM fields, or
+prove dynamical/quantum conservation. Gate 3 remains PARTIAL.

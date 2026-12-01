@@ -6949,32 +6949,67 @@ def test_ptum_action_sector_transfer_pairs_cancel_with_exact_signature_signs():
         "waterfall_phi_psi": (
             {"psi": Fraction(-1), "Phi": Fraction(1)},
             {"psi": Fraction(1), "Phi": Fraction(-1)},
+            ("Phi",),
         ),
         "dark_matter_residual": (
             {"DM": Fraction(-1), "DE": Fraction(1)},
             {"DM": Fraction(1), "DE": Fraction(-1)},
+            ("Phi_res",),
         ),
         "dimension_five_yukawa": (
-            {"psi": Fraction(1), "SM": Fraction(-1)},
-            {"psi": Fraction(-1), "SM": Fraction(1)},
+            {"SM": Fraction(-1), "psi": Fraction(1)},
+            {"SM": Fraction(1), "psi": Fraction(-1)},
+            ("psi",),
         ),
         "higgs_portal": (
             {"psi": Fraction(-1), "SM": Fraction(1)},
             {"psi": Fraction(1), "SM": Fraction(-1)},
+            ("H", "H_dagger"),
         ),
     }
-    for name, (covariant, homogeneous) in expected.items():
+    for name, (covariant, homogeneous, derivative_fields) in expected.items():
         item = audit["interaction_transfer_pairs"][name]
+        assert item["derivative_fields"] == derivative_fields
         assert item["covariant_sector_coefficients"] == covariant
         assert item["homogeneous_time_coefficients"] == homogeneous
+        assert item["interaction_mass_dimension"] == Fraction(4)
+        assert item["current_mass_dimension"] == Fraction(5)
+        assert item["interaction_dimension_four"]
+        assert item["current_dimension_five"]
+        assert item["assignment_matches"]
+        assert item["derivative_fields_match_partner"]
         assert item["covariant_pair_sum"] == 0
         assert item["homogeneous_pair_sum"] == 0
-        assert item["current_mass_dimension"] == Fraction(5)
-        assert item["current_dimension_five"]
         assert item["pairwise_conservation"]
+        assert all(
+            component["potential_derivative_mass_dimension"] == Fraction(3)
+            and component["field_gradient_mass_dimension"] == Fraction(2)
+            and component["current_mass_dimension"] == Fraction(5)
+            for component in item["current_components"]
+        )
     assert audit["ordinary_sm_yukawa_internal_to_sm"]
     assert not audit["dynamic_conservation_demonstrated"]
     assert not audit["quantum_conservation_demonstrated"]
+
+
+def test_sector_transfer_audit_rejects_dimensionally_inconsistent_higgs_portal(monkeypatch):
+    from fractions import Fraction
+    import ptum_covariant_action as action
+
+    monkeypatch.setitem(action.ACTION_FIELD_MASS_DIMENSIONS, "H_dagger", Fraction(2))
+    assert not action.validate_sector_transfer_audit()
+    assert not action.validate_action_registry()
+
+
+def test_sector_transfer_audit_rejects_double_assigned_interaction(monkeypatch):
+    import ptum_covariant_action as action
+
+    monkeypatch.setitem(
+        action.SECTOR_HILBERT_TENSOR_ASSIGNMENTS,
+        "SM",
+        action.SECTOR_HILBERT_TENSOR_ASSIGNMENTS["SM"] + ("U_psiH",),
+    )
+    assert not action.validate_sector_transfer_audit()
 
 
 def test_manuscript_exposes_each_sector_hilbert_tensor_and_transfer_pair():
@@ -6993,6 +7028,8 @@ def test_manuscript_exposes_each_sector_hilbert_tensor_and_transfer_pair():
         r"Q_\Phi^\nu",
         r"Q_{\rm SM}^\nu",
         r"eq:sm_hilbert_tensor",
+        r"H^\\dagger D^\\nu H+(D^\\nu H)^\\dagger H",
+        r"\\frac{\\mathcal{O}_{\\rm SM}}{\\Lambda}\\nabla^\\nu\\psi",
     ):
         assert expression in source
 

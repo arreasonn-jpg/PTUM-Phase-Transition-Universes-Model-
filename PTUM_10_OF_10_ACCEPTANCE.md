@@ -3325,3 +3325,33 @@ caller-seeded classical lattice pilot; Gate 10 remains **PARTIAL**.
 No quantum vacuum state, renormalized real-time backreaction, physical
 ensemble limit, rescattering, defect-network evolution, or continuum
 limit has been demonstrated.
+
+
+## 2026-12-01 action-derived sector-current audit refinement
+
+The action registry now derives, rather than hard-codes, the canonical
+mass dimensions of each interaction and its transfer-current components.
+The monomials are represented with exact rational field dimensions:
+\(U_{\Phi\psi}\), \(U_{\chi r}\), \(U_{\psi H}\), and
+\(U_Y=\psi\mathcal O_{\rm SM}/\Lambda\) each have dimension four, while
+each current component has dimension five. The dimension-five operator
+uses \([\mathcal O_{\rm SM}]=4\) and \([\Lambda]=1\).
+
+The current-sign audit now derives the assigned-sector coefficient
+\(-1\) and complementary-sector coefficient \(+1\) from the declared
+Hilbert-tensor assignment. In the \((-+++)\) homogeneous convention,
+\(\nabla^0\varphi=-\dot\varphi\), so the time-component coefficients
+are derived with the opposite signs. The Higgs portal explicitly
+contains both independent complex variations \(H\) and \(H^\dagger\);
+its SM-side current is the sum of both gauge-covariant derivative
+contributions.
+
+Regression tests now reject a dimensionally inconsistent Higgs
+conjugate and a duplicated interaction assignment. The manuscript
+formula for the complex Higgs current is also guarded by source tests.
+
+**Scope remains algebraic classical tree-level bookkeeping.** The
+registry is not a substitute for an independent vierbein/Noether
+variation, does not evolve the SM fields, and does not demonstrate
+dynamical or quantum conservation. Gate 3 remains **PARTIAL**; no
+acceptance gate is promoted by this audit.

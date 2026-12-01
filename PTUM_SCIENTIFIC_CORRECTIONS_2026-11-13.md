@@ -3613,3 +3613,29 @@ coarse spatial ladder did not; no continuum claim is made.
 The 52-page manuscript built with zero Overfull hboxes, 90 Underfull
 hbox diagnostics, no unresolved references/citations, and no final-pass
 LaTeX warnings. Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
+
+
+## 2026-12-01 action-derived transfer-current audit refinement
+
+The sector-transfer registry was strengthened to derive interaction and
+current dimensions from exact rational field dimensions instead of
+storing the current dimension as a constant. It also derives the relative
+covariant-current signs from the declared sector receiving the interaction.
+The \((-+++)\) homogeneous time-component signs follow from
+\(\nabla^0\varphi=-\dot\varphi\).
+
+For the complex Higgs portal
+\(U_{\psi H}=\tfrac12g_{\psi H}\psi^2H^\dagger H\), both independent
+variations are now represented:
+\[
+\frac{\partial U_{\psi H}}{\partial H}D^\nu H
++\frac{\partial U_{\psi H}}{\partial H^\dagger}D^\nu H^\dagger
+=\frac{g_{\psi H}}{2}\psi^2
+\left[H^\dagger D^\nu H+(D^\nu H)^\dagger H\right].
+\]
+The derived current has mass dimension five. This agrees with the
+displayed Hilbert-sector current in the manuscript.
+
+The audit and regressions remain a symbolic bookkeeping check. They do
+not replace the independent action variation or demonstrate numerical
+full-sector conservation. Gate 3 remains PARTIAL.

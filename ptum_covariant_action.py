@@ -171,6 +171,26 @@ def validate_gauge_anomaly_cancellation():
     )
 
 
+ACTION_FIELD_MASS_DIMENSIONS = {
+    "Phi": Fraction(1, 1),
+    "psi": Fraction(1, 1),
+    "chi": Fraction(1, 1),
+    "Phi_res": Fraction(1, 1),
+    "H": Fraction(1, 1),
+    "H_dagger": Fraction(1, 1),
+    "O_SM": Fraction(4, 1),
+}
+
+ACTION_FIELD_SECTORS = {
+    "Phi": "Phi",
+    "psi": "psi",
+    "chi": "DM",
+    "Phi_res": "DE",
+    "H": "SM",
+    "H_dagger": "SM",
+    "O_SM": "SM",
+}
+
 SECTOR_HILBERT_TENSOR_ASSIGNMENTS = {
     "Phi": ("canonical_kinetic", "V_eff"),
     "psi": ("canonical_kinetic", "V_psi0", "U_PhiPsi", "U_psiH"),
@@ -185,77 +205,71 @@ SECTOR_HILBERT_TENSOR_ASSIGNMENTS = {
     ),
 }
 
-SECTOR_TRANSFER_PAIRS = {
+# Each entry is one interaction in the same action used for the Hilbert split.
+# The coefficient dimension plus the field monomial dimension must equal four.
+# Complex H and H^dagger are independent variational variables, so both
+# derivatives must occur in the Higgs-portal transfer current.
+ACTION_INTERACTION_REGISTRY = {
     "waterfall_phi_psi": {
         "interaction": "U_PhiPsi",
         "assigned_sector": "psi",
         "partner_sector": "Phi",
-        "derivative_field": "Phi",
-        "covariant_sector_coefficients": {
-            "psi": Fraction(-1, 1),
-            "Phi": Fraction(1, 1),
-        },
-        "homogeneous_time_coefficients": {
-            "psi": Fraction(1, 1),
-            "Phi": Fraction(-1, 1),
-        },
-        "current_mass_dimension": Fraction(5, 1),
+        "coefficient_mass_dimension": Fraction(0, 1),
+        "field_powers": {"Phi": 2, "psi": 2},
+        "derivative_fields": ("Phi",),
     },
     "dark_matter_residual": {
         "interaction": "U_chi_r",
         "assigned_sector": "DM",
         "partner_sector": "DE",
-        "derivative_field": "Phi_res",
-        "covariant_sector_coefficients": {
-            "DM": Fraction(-1, 1),
-            "DE": Fraction(1, 1),
-        },
-        "homogeneous_time_coefficients": {
-            "DM": Fraction(1, 1),
-            "DE": Fraction(-1, 1),
-        },
-        "current_mass_dimension": Fraction(5, 1),
+        "coefficient_mass_dimension": Fraction(0, 1),
+        "field_powers": {"chi": 2, "Phi_res": 2},
+        "derivative_fields": ("Phi_res",),
     },
     "dimension_five_yukawa": {
         "interaction": "U_Y",
         "assigned_sector": "SM",
         "partner_sector": "psi",
-        "derivative_field": "psi",
-        "covariant_sector_coefficients": {
-            "psi": Fraction(1, 1),
-            "SM": Fraction(-1, 1),
-        },
-        "homogeneous_time_coefficients": {
-            "psi": Fraction(-1, 1),
-            "SM": Fraction(1, 1),
-        },
-        "current_mass_dimension": Fraction(5, 1),
+        "coefficient_mass_dimension": Fraction(-1, 1),
+        "field_powers": {"psi": 1, "O_SM": 1},
+        "derivative_fields": ("psi",),
     },
     "higgs_portal": {
         "interaction": "U_psiH",
         "assigned_sector": "psi",
         "partner_sector": "SM",
-        "derivative_field": "H",
-        "covariant_sector_coefficients": {
-            "psi": Fraction(-1, 1),
-            "SM": Fraction(1, 1),
-        },
-        "homogeneous_time_coefficients": {
-            "psi": Fraction(1, 1),
-            "SM": Fraction(-1, 1),
-        },
-        "current_mass_dimension": Fraction(5, 1),
+        "coefficient_mass_dimension": Fraction(0, 1),
+        "field_powers": {"psi": 2, "H": 1, "H_dagger": 1},
+        "derivative_fields": ("H", "H_dagger"),
     },
 }
 
 
-def sector_transfer_audit():
-    """Machine-check the manuscript's classical action-sector bookkeeping.
+def _interaction_mass_dimension(specification):
+    """Derive an interaction's canonical mass dimension from its monomial."""
+    dimension = specification["coefficient_mass_dimension"]
+    for field, power in specification["field_powers"].items():
+        if (
+            field not in ACTION_FIELD_MASS_DIMENSIONS
+            or isinstance(power, bool)
+            or not isinstance(power, int)
+            or power < 0
+        ):
+            return None
+        dimension += ACTION_FIELD_MASS_DIMENSIONS[field] * power
+    return dimension
 
-    This registry records the interaction assignment and the equal-and-
-    opposite covariant currents obtained by varying the same classical
-    action. It is not a replacement for the variational derivation and
-    does not demonstrate dynamical or quantum conservation.
+
+def sector_transfer_audit():
+    """Derive action-split current signs and dimensions from interaction data.
+
+    For an interaction U assigned to sector A, the on-shell Noether identity
+    gives Q_A^nu = -sum_b (dU/db) nabla^nu b for fields b outside A.
+    The complementary sector receives the opposite current. In homogeneous
+    (-+++) FRW, nabla^0 b = -dot(b), so the time-component coefficients flip.
+
+    This exact bookkeeping audit is not a replacement for the full vierbein
+    variation, and it does not demonstrate dynamical or quantum conservation.
     """
     assigned_interactions = {
         "U_PhiPsi", "U_psiH", "U_chi_r", "U_Y"
@@ -268,55 +282,117 @@ def sector_transfer_audit():
         for interaction in assigned_interactions
     }
     interactions = {}
-    for name, specification in SECTOR_TRANSFER_PAIRS.items():
-        covariant_sum = sum(
-            specification["covariant_sector_coefficients"].values(),
-            Fraction(0, 1),
+    for name, specification in ACTION_INTERACTION_REGISTRY.items():
+        interaction = specification["interaction"]
+        interaction_dimension = _interaction_mass_dimension(specification)
+        components = []
+        for field in specification["derivative_fields"]:
+            field_dimension = ACTION_FIELD_MASS_DIMENSIONS.get(field)
+            if (
+                interaction_dimension is None
+                or field_dimension is None
+                or field not in specification["field_powers"]
+                or specification["field_powers"][field] < 1
+            ):
+                continue
+            potential_derivative_dimension = interaction_dimension - field_dimension
+            field_gradient_dimension = field_dimension + Fraction(1, 1)
+            components.append({
+                "derivative_field": field,
+                "potential_derivative_mass_dimension": potential_derivative_dimension,
+                "field_gradient_mass_dimension": field_gradient_dimension,
+                "current_mass_dimension": (
+                    potential_derivative_dimension + field_gradient_dimension
+                ),
+            })
+
+        assigned_sector = specification["assigned_sector"]
+        partner_sector = specification["partner_sector"]
+        covariant_coefficients = {
+            assigned_sector: Fraction(-1, 1),
+            partner_sector: Fraction(1, 1),
+        }
+        homogeneous_coefficients = {
+            sector: -coefficient
+            for sector, coefficient in covariant_coefficients.items()
+        }
+        component_dimensions = {
+            item["current_mass_dimension"] for item in components
+        }
+        current_dimension = (
+            next(iter(component_dimensions))
+            if len(component_dimensions) == 1
+            else None
         )
-        homogeneous_sum = sum(
-            specification["homogeneous_time_coefficients"].values(),
-            Fraction(0, 1),
+        assignment_matches = (
+            assignment_counts.get(interaction) == 1
+            and assigned_sector in SECTOR_HILBERT_TENSOR_ASSIGNMENTS
+            and interaction in SECTOR_HILBERT_TENSOR_ASSIGNMENTS[assigned_sector]
         )
+        derivative_fields_match_partner = (
+            bool(components)
+            and all(
+                ACTION_FIELD_SECTORS.get(item["derivative_field"]) == partner_sector
+                for item in components
+            )
+        )
+        covariant_sum = sum(covariant_coefficients.values(), Fraction(0, 1))
+        homogeneous_sum = sum(homogeneous_coefficients.values(), Fraction(0, 1))
         interactions[name] = {
             **specification,
+            "interaction_mass_dimension": interaction_dimension,
+            "current_components": components,
+            "current_mass_dimension": current_dimension,
+            "interaction_dimension_four": interaction_dimension == Fraction(4, 1),
+            "current_dimension_five": current_dimension == Fraction(5, 1),
+            "assignment_matches": assignment_matches,
+            "derivative_fields_match_partner": derivative_fields_match_partner,
+            "covariant_sector_coefficients": covariant_coefficients,
+            "homogeneous_time_coefficients": homogeneous_coefficients,
             "covariant_pair_sum": covariant_sum,
             "homogeneous_pair_sum": homogeneous_sum,
-            "current_dimension_five": (
-                specification["current_mass_dimension"] == Fraction(5, 1)
-            ),
-            "pairwise_conservation": (
-                covariant_sum == 0 and homogeneous_sum == 0
-            ),
+            "pairwise_conservation": covariant_sum == 0 and homogeneous_sum == 0,
         }
+
+    ordinary_sm_yukawa_internal_to_sm = (
+        "U_SM_Y" in SECTOR_HILBERT_TENSOR_ASSIGNMENTS["SM"]
+        and all(
+            "U_SM_Y" not in terms
+            for sector, terms in SECTOR_HILBERT_TENSOR_ASSIGNMENTS.items()
+            if sector != "SM"
+        )
+    )
     return {
         "scope": "classical_tree_level_action_sector_bookkeeping",
         "sector_hilbert_tensor_assignments": SECTOR_HILBERT_TENSOR_ASSIGNMENTS,
         "interaction_assignment_counts": assignment_counts,
         "interaction_transfer_pairs": interactions,
-        "ordinary_sm_yukawa_internal_to_sm": True,
+        "ordinary_sm_yukawa_internal_to_sm": ordinary_sm_yukawa_internal_to_sm,
         "dynamic_conservation_demonstrated": False,
         "quantum_conservation_demonstrated": False,
     }
 
 
 def validate_sector_transfer_audit():
-    """Require unique interaction assignment and exact opposite Q_i^nu pairs."""
+    """Require unique action assignment, dimension-five currents and Q_i cancellation."""
     audit = sector_transfer_audit()
     expected_sectors = {"Phi", "psi", "DM", "DE", "SM"}
+    expected_interactions = {"U_PhiPsi", "U_psiH", "U_chi_r", "U_Y"}
     return (
         set(audit["sector_hilbert_tensor_assignments"]) == expected_sectors
-        and all(
-            count == 1
-            for count in audit["interaction_assignment_counts"].values()
-        )
-        and set(audit["interaction_assignment_counts"]) == {
-            "U_PhiPsi", "U_psiH", "U_chi_r", "U_Y"
-        }
+        and set(audit["interaction_assignment_counts"]) == expected_interactions
+        and all(count == 1 for count in audit["interaction_assignment_counts"].values())
         and len(audit["interaction_transfer_pairs"]) == 4
         and all(
-            item["pairwise_conservation"] and item["current_dimension_five"]
+            item["interaction_dimension_four"]
+            and item["current_dimension_five"]
+            and item["assignment_matches"]
+            and item["derivative_fields_match_partner"]
+            and item["pairwise_conservation"]
             for item in audit["interaction_transfer_pairs"].values()
         )
+        and audit["interaction_transfer_pairs"]["higgs_portal"]["derivative_fields"]
+        == ("H", "H_dagger")
         and audit["ordinary_sm_yukawa_internal_to_sm"]
     )
 
