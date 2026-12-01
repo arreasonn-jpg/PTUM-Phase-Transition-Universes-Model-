@@ -6912,3 +6912,16 @@ def test_solver_tolerance_refinement_requires_an_exercised_adaptive_control():
     ]
     assert not _solver_tolerance_control_exercised(one_step)
     assert _solver_tolerance_control_exercised(exercised)
+
+def test_manuscript_abstract_remains_compact_for_journal_title_block():
+    from pathlib import Path
+
+    source = Path("main.tex").read_text(encoding="utf-8")
+    start = source.index(r"\abstract{")
+    end = source.index("} % abstract", start)
+    abstract = source[start:end]
+    assert len(abstract) < 2600
+    assert "not been independently reproduced" in abstract
+    assert "not a first-principles account" in abstract
+
+

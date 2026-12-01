@@ -530,9 +530,9 @@ def build_twofield_lattice_convergence_report(
         "schema_version": 2,
         "success": integration_success,
         "integration_success": integration_success,
-        "all_declared_numerical_checks_passed": all_numerical_checks_passed,
+        "all_fine_grid_numerical_checks_passed": all_numerical_checks_passed,
         "audit_outcome": (
-            "ALL_DECLARED_NUMERICAL_CHECKS_PASSED_WITHOUT_CONTINUUM_CLAIM"
+            "FINE_GRID_NUMERICAL_CHECKS_PASSED_COARSE_SPATIAL_PAIRS_REMAIN_UNDERRESOLVED_NO_CONTINUUM_CLAIM"
             if all_numerical_checks_passed
             else "COMPLETED_WITH_UNRESOLVED_NUMERICAL_CHECKS"
             if integration_success
@@ -557,6 +557,10 @@ def build_twofield_lattice_convergence_report(
             "finest_two_adjacent_pairs_within_2pct_threshold": spatial_finest_two_pairs_pass,
             "finest_triplet_observed_orders_all_positive_and_available": finest_order_available,
             "asymptotic_refinement_supported_on_finest_triplet": spatial_asymptotic_refinement_supported,
+            "finest_refinement_grid_sizes": [48, 64, 96] if len(spatial_valid) == 8 else [],
+            "coarse_adjacent_pairs_not_within_2pct_threshold_count": sum(
+                not item["within_declared_threshold"] for item in spatial_pairs[:-2]
+            ),
             "continuum_limit_demonstrated": False,
         },
         "periodic_volume_replication": {
