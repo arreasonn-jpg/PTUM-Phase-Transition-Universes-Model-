@@ -311,7 +311,7 @@ Not measured / not claimed:
 - The sigma values are optimistic lower bounds under these
   assumptions; the paper's 95% limit convention is not applied.
 Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
-\n
+
 ## X9 - Fisher sigma(Delta N): fiducial Delta N = 0.1, S4 (2026-12-01)
 
 Same assumptions as X8, only the fiducial Delta N moved from 0 to 0.1
