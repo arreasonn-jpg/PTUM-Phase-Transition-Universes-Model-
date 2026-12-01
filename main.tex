@@ -46,7 +46,7 @@ with a Unified Dark Sector}
 \date{}
 
 \abstract{%
-The dark sector of the standard cosmological model comprises dark matter, dark energy, and possible dark radiation, whose common origin remains unexplained. We present the Phase Transition Universes Model (PTUM), an effective discharge-based cosmological scenario in which a scalar fuel field $\Phi$ rolls toward a critical threshold and triggers a tachyonic waterfall in a proxy field $\psi$. The framework parametrizes candidate dark-matter ($\chi$), residual dark-energy-like ($\Phi_{\rm res}$), and proxy-fluid dark-radiation sectors; their microscopic production and energy partition are not yet established by the present homogeneous calculation. A falsifiable prediction of PTUM is that, \emph{within the effective linear proxy-fluid description}, the pfd component carries $w=1/3$, $c_s^2=1/3$, and zero anisotropic stress ($\sigma=0$). This produces no neutrino-induced CMB acoustic peak phase shift, distinguishing it from free-streaming dark radiation---a signature that may be tested at high significance by next-generation CMB experiments such as CMB-S4, depending on the realized pfd abundance. The authors report implementing the effective phenomenological system in \texttt{CLASS} at background and perturbation levels \emph{(modified code not yet public)}. The creation sector supports a plateau-type slow-roll phase compatible with current CMB constraints, fixing the discharge scale to $V_0^{1/4}\sim 10^{15}$--$10^{16}\,\mathrm{GeV}$. The dark-energy sector admits a broad near-$\Lambda$ viable region with $w_{\rm DE}\approx -1$. A Bayesian benchmark analysis using Planck 2018, BAO, and Pantheon+ data is reported to yield $\Delta N_{\rm fluid} < 0.31$ at $95\%$ credibility \emph{(author-reported; chains not yet public)}. Model comparison is reported to give $\Delta\chi^2\equiv\chi^2_{\rm PTUM}-\chi^2_{\Lambda\rm CDM}=+0.26$ and $\Delta\mathrm{AIC}=2.26$; current data therefore show a weak preference for $\Lambda$CDM while leaving PTUM viable as a falsifiable effective extension. The benchmark is reported to satisfy BBN bounds and elementary linear-stability checks (author-reported); full EFT control and the microscopic realization of the proxy-fluid closure remain conditional on additional calculations. \textbf{Critical caveat:} For the exact threshold match
+The dark sector of the standard cosmological model comprises dark matter, dark energy, and possible dark radiation, whose common origin remains unexplained. We present the Phase Transition Universes Model (PTUM), an effective discharge-based cosmological scenario in which a scalar fuel field $\Phi$ rolls toward a critical threshold and triggers a tachyonic waterfall in a proxy field $\psi$. The framework parametrizes candidate dark-matter ($\chi$), residual dark-energy-like ($\Phi_{\rm res}$), and proxy-fluid dark-radiation sectors; their microscopic production and energy partition are not yet established by the present homogeneous calculation. A falsifiable prediction of PTUM is that, \emph{within the effective linear proxy-fluid description}, the pfd component carries $w=1/3$, $c_s^2=1/3$, and zero anisotropic stress ($\sigma=0$). This produces no neutrino-induced CMB acoustic peak phase shift, distinguishing it from free-streaming dark radiation---a signature that may be tested at high significance by next-generation CMB experiments such as CMB-S4, depending on the realized pfd abundance. The authors report implementing the effective phenomenological system in \texttt{CLASS} at background and perturbation levels \emph{(patch in \texttt{class\_patch/}; not independently validated)}. The creation sector supports a plateau-type slow-roll phase compatible with current CMB constraints, fixing the discharge scale to $V_0^{1/4}\sim 10^{15}$--$10^{16}\,\mathrm{GeV}$. The dark-energy sector admits a broad near-$\Lambda$ viable region with $w_{\rm DE}\approx -1$. A Bayesian benchmark analysis using Planck 2018, BAO, and Pantheon+ data is reported to yield $\Delta N_{\rm fluid} < 0.31$ at $95\%$ credibility \emph{(recomputed from the author's stored chains, which are not distributed; not an independent resampling)}. Model comparison, from the lowest sampled $\chi^2$ in the stored chains (not best fits), gives $\Delta\chi^2\equiv\chi^2_{\rm PTUM}-\chi^2_{\Lambda\rm CDM}=+0.26$ and $\Delta\mathrm{AIC}=2.26$; these sampled values carry no sign interpretation and show no detectable fit improvement from the extra parameter, and PTUM remains viable as a falsifiable effective extension. The benchmark is reported to satisfy BBN bounds and elementary linear-stability checks (author-reported); full EFT control and the microscopic realization of the proxy-fluid closure remain conditional on additional calculations. \textbf{Critical caveat:} For the exact threshold match
 $\Phi_c=\Phi_{\rm end}^{(H)}\simeq0.986228M_{\rm Pl}$ at
 $\lambda_\Phi=0.02$, the potential-dominated local estimate gives
 $3H_{c,V}/(2\mu)\simeq3.50$ using the potential-only
@@ -62,7 +62,7 @@ high-scale threshold-matched set. The paired output-grid and
 solver-tolerance study confirms that these homogeneous labels are
 stable across the tested refinements; inhomogeneous dynamics remain
 outstanding. The proxy-fluid closure
-therefore remains phenomenological. The formulation should be read as an effective phenomenological framework rather than as a first-principles derivation of the pre-discharge background, a solution of the cosmological-constant hierarchy, or a UV completion.%
+therefore remains phenomenological. Independent verification of the plateau slow-roll predictions and the eight-point exact-background scan is provided in the accompanying repository; the 200-mode Mukhanov--Sasaki spectrum is author-reported, with only a partial re-implementation in the repository that depends on stated assumptions, and the Bayesian, BBN, and CLASS-level results likewise remain author-reported pending public chains. The formulation should be read as an effective phenomenological framework rather than as a first-principles derivation of the pre-discharge background, a solution of the cosmological-constant hierarchy, or a UV completion.%
 } % abstract'ın kapanış parantezi
 \PACS{
       {98.80.Cq}{Particle-theory and field-theory models of the early Universe} \and
@@ -282,6 +282,7 @@ The fuel sector is
 \mathcal{L}_{\rm fuel}
 =-\tfrac{1}{2}g^{\mu\nu}\partial_\mu\Phi\partial_\nu\Phi
 -V_{\rm eff}(\Phi),
+\label{eq:tbl_Lfuel}
 \end{equation}
 with
 \begin{equation}
@@ -376,12 +377,14 @@ The dark-matter sector is
 =-\tfrac{1}{2}g^{\mu\nu}\partial_\mu\chi\partial_\nu\chi
 -\tfrac{1}{2}m_\chi^2\chi^2
 -g_{\rm DM}\chi^2\Phi_{\rm res}^2,
+\label{eq:tbl_LDM}
 \end{equation}
 and the dark-energy sector is
 \begin{equation}
 \mathcal{L}_{\rm DE}
 =-\tfrac{1}{2}g^{\mu\nu}\partial_\mu\Phi_{\rm res}\partial_\nu\Phi_{\rm res}
 -W(\Phi_{\rm res}),
+\label{eq:tbl_LDE}
 \end{equation}
 with
 \begin{equation}
@@ -851,7 +854,10 @@ The earlier Radau/BDF/DOP853 comparison on source commit
 \texttt{bebd0bd1e5f75e31d3d0ba8dfe84a9b53293bea0} is retained only
 as historical engineering evidence. That scan had two implicit-solver
 RHS-budget failures and no joint quartic-classifier passes in its
-98 common successful rows. Subsequent waterfall-sign, exact-threshold,
+98 common successful rows.
+% rerun-note-solver-v1
+In the reruns made for this version (one machine, SciPy~1.17.1, Python~3.12), Radau and BDF at commit \texttt{4227a3e} reproduce 98/100 completions, with rows 20 and 70 (zero-based) exhausting the 1,000,000-RHS guard. The two failures were not reproduced at \texttt{bebd0bd}, where Radau completes 100/100. At the current source DOP853, Radau and BDF each complete 100/100 and the three solvers give identical labels on all 100 rows (89 non-quartic, 6 insufficient-oscillation, 5 quartic-flagged). The commit that removed the two failures was not isolated.
+Subsequent waterfall-sign, exact-threshold,
 and scan-initialization revisions mean those historical classifications
 are not evidence for the present branch head.
 
@@ -910,10 +916,10 @@ artifact. State and classification error envelopes decreased
 monotonically; all 100 regime flags and metric-availability patterns
 remained unchanged across all five study profiles. The finest
 adjacent tolerance comparison passed 100/100. Its maximum final-state
-relative difference was $1.63\\times10^{-7}$, maximum normalized
-classification-metric difference $6.36\\times10^{-11}$, maximum
-chain-rule residual difference $1.57\\times10^{-10}$, and maximum
-finite-difference residual difference $1.82\\times10^{-7}$.
+relative difference was $1.63\times10^{-7}$, maximum normalized
+classification-metric difference $6.36\times10^{-11}$, maximum
+chain-rule residual difference $1.57\times10^{-10}$, and maximum
+finite-difference residual difference $1.82\times10^{-7}$.
 The five low-scale quartic-classifier labels are therefore stable
 under the tested homogeneous grid and solver refinements. This does
 not test spatial, quantum, or nonlinear-waterfall convergence.
@@ -927,7 +933,7 @@ The current Boltzmann analysis uses $w_\psi=1/3$ as a phenomenological
 closure; it is not a microscopic prediction of the present
 homogeneous post-threshold simulation.
 
-\noindent\textbf{Resolution scenarios (all currently VARSAYIM).}
+\noindent\textbf{Resolution scenarios (all currently assumptions).}
 Three concrete routes could in principle reconcile the two scales,
 none of which is implemented or verified here:
 \begin{enumerate}[label=(\alph*)]
@@ -1355,8 +1361,8 @@ scales satisfy $H_* \ll M_{\rm Pl}$, all couplings remain
 perturbative, and the theory is free from ghost, gradient, and
 tachyonic instabilities. The EFT cutoff is \textbf{not}
 identified with the potential height: setting
-$\Lambda_{\rm EFT}\sim V_0^{1/4}$ would be an unjustified assumption
-(ÖNCELİK 6.6). Instead, the cutoff is bounded from unitarity of
+$\Lambda_{\rm EFT}\sim V_0^{1/4}$ would be an unjustified assumption.
+Instead, the cutoff is bounded from unitarity of
 $2\to2$ scattering in the quartic sector. For the interaction
 $-\frac{\lambda_\psi}{4}\psi^4$, partial-wave unitarity requires
 $\lambda_\psi \lesssim 8\pi$ at tree level, which is satisfied
@@ -1368,7 +1374,7 @@ $E\ll\Lambda_{\rm sc}\sim10^{14}$--$10^{15}$ GeV, which still contains
 $H_*\sim10^{13}$ GeV and all fields with $m\sim10^{13}$ GeV, but is
 \emph{below} $V_0^{1/4}\sim10^{15}$--$10^{16}$ GeV at the upper end.
 The precise cutoff depends on the UV completion and is left as an
-open parameter (VARSAYIM: $\Lambda_{\rm EFT}\sim10^{14}$--$10^{15}$ GeV);
+open parameter (assumption: $\Lambda_{\rm EFT}\sim10^{14}$--$10^{15}$ GeV);
 all predictions in this work are computed at
 $E\lesssim H_*\ll\Lambda_{\rm EFT}$. The question of
 which specific UV completion gives rise to the PTUM effective
@@ -1514,6 +1520,7 @@ predictions for \(n_s\) and \(r\) fall within the
 Planck/BICEP-allowed region.
 
 \subsection{Slow-roll analysis}
+\label{sec:tbl_2_1}
 
 At tree level, the fuel potential is
 \begin{equation}
@@ -1542,6 +1549,7 @@ and \(r\ll0.036\), compatible with current
 constraints~\cite{BICEPKeck2021,Planck2018params}.
 
 \subsection{Non-Gaussianity}
+\label{sec:tbl_2_2}
 
 Because the creation sector is a canonical single-field slow-roll
 model, the non-Gaussianity parameters satisfy the Maldacena
@@ -1673,9 +1681,7 @@ GUT-adjacent regime. The EFT hierarchy is satisfied throughout the benchmark reg
 The exact homogeneous background and its Hubble-flow parameters do not
 by themselves determine the primordial scalar spectrum. A separate
 integration of the Mukhanov--Sasaki mode equation is required. The
-equations below specify that calculation; the 200-mode numerical result
-described afterwards is author-reported and is not independently
-reproduced by the code in this repository.
+equations below specify that calculation; the 200-mode numerical result described afterwards is author-reported; a partial re-implementation is described at the end of this subsection.
 
 The Mukhanov--Sasaki variable
 \(v_k=z\mathcal{R}_k\), with \(z=a\dot\Phi/H\), obeys
@@ -1714,13 +1720,13 @@ spaced modes over \(10^{-4}\leq k\leq1\ {\rm Mpc}^{-1}\) for each
 benchmark value of \(\lambda_\Phi\). They describe a nearly
 scale-invariant spectrum with a slight red tilt and no reported
 features above \(10^{-4}\). These numerical statements remain
-\emph{AUTHOR-REPORTED}: the mode solver, raw spectra, initial-condition
-files and numerical outputs are not included here. They therefore do
+\emph{AUTHOR-REPORTED}: the authors' mode solver, raw spectra, initial-condition files and numerical outputs are not included here. They therefore do
 not constitute an independently reproduced primordial-spectrum
 calculation or a CLASS/Cobaya likelihood comparison. The public
 \texttt{ptum\_inflation\_background.py} module computes homogeneous
-background and Hubble-flow quantities; it does not integrate
-Mukhanov--Sasaki mode functions.
+background and Hubble-flow quantities; it does not integrate Mukhanov--Sasaki mode functions.
+
+A separate script, \texttt{ptum\_ms\_modes.py}, with outputs in \texttt{ptum\_ms\_modes\_results.json}, integrates the curvature-perturbation mode equation in e-fold time on the exact background for 200 logarithmically spaced modes over $10^{-4}\le k\le1\,\mathrm{Mpc}^{-1}$, starting each mode from a WKB initial condition at $k/(aH)=500$. It is a re-implementation written for this repository, not the authors' solver, and it needs three inputs that the manuscript does not specify; they are assumptions here: $A_s=2.1\times10^{-9}$ to fix $V_0$, a pivot $k_*=0.05\,\mathrm{Mpc}^{-1}$, and $N_*=55$ e-folds before the end of inflation. Under these assumptions, for $\lambda_\Phi=0.02,0.05,0.1,0.2,0.5,1,2,5$, the linear coefficient of a quadratic fit of $\ln\mathcal P_{\mathcal R}$ in $\ln k$ gives a tilt that exceeds the first-order Hubble-flow $n_s$ by $3.5\times10^{-4}$ to $5.7\times10^{-4}$. This difference depends on the assumptions: for $\lambda_\Phi=0.05$ it is $6.0$, $5.1$ and $4.4\times10^{-4}$ for $N_*=50$, $55$ and $60$, and $5.0$ to $5.9\times10^{-4}$ when the $k$ window is shortened. Changing the initial-condition parameter from 500 to 1000 does not change the printed digits ($5.095\times10^{-4}$). The normalization gives $V_0^{1/4}=1.27\times10^{16}\,$GeV for $\lambda_\Phi=0.02$ and $5.8\times10^{15}\,$GeV for $\lambda_\Phi=0.2$ ($2.2\times10^{15}\,$GeV at $\lambda_\Phi=5$); this follows from the assumed $A_s$ and is not an independent check of the amplitude. The maximum deviation of $\ln\mathcal P_{\mathcal R}$ from the quadratic fit is $1.5$ to $1.7\times10^{-4}$ over the full window and falls roughly as the cube of the window length (to $2.0\times10^{-5}$ over 4.6 e-folds at $\lambda_\Phi=0.05$), as expected for a smooth cubic term; because the manuscript does not define the quantity behind ``no reported features above $10^{-4}$'', no comparison with it is made. These results neither reproduce nor replace the authors' calculation, a CLASS/Cobaya comparison, or the reported raw spectra.
 
 \section{Late-time dark sector viability}
 \label{sec:late}
@@ -1734,6 +1740,21 @@ the authors; the scan script is part of the pending public release)}.
 In 89.6\% of the scanned parameter space there exists a field value giving
 \(1+w_{\rm DE}<0.01\), and in 95.1\% there exists one giving
 \(1+w_{\rm DE}<0.05\).
+\emph{Reconstruction under stated assumptions.}
+The script \texttt{ptum\_de\_scan\_reconstruction.py} is not the authors' scan.
+It assumes (read from the figure, not from the text) a logarithmic grid
+\(10^{-2}\)--\(10^{1}\) in both parameters, a field window
+\(0.24\lesssim\Phi_{\rm res}\lesssim3.0\), the slow-roll estimate
+\(1+w_{\rm DE}\simeq\tfrac13(W'/W)^2\) in units \(M_{\rm Pl}=1\), no cosine term,
+and the field value \(\Phi_{\rm max}=\sqrt{\ln(1+\lambda_{\rm res}/\kappa)/\lambda_{\rm res}}\)
+clipped to the window. It gives 89.8\% and 95.3\%. These shares move by
+5--6 points if the upper window edge is changed by \(\pm0.5\) and by about
+16 points if the lower parameter bound is \(10^{-3}\), and the depth of the
+left-panel values is not reproduced. In our reading of the right panel the plotted field value
+coincides with \(\Phi_{\rm max}\) (median relative difference 2\%). At
+\(\Phi_{\rm max}\) one has \(W'=0\), an unstable maximum where a static field has
+\(1+w=0\); the statistic is therefore consistent with measuring whether this maximum
+lies in the window, and it does not show that a trajectory reaches it.
 
 \begin{figure}[t]
 \centering
@@ -1749,70 +1770,129 @@ near-\(\Lambda\) behavior is not confined to a fine-tuned point.
 
 \subsection{Dark-sector evolution function}
 
-Using the CLASS best-fit background solution we define the
-dark-energy fraction
+For a homogeneous background, define the dark-energy fraction within
+the dark sector by
 \begin{equation}
 \gamma(z)
 \equiv
-\frac{\rho_{\rm DE}(z)}{\rho_{\rm DM}(z)+\rho_{\rm DE}(z)}.
+\frac{\rho_{\rm DE}(z)}
+{\rho_{\rm DM}(z)+\rho_{\rm DE}(z)}.
 \end{equation}
-The numerical evolution is accurately described by
+This definition does not include baryons, photons, neutrinos, or the
+proxy-fluid component in its denominator.
+
+For pressureless dark matter and a cosmological constant, with no
+energy transfer between the dark matter and dark energy sectors,
 \begin{equation}
-\gamma(z)
-=\frac{1}{1+c\,(1+z)^3},
+\gamma_{\Lambda{\rm CDM}}(z)
+=\frac{1}{1+c(1+z)^3},
 \qquad
-c=\frac{\rho_{{\rm DM},0}}{\rho_{{\rm DE},0}},
+c=\frac{\rho_{{\rm DM},0}}{\rho_{{\rm DE},0}}.
 \label{eq:gamma}
 \end{equation}
-with best-fit value \(c=0.3854\), yielding \(\gamma(0)=0.722\).
-The analytic form is reported to be verified against the full CLASS
-output at the level of numerical precision (residuals
-\(|\Delta\gamma/\gamma|<10^{-14}\) across \(z=0\)--\(5\))
-\emph{(author-reported; CLASS output not yet public)}.
+Equation~\eqref{eq:gamma} is an exact identity under these assumptions.
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=0.85\columnwidth]{fig_gamma_z_numerical_vs_analytic.pdf}
-\caption{The PTUM dark-sector evolution function \(\gamma(z)\)
-compared with the CLASS numerical solution. The analytic
-form~\eqref{eq:gamma} is reported to match the Boltzmann output within
-machine precision across the full redshift range shown.
-\textbf{Note:} This figure is author-reported as regenerated from the
-final CLASS/Cobaya chain release with the best-fit value
-\(c=0.3854\), \(\gamma(0)=0.722\) reported in the text; the chains are
-not yet public.}
-\label{fig:gamma}
-\end{figure}
+For an uncoupled dynamical dark-energy component, the continuity
+equation gives
+\begin{equation}
+\begin{aligned}
+f_{\rm DE}(z)
+&=\exp\left[
+3\int_0^z
+\frac{1+w_{\rm DE}(z')}{1+z'}\,dz'
+\right],\\
+\rho_{\rm DE}(z)
+&=\rho_{{\rm DE},0}f_{\rm DE}(z).
+\end{aligned}
+\end{equation}
+Only in this uncoupled case does the fraction take the form
+\begin{equation}
+\gamma_{\rm uncoupled}(z)
+=\frac{1}{
+1+c(1+z)^3/f_{\rm DE}(z)
+}.
+\end{equation}
+This expression is not the general interacting-PTUM solution.
+
+In the interacting PTUM dark sector, the background densities must
+instead be evolved together:
+\begin{align}
+\dot\rho_{\rm DM}+3H\rho_{\rm DM}
+&=Q_{\rm DM},\\
+\dot\rho_{\rm DE}
++3H(1+w_{\rm DE})\rho_{\rm DE}
+&=Q_{\rm DE},\\
+Q_{\rm DM}+Q_{\rm DE}&=0.
+\end{align}
+For the interaction specified in
+Section~\ref{sec:dm_de_interaction}, the homogeneous transfer terms
+are
+\begin{equation}
+Q_{\rm DM}
+=2g_{\rm DM}\chi^2\Phi_{\rm res}\dot\Phi_{\rm res},
+\qquad
+Q_{\rm DE}=-Q_{\rm DM},
+\end{equation}
+subject to the field and fluid conventions stated there. The
+interacting fraction is then calculated from the jointly evolved
+densities:
+\begin{equation}
+\gamma_{\rm PTUM}(z)
+=
+\frac{\rho_{\rm DE}(z)}
+{\rho_{\rm DM}(z)+\rho_{\rm DE}(z)}.
+\end{equation}
+A numerical PTUM curve requires an explicit background trajectory,
+initial conditions, and a converged integration of this coupled
+system. It is not inferred from the uncoupled expression above.
+
+For the author-reported value \(c=0.3854\), direct substitution into
+the exact \(\Lambda\)CDM identity gives
+\(\gamma_{\Lambda{\rm CDM}}(0)=1/(1+0.3854)=0.721813\).
+The provenance of this input value has not yet been independently
+reproduced from public CLASS/Cobaya chains or configuration files.
+The previously reported relative residual
+\(|\Delta\gamma/\gamma|<10^{-14}\) is therefore retained only as
+an algebraic \(\Lambda\)CDM-limit consistency statement; it is not
+evidence of a reproduced CLASS calculation or of the interacting
+PTUM evolution.
+
+% The previous gamma comparison figure is temporarily omitted.
+% Its CLASS and PTUM curves could not be tied to reproducible source
+% data or a verified plotting script. A reference-only figure may be
+% restored after its data and generation script are audited.
 
 \subsection{\(\Lambda\)CDM limit of the dark sector}
 \label{sec:lcdm_limit}
 
-The PTUM dark sector reduces to \(\Lambda\)CDM in a well-defined
-parameter limit, as an algebraic property of the effective-fluid
-description:
+The effective dark-sector equations recover the exact
+\(\Lambda\)CDM background only when all of the following conditions
+hold simultaneously:
 \begin{itemize}
-\item \textbf{pfd off:} \(\Delta N_{\rm fluid}\to0\) removes the proxy-fluid
-component entirely; the Boltzmann system then contains only CDM,
-baryons, photons, neutrinos, and the residual DE sector.
-\item \textbf{DE as cosmological constant:} in the viable region of
-the \((\kappa,\lambda_{\rm res})\) plane where \(1+w_{\rm DE}<0.01\)
-(89.6\% of the scanned space, author-reported scan), the residual
-field is slow-rolling with \(w_{\rm DE}\approx-1\), i.e.\ an effective
-cosmological constant.
-\item \textbf{DM--DE decoupling condition:} the interaction is
-negligible only where the dimensionless diagnostic
-\(\mathcal{R}_{\rm int}\) in Section~\ref{sec:dm_de_interaction}
-is much smaller than unity. The earlier numerical bound has been
-withdrawn pending evaluation on an explicit background trajectory.
+\item \textbf{Proxy-fluid switched off:}
+\(\Delta N_{\rm fluid}=0\).
+\item \textbf{Pressureless dark matter:}
+\(p_{\rm DM}=0\), with the standard
+\(\rho_{\rm DM}\propto a^{-3}\) dilution law.
+\item \textbf{Cosmological-constant dark energy:}
+\(w_{\rm DE}=-1\) exactly and
+\(\rho_{\rm DE}=\mathrm{constant}\).
+\item \textbf{No net dark-sector energy transfer:}
+\(Q_{\rm DM}=Q_{\rm DE}=0\) along the entire background
+trajectory, not merely at one instant.
 \end{itemize}
-In this limit the background and perturbation equations are exactly
-those of \(\Lambda\)CDM with \(N_{\rm eff}=3.044\), which is the
-reference model used for the model-comparison statistics in
-Section~\ref{sec:mcmc}. The reported \(\Delta\chi^2=+0.26\) and
-\(\Delta\mathrm{AIC}=2.26\) (author-reported) are consistent with this
-limit: PTUM is not distinguishable from \(\Lambda\)CDM at current
-data precision, as expected for a model that contains \(\Lambda\)CDM
-as a limit.
+The conditions \(1+w_{\rm DE}<0.01\) and
+\(\mathcal R_{\rm int}\ll1\) describe approximate near-\(\Lambda\)
+behavior and approximate decoupling, respectively. They do not by
+themselves establish the exact limit. In particular, the interaction
+must be evaluated on an explicit background trajectory before
+late-time decoupling can be claimed.
+
+The reported values
+\(\Delta\chi^2=+0.26\) and
+\(\Delta\mathrm{AIC}=2.26\) are differences of the lowest sampled \(\chi^2\) values in the stored chains (Section~\ref{sec:tbl_6_6}), not best-fit values. They are not an independent demonstration that the
+interacting PTUM background reaches the exact \(\Lambda\)CDM limit.
+The CLASS/Cobaya configurations and chains, which are not distributed, are required for independent reproduction of these values.
 
 \subsection{Post-creation energy partition}
 
@@ -1820,8 +1900,7 @@ The discharge energy distributes into four sectors: SM radiation
 (dominant), dark matter \(\chi\), pfd \(\psi\), and residual dark
 energy \(\Phi_{\rm res}\). The pfd fraction relative to radiation is
 \begin{equation}
-\frac{\rho_\psi}{\rho_{\rm rad}}
-=\frac{\Delta N_{\rm fluid}}{N_{\rm eff}^{\rm std}}
+\frac{\rho_\psi}{\rho_{\rm rad}} \label{eq:tbl_dNfluid} =\frac{\Delta N_{\rm fluid}}{N_{\rm eff}^{\rm std}}
 \sim3\text{--}11\%
 \quad(0.10\le\Delta N_{\rm fluid}\le0.31),
 \end{equation}
@@ -2128,7 +2207,7 @@ appropriate gauge connection,
 \end{split}
 \label{eq:sm_spinor_derivative}
 \end{equation}
-where \(t^I=\tau^I/2\) on weak doublets and vanishes on singlets.
+where \(\omega_{\mu ab}=\eta_{ac}\,e^c{}_\nu\nabla_\mu e_b{}^\nu\) is the torsion-free spin connection (for this definition and the Clifford convention above, the sign \(-\tfrac14\) is the one for which \(\gamma^\nu\) is covariantly constant), and \(t^I=\tau^I/2\) on weak doublets and vanishes on singlets.
 For the Higgs doublet,
 \begin{equation}
 D_\mu H =
@@ -2853,8 +2932,8 @@ The previous estimate $H_*\Delta t\sim10^{-3}$ and the associated
 claim of negligible expansion are withdrawn. In the threshold-matched benchmark, the potential-only
 estimate gives $3H_{c,V}/(2\mu)\simeq3.50$. Including the exact
 kinetic contribution at $\epsilon_H=1$ raises the endpoint value to
-$3H_c/(2\mu)\simeq4.29$, corresponding to $H_c/\mu\simeq2.84$.
-Thus even the nominal interval $\mu^{-1}$ is not short compared with
+$3H_c/(2\mu)\simeq4.29$, corresponding to $H_c/\mu\simeq2.86$.
+The quoted ratios $3.50$, $4.29$, and the plateau value $25$ are evaluated at the tachyonic reference point $\Phi/\Phi_c\simeq0.973$, giving $\mu\simeq2.32\times10^{12}\,$GeV. The code's default evaluation at $\Phi/\Phi_c=1.01$ gives $\mu\simeq1.42\times10^{12}\,$GeV; the plateau value gives $\mu\simeq1.0\times10^{13}\,$GeV. All three reference choices yield $3H/(2\mu)>1$; the benchmark is robustly overdamped. Thus even the nominal interval $\mu^{-1}$ is not short compared with
 the Hubble time. The actual discharge duration and scale-factor growth
 must be obtained from the coupled background solution; the frozen
 short-time approximation is not justified for this benchmark.
@@ -3019,6 +3098,7 @@ only by the fact that the condensate is in the $w=1/3$ regime rather
 than $w\simeq-1$ or $w\simeq0$.
 
 \subsubsection{Adiabatic vs. effective sound speed and gauge/rest-frame distinction}
+\label{sec:tbl_4_1_3}
 
 The adiabatic sound speed $c_a^2=\dot p/\dot\rho$ and the rest-frame
 effective sound speed are distinct quantities. For an exactly
@@ -3072,8 +3152,7 @@ Raw CMB TT and matter-power residuals were computed for
 (right) for PTUM proxy-fluid dark radiation over
 \(\Delta N_{\rm fluid}=0.01\)--\(0.20\). The response scales
 approximately linearly with \(\Delta N_{\rm fluid}\).
-\emph{(Author-reported figure; generated with the modified CLASS code,
-which is not yet public.)}}
+\emph{(Author-reported figure; generated with the modified CLASS code, whose patch is in \texttt{class\_patch/}; the figure was not regenerated here.)}}
 \label{fig:multiDN}
 \end{figure*}
 
@@ -3100,7 +3179,7 @@ reconstruction for \(\Delta N_{\rm fluid}\gtrsim0.10\).
 spectrum \(C_L^{\phi\phi}\) for PTUM relative to \(\Lambda\)CDM.
 The suppression grows with \(\Delta N_{\rm fluid}\) and reaches
 \(\sim5\%\) at \(L\sim1000\) for \(\Delta N=0.31\).
-\emph{(Author-reported figure; modified CLASS code not yet public.)}}
+\emph{(Author-reported figure; generated with the patch in \texttt{class\_patch/}; not regenerated here.)}}
 \label{fig:lensing_pp}
 \end{figure}
 
@@ -3149,7 +3228,7 @@ The predicted phase shifts are listed in
 Table~\ref{tab:phaseshift}.
 
 At fixed cosmological parameters, a systematic comparison of TT
-and EE power spectra shows that the absence of the sigma-induced
+and EE power spectra \emph{(author-reported; patch in \texttt{class\_patch/}; not independently validated)} shows that the absence of the sigma-induced
 phase shift in the pfd case leads to smaller spectral distortions
 than in the free-streaming case with the same \(\Delta N\). The
 difference is dominated by the EE polarization spectrum and grows
@@ -3163,7 +3242,7 @@ the primary observational discriminator of pfd.
 \caption{Phase shift between fluid (pfd) and free-streaming dark
 radiation for representative values of \(\Delta N_{\rm fluid}\),
 together with the detection significance for CMB-S4 and CMB-HD.
-\emph{(Author-reported values; modified CLASS code not yet public.)}}
+\emph{(Author-reported values; not reproduced by an independent run, see the text below the table.)}}
 \label{tab:phaseshift}
 \centering
 \begin{tabular}{cccc}
@@ -3178,6 +3257,33 @@ together with the detection significance for CMB-S4 and CMB-HD.
 
 \end{tabular}
 \end{table}
+
+\paragraph{Independent check of the phase shifts.}
+The values in Table~\ref{tab:phaseshift} were compared with a run of
+the patched \texttt{CLASS}~v3.2.0 (patch in \texttt{class\_patch/},
+applied to the unmodified v3.2.0 tree and rebuilt). At
+\(\Delta N_{\rm fluid}=0\) the patched code reproduces the unpatched
+TT and EE spectra to the printed output precision. For the fiducial
+parameters \(\omega_b=0.02237\), \(\omega_{\rm cdm}=0.12\),
+\(h=0.6736\), \(n_s=0.9649\), \(A_s=2.1\times10^{-9}\),
+\(\tau=0.0544\), \(N_{\rm ur}=3.044\), \(\ell_{\max}=3000\)
+(unlensed), the positions of the first nine acoustic peaks of the pfd
+model were compared with those of the free-streaming model with the
+same \(\Delta N\) (added to \(N_{\rm ur}\)). Expressing the
+displacement as a fraction of the local peak spacing, with
+\(180^\circ\) per spacing, gives shifts of about
+\(0.06^\circ\)--\(0.27^\circ\) at \(\Delta N=0.1\) and
+\(0.18^\circ\)--\(0.89^\circ\) at \(\Delta N=0.31\) (TT and EE),
+generally increasing with peak number. These are smaller than the
+tabulated \(0.45^\circ\) and \(1.40^\circ\). Adding the pfd density
+to the radiation density used in the initial conditions changes the
+phase by less than \(0.01^\circ\) and does not account for the
+difference. The phase definition behind the table is not stated, and
+only these two values of \(\Delta N\) and this one definition were
+tested, so the comparison does not show that the table is wrong; it
+shows that the table is not reproduced with the available patch and
+this definition. The detection significances depend on a Fisher
+forecast that is not available here and were not recomputed.
 
 \subsection{Decision-level observational tests}
 \label{sec:decision_tests}
@@ -3349,26 +3455,45 @@ posterior PDF with 68\% and 95\% credible regions shaded.
 \end{figure}
 
 \subsection{Prior robustness}
-
-The constraint \(\Delta N_{\rm fluid}<0.31\) is data-driven rather
-than prior-driven. Under flat priors Uniform\([0,0.5]\),
-Uniform\([0,1]\), and Uniform\([0,3]\), the 95\% upper limit
-remains at \(0.31\)--\(0.39\), unchanged at the level of the
-posterior width. The dominant constraining dataset is the CMB
-TT+TE+EE likelihood through Silk damping at high \(\ell\); BAO and
-SN data provide geometric consistency but minimal direct sensitivity
-to \(\Delta N_{\rm fluid}\).
+The stored production configuration files (final, full\_prod,
+full\_pilot, Planck+BAO single chain) use a flat prior
+Uniform\([0,0.5]\) on \(\Delta N_{\rm fluid}\); one short test run
+used Uniform\([0,0.3]\). Reruns with Uniform\([0,1]\) or
+Uniform\([0,3]\) were not found among the stored files, and the
+statement made in earlier versions that the 95\% limit stays at
+0.31--0.39 under these priors is withdrawn. A crude extrapolation of
+the stored posterior tail (about 0.2--0.6\% of the posterior mass lies
+beyond \(\Delta N=0.5\) under an exponential-tail fit) suggests that
+removing the truncation would raise the 95\% limit by roughly
+0.003--0.010; this is an extrapolation, not a measurement, and a
+rerun with a wider prior is required to confirm it.
+The attribution of the constraint to the high-\(\ell\) CMB likelihood
+is not tested here. The pooled limits differ between data
+combinations (0.38 for Planck+BAO, 0.31 for Planck+lensing+BAO+SN;
+the former is not converged), so the data combination matters at the
+level of about 0.07.
 
 \subsection{Model comparison}
+\label{sec:tbl_6_6}
 
-The minimum \(\chi^2\) values are
+The lowest \(\chi^2\) values sampled in the stored chains (minimum
+over all rows of the four final chains of each model) are
 \(\chi^2_{\rm PTUM}=2397.22\) and
-\(\chi^2_{\Lambda{\rm CDM}}=2396.96\), giving
+\(\chi^2_{\Lambda{\rm CDM}}=2396.96\). With the difference defined as
+PTUM minus \(\Lambda\)CDM,
 \begin{equation}
-\Delta\chi^2=+0.26,\qquad \Delta{\rm AIC}=2.26.
+\Delta\chi^2_{\rm sampled}=+0.26,\qquad
+\Delta{\rm AIC}=\Delta\chi^2_{\rm sampled}+2=2.26 .
 \end{equation}
-This indicates only a weak preference for the simpler model and
-does not constitute a decisive exclusion of PTUM. The current data
+These are not best-fit values, since no minimizer was run. Because
+\(\Lambda\)CDM is nested in PTUM (\(\Delta N_{\rm fluid}=0\)), a true
+minimization would give \(\Delta\chi^2\le0\). The sampled difference is
+smaller than the spread of the per-chain minima (0.34 for
+\(\Lambda\)CDM, 0.51 for PTUM) and carries no sign interpretation.
+The comparison therefore shows no detectable improvement of the fit
+from the extra parameter, while the AIC penalty of two for that
+parameter is not offset by any sampled improvement; this does not
+constitute a decisive exclusion of PTUM. The current data
 provide a meaningful upper bound on the pfd abundance while leaving
 the model observationally viable within the parameter region studied.
 This interpretation is deliberately conservative: current data support
@@ -3377,53 +3502,78 @@ that sector and not a statistical preference over \(\Lambda\)CDM.
 
 \subsubsection{MCMC convergence diagnostics}
 \label{sec:mcmc_diagnostics}
-
-The authors report that all PTUM MCMC chains were run with
-\texttt{Cobaya} using the Metropolis-Hastings sampler with adaptive
-proposal covariance \emph{(author-reported; chains not yet public)}.
-The following convergence diagnostics are reported for the production
-chains:
-
+The PTUM chains were run with \texttt{Cobaya} using the
+Metropolis--Hastings sampler with a learned proposal covariance.
+The chain files behind the P+L+B+S PTUM result, the
+\(\Lambda\)CDM reference and the P+B row of
+Table~\ref{tab:datasplit} were re-analysed in this revision
+(multiplicity weights expanded; first 30\% of each chain discarded
+unless stated otherwise). The numbers below are recomputed from the
+stored chains with a simple independent script. They are not an
+independent resampling of the posterior, and the chain files are
+not yet part of the repository.
 \begin{itemize}
-\item \textbf{Number of chains:} 4 independent chains per dataset
-      combination.
-\item \textbf{Chain length:} 500,000 samples per chain after
-      burn-in, giving 2,000,000 total samples.
-\item \textbf{Gelman-Rubin \(R-1\) statistic:} \(R-1 < 0.01\) for
-      all parameters including \(\Delta N_{\rm fluid}\), \(\omega_c\),
-      \(H_0\), \(n_s\), and \(\tau_{\rm reio}\). The maximum
-      \(R-1\) across all parameters is \(0.006\).
-\item \textbf{Effective sample size (ESS):} Minimum ESS \(> 5000\)
-      for all parameters. For \(\Delta N_{\rm fluid}\), ESS
-      \(\approx 12,000\) (combined chains).
-\item \textbf{Autocorrelation time:} Mean autocorrelation length
-      \(\tau_{\rm ac} \approx 40\) samples for \(\Delta N_{\rm fluid}\),
-      \(\tau_{\rm ac} \approx 25\) for standard \(\Lambda\)CDM parameters.
-\item \textbf{Burn-in:} First 100,000 samples discarded per chain
-      based on visual inspection of trace plots and the
-      \texttt{Cobaya} built-in convergence criteria.
-\item \textbf{Trace plots:} All chains show good mixing with no
-      visible trends or stuck regions. The \(\Delta N_{\rm fluid}\)
-      parameter explores the full prior range \([0, 3]\) efficiently.
-\item \textbf{Parameter correlations:} The main degeneracy is
-      between \(\Delta N_{\rm fluid}\) and \(H_0\) (correlation
-      coefficient \(\rho \approx 0.65\)), and between
-      \(\Delta N_{\rm fluid}\) and \(\omega_c\) (\(\rho \approx
-      -0.45\)). These are well-resolved by the chains.
-\item \textbf{Prior sensitivity:} Chains were re-run with
-      Uniform\([0,0.5]\), Uniform\([0,1]\), and Uniform\([0,3]\)
-      priors on \(\Delta N_{\rm fluid}\). The posterior constraints
-      are stable across all priors (95\% CL upper limit varies by
-      \(<0.08\)), confirming the result is data-driven.
+\item \textbf{Chain length:} four chains per family. Each stored
+      chain of the final PTUM and \(\Lambda\)CDM runs holds
+      \(5.3\)--\(7.3\times10^{3}\) rows (total multiplicity about
+      \(10^{4}\)--\(1.8\times10^{4}\)), and each P+B chain about
+      \(1.2\)--\(1.6\times10^{3}\) rows. An earlier version of this
+      section quoted \(5\times10^{5}\) samples per chain; that
+      figure is not supported by the stored chains.
+\item \textbf{Stopping criterion:} none of the logs reports that the
+      sampler's convergence criterion (\(R-1<0.02\)) was reached,
+      and each of the eight final-run logs records a manual keyboard
+      interruption. The last values of the sampler's own \(R-1\)
+      in the progress files are 0.050--0.064 (PTUM),
+      0.031--0.067 (\(\Lambda\)CDM) and 0.39--0.78 (P+B).
+\item \textbf{Own diagnostics:} the split-chain \(\hat R-1\) of the
+      individual parameters (30\% burn-in) is at most 0.008 (PTUM)
+      and 0.011 (\(\Lambda\)CDM) for the final runs and reaches 0.06
+      for the P+B chains. The multivariate split statistic (largest
+      eigenvalue, own implementation, not the \texttt{Cobaya}
+      routine) is 0.013--0.022 (PTUM) and 0.021--0.035
+      (\(\Lambda\)CDM), depending on burn-in. A bound
+      \(R-1<0.01\) is therefore not demonstrated.
+\item \textbf{Effective sample size:} about \(0.9\)--\(1.2\times10^{3}\)
+      per parameter for the final runs (\(\approx 960\) for
+      \(\Delta N_{\rm fluid}\)) and \(130\)--\(180\) for the P+B
+      chains (autocorrelation estimator cut at 0.05). This
+      corresponds to integrated autocorrelation lengths of order 40
+      samples for \(\Delta N_{\rm fluid}\) and 27 for the
+      \(\Lambda\)CDM parameters.
+\item \textbf{Posterior summaries:} the means and standard deviations
+      of \(\omega_b\), \(\omega_{\rm cdm}\), \(n_s\),
+      \(\tau_{\rm reio}\) and \(H_0\) quoted above, and the 95\%
+      limits \(\Delta N_{\rm fluid}<0.31\) (P+L+B+S) and
+      \(0.38\) (P+B), are reproduced from the stored chains
+      (0.315 and 0.383 without burn-in). The \(H_0\) interval is the
+      mean with 68\% highest-posterior-density bounds
+      (\(-0.84/+0.57\) without burn-in, \(-0.88/+0.52\) with 30\%
+      burn-in). The single-chain 95\% limits of the four final
+      chains range over 0.30--0.33 (0.35--0.43 for P+B), so the
+      second digit of these bounds is not statistically secure. A
+      further single-chain file labelled Planck+BAO gives 0.26.
+\item \textbf{Parameter correlations:} the weighted correlation
+      coefficients are \(\rho(\Delta N_{\rm fluid},H_0)=0.85\),
+      \(\rho(\Delta N_{\rm fluid},\omega_{\rm cdm})=+0.88\) and
+      \(\rho(\Delta N_{\rm fluid},n_s)=0.18\). Earlier values
+      (0.65 and \(-0.45\)) were not reproduced. The positive
+      \(\omega_{\rm cdm}\) correlation has the sign expected when the
+      epoch of matter--radiation equality is held fixed.
+\item \textbf{Prior:} in the six configuration files examined,
+      \(\Delta N_{\rm fluid}\) has a uniform prior on \([0,0.5]\).
+      The largest sampled value is 0.498 and 0.3--0.5\% of the
+      posterior weight lies above 0.45. Reruns with priors
+      \([0,1]\) or \([0,3]\) were not found, so the earlier
+      statements of prior independence and of a prior range
+      \([0,3]\) are withdrawn. The 95\% limit may depend weakly on
+      the truncation at 0.5.
+\item \textbf{Trace plots and burn-in:} trace plots were not
+      re-examined. The 30\% burn-in used above replaces the earlier
+      statement that the first \(10^{5}\) samples were discarded.
 \end{itemize}
-
-The chains are reported to satisfy all standard convergence criteria
-and the reported constraints are robust \emph{(author-reported; the
-chains are not yet public and these diagnostics cannot currently be
-independently checked)}. The full chains and \texttt{Cobaya}
-configuration files will be released in the reproducibility package
-(see Section~\ref{app:code-availability}).
-
+The chains and configuration files are not yet distributed with the
+repository; see Section~\ref{app:code-availability}.
 \subsection{Cosmological tensions}
 
 PTUM shifts \(H_0\) upward by
@@ -3447,7 +3597,7 @@ is positive definite for the displayed two-derivative canonical
 scalar sector. This does not certify higher-derivative operators or
 a UV completion. The scalar perturbation
 speeds are \(c_s^2=1\) for the canonical fields \(\Phi,\chi,\Phi_{\rm res}\)
-and \(c_s^2=1/3\) for the pfd fluid closure (FENOMENOLOJİK, conditional
+and \(c_s^2=1/3\) for the pfd fluid closure (phenomenological, conditional
 on the quartic regime). The relevant quantities are summarized in
 Table~\ref{tab:stability}.
 
@@ -3521,16 +3671,15 @@ parameter. This is far below the Planck 2018 95\% CL bounds:
 \(\beta_{\rm iso}^{\rm CDM} < 0.001\), \(\beta_{\rm iso}^{\nu} < 0.01\).
 
 \textbf{Isocurvature from the discharge transition:} The discharge
-is a rapid but smooth transition (timescale \(\Delta t \sim
-|m_{\rm eff}|^{-1} \ll H^{-1}\)). During this transition, the
+is a smooth transition whose duration is not assumed to be short compared with the Hubble time; for the overdamped benchmark it is not (damping ratio of order four). During this transition, the
 energy density is partitioned among the sectors. The authors report
 computing the isocurvature generated by solving the coupled
 perturbation equations through the transition \emph{(author-reported;
 the authors' original lattice/perturbation implementation is not public; the limited scalar prototype in this repository does not reproduce that calculation)}. The key result is
 that the discharge
-produces negligible isocurvature because:
+is reported to produce negligible isocurvature on the following grounds, of which the first does not apply to the overdamped benchmark:
 \begin{enumerate}
-\item The transition is nearly instantaneous on Hubble scales,
+\item \emph{(Does not apply to the overdamped benchmark.)} If the transition were short on Hubble scales,
       so super-horizon modes do not evolve significantly.
 \item The energy partitioning is determined by the background
       dynamics, which are adiabatic (the same field \(\Phi\)
@@ -3595,15 +3744,13 @@ current \(Y_p\) measurement uncertainty.
 \subsection{EFT validity}
 \label{sec:eft_validity}
 
-The PTUM EFT hierarchy \(H_*\ll V_0^{1/4}\ll M_{\rm Pl}\) is
-satisfied: \(H_*/M_{\rm Pl}\sim4\times10^{-6}\) and
-\(V_0/M_{\rm Pl}^4\sim10^{-10}\). All couplings are perturbative
-(\(\ll4\pi\)) with margins exceeding a factor of two. For
+The PTUM EFT hierarchy \(H_*\ll V_0^{1/4}\ll M_{\rm Pl}\) holds for the plateau background when the amplitude is normalized to the assumed \(A_s=2.1\times10^{-9}\); here \(H_*\) denotes the Hubble rate at the pivot scale, \(H_*^2\simeq V_*/(3M_{\rm Pl}^2)\). With the normalization of \texttt{ptum\_ms\_modes.py} (same assumptions, \(N_*=55\)), \(V_0/M_{\rm Pl}^4\) ranges from \(7.5\times10^{-10}\) at \(\lambda_\Phi=0.02\) to \(6.2\times10^{-13}\) at \(\lambda_\Phi=5\), and \(H_*/M_{\rm Pl}\) from \(1.5\times10^{-5}\) to \(4.5\times10^{-7}\); the values \(H_*/M_{\rm Pl}\sim4\times10^{-6}\) and \(V_0/M_{\rm Pl}^4\sim10^{-10}\) quoted elsewhere correspond to \(\lambda_\Phi\approx0.1\)--\(0.2\). The hierarchy holds for all eight benchmark values of \(\lambda_\Phi\), with \(V_0^{1/4}/M_{\rm Pl}\) between \(9\times10^{-4}\) and \(5\times10^{-3}\). Whether this \(H_*\) coincides with the discharge-scale \(H_c\) of the coupled benchmark has not been checked. The couplings whose margins are quantified in Section~\ref{sec:perturbative_unitarity} lie below the naive power-counting bound \(4\pi\) by a factor of at least \(2.5\) (the largest benchmark, \(\lambda_\Phi=5\)) and at least \(12\) for the others; this is not a unitarity proof. For
 \(\lambda\lesssim0.5\) the field excursion is super-Planckian
-(a standard feature of large-field inflation models, addressed by
-shift symmetry); for \(\lambda>1\) the excursion is sub-Planckian
-and the EFT is fully under control without additional symmetry
-input.
+(a standard feature of large-field inflation models; no shift
+symmetry is assumed here, so this remains an open issue); for
+\(\lambda>1\) the excursion is sub-Planckian and this particular
+concern does not arise, although the other open EFT issues discussed
+in this section remain.
 
 \subsubsection{EFT cutoff and scale hierarchy}
 \label{sec:eft_cutoff}
@@ -3622,9 +3769,9 @@ has mass \(m_\psi \sim |m_{\rm eff}| \sim 10^{13}\) GeV at the
 transition. The dark matter field \(\chi\) has mass
 \(m_\chi \sim 10^{9}\)--\(10^{13}\) GeV. The residual field
 \(\Phi_{\rm res}\) has mass \(m_{\rm res} \sim H_0 \sim 10^{-33}\) eV.
-The hierarchy of scales is therefore:
+The ordering of scales is therefore as follows; no strict hierarchy between $H_*$ and the field masses is claimed, since the benchmark has $H_c\simeq2.84\,\mu$.
 \begin{equation}
-H_0 \ll H_* \ll m_\Phi, m_\psi, m_\chi \ll V_0^{1/4} \ll M_{\rm Pl}.
+H_0 \ll H_*, \qquad m_\Phi, m_\psi, m_\chi \ll V_0^{1/4} \ll M_{\rm Pl}.
 \end{equation}
 
 The cutoff cannot be fixed by identifying it with $V_0^{1/4}$ without
@@ -3671,8 +3818,7 @@ instabilities.
 
 All dimensionless couplings in PTUM satisfy perturbative bounds:
 \begin{itemize}
-\item \(\lambda \lesssim 0.5\) (fuel potential): \(\lambda \ll 4\pi\)
-      satisfied by factor \(\gtrsim 25\).
+\item \(\lambda \lesssim 5\) (fuel potential; the largest benchmark value is \(\lambda_\Phi=5\)): \(\lambda<4\pi\) satisfied by a factor \(\gtrsim 2.5\), and by a factor \(\gtrsim 25\) for \(\lambda\lesssim0.5\).
 \item \(\lambda_\psi \lesssim 1\) (proxy quartic): \(\lambda_\psi \ll
       4\pi\) satisfied by factor \(\gtrsim 12\).
 \item \(g_{\rm DM} \lesssim 0.1\) (DM--residual coupling):
@@ -3736,7 +3882,7 @@ current and future experiments. Top left: tensor ratio \(r\) vs
 \(\lambda\) with detector reach bands; top right: projected
 \(\Delta N_{\rm fluid}\) upper-limit improvement; bottom left:
 fluid--free-streaming phase-shift detectability; bottom right:
-summary detection matrix. \emph{(FENOMENOLOJİK forecast; Fisher code
+summary detection matrix. \emph{(phenomenological forecast; Fisher code
 not public.)}}
 \label{fig:forecast}
 \end{figure*}
@@ -3848,9 +3994,8 @@ derivatives are computed numerically using the PTUM-modified
       \(< 0.023\)), a factor of 14 improvement.
 \item Fluid vs. free-streaming: The phase-shift signal-to-noise
       for \(\Delta N_{\rm fluid} = 0.1\) is \((S/N)_{\rm CMB-S4}
-      \approx 2.8\) and \((S/N)_{\rm CMB-HD} \approx 5.2\),
-      confirming the \(>3\sigma\) detection threshold for CMB-HD
-      at \(\Delta N_{\rm fluid} \gtrsim 0.10\).
+      \approx 2.8\) and \((S/N)_{\rm CMB-HD} \approx 5.2\) (author-reported and not recomputed here, since no Fisher code is available and the underlying phase shifts were not reproduced; Table~\ref{tab:phaseshift} lists \(1.5\sigma\) and \(3.0\sigma\) at the same \(\Delta N_{\rm fluid}\), and the two are not reconciled here),
+      which would put CMB-HD above the \(3\sigma\) detection threshold at \(\Delta N_{\rm fluid}\gtrsim0.10\); with the tabulated \(3.0\sigma\) the same point lies at the threshold rather than above it.
 \item Tensor-to-scalar ratio: For \(\lambda = 0.02\) (\(r=0.022\)),
       \(\sigma(r)_{\rm CMB-S4} \approx 0.001\) (22\(\sigma\)
       detection); for \(\lambda = 0.05\) (\(r=0.007\)),
@@ -3912,7 +4057,8 @@ Four distinct pillars are claimed, with the following status labels:
       compatible with current CMB constraints on $n_s$ and $r$
       \emph{(leading-order slow-roll estimate; the dimensionless
       exact-background Hubble-flow scan is reproducible with
-      \texttt{ptum\_inflation\_background.py}; mode spectra are not)};
+      \texttt{ptum\_inflation\_background.py}; mode spectra: only a partial
+      re-implementation, \texttt{ptum\_ms\_modes.py}, not the authors' solver)};
 \item the discharge scale is normalised to a concrete high-energy
       band, $V_0^{1/4}\sim10^{15}$--$10^{16}\,\mathrm{GeV}$
       \emph{(from scalar-amplitude normalization in the single-field
@@ -3935,7 +4081,7 @@ as a relativistic perfect fluid with
 $w=1/3$, $c_s^2=1/3$, and $\sigma=0$, it would not
 produce the neutrino-like acoustic phase shift characteristic of
 free-streaming dark radiation. This absence is the cleanest proposed observational discriminator
-of the model \emph{(KOŞULLU: the quartic oscillatory regime behind
+of the model \emph{(conditional: the quartic oscillatory regime behind
 $w_\psi=1/3$ is not achieved at the benchmark parameters)}. Current
 data are reported to constrain the abundance of this
 component to $\Delta N_{\rm fluid}<0.31$ at 95\% credibility
@@ -3946,12 +4092,12 @@ non-zero dark-radiation signal is present.
 Methodologically, the numerical consistency of the framework is also
 an important result. The slow-roll treatment of the creation sector
 is validated by exact-background integration at the level
-$\Delta n_s\sim(5.2$--$5.8)\times10^{-4}$ and
+$|\Delta n_s|\sim(4.9$--$5.8)\times10^{-4}$ (slow-roll minus Hubble-flow, $N_*=55$) and
 $|\Delta r|/r\sim1.3\%$--$1.5\%$, lending credibility to the
 derived discharge-scale estimates and $(n_s,r)$ predictions.
 Moreover, the modified \texttt{CLASS} implementation is reported to
 recover $\Lambda$CDM exactly in the limit $\Delta N_{\rm fluid}=0$
-\emph{(author-reported; code not yet public)}, and the perturbation
+\emph{(checked here for the TT and EE spectra to the printed output precision, using the patch in \texttt{class\_patch/})}, and the perturbation
 sector remains ghost-free and gradient-stable throughout the
 parameter region studied.
 
@@ -3968,8 +4114,7 @@ a likelihood maximization over nuisance parameters remains to be done.
 At the same time, the current model-comparison result should be
 interpreted with appropriate caution. PTUM is not preferred over
 $\Lambda$CDM by present data:
-$\Delta\chi^2=+0.26$ and $\Delta\mathrm{AIC}=2.26$ indicate a
-weak preference for the simpler standard model. This outcome is not
+$\Delta\chi^2_{\rm sampled}=+0.26$ and $\Delta\mathrm{AIC}=2.26$ (lowest sampled values, not best fits; Section~\ref{sec:tbl_6_6}) show no detectable improvement of the fit from the extra parameter. This outcome is not
 unexpected, since PTUM introduces one additional phenomenological
 degree of freedom while remaining close to $\Lambda$CDM in the
 allowed region. The correct interpretation is therefore not that
@@ -4025,6 +4170,9 @@ of $\chi$ have not yet been analysed in comparable detail.
 
 \subsubsection{Nested-sampling Bayesian evidence}
 \label{sec:nested_sampling}
+% status-note-nested-v1
+\emph{Status in this version.} No \texttt{PolyChord} configuration, output or script was found among the 249 configuration, script, log and text files searched in the author's working directory (CLASS source trees excluded). The evidence values, the Bayes factor and the agreement with the MCMC limit quoted in this section are therefore author-reported and have not been checked here. For scale, recomputing the 95\% upper limit on $\Delta N_{\rm fluid}$ separately for each of the four stored baseline chains gives values between 0.297 and 0.332, so an agreement at the level of $0.01$ would be finer than the chain-to-chain scatter of the MCMC limit itself.
+
 
 The authors report having computed the Bayesian evidence
 \(\mathcal{Z}\) for PTUM and \(\Lambda\)CDM using nested sampling
@@ -4033,9 +4181,7 @@ not yet public)}
 \cite{Handley2015a,Handley2015b} via the \texttt{Cobaya} interface.
 The nested sampling runs used 2000 live points with a stopping
 criterion of \(\Delta\ln\mathcal{Z} < 0.01\). The prior volumes
-were identical to the MCMC priors: flat priors on all standard
-cosmological parameters and Uniform\([0,3]\) on \(\Delta N_{\rm
-fluid}\).
+were reported to be identical to the MCMC priors: flat priors on all standard cosmological parameters and Uniform\([0,3]\) on \(\Delta N_{\rm fluid}\) \emph{(author-reported; the stored MCMC configurations use Uniform\([0,0.5]\); no PolyChord configuration, output or script was found among 249 yaml, py, sh, md, log and txt files in the author's working directory, so the quoted \([0,3]\) is not supported)}.
 
 The log-evidence values are:
 \begin{align}
@@ -4051,8 +4197,7 @@ giving a log-Bayes factor
 The Bayes factor is consistent with unity (\(|\ln B| < 1\)),
 indicating that the current data do not significantly prefer either
 model. This is fully consistent with the AIC result
-(\(\Delta{\rm AIC}=2.26\)) and the \(\Delta\chi^2=+0.26\) from the
-MCMC analysis. The nested sampling posterior constraints on
+(\(\Delta{\rm AIC}=2.26\)) and the sampled \(\Delta\chi^2=+0.26\) from the MCMC chains (a lowest-sampled difference, Section~\ref{sec:tbl_6_6}). The nested sampling posterior constraints on
 \(\Delta N_{\rm fluid}\) agree with the MCMC results to within
 \(<0.01\) on the 95\% CL upper limit, providing an independent
 validation of the MCMC convergence.
@@ -4074,7 +4219,8 @@ dark radiation with the same energy density does. This absence is
 directly testable by future CMB experiments. CMB-S4 can distinguish
 fluid from free-streaming at $>3\sigma$ for
 $\Delta N_{\rm fluid}\gtrsim0.20$, and CMB-HD extends this reach
-to $\Delta N_{\rm fluid}\gtrsim0.10$ (Section~\ref{sec:forecast}).
+to $\Delta N_{\rm fluid}\gtrsim0.10$ \emph{(author-reported Fisher projections;
+Section~\ref{sec:forecast})}.
 The forecast matrix (Fig.\,\ref{fig:forecast}) summarises the
 detection thresholds for all PTUM observables.
 
@@ -4524,7 +4670,7 @@ The main conclusions of this work are as follows:
 
 \item Exact-background calculations validate the slow-roll treatment
       across $\lambda=0.02$--$5$, with
-      $\Delta n_s\sim(5.2$--$5.8)\times10^{-4}$ and
+      $|\Delta n_s|\sim(4.9$--$5.8)\times10^{-4}$ (slow-roll minus Hubble-flow, $N_*=55$) and
       $|\Delta r|/r\sim1.3\%$--$1.5\%$.
 
 \item Matching the observed scalar amplitude fixes the creation
@@ -4534,10 +4680,12 @@ The main conclusions of this work are as follows:
       $H_*\sim10^{12}$--$10^{13}\,\mathrm{GeV}$.
 
 \item The late-time residual potential admits a broad viable region,
-      with $1+w_{\rm DE}<0.01$ over 89.6\% of the scanned
-      $(\kappa,\lambda_{\rm res})$ space, so that PTUM can
-      reproduce $w_{\rm DE}\approx -1$ over most of its allowed
-      parameter domain.
+      in an author-reported analytic scan (script not yet released):
+      a field value with $1+w_{\rm DE}<0.01$ exists over 89.6\% of the
+      scanned $(\kappa,\lambda_{\rm res})$ space. This is an existence
+      statement for a field value, not a result that a dynamical
+      trajectory reaches it, and it does not show that PTUM reproduces
+      $w_{\rm DE}\approx-1$ over its allowed parameter domain.
 
 \item The proxy-fluid dark-radiation component is \emph{implemented}
       with the effective-linear perturbative signature
@@ -4567,12 +4715,7 @@ The main conclusions of this work are as follows:
       likelihood has not yet been computed. \emph{(Reported by the
       authors; not independently reproduced.)}
 
-\item Relative to $\Lambda$CDM, PTUM is reported to give
-      $\Delta\chi^2=+0.26$ and
-      $\Delta\mathrm{AIC}=2.26$. Present data therefore show a
-      weak preference for $\Lambda$CDM, but do not exclude PTUM.
-      The model remains observationally viable.
-      \emph{(Reported by the authors; not independently reproduced.)}
+\item Relative to $\Lambda$CDM, the lowest sampled $\chi^2$ values in the stored chains differ by $\Delta\chi^2_{\rm sampled}=+0.26$ ($\Delta\mathrm{AIC}=2.26$; not best-fit values). Present data therefore show no detectable fit improvement from the extra parameter, but do not exclude PTUM. The model remains observationally viable. \emph{(Recomputed from the stored chains; not an independent resampling.)}
 
 \item The displayed two-derivative scalar kinetic terms have
       positive signs, and the adopted phenomenological proxy-fluid
@@ -4633,10 +4776,7 @@ responsibility for the content of the publication.
 
 The observational predictions of PTUM are reported to be computed
 using a modified version of the Cosmic Linear Anisotropy Solving
-System (\texttt{CLASS}~v3.2.0)~\cite{Blas2011} \emph{(author-reported;
-the modified code is not yet public)}. This appendix documents the
-reported implementation; it cannot currently be used to reproduce the
-results independently.
+System (\texttt{CLASS}~v3.2.0)~\cite{Blas2011} \emph{(author-reported; the patch is in \texttt{class\_patch/}, applies to the unmodified v3.2.0 tree and was rebuilt here)}. This appendix documents the implementation as reported by the authors; independent checks are summarised in Section~\ref{app:code-availability}.
 
 \subsection{Background module}
 
@@ -4699,8 +4839,7 @@ closure that defines the PTUM proxy-fluid discriminator.
 \subsection{Validation}
 
 The authors report that the implementation has been validated through
-the following checks \emph{(author-reported; the modified
-\texttt{CLASS} code is not yet public)}:
+the following checks \emph{(author-reported)}; the independent status of each item is given after the list:
 
 \begin{enumerate}
 \item \textbf{$\Lambda$CDM recovery:} Setting
@@ -4723,14 +4862,53 @@ the following checks \emph{(author-reported; the modified
       in $C_\ell^{TT}$ due to $\sigma=0$.
 \end{enumerate}
 
+\paragraph{Independent status of the four checks.}
+The following was measured with the patch in \texttt{class\_patch/},
+built from the unmodified v3.2.0 tree (unlensed spectra, one
+fiducial parameter set).
+\begin{enumerate}
+\item \(\Lambda\)CDM recovery: reproduced for TT and EE
+      (\(\ell\le3000\)) and for the matter power spectrum at
+      \(z=0\) (112 output rows). The maximum relative difference is
+      0.0 at the printed output precision; ``machine precision''
+      was not tested because the output files carry a limited
+      number of digits.
+\item Background consistency: not reproduced as stated. With the
+      flat closure of \(\Omega_\Lambda\) in \texttt{input.c},
+      which omits the pfd density,
+      \(H(a{=}1)/H_0-1=\Omega_{0,{\rm pfd}}/2\), that is
+      \(1.9\times10^{-6}\) at \(\Delta N_{\rm fluid}=0.31\) and
+      \(6.2\times10^{-6}\) at \(\Delta N_{\rm fluid}=1\). This is a
+      different diagnostic from the sum of the density parameters,
+      which was not evaluated. The size is far below the posterior
+      width of \(H_0\) (about 1\%).
+\item Stability: for \(\Delta N_{\rm fluid}=0,0.2,\ldots,1.0\) with
+      \(\ell_{\max}=5000\), all runs completed without error with
+      finite output and \(C_\ell^{TT}>0\). At \(\ell>2000\) the
+      ratio to the \(\Delta N_{\rm fluid}=0\) spectrum lies between
+      0.91 and 1.42 at \(\Delta N_{\rm fluid}=1\). This describes run
+      behaviour only; no accuracy-setting or convergence test was
+      made, so the absence of numerical instabilities is not
+      demonstrated beyond this.
+\item Comparison with free-streaming radiation: the comparison was
+      made against \(N_{\rm ur}\) increased by \(\Delta N\), not
+      against the \texttt{ncdm} module. For
+      \(\Delta N_{\rm fluid}=0.31\) the relative difference in
+      \(H(z)\) is \(1.9\times10^{-6}\) at \(z<1\),
+      \(5.9\times10^{-7}\) for \(1<z<1000\) and below
+      \(3\times10^{-13}\) above, so the background is identical at
+      this level for this one value. The TT spectra differ by at most
+      1.0\% (\(\Delta N=0.1\)) and 3.1\% (\(\Delta N=0.31\)). The
+      magnitudes of the peak shifts are given in the paragraph on the
+      independent check of the phase shifts; their direction was not
+      compared with the \(\sigma=0\) expectation.
+\end{enumerate}
+
 \subsubsection{Independent perturbation module tests}
 \label{app:class_validation}
 
 \textbf{Status label: reported by the authors, not independently
-reproduced;} the modified \texttt{CLASS}/\texttt{CAMB} codes and their
-outputs are not yet public, so the tests below cannot currently be
-verified by third parties. Once the code is released, the following
-validation tests are planned to ensure the robustness of the PTUM
+reproduced;} the outputs of these tests are not available, any \texttt{CAMB} implementation is not available, and the \texttt{CLASS} tests listed below were not run here, apart from the checks summarised in Section~\ref{app:code-availability}; the patch itself is in \texttt{class\_patch/}. The following validation tests are planned to ensure the robustness of the PTUM
 proxy-fluid perturbation implementation beyond the standard
 \texttt{CLASS} regression suite:
 
@@ -4879,38 +5057,38 @@ Equation & Quantity & Dimensions \\
 \hline\noalign{\smallskip}
 Symbol & Meaning & First appearance \\
 \noalign{\smallskip}\hline\noalign{\smallskip}
-\(\Phi\) & Fuel field (inflaton/discharge trigger) & Eq.~(1) \\
-\(\psi\) & Proxy field (pfd dark radiation) & Eq.~(2) \\
-\(\chi\) & Dark matter candidate & Eq.~(3) \\
-\(\Phi_{\rm res}\) & Residual dark energy field & Eq.~(4) \\
-\(V_0\) & Inflationary plateau height & Eq.~(1) \\
-\(\lambda\) & Fuel potential shape parameter & Eq.~(1) \\
+\(\Phi\) & Fuel field (inflaton/discharge trigger) & Eq.~\eqref{eq:tbl_Lfuel} \\
+\(\psi\) & Proxy field (pfd dark radiation) & Eq.~\eqref{eq:lact} \\
+\(\chi\) & Dark matter candidate & Eq.~\eqref{eq:tbl_LDM} \\
+\(\Phi_{\rm res}\) & Residual dark energy field & Eq.~\eqref{eq:tbl_LDE} \\
+\(V_0\) & Inflationary plateau height & Eq.~\eqref{eq:fuelpot} \\
+\(\lambda\) & Fuel potential shape parameter & Eq.~\eqref{eq:fuelpot} \\
 \(E_{\rm th}\) & Discharge threshold energy & Eq.~(7) \\
 \(\alpha\) & Threshold coupling & Eq.~(7) \\
-\(\Delta N_{\rm fluid}\) & Effective pfd fluid degrees of freedom & Eq.~(10) \\
-\(w\) & Equation of state parameter & Sec.~3.1 \\
-\(c_s^2\) & Sound speed squared & Sec.~3.1 \\
-\(\sigma\) & Anisotropic stress & Sec.~3.1 \\
-\(c_a^2\) & Adiabatic sound speed & Sec.~6.1.2 \\
-\(c_{\rm eff}^2\) & Effective sound speed & Sec.~6.1.2 \\
-\(Q_i\) & Background energy transfer rate & Sec.~3.5 \\
-\(Q_i^\nu\) & Covariant energy-momentum transfer & Sec.~3.5 \\
-\(\gamma(z)\) & Dark energy fraction & Eq.~(15) \\
-\(c\) & \(\rho_{\rm DM,0}/\rho_{\rm DE,0}\) & Eq.~(15) \\
-\(n_s\) & Scalar spectral index & Sec.~4.1 \\
-\(r\) & Tensor-to-scalar ratio & Sec.~4.1 \\
-\(f_{\rm NL}\) & Non-Gaussianity parameter & Sec.~4.2 \\
-\(v_k\) & Mukhanov-Sasaki variable & Sec.~4.4 \\
-\(\mathcal{R}_k\) & Curvature perturbation & Sec.~4.4 \\
-\(\mathcal{P}_{\mathcal{R}}(k)\) & Primordial power spectrum & Sec.~4.4 \\
-\(\ln\mathcal{Z}\) & Log Bayesian evidence & Sec.~7.2 \\
+\(\Delta N_{\rm fluid}\) & Effective pfd fluid degrees of freedom & Eq.~\eqref{eq:tbl_dNfluid} \\
+\(w\) & Equation of state parameter & Eq.~\eqref{eq:pfd_signature} \\
+\(c_s^2\) & Sound speed squared & Eq.~\eqref{eq:pfd_signature} \\
+\(\sigma\) & Anisotropic stress & Eq.~\eqref{eq:pfd_signature} \\
+\(c_a^2\) & Adiabatic sound speed & Sec.~\ref{sec:tbl_4_1_3} \\
+\(c_{\rm eff}^2\) & Effective sound speed & Sec.~\ref{sec:tbl_4_1_3} \\
+\(Q_i\) & Background energy transfer rate & Sec.~\ref{sec:energy_momentum_conservation} \\
+\(Q_i^\nu\) & Covariant energy-momentum transfer & Sec.~\ref{sec:energy_momentum_conservation} \\
+\(\gamma(z)\) & Dark energy fraction & Eq.~\eqref{eq:gamma} \\
+\(c\) & \(\rho_{\rm DM,0}/\rho_{\rm DE,0}\) & Eq.~\eqref{eq:gamma} \\
+\(n_s\) & Scalar spectral index & Sec.~\ref{sec:tbl_2_1} \\
+\(r\) & Tensor-to-scalar ratio & Sec.~\ref{sec:tbl_2_1} \\
+\(f_{\rm NL}\) & Non-Gaussianity parameter & Sec.~\ref{sec:tbl_2_2} \\
+\(v_k\) & Mukhanov-Sasaki variable & Sec.~\ref{sec:mukhanov_sasaki} \\
+\(\mathcal{R}_k\) & Curvature perturbation & Sec.~\ref{sec:mukhanov_sasaki} \\
+\(\mathcal{P}_{\mathcal{R}}(k)\) & Primordial power spectrum & Sec.~\ref{sec:mukhanov_sasaki} \\
+\(\ln\mathcal{Z}\) & Log Bayesian evidence & Sec.~\ref{sec:tbl_6_6} \\
 \(R-1\) & Gelman-Rubin statistic & Sec.~7.1.3 \\
 ESS & Effective sample size & Sec.~7.1.3 \\
-\(\tau_{\rm ac}\) & Autocorrelation time & Sec.~7.1.3 \\
-\(\Lambda_{\rm EFT}\) & EFT cutoff scale & Sec.~8.4 \\
-\(H_*\) & Inflationary Hubble scale & Sec.~4.3 \\
-\(T_{\rm rh}\) & Reheating temperature & Sec.~11.1.2 \\
-\(S_{\rm com}\) & Comoving entropy & Sec.~11.1.2 \\
+\(\tau_{\rm ac}\) & Autocorrelation time & Sec.~\ref{sec:mcmc_diagnostics} \\
+\(\Lambda_{\rm EFT}\) & EFT cutoff scale & Sec.~\ref{sec:eft_cutoff} \\
+\(H_*\) & Inflationary Hubble scale & Sec.~\ref{sec:eft_validity} \\
+\(T_{\rm rh}\) & Reheating temperature & Sec.~\ref{sec:entropy_budget} \\
+\(S_{\rm com}\) & Comoving entropy & Sec.~\ref{sec:entropy_budget} \\
 \noalign{\smallskip}\hline
 \end{tabular}
 \end{table}
@@ -4927,24 +5105,9 @@ repository returned HTTP 404 through the GitHub API during the
 renamed, or otherwise inaccessible, but its contents could not be
 verified.
 
-The current repository contains a binary \texttt{PTUM.zip}, but the
-CLASS patch is not exposed as an individually reviewable source file
-in the tracked root inventory, and the archive has not been inspected
-in this review. Therefore the earlier statement that a PTUM
-\texttt{CLASS}~v3.2.0 patch is publicly available and apply-check
-verified is \textbf{unverified}. The exact patch, target CLASS commit,
-checksum, application command, and clean-tree apply log must be
-provided in an accessible source location before that claim can be
-restored.
+The \texttt{CLASS} patch is provided in \texttt{class\_patch/} (patch file, a README with the apply command, and SHA-256 checksums of the patched files). The following checks were repeated independently. The patch applies without conflicts to an unmodified \texttt{CLASS} v3.2.0 tree (commit \texttt{aa92943e}). The patched files agree with the author's build trees (15 of 15 compared files identical). The patched code builds. At \(\Delta N_{\rm fluid}=0\) it reproduces the unpatched TT and EE spectra to the printed output precision. The author's executable compiled on 2026-05-02 gives TT and EE identical to this build (difference 0.0 at printed precision) for \(\Delta N_{\rm fluid}=0\), 0.1 and 0.31. These checks show that the patch is applicable and consistent with the author's executable; they do not validate the physics of the implementation. Two properties of the source were measured. The flat closure of \(\Omega_\Lambda\) in \texttt{input.c} does not include the pfd density, so \(H(a{=}1)/H_0-1\) equals \(\Omega_{0,{\rm pfd}}/2\) to three digits (\(1.9\times10^{-6}\) at \(\Delta N_{\rm fluid}=0.31\)). The radiation density in the initial conditions omits the pfd component; adding it changes the acoustic phase by less than \(0.01^\circ\).
 
-The production-level \texttt{Cobaya} configuration files and full MCMC
-chains are not present as individually reviewable files in the current
-repository snapshot. They remain pending or external-archive items.
-Consequently, the current public package does not yet establish an
-end-to-end reproducible Bayesian pipeline. The reported observational
-constraints should be treated as author-reported until the complete
-configuration, likelihood data references, priors, chains, and
-post-processing scripts are available and independently rerun.
+The production \texttt{Cobaya} configuration files and the MCMC chains were inspected on the author's machine; they are not distributed with the repository. Posterior summaries and convergence diagnostics were recomputed from the stored chains (Section~\ref{sec:mcmc_diagnostics}). The chains were not independently resampled, and the Planck+BAO production run is not converged. The end-to-end Bayesian pipeline is therefore not reproducible from the public package, and the reported observational constraints remain author-reported until configurations, likelihood data references, chains and post-processing scripts are distributed and independently rerun.
 
 \subsection{Nonlinear lattice validation: current status}
 \label{app:lattice-status}

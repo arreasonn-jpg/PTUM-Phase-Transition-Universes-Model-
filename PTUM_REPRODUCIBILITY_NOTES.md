@@ -33,21 +33,17 @@ The legacy URL returned HTTP 404 through the GitHub repository API during the 20
 | Linear expanding-background mode solver | Present | `integrate_expanding_mode` in `ptum_floquet.py`; supplied backgrounds only |
 | Finite-band momentum integration | Present | `integrate_expanding_spectrum`; no IR/UV extrapolation or convergence claim |
 | Covariant action registry | Present | `ptum_covariant_action.py`; algebraic representation/dimension checks only |
-| Python regression tests | Present | `tests/test_ptum_consistency.py`; 51 tests on current correction branch |
-| CLASS v3.2.0 patch source | **UNVERIFIED / not individually exposed** | The tracked root inventory does not expose a reviewable patch file |
-| PTUM.zip archive contents | **NOT INSPECTED** | Archive existence does not establish contents or patch validity |
-| CLASS patch clean-tree apply check | **UNVERIFIED** | No accessible patch, checksum, target tree, or apply log was available |
-| Production Cobaya YAML files | Pending / not verified | Not available as a complete public reproducibility package |
-| Full MCMC chains | Pending or external archive | No independently reproducible chain package verified |
+| Python regression tests | Present | `tests/`; 147 tests pass locally (clean clone at a4356ba: 132 passed, 2 skipped without sympy); CI runs only `tests/test_ptum_consistency.py` |
+| CLASS v3.2.0 patch source | Present (local commit b3f1c91; push pending licence check) | `class_patch/ptum_pfd_class_v3.2.0.patch`, SHA-256 `370310fee44e4f84da2579960f5fa86549345d9fb6351b355aaae0276f6b71de`; force-added because `.gitignore` ignores `*.patch`; the v3.2.0 tree has no licence file and the upstream licence has not been checked |
+| PTUM.zip archive | Removed by the author (not needed) | Not needed for the checks below; its 105 MB blob remains in git history |
+| CLASS patch clean-tree apply check | Reproduced locally | `git apply --check` passes on a `git archive` of tag v3.2.0 (aa92943e); patched-file hashes are in `class_patch/patched_files.sha256`; 15 of 15 compared source files are identical to the author's `class_patch_build` and `class_public_pfd_perturb` trees; the patched code was built and gives unpatched TT/EE at DeltaN=0; the author's 2026-05-02 `class` binary gives identical TT/EE (difference 0.0) to this build at DeltaN=0, 0.1 and 0.31 |
+| Production Cobaya YAML files | Present on the author's machine, not in the repository | Read-only inspection of likelihoods, priors and sampler settings; final runs use Uniform[0,0.5] on `Delta_N_fluid` (0.3 in one test run); no [0,1] or [0,3] reruns found |
+| Full MCMC chains | Present on the author's machine, not in the repository | Posterior summaries recomputed from the stored chains (not an independent resampling); convergence statements in the paper replaced by recomputed values; the Planck+BAO production run is not converged (sampler R-1 0.39 to 0.78) |
 
 ## 3. Current CI status
-
 The workflow is `.github/workflows/ptum-scientific-tests.yml`; its Python dependencies are pinned in `requirements-ci.txt`.
-
-Workflow run 43400134268 completed the then-current 43-test Python regression step successfully. Its LaTeX job failed because `main.tex` used `\mathscr D_\mu` without loading `mathrsfs`. The package has since been added, and regression tests now guard the package declaration and the SM Hilbert-tensor bookkeeping.
-
-The current correction branch contains 51 tests and has triggered workflow run 43405427845. At the time of this snapshot, that run is pending. The newest 51-test suite, 100-trajectory scan, and LaTeX build are therefore **not yet verified as passing**. The earlier scan attempt was cancelled when a newer commit superseded its run, and no complete scan artifact was validated.
-
+Run numbers quoted in earlier versions of this file (43400134268, 43405427845) are historical and superseded; query the current state with `gh run list --branch <branch>`.
+Until 2026-12-01 the pytest step ran only `tests/test_ptum_consistency.py`. The workflow was then changed to run the whole `tests/` directory (sympy-dependent tests are skipped because sympy is not in `requirements-ci.txt`). The first CI run after that change must be checked; a passing local run is not a CI result.
 ## 4. Requirements to make the CLASS/Cobaya claim reproducible
 
 To claim that the CLASS v3.2.0 patch is publicly available and independently applicable, the repository must expose:
@@ -61,7 +57,7 @@ To claim that the CLASS v3.2.0 patch is publicly available and independently app
 7. The exact production Cobaya YAML files, likelihood versions, dataset versions, parameter priors, and sampler settings.
 8. Full chains or an accessible archival record with checksums and enough metadata to reproduce posterior summaries and model comparison.
 
-Until these are available and independently rerun, the earlier statement that the CLASS v3.2.0 patch is public and apply-check verified must remain **UNVERIFIED**.
+Status of the claim: the patch applies to a clean v3.2.0 tree and builds, and chain-derived summaries were recomputed from the author's stored chains. Items 7 and 8 (YAML files, chains) remain on the author's machine and are not distributed, and the chains were not independently resampled. The statement that the CLASS/Cobaya analysis is independently reproducible therefore remains **not established**.
 
 ## 5. Reproduction commands
 
@@ -172,6 +168,16 @@ Extracted JSON SHA-256:
 This targeted study does not establish convergence of the complete
 100-row scan. It does not simulate an inhomogeneous quantum-seeded
 waterfall or establish a relic abundance.
+
+## Correction note (2026-11-30)
+
+The statement that Radau and BDF each complete 98/100 integrations
+applies to the source trees of the earlier scans (reproduced at commit
+4227a3e). At the current source all three solvers complete 100/100 with
+no RHS-guard exhaustion and identical regime labels (89/6/5). See
+PTUM_CLAIM_BOUNDARY.md, correction note of the same date, and main.tex
+Section 2.4. The Mukhanov-Sasaki 200-mode result remains author-reported;
+ptum_ms_modes.py is a partial re-implementation with stated assumptions.
 
 
 ## 2026-11-27 exact-head repository and CI audit

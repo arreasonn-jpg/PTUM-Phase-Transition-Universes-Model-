@@ -18,13 +18,17 @@ This closure gives a different CMB response from free-streaming radiation, but i
 
 The manuscript reports the benchmark values
 [
-Deltachi^2equivchi^2_{m PTUM}-chi^2_{Lambda{m CDM}}=+0.26,
+Deltachi^2equivchi^2_{
+m PTUM}-chi^2_{Lambda{
+m CDM}}=+0.26,
 qquad
-Delta{m AIC}=+2.26,
+Delta{
+m AIC}=+2.26,
 ]
 and
 [
-Delta N_{m fluid}<0.31quad (95% 	ext{ credibility}).
+Delta N_{
+m fluid}<0.31quad (95% 	ext{ credibility}).
 ]
 These are **author-reported, not independently reproduced**. The exact CLASS patch, production Cobaya configuration, likelihood settings, and MCMC chains are not yet available as a fully inspectable, reproducible public pipeline. Under the stated sign convention, the positive differences weakly favor the simpler (Lambda)CDM benchmark, not PTUM.
 
@@ -34,7 +38,8 @@ The observational constraint applies to the phenomenological proxy-fluid perturb
 
 The manuscript uses metric signature ((-+++)), canonical scalar kinetic terms, and the waterfall mass
 [
-m_{m eff}^2(Phi)
+m_{
+m eff}^2(Phi)
 =m_psi^2left(\frac{\alpha\Phi^2}{E_{\rm th}^2}-1\right),
 qquad
 \Phi_c=\frac{E_{\rm th}}{\sqrt\alpha}.
@@ -513,6 +518,51 @@ study. The high-scale finite-difference continuity diagnostic remains
 at percent-level magnitude; the small chain-rule continuity residual
 is a separate diagnostic and must not be conflated with it. No claim
 of a fully converged full-grid numerical study is made.
+
+## Correction note (2026-11-30): solver-scan 98/100 statements
+
+The 98/100 Radau/BDF statements above describe the scans of the source
+trees of that time. Reruns on one machine (SciPy 1.17.1, Python 3.12):
+at commit 4227a3e (before the dimensionless-variable commits) Radau and
+BDF both give 98/100, with rows 20 and 70 (zero-based) exhausting the
+1,000,000-RHS guard; at bebd0bd (Radau) and at the current source (DOP853,
+Radau, BDF) every scan completes 100/100 with no guard exhaustion and
+the three solvers give identical labels on all 100 rows (89 non_quartic,
+6 insufficient_oscillation_data, 5 quartic). Comparing the 4227a3e Radau
+rerun with the current Radau changes 7 labels (5 insufficient -> quartic,
+2 non_quartic -> insufficient); classifier and source changes are not
+separated. The commit responsible for removing the failures was not
+isolated. Row-wise CI numbers in the records above are not re-derived.
+## Author-reported map (2026-11-30)
+
+Classification of the `author-reported` labels in `main.tex` by the evidence they depend on.
+Method: from the labels and surrounding text; no cluster below was reproduced except where stated.
+Line numbers are deliberately not used (they shifted twice in this session); regenerate with
+`grep -n -i "author-reported\|author reported" main.tex`.
+
+| # | Evidence source | Sections / claims (by name) | Missing from the repository | Status |
+|---|---|---|---|---|
+| 1 | Modified CLASS outputs | CMB residuals and lensing-potential figures, fluid vs free-streaming spectra and values, CLASS implementation details and Validation (appendix), exact LCDM recovery at Delta N_fluid = 0 (Discussion) | The CLASS output files and figures; the patch itself is in class_patch/ (local commit b3f1c91, push pending licence check) | PARTIAL: patch applies to clean v3.2.0, builds, and the author's 2026-05-02 binary gives identical TT/EE (0.0) at DeltaN=0, 0.1, 0.31; DeltaN=0 recovery of TT, EE, P(k) at printed precision; appendix claim 'Friedmann sum < 1e-12' NOT reproduced (H(1)/H0-1 = Omega0_pfd/2 = 1.9e-6 at DeltaN=0.31); figures and table values not regenerated; physics not validated |
+| 2 | MCMC chains | posterior constraints Delta N_fluid < 0.38 / 0.31, dataset-split, binned maximum-posterior diagnostic, convergence diagnostics, isocurvature likelihood, H0 = 68.64, SH0ES 4.7 -> ~3.5 sigma, Delta chi2 = +0.26 and Delta AIC = 2.26 | Cobaya YAMLs and chains exist only on the author's machine, not distributed | PARTIAL: means and limits recomputed from the stored chains (not an independent resampling); length, ESS, R-1, prior-robustness and correlation statements replaced or withdrawn; Planck+BAO (0.38) not converged; chi2 difference is a sampled-minimum difference |
+| 3 | PolyChord | Bayesian evidence Z | Nested-sampling chains and configuration | Tier 4: no PolyChord configuration or output found in 249 yaml/py/sh/md/log/txt files on the author's machine; in addition the paper's Uniform[0,3] prior statement is contradicted by the stored MCMC YAMLs ([0,0.5]) |
+| 4 | Transition / lattice code | detailed isocurvature and transfer-function subsection | lattice code, modified CLASS | Tier 4 for the isocurvature and transfer-function claims. Update (2026-12-01): the repository now holds a classical lattice prototype (`ptum_lattice_waterfall.py`, `ptum_twofield_lattice.py`); its smoke run and 26 lattice/wall tests pass here. It evolves classical fields on flat FRW from supplied initial fields, applies no vacuum subtraction, and does not produce isocurvature or transfer functions, so it does not reproduce the author-reported claim. |
+| 5 | Fisher forecasts | sigma(Delta N_fluid) 0.027 (S4) and 0.012 (HD), phase-shift S/N, sigma(r), S4/HD 3-sigma thresholds (Discussion) | Fisher code, fiducials, derivatives, covariances, foreground and delensing model | Tier 4 |
+| 6 | Analytic scan (kappa, lambda_res) | 89.6% / 95.1% shares (Dark-energy sector, Discussion, Conclusion) | the authors' scan script | PARTIAL: `ptum_de_scan_reconstruction.py` gives 89.8% / 95.3% under assumptions read from the figure (window, 1+w estimate, axes); sensitive to the window edge and parameter box; figure depth not reproduced; consistent with measuring the potential maximum, not a trajectory |
+| 7 | Mukhanov-Sasaki 200-mode spectrum | primordial spectrum | the authors' solver, raw spectra | PARTIAL: `ptum_ms_modes.py` is a re-implementation, not the authors' solver |
+| 8 | Algebra with author input | gamma(0) = 0.721813 from c = 0.3854 | provenance of c | arithmetic only |
+| 9 | Phase-shift table (Table 3) | Delta N 0.05/0.1/0.2/0.31 -> 0.23/0.45/0.89/1.40 deg | The derivation and the phase definition | NOT REPRODUCED with the patch and a peak-position definition (0.06-0.27 deg at DeltaN=0.1 and 0.18-0.89 deg at 0.31 vs table 0.45 and 1.40); definition in the text unspecified; S/N not recomputed (no Fisher code); S/N is linear in DeltaN (S4 about 15*DeltaN, HD about 30*DeltaN) |
+
+Not mapped (general statements): abstract, introduction status sentence, closing summary sentences.
+Clusters 1-5 need external code (CLASS, Cobaya, PolyChord, lattice, Fisher) and cannot be opened without it.
+Clusters 1-5 and the Table 3 row were classified from labels and snippets, not from reproduction.
+
+Update (2026-12-01): rows 1, 2, 3 and 9 were updated after the
+local checks listed in VERIFIED_CLAIMS.md, block X6. The
+sentence above that clusters 1-5 cannot be opened without
+external code no longer holds for clusters 1 and 2: the patch
+and the chains were found on the author's machine. The
+S/N values 2.8/5.2 (text) and 1.5/3.0 (table) at DeltaN=0.1
+remain unreconciled.
 
 
 ## 2026-11-16 verification update

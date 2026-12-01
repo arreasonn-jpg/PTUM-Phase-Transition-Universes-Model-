@@ -1,11 +1,11 @@
 # PTUM Manuscript Revision - Final Summary
 
 **Date**: Current session  
-**Status**: All 11 referee report tasks complete, PDF compiles (40 pages)
+**Status**: 10 of 11 referee report tasks complete (task 11, Figure 7, withdrawn pending regeneration); PDF compiles (44 pages as of 2026-11-30)
 
 ---
 
-## Referee Report Tasks Completed (11/11)
+## Referee Report Tasks Completed (10/11)
 
 ### P0 - Critical (4/4)
 1. ✅ **tachyonic_quartic_energy** - Fixed tachyonic-to-quartic transition energy definition (Sec 3.4/3.5.6)
@@ -13,16 +13,16 @@
 3. ✅ **energy_transfer_closure** - Closed energy-momentum transfer system (Sec 3.5.3)
 4. ✅ **tachyonic_quartic_oscillation** - Clarified oscillation regime: ψ ~ ψ₀ vs |ψ| ≫ ψ₀
 
-### P1 - Major (4/4)
+### P1 - Major (5/5)
 5. ✅ **dm_relic_vs_class** - Separated DM relic production from CLASS evolution (Sec 11.1.1)
 6. ✅ **eft_hierarchy_fix** - Fixed EFT energy hierarchy numerical inconsistency (Sec 8.4)
 7. ✅ **gauge_rest_frame_clarification** - Clarified gauge/rest-frame distinction for sound speed
 8. ✅ **lattice_outputs** - Provided concrete lattice simulation outputs (Appendix B)
 9. ✅ **reheating_derivation** - Completed reheating sector derivation (Sec 7)
 
-### P2 - Minor (2/2)
+### P2 - Minor (1/2)
 10. ✅ **cross_references** - Fixed remaining cross-references and [?] placeholders
-11. ✅ **figure7_regeneration** - Regenerated Figure 7 with correct c=0.3854
+11. ⚠️ **figure7_regeneration** - Previous figure is not reproducibly sourced; withdrawn pending regeneration from an audited script and data
 
 ---
 
