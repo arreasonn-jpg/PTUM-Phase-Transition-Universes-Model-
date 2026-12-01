@@ -1242,3 +1242,2283 @@ This result applies only to four selected trajectories and does not
 establish convergence of the full 100-row scan. Gate 4 remains PARTIAL.
 The workflow also passed 107 regression tests and the LaTeX build;
 74 Underfull hbox warnings remain in the final LaTeX pass.
+
+
+## 2026-11-16 current verification boundary
+
+Workflow `43759304001` completed on pre-opt-in head
+`bc1f6dafb689be427631ae3baa79692b9fde1694`: 108 Python tests passed,
+the two-scale smoke scan completed 4/4 trajectories with zero failed
+integrations, and the manuscript built to a 42-page PDF. The final
+LaTeX pass still reports 73 Underfull hbox warnings and one Overfull
+hbox at source line 1937. The build succeeded, but is not warning-free.
+
+The full 100-row scan and targeted convergence jobs were skipped in
+that run. PR #2 now carries the explicit `[FULL-SCAN]` opt-in. Commit
+`37b48c41b8342597e910f03e7717c70463fba93b` enables the existing
+four-case convergence job for that PR opt-in; commit
+`c5b3c95e065999dc719b1052db66e3c9855d2d82` adds a regression guard.
+Fresh CI on the new head is pending. No full-scan, full-grid
+convergence, inhomogeneous waterfall, relic, or observational claim
+is inferred from the preceding smoke run.
+
+
+## 2026-11-16 dense-cycle estimator integrated into the canonical branch
+
+The dense-output half-cycle estimator previously isolated on PR #11 has
+been ported into PR #2. The pre-change PR #2 simulation source matched
+the estimator's base blob exactly, so this port does not discard any
+intervening PR #2 simulation edits.
+
+The reported cycle diagnostics now come from adaptive quadrature over
+the ODE dense interpolant, with turning-point brackets seeded from the
+accepted solver mesh and refined until successive root sets agree.
+The integrated moments are used for Q, quartic virial, excitation-sector
+w and physical mean H. The previous sampled Q/virial/w arrays remain
+available as independent numerical cross-checks. The late-time
+classifier and H/omega diagnostic share physical-time cycle windows.
+
+The port also adds the chunked strict-JSON 100-row 256,001-point
+refined-grid driver. The PR #2 full-scan workflow now schedules this
+driver alongside the 4,001-point baseline and the existing four-case
+targeted convergence probe. All new dense-estimator regressions and
+the high-resolution scan remain unverified until the current-head CI
+and artifacts complete. No convergence tolerance has been relaxed and
+no physical acceptance gate is promoted by implementation alone.
+
+
+## 2026-11-16 dense-cycle CI failure and numerical correction
+
+Workflow `43841837289` exposed seven failures after the dense-output
+port: five compatibility tests showed that empty dense-cycle arrays
+were incorrectly accepted as a valid dense branch, and two harmonic
+oracles showed that roundoff in the final (sin(4pi)) endpoint could
+drop the last turning point.
+
+The classifier now requires a nonempty dense-cycle record before using
+that branch. Root detection snaps only endpoint (dotpsi) values
+within a scale-relative machine-roundoff bound to zero. This restores
+the sampled compatibility fallback and preserves analytic endpoint
+turning points without weakening the root-refinement or physical
+classification thresholds. Two focused regressions were added. The
+corrected head remains unverified until fresh CI completes.
+
+
+## 2026-11-16 pre-fix scan evidence and interpretation
+
+The pre-fix dense-estimator workflow `43841837289` completed the
+100-row 4,001-point DOP853 scan with 100/100 successful integrations
+and zero failures. Its provisional classifier returned 5 quartic,
+89 non-quartic and 6 insufficient rows. All five quartic rows were
+clustered at the largest classical seed, (5psi_0), in the
+low-scale underdamped control with the smallest threshold offset.
+They had only four or five late half-cycles, so they do not establish
+a robust attractor or a quantum-vacuum-seeded regime.
+
+The four-case targeted convergence probe completed 36/36 integrations.
+Across the tested output grids and three solver tolerances, all four
+cases met the declared targeted limits: the maximum finite-difference
+continuity-residual grid change was (6.043	imes10^{-4}), maximum
+classification tolerance difference (9.38	imes10^{-7}), and maximum
+final-state relative difference (4.75	imes10^{-7}). This evidence
+covers four selected cases only, not all 100 initial conditions.
+
+These numerical jobs ran before the Python suite exposed seven
+regressions. The endpoint-root and empty-cycle fallback fixes are in
+`a172c6a72121d63ba8391af9d35ba8d225e39403`; a fresh full scan and
+targeted probe on the corrected head are required. The 100-row
+256,001-point dense-estimator job from the pre-fix run was still
+running at the time of this record.
+
+
+## 2026-11-16 analytic quadrature oracle made dimensionally consistent
+
+The latest corrected-head CI had 130 passes and one failure. The
+remaining synthetic harmonic test mixed a time scale (mu=1) or 2.5
+with a PTUM parameter set whose actual tachyonic scale was about
+(1.41	imes10^{12}) GeV. The kinetic moment was consequently
+(O(10^{-28})) of the potential scale, making the worst-component
+relative quadrature error large. The error estimator was not relaxed.
+The output-grid oracle now uses (mu=mathrm{params.mu}); the
+non-unit-(mu) oracle selects (m_psi) to make (mu=2.5). Strict
+quadrature assertions remain in place. Fresh CI is required.
+
+
+## 2026-11-16 full 100-row dense output-grid result
+
+The corrected simulation implementation completed a 100-row,
+256,001-point DOP853 scan with 100/100 successful rows, 100 unique keys
+and a complete checkpoint. The artifact SHA-256 is
+`5408e45ce71558474f21d16ffae92024264108cacac3d415d142240d0b915890`.
+
+All 100 rows matched the 4,001-point baseline. Final states
+((Phi,dotPhi,psi,dotpsi,H,ho)), Q, w, quartic virial ratios,
+regime labels and quartic flags were identical at reported precision.
+The analytic continuity-residual maximum differed by at most
+(2.98	imes10^{-10}). The finite-difference continuity residual
+maximum decreased from (3.7234	imes10^{-2}) to
+(6.0499	imes10^{-4}), a 61.5-fold reduction. The maximum dense
+quadrature relative-error estimate was (5.97	imes10^{-6}).
+
+The four-case tolerance/output-grid probe also passed 36/36 runs, with
+maximum classification tolerance difference (9.38	imes10^{-7}) and
+maximum final-state relative difference (4.75	imes10^{-7}). This is
+not full 100-row solver-tolerance convergence.
+
+The only remaining Python failure in workflow `43842597075` was a
+dimensionally inconsistent synthetic harmonic fixture. It used a time
+scale unrelated to the parameter-derived (mu), making its kinetic
+moment negligible relative to the potential scale. The fixture was
+corrected in `7af32e39757f4b4c8cd78f2bda0b1eed9d83d345`; fresh CI is
+required. The five quartic classifications remain concentrated at
+the largest classical seed and do not establish quantum-seeded
+waterfall dynamics or a robust attractor.
+
+
+## 2026-11-17 paired numerical-convergence correction
+
+The current PR-head workflow 43843783240 passed 131 Python tests,
+the 4/4 smoke scan, the 100-row 4,001-point baseline, the 100-row
+256,001-point dense scan, and the four-case 36/36 tolerance probe.
+The extracted JSON artifacts were parsed with non-finite JSON constants
+rejected.
+
+A row-key join across the two separate full scans found unchanged
+classification labels and very small cycle-diagnostic differences
+(maximum absolute differences: Q 2.01e-9, averaged w 2.00e-10,
+quartic virial 1.39e-10). However, the jobs recomputed the exact
+inflation endpoint independently. Their Phi_c/M_Pl values differ by
+about 2.3e-15 relatively, so the actual initial conditions are not
+bitwise identical. This must not be presented as a pure same-input
+output-grid convergence proof. The maximum relative final-state
+differences range from 2.86e-13 (Phi) to 8.32e-8 (psi_dot).
+
+The finite-difference continuity residual maximum decreases from
+3.7234e-2 at 4,001 points to 6.0499e-4 at 256,001 points, while
+the chain-rule residual diagnostic differs by at most 3.87e-10.
+These are separate diagnostics. The dense quadrature relative-error
+estimate is at most 5.97e-6.
+
+A paired 400-run study has been added. It constructs the scenario
+parameters and initial conditions once, then reuses those exact objects
+for 4,001 and 256,001 output points and for the three solver tolerance
+levels. It records strict-JSON checkpoints and compares all 100 rows.
+This paired study awaits fresh CI. No Gate 4 promotion is made yet.
+
+
+## 2026-11-17 manuscript equation line-wrap correction
+
+The complex-Higgs reheating equation was reformatted into an aligned
+two-line display. The derivative source was moved algebraically to the
+right-hand side; the field equation and its interaction signs are
+unchanged. A regression assertion guards the aligned display and the
+full derivative operator. The previous CI had one Overfull hbox at
+source line 1937; a fresh LaTeX build is required to verify that this
+specific warning is removed. Underfull hbox warnings have not yet been
+resolved.
+
+
+## 2026-11-17 CI audit: paired study and Higgs-source display
+
+The first paired-study workflow, 44056098156, completed its 100-row
+4,001-point baseline (100/100 integrations, zero failures) and its
+targeted four-case convergence probe (36/36, pass). The baseline
+classifications were 89 non-quartic, five quartic and six
+insufficient-oscillation-data. All five quartic cases were confined to
+the low-scale control at the largest classical seed and smallest
+threshold offset, with only four or five late half-cycles. They do not
+establish a quantum-seeded attractor.
+
+The paired 400-integration identical-input study was still running
+when this record was written; its outcome is deliberately not inferred.
+The Python job had 134 passes and two stale source-guard failures. One
+guard used doubled literal backslashes after the Higgs equation was
+reflowed; the other expected the old convergence-driver filename.
+Those assertions were corrected, and a construction-level regression
+now checks 100 unique row keys, shared parameter-object identity, the
+4,001/256,001 grids and all three tolerance levels.
+
+The same workflow built the 42-page PDF, but the final compile log
+still contained one 40.16039 pt Overfull hbox at source line 1939 and
+73 Underfull hbox warnings. The prior source reflow did not resolve
+the overfull warning. The displayed Higgs equation is now written as
+...=J_H, with the two derivative contributions defining J_H
+on a separate aligned display. This preserves the variational equation
+and signs while reducing the equation width. The next CI LaTeX log
+must verify the result; no warning-free build is claimed.
+
+
+## 2026-11-17 action-derived sector-current audit
+
+A small independent algebraic audit module, ptum_sector_currents.py,
+now evaluates the transfer four-vectors from the interaction assignments
+in the full action. It covers the Phi-psi portal, the psi-Higgs portal,
+the dimension-five psi O_SM/Lambda operator, and the chi-Phi_res portal.
+The Higgs contribution is expressed through the gauge-invariant
+nabla^nu(H^dagger H) contraction, so it includes the real-component
+identity corresponding to H^dagger D^nu H+(D^nu H)^dagger H.
+
+The derivation assigns each interaction potential to the sector stated
+in main.tex. The non-owner sector receives the field-gradient derivative
+of that interaction; the owner receives the negative sum. The module
+therefore returns Q_Phi, Q_psi, Q_SM, Q_DM and Q_DE with their total
+summing to zero algebraically. All gradients are contravariant; with
+(-+++), grad^0=-dot(field). Regression tests compare the portal
+derivatives against independent central finite differences, check
+pairwise/current-total cancellation, and cross-check the homogeneous
+Q_psi^0 sign against the existing two-field solver.
+
+This is an algebraic current audit, not a numerical Hilbert-tensor
+divergence calculation and not a full SM/Higgs/fermion evolution.
+Gate 3 remains PARTIAL; no conservation gate is promoted until the
+full sector fields are dynamically evolved and independent variational
+and numerical convergence checks are complete.
+
+
+## 2026-11-17 paired 400-run study: tolerance convergence not yet met
+
+Workflow 44056098156 completed all four profiles with 400/400
+successful integrations, 100 unique rows in every profile, zero
+integration failures and 300 row comparisons. The identical-input
+4,001-to-256,001 output-grid comparison passed 100/100. The two
+solver-tolerance comparisons passed 188/200; 12 comparisons failed
+the existing numerical acceptance limits. All classification flags
+and regime labels remained unchanged, and the chain-rule residual
+difference remained below 3.6e-10. However, the maximum final-state
+relative difference reached 9.14e-6 against the 1e-6 limit, and the
+maximum relative difference in a cycle classification metric reached
+4.37e-5 against the 1e-5 limit. These are real tolerance-sensitivity
+failures; no threshold was relaxed.
+
+The failures are concentrated in the phase-sensitive final psi_dot
+component for selected low-scale oscillatory rows and in relative
+w_final differences where the mean is close to zero for selected
+high-scale rows. The absolute w_final differences are small, but the
+declared relative criterion is not met. This is not treated as a
+successful convergence result.
+
+The paired study now adds a fifth 100-row profile at rtol=1e-12 and
+atol=1e-15, with the same 256,001-point grid and exact shared inputs.
+This raises the study to 500 integrations and 400 comparisons. The
+existing 1e-6 final-state and 1e-5 classification limits are unchanged.
+The additional profile tests whether the 12 discrepancies decrease
+under a further solver refinement or approach a phase/roundoff floor.
+The new profile is pending fresh CI; no outcome is claimed.
+
+
+## 2026-11-17 Higgs-source layout verified; workflow guard correction
+
+Workflow 44059480978 built the revised 43-page manuscript successfully.
+Its compile output contains no Overfull hbox warning, confirming that
+the separately defined J_H source removed the previous 40.16039 pt
+overflow. Underfull hbox warnings remain (73 in the final compile pass),
+so Gate 10 is still PARTIAL and the manuscript is not warning-free.
+
+The same workflow completed the 100-row baseline and the targeted
+36-run convergence probe. Its Python regression job reported 136 passed
+and one failed assertion: the workflow test expected the ungrouped
+string 256001, while the actual workflow comment spells the grid as
+256,001. This is a stale text guard, not a numerical or physics failure.
+The assertion is corrected to match the checked-in workflow wording.
+
+The paired four-profile 400-run job was still running on that head.
+Separately, commit 17b6446c1ad2164f68a40b2ff851c834869a7b17 added a
+fifth 1e-12/1e-15 tolerance profile after the first complete paired
+study found 12/200 tolerance comparisons outside the unchanged limits.
+That 500-run study is pending on the next exact-head workflow. The
+sector-current algebra audit is also included on the current branch;
+it does not promote Gate 3.
+
+
+## 2026-11-17 signed Z2-bias interface
+
+The thermal Dirac estimate returns a signed source for
+V_bias=-epsilon_bias*psi. The wall-network diagnostic previously
+accepted only a non-negative magnitude, so a negative thermal source
+could not be passed directly and the preferred vacuum sign was lost.
+The diagnostic now accepts either sign, uses the magnitude for the
+spinodal and annihilation criteria, and flips the reported true/false
+minima when epsilon_bias is negative. It also returns the magnitude
+and the preferred-sign flag explicitly.
+
+A regression compares positive and negative tilts: the two stationary
+minima must exchange signs, while the positive vacuum-energy splitting,
+wall-annihilation estimate and spinodal ratio remain invariant. This
+does not predict the Wilson coefficients, renormalized SM condensate,
+wall network or its cosmological evolution. Gate 5 remains NOT MET.
+
+
+## 2026-11-17 chiral-SM versus toy-coupling distinction
+
+The generic \(\psi\bar f f\) Dirac example in the reheating-current
+discussion is now explicitly labelled as a vector-like toy coupling,
+not as the PTUM chiral Standard Model interaction. The latter remains
+the gauge-invariant dimension-five operator
+\(\psi\mathcal O_{\rm SM}/\Lambda\), with the chiral multiplets and
+Hilbert tensor defined in the curved-space SM section. A separate
+real-scalar portal example is also explicitly identified as a toy
+theory rather than the actual Higgs-doublet portal.
+
+This removes a contradictory sentence that incorrectly said the
+explicit SM action and Hilbert tensor were missing. It does not add
+SM dynamics, numerical conservation evidence, or reheating rates.
+Gate 3 remains PARTIAL.
+
+
+## 2026-11-18 paired tolerance study: forensic analysis and successive-refinement method
+
+Workflow 44063032840 completed the five-profile paired study with 500/500 successful integrations, 100 unique shared-input rows per profile, zero integration failures and 400 comparisons. The original gate returned false because only 281/300 solver-tolerance comparisons met the fixed coarsest-reference limits. This result was not waived.
+
+The strict-JSON artifact was downloaded and independently parsed. ZIP SHA-256:
+43fc944f12866c0e74bc079b40a521dab863655215cfb91b2b0950f20748a119.
+Extracted JSON SHA-256:
+c01e03bdbf1de0bcb3c801488a60dd77f8d2a83d9c6144a42194e3b53b735a9e.
+
+A row-by-row successive-pair reanalysis shows:
+- Maximum state-relative differences: 8.079e-6, 1.057e-6 and 1.629e-7 across the three adjacent tolerance refinements.
+- All six state-component maximum error envelopes decrease monotonically.
+- Maximum natural-scale normalized absolute classification differences: 5.091e-9, 3.960e-10 and 6.646e-11; every diagnostic envelope decreases monotonically.
+- All classification flags and metric-availability states agree for all 100 rows.
+- Chain-rule residual differences remain below 3.93e-10.
+- Finite-difference residual differences decrease from 1.61e-5 to 3.86e-6 to 1.66e-7.
+- The finest adjacent tolerance pair passes all 100 rows under the existing 1e-6 state, 1e-5 dimensionless-diagnostic, 1e-8 chain-rule and 1e-3 finite-difference limits.
+
+The former comparison divided every dimensionless classification difference by the magnitude of that observable. This made w near zero ill-conditioned: a roughly 1e-10 absolute change could appear as a 4.38e-5 relative change. The comparator now records that relative quantity diagnostically but uses abs(a-b)/max(1,abs(a),abs(b)) for acceptance of dimensionless classification observables.
+
+The paired study now compares each tolerance profile with its immediately preceding refinement. It requires every state and classification error envelope to decrease monotonically, unchanged flags and metric availability, passing conservation diagnostics, and all rows passing the finest adjacent pair. Intermediate comparisons remain visible and can individually exceed the final tolerance; they are not discarded or relabelled as passes.
+
+Commit f546728c02e0b3f10e9970ca55d63c34166468ba implements the revised comparator and JSON schema v2. Commit 44309ff9091426787102b60614c3f291845854c4 adds regressions for near-zero w normalization, monotonic error envelopes and fail-closed final-pair checks. Both are newer than workflow 44063032840. The revised code and tests await a fresh exact-head CI run; no new pass is claimed. This analysis concerns only the homogeneous post-threshold background scan.
+
+
+## 2026-11-18 exact chiral-SM gauge-anomaly audit
+
+The machine-readable chiral-SM representation registry now computes the perturbative gauge-anomaly sums per generation in exact rational arithmetic. Right-handed fields are converted to left-handed charge conjugates before summing. The checked coefficients are SU(3)^3, SU(3)^2 U(1)_Y, SU(2)^2 U(1)_Y, U(1)_Y^3 and mixed gravitational-U(1)_Y; all vanish exactly. The global SU(2) Witten condition is also checked: four left-handed weak doublets per generation and twelve across three generations, so the total is even.
+
+Commit 1f2f29cbd2f90d135750936a7c32a5c9c0a02ced adds gauge_anomaly_audit and includes it in validate_action_registry. Commit 30650e05f7862b6d02f2ecbf2cdd8b2682b0fe77 adds an exact-Fraction regression test. This verifies anomaly cancellation for the declared minimal chiral-SM field content only. It is not a UV completion, a loop-level PTUM calculation, or evidence for the unresolved inhomogeneous waterfall.
+
+
+## 2026-11-18 manuscript-level chiral-SM anomaly derivation
+
+Commit 63955448934fae2ab727d54f82a350273455bb63 adds the exact per-generation chiral-SM anomaly sums to main.tex. Right-handed fields are rewritten as left-handed charge conjugates, with the stated Dynkin and cubic-index normalizations. The manuscript displays the SU(3)^3, SU(3)^2 U(1)_Y, SU(2)^2 U(1)_Y, U(1)_Y^3 and mixed gravitational-U(1)_Y cancellations, and explains that the twelve weak doublets across three generations evade the global SU(2) Witten anomaly. Commit 0acac9613abccb916810e6ac7bdd11af6bad67f3 adds a source regression. The manuscript and exact-Fraction code audit now independently present the same representation-level result. No PTUM UV completion or quantum waterfall result is implied; the latest exact-head LaTeX and Python CI is pending.
+
+
+## 2026-11-18 optional convergence-metric availability
+
+The preserved paired-study JSON reports quadratic_virial_final as unavailable in all 100 rows of every refined-grid/tolerance profile. Q_final, w_final and virial_final are available for 94 rows per profile; H_over_omega_max is available for 73. The successive-refinement summary now exposes availability counts, marks a metric consistently unavailable only when it is absent at every refinement, and does not silently treat it as measured. Per-row availability must still match between adjacent profiles, and every state component must be present in every row at every refinement.
+
+Commit 3a8b6b557e2733163e0cf672b16e81174a8697b6 adds explicit availability reporting and fail-closed state completeness. Commit a597cc157505297b82e70387bef7a4b8fc83f598 tests both consistent unavailability and a missing intermediate state component. This does not close the missing quadratic-virial measurement or any proxy-fluid evidence gap. The new exact-head CI has not yet completed.
+
+
+## 2026-11-18 explicit full-scan CI trigger and availability completeness
+
+The paired convergence summary now reports per-diagnostic availability. The quadratic virial metric is absent in all 100 rows of all four refined-grid/tolerance profiles; it is explicitly listed as consistently unavailable, not presented as a measured converged quantity. Q, w and virial are available in 94 rows per profile and H_over_omega in 73. Adjacent-profile availability must match, and all six state components must be present in every row at every refinement. Regressions verify that a missing intermediate state component fails the summary while a consistently unavailable optional diagnostic is reported transparently.
+
+Commit 529e02f7188e02229dd01c8c45f857d985764418 adds push triggers for the authorized branch. A normal push runs short regression/smoke/LaTeX CI; a commit message explicitly containing [FULL-SCAN] also runs the full baseline, targeted probe and paired 500-integration study. The full-scan concurrency group is isolated from ordinary commits. Commit 4daed65a0ab1e47970714dd0d99cffcfff2bd352 guards these conditions with regression assertions. The acceptance document is updated in commit f8ad891887c71179d3cf8a7173fe961fba4d2423, whose [FULL-SCAN] message triggers the first exact-head run of the revised code. No result is claimed before inspecting that run.
+
+
+## 2026-11-19 exact-head paired convergence verification
+
+Workflow 44280971987 on head
+1c975a73c7e7daa17c01adffe0fd19d929e8d7bb completed all five jobs
+successfully. The Python suite passed 146 tests; the smoke scan passed
+4/4; the 100-row baseline passed 100/100; the targeted convergence probe
+passed 36/36; and the paired study completed 500/500 integrations and
+400/400 comparisons with full_study_pass=true. Every one of the five
+paired profiles contains 100 unique shared-input rows and there were no
+integration failures.
+
+The 4,001-to-256,001 output-grid comparison preserved all final states
+and classification flags in all 100 rows. The independently computed
+finite-difference continuity residual maximum fell from 3.7233747e-2 to
+6.0499428e-4. Post-hoc paired-row analysis gives a minimum reduction factor
+of 1.3797 and a median observed order of 0.9906 for the 64-fold spacing
+refinement. Solver tolerance refinements produced 98/100, 99/100 and
+100/100 strict comparisons. All six state-component error envelopes and
+all available normalized classification-diagnostic envelopes decrease
+monotonically; the finest adjacent pair has maximum state-relative error
+1.6279e-7, maximum normalized classification difference 6.6461e-11,
+maximum chain-rule residual difference 1.5666e-10 and maximum
+finite-difference residual difference 1.8113e-7. The prior 281/300
+fixed-reference failure remains a historical failed criterion; it is not
+retroactively called a pass.
+
+The 100-row baseline has 89 non-quartic, 6 insufficient-oscillation and
+5 quartic classifications. The five quartic labels are confined to the
+low-scale underdamped control. The zero-seed rows are exact classical
+invariant controls, not quantum vacuum seeds. All final H and rho values
+are finite and positive, and the RHS rejects non-positive total density
+at every evaluation. Gate 4 is therefore MET for the homogeneous
+post-threshold two-field background domain only. Gates 2 and 5 remain
+unmet/partial as previously stated.
+
+Artifact ZIP SHA-256:
+f4d6566db7984c83f3564688a0ceac762dcc4f3ee7905cd0fa0e8a2ed6d25842.
+Strict-JSON SHA-256:
+800661282f7a5ee0a92d887def3c6f0207028b6992741127f726a1ccdbea3f3c.
+
+## 2026-11-19 conditional real-psi domain-wall benchmark
+
+For the late broken-phase frozen-background limit Phi=0,
+mu_eff=m_psi=1e13 GeV and lambda_psi=0.1, the analytic kink tension is
+9.42809e39 GeV^3. Using the reduced-Planck radiation Friedmann equation
+at T_BBN=5 MeV and g*=10.75 gives H_BBN=1.11474e-23 GeV. With the
+scaling-network ansatz rho_wall=A sigma H and A=1, the corresponding
+wall-domination scale is H_dom=530.035 GeV. The unbiased network therefore
+reaches domination far before BBN in this conditional estimate. The
+small-bias linear source needed for annihilation before both is
+7.90130e28 GeV^3, or 6.49158e-11 epsilon_crit. A factor-of-two larger
+source passes the analytic annihilation-before-domination and BBN checks.
+
+This is not a wall-network simulation. It freezes Phi=0, assumes a scaling
+network with A=1, and does not predict the SM-induced bias. The latter
+still requires renormalized Wilson coefficients, the finite-temperature
+SM expectation value and a self-consistent thermal history. Gate 5
+remains NOT MET. The radiation-Hubble helper, benchmark regressions and
+manuscript estimate are newer than workflow 44280971987 and await CI.
+
+
+## 2026-11-19 final-pass LaTeX audit and regression correction
+
+The LaTeX job 135459775171 on commit
+82806504c37fe16be97b8c672e13e892a8f1999a completed successfully. The
+long anomaly equations were wrapped; the final third pdflatex pass has
+zero Overfull hbox warnings and no unresolved reference/citation
+warnings. The first pass emitted undefined-reference messages while
+writing labels, but these disappeared in the final pass. Seventy-four
+Underfull hbox warnings remain in the final pass, including several
+badness-10000 paragraphs, so the manuscript build is successful but not
+warning-free.
+
+The Python run on that commit reported 149 passed and one failed. The
+failure was a source-text assertion expecting the phrase
+'unbiased real-psi benchmark', while the manuscript accurately said
+'For a conditional benchmark'. The test is corrected to assert the
+actual wording and the existing scientific caveats; no numerical
+threshold or physical criterion was weakened. The next exact-head CI
+must confirm this correction.
+
+
+## 2026-11-19 domain-wall area-factor threshold
+
+For the real-$\\psi$ double-well scaling ansatz
+$\\rho_{\\rm wall}\\simeq\\mathcal A\\sigma_{\\rm wall}H$,
+the domination scale is
+$H_{\\rm dom}=\\mathcal A\\sigma_{\\rm wall}/(3M_{\\rm Pl}^2)$.
+Equating this with the radiation-era BBN Hubble scale gives the
+critical network area factor
+$\\mathcal A_{\\rm crit}=3M_{\\rm Pl}^2H_{\\rm BBN}/\\sigma_{\\rm wall}$.
+For $\\mu_{\\rm eff}=10^{13}$ GeV, $\\lambda_\\psi=0.1$,
+$T_{\\rm BBN}=5$ MeV and $g_*=10.75$ this is
+$2.1031456023788425\\times10^{-26}$. The ratio is exactly
+$H_{\\rm dom}/H_{\\rm BBN}=\\mathcal A/\\mathcal A_{\\rm crit}$
+within the scaling ansatz. An order-unity area factor therefore gives
+domination long before BBN; only an extremely small area factor below
+the threshold avoids domination before BBN in this estimate.
+
+The implementation returns the critical area factor, the domination
+Hubble ratio and a boolean comparison. Regression tests evaluate the
+benchmark and points on both sides of the threshold. This does not
+determine the network area factor, establish that a scaling network
+forms, or replace nonlinear defect evolution. The actual SM-induced
+bias still requires renormalized Wilson coefficients, the finite-T
+expectation value of the relevant chiral operator, and a coupled
+thermal history. Gate 5 remains NOT MET.
+
+## 2026-11-19 latest CI and source-regression repair
+
+Workflow 44495908967 tested PR head 8a88479a9da61166c490d0fe76e866ce39e6d565.
+The LaTeX job passed. The Python job reported 149 passed and one failed:
+the manuscript phrase "does not evolve wall formation or annihilation"
+was split by a source newline, while the test compared an unnormalized
+literal substring. The regression now normalizes whitespace before
+checking source prose. This is a test robustness correction only; it
+does not change any physical equation, threshold or acceptance limit.
+The domain-wall area-factor implementation, manuscript equation and
+new tests are newer than this workflow and await exact-head CI.
+
+## 2026-11-19 nonlinear 3-D classical waterfall lattice prototype
+
+A new periodic cubic finite-difference solver, ptum_lattice_waterfall.py,
+evolves a homogeneous fuel field and a real inhomogeneous waterfall field
+on an expanding FRW background. In natural units and with comoving
+coordinates measured in mu^{-1}, its equations are
+
+\[
+\ddot\psi+3H\dot\psi-a^{-2}\nabla^2\psi
++m_{\rm eff}^2(\Phi)\psi+\lambda_\psi\psi^3=0,
+\]
+
+\[
+\ddot\Phi+3H\dot\Phi+V_{{\rm eff},\Phi}
++\frac12\,m_{{\rm eff},\Phi}^2\langle\psi^2\rangle=0,
+\]
+
+\[
+3M_{\rm Pl}^2H^2=
+\frac12\dot\Phi^2+V_{\rm eff}(\Phi)
++\left\langle\frac12\dot\psi^2+
+\frac{|\nabla\psi|^2}{2a^2}
++\frac12m_{\rm eff}^2(\Phi)\psi^2
++\frac{\lambda_\psi}{4}\psi^4\right\rangle.
+\]
+
+The spatial force and Friedmann source use the same volume average.
+The periodic central Laplacian and forward-difference gradient energy
+satisfy a discrete integration-by-parts identity. The pressure includes
+the isotropic gradient contribution -<|grad psi|^2>/(6a^2).
+The nearest-neighbour sign-crossing output is a finite-grid wall-area
+density estimator, not the scaling-network area factor used in the
+analytic domain-wall sensitivity estimate.
+
+The solver includes classical Phi backreaction, nonlinear mode coupling
+and classical rescattering for caller-supplied real psi(x), psi_dot(x).
+It deliberately does not label those inputs as quantum vacuum seeds.
+There are no adiabatic vacuum counterterms, continuum renormalization,
+SM fields, or UV/IR continuum extrapolations. The result is a finite-box
+classical prototype only. It does not satisfy Gate 5 and cannot be used
+for a quantum-seeded waterfall or relic-abundance claim.
+
+Three regressions were added: the discrete periodic integration-by-parts
+identity, agreement of the homogeneous lattice limit with the existing
+two-field ODE, and an inhomogeneous run that checks gradient energy,
+backreaction metadata and a nonzero sign-crossing wall estimator. These
+tests and the new solver await exact-head CI.
+
+The lattice output now also includes an instantaneous RHS-level energy-balance
+residual. It differentiates the discrete energy functional by the chain rule
+and checks d(rho)/d(tau)+3h(rho+p)=0 using the same discrete Laplacian,
+forward-gradient operator and coupling force as the evolution equations.
+The homogeneous and inhomogeneous regressions require this normalized
+identity residual to remain below 1e-12. This is an internal consistency
+check of the finite-lattice equations, not an independent continuum
+renormalization or a full-sector Hilbert-tensor conservation proof.
+
+The nearest-neighbour wall estimator now assigns exact-zero lattice sites
+to the non-negative phase. This counts a wall passing through a lattice
+site on one adjacent link rather than dropping both links. A periodic
+planar test checks the expected two crossings per box length. The estimator
+remains finite-grid and resolution dependent.
+
+The manuscript appendix has been corrected to distinguish the new limited
+classical lattice subsystem from the absent full quantum/four-field
+calculation. It now states that the repository exposes a periodic 3-D
+real-psi solver with homogeneous-Phi backreaction and classical mode
+coupling, while explicitly withholding claims of adiabatic-vacuum seeds,
+vacuum renormalization, full SM dynamics, continuum convergence, and
+physical defect probabilities. The previous statement that no reviewable
+PTUM lattice solver existed is removed. The author-reported lattice/
+perturbation results are separately identified as not reproduced by this
+limited prototype. A manuscript regression guards these boundaries.
+
+The manuscript appendix now displays the actual equations evolved by the
+classical lattice prototype: the inhomogeneous psi equation, the homogeneous
+Phi equation with the volume-averaged mass-force term, the Friedmann source,
+and the isotropic pressure. It defines the derivative of m_eff^2 and states
+the periodic discrete integration-by-parts identity. These equations
+describe the two-field classical truncation only; they are not the full
+chiral-SM or four-field action. A source regression checks all equation
+labels and the explicit quantum/renormalization limitations.
+
+Exact-head workflow 44502156872 on commit 7ce82fec2335300de2074bfb1fa90157bebfd430
+ran 156 pytest cases: 155 passed and one failed because an older appendix regression
+still required the now-obsolete sentence that no reviewable PTUM lattice
+solver existed. The new manuscript correctly acknowledges the classical
+prototype, so the stale test was updated in commit
+06164c1b7ac9c2333f9e869d7d5bd73223765e9b to require the new scope statement
+and reject the obsolete claim. No physical threshold or numerical tolerance
+was changed. A fresh exact-head CI run is required; the LaTeX job from
+44502156872 was still running when this correction was made.
+
+
+
+## 2026-11-20 bare first-order adiabatic-WKB lattice initializer
+
+ptum_lattice_waterfall.py now includes a finite-volume Gaussian
+initializer for the free real-psi modes before the tachyonic threshold.
+It uses $X=a^{3/2}\psi/\psi_0$ and
+$\Omega_k^2=\widehat{k}^2/a^2+m_{\rm eff}^2/\mu^2
+-3h'/2-9h^2/4$, where $\widehat{k}^2$ is the eigenvalue of the same
+periodic central-difference Laplacian used by the evolution. The
+first-order WKB amplitude derivative is included in the field/velocity
+cross-covariance. The Fourier normalization is stated explicitly and
+real white-noise FFTs enforce Hermitian symmetry.
+
+The sampler refuses $m_{\rm eff}^2\leq0$, non-positive canonical
+frequency squared for any lattice mode, or a maximum of
+$|\Omega'_k/\Omega_k^2|$ and $|h/\Omega_k|$ above the requested
+adiabaticity tolerance. It computes $H,h',h''$ on the homogeneous-Phi
+background and therefore omits the vacuum psi backreaction at
+initialization. Deterministic seed, dispersion/frequency diagnostics,
+adiabaticity summaries, and SHA-256 hashes of the two physical initial
+arrays are returned. run_lattice_waterfall can verify this provenance
+and labels the input as a bare adiabatic-WKB Gaussian classical sample;
+it continues to report quantum_vacuum_seeded=False.
+
+This is not a renormalized quantum initial state or quantum evolution.
+The zero-point energy is retained, no vacuum subtraction or
+counterterms are applied, and nonlinear classical evolution remains
+UV-cutoff dependent. The helper therefore advances the initial-state
+bookkeeping but does not close Gate 5. Four regressions test the
+lattice dispersion and deterministic seed, tachyonic/non-adiabatic
+refusal, ensemble covariance of a non-self-conjugate Fourier mode,
+and provenance/hash validation by the lattice solver.
+
+
+## 2026-11-20 test-field WKB versus bare lattice Friedmann mismatch
+
+The WKB sampler computes $H,h',h''$ on the homogeneous-Phi background
+and intentionally omits the bare psi vacuum energy. The subsequent
+classical lattice solver, however, includes the sampled bare psi kinetic,
+gradient, mass and quartic energy in its Friedmann source. Thus the
+test-field H used to define the initial WKB frequencies is not the
+same as the solver's initial total H. This is an explicit
+non-self-consistency, not a renormalization prescription. The sampler
+metadata records both sides, and the solver output reports the
+relative initial-H mismatch. A regression requires the total lattice
+H to exceed the Phi-only sampler H for the stable positive-energy test
+configuration. No physical quantum-waterfall interpretation is allowed
+until a consistent renormalized stress tensor and counterterms are
+implemented.
+
+
+## 2026-11-21 bare WKB finite-cutoff stress audit
+
+The new ptum_lattice_uv_audit.py module evaluates the equal-time Gaussian
+expectation of the bare lattice stress tensor implied by the existing
+first-order WKB sampler. With P_k=lambda_psi/(2 Omega_k),
+R_k=lambda_psi Omega_k/2 and velocity shift
+nu_k=-(Omega'_k/Omega_k+3h)/2, it computes the field, velocity and
+central-difference gradient variances by finite-volume mode sums. The
+quartic energy and pressure use the Gaussian Wick identity
+<psi^4> = 3 <psi^2>^2 after the dimensionless field normalization.
+The audit also computes the bare total Friedmann H and H-prime from this
+stress and compares them with the homogeneous-Phi test-field values used
+by the sampler.
+
+A fixed-box N=4,6,8,10 CI artifact is intended to quantify how the
+unsubtracted bare stress changes with the lattice UV cutoff. This is
+diagnostic evidence of cutoff dependence, not a renormalization scheme:
+zero-point energy remains, no counterterms are applied, and no physical
+continuum or quantum-waterfall prediction is claimed. Gate 5 remains
+NOT MET. Exact-head CI and artifact inspection are required before
+recording numerical cutoff ratios.
+
+
+## 2026-11-21 UV-audit first-run correction
+
+The first exact-head audit run (44893207629, commit 86a57c7) correctly
+failed before producing an artifact. The implementation had treated the
+WKB velocity shift nu_k as a scalar, but the sampler returns one value
+per lattice mode. The stress sum now uses the full mode-dependent
+nu_k array in <v^2> = V_c^{-1} sum_k [R_k + nu_k^2 P_k] and validates
+its shape and finiteness. A manuscript source regression was also
+changed to match the actual wording without changing the equations.
+The initial run had 161 passing and 3 failing pytest cases. The fix
+awaits a fresh exact-head CI run.
+
+
+## 2026-11-21 exact-head bare WKB stress audit
+
+Workflow 44893367362 on exact head 9d9def8ac72205bc8b912590553fcf0ab38f7f73 completed successfully: 164 Python tests, the four-trajectory/two-scale smoke scan, the four-grid WKB audit and the 44-page LaTeX build passed. The final LaTeX pass had no Overfull hboxes or unresolved references/citations, but retained 77 Underfull hbox warnings.
+
+The fixed-box N=4,6,8,10 bare Gaussian mode sum used L=8 mu^-1 and seed 20261121. The lattice cutoff increased 1.73205 to 4.33013 mu; bare psi stress increased 18.0182-fold (1.20260e48 to 2.16686e49 GeV^4), with end-to-end log slope 3.15553. The bare-total Hubble mismatch increased from 2.13247e-7 to 3.84232e-6. The result is evidence of unsubtracted UV-cutoff dependence only. It is not a renormalized stress tensor or a physical initial state.
+
+Artifact ZIP SHA-256: c4fd531a8de4bd6a31177514afa9e0c7f8f46b67b12cef538315c2b73b643f12.
+Strict-JSON SHA-256: 3f24f7c54748b2498d9e3cf57500bd3a738b2b0491cc63ae1a2baf0076f68fbf.
+
+The follow-up audit extends the fixed-box sequence to N=64 and adds a fixed-lattice-spacing, increasing-volume sequence. It is designed to distinguish UV-cutoff growth from finite-volume effects in the equal-time bare Gaussian mode sum. Exact-head CI is required before its results are recorded.
+
+
+## 2026-11-21 extended bare WKB UV/volume audit
+
+Exact-head workflow 44895764302 on 25b46d4 completed the dedicated
+lattice-UV audit and LaTeX build. The audit artifact reports, at fixed
+L=8 mu^-1 and seed 20261121, a rise in bare psi stress from
+1.2025979590e48 to 2.0040371966e52 GeV^4 as N increases from 4 to 64.
+The reported lattice cutoff rises from 1.7320508076 mu to
+27.7128129211 mu; the N=32-to-64 log slope is 3.8822733. This is
+consistent with the expected leading Lambda^4 zero-point divergence
+over the tested finite range, not a renormalized observable.
+
+At fixed dx=mu^-1, the N=8,12,16,24,32,48,64 increasing-volume
+sequence has a relative bare-density spread 2.38067e-13, below the
+declared 1e-8 finite-volume threshold. This supports finite-volume
+stability of the equal-time mode sum at fixed spacing only. The
+bare-total/Hubble mismatch relative to the homogeneous-Phi WKB
+background grows from 2.13247e-7 to 3.54730e-3 across the fixed-box
+sequence, so the test-field initial background becomes increasingly
+inconsistent as the retained zero-point UV stress grows.
+
+The artifact ZIP SHA-256 is
+1b99b0fa6a9bc6058690aaaf2b9e60312e7e03e43c266210162201ed902d6b1d;
+the extracted strict-JSON SHA-256 is
+260730f3857d1b65433a2a435b041d6c6779d5b75f63b6c8c2e5ba9447493749.
+The exact-head Python job had 165 passes and one failure caused only by
+a stale literal manuscript assertion; the dedicated audit and LaTeX
+jobs passed. The 44-page final LaTeX pass had zero Overfull hboxes and
+zero unresolved references/citations, with 77 Underfull hbox warnings.
+A wording-aligned regression and exact-head rerun are required.
+
+
+The first follow-up exact-head run after the extended audit, workflow
+44896882170 on 26f1a4b, again reported 165 passed and one failed. The
+remaining failure was a second stale source phrase: the test expected
+"does not subtract the vacuum energy", while the manuscript states
+"Neither sequence subtracts the vacuum energy". The numerical UV audit
+and 44-page LaTeX build both passed; the final LaTeX pass retained 77
+Underfull hbox warnings and had zero Overfull hboxes or unresolved
+references/citations. The test is now aligned to the exact manuscript
+wording. A fresh exact-head regression run is required; no physical
+threshold or numerical tolerance was changed.
+
+
+The next exact-head PR run 44897305916 on 8ce8d59 reported 165
+passed and one failed. The sole remaining failure was another literal
+wording mismatch: the test expected "define a physical continuum limit"
+while the manuscript says "or defines a physical continuum limit".
+The source assertion now follows the exact sentence. The lattice audit
+and LaTeX jobs again passed; the fresh push run was still completing at
+the time of this update. No physical criterion or tolerance changed.
+
+
+## 2026-11-21 exact-head verification of extended bare WKB audit
+
+Push workflow 44897514397 completed successfully on exact head
+242552ae69baaddbfc1f5c1b671c135f636b0744:
+- Python regression: 166 passed.
+- Four-trajectory, two-scale smoke scan: 4/4 successful; two rows
+  classified as insufficient oscillation data and two as non-quartic.
+  All four records explicitly say quantum_vacuum_seeded=false.
+- Extended bare WKB UV/volume audit: passed and produced strict JSON.
+- LaTeX: 44-page PDF built successfully.
+- The full 100-row and paired homogeneous scans were skipped because
+  this commit did not opt into [FULL-SCAN]; no new full-scan result is
+  claimed from this workflow.
+
+The final LaTeX pass has 77 Underfull hbox warnings, zero Overfull
+hboxes, and zero unresolved references/citations. Gate 10 therefore
+remains PARTIAL.
+
+The exact-head audit artifact reproduces the extended result recorded
+above: bare stress rises by a factor 16664.2325 at fixed L=8 mu^-1,
+the N=32-to-64 log slope is 3.8822733, and the fixed-spacing volume
+spread is 2.38067e-13. The strict-JSON SHA-256 is
+260730f3857d1b65433a2a435b041d6c6779d5b75f63b6c8c2e5ba9447493749;
+the exact-head ZIP SHA-256 is
+671fb04d320d80b00abc383970c5575a8be8e863fbb591a878c4b92c0391f49b.
+
+This confirms the source-regression correction and the bare mode-sum
+diagnostics only. It does not provide vacuum subtraction, counterterms,
+a renormalized continuum limit, time-evolved lattice convergence, or a
+physical quantum-waterfall result. Gate 5 remains NOT MET.
+
+
+## 2026-11-21 CP-resolved broken-phase fermion operator matching
+
+The gauge-invariant dimension-five interaction
+$-\psi\mathcal O_{\rm SM}/\Lambda$ is now matched in a single-flavour
+mass basis with complex diagonal coefficient
+$C_{f,ii}=c^S_{fi}+i c^P_{fi}$. The manuscript displays
+$y^S_{\psi f}=c^S_{fi}v/(\sqrt2\Lambda)$ and
+$y^P_{\psi f}=c^P_{fi}v/(\sqrt2\Lambda)$ in
+$-\psi\bar f(y^S+i y^P\gamma_5)f$. The ideal CP-even equilibrium
+thermal-bias estimator is explicitly restricted to the scalar
+one-point function; it assumes the thermal pseudoscalar condensate
+vanishes.
+
+ptum_defects.py now maps a supplied diagonal complex Wilson
+coefficient, broken-phase Higgs vev and EFT cutoff into scalar and
+pseudoscalar couplings, then passes only the scalar component to the
+existing ideal Dirac-gas bias integral. Regressions cover real/imaginary
+parts, cutoff scaling, pure-pseudoscalar zero bias in the stated
+CP-even approximation, and agreement with the direct scalar-coupling
+path.
+
+This is a matching/API consistency improvement, not a prediction of
+the bias. The diagonal Wilson coefficients, cutoff, temperature-
+dependent Higgs vev, renormalized zero-temperature condensates, QCD
+effects, off-diagonal flavour dynamics and thermal history remain
+unspecified. The free-gas result remains conditional. Gate 5 remains
+NOT MET; no domain-wall network evolution or annihilation time is
+claimed.
+
+
+## 2026-11-22 tree-level reheating-width correction
+
+The previous reheating discussion displayed only the CP-even broken-phase two-body width and left the electroweak-symmetric dimension-five decay channel unquantified. This was incomplete because the gauge-invariant operator contains the Higgs doublet and, above electroweak symmetry restoration, the Higgs expectation value does not generate the two-body fermion coupling.
+
+The broken-phase interaction is
+`-psi bar(f) (y_S + i y_P gamma5) f`. For a real scalar quasiparticle of mass M and beta=(1-4 m_f^2/M^2)^(1/2), the vacuum width is
+[
+\Gamma_{2}=\frac{N_cM}{8\pi}(y_S^2\beta^3+y_P^2\beta).
+]
+The pseudoscalar threshold factor is beta, not beta^3. The scalar/pseudoscalar interference vanishes after the spin sum.
+
+In the electroweak-symmetric phase, one massless chiral channel from
+`-(C_f/Lambda) psi (bar f_L H f_R) + h.c.` has
+[
+\sum|\mathcal M|^2=\frac{|C_f|^2s}{\Lambda^2},\quad
+\frac{d\Phi_3}{ds}=\frac{M^2-s}{128\pi^3M^2}.
+]
+The integrated vacuum width is
+[
+\Gamma_{3,1}=\frac{|C_f|^2M^3}{1536\pi^3\Lambda^2}.
+]
+An explicit integer multiplicity counts orthogonal colour, weak, flavour and charge-conjugate channels. Contributions leading to the same final state must be added at amplitude level before squaring.
+
+The new `ptum_reheating.py` module implements both limits, channel summation, branching fractions and the sudden-decay estimate using the reduced Planck mass 2.435e18 GeV. It reports conditional 5 MeV BBN, electroweak-crossover and EFT-cutoff checks. It does not include thermal masses, Pauli blocking, Bose enhancement, the Higgs-portal pair channels, nonperturbative preheating, condensate depletion, coupled Boltzmann evolution or entropy production. The Wilson matrices, EFT cutoff and time-dependent quasiparticle mass remain unspecified; therefore no PTUM benchmark decay width or reheating temperature is inferred.
+
+Regression coverage checks the three-body phase-space integral, M^3/Lambda^2/|C|^2/multiplicity scaling, the distinct beta^3 and beta threshold factors, branching normalization, zero-width behavior and manuscript equations. These tests and the manuscript changes postdate the latest successful exact-head CI (44898158765 on be5fb4f) and require a new exact-head run.
+
+
+## 2026-11-22 exact-head regression and LaTeX overflow audit
+
+PR workflow 45009882010 on head 5c4c1756271063542bffd3d7ac5a4539313fd171 passed 173 pytest cases, the 4/4 two-scale smoke scan and the extended 11-grid bare WKB UV/volume audit. The 45-page manuscript built successfully. The second LaTeX pass had no unresolved references or citations but reported 76 Underfull and three Overfull hboxes. The three overflows were localized to the broken-phase complex Wilson matching display and the two new three-body phase-space/width displays.
+
+Commit 32f94f30504b2db0771c45aed97d4b9e20cb840c rewrites those three displays using aligned multi-line equations. The equations and normalization are unchanged. This formatting correction requires a fresh exact-head LaTeX run; no claim of warning-free output is made yet.
+
+
+## 2026-11-23 continuous perturbative reheating-fluid benchmark
+
+Added ptum_reheating_history.py, a conditional two-fluid FRW integrator
+for a condensate with constant effective w_c and constant perturbative
+width Gamma, plus instantly thermalized radiation with constant g_*.
+In N=ln(a/a_i), it evolves
+d rho_c/dN=-3(1+w_c)rho_c-(Gamma/H)rho_c,
+d rho_r/dN=-4rho_r+(Gamma/H)rho_c, and
+H^2=(rho_c+rho_r)/(3 Mbar_Pl^2).
+
+The numerical state also accumulates condensate expansion work,
+radiation expansion work and transferred energy. Separate integrated
+budget residuals verify that the source cancels from the total continuity
+equation. The report includes radiation domination, H=Gamma,
+T(N), a sampled maximum temperature and S_com(N). At H=Gamma,
+the continuous/sudden temperature ratio equals Omega_r^(1/4),
+which is tested directly.
+
+Five tests were added for the zero-width limit, redshifting, entropy
+conservation without injection, energy-budget closure, the
+continuous/sudden identity, edge cases and manuscript equations.
+The previous exact-head PR workflow 45010256204 on 50c72c7 passed
+173 tests, the 4/4 smoke scan and the extended bare WKB UV/volume
+audit; its 45-page LaTeX build had zero Overfull hboxes and zero
+unresolved references/citations but 77 Underfull hbox warnings.
+That run predates this new module and its tests. A fresh exact-head
+workflow is required before the five tests or new manuscript text
+are reported as verified.
+
+This calculation is only a constant-fluid phenomenological benchmark.
+It does not derive w_c(t) or Gamma(T) from the PTUM action,
+does not include a changing thermal equation of state or g_*(T),
+and assumes prompt thermalization. It does not establish a PTUM
+benchmark reheating temperature, BBN result, full energy partition,
+or microscopic entropy history. Gate 8 remains PARTIAL.
+
+
+## 2026-11-23 continuous reheating solver correction
+
+The first exact-head run for the new continuous two-fluid helper,
+workflow 45152225396 on 01dc0b5, reported 176 passes and two failures.
+The first exposed a genuine numerical issue: DOP853's dense interpolant
+near the terminal, stiff decay tail produced an artificial decrease in
+sampled comoving entropy and small late-time density wiggles. The same
+equations were independently integrated with BDF at the test settings;
+the integrated condensate, radiation and total budget residuals were
+below 5e-15 and the sampled entropy was non-decreasing to numerical
+precision. The production solver is therefore changed to BDF. The
+entropy monotonicity diagnostic tolerance is tightened to 1e-5.
+
+The second failure was only a manuscript-source assertion that searched
+for an unescaped filename; main.tex correctly writes the underscores
+as TeX escapes. The test now checks the actual TeX spelling. No physical
+equation, decay width, or scientific acceptance criterion was weakened.
+Fresh exact-head CI is required.
+
+
+## 2026-11-24: coupled two-scalar heat-kernel UV coefficient
+
+Derived the Gaussian scalar fluctuation Hessian directly from the common
+tree-level potential
+\(V=V_{\rm eff}(\Phi)+m_{\rm eff}^2(\Phi)\psi^2/2+
+\lambda_\psi\psi^4/4\):
+\[
+\mathcal H=
+\begin{pmatrix}
+V_{\rm eff}''+c_\psi\psi^2 & 2c_\psi\Phi\psi\\
+2c_\psi\Phi\psi & m_{\rm eff}^2+3\lambda_\psi\psi^2
+\end{pmatrix},
+\qquad c_\psi=\alpha m_\psi^2/E_{\rm th}^2.
+\]
+For the Euclidean Laplace-type operator
+\(\mathcal D_E=-\nabla_E^2\mathbf1+\mathcal H+\Xi R_E\),
+the bulk coefficient modulo covariant total derivatives is
+\[
+a_2^{\rm bulk}=
+\frac12\operatorname{tr}
+[(\mathcal H+(\Xi-\mathbf1/6)R_E)^2]
++\frac{2}{180}(R_{\mu\nu\rho\sigma}^2-R_{\mu\nu}^2).
+\]
+The off-diagonal \(\Phi\)-\(\psi\) fluctuation mixing is included.
+At \(\psi=0\), the field-dependent \(m_{\rm eff}^4(\Phi)\) term
+generates constant, \(\Phi^2\), and \(\Phi^4\) local structures;
+the curvature cross term generates \(R_E\) and \(R_E\Phi^2\);
+the geometric part requires curvature-squared counterterms. The
+non-polynomial \(V_{\rm eff}''(\Phi)^2\) contribution also confirms
+that a finite polynomial potential truncation is not closed.
+
+The new ptum_renormalization.py module computes this local coefficient
+and exposes its pieces. Regressions cover the flat constant-Hessian
+limit, mixed Hessian contribution, conformal maximally symmetric
+limit, explicit \(\xi_I\) dependence, and the tachyonic polynomial
+limit. It is an algebraic UV-coefficient oracle only. No cutoff,
+renormalization scale, finite conditions, pole prefactor, boundary
+terms, SM/gauge/fermion or graviton loops, CTP finite part,
+renormalized stress tensor or renormalized \(\Phi\) force is supplied.
+Gate 5 remains NOT MET; no physical quantum-waterfall claim follows.
+
+
+## 2026-11-24 exact-head R0 verification
+
+Exact-head workflow 45364524478 on 5f190b87aa7f883ec721fd35e432f76b539c052f
+passed 186 Python tests, the 4/4 two-scale smoke scan, and the 11-grid
+bare-WKB UV/volume audit. The 46-page PDF built; the final pass retained
+79 Underfull hbox warnings, zero Overfull hboxes and zero unresolved
+references/citations. Long full scans were skipped by design. The
+bare UV audit remains unsubtracted and renormalized=false.
+
+
+## 2026-11-24 Euclidean scalar one-loop pole normalization
+
+The local two-field bulk heat-kernel coefficient now has an explicit
+simple-pole normalization for the declared convention
+\(\Gamma_E^{(1)}=+\tfrac12\operatorname{Tr}\ln\mathcal D_E\) and
+\(d=4-\epsilon\), \(\epsilon=4-d\):
+\[
+\frac{\Gamma_{E,\mathrm{div}}^{(1)}}{\int d^4x\sqrt{g_E}}
+=-\frac{a_2^{\rm bulk}}{16\pi^2\epsilon},\qquad
+\mathcal L_{E,\mathrm{ct}}^{(1)}
+=+\frac{a_2^{\rm bulk}}{16\pi^2\epsilon}.
+\]
+The code returns the coefficients multiplying \(1/\epsilon\) and checks
+the cancellation sign. The single-real-scalar flat constant-mass limit
+recovers \(\Gamma_{E,\mathrm{div}}^{(1)}/V_4=-m^4/(32\pi^2\epsilon)\).
+This fixes only the local scalar bulk pole convention. It does not insert
+\(\mu_R\), an \(\overline{\rm MS}\) finite constant, finite matching
+conditions, boundary/initial-surface terms, SM/gauge/fermion/graviton
+loops, CTP finite parts, or a renormalized stress tensor. The nonlinear
+lattice and its initial Friedmann source are unchanged. Gate 5 remains
+NOT MET.
+
+
+## 2026-11-24 field derivatives of the scalar bulk UV pole
+
+For fixed Euclidean curvature invariants, define
+\(\mathcal A=\mathcal H+(\Xi-\mathbf1/6)R_E\). The field derivatives
+of the common-action Hessian are
+\[
+\partial_\Phi\mathcal H=
+\begin{pmatrix}V_{\rm eff}'''&2c_\psi\psi\\2c_\psi\psi&2c_\psi\Phi\end{pmatrix},
+\quad
+\partial_\psi\mathcal H=
+\begin{pmatrix}2c_\psi\psi&2c_\psi\Phi\\2c_\psi\Phi&6\lambda_\psi\psi\end{pmatrix},
+\]
+and \(\partial_Ia_2^{\rm bulk}=\operatorname{tr}(\mathcal A\partial_I\mathcal H)\).
+The new helper returns the \(\Phi\) and \(\psi\) derivatives of the
+bulk pole and cancelling counterterm coefficients. Central-difference
+regressions independently check both derivatives, and the \(\psi=0\)
+limit checks the real-field \(Z_2\) symmetry.
+
+This is still only a local Euclidean bulk pole derivative at fixed
+curvature. It is not a finite renormalized force, does not vary the
+metric, and does not produce the renormalized stress tensor or a
+real-time CTP equation. The lattice initial condition and Friedmann
+source remain unchanged. Gate 5 remains NOT MET.
+
+
+### Exact-head regression correction
+
+Workflow 45368160766 on head bd9daf3317ccc6ce71bdadb4ddadb5f906ac4d7b
+reported 193 passed and one failed. The failure was a source-text
+assertion that expected a displayed trace identity to be contiguous
+across LaTeX line breaks. The displayed mathematics was correctly
+split over aligned lines; the test now checks the trace, matrix product,
+and closing delimiter as separate source fragments. The two numerical
+field-gradient tests passed in that run. The LaTeX build and bare-WKB
+audit also passed. The failed Python job prevented the smoke scan from
+running. No equation, physical tolerance, or scientific criterion was
+changed; a fresh exact-head run is required.
+
+
+## 2026-11-24 exact-head field-gradient verification
+
+Workflow 45368498672 on exact head d5649884cae49ede9c4cb83915a3f0a4670d83b2
+completed successfully:
+- Python regression: 194 passed.
+- Two-scale smoke scan: 4/4 successful trajectories, zero failed
+  integrations.
+- The 11-grid bare-WKB audit produced strict JSON. ZIP SHA-256:
+  e435e573863d9ea253646115d5ddf16e6bae614c24f14ac5684ee404931c097c.
+  JSON SHA-256:
+  260730f3857d1b65433a2a435b041d6c6779d5b75f63b6c8c2e5ba9447493749.
+  The fixed-box bare-stress ratio remains 16664.2325, the N=32-to-64
+  cutoff slope is 3.8822733, and the fixed-spacing volume spread is
+  2.38067e-13. The artifact confirms zero-point energy retained,
+  vacuum subtraction and counterterms false, and continuum limit false.
+- The 46-page PDF built. PDF SHA-256:
+  2c6887e02f8563ac37be89d4ed71f7f704729a9a59dc19926425aa983b392b8a.
+  Artifact ZIP SHA-256:
+  91ec44119e4b702064e5f7396f7a1618a62e0bc97e84bde1ccb88433ac7f6d66.
+  Final pass: 80 Underfull hboxes, zero Overfull hboxes, zero unresolved
+  references and zero unresolved citations.
+- The source-fragment assertion correction did not change the equations,
+  tolerances or scientific acceptance criteria.
+
+The two analytic field-gradient regressions passed against independent
+central differences and the real-psi Z2 control. This verifies the
+derivative of the local scalar bulk pole at fixed curvature only. Gate 5
+remains NOT MET; Gate 10 remains PARTIAL.
+
+
+The matrix row-break escapes in this Markdown derivation were normalized
+after review; the Python implementation, manuscript equations and
+numerical results are unchanged.
+
+
+
+## 2026-11-25 scalar bulk-pole metric variation (pending exact-head CI)
+
+The two-real-scalar bulk heat-kernel coefficient has been decomposed in
+four dimensions into
+\[
+a_2^{\rm bulk}=U_0+FR_E+A R_E^2+B R_{\mu\nu}R^{\mu\nu}
++\frac{N}{180}\mathcal E_4,
+\]
+with
+\[
+U_0=\tfrac12\operatorname{tr}(\mathcal H^2),\quad
+F=\operatorname{tr}[(\Xi-\tfrac16\mathbf1)\mathcal H],\quad
+A=\tfrac12\operatorname{tr}[(\Xi-\tfrac16\mathbf1)^2]-\frac{N}{180},
+\quad B=\frac{N}{60}.
+\]
+Using the inverse-metric variations of \(FR\), \(R^2\), and
+\(R_{\mu\nu}R^{\mu\nu}\), the implementation now returns the local
+metric Euler derivative of this bulk coefficient. The four-dimensional
+Euler density has no bulk variation in exactly four dimensions; its
+boundary terms and dimensional-continuation finite contribution are
+explicitly omitted. The result is the coefficient of a divergent local
+pole, not a renormalized stress tensor.
+
+The function requires a positive-definite Euclidean metric, a Riemann
+tensor in \(R_{\mu\alpha\nu\beta}\) slot order, its Ricci contraction,
+and caller-supplied \(\Box R_{\mu\nu}\),
+\(\nabla_\mu\nabla_\nu R\), and
+\(\nabla_\mu\nabla_\nu F\). It validates the algebraic curvature
+symmetries, Ricci/scalar contractions and derivative traces before
+returning the pole and cancelling-counterterm coefficients. It does not
+generate a spacetime geometry or derivative data.
+
+New regressions cover the flat constant-background limit, the
+constant-curvature reduction, the conformal-coupling trace identity,
+inconsistent curvature-jet rejection, and the manuscript equations.
+They are pending a fresh exact-head workflow. No lattice stress,
+Friedmann source, initial condition, finite matching condition or
+physical prediction has been changed. Gate 5 remains NOT MET; Gate 10
+remains PARTIAL.
+
+
+
+### Exact-head regression correction for the metric-variation extension
+
+Workflow 45586007724 on head cadcbb316e507c8a9d8c54a94e7ddf13bdd1a619
+ran the Python regression suite and reported one failure in the new
+fail-closed curvature-input test. The test perturbed a curvature scalar
+by an absolute 1 GeV^2 even though the benchmark curvature scale is
+of order m_psi^2; that perturbation was smaller than the declared
+scale-aware comparison tolerance. This was an inadequate test input,
+not a failed physical equation. The test now perturbs by
+10^-3 m_psi^2, which is well above the existing relative tolerance,
+and the regex assertion is raw-string escaped to avoid a Python
+DeprecationWarning. No production tolerance or scientific criterion
+was changed. The corrected exact-head run is pending. The same workflow's
+bare-WKB UV audit passed; its LaTeX job was still running when inspected.
+
+
+
+### Metric-variation tensor audit refinement
+
+The metric-variation helper now also checks the first algebraic Bianchi
+identity, in addition to pair antisymmetry, pair exchange and the Ricci
+contraction. Its output exposes the volume, field-curvature, R-squared
+and Ricci-squared contributions separately, as well as the two curvature
+variation tensors. A regression adds a fully antisymmetric four-form
+contamination: it preserves pair symmetries and the Ricci contraction
+but violates the first Bianchi identity, so the helper must reject it.
+The flat-limit test also checks that the reported tensor pieces sum to
+the total. These additions are pending exact-head CI.
+
+
+
+## 2026-11-25 exact-head verification of the local pole metric variation
+
+Workflow 45586718905 on exact head
+8bfbe348675470223477cdb8e45b5b7a7f233b8d completed successfully:
+- 199 Python regression cases passed.
+- The two-scale smoke scan completed 4/4 with zero failed integrations.
+- The fixed-box bare-WKB UV audit completed and produced strict JSON.
+- The 47-page LaTeX PDF built with zero unresolved references/citations.
+  Its final pass still had 66 Underfull hboxes and two Overfull hboxes,
+  both localized to the newly added metric-variation displays at lines
+  5308 and 5324. Those equations have now been split across aligned
+  lines without changing the formulas; the new manuscript build is
+  pending on the later head.
+
+Artifact audit:
+- Smoke ZIP SHA-256:
+  76fff038a49fc09183d55c6382d30e774e0e29219461fde0831e3528f3e690d2.
+  Strict JSON SHA-256:
+  105e3c4e1e560ba5d292da7ca476b50e0e308fe9088fa4641e2b48e21d4766f6.
+  It contains 4/4 successful rows across the high-scale threshold-matched
+  and low-scale underdamped-control cases. All rows use
+  Phi_c/M_Pl=0.9862280831209068. The metadata explicitly records
+  quantum_vacuum_seeded=false. The maximum chain-rule continuity
+  residual in this smoke artifact is 3.3603e-12. This is a smoke test,
+  not a new 100-row physical scan.
+- Bare-WKB UV-audit ZIP SHA-256:
+  a1f8e24786656d4b03264f12981fd2c8e8b9af3fce582d6fec5395d7a96b6a7e.
+  Strict JSON SHA-256:
+  260730f3857d1b65433a2a435b041d6c6779d5b75f63b6c8c2e5ba9447493749.
+  Across 11 grids, the fixed-box bare stress rises by 16664.2325 and
+  the N=32-to-64 log slope is 3.8822733. The fixed-spacing volume
+  density spread is 2.38067e-13. The artifact explicitly retains
+  zero-point energy and records vacuum_subtraction_applied=false,
+  counterterms_applied=false, continuum_limit_claimed=false and
+  physical_quantum_prediction=false. It confirms the UV blocker; it
+  does not renormalize the lattice.
+
+The metric-variation helper, Bianchi validation, component decomposition,
+and their regressions are verified by the 199-test run. The LaTeX
+overfull equations were reformatted in a subsequent commit; no physical
+formula or numerical tolerance was changed. Gate 5 remains NOT MET;
+Gate 10 remains PARTIAL pending a warning-audited build.
+
+
+
+## 2026-11-25 independent finite-difference test of the pole metric variation
+
+A new regression evaluates the integrated scalar bulk \(a_2\) action on
+the compact product geometry \(S^2(K_1)\times S^2(K_2)\), with constant
+curvatures in the two orthogonal two-dimensional blocks. It varies the
+inverse metric by independently rescaling each sphere radius. For each
+block, a central finite difference of
+\(\int d^4x\sqrt{g_E}\,a_2^{\rm bulk}\) is compared with the
+corresponding block trace of the analytic metric Euler derivative,
+including the full Euler-density contribution in the action. The
+integrated Euler term is topological and does not alter the derivative.
+This is an independent functional-variation check of the local
+Euclidean pole formula, not a renormalized stress tensor or a
+real-time physical prediction. The new test is pending exact-head CI.
+
+
+
+## 2026-11-25 exact-head finite-difference verification completed
+
+Workflow 45587737076 on exact head
+ee6a7dced58f30122150fcbaae832cf356423778 completed successfully:
+- 200 Python regression cases passed, including the independent
+  \(S^2(K_1)\times S^2(K_2)\) finite-difference variation of the
+  integrated full \(a_2\) action under separate metric rescalings.
+- The two-scale smoke scan passed 4/4 with zero failed integrations.
+- The 11-grid bare-WKB UV-cutoff audit passed.
+- The 47-page manuscript PDF built. The final LaTeX pass had 80
+  Underfull hbox warnings, zero Overfull hboxes, and zero unresolved
+  references/citations.
+
+The PDF ZIP SHA-256 is
+3270d1aaac3c5d30ce229e04ebc176018e521538875e01708034724192cf5dec;
+the extracted 47-page PDF SHA-256 is
+e782f691a70b19a6efa372aa1f903f9368d795f6fd03182e253d1761f2a96658.
+The smoke ZIP SHA-256 is
+507e8623e90244eadf53c3dcbff979047c94e5869a4df018cbd25bb1d73a9a10;
+its strict-JSON payload SHA-256 is
+d3d85207367776136410b324d078279984224dfe1d707b43590e14700fb6e179.
+It contains 4/4 successful rows at
+Phi_c/M_Pl=0.9862280831209045, with quantum_vacuum_seeded=false.
+The UV-audit ZIP SHA-256 is
+a71d189261267972e904803fa260d6813c4974b9fa070ad70dd50e89e1ed3ac6;
+its strict-JSON payload SHA-256 is unchanged at
+260730f3857d1b65433a2a435b041d6c6779d5b75f63b6c8c2e5ba9447493749.
+It still reports the fixed-box bare-stress factor 16664.2325, the
+high-cutoff slope 3.8822733, and fixed-spacing volume spread
+2.38067e-13. Zero-point energy is retained; subtraction and
+counterterms are false; no continuum limit or physical quantum
+prediction is claimed.
+
+The product-sphere finite-difference comparison passed for both
+independent curvature blocks. This verifies the analytic metric
+variation of the local divergent Euclidean coefficient under the
+tested compact geometry. It does not provide finite renormalization
+conditions, a renormalized stress tensor, real-time CTP backreaction,
+or a lattice counterterm. The long 100-row and paired convergence jobs
+were skipped by design; this workflow adds no new full-scan evidence.
+Gate 5 remains NOT MET and Gate 10 remains PARTIAL.
+
+
+## 2026-11-25 one-loop scalar RG projection control
+
+A separate polynomial two-real-scalar control EFT now has explicit
+one-loop MS-bar beta coefficients derived from the same local
+\(a_2/(16\pi^2\epsilon)\) residue. The returned coefficients cover the
+vacuum energy, both mass parameters, both quartics, the mixed quartic,
+both non-minimal curvature couplings, the Einstein-curvature coefficient,
+and the \(R^2\), Ricci-squared and Euler-density terms. The curvature
+basis is reduced modulo the four-dimensional Euler density.
+
+A regression reconstructs the full local pole density from the beta
+coefficients at nonzero fields and nonzero constant curvature and
+compares it with the matrix heat-kernel expression. Decoupled,
+mixed-coupling and conformal-coupling limits are tested; unbounded
+quartic inputs are rejected. These new tests and manuscript equations
+require exact-head CI.
+
+This is not the beta function of the non-polynomial PTUM plateau.
+The exact plateau pole retains \([V_{\rm eff}''(\Phi)]^2\) and
+\(R_E V_{\rm eff}''(\Phi)\), which require a functional or explicitly
+matched infinite-operator treatment. No \(\Lambda_{\rm EFT}\),
+\(\mu_R\) boundary values or finite matching conditions have been
+selected. Gate 5 remains NOT MET; no lattice subtraction, renormalized
+stress tensor or physical quantum prediction is claimed.
+
+
+### RG-control manuscript line-break correction
+
+The first exact-head build after adding the polynomial scalar RG control
+completed, but the new compact potential display produced one Overfull
+hbox on each LaTeX pass. The same equation has been split across two
+aligned rows. No formula, coefficient, test threshold or scientific
+claim was changed. A fresh exact-head build is required to verify the
+formatting correction.
+
+
+## 2026-11-25 exact-head verification of the polynomial scalar RG control
+
+Workflow 45590315635 on exact head
+977ab5919d1055bfc3545473687a9a3cea3237d3 passed 203 Python
+regression cases, the 4/4 two-scale smoke scan, the 11-grid bare-WKB
+UV audit, and the LaTeX build. The new beta-function regression
+reconstructs the complete local \(a_2/(16\pi^2)\) residue at nonzero
+fields and constant curvature, and the decoupled, mixed, conformal and
+quartic-stability controls pass.
+
+The smoke artifact ZIP SHA-256 is
+86fc7c2422fcfcca2f82049af964e1b7b54ed79fbb9cb7a1f35a0ba416214b54;
+its strict-JSON payload SHA-256 is
+105e3c4e1e560ba5d292da7ca476b50e0e308fe9088fa4641e2b48e21d4766f6.
+It contains 4/4 successful classical rows, exact
+\(\Phi_c/M_{\rm Pl}=0.9862280831209068\), and
+quantum_vacuum_seeded=false. The maximum chain-rule continuity
+residual is \(3.3603\times10^{-12}\).
+
+The UV-audit ZIP SHA-256 is
+adee79bb4db4977ecf214cae5fd32ba4334217643875695ac9802d08ba2799ad;
+its strict-JSON payload SHA-256 is
+260730f3857d1b65433a2a435b041d6c6779d5b75f63b6c8c2e5ba9447493749.
+The fixed-box bare-stress factor is \(16664.2325\), the high-cutoff
+log slope is \(3.8822733\), and the fixed-spacing volume spread is
+\(2.38067\times10^{-13}\). Zero-point energy remains; subtraction and
+counterterms are false; no continuum limit is claimed.
+
+The 47-page PDF built with zero Overfull boxes and no final-pass
+unresolved references/citations, but 80 Underfull hbox warnings remain.
+The polynomial RG control is verified; it is not the non-polynomial
+PTUM plateau beta function and does not complete R0 or Gate 5.
+
+
+## 2026-11-25 exact conformal radiation-FRW free-field benchmark
+
+A new analytic R1 control treats one free massless real scalar with
+\(\xi=1/6\) in spatially flat radiation FLRW. Its conformal modes are
+exact plane waves with Wronskian \(i\). The local heat-kernel trace
+anomaly gives \(T^\mu{}_\mu=H^4/(240\pi^2)\); conservation and the
+trace identity, with no additional state-dependent \(a^{-4}\) term,
+give \(\rho=H^4/(960\pi^2)\) and \(p=H^4/(576\pi^2)\). New tests
+check the exact mode equation, Wronskian, curvature invariants,
+trace and continuity identities, Minkowski limit and input validation.
+
+This is a free conformal analytic benchmark only. It does not provide
+a general adiabatic subtraction, a second independent numerical
+stress-tensor prescription, a massive/interacting waterfall
+renormalization, or PTUM backreaction. The new code, tests and
+manuscript equations require exact-head CI. Gate 5 remains NOT MET.
+
+
+### Conformal radiation benchmark residual normalization correction
+
+The first exact-head Python run for the analytic conformal-radiation
+benchmark reported 2 failures and 209 passes. Both failures came from
+requiring an absolute \(10^{-300}\) residual for the trace identity at
+small nonzero \(H\); floating-point cancellation left a residual of
+order machine precision relative to the trace, not a physical
+conservation violation. The implementation now reports both absolute
+and scale-normalized trace/continuity residuals, and the regressions
+check the normalized quantities against \(5\times10^{-15}\). The
+background equations, anomaly coefficient, stress tensor and all
+physical inputs are unchanged. A fresh exact-head run is required.
+
+
+## 2026-11-25 exact-head verification of the conformal radiation-FRW benchmark
+
+Workflow 45591701409 on exact head
+8c903c7575c46ddbf592e83949531f09c86a0fd4 passed 211 Python
+regression cases. The new exact conformal mode/Wronskian, heat-kernel
+trace anomaly, trace identity, continuity equation, Minkowski limit and
+input-validation tests all passed. The earlier two residual failures
+were resolved by checking scale-normalized Ward residuals at
+\(5\times10^{-15}\); the anomaly and stress formulas were unchanged.
+
+The two-scale smoke artifact ZIP SHA-256 is
+ddac0fa79e71a5217c89c7418300bf2d912fa12be0f9f2fedfea9ccf8c5d680a;
+its strict-JSON payload SHA-256 is
+d3d85207367776136410b324d078279984224dfe1d707b43590e14700fb6e179.
+All 4 rows succeeded, all were classical (quantum_vacuum_seeded=false),
+the exact threshold output was
+\(\Phi_c/M_{\rm Pl}=0.9862280831209045\), and the maximum
+chain-rule continuity residual was \(3.2166\times10^{-12}\).
+
+The 11-grid UV-audit artifact ZIP SHA-256 is
+82ff85175562a87a6bb4e6f379f9885226ee73379b795bcd435e20a964267616;
+its strict-JSON payload SHA-256 remains
+260730f3857d1b65433a2a435b041d6c6779d5b75f63b6c8c2e5ba9447493749.
+The fixed-box bare-stress factor is \(16664.2325\), the high-cutoff
+log slope is \(3.8822733\), and fixed-spacing volume spread is
+\(2.38067\times10^{-13}\). Zero-point energy remains; no subtraction,
+counterterms or continuum limit are claimed.
+
+The 48-page manuscript built with zero Overfull boxes and no
+final-pass unresolved references/citations; 80 Underfull hbox warnings
+remain. This verifies only the analytic free conformal benchmark,
+not a general adiabatic or interacting waterfall renormalization.
+R1 remains partial and Gate 5 remains NOT MET.
+
+
+## 2026-11-25 fresh 100-row exact-endpoint scan request
+
+A new full scan is triggered on the current PR #2 branch. The scan
+source derives \(\Phi_c\) from the exact Hubble-flow endpoint and
+reuses the same 100 initial conditions across the 4,001/256,001-point
+output-grid comparison and four DOP853 tolerance levels. The
+homogeneous post-threshold nature and classical (non-quantum) seed
+interpretation are explicit. Older scan artifacts are not accepted
+as current evidence until this run's JSON, checkpoints and comparison
+tables are inspected. The full scan is queued; no result is claimed.
+
+
+## 2026-11-25 exact-head paired convergence result
+
+The fresh paired study in workflow 45592679131 ran on source head
+4590fc37825399f668098bdf3177b261e60e071f. It completed all five
+profiles and passed the declared homogeneous-domain acceptance rule:
+- 500/500 integrations succeeded, zero failed runs, 400 comparisons.
+  Each of the five profiles has 100/100 expected unique row keys, with
+  no missing or unexpected keys.
+- The 4,001-to-256,001 output-grid comparison passed 100/100 rows.
+  The finite-difference FRW continuity residual decreased for every
+  row; median observed order was 0.9905928, median reduction factor
+  61.5445, and minimum reduction factor 1.37970.
+- Successive solver-tolerance comparisons passed 98/100, 99/100 and
+  100/100 rows. The first two refinements are retained as history and
+  are not represented as full strict-threshold passes. All six state
+  error envelopes and all measured dimensionless classification
+  diagnostic envelopes decreased monotonically; classification flags,
+  metric availability and conservation checks remained consistent.
+  The finest adjacent tolerance pair passed 100/100. The production
+  tolerances were not relaxed.
+- The 400-comparison summary reports 297/300 strict pairwise tolerance
+  comparisons passing, with 100/100 at the final adjacent refinement.
+  The acceptance rule explicitly requires monotonic envelopes and a
+  passing finest pair, not retroactive passage of earlier pairs.
+- Quadratic virial data were consistently unavailable in all rows and
+  are recorded as unavailable, not as measured. Q, w and the virial
+  diagnostic were available in 94/100 rows; H/omega was available in
+  73/100 rows.
+- Artifact ZIP SHA-256:
+  108f00e04b2b919572b0fe1c7ab2b1c14ec1a8fe8d18750a7ac6176d63eed2b5.
+  Extracted strict-JSON SHA-256:
+  de97dd3d35d5c20d0ee63c00fecd1c5efa0cf3b588a3083a4c0f7838da4f5d2c.
+  Both JSON files in the ZIP were parsed with non-finite constants rejected.
+
+All six jobs in workflow 45592679131 passed: 211 Python cases, the
+4/4 two-scale smoke scan, the 100/100 baseline scan, the 36-run
+targeted convergence probe, the paired 500-run study and the 11-grid
+bare-WKB UV audit, plus the LaTeX build. The PDF has zero Overfull
+boxes and zero unresolved references/citations, but 80 Underfull
+hbox warnings remain.
+
+This closes the fresh output-grid and solver-tolerance package only
+for the homogeneous two-field post-threshold equations. It does not
+simulate the threshold crossing or quantum-seeded inhomogeneous
+waterfall and does not include renormalized backreaction, rescattering,
+defect-network evolution or relic production. Gate 4 remains scoped
+to that homogeneous domain. Gate 5 remains NOT MET; Gate 10 remains
+PARTIAL.
+
+
+## 2026-11-25 fresh exact-endpoint 100-row baseline scan
+
+Workflow 45592679131 on exact source head 4590fc37825399f668098bdf3177b261e60e071f completed the baseline full scan:
+- 100/100 integrations succeeded, zero failed rows; 50 rows in each scenario and 100 unique initial-condition keys.
+- All rows use the exact threshold Phi_c/M_Pl = 0.9862280831209045, 4,001 output points over 20 mu^-1, DOP853, rtol=1e-9, atol=1e-12, and quantum_vacuum_seeded=false.
+- Classification counts: high-scale threshold-matched, 48 non-quartic and 2 insufficient-oscillation rows, 0 quartic; low-scale underdamped control, 41 non-quartic, 4 insufficient-oscillation and 5 quartic rows. Overall: 89 non-quartic, 6 insufficient-oscillation, 5 quartic.
+- Every quartic row lies in the low-scale control at the largest tested classical field seed (psi_init=5 psi_0) and the smaller offset (0.01 Phi_c). Their w_final spans 0.37218--0.37363, Q_final 10.651--11.071, virial ratio 0.90607--0.90962, and H/omega about 6.87e-5--7.01e-5. They are not quantum-vacuum-seeded attractor evidence.
+- The strict JSON artifact was parsed with non-finite JSON constants rejected. ZIP SHA-256: 82d1771f15417d172152233fcd1c41fcec776df936b6b56dfc59f958dcc2556d; extracted result JSON SHA-256: 625873f9d761e6df694170c33efa02dc543464f87542d75f76ff747c856764e3.
+- The maximum chain-rule FRW continuity residual was 1.33249e-10; the maximum sampled finite-difference residual ratio was 0.03723375. These are diagnostics of the homogeneous ODE/output-grid calculation, not a full inhomogeneous stress-tensor conservation result.
+- Exact-head short checks on this scan head passed 211 Python cases, 4/4 two-scale smoke trajectories, targeted convergence, the 11-grid bare-WKB UV audit, and LaTeX. The PDF is 48 pages; its final pass has zero Overfull boxes and zero unresolved references/citations, but 80 Underfull hbox warnings remain.
+
+This baseline scan is separate from the paired 500-run convergence study recorded below. It is a homogeneous post-threshold classical sensitivity scan, not the coupled threshold crossing or quantum-seeded inhomogeneous waterfall.
+
+
+## 2026-11-25 second-order adiabatic field-variance subtraction
+
+The ptum_adiabatic_subtraction.py module implements the order-two WKB
+counterterm for <psi^2> in a supplied spatially flat FLRW background
+with time-dependent effective mass M^2(eta) and explicit curvature
+coupling xi. It derives omega_k', omega_k'', W2 and the finite-band
+subtracted variance from the canonical conformal-time mode. The routine
+checks the canonical Wronskian and refuses non-positive zeroth-order
+frequencies.
+
+Exact conformal-massless and Minkowski-massive controls plus an
+independent background-jet finite-difference regression are included.
+This is not a renormalized stress tensor or a complete expectation
+value: finite-band IR/UV tails, finite matching conditions, the
+interacting Phi force and lattice counterterms remain absent.
+Gate 5 remains NOT MET.
+
+
+## 2026-11-25 exact-head short CI for adiabatic variance helper
+
+Workflow 45596418537 on code head 9171604a41e25b8fb0ee78833be09603fd592293 passed:
+- 216 Python regression cases, including the five second-order adiabatic field-variance tests;
+- 4/4 two-scale homogeneous smoke trajectories with zero failed integrations;
+- the 11-grid bare-WKB UV cutoff audit;
+- the 48-page manuscript PDF build.
+
+The final LaTeX pass has zero unresolved references/citations and zero
+Overfull hboxes. It retains 80 Underfull hbox warnings. The UV audit
+still reports the bare fixed-box stress growth factor 16664.2325 and
+high-cutoff log slope 3.8822733; zero-point energy remains and no
+subtraction, counterterms or continuum limit are claimed. The long
+full-scan jobs were skipped for this non-FULL-SCAN commit; the separate
+paired 500-run convergence result remains tied to source head
+4590fc37825399f668098bdf3177b261e60e071f, whose simulation source was
+unchanged by the adiabatic helper.
+
+The new field-variance routine remains a finite-band R1 control only.
+It does not close the renormalized stress tensor, the Phi force, the
+initial Friedmann constraint or the nonlinear lattice counterterms.
+Gate 5 remains NOT MET and Gate 10 remains PARTIAL.
+
+
+## 2026-11-26 fourth-order adiabatic stress-tensor control
+
+Added a local order-four WKB derivation for the Hilbert rho and pressure
+counterterms of a real scalar on externally supplied spatially flat
+FLRW histories. The implementation carries conformal-time jets through
+fourth derivative, computes W2 and W4 from the nonlinear WKB equation,
+and exposes the order-two field-variance UV subtraction separately
+from an order-four matched variance completion. The finite-band
+integrator checks canonical Wronskian normalization and positive
+frequencies, then reports bare, counterterm and subtracted rho, pressure
+and variance.
+
+The external-mass Ward identity is recorded as
+dot(rho)+3H(rho+p)=0.5 dot(M^2)<psi^2>. For the PTUM waterfall mass and
+positive-Phi downward motion, dot(M^2)<0. For a classical/bare positive
+psi^2 this is negative transfer under the declared split; a finite
+renormalized variance may be sign-indefinite and must be evaluated.
+
+Regression coverage includes conformal massless and Minkowski massive
+exact limits, finite-band vacuum cancellation, independent W2 derivative
+finite differences, a matched order-four Ward identity, and fail-closed
+input checks. Exact-head CI for this new implementation is pending.
+This remains a local subtraction control, not a finite renormalized
+stress tensor, renormalized Phi force, self-consistent backreaction,
+CTP result, or lattice counterterm. Gate 5 remains NOT MET.
+
+
+Exact-head workflow 45795403829 verified 222 Python tests, a 4/4
+homogeneous smoke scan, and the 11-grid bare-WKB UV audit. The strict
+scan JSON retained the exact Phi_c and quantum_vacuum_seeded=false.
+The UV artifact retained zero-point energy and explicitly made no
+subtraction, counterterm, or continuum-limit claim. The 48-page PDF
+built but exposed three overfull equations in the new R1.3 display;
+the follow-up manuscript edit splits those displays and adds the
+standard adiabatic-regularization references. Underfull warnings remain.
+
+## 2026-11-26 independent massive de Sitter adiabatic-stress control
+
+A new exact-mode regression tests the fourth-order free-field stress
+counterterms in a non-conformal expanding background. For de Sitter
+\(H=1\), \(a=-1/\eta\), a minimally coupled scalar with \(M^2=2\),
+and \(\xi=0\), the canonical frequency is exactly \(k\) because
+\(a^2M^2=a''/a\). The exact plane-wave mode has Wronskian \(i\).
+At \(\eta=-1\), the exact bare Hilbert mode stresses are
+\(\rho_k=k/2+3/(4k)\) and \(p_k=k/6-1/(4k)\). The new test compares
+these with the local order-four counterterms for \(k=20,40,80\) and
+checks the expected \(k^{-7}\) first-omitted-order residual in both
+components. The manuscript records the derivation and limitation.
+
+This is an independent analytic free-field control. It is not a
+renormalized finite-band continuum result, a point-splitting
+implementation, an interacting waterfall calculation, or a physical
+PTUM prediction. Gate 5 remains NOT MET.
+
+## 2026-11-26 exact-head verification of the massive de Sitter R1.3 control
+
+Workflow [45797854235](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/45797854235) on exact head 2a8d02ede094a82578cd82cac3ec07df74ebf6ad completed successfully:
+- 223 Python regression cases passed, including the new exact massive minimally coupled de Sitter mode, Wronskian, analytic bare Hilbert stress and \(k^{-7}\) residual-scaling checks.
+- The two-scale homogeneous smoke scan passed 4/4 with zero failed integrations. Strict JSON parsing rejected non-finite constants and succeeded. All rows use \(\Phi_c/M_{\rm Pl}=0.9862280831209045\), record quantum_vacuum_seeded=false, and have maximum chain-rule continuity residual \(3.2166\times10^{-12}\). The maximum sampled finite-difference residual ratio is \(3.72335\times10^{-2}\); it remains a diagnostic, not a strict convergence result.
+- The 11-grid bare-WKB lattice UV audit passed. Its strict JSON retains zero-point energy and explicitly records vacuum_subtraction_applied=false, counterterms_applied=false, and continuum_limit_claimed=false. The high-cutoff slope is \(3.8822733\), and the fixed-spacing volume-density spread is \(2.38067\times10^{-13}\).
+- The 49-page manuscript PDF built. Its final LaTeX pass has 81 Underfull hbox warnings, zero Overfull hboxes, and zero unresolved references/citations. Typography warnings remain.
+- The full 100-row sensitivity scan and the paired convergence jobs were skipped because this was not a FULL-SCAN commit.
+
+Artifact checksums: smoke ZIP 557c0f8fa91d5ade3500d47b8e01563578d7886678333775a969021f89bc52e5 (strict JSON d3d85207367776136410b324d078279984224dfe1d707b43590e14700fb6e179); UV ZIP 8ef6b08480443eb5691029e7ec98f2053832968146d6cb0cdfe890a0b499bcff (strict JSON 260730f3857d1b65433a2a435b041d6c6779d5b75f63b6c8c2e5ba9447493749); manuscript ZIP df1a2ec2ce4cb35b553e5125139eaacdf5434940a78c416270d6db771d42daf3 (PDF 7020736ee15667decdfbf8719301903df6248633445404914f832505ff9e8886).
+
+The exact massive de Sitter control is verified. The lattice remains unsubtracted and cutoff dependent; no interacting renormalization, self-consistent backreaction, rescattering, or physical quantum-waterfall claim is promoted. Gate 5 remains NOT MET and Gate 10 remains PARTIAL.
+
+## 2026-11-26 clarification of the linear inflation-to-waterfall calculation
+
+The repository's waterfall wrapper does more than integrate a mode on
+an arbitrary external history. It obtains the initial Phi and Phi-dot
+from the integrated single-field inflationary solution at
+Phi=(1+delta)Phi_c, evolves the expanding psi-bar=0 invariant
+background through the threshold, and initializes linear psi_k
+modes in a first-order adiabatic vacuum in the stable phase. The modes
+are then evolved through any tachyonic interval with Wronskian and
+adiabaticity checks. A new regression verifies the exact initial
+inflationary field/velocity match and the subsequent stable-to-tachyonic
+mass sign change.
+
+This is a linear test-field crossing calculation, not a self-consistent
+coupled quantum background. The mode stress and force do not enter the
+Friedmann or Phi equations; there is no nonlinear quantum rescattering
+or SM-source evolution. The homogeneous post-threshold scan and the
+separate finite-cutoff classical lattice remain distinct calculations.
+Gate 2 remains PARTIAL; Gates 5 and 6 remain NOT MET.
+
+## 2026-11-26 exact-head linear-crossing scope and CI verification
+
+The waterfall wrapper's initial state is obtained from the integrated
+single-field inflationary trajectory at Phi=(1+start_fraction)Phi_c.
+It evolves the expanding psi-bar=0 invariant background through the
+threshold, then initializes finite-band linear psi_k modes in a
+first-order adiabatic vacuum in the stable phase. The new regression
+checks the exact initial Phi/Phi-dot match, positive initial and negative
+post-crossing m_eff^2, expansion, the exact psi=0 homogeneous solution,
+and that mode backreaction remains disabled. This is a linear test-field
+crossing, not a self-consistent quantum background.
+
+Exact-head workflow 45799709372 on cb4ee0ebeae8ced796691d0dce4690373337da70 passed 224 Python cases, the 4/4 smoke scan, the 11-grid bare-WKB UV audit and the 49-page LaTeX build. The final pass had 81 Underfull hboxes, zero Overfull hboxes and zero unresolved references/citations. Strict JSON inspection confirmed the smoke artifact uses Phi_c/M_Pl=0.9862280831209068 and quantum_vacuum_seeded=false; the UV artifact retains zero-point energy and applies no subtraction or counterterms. The 100-row scan and paired convergence jobs were skipped for this non-FULL-SCAN commit.
+
+Two intermediate test failures are recorded transparently: f4b0b2d misplaced a source assertion in an import tuple and failed collection; 97b018f fixed the placement but exposed one stale assertion that described the nonlinear classical lattice as not nonlinear. cb4ee0e updated the assertion to the accurate quantum-renormalization scope. The final exact-head regression passed 224/224.
+
+The next documentation commit uses the workflow's explicit FULL-SCAN opt-in to
+re-evaluate the 100-row exact-endpoint scan and paired convergence on this
+branch head. Gate 2 remains PARTIAL; Gates 5 and 6 remain NOT MET.
+
+
+## 2026-11-26 exact-head 100-row baseline revalidation
+
+Workflow [45800154570](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/45800154570) on exact code head
+\texttt{b388bfe371b46b229266320a4a3edc9812a65e18} completed the
+100-row DOP853 homogeneous post-threshold baseline:
+- 100/100 integrations succeeded; zero failures; 50 rows per scale.
+- Exact threshold: \(\Phi_c/M_{\rm Pl}=0.9862280831209068\).
+  Each trajectory uses 4,001 output points over \(20\mu^{-1}\),
+  \(\mathrm{rtol}=10^{-9}\), \(\mathrm{atol}=10^{-12}\), and the
+  integrated single-field FRW fuel velocity.
+- The strict-JSON artifact was parsed with non-finite constants rejected.
+  ZIP SHA-256:
+  \texttt{f4ab5ee18afb92a6509b50fe5062a529354b2333a841457edad5fd5b5bad0916};
+  extracted result JSON SHA-256:
+  \texttt{5c86db1631da9efd35f956a266edbd5c30cfdae405de1cb9e6e06029c042c1a2}.
+- Regimes: high scale 48 non-quartic/2 insufficient oscillation; low-scale
+  underdamped control 41 non-quartic/4 insufficient oscillation/5 quartic.
+  All five quartic-classifier rows are low-scale controls with
+  \(\psi_{\rm init}=5\psi_0\) and offset \(0.01\Phi_c\). Their
+  cycle-averaged \(w_\psi=0.37218\text{--}0.37363\),
+  \(Q=10.6511\text{--}11.0710\), virial ratio
+  \(0.90607\text{--}0.90962\), and \(H/\omega\) maximum
+  \(6.8652\times10^{-5}\text{--}7.0139\times10^{-5}\).
+- The maximum chain-rule FRW continuity residual is
+  \(1.19986\times10^{-10}\); the maximum sampled finite-difference
+  residual ratio is \(3.72337\times10^{-2}\). The latter remains
+  sampling-sensitive and is not replaced by the chain-rule diagnostic.
+- The scan explicitly records \texttt{quantum\_vacuum\_seeded=false}. It is a
+  homogeneous post-threshold sensitivity scan, not a quantum-seeded
+  crossing or inhomogeneous waterfall.
+
+The paired exact-head study completed 500/500 integrations and
+400 comparisons. All 100 output-grid comparisons passed; every
+finite-difference residual decreased on the 64-fold output-grid
+refinement, with median observed order 0.9906 and minimum reduction
+factor 1.3797. The three tolerance refinements passed 98/100, 99/100,
+and 100/100 adjacent comparisons. The three intermediate failures
+were resolved by subsequent refinement; state and classification
+error envelopes decreased monotonically, all 100 regime flags and
+metric-availability patterns were unchanged across all five profiles,
+and the finest adjacent comparison passed 100/100. The maximum
+final-pair state relative difference was 1.63e-7 and the maximum
+normalized classification-metric difference was 6.36e-11. The
+convergence artifact ZIP SHA-256 is
+\texttt{440c45ab73dc1ed9f8bfb8ea09f43a823a43b74f7d9b53ba4092812ef8be73e4};
+the extracted strict-JSON SHA-256 is
+\texttt{de97dd3d35d5c20d0ee63c00fecd1c5efa0cf3b588a3083a4c0f7838da4f5d2c}.
+The 89/6/5 regime counts and all five low-scale quartic labels are
+stable under the tested homogeneous grid/tolerance refinements. This
+does not test inhomogeneous or quantum-waterfall convergence. Gate 7 remains NOT MET:
+the five low-scale classical controls do not establish a high-scale
+quartic attractor, perturbative stability, or a microscopic proxy-fluid.
+Gate 5 remains NOT MET; Gate 10 remains PARTIAL.
+
+
+The first documentation-only regression run on commit 6c2fb71
+passed 223/224 tests. Its sole failure was a manuscript test expecting
+the literal unescaped token \texttt{quantum_vacuum_seeded=false};
+the LaTeX source correctly escapes underscores inside \texttt{\textbackslash texttt}.
+The assertion was corrected to require the escaped LaTeX token.
+Follow-up workflow [45804043025](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/45804043025)
+on commit \texttt{65eab8dfe3ff1e3c407946793e749f4255cfae40} passed
+224/224 Python tests, the 4/4 smoke scan, and the 11-grid UV audit.
+The 49-page PDF built; its final LaTeX pass had 87 Underfull hbox
+warnings, zero Overfull hboxes, and no unresolved references/citations.
+The smoke JSON was strictly parsed (4/4 successful, exact
+\(\Phi_c/M_{\rm Pl}=0.9862280831209068\), quantum seed flag false,
+maximum chain-rule residual \(3.36033\times10^{-12}\)). The UV JSON
+was strictly parsed and continues to show retained zero-point energy,
+no subtraction/counterterms/continuum claim, and high-cutoff slope
+3.8822733. This documentation/test-only commit does not change the
+simulation source; the 100-row scan and paired convergence remain tied
+to exact simulation head b388bfe in workflow 45800154570.
+
+
+## 2026-11-26 exact-head documentation regression and artifact verification
+
+The corrected manuscript regression is now green on exact branch head
+\texttt{65eab8dfe3ff1e3c407946793e749f4255cfae40}. Workflow
+[45804043025](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/45804043025)
+passed 224 Python tests, 4/4 smoke trajectories, the 11-grid UV audit,
+and the 49-page PDF build. Strict-JSON smoke and UV artifacts were
+parsed with non-finite constants rejected.
+
+Artifact checksums:
+- smoke ZIP:
+  \texttt{ad27977c5e56c9b2252bffbc4bc1c2d52df7676eca4143d9f176607a34fb87e5};
+  JSON:
+  \texttt{105e3c4e1e560ba5d292da7ca476b50e0e308fe9088fa4641e2b48e21d4766f6};
+- UV ZIP:
+  \texttt{e1cbcdab425855495d5cc95f9a878b8338695fc758d948bd504f1abeb178d4f5};
+  JSON:
+  \texttt{260730f3857d1b65433a2a435b041d6c6779d5b75f63b6c8c2e5ba9447493749};
+- PDF ZIP:
+  \texttt{6d1307ef8561dda4adb848784e0a3b13a7ff61e40cadd2435b1256e79451737a};
+  PDF:
+  \texttt{f177179f7c02cd0a8cf94d04d007f2516709a1e58356ecfb50c9092ddbf0ff07}.
+
+The final LaTeX pass has 87 Underfull hbox warnings, zero Overfull
+hboxes and zero unresolved references/citations. Gate 10 remains PARTIAL
+until warning cleanup and clean-room reproducibility are complete.
+
+
+## 2026-11-26 domain-wall required-source validity guard
+
+The defect diagnostic previously returned the linearized source
+\(\epsilon_{\rm req}^{\rm lin}=\Delta V_{\rm req}/(2v)\) without
+separately indicating whether that *required* source itself lies in
+the small-bias expansion domain. This could be extrapolated beyond the
+range where \(\Delta V\simeq2\epsilon v\) is controlled even when the
+actual supplied bias was small. The code now returns
+\(r_{\rm req}=\epsilon_{\rm req}^{\rm lin}/\epsilon_{\rm crit}\) and
+\texttt{required_linear_source_small_bias_approx_valid}, using the
+explicit \texttt{small_bias_fraction} (default 0.1). A regression
+covers both the benchmark-like small-ratio case and a large-network
+case where the required linear source is below spinodal but outside
+the declared small-bias range. No annihilation estimate is promoted
+when the actual bias lies outside its own small-bias domain.
+This is an analytic diagnostic guard, not a domain-wall network
+simulation; Gate 5 remains NOT MET.
+
+
+## 2026-11-26 domain-wall guard exact-head CI
+
+Workflow [45805018373](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/45805018373) on commit
+\texttt{664ed12d160a0b45a484e3ca3527a5f4685f446e} passed 225/225
+Python regression cases, 4/4 smoke trajectories, the 11-grid bare-WKB
+audit and the 49-page manuscript build. The new required-source
+small-bias validity test passed. The final LaTeX pass retained 87
+Underfull hbox warnings, with zero Overfull hboxes and no unresolved
+references/citations.
+
+Strict-JSON smoke and UV artifacts were parsed with non-finite values
+rejected. Artifact checksums:
+- smoke ZIP \texttt{1e4cc175b32f03a81efce576ba78bc88e224ffe1080c985b29e67d66554956ea};
+  JSON \texttt{d3d85207367776136410b324d078279984224dfe1d707b43590e14700fb6e179};
+- UV ZIP \texttt{0793fdec1ddf35f82333cd131f8c7256c006c85c69e415e1fe816ad1cf95a430};
+  JSON \texttt{260730f3857d1b65433a2a435b041d6c6779d5b75f63b6c8c2e5ba9447493749};
+- PDF ZIP \texttt{e9774f0a3fabafec39d41a8822d244fb4d8d9f5334cdb23d70d86c55863703fa};
+  PDF \texttt{3bbf8a154afd2c969eb54ac94a880481e9a1a87ef533158a6d9b9876970a6948}.
+
+The smoke scan again records \texttt{quantum\_vacuum\_seeded=false};
+the UV audit again retains zero-point energy and applies no vacuum
+subtraction or counterterms, with high-cutoff bare-stress slope 3.8822733.
+Long full-scan jobs were skipped because this commit changes only the
+analytic defect diagnostic, tests and documentation. The exact-head
+100-row/500-integration homogeneous scan remains verified on unchanged
+simulation source head b388bfe in workflow 45800154570. Gate 5 remains
+NOT MET and Gate 10 remains PARTIAL.
+
+
+## 2026-11-27 general flat-FLRW conformal-anomaly oracle
+
+Added an analytic one-real-scalar conformal-anomaly stress helper for
+spatially-flat FLRW with arbitrary finite H and dot(H). The local
+curvature invariants independently reduce to
+Riemann^2 - Ricci^2 = -12 H^2 (H^2 + dot(H)); the declared scheme
+sets the ambiguous Box(R) coefficient to zero. Conservation gives
+rho = H^4/(960 pi^2) + C/a^4 and p = (trace + rho)/3, with the
+state-dependent radiation constant exposed as an input. The helper
+reports normalized trace and continuity residuals. Regressions cover
+Minkowski, de Sitter, radiation, generic flat-FLRW kinematics and the
+radiation-only specialization identity.
+
+This is an exact analytic free-field control only. It is not an
+independent point-splitting mode integral, a massive/interacting
+subtraction, a PTUM renormalized stress tensor, a Phi force, or
+self-consistent backreaction. Gate 5 remains NOT MET; Gate 10 remains
+PARTIAL pending exact-head CI and warning/clean-room work.
+
+
+## 2026-11-27 CLASS/Cobaya source-tree audit
+
+A fresh recursive tree inspection at d2f15928ba6af8b75b0dc9d823d0a291acbf22f3
+returned 86 tracked entries. PTUM.zip is present (6,248,335 bytes), but
+its contents could not be verified; no conclusion about the archive's
+internal files is justified. Outside it, no separately tracked CLASS
+patch/diff, production Cobaya YAML, MCMC chain files or raw likelihood
+bundle is exposed. Gate 9 remains NOT MET.
+
+Exact-head workflow 45971792497 completed successfully: 227 tests,
+4/4 two-scale smoke trajectories, 11-grid bare-WKB audit and 49-page
+PDF. The full 100-row scan and convergence jobs were skipped. The
+smoke rows are classical controls (quantum_vacuum_seeded=false), and
+the bare UV audit still applies no vacuum subtraction or counterterms.
+These results do not establish quantum waterfall dynamics or
+observational reproducibility.
+
+
+## 2026-11-28 action-matched finite-band Phi-sector source
+
+The free-field fourth-order adiabatic stress helper now optionally accepts
+\(M^2_{,\Phi}\) and \(\dot\Phi\), checks
+\(\dot M^2=M^2_{,\Phi}\dot\Phi\), and reports the finite-band term
+\[
+\mathcal C_\Phi^{\rm band}
+=\frac12M^2_{,\Phi}\langle\psi^2\rangle_{\rm band,sub}
+\]
+from the same order-two or order-four subtracted variance. The declared
+sector split then gives
+\[
+Q_\psi^0=\dot\Phi\,\mathcal C_\Phi^{\rm band},
+\qquad Q_\Phi^0=-Q_\psi^0.
+\]
+For positive \(M^2_{,\Phi}\) and downward \(\dot\Phi<0\), \(Q_\psi^0\)
+is negative. New regressions check the chain rule, opposite sector
+sources, fail-closed input handling, and the finite-band stress Ward
+identity for a time-dependent external mass.
+
+This is only a free-field, finite-band, externally prescribed-background
+control. It is not a renormalized force on \(\Phi\), does not fix finite
+matching conditions or momentum tails, and does not include interacting
+self-energy, CTP backreaction, or nonlinear lattice counterterms.
+Gate 5 remains NOT MET.
+
+
+## 2026-11-28 R1.5 exact-head CI and equation layout correction
+
+The action-matched finite-band Phi-source implementation passed 231
+Python regressions, the 4/4 smoke scan, and the 11-grid bare-WKB audit
+in workflow 46130156148. The manuscript built to 49 pages, but the
+combined source equation produced one 49.91374pt Overfull hbox. The
+equation is now split into aligned lines; exact-head LaTeX revalidation
+is required before counting the manuscript layout as clean. The
+remaining 81 Underfull hboxes are still recorded.
+
+
+## 2026-11-28 R1.5 exact-head verification
+
+Commit 93d9bea4ac92d64fe8320e36e4d6f22976d0383c passed 232 Python
+tests, the 4/4 smoke scan, the 11-grid bare-WKB audit and the 49-page
+LaTeX build in workflow 46130428147. The exact smoke threshold remains
+\(\Phi_c/M_{\rm Pl}=0.9862280831209045\); all four trajectories completed
+without integration failure, quantum_vacuum_seeded=false, and the maximum
+chain-rule continuity residual is \(3.2166235\times10^{-12}\). The
+nonzero seeds are classical sensitivity controls, not quantum vacuum
+fluctuations. The UV audit has 11 grids, bare-stress slope 3.8822732966,
+fixed-spacing density spread \(2.38067\times10^{-13}\), zero-point
+energy retained, no vacuum subtraction/counterterms, and no continuum
+claim. The final LaTeX pass has zero Overfull hboxes, 87 Underfull
+hboxes, and no final-pass unresolved references/citations. The first
+pass forward-reference warnings resolve on rerun. The full scan and
+paired convergence jobs were skipped because the simulation source was
+unchanged.
+
+
+## 2026-11-28 R1.6 free-field finite-band momentum convergence
+
+A pure Gaussian squeezed state in Minkowski space was used as an
+independent oracle for the existing fourth-order adiabatic stress and
+second-order variance subtraction. With
+\(\beta_k=i\beta_0e^{-k/k_*}\) and
+\(|\alpha_k|^2-|\beta_k|^2=1\), the exact vacuum-subtracted spectra are
+\[
+\rho_{k,\rm sub}=\omega_k|\beta_k|^2,\qquad
+p_{k,\rm sub}=\frac{k^2}{3\omega_k}|\beta_k|^2,\qquad
+\langle\varphi^2\rangle_{k,\rm sub}=\frac{|\beta_k|^2}{\omega_k}.
+\]
+The finite-band integrals were compared with independent adaptive
+quadrature over the full positive momentum axis, with separate fixed-band
+grid, UV-extension and IR-extension sequences. For the arbitrary
+free-field control scales \(M^2=1.7\,{\rm GeV}^2\),
+\(k_*=0.8\,{\rm GeV}\), \(\beta_0=0.25\), the finest relative errors
+were at most \(1.79\times10^{-7}\), below the predeclared
+\(2\times10^{-7}\) tolerance; the maximum normalized Wronskian error
+was below \(10^{-12}\).
+
+The strict-JSON audit is produced by ptum_adiabatic_band_audit.py
+and runs as a separate CI job. Workflow 46131831457 on exact head
+00784e748d73fded40fd962ddfa912a2c283ea27 passed 234 regression tests,
+the 4/4 homogeneous smoke scan, the 11-grid bare-WKB audit, the new
+finite-band convergence job and the 49-page PDF build. The final LaTeX
+pass had zero Overfull boxes, 87 Underfull boxes and no final-pass
+unresolved references/citations or warnings.
+
+This is a free Minkowski squeezed-state numerical control, not a PTUM
+waterfall prediction. It does not establish a self-consistent
+time-dependent interacting stress tensor, finite matching conditions,
+CTP backreaction, nonlinear lattice counterterms or a relic abundance.
+Gate 5 remains NOT MET; Gate 10 remains PARTIAL.
+
+
+## 2026-11-28 R0.3: field derivatives of the scalar heat-kernel pole
+
+Added `ptum_scalar_heat_kernel_a2_field_derivatives` for the coupled
+real \((\Phi,\psi)\) scalar Gaussian operator. At fixed metric it
+returns \(\partial_\Phi a_2\) and \(\partial_\psi a_2\), each with
+mass dimension three. The calculation compares the direct matrix
+derivative of \(\tfrac12\operatorname{tr}[A^2]\) with the derivative
+of the expanded local operator decomposition, including the mixed
+Hessian entry and the explicit curvature-coupling terms. A mismatch
+above \(5\times10^{-12}\) relative is rejected.
+
+Regression coverage uses stable and tachyonic values of the waterfall
+mass, central finite differences, the real-field \(Z_2\) parity, and
+invalid-input rejection. This improves the algebraic specification of
+the field-dependent scalar UV-pole functional and the ingredients
+needed for a later action-level counterterm force.
+
+It does **not** choose the dimensional-regularization pole prefactor or
+counterterm sign, specify the EFT cutoff/operator truncation or finite
+matching conditions, include SM/gauge/fermion/graviton loops or
+initial-surface terms, compute a renormalized force, or evolve a
+self-consistent CTP/Friedmann system. It is not a physical quantum
+waterfall result. Gate 5 remains **NOT MET**.
+
+
+## 2026-11-28 R0.4: scalar-only beta functional of the PTUM plateau
+
+Added `ptum_scalar_potential_one_loop_beta`. In flat Euclidean space,
+modulo bulk total derivatives, it evaluates
+\[
+\beta_V^{(1)}(\Phi,\psi)
+=\frac{1}{32\pi^2}\operatorname{tr}\!\left[
+\mathcal H(\Phi,\psi)^2\right]
+=\frac{a_{2,\rm flat}}{16\pi^2},
+\]
+using the same two-field Hessian as the PTUM action. The field gradients
+are obtained from the R0.3 action-matched heat-kernel pole derivatives.
+The beta is non-negative for the real symmetric Hessian, including in
+the tachyonic region; this statement concerns the local pole coefficient,
+not stability of the background.
+
+A `lambda_phi=0` polynomial control removes the plateau self-potential
+and gives an exact normalization check against the existing polynomial
+two-scalar MS-bar beta coefficients, including the vacuum, mass, mixed
+and quartic terms. Regressions also compare both functional gradients
+with central finite differences on stable and tachyonic backgrounds.
+
+This remains a **local one-loop scalar-only beta functional**, not an
+integrated RG flow or a complete EFT prediction. The cutoff, operator
+truncation, renormalization-scale boundary data and finite matching
+conditions remain unspecified; curvature, SM gauge/fermion and
+gravitational running, boundary terms and real-time CTP backreaction
+are not included. Gate 5 remains **NOT MET**.
+
+
+
+
+### R0.5: retained scalar heat-kernel total derivative
+
+For the Euclidean Laplace-type operator
+\[
+D_E=-\nabla_E^2\mathbf 1+\mathcal H(\Phi,\psi)+\Xi R_E,
+\]
+the local four-dimensional coefficient also contains
+\[
+a_{2,\mathrm{tot}}
+=-\frac16\Box_E\operatorname{tr}\mathcal H
++\left(\frac{N}{30}-\frac{\operatorname{tr}\Xi}{6}\right)\Box_E R_E
+=\nabla_\mu J^\mu,
+\]
+with
+\[
+J^\mu=-\frac16\nabla^\mu\operatorname{tr}\mathcal H
++\left(\frac{N}{30}-\frac{\operatorname{tr}\Xi}{6}\right)\nabla^\mu R_E.
+\]
+The new ptum_scalar_heat_kernel_a2_total_derivative helper evaluates this term for the actual two-field PTUM Hessian. It computes \(\Box\operatorname{tr}\mathcal H\) by the analytic field-space chain rule, accepts an explicit positive-definite Euclidean metric and covariant field/curvature jets, and returns both the local divergence and its current. The regressions compare the chain rule and current divergence against independent central finite differences on a nontrivial constant Euclidean metric and verify the \(N/180\) conformal-curvature coefficient for \(N=2\).
+
+This is the previously omitted local bulk total-derivative part of the Gaussian scalar heat-kernel coefficient. It does not integrate the boundary flux, derive boundary heat-kernel coefficients or initial-state counterterms, choose finite renormalization conditions, calculate a CTP finite part, include SM/gauge/fermion/graviton loops, or compute a renormalized stress/force. The local coefficient can be combined with the already implemented bulk term, but it is not a complete boundary-value or in-in effective action. Gate 5 remains NOT MET.
+
+
+
+
+## 2026-11-29 exact-head R0.5 and archive-inspection evidence
+
+Workflow [46250263155](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46250263155) on exact head
+65e6c28533fc2397828b5eee61d556fe4521de12 completed successfully:
+- 244 Python regression tests passed, including three R0.5 total-derivative tests.
+- The four-trajectory two-scale smoke scan passed 4/4 with zero failed integrations.
+- The 11-grid bare-WKB lattice UV audit and the free-field finite-band IR/UV/grid convergence audit passed.
+- The CLASS/Cobaya archive inventory job passed and uploaded artifact 15259012371.
+- The manuscript built to 49 pages. On the final LaTeX pass there were zero Overfull hboxes, 87 Underfull hboxes, and no unresolved references/citations or final-pass LaTeX warnings.
+- The 100-row scan and paired scan-convergence jobs were skipped because the homogeneous simulation source was unchanged; this run does not revalidate those long jobs.
+
+The PTUM.zip archive in the inventory artifact was directly inspected: 38 non-directory entries, 6,248,335 bytes, SHA-256
+d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac.
+It contains manuscript, figures, LaTeX outputs/logs, class files and notes,
+but no CLASS patch/diff/source, production Cobaya YAML, pinned dependency
+lock, MCMC chain, raw likelihood/data bundle or CLASS commit metadata.
+All candidate groups are empty. The audit explicitly did not apply a
+patch, build CLASS, execute Cobaya or reproduce a posterior. Gate 9
+therefore remains NOT MET.
+
+R0.5 adds the local scalar heat-kernel total-derivative contribution and
+its boundary current, but does not evaluate boundary/initial-surface
+functionals or the real-time CTP finite part. Gate 5 remains NOT MET.
+Gate 10 remains PARTIAL because the final PDF still has 87 Underfull
+hboxes and this run skipped the long scan/convergence jobs.
+
+
+
+
+## 2026-11-29 exact-head R0.5 and archive regression verification
+
+Exact source head 208b2e0d06ce8a7448e01d2fcf38b674d58169a4 was verified
+by workflow [46250821541](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46250821541):
+- 245 Python regression tests passed, including the local heat-kernel total-derivative/current checks and the pinned PTUM.zip inventory test.
+- The four-trajectory two-scale smoke scan passed 4/4 with zero failed integrations.
+- The 11-grid bare-WKB UV audit, finite-band free-field IR/UV/grid convergence audit, and CLASS/Cobaya archive-inventory job all passed.
+- The manuscript built to 49 pages. The final LaTeX pass had zero Overfull hboxes, 87 Underfull hboxes, and no unresolved references/citations or final-pass LaTeX warnings.
+- The 100-row scan, targeted scan-convergence and paired full-grid convergence jobs were skipped because the homogeneous simulation source was unchanged.
+
+The PTUM.zip inventory test pins the inspected 6,248,335-byte archive
+to SHA-256 d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac.
+It confirms 38 non-directory entries and no CLASS/Cobaya reproduction
+input candidates. The archive audit remains inventory-only and does not
+apply a patch, build CLASS, execute Cobaya, or reproduce a posterior.
+Gate 9 remains NOT MET. Gate 5 remains NOT MET. Gate 10 remains PARTIAL
+because 87 Underfull hboxes persist and the long scan jobs were skipped.
+
+
+
+
+### R0.6: curved-space scalar beta-density decomposition
+
+The new ptum_scalar_curved_one_loop_beta helper evaluates the bulk one-loop
+MS-bar scalar beta density from the same two-real-scalar Euclidean Hessian:
+\[
+\beta_{\mathcal L}^{(1)}=\frac{a_2}{16\pi^2}
+=\beta_{V,\mathrm{flat}}+
+R_E\,B_R(\Phi,\psi)+R_E^2 B_{R^2}
++\beta_{\mathrm{geom}}.
+\]
+It exposes the field-dependent coefficient
+\[
+B_R=\frac{1}{16\pi^2}
+\operatorname{tr}\!\left[\mathcal H
+\left(\Xi-\frac16\mathbf1\right)\right],
+\]
+the constant \(R_E^2\) coefficient
+\[
+B_{R^2}=\frac{1}{32\pi^2}
+\operatorname{tr}\!\left(\Xi-\frac16\mathbf1\right)^2,
+\]
+and the geometric curvature-squared term
+\[
+\beta_{\mathrm{geom}}=
+\frac{N}{2880\pi^2}
+(R_{\mu\nu\rho\sigma}^2-R_{\mu\nu}^2).
+\]
+The decomposition is checked against the original matrix heat-kernel coefficient; the flat limit is checked against R0.4; field derivatives of both the full beta density and \(B_R\) are checked against finite differences; and the conformal \(\Xi=\mathbf1/6\) limit removes the \(R_E\) and \(R_E^2\) terms. Four new regression tests cover these identities and invalid inputs.
+
+This is a bulk scalar-loop beta-density only. It does not solve the running of \(\xi_i\), integrate the RG flow, choose the EFT cutoff/operator truncation or finite matching conditions, include total-derivative boundary/initial-state terms, add SM/gauge/fermion/graviton loops, or calculate a CTP stress/force/backreaction. It is not a physical cosmological prediction. Gate 5 remains NOT MET.
+
+
+## 2026-11-29 finite-band pre-threshold mode-stability audit
+
+Added `audit_prethreshold_mode_stability` to `ptum_waterfall_modes.py`.
+For the canonical variable X_k=a^(3/2)psi_k it evaluates
+Omega_k^2=(k/a)^2+m_eff^2-3*Hdot/2-9*H^2/4 separately from
+the physical damped-field coefficient (k/a)^2+m_eff^2. The
+one-sided threshold endpoint is included in the canonical-frequency
+test with m_eff^2(Phi_c)=0 imposed exactly from the model definition.
+The helper reports a sampled-time lower k threshold, per-mode
+first-order WKB adiabaticity, and the physical mass-sign result.
+
+The regression suite adds four cases: low-k versus high-k canonical
+stability, detection of a pre-threshold tachyonic mass even when a
+large k keeps the finite-band frequency positive, malformed input
+rejection, and the actual inflation-derived background. Initial-state
+and pre-threshold adiabaticity tolerances are separate inputs.
+
+This is a finite-band sampled-grid diagnostic, not a continuum
+stability theorem or a quantum initial-state prescription. The
+existing first-order WKB initializer, psi-bar=0 prescribed background,
+absence of mode backreaction, and lack of nonlinear rescattering are
+unchanged. Gate 2 remains PARTIAL; Gate 5 remains NOT MET; Gate 10
+remains PARTIAL pending exact-head CI and the outstanding physics and
+reproducibility requirements.
+
+## 2026-11-29 pre-threshold audit sampling regression
+
+Exact-head workflow [46253667268](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46253667268) on `0e75f9edcd2cdc44818cdf436e73830479d2e06f` failed one Python regression (252 passed, 1 failed). The new finite-band audit correctly rejected the integration test's `start_fraction=0.05`, 10-`mu^{-1}`, 1,001-sample history because fewer than three output samples lay before the threshold. This was an under-resolved test fixture, not evidence of a physical tachyonic mass before crossing. The fail-closed audit guard was retained.
+
+The regression fixture now starts at (1.5\Phi_c) and uses 4,001 samples over the same interval, so it resolves the stable pre-threshold segment. A separate regression explicitly verifies that an under-sampled pre-threshold history is rejected. No physical tolerance, WKB criterion, model parameter or solver tolerance was relaxed. The audit, LaTeX, bare-WKB UV and CLASS/Cobaya archive-inventory jobs passed on the failed workflow; full scan/convergence jobs were skipped. The corrected exact-head CI is pending.
+
+Gate 2 remains **PARTIAL**: this finite-band sampled WKB check is not a continuum all-mode stability proof or a self-consistent quantum initial-state/backreaction calculation. Gate 10 remains **PARTIAL** pending a fresh exact-head full regression/build verification and the remaining clean-room reproducibility work.
+
+## 2026-11-29 exact-head pre-threshold audit verification
+
+Commit `9ec5df29ed73d9f336a1974b56821910b4e3e64b`; workflow [46254503202](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46254503202) completed successfully.
+
+- **253/253 Python regressions passed.** The previously failing pre-threshold integration case now uses a resolved stable interval, and a separate regression confirms that fewer than three pre-crossing samples are rejected. No WKB or solver tolerance was relaxed.
+- **Two-scale smoke: 4/4 integrations passed, zero failures.** Strict JSON artifact SHA-256: `105e3c4e1e560ba5d292da7ca476b50e0e308fe9088fa4641e2b48e21d4766f6`. The exact threshold is `Phi_c/M_Pl=0.9862280831209068`; all rows state `quantum_vacuum_seeded=false`. Maximum chain-rule continuity residual is (3.3603\times10^{-12}). The coarse-grid finite-difference residual reaches (3.7233\times10^{-2}), so it is not substituted for the chain-rule conservation diagnostic. This four-row smoke contains no quartic-classifier pass and is not a re-run of the 100-row scan.
+- **Bare-WKB UV audit: 11 grids passed.** The high-cutoff slope is 3.8822733 and the fixed-spacing volume-density spread is (2.381\times10^{-13}). JSON SHA-256: `260730f3857d1b65433cd131f8c7256c006c85c69f63b6c8c2e5ba9447493749`. Zero-point energy remains; no vacuum subtraction, counterterms or continuum-limit claim is made.
+- **Finite-band adiabatic free-field oracle passed.** JSON SHA-256: `83c82117e93b7188a9e5a65ec1a6f51eaefa81c68c0732908a8e0d2ccd475633`. This is a Minkowski squeezed-state quadrature control, not a PTUM waterfall prediction or backreaction result.
+- **CLASS/Cobaya archive inventory passed.** The inspected `PTUM.zip` has SHA-256 `d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac`; it contains no candidate CLASS patch/source, production Cobaya YAML, pinned dependency lock, chains, or likelihood/data bundle. No posterior was reproduced.
+- **Manuscript built to 49 pages.** Final LaTeX pass: 87 Underfull hboxes, zero Overfull hboxes, zero final-pass warnings and zero unresolved references/citations. The first pass emitted forward-reference warnings that the subsequent pass resolved.
+- The 100-row waterfall scan, targeted scan-convergence and paired full-grid convergence jobs were skipped because this commit changes only regression setup and documentation.
+
+The pre-threshold audit remains finite-band, sampled-time and first-order WKB only. It does not establish continuum all-mode stability, a Hadamard/UV-complete initial state, quantum stress/force backreaction, rescattering or a renormalized waterfall. Gate 2 remains **PARTIAL**; Gate 5 and Gate 6 remain **NOT MET**; Gate 9 remains **NOT MET**; Gate 10 remains **PARTIAL** because clean-room reproducibility and warning cleanup are incomplete. The homogeneous 100-row evidence remains attached to its earlier exact simulation source head and is not reasserted here.
+
+## 2026-11-29 sampled pre-threshold mode-grid convergence
+
+Exact code head `bb04e3ba37fed9079f5426f71c58802b0a0b3d63` passed workflow [46255281118](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46255281118). The new `converge_prethreshold_mode_stability` helper and strict-JSON CLI audit compare four output-grid resolutions for the same integrated single-field background.
+
+Configuration: V0 = 10^64 GeV^4, Phi_initial = 1.5 Phi_c, tau_end = 10, output grids Nt = (1001, 2001, 4001, 8001), 16 logarithmic comoving modes with 50 <= k/mu <= 500, rtol = 2e-9, atol = 1e-11, and a predeclared 2% final-grid relative-change threshold. The resolved pre-threshold sample counts are (12, 24, 48, 96).
+
+| Quantity | Coarse to fine | Final relative change |
+|---|---|---:|
+| Threshold time tau_c | 0.1196606611 to 0.1196600007 | 8.052e-7 |
+| Sampled k_min/mu for positive canonical frequency | 3.69875933 to 3.69893705 | 1.653e-6 |
+| Maximum initial first-order WKB parameter | 0.07746125 to 0.07745904 | 4.189e-6 |
+| Maximum pre-threshold first-order WKB parameter | 0.09040838 to 0.09041330 | 7.644e-6 |
+
+All supplied modes remained physically stable, had positive canonical frequency, and met the declared first-order WKB parameter threshold throughout the sampled pre-threshold interval at every resolution. The maximum Hubble-interpolation consistency error at the finest resolution was 1.614e-8. The audit also fails closed if the band contains a mode without a valid canonical/WKB measure, if resolution profiles are unordered, or if fewer than two resolutions are supplied.
+
+Strict JSON artifact SHA-256: `4524189f8e804b89eb6a826b8164d5bb8c7b2879a35907f4b80385d5cf816b25`. Workflow results: **255 Python tests passed**; two-scale smoke **4/4 integrations passed**; bare-WKB 11-grid audit, finite-band free-field oracle, CLASS/Cobaya archive inventory, and 49-page LaTeX build passed. The full 100-row waterfall scan and both scan-convergence jobs were skipped because this commit did not change the homogeneous simulation equations.
+
+This is an output-time-grid convergence result for a **finite prescribed comoving band** on a single-field background. It is not a continuum-time theorem, all-k stability proof, fourth-order/Hadamard state, physical quantum seed, inhomogeneous threshold-crossing simulation, interacting renormalization, or quantum backreaction. The background is not evolved with the mode stress. Gate 2 remains **PARTIAL**; Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
+
+## 2026-11-29 current-branch verification of the exact-endpoint 100-row scan
+
+The full scan and paired convergence artifacts from workflow 45592679131 were re-opened and parsed with non-standard JSON constants rejected. Their homogeneous simulation source remains the current source: the blob SHA values at current branch head 049ad772af510e67c1a2a9f4d1770eb5a82888c4 match exact scan source head 4590fc37825399f668098bdf3177b261e60e071f for all five files:
+
+- ptum_task1_simulation.py: f5d635a31b345ad34010ac0d0a61dd0d9804b81c
+- ptum_task1_scan.py: d903f2f9174235fd4215ad46169e5b02f41cc184
+- ptum_inflation_background.py: 007cebf4860b21e26131b8b83b32481b5fb136b0
+- ptum_scan_convergence.py: 08e8b202633ac06fd622e3c5c6618fbce885f27e
+- ptum_full_grid_convergence.py: 7b5cb3414e9a512b77c533c8babcb6ccf1782f4a
+
+The baseline artifact contains exactly 100 rows: 50 high-scale threshold-matched and 50 low-scale underdamped-control rows; all 100 integrations succeeded. Every row uses Phi_c/M_Pl = 0.9862280831209045, DOP853, rtol=1e-9, atol=1e-12, 4,001 output samples over 20 mu^-1, and quantum_vacuum_seeded=false.
+
+| Scenario | Non-quartic | Insufficient oscillation data | Quartic |
+|---|---:|---:|---:|
+| High-scale threshold-matched | 48 | 2 | 0 |
+| Low-scale underdamped control | 41 | 4 | 5 |
+| Total | 89 | 6 | 5 |
+
+All five quartic classifications occur only in the low-scale control at the largest tested classical seed, psi_init = 5 psi_0, and the smaller post-threshold offset, 0.01 Phi_c. Across those rows, Q_final = 10.6511 to 11.0710, w_final = 0.37218 to 0.37363, virial_final = 0.90607 to 0.90962, and H/omega_max = 6.865e-5 to 7.014e-5. They are not quantum-vacuum-seeded attractor evidence and none belongs to the high-scale benchmark. The quadratic virial diagnostic is unavailable in all 100 rows of the paired convergence study; it is not treated as measured.
+
+The paired full-grid study contains 500 successful integrations, zero failures, 100 unique row keys in each of five profiles, and all 400 requested comparisons. The 4,001-to-256,001 output-grid comparison passes 100/100 rows: the finite-difference FRW residual improves in every row, with median observed order 0.990593, median reduction factor 61.5445, and minimum reduction factor 1.37970. The solver-tolerance ladder is 1e-9/1e-12, 1e-10/1e-13, 1e-11/1e-14 and 1e-12/1e-15. The successive pairwise comparisons pass 98/100, 99/100 and 100/100 rows; every state and available classification error envelope decreases monotonically, all classification flags and metric availability remain unchanged, and the finest adjacent pair passes 100/100. Quadratic virial remains unavailable; Q, w and virial are available in 94/100 rows, and H/omega in 73/100.
+
+At the finest adjacent tolerance pair, maximum relative state differences are: H 6.39e-12, Phi 3.05e-11, Phi_dot 1.00e-9, psi 4.06e-9, psi_dot 1.63e-7, and rho_total 1.28e-11. The maximum chain-rule residual difference is 1.57e-10. These are homogeneous ODE comparisons, not an inhomogeneous stress-tensor conservation proof.
+
+Artifact digests: baseline strict-JSON SHA-256 625873f9d761e6df694170c33efa02dc543464f87542d75f76ff747c856764e3; baseline ZIP SHA-256 82d1771f15417d172152233fcd1c41fcec776df936b6b56dfc59f958dcc2556d; paired full-grid strict-JSON SHA-256 de97dd3d35d5c20d0ee63c00fecd1c5efa0cf3b588a3083a4c0f7838da4f5d2c; paired ZIP SHA-256 108f00e04b2b919572b0fe1c7ab2b1c14ec1a8fe8d18750a7ac6176d63eed2b5. The separate 36-run targeted convergence probe is not the historical 36-point scan and is not substituted for the 100-row paired study.
+
+The scan source files above are unchanged at the current branch head, and the exact-head scan workflow passed. The results therefore remain valid for the homogeneous two-field post-threshold equations. They do not establish the coupled threshold crossing, a quantum-vacuum initial ensemble, inhomogeneous tachyonic growth, quantum backreaction, nonlinear lattice convergence, a domain-wall scaling solution, relic abundance or perturbation-level quartic-fluid equivalence. Gate 4 remains **PARTIAL**; Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
+
+
+
+## 2026-11-30 two-field inhomogeneous classical lattice
+
+Added ptum_twofield_lattice.py, a periodic 3-D classical solver in which
+both \(\Phi(\mathbf x,t)\) and \(\psi(\mathbf x,t)\) are inhomogeneous.
+The two field equations, averaged energy density, and isotropic pressure
+are derived from the same scalar action. The local
+\(\frac12\partial_\Phi m_{\rm eff}^2\,\psi^2\) force is retained, and the
+volume-averaged Friedmann source includes both fields' kinetic and
+gradient energies. A deterministic strict-JSON smoke runner and CI job
+are added; regression tests compare the homogeneous limit against the
+previous \(\psi\)-inhomogeneous/\(\Phi\)-homogeneous solver and check the
+two-field discrete RHS energy identity.
+
+The approximation remains classical and finite-cutoff. The metric is
+unperturbed spatially flat FRW with a volume-averaged source; metric
+perturbations and anisotropic-stress backreaction are omitted. The initial
+arrays are caller-supplied classical data, not a renormalized quantum
+vacuum. No counterterms, vacuum subtraction, continuum/volume/timestep/
+ensemble convergence, or time-integrated conservation claim is supplied.
+This does not close Gate 5 or produce relic abundance. Exact-head CI is
+required before treating the implementation as verified.
+
+
+## 2026-11-30 exact-head two-field lattice smoke verification
+
+Commit `e814f5d7683d48d25800dbaf67d2406868e5a14a`; workflow
+[46401016914](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46401016914)
+completed successfully.
+
+- **260/260 Python regressions passed.**
+- The new two-field classical lattice smoke completed on a \(4^3\) periodic grid, box length \(8\,\mu^{-1}\), \(\tau\in[0,0.02]\), 11 output samples, DOP853 \(rtol=10^{-9}\), \(atol=10^{-11}\), and 17 RHS evaluations.
+- Both \(\Phi\) and \(\psi\) were spatially inhomogeneous; both gradient-energy histories and variances were finite and nonzero. The volume-averaged FRW source expanded from \(a=1\) to \(1.0000405272\).
+- The matched discrete RHS energy-balance residual was \(3.9653\times10^{-18}\); the sampled finite-difference continuity residual was \(8.1261\times10^{-12}\). These are short-interval internal/discrete diagnostics, not a time-integrated conservation or continuum proof.
+- Strict-JSON smoke artifact SHA-256: `6a17a607cb1783d5a795f654334bdc7cb94a0106f39ce76809790bec6f033d8f`; artifact ZIP SHA-256: `527a4d72ea96525f087c0d0f973af37bdf81a7492df0da68b1e726df1d6f45df`.
+- Pre-threshold mode-grid audit, bare-WKB UV audit, finite-band adiabatic oracle, CLASS/Cobaya archive inventory and LaTeX build jobs all completed successfully. The full homogeneous 100-row scan and its convergence jobs were skipped because the homogeneous simulation source was unchanged.
+
+The 50-page manuscript build exposed one overfull equation line (95.98 pt at source line 5093) and 89 underfull boxes on the final pass. The volume-averaged Friedmann and pressure equations have now been split across aligned lines without changing their algebra. A source regression checks both line breaks; exact-head LaTeX re-verification is pending.
+
+The lattice remains a caller-seeded, finite-cutoff classical scalar truncation. It does not include quantum vacuum seeds, renormalization, counterterms, metric perturbations, anisotropic-stress backreaction, SM fields, or spatial/volume/timestep/ensemble convergence. Gate 5 remains **NOT MET**; Gates 2 and 3 remain **PARTIAL**; Gate 4 remains restricted to the already-converged homogeneous post-threshold domain; Gate 10 remains **PARTIAL**.
+
+
+## 2026-11-30 exact-head re-verification of two-field lattice and manuscript equations
+
+Exact code head `d8676182c80230ccb5df459b2949b088c5274bd2` passed workflow
+[46401504137](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46401504137).
+
+- **260/260 Python regressions passed.** This includes the revised manuscript wording guard and a regression requiring the two volume-averaged stress equations to be line-broken.
+- The deterministic two-field classical lattice smoke passed on a \(4^3\) grid, \(L=8\,\mu^{-1}\), \(\tau\in[0,0.02]\), 11 output samples, \(rtol=10^{-9}\), \(atol=10^{-11}\), and 17 RHS evaluations. The matched discrete RHS identity residual is \(3.9653\times10^{-18}\); the sampled continuity residual is \(8.1261\times10^{-12}\). This short smoke is not a time-integrated conservation or convergence study.
+- Strict-JSON smoke SHA-256: `6a17a607cb1783d5a795f654334bdc7cb94a0106f39ce76809790bec6f033d8f`; smoke ZIP SHA-256: `b6e302621af70eb80abb8cd09540e77cbf87d577f2df652f92265d84681ee453`.
+- The pre-threshold mode-grid, bare-WKB UV, finite-band adiabatic, and CLASS/Cobaya archive-inventory jobs passed. The 100-row homogeneous waterfall scan and its two convergence jobs were skipped because the homogeneous ODE sources were unchanged.
+- The manuscript built to 50 pages. The split Friedmann/pressure equations removed the prior 95.98 pt overfull line: **zero Overfull hboxes**. The final pass still has **89 Underfull hboxes**; no unresolved references/citations or other `LaTeX Warning:` messages; the 89 Underfull hbox diagnostics remain were found. PDF SHA-256: `0e149d9176917f67a578bd1e50a095f65b270645de803e614665e8893742f4a4`; uploaded PDF ZIP SHA-256: `b51a4a336f7799004e135974dcb36f5d607d81c41564a6903d77cec5e1d39779`.
+
+The two-field solver remains a finite-cutoff classical scalar truncation with caller-supplied classical initial data and a volume-averaged, unperturbed FRW metric. It has not demonstrated spatial/volume/timestep/ensemble convergence, quantum vacuum seeding, renormalization, counterterms, metric or anisotropic-stress backreaction, SM sources, or time-integrated conservation. Gate 5 remains **NOT MET**; Gates 2 and 3 remain **PARTIAL**; Gate 4 remains limited to its previously converged homogeneous post-threshold domain; Gate 10 remains **PARTIAL**.
+
+
+## 2026-11-30 documentation-head CI verification
+
+Documentation-head commit `9e2262e1d8419fd5df42461ded699268abda92aa` passed
+workflow [46401865336](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46401865336).
+The workflow repeated **260/260 Python tests**, the four-trajectory two-scale smoke, two-field lattice smoke, pre-threshold finite-band audit, bare-WKB UV audit, finite-band adiabatic oracle, CLASS/Cobaya archive inventory and 50-page manuscript build. All executed jobs passed; the 100-row homogeneous waterfall and its convergence jobs were skipped because their source equations were unchanged. The final LaTeX pass retained **zero Overfull hboxes**, **89 Underfull hboxes**, and no unresolved references/citations or other `LaTeX Warning:` messages; the 89 Underfull hbox diagnostics remain.
+
+This is a documentation-head reproducibility check; the two-field lattice's scientific scope remains exactly as stated above. Gate 5 remains **NOT MET** and the overall project is not 10/10.
+
+
+## 2026-11-30 follow-up documentation-head verification
+
+Documentation head `3857a58969ae941621a363aa8e20c965fca12c0d` passed
+workflow [46402183589](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46402183589):
+**260/260 Python tests**, the two-scale and two-field lattice smoke jobs,
+pre-threshold mode-grid audit, bare-WKB UV audit, finite-band adiabatic
+audit, CLASS/Cobaya archive inventory, and 50-page LaTeX build all passed.
+The final LaTeX pass had zero Overfull hboxes, 89 Underfull hboxes, and
+no unresolved references/citations or other `LaTeX Warning:` messages; the 89 Underfull hbox diagnostics remain. The full
+100-row homogeneous scan and its convergence jobs were skipped because
+the corresponding ODE sources were unchanged.
+
+This verifies the documentation-only head; it does not add new physical
+evidence beyond the classical two-field smoke described above.
+
+
+## 2026-11-30 final documentation-head CI status
+
+The previous documentation head `5f3ad06deb7a166b16d3199497864003e30bcd57`
+passed workflow [46402441304](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46402441304):
+260/260 Python tests and all executed smoke/audit/build jobs passed. The
+full 100-row homogeneous scan and its convergence jobs were skipped because
+their ODE sources were unchanged. The manuscript remains 50 pages with
+zero Overfull hboxes and 89 Underfull hbox diagnostics; no unresolved
+references/citations or other `LaTeX Warning:` messages remain.
+
+
+
+## 2026-11-30 time-integrated continuity and wall-area diagnostics
+
+The two-field lattice now reports a trapezoidal output-grid residual for
+\(\Delta\rho+\int 3(H/\mu)(\rho+p)\,d\tau\). The artifact explicitly
+marks this as **measured** while keeping
+`time_integrated_energy_conservation_demonstrated=false\): a single
+finite-cutoff run is not a conservation proof or a timestep-convergence
+study. The smoke artifact schema is version 2.
+
+A planar periodic sign-changing slab has two walls because of periodic
+boundary conditions. A regression now checks its nearest-neighbour wall
+area density \(A/V=2/(La)\), including the \(a^{-1}\) physical dilution
+and the exact-zero-site convention. This validates only the geometric
+estimator; it does not demonstrate domain-wall network formation,
+scaling, or acceptable cosmology.
+
+Gate 5 remains **NOT MET** pending spatial/volume/timestep/ensemble
+convergence, a justified quantum initial state, renormalization,
+metric/anisotropic-stress treatment, and nonlinear defect-network
+evolution. No relic abundance or quantum waterfall claim is added.
+
+
+## 2026-11-30 exact-head integrated-continuity and planar-wall diagnostics
+
+Code head `d9573939b143c152b4233f0310e494ffd73db85f` passed workflow
+[46403099991](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46403099991):
+**261/261 Python tests** and all executed audit/smoke/build jobs passed.
+The full homogeneous 100-row waterfall scan and its convergence jobs were
+skipped because the homogeneous ODE sources were unchanged.
+
+The schema-v2 two-field smoke artifact records the trapezoidal output-grid
+continuity residual
+\[
+\frac{\left|\Delta\rho+\int 3(H/\mu)(\rho+p)\,d\tau\right|}{|\rho_{\rm initial}|}
+=4.0131094868\times10^{-14}.
+\]
+The matched discrete RHS identity residual is \(3.9653420548\times10^{-18}\);
+the sampled finite-difference continuity residual is
+\(8.1260598379\times10^{-12}\). The report sets
+`time_integrated_energy_conservation_measured=true` but deliberately keeps
+`time_integrated_energy_conservation_demonstrated=false`. These are
+short-run finite-grid diagnostics, not a timestep-converged conservation
+proof. The deterministic smoke still uses a \(4^3\) grid, \(L=8\mu^{-1}\),
+\(\tau\in[0,0.02]\), 11 output samples, and caller-supplied classical data.
+
+Strict-JSON smoke SHA-256:
+`43e5fb90ccabe3b31e35d3651daf3d9cd48fb48cf59d479508b3ab2295f47091`;
+artifact ZIP SHA-256:
+`fb03bd374579b7d012735d53049c57629270e50791ba5d4ca81ff22bd8f8124c`.
+
+A new analytic regression checks the periodic planar sign-changing slab:
+periodicity requires two walls and the nearest-neighbour estimator returns
+\(A/V=2/(La)\), including the expected \(a^{-1}\) physical dilution and
+the exact-zero-site convention. This validates the geometric estimator
+only; it does not establish wall-network formation, scaling, stability,
+or acceptable domain-wall cosmology.
+
+The manuscript built to 50 pages with zero Overfull hboxes and 89
+Underfull hbox diagnostics; no unresolved references/citations or other
+`LaTeX Warning:` messages remained. Gate 5 remains **NOT MET**; Gates 2
+and 3 remain **PARTIAL**; Gate 4 remains limited to the homogeneous
+post-threshold domain; Gate 10 remains **PARTIAL**.

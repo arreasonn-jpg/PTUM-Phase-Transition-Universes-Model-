@@ -24,6 +24,28 @@ def _validate_nonnegative(name: str, value: float) -> float:
     return value
 
 
+def radiation_hubble_rate(
+    temperature: float,
+    g_star: float,
+    reduced_planck_mass: float,
+) -> float:
+    """Return H(T) for a radiation bath using the reduced Planck mass.
+
+    From rho_rad = pi^2 g_* T^4 / 30 and
+    3 Mbar_Pl^2 H^2 = rho_rad, H = sqrt(pi^2 g_*/90) T^2/Mbar_Pl.
+    All dimensional inputs are in the same natural-unit mass convention.
+    """
+    temperature = _validate_positive("temperature", temperature)
+    g_star = _validate_positive("g_star", g_star)
+    reduced_planck_mass = _validate_positive(
+        "reduced_planck_mass", reduced_planck_mass
+    )
+    return float(
+        np.sqrt(np.pi**2 * g_star / 90.0)
+        * temperature**2 / reduced_planck_mass
+    )
+
+
 def domain_wall_vev(mu_eff: float, lambda_psi: float) -> float:
     """Return v=mu_eff/sqrt(lambda_psi) for V=lambda(psi^2-v^2)^2/4."""
     mu_eff = _validate_positive("mu_eff", mu_eff)
@@ -130,6 +152,35 @@ def thermal_dirac_scalar_condensate(
     )
 
 
+def broken_phase_fermion_couplings_from_wilson(
+    wilson_coefficient: complex,
+    higgs_vev: float,
+    cutoff: float,
+) -> dict[str, float]:
+    """Map one diagonal dimension-five Wilson coefficient to broken-phase couplings.
+
+    For C_f=c_S+i*c_P in a single-flavour mass basis,
+        y_S = Re(C_f) v/(sqrt(2) Lambda),
+        y_P = Im(C_f) v/(sqrt(2) Lambda).
+    The interaction convention is -psi*bar(f)*(y_S+i*y_P*gamma5)*f.
+    Inputs v and Lambda must use the same mass units. This is a tree-level
+    broken-phase matching relation, not a thermal-history calculation.
+    """
+    try:
+        coefficient = complex(wilson_coefficient)
+    except (TypeError, ValueError, OverflowError) as exc:
+        raise ValueError("wilson_coefficient must be a finite complex number") from exc
+    if not np.isfinite(coefficient.real) or not np.isfinite(coefficient.imag):
+        raise ValueError("wilson_coefficient must be finite")
+    higgs_vev = _validate_nonnegative("higgs_vev", higgs_vev)
+    cutoff = _validate_positive("cutoff", cutoff)
+    factor = higgs_vev / (np.sqrt(2.0) * cutoff)
+    return {
+        "scalar_coupling": float(coefficient.real * factor),
+        "pseudoscalar_coupling": float(coefficient.imag * factor),
+    }
+
+
 def thermal_fermion_bias(
     fermions: list[tuple[float, float, int]],
     temperature: float,
@@ -183,6 +234,62 @@ def thermal_fermion_bias(
         "uses_zero_temperature_subtracted_condensate": True,
         "ideal_equilibrium_dirac_gas_only": True,
     }
+
+def thermal_fermion_bias_from_wilson(
+    fermions: list[tuple[float, complex, int]],
+    temperature: float,
+    higgs_vev: float,
+    cutoff: float,
+) -> dict[str, object]:
+    """Map diagonal dimension-five Wilson coefficients to an ideal-gas bias.
+
+    Each species is (Dirac mass, diagonal C_f, colour multiplicity) in the
+    broken-phase mass basis. The Higgs vev is v(T), and cutoff uses the same
+    mass units. Only the CP-even scalar coupling contributes because this
+    approximation assumes a CP-even equilibrium ensemble with
+    <bar(f) i gamma5 f>_T = 0. Off-diagonal flavour condensates, the
+    zero-temperature condensate, QCD interactions, thermal masses, the
+    electroweak crossover and non-equilibrium effects are omitted.
+    """
+    temperature = _validate_nonnegative("temperature", temperature)
+    higgs_vev = _validate_nonnegative("higgs_vev", higgs_vev)
+    cutoff = _validate_positive("cutoff", cutoff)
+    mapped_species = []
+    coupling_metadata = []
+    for index, item in enumerate(fermions):
+        if len(item) != 3:
+            raise ValueError(
+                "each fermion entry must be (mass, diagonal C_f, N_c)"
+            )
+        mass, coefficient, color_multiplicity = item
+        couplings = broken_phase_fermion_couplings_from_wilson(
+            coefficient, higgs_vev, cutoff
+        )
+        mapped_species.append((
+            mass, couplings["scalar_coupling"], color_multiplicity
+        ))
+        coefficient_complex = complex(coefficient)
+        coupling_metadata.append({
+            "index": index,
+            "wilson_coefficient_real": float(coefficient_complex.real),
+            "wilson_coefficient_imag": float(coefficient_complex.imag),
+            "scalar_coupling": couplings["scalar_coupling"],
+            "pseudoscalar_coupling": couplings["pseudoscalar_coupling"],
+        })
+
+    result = thermal_fermion_bias(mapped_species, temperature)
+    for term, metadata in zip(result["species_terms"], coupling_metadata):
+        term.update(metadata)
+    result.update({
+        "higgs_vev": higgs_vev,
+        "cutoff": cutoff,
+        "matching": "y_S,P = Re,Im(C_f) * v(T)/(sqrt(2)*Lambda)",
+        "pseudoscalar_thermal_condensate_assumed_zero": True,
+        "off_diagonal_flavour_condensates_omitted": True,
+        "zero_temperature_condensate_included": False,
+    })
+    return result
+
 
 def _tilted_minima(mu_eff: float, lambda_psi: float, epsilon_bias: float):
     """Solve the exact stationary cubic for the tilted double-well potential."""
@@ -251,10 +358,18 @@ def domain_wall_bias_diagnostics(
     uses rho_wall ~= A*sigma*H and hence H_dom ~= A*sigma/(3 M_Pl^2).
     Both cosmological estimates are order-of-magnitude network criteria,
     not a substitute for a defect-network simulation.
+
+    epsilon_bias is signed in V_bias=-epsilon_bias*psi. Its sign selects
+    the true-vacuum side; the returned vacuum_bias and annihilation criteria
+    depend on its magnitude. A signed result from thermal_fermion_bias can
+    therefore be passed directly.
     """
     mu_eff = _validate_positive("mu_eff", mu_eff)
     lambda_psi = _validate_positive("lambda_psi", lambda_psi)
-    epsilon_bias = _validate_nonnegative("epsilon_bias", epsilon_bias)
+    epsilon_bias = float(epsilon_bias)
+    if not np.isfinite(epsilon_bias):
+        raise ValueError("epsilon_bias must be finite")
+    epsilon_bias_magnitude = abs(epsilon_bias)
     hubble_bbn = _validate_positive("hubble_bbn", hubble_bbn)
     reduced_planck_mass = _validate_positive(
         "reduced_planck_mass", reduced_planck_mass
@@ -269,14 +384,27 @@ def domain_wall_bias_diagnostics(
 
     v = domain_wall_vev(mu_eff, lambda_psi)
     sigma = domain_wall_tension(mu_eff, lambda_psi)
-    tilted = _tilted_minima(mu_eff, lambda_psi, epsilon_bias)
+    tilted = _tilted_minima(mu_eff, lambda_psi, epsilon_bias_magnitude)
+    true_minimum = tilted["true_minimum"]
+    false_minimum = tilted["false_minimum"]
+    if epsilon_bias < 0.0 and true_minimum is not None:
+        true_minimum = -true_minimum
+        false_minimum = -false_minimum
     h_dom = network_area_factor * sigma / (3.0 * reduced_planck_mass**2)
+    critical_area_factor = (
+        3.0 * reduced_planck_mass**2 * hubble_bbn / sigma
+    )
+    wall_domination_before_bbn = bool(h_dom > hubble_bbn)
     required_delta_v = sigma * max(hubble_bbn, h_dom)
     required_epsilon_linear = required_delta_v / (2.0 * v)
     epsilon_critical = float(tilted["epsilon_critical"])
+    required_source_ratio = required_epsilon_linear / epsilon_critical
+    required_source_small_bias_valid = bool(
+        required_source_ratio <= small_bias_fraction
+    )
     small_bias_valid = (
         bool(tilted["metastable_vacuum_exists"])
-        and epsilon_bias <= small_bias_fraction * epsilon_critical
+        and epsilon_bias_magnitude <= small_bias_fraction * epsilon_critical
     )
 
     if small_bias_valid:
@@ -295,6 +423,10 @@ def domain_wall_bias_diagnostics(
         "wall_core_length": np.sqrt(2.0) / mu_eff,
         "wall_tension": sigma,
         "epsilon_bias": epsilon_bias,
+        "epsilon_bias_magnitude": epsilon_bias_magnitude,
+        "bias_favors_positive_psi": (
+            True if epsilon_bias > 0.0 else False if epsilon_bias < 0.0 else None
+        ),
         "epsilon_critical": epsilon_critical,
         "bias_ratio_to_spinodal": float(tilted["bias_ratio_to_spinodal"]),
         "metastable_vacuum_exists": bool(tilted["metastable_vacuum_exists"]),
@@ -302,21 +434,30 @@ def domain_wall_bias_diagnostics(
         # They are dimensionful field values; both are None beyond the
         # spinodal where the metastable minimum no longer exists.
         "true_minimum": (
-            None if tilted["true_minimum"] is None
-            else float(tilted["true_minimum"])
+            None if true_minimum is None
+            else float(true_minimum)
         ),
         "false_minimum": (
-            None if tilted["false_minimum"] is None
-            else float(tilted["false_minimum"])
+            None if false_minimum is None
+            else float(false_minimum)
         ),
         "vacuum_bias": delta_v,
         "small_bias_tension_approx_valid": small_bias_valid,
         "hubble_annihilation_estimate": h_ann,
         "hubble_domination_estimate": h_dom,
+        "wall_domination_hubble_ratio_to_bbn": h_dom / hubble_bbn,
+        "critical_network_area_factor_for_domination_before_bbn": (
+            critical_area_factor
+        ),
+        "wall_domination_before_bbn": wall_domination_before_bbn,
         "annihilation_before_bbn": before_bbn,
         "annihilation_before_wall_domination": before_domination,
         "required_vacuum_bias_for_bbn_and_domination": required_delta_v,
         "required_linear_source_for_bbn_and_domination": required_epsilon_linear,
+        "required_linear_source_to_spinodal_ratio": float(required_source_ratio),
+        "required_linear_source_small_bias_approx_valid": (
+            required_source_small_bias_valid
+        ),
         "network_area_factor": network_area_factor,
         "small_bias_fraction": small_bias_fraction,
         "cosmological_estimates_are_order_of_magnitude": True,

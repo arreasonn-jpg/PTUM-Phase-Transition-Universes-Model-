@@ -55,8 +55,14 @@ $\epsilon_H=1$ gives $3H_c/(2\mu)\simeq4.29$. The plateau estimate
 is $3H_*/(2\mu)\simeq25$. All indicate an overdamped benchmark, but
 the actual transition still requires the coupled background
 solution. A microscopic quartic proxy-fluid regime has not yet been
-established, so the proxy-fluid closure remains phenomenological
-pending the revised high-resolution scan and inhomogeneous dynamics. Independent verification of the plateau slow-roll predictions and the eight-point exact-background scan is provided in the accompanying repository; the 200-mode Mukhanov--Sasaki spectrum is author-reported, with only a partial re-implementation in the repository that depends on stated assumptions, and the Bayesian, BBN, and CLASS-level results likewise remain author-reported pending public chains. The formulation should be read as an effective phenomenological framework rather than as a first-principles derivation of the pre-discharge background, a solution of the cosmological-constant hierarchy, or a UV completion.%
+established. The exact-head homogeneous scan finds five
+classifier-positive trajectories only in a low-scale control with
+the largest manually specified classical seed, and none in the
+high-scale threshold-matched set. The paired output-grid and
+solver-tolerance study confirms that these homogeneous labels are
+stable across the tested refinements; inhomogeneous dynamics remain
+outstanding. The proxy-fluid closure
+therefore remains phenomenological. Independent verification of the plateau slow-roll predictions and the eight-point exact-background scan is provided in the accompanying repository; the 200-mode Mukhanov--Sasaki spectrum is author-reported, with only a partial re-implementation in the repository that depends on stated assumptions, and the Bayesian, BBN, and CLASS-level results likewise remain author-reported pending public chains. The formulation should be read as an effective phenomenological framework rather than as a first-principles derivation of the pre-discharge background, a solution of the cosmological-constant hierarchy, or a UV completion.%
 } % abstract'ın kapanış parantezi
 \PACS{
       {98.80.Cq}{Particle-theory and field-theory models of the early Universe} \and
@@ -154,10 +160,15 @@ kinetic energy gives $3H_c/(2\mu)\simeq4.29$. The benchmark is
 therefore strongly damped. The real-$\psi$ waterfall is tachyonic
 below threshold, so the exact $\psi=0$ solution is not a stable
 post-trigger state; physically justified seeds and inhomogeneous
-growth must be included. The revised 100-point homogeneous scan is
-a post-threshold sensitivity study, not a microscopic derivation of
-the proxy-fluid. No quartic attractor is claimed until its
-high-resolution results and convergence tests are inspected.
+growth must be included. The exact-head 100-point homogeneous scan contains five
+classifier-positive quartic trajectories, all in the low-scale
+underdamped control with the largest manually specified classical
+field seed; none occurs in the high-scale threshold-matched set.
+The paired 500-integration output-grid/solver-tolerance study passes
+its declared homogeneous convergence criteria and preserves all
+100 classification labels across five numerical profiles. This does
+not establish a quantum-seeded attractor or microscopic proxy-fluid
+realization.
 
 The aim of the present paper is therefore broader than a
 phenomenological dark-radiation study. We pursue three linked goals:
@@ -838,114 +849,123 @@ quartic-dominance and averaging conditions are independently established.
 The later CLASS results use the last regime as an effective closure and
 should be interpreted with this conditional status.
 
-\paragraph{Critical numerical status:}
-The earlier homogeneous benchmark scan used the superseded
-activation-mass sign and only 200 output samples over
-$20\mu^{-1}$. Its reported overdamping and quartic classifications
-are historical and are not treated as results for the revised
-waterfall model. The exact endpoint now gives
-$3H_c/(2\mu)\simeq4.29$ when the kinetic contribution at
-$\epsilon_H=1$ is included (the potential-only estimate is $3.50$),
-so the benchmark is strongly damped. The Radau and BDF full scans each completed 98/100 trajectories;
-the same two rows exhausted the 1,000,000-RHS engineering guard. These two failures are specific to the source tree of that scan: reruns at commit \texttt{4227a3e}, before the dimensionless-variable commits, reproduce 98/100 for both Radau and BDF, with the same two rows (indices 20 and 70, counting from zero) exhausting the guard, whereas reruns at \texttt{bebd0bd} (Radau) and at the current source (all three solvers, SciPy 1.17.1, Python 3.12) complete 100/100 with no guard exhaustion. The cause was not isolated to a single commit.
-A third DOP853 scan, launched from the PR \#2 source commit
-\texttt{bebd0bd1e5f75e31d3d0ba8dfe84a9b53293bea0}, completed all 100/100
-trajectories at unchanged $\mathrm{rtol}=10^{-9}$,
-$\mathrm{atol}=10^{-12}$ and the same RHS guard. The two rows that
-exhausted the implicit-solver budgets completed under DOP853 and were
-classified non-quartic; they have no successful Radau/BDF counterpart.
-Among the 98 common successful rows, all three solvers give identical
-regime labels under the classifier of that source commit (Radau and BDF at \texttt{4227a3e} also agree on all 98 rows. Comparing that Radau rerun with the current-source Radau changes seven labels, five insufficient-oscillation to quartic and two non-quartic to insufficient-oscillation; this is a combined effect of classifier and source changes that was not separated. With the current source and classifier, DOP853, Radau and BDF give identical labels on all 100 rows: 89 non-quartic, 6 insufficient-oscillation, 5 quartic). DOP853 and Radau final-state relative differences are
-at most $3.16\times10^{-9}$ in $\Phi$,
-$1.18\times10^{-7}$ in $\dot\Phi$,
-$4.77\times10^{-7}$ in $\psi$,
-$9.12\times10^{-6}$ in $\dot\psi$,
-$2.86\times10^{-10}$ in $H$, and
-$5.72\times10^{-10}$ in total density. Their $Q$, averaged $w$ and
-virial diagnostics agree within $5.95\times10^{-8}$,
-$1.81\times10^{-8}$ and $1.77\times10^{-7}$, respectively.
-This is strong cross-method agreement on the 98 common rows, not a
-solver-tolerance or output-grid convergence proof.
-The DOP853 scan has 48 non-quartic and two insufficient-oscillation
-classifications at high scale, matching the earlier reported count.
-At low scale, the current-HEAD classifier (quartic virial convention
-$\langle K\rangle/(2\langle V_4\rangle)$ with quartic value $1$) reports
-41 non-quartic, 4 insufficient-oscillation, and 5 quartic-flagged rows.
-These 5 rows, all with $\psi_{\rm init}=2.23\times10^{13}\,$GeV and
-$\phi_{\rm offset}=0.01\,\Phi_c$, reach $Q=10.6$--$11.1$,
-$w_\psi=0.372$--$0.374$, and a virial ratio $0.906$--$0.910$, within
-10\% of the quartic value of unity, with 4--5 late half-cycles and
-valid adiabaticity. The automated joint quartic classifier therefore
-flags them as quartic. They do not establish a sustained quartic-fluid
-attractor: the virial ratio is close to the quartic value but the orbit
-remains quasi-quadratic about the local minimum, and the classifier
-alone does not demonstrate attractor dynamics. The largest high-scale
-quartic indicator is $Q\simeq1.002<2$. The 5-row low-scale count versus
-the previously reported 43 non-quartic and 7 insufficient-oscillation
-reflects classifier-threshold evolution across code revisions; no
-high-scale trajectory passes the joint quartic classifier under any
-revision.
- For DOP853, the median finite-difference continuity residual
-normalized by $H\rho$ is about $2.82\times10^{-2}$ at high scale and
-$3.58\times10^{-6}$ at low scale; the corresponding maxima are
-$3.72\times10^{-2}$ and $1.76\times10^{-4}$. The independent
-chain-rule continuity residual maxima are $1.20\times10^{-10}$ and
-$4.92\times10^{-15}$, respectively. These are distinct diagnostics:
-the finite-difference estimator remains sampling-sensitive. A targeted
-128001-to-256001-point study is stable for four selected trajectories,
-but convergence of the full 100-row grid remains mandatory. The isolated BDF scan completed 98/100 trajectories, matching Radau's two RHS-budget failures and all 98 successful regime labels. This is cross-solver agreement, not solver-tolerance or output-grid convergence. The current-source DOP853 execution PR \#7 completed the 100-row scan; its strict-JSON artifact and cross-solver comparison are recorded in the reproducibility notes. This scan
-remains homogeneous and post-threshold; it is neither a quantum-seeded
-inhomogeneous waterfall nor a relic calculation.
+\paragraph{Historical solver comparison and exact-head baseline:}
+The earlier Radau/BDF/DOP853 comparison on source commit
+\texttt{bebd0bd1e5f75e31d3d0ba8dfe84a9b53293bea0} is retained only
+as historical engineering evidence. That scan had two implicit-solver
+RHS-budget failures and no joint quartic-classifier passes in its
+98 common successful rows.
+% rerun-note-solver-v1
+In the reruns made for this version (one machine, SciPy~1.17.1, Python~3.12), Radau and BDF at commit \texttt{4227a3e} reproduce 98/100 completions, with rows 20 and 70 (zero-based) exhausting the 1,000,000-RHS guard. The two failures were not reproduced at \texttt{bebd0bd}, where Radau completes 100/100. At the current source DOP853, Radau and BDF each complete 100/100 and the three solvers give identical labels on all 100 rows (89 non-quartic, 6 insufficient-oscillation, 5 quartic-flagged). The commit that removed the two failures was not isolated.
+Subsequent waterfall-sign, exact-threshold,
+and scan-initialization revisions mean those historical classifications
+are not evidence for the present branch head.
+
+The fresh exact-head DOP853 baseline on
+\texttt{b388bfe371b46b229266320a4a3edc9812a65e18} completed
+$100/100$ integrations with zero failures in workflow
+\href{https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/45800154570}{45800154570}.
+It uses 50 initial conditions per scale, the exact
+$\Phi_c/M_{\rm Pl}=0.9862280831209068$, 4,001 output points over
+$20\mu^{-1}$, DOP853 with
+$\mathrm{rtol}=10^{-9}$ and $\mathrm{atol}=10^{-12}$, and fuel
+velocities from the integrated single-field FRW trajectory.
+The artifact explicitly records
+\texttt{quantum\_vacuum\_seeded=false}; zero-seed rows are exact
+classical invariant controls, not vacuum-fluctuation realizations.
+
+The classifications are:
+\begin{itemize}
+\item high-scale threshold-matched set: 48 non-quartic and 2
+      insufficient-oscillation rows; no quartic rows;
+\item low-scale underdamped control: 41 non-quartic, 4
+      insufficient-oscillation, and 5 quartic-classifier rows.
+\end{itemize}
+All five quartic-classifier rows occur only in the low-scale control,
+with the largest tested classical seed $\psi_{\rm init}=5\psi_0$
+and the smaller field offset $0.01\Phi_c$. Their cycle-averaged
+$w_\psi$ is $0.37218$--$0.37363$, $Q$ is
+$10.6511$--$11.0710$, the virial ratio is
+$0.90607$--$0.90962$, and the largest late-time $H/\omega$ is
+$6.87\times10^{-5}$--$7.01\times10^{-5}$ over four or five late
+half-cycles. Thus the current baseline has 89 non-quartic, 6
+insufficient-oscillation, and 5 quartic-classifier rows overall.
+These five rows are a narrow manually seeded classical control;
+they are not evidence for a quantum-seeded attractor, the
+CMB-normalized high-scale benchmark, a spatially inhomogeneous
+fluid, or a microscopic realization of the CLASS proxy-fluid.
+
+The maximum chain-rule continuity residual is
+$1.20\times10^{-10}$. The maximum sampled finite-difference residual
+normalized by $H\rho$ is $3.72\times10^{-2}$ and remains
+output-grid-sensitive; the chain-rule and finite-difference
+diagnostics are not interchangeable. The paired exact-head 100-row output-grid/solver-tolerance study
+completed 500/500 successful integrations and 400 comparisons in
+workflow 45800154570; its strict-JSON artifact was independently
+parsed. All 100 output-grid comparisons passed. Every row's sampled
+finite-difference continuity residual decreased from 4,001 to
+256,001 points; the median observed order was 0.9906, the minimum
+was 0.0774, and the minimum reduction factor was 1.3797. Thus the
+predeclared median-order and all-row-improvement criteria passed.
+
+The three successive tolerance refinements passed 98/100, 99/100,
+and 100/100 adjacent comparisons (297/300 overall). The three
+intermediate comparisons that exceeded the strict state threshold
+were resolved by subsequent refinement and are retained in the
+artifact. State and classification error envelopes decreased
+monotonically; all 100 regime flags and metric-availability patterns
+remained unchanged across all five study profiles. The finest
+adjacent tolerance comparison passed 100/100. Its maximum final-state
+relative difference was $1.63\times10^{-7}$, maximum normalized
+classification-metric difference $6.36\times10^{-11}$, maximum
+chain-rule residual difference $1.57\times10^{-10}$, and maximum
+finite-difference residual difference $1.82\times10^{-7}$.
+The five low-scale quartic-classifier labels are therefore stable
+under the tested homogeneous grid and solver refinements. This does
+not test spatial, quantum, or nonlinear-waterfall convergence.
 
 The scale tension between CMB normalization and a quartic proxy-fluid
 phase remains a research question, not a demonstrated no-go theorem.
-The quartic phase requires quartic potential dominance, rapid
+A quartic phase requires quartic potential dominance, rapid
 oscillations relative to expansion, controlled energy transfer and
 a perturbation-level closure derived from the underlying fields.
 The current Boltzmann analysis uses $w_\psi=1/3$ as a phenomenological
-closure; it is not a microscopic prediction of the present homogeneous
-post-threshold simulation.
+closure; it is not a microscopic prediction of the present
+homogeneous post-threshold simulation.
 
 \noindent\textbf{Resolution scenarios (all currently assumptions).}
 Three concrete routes could in principle reconcile the two scales,
 none of which is implemented or verified here:
 \begin{enumerate}[label=(\alph*)]
 \item \emph{Modified friction / non-minimal coupling:} a coupling of
-$\Phi$ to the Ricci scalar or an additional dissipative sector could
-lower the effective Hubble friction during the discharge, reducing
-$3H/(2\mu)$ below unity at $V_0\sim10^{64}\,\mathrm{GeV}^4$ without
-changing the CMB normalization. This requires a new background
-integration; no such run exists in the public script.
-\item \emph{Sustained energy injection:} rescattering of the rolling
-$\Phi$ field into $\psi$ (the $\alpha m_\psi^2\Phi^2\psi^2/E_{\rm th}^2$
-interaction) could maintain oscillations after barrier crossing even
-when the bare damping is large. The revised 100-point high-resolution
-initial-condition scan is generated by \texttt{ptum\_task1\_scan.py}
-using the dimensionless fuel potential, exact endpoint-matched
-discharge threshold, and integrated single-field fuel velocity. The
-Radau artifact is published as a CI artifact and contains 98
-successful integrations and two explicit RHS-budget failures; it is
-not an all-success scan. None of the 98 successful rows passes the
-joint quartic classifier. The two failed rows remain unclassified,
-and the current-source DOP853 cross-check is running on isolated execution PR \#7. No conclusion is drawn
-for the failed rows or unsampled parameter regions. The scan is a
-homogeneous post-threshold sensitivity study, not a quantum-seeded
-inhomogeneous calculation.
-\item \emph{Reframed benchmark:} treat the CMB-normalized
-benchmark as a strongly damped, non-oscillatory waterfall candidate,
-but do not set $w_\psi=0$ by placing the field exactly at the
-tachyonically unstable origin. The seeded field evolution must
-determine its actual averaged equation of state. The $w=1/3$
-proxy-fluid remains a separate phenomenological scenario tested
-against data on its own terms. In the Bayesian analysis,
-$\Delta N_{\rm fluid}$ is a constraint on this phenomenological
-fluid component, not a first-principles prediction of the
-homogeneous waterfall calculation.
+      $\Phi$ to the Ricci scalar or an additional dissipative sector
+      could lower the effective Hubble friction during the discharge,
+      reducing $3H/(2\mu)$ below unity at
+      $V_0\sim10^{64}\,\mathrm{GeV}^4$ without changing the CMB
+      normalization. This requires a new background integration;
+      no such run exists in the public script.
+\item \emph{Sustained energy transfer:} rescattering of the rolling
+      $\Phi$ field into $\psi$ could in principle maintain oscillations
+      after barrier crossing even when the bare damping is large.
+      No quantum mode backreaction, nonlinear rescattering, or
+      SM-source energy transfer is included in the current scan.
+      The five quartic-classifier rows described above occur only in
+      the low-scale control with a manually imposed $5\psi_0$ seed;
+      they do not demonstrate this mechanism at the high scale.
+\item \emph{Reframed benchmark:} treat the CMB-normalized benchmark
+      as a strongly damped waterfall candidate, but do not set
+      $w_\psi=0$ by placing the field exactly at the tachyonically
+      unstable origin. The seeded field evolution must determine its
+      actual averaged equation of state. The $w=1/3$ proxy-fluid
+      remains a separate phenomenological scenario tested against
+      data on its own terms. In the Bayesian analysis,
+      $\Delta N_{\rm fluid}$ is a constraint on this phenomenological
+      fluid component, not a first-principles prediction of the
+      homogeneous waterfall calculation.
 \end{enumerate}
-Resolving the tension definitively (options (a) or (b)) requires a
-full numerical background solution plus nonlinear lattice evolution
-and is left for future work.
-
+Resolving the tension definitively (options (a) or (b)) requires
+a full numerical background solution plus a physically initialized,
+converged nonlinear lattice evolution and is left for future work.
 
 \subsection{Operational stability and observable closure of the discharge sector}
 \label{subsec:ptum_operational_stability}
@@ -1166,7 +1186,11 @@ energy splitting is
 =2|\epsilon_{\rm bias}|v
 +O(\epsilon_{\rm bias}^3).
 \end{equation}
-For a scaling wall network with
+The sign of $\epsilon_{\rm bias}$ selects which minimum is true;
+the vacuum splitting and annihilation criteria depend on
+$|\epsilon_{\rm bias}|$. The signed thermal estimate can therefore be
+passed directly to the defect diagnostic without discarding the
+preferred-vacuum information. For a scaling wall network with
 $\rho_{\rm wall}\simeq\mathcal A\sigma_{\rm wall}H$,
 the order-of-magnitude estimates are
 \begin{equation}
@@ -1184,6 +1208,58 @@ wall domination and BBN is therefore
 \max(H_{\rm BBN},H_{\rm dom}).
 \label{eq:ptum_domain_wall_bias_bound}
 \end{equation}
+The diagnostic also reports the linearized source
+$\epsilon_{\rm req}^{\rm lin}
+=\sigma_{\rm wall}\max(H_{\rm BBN},H_{\rm dom})/(2v)$ and its
+spinodal ratio
+$r_{\rm req}=\epsilon_{\rm req}^{\rm lin}/\epsilon_{\rm crit}$.
+It marks this required-source estimate self-consistent only when
+$r_{\rm req}\le f_{\rm small}$, where $f_{\rm small}=0.1$ by default
+and is an explicit diagnostic input. If this condition fails, the
+linearized source is retained only as an extrapolation; it is not
+reported as a reliable annihilation requirement.
+
+For a conditional benchmark, take the late broken-phase limit
+$\Phi=0$, so that $\mu_{\rm eff}=m_\psi$, and use
+$m_\psi=10^{13}\,\mathrm{GeV}$,
+$\lambda_\psi=0.1$, and the reduced Planck mass
+$M_{\rm Pl}=2.435\times10^{18}\,\mathrm{GeV}$.
+At $T_{\rm BBN}=5\,\mathrm{MeV}$ with $g_*=10.75$,
+\begin{equation}
+H_{\rm BBN}
+=\sqrt{\frac{\pi^2g_*}{90}}\,
+\frac{T_{\rm BBN}^2}{M_{\rm Pl}}
+\simeq1.11\times10^{-23}\,\mathrm{GeV}.
+\end{equation}
+For a scaling-network area factor $\mathcal A=1$, the static
+flat-space wall estimate gives
+\begin{equation}
+\begin{aligned}
+\sigma_{\rm wall}&\simeq9.43\times10^{39}\,\mathrm{GeV}^3,\\
+H_{\rm dom}&\simeq5.30\times10^2\,\mathrm{GeV},\\
+|\epsilon_{\rm bias}|_{\rm req}
+&\simeq7.90\times10^{28}\,\mathrm{GeV}^3
+\simeq6.49\times10^{-11}\epsilon_{\rm crit}.
+\end{aligned}
+\end{equation}
+The dependence on the uncertain network area factor can be made
+explicit by solving $H_{\rm dom}=H_{\rm BBN}$:
+\begin{equation}
+\mathcal A_{\rm crit}
+=\frac{3M_{\rm Pl}^2H_{\rm BBN}}{\sigma_{\rm wall}}
+\simeq2.10\times10^{-26}.
+\label{eq:ptum_domain_wall_area_critical}
+\end{equation}
+For $\mathcal A>\mathcal A_{\rm crit}$, wall domination precedes
+BBN within the scaling estimate; below this value, the BBN condition
+rather than wall domination sets the required bias. The required source
+at $\mathcal A=1$ is much smaller than the spinodal source, so the
+small-bias expansion is self-consistent. This remains a conditional
+risk estimate, not a prediction: it freezes $\Phi=0$, assumes a
+scaling network, and does not evolve wall formation or annihilation.
+The Wilson coefficients, renormalized SM expectation value, and thermal
+history needed to predict $\epsilon_{\rm bias}$ are not fixed here.
+
 If the dimension-five operator supplies the tilt, its magnitude
 would be $|\epsilon_{\rm bias}|=
 |C\langle\mathcal O_{\rm SM}\rangle|/\Lambda$ in the chosen
@@ -1995,6 +2071,50 @@ active, these operators must be included in the $\psi$, Higgs and
 fermion field equations, with their energy transfer evolved
 explicitly.
 
+The corresponding covariant field equations follow by varying the
+same full action. With
+\(U_{\rm tot,Y}=U_{{\rm SM},Y}+U_Y\), the \(\psi\) equation is
+\begin{equation}
+\Box\psi
+-m_\psi^2\left(\frac{\alpha\Phi^2}{E_{\rm th}^2}-1\right)\psi
+-\lambda_\psi\psi^3
+-g_{\psi H}\psi H^\dagger H
+-\frac{\mathcal O_{\rm SM}}{\Lambda}=0.
+\label{eq:psi_full_reheating_eom}
+\end{equation}
+The Higgs equation, treating \(H\) and \(H^\dagger\) as independent
+variables, is
+\begin{equation}
+D_\mu D^\mu H
+-\frac{\partial}{\partial H^\dagger}
+\left(V_H+U_{{\rm SM},Y}+U_Y+U_{\psi H}\right)=0,
+\label{eq:higgs_full_reheating_eom}
+\end{equation}
+or, for the displayed Higgs potential,
+\begin{equation}
+\begin{aligned}
+D_\mu D^\mu H+\mu_H^2H
+-2\lambda_H(H^\dagger H)H\\
+&-\frac{g_{\psi H}}{2}\psi^2H
+=J_H.
+\end{aligned}
+\end{equation}
+where the chiral-fermion source is
+\begin{equation}
+\begin{aligned}
+J_H \equiv{}&
+\frac{\partial U_{{\rm SM},Y}}{\partial H^\dagger}\\
+&+\frac{\partial U_Y}{\partial H^\dagger}.
+\end{aligned}
+\end{equation}
+The fermion equations are obtained by varying
+\(U_{\rm tot,Y}\), as written below. These equations make explicit
+which sources enter once the reheating operators are active; they do
+not imply that the present homogeneous code evolves the Higgs or
+fermion fields. Gauge-field equations likewise follow from variation
+of the gauge fields in the same action and include the corresponding
+Higgs and fermion currents.
+
 The following lines identify the interaction terms already included in the scalar-sector Lagrangians and the additional reheating interactions; they are not to be added a second time to \(\mathcal{L}_{\rm full}\):
 \begin{align}
 \mathcal{L}_{\rm int}^{\psi\Phi} &= -\frac{1}{2}\alpha m_\psi^2 \frac{\Phi^2}{E_{\rm th}^2} \psi^2, \\
@@ -2018,11 +2138,23 @@ is written with the gauge-invariant dimension-five operator
 \end{align}
 where $C_{u,d,e}$ are dimensionless flavour matrices and
 $\widetilde H=i\sigma_2H^*$. After electroweak symmetry breaking,
-the effective scalar couplings are
-$y_{\psi f}^{\rm eff}=C_f v/(\sqrt{2}\Lambda)$, in a
-single-flavour mass basis. The shorthand $-y_\psi\psi\bar f f$
-is therefore only the broken-phase limit of this EFT, not a
-renormalizable chiral-SM interaction.
+in a single-flavour mass basis and for a diagonal coefficient
+$C_{f,ii}=c^S_{fi}+i c^P_{fi}$, the interaction is
+\begin{equation}
+\begin{aligned}
+\mathcal{L}_{\psi f}
+&=-\psi\bar f\left(y^S_{\psi f}
++i y^P_{\psi f}\gamma_5\right)f,\\
+y^S_{\psi f}&=\frac{c^S_{fi}v}{\sqrt{2}\Lambda},\\
+y^P_{\psi f}&=\frac{c^P_{fi}v}{\sqrt{2}\Lambda}.
+\end{aligned}
+\label{eq:ptum_broken_phase_scalar_pseudoscalar}
+\end{equation}
+In a CP-even equilibrium ensemble the pseudoscalar one-point function
+$\langle\bar f i\gamma_5 f\rangle_T$ vanishes, so the ideal-gas
+linear thermal bias uses only $y^S_{\psi f}$. The shorthand
+$-y_\psi\psi\bar f f$ retains only this CP-even scalar component;
+it is not a renormalizable chiral-SM interaction.
 
 The scalar portal is specified as the gauge-invariant operator
 $-\tfrac12g_{\psi H}\psi^2H^\dagger H$. It allows Higgs-pair
@@ -2154,7 +2286,40 @@ Y(\bar L_L H e_R)&=+\tfrac12+\tfrac12-1=0.
 \end{align}
 Their colour and weak-isospin indices contract to singlets through
 \(\overline{\mathbf3}\otimes\mathbf3\) and
-\(\mathbf2\otimes\mathbf2\), respectively. With canonical
+\(\mathbf2\otimes\mathbf2\), respectively.
+
+The declared minimal chiral field content is also free of perturbative
+gauge anomalies. Rewrite the right-handed fields as left-handed charge
+conjugates \(u_R^c,d_R^c,e_R^c\), with hypercharges
+\(-2/3,+1/3,+1\), respectively. Using
+\(T(\mathbf3)=T(\mathbf2)=1/2\),
+\(A(\mathbf3)=+1\) and \(A(\overline{\mathbf3})=-1\), the
+per-generation anomaly coefficients are
+\begin{align}
+\mathcal A_{SU(3)^3}
+&=2-1-1=0,\nonumber\\
+\mathcal A_{SU(3)^2U(1)_Y}
+&=2\left(\frac16\right)\frac12
+-\frac23\frac12+\frac13\frac12=0,\nonumber\\
+\mathcal A_{SU(2)^2U(1)_Y}
+&=3\left(\frac16\right)\frac12
+-\frac12\frac12=0,\nonumber\\
+\mathcal A_{U(1)_Y^3}
+&=6\left(\frac16\right)^3+3\left(-\frac23\right)^3\nonumber\\
+&\quad+3\left(\frac13\right)^3
++2\left(-\frac12\right)^3+1=0,\nonumber\\
+\mathcal A_{\mathrm{grav}^2U(1)_Y}
+&=6\left(\frac16\right)+3\left(-\frac23\right)\nonumber\\
+&\quad+3\left(\frac13\right)+2\left(-\frac12\right)+1=0.
+\label{eq:sm_gauge_anomaly_cancellation}
+\end{align}
+The global SU(2) Witten anomaly is absent: each generation contains
+\(3+1=4\) left-handed weak doublets, giving twelve across the three
+generations, an even number. These checks establish anomaly
+cancellation for the specified minimal SM representations; they do
+not supply a PTUM UV completion or its quantum corrections.
+
+With canonical
 dimensions \([\Phi]=[\psi]=[\chi]=[\Phi_{\rm res}]=[H]=1\),
 \([f]=3/2\), and \([A_\mu]=1\), each term in
 \(\mathcal O_{\rm SM}\) has dimension four and
@@ -2417,32 +2582,45 @@ $\nabla^0\varphi=-\dot\varphi$ for the $(-+++)$ signature.
 This explicit conversion prevents confusing a contravariant time
 component with the covariant derivative of a homogeneous scalar.
 
-The reheating contributions follow from the same assigned-sector
-variation. For the Yukawa interaction
-\(\mathcal{L}_{Y}=-y_\psi\psi\bar f f\), assign the interaction
-to the SM sector. The \(\psi\) equation then contains the source
-\(y_\psi\bar f f\), and the two divergences are
+For comparison only, consider a generic vector-like Dirac toy
+coupling in a separate toy theory,
+\(\mathcal{L}_{Y}^{\rm toy}=-y_\psi\psi\bar f f\), with \(f\) a
+Dirac field. Assign this toy interaction to its matter sector. The
+\(\psi\) equation then contains the source \(y_\psi\bar f f\), and
+the two toy-sector divergences are
 \begin{equation}
 Q_{\psi,Y}^{\nu}
 =+y_\psi\bar f f\,\nabla^\nu\psi,\qquad
-Q_{{\rm SM},Y}^{\nu}
+Q_{{\rm toy},Y}^{\nu}
 =-y_\psi\bar f f\,\nabla^\nu\psi.
 \end{equation}
-For the scalar reheating interaction
-\(U_{\rm rh}=\tfrac12g_\psi\psi^2\phi_{\rm SM}^2\), assigned to
-the \(\psi\) tensor, the external-field derivative gives
+This vector-like bilinear is not the gauge-invariant electroweak
+operator for the chiral Standard Model multiplets. The actual PTUM
+chiral-SM interaction is the dimension-five operator
+\(\psi\mathcal O_{\rm SM}/\Lambda\) defined in
+Sec.~\ref{sec:sm_covariant_action}; its assigned current is included
+in the \(Q_\psi^\nu\) and \(Q_{\rm SM}^\nu\) expressions above.
+The chiral-SM Hilbert tensor is explicitly given in
+Eq.~\eqref{eq:sm_hilbert_tensor}.
+
+A second, independent real-scalar toy example is
+\(U_{\rm toy}=\tfrac12g_{\rm toy}\psi^2\varphi_{\rm toy}^2\),
+with \(\varphi_{\rm toy}\) not identified with the Standard Model
+Higgs doublet. If this toy interaction is assigned to the \(\psi\)
+tensor, its external-field derivative gives
 \begin{align}
-Q_{\psi,{\rm rh}}^\nu
-&=-\frac{\partial U_{\rm rh}}{\partial\phi_{\rm SM}}
-\nabla^\nu\phi_{\rm SM}\nonumber\\
-&=-g_\psi\psi^2\phi_{\rm SM}\nabla^\nu\phi_{\rm SM},\qquad
-Q_{{\rm SM},{\rm rh}}^\nu=-Q_{\psi,{\rm rh}}^\nu.
+Q_{\psi,{\rm toy}}^\nu
+&=-\frac{\partial U_{\rm toy}}{\partial\varphi_{\rm toy}}
+\nabla^\nu\varphi_{\rm toy}\nonumber\\
+&=-g_{\rm toy}\psi^2\varphi_{\rm toy}
+\nabla^\nu\varphi_{\rm toy},\qquad
+Q_{{\rm toy},{\rm toy}}^\nu=-Q_{\psi,{\rm toy}}^\nu.
 \end{align}
-For dimensionless \(y_\psi\) and \(g_\psi\), both currents have
-mass dimension five, as required. These pairwise cancellations
-establish the interaction-current bookkeeping algebraically. They
-do not replace the still-missing explicit SM action and its full
-Hilbert tensor.
+For dimensionless \(y_\psi\) and \(g_{\rm toy}\), both toy currents
+have mass dimension five. These examples illustrate assigned-sector
+bookkeeping only; they do not replace the chiral-SM action, its
+Hilbert tensor, or the gauge-invariant Higgs-portal current derived
+above.
 
 For the reheating operators, the homogeneous time components
 are obtained using $\nabla^0\psi=-\dot\psi$ and
@@ -2524,17 +2702,58 @@ symmetry breaking, the first term gives effective couplings
 $y_{\psi f}^{\rm eff}=C_fv/(\sqrt2\Lambda)$. For a well-defined
 scalar quasiparticle oscillating about a fixed broken-phase
 minimum, the local curvature mass is
-$m_{\rm osc}^2=-2m_{\rm eff}^2$. If
+$m_{\rm osc}^2=-2m_{\rm eff}^2$. Define
+$\beta_f=(1-4m_f^2/m_{\rm osc}^2)^{1/2}$. If
 $m_{\rm osc}>2m_f$ and the EFT interaction is perturbative, the
-conditional partial width is
+tree-level vacuum partial width is
 \begin{equation}
 \Gamma_{\psi\to f\bar f}=
-\frac{N_c|y_{\psi f}^{\rm eff}|^2m_{\rm osc}}{8\pi}
-\left(1-\frac{4m_f^2}{m_{\rm osc}^2}\right)^{3/2}.
+\frac{N_c m_{\rm osc}}{8\pi}
+\left[(y^S_{\psi f})^2\beta_f^3
++(y^P_{\psi f})^2\beta_f\right].
+\label{eq:ptum_broken_phase_decay_width}
 \end{equation}
-This expression applies to small oscillations about a fixed
-minimum. It is not automatically the decay rate of a nonlinear,
-time-dependent waterfall condensate.
+The scalar and pseudoscalar spin-summed contributions do not
+interfere. The different powers of $\beta_f$ follow from the
+CP-even and CP-odd two-body amplitudes. This expression applies to
+small oscillations about a fixed minimum. It is not automatically
+the decay rate of a nonlinear, time-dependent waterfall condensate.
+
+Above the electroweak crossover, the Higgs expectation value is
+not the source of a two-body fermion coupling. The gauge-invariant
+dimension-five operator instead permits three-body channels
+$\psi\to f_L\bar f_R H$ and their conjugates. For one
+distinguishable chiral channel with massless final states, let
+$s=(p_f+p_{\bar f})^2$. The spin sum and integrated phase space are
+\begin{equation}
+\begin{aligned}
+\sum|\mathcal M|^2
+&=\frac{|C_f|^2s}{\Lambda^2},\\
+\frac{d\Phi_3}{ds}
+&=\frac{m_{\rm osc}^2-s}{128\pi^3m_{\rm osc}^2},
+\qquad 0\leq s\leq m_{\rm osc}^2.
+\end{aligned}
+\end{equation}
+Integrating $d\Gamma=(2m_{\rm osc})^{-1}
+\sum|\mathcal M|^2d\Phi_3$ gives
+\begin{equation}
+\begin{aligned}
+\Gamma_{3,\,\mathrm{one\ channel}}
+&=\frac{|C_f|^2m_{\rm osc}^3}
+{1536\pi^3\Lambda^2},\\
+\Gamma_{3,\,\mathrm{total}}
+&=N_{\rm ch}\Gamma_{3,\,\mathrm{one\ channel}}.
+\end{aligned}
+\label{eq:ptum_unbroken_phase_three_body_width}
+\end{equation}
+Here $N_{\rm ch}$ counts distinct orthogonal colour, weak,
+flavour and charge-conjugate final states. Coherent amplitudes to
+the same final state must be summed before squaring, not counted
+as separate channels. The formula assumes vacuum matrix elements,
+negligible final-state masses and $m_{\rm osc}<\Lambda$; it
+does not include thermal masses, Pauli blocking or Bose enhancement.
+It is therefore a conditional quasiparticle width, not a
+condensate-depletion rate.
 
 The Higgs portal $\psi^2H^\dagger H$ preserves the isolated
 $\psi\mapsto-\psi$ symmetry and therefore does not produce a
@@ -2556,21 +2775,90 @@ potential. A consistent $\rho_{\psi,\rm exc}$ requires subtracting
 the moving minimum energy and including the associated
 $\Phi$-dependent contribution in the total stress tensor and
 $\Phi$ equation. That calculation has not yet been implemented.
-Consequently, no numerical decay width, branching fraction, or
-perturbative reheating temperature is claimed from the EFT
-couplings.
+Consequently, no benchmark numerical decay width, branching
+fraction, or perturbative reheating temperature is claimed from
+the PTUM parameters because the Wilson matrices, cutoff and
+time-dependent quasiparticle spectrum are not fixed. The module
+\texttt{ptum\_reheating.py} evaluates the conditional vacuum
+two-body broken-phase and massless three-body electroweak-symmetric
+widths once those inputs and explicit channel multiplicities are
+supplied. It also reports branching fractions and phase/cutoff
+consistency flags; it does not evolve the condensate or the
+radiation bath.
 
 If perturbative decay dominates and thermalization is rapid, the
 usual conditional estimate is
 \begin{equation}
 T_{\rm rh}\simeq
 \left(\frac{90}{\pi^2g_*}\right)^{1/4}
-\sqrt{\Gamma_\psi M_{\rm Pl}}.
+\sqrt{\Gamma_\psi M_{\rm Pl}},
+\qquad H(T_{\rm rh})=\Gamma_\psi.
 \end{equation}
-The Wilson coefficients $C_f$, cutoff $\Lambda$, Higgs-portal
-coupling $g_{\psi H}$, condensate history, and competing
-non-perturbative channels are not fixed, so this formula is not
-assigned a numerical value here.
+The helper uses $M_{\rm Pl}=2.435\times10^{18}$ GeV and can
+compare the sudden-decay estimate with a 5 MeV BBN benchmark and
+an electroweak-crossover benchmark. These are conditional checks,
+not a thermal-history calculation. In particular, the unbroken-
+phase three-body approximation is self-consistent with the
+electroweak-symmetric bath only when the resulting $T_{\rm rh}$
+lies above the crossover; otherwise broken-phase channels and
+the intervening thermal evolution must be treated. The Wilson
+coefficients $C_f$, cutoff $\Lambda$, Higgs-portal coupling
+$g_{\psi H}$, condensate history, and competing non-perturbative
+channels are not fixed, so no PTUM benchmark value is assigned.
+
+\paragraph{Continuous perturbative-fluid benchmark.}
+As a separate conditional calculation, the repository now integrates
+a homogeneous condensate/radiation two-fluid system with a constant
+effective condensate equation of state $w_c$ and a constant perturbative
+width $\Gamma$. With $N=\ln(a/a_i)$, the equations are
+\begin{equation}
+\begin{aligned}
+\frac{d\rho_c}{dN}
+&=-3(1+w_c)\rho_c-\frac{\Gamma}{H}\rho_c,\\
+\frac{d\rho_r}{dN}
+&=-4\rho_r+\frac{\Gamma}{H}\rho_c,\\
+H^2&=\frac{\rho_c+\rho_r}{3\bar M_{\rm Pl}^2}.
+\end{aligned}
+\label{eq:ptum_continuous_reheating_boltzmann}
+\end{equation}
+The radiation bath is assumed to thermalize immediately and to have
+constant $g_*$. Its temperature and comoving entropy are then
+\begin{equation}
+\begin{aligned}
+T(N)&=\left(\frac{30\rho_r(N)}{\pi^2g_*}\right)^{1/4},\\
+S_{\rm com}(N)&=a^3\frac{2\pi^2}{45}g_*T^3.
+\end{aligned}
+\label{eq:ptum_continuous_reheating_entropy}
+\end{equation}
+The source terms cancel in the total continuity equation,
+$d(\rho_c+\rho_r)/dN=-3(1+w_c)\rho_c-4\rho_r$.
+The numerical implementation also integrates the condensate work,
+radiation work and transferred energy as separate cumulative variables,
+so the condensate, radiation and total energy budgets can be checked
+independently. It reports the first radiation-domination event and the
+$H=\Gamma$ event, the sampled maximum temperature, and the comoving
+entropy history. At $H=\Gamma$, writing
+$\Omega_r=\rho_r/(\rho_c+\rho_r)$ gives
+\begin{equation}
+\frac{T_{\rm continuous}(H=\Gamma)}
+{T_{\rm sudden}(H=\Gamma)}
+=\Omega_r^{1/4},
+\end{equation}
+because the sudden-decay expression assumes $\Omega_r=1$ at that
+instant. This provides a direct internal consistency check on the
+continuous solution.
+
+The implementation is
+\texttt{ptum\_reheating\_history.py}. It is a constant-$w_c$,
+constant-$\Gamma$, constant-$g_*$ fluid benchmark, not a derivation
+of $w_c(t)$ or $\Gamma(T)$ from the PTUM action. It assumes prompt
+thermalization and omits temperature-dependent electroweak/QCD
+thresholds, changes in relativistic degrees of freedom, thermal
+blocking/enhancement, inverse processes, Higgs-portal pair production,
+non-perturbative preheating, rescattering, and the microscopic
+condensate energy partition. Since the Wilson matrices, cutoff and
+time-dependent quasiparticle spectrum remain unspecified, it does
+not produce a PTUM benchmark reheating history or BBN prediction.
 
 The energy density at the exact single-field endpoint is not
 $V_0$. For $\Phi_c=\Phi_{\rm end}^{(H)}
@@ -3387,7 +3675,7 @@ is a smooth transition whose duration is not assumed to be short compared with t
 energy density is partitioned among the sectors. The authors report
 computing the isocurvature generated by solving the coupled
 perturbation equations through the transition \emph{(author-reported;
-the lattice/perturbation code is not yet public)}. The key result is
+the authors' original lattice/perturbation implementation is not public; the limited scalar prototype in this repository does not reproduce that calculation)}. The key result is
 that the discharge
 is reported to produce negligible isocurvature on the following grounds, of which the first does not apply to the overdamped benchmark:
 \begin{enumerate}
@@ -3402,8 +3690,7 @@ is reported to produce negligible isocurvature on the following grounds, of whic
 \end{enumerate}
 Numerically, the authors report \(S_{\psi,\gamma} \sim 10^{-5}\) and
 \(S_{\chi,\gamma} \sim 10^{-6}\) at the end of the discharge, well
-below observational bounds \emph{(author-reported; lattice code not
-yet public)}.
+below observational bounds \emph{(author-reported; the original author-reported lattice implementation is not public; the limited scalar prototype in this repository does not reproduce those reported results)}.
 
 \textbf{Transfer functions:} The authors report computing the full
 radiation and matter transfer functions for PTUM using the modified
@@ -3856,8 +4143,9 @@ The corrected truncated scalar action has canonical kinetic
 terms and a consistent algebraic waterfall sign under the declared
 sector split. This does not yet establish the complete microscopic
 PTUM picture: the gauge-invariant reheating EFT coefficients, full
-SM Hilbert tensor, inhomogeneous waterfall and defect evolution,
-backreaction, and microscopic proxy-fluid realization remain open.
+SM Hilbert tensor, quantum-seeded inhomogeneous waterfall and defect
+evolution, backreaction of all dynamical sectors, and microscopic
+proxy-fluid realization remain open.
 The quoted perturbation and BBN results are author-reported and have
 not been independently reproduced from public chains and code.
 
@@ -4828,53 +5116,879 @@ The production \texttt{Cobaya} configuration files and the MCMC chains were insp
 A nonlinear lattice calculation is required to establish whether the
 tachyonic waterfall develops the inhomogeneous spectrum, rescattering,
 and coarse-grained equation of state assumed by the later dark-sector
-description. However, the current canonical repository snapshot does
-not expose an individually reviewable PTUM lattice solver, its complete
-initial-condition prescription, raw field configurations, or the
-diagnostic outputs needed to reproduce such a calculation. The
-existence of a historical archive or a description of a simulation
-workflow is not, by itself, evidence that the calculation can be
-reproduced.
+description. The repository now exposes a versioned periodic cubic
+finite-difference prototype, \texttt{ptum\_lattice\_waterfall.py}. It
+evolves the real inhomogeneous $\psi(\mathbf{x})$ field with its quartic
+self-interaction and spatial gradients, couples its volume-averaged
+$\langle\psi^2\rangle$ back to a homogeneous $\Phi$, and includes the
+same scalar-sector energy in the expanding-FRW Friedmann source.
+Nonlinear mode coupling permits classical rescattering and sign-domain
+formation for caller-supplied classical initial fields. With the
+spatial average over the periodic comoving box denoted by
+$\langle\cdots\rangle_V$, the implemented classical truncation is
+
+\begin{align}
+\ddot\psi+3H\dot\psi-\frac{\nabla^2\psi}{a^2}
++m_{\rm eff}^2(\Phi)\psi+\lambda_\psi\psi^3&=0,
+\label{eq:ptum_lattice_psi}\\
+\ddot\Phi+3H\dot\Phi+V_{{\rm eff},\Phi}
++\frac12\partial_\Phi m_{\rm eff}^2(\Phi)
+\langle\psi^2\rangle_V&=0.
+\label{eq:ptum_lattice_phi}
+\end{align}
+\begin{equation}
+\begin{aligned}
+3M_{\rm Pl}^2H^2
+&=\frac12\dot\Phi^2+V_{\rm eff}(\Phi)\\
+&\quad+\left\langle
+\frac12\dot\psi^2+\frac{|\nabla\psi|^2}{2a^2}\right.\\
+&\qquad\left.+\frac12m_{\rm eff}^2(\Phi)\psi^2
++\frac{\lambda_\psi}{4}\psi^4
+\right\rangle_V.
+\end{aligned}
+\label{eq:ptum_lattice_friedmann}
+\end{equation}
+The corresponding isotropic pressure is
+\begin{equation}
+\begin{aligned}
+p_{\rm tot}
+&=\frac12\dot\Phi^2-V_{\rm eff}(\Phi)\\
+&\quad+\left\langle
+\frac12\dot\psi^2-\frac{|\nabla\psi|^2}{6a^2}\right.\\
+&\qquad\left.-\frac12m_{\rm eff}^2(\Phi)\psi^2
+-\frac{\lambda_\psi}{4}\psi^4
+\right\rangle_V.
+\end{aligned}
+\label{eq:ptum_lattice_pressure}
+\end{equation}
+Here $\partial_\Phi m_{\rm eff}^2=
+2m_\psi^2\alpha\Phi/E_{\rm th}^2$. The periodic central-difference
+Laplacian and forward-difference gradient obey the discrete identity
+$\langle\psi\Delta_d\psi\rangle_V
+=-\langle|\nabla_d\psi|^2\rangle_V$, which is used in the
+finite-lattice energy-balance diagnostic. These equations evolve
+inhomogeneous $\psi$ but retain a homogeneous $\Phi$.
+
+A separate initializer now draws bare first-order adiabatic-WKB
+Gaussian samples for the free $\psi$ modes. With
+$s=\psi/\psi_0$, $\psi_0=\mu/\sqrt{\lambda_\psi}$,
+$\tau=\mu t$, $h=H/\mu$, and $X=a^{3/2}s$, the canonical mode equation
+and the frequency used by the finite-difference lattice are
+\begin{align}
+X_k''+\Omega_k^2X_k&=0,\\
+\Omega_k^2&=\frac{\widehat{k}^{\,2}}{a^2}
++\frac{m_{\rm eff}^2(\Phi)}{\mu^2}
+-\frac32 h'-\frac94h^2,\\
+\widehat{k}^{\,2}&=\frac{4}{\Delta x^2}
+\sum_{i=1}^3\sin^2\!\left(\frac{k_i\Delta x}{2}\right).
+\end{align}
+The first-order WKB mode is
+\begin{equation}
+\begin{aligned}
+u_k(\tau)&=\sqrt{\frac{\lambda_\psi}{2\Omega_k}}\,
+e^{-i\int^\tau\Omega_k\,d\tau'},\\
+u_k'&=\left(-i\Omega_k-\frac{\Omega_k'}{2\Omega_k}\right)u_k .
+\end{aligned}
+\end{equation}
+The real Gaussian samples reproduce the corresponding symmetrized
+free-mode two-point covariance, with Fourier convention
+$\psi(\mathbf{x})=V^{-1/2}\sum_{\mathbf{k}}\psi_{\mathbf{k}}
+e^{i\mathbf{k}\cdot\mathbf{x}}$. The initializer rejects a background
+if any canonical lattice mode has $\Omega_k^2\leq0$, or if
+$\max_{\mathbf{k}}\{|\Omega_k'/\Omega_k^2|,|h/\Omega_k|\}$
+exceeds the declared adiabaticity tolerance. The initial $H$, $h'$,
+and $h''$ are evaluated on the homogeneous-$\Phi$ background; vacuum
+$\psi$ backreaction is omitted when constructing the initial state.
+The subsequent lattice Friedmann source does include the sampled bare
+$\psi$ energy, so its initial $H$ differs from the test-field $H$ used
+for the WKB frequencies. This mismatch is recorded in the run metadata;
+the bare sample is not a self-consistent renormalized initial background.
+
+These are bare first-order adiabatic-WKB Gaussian samples, not a
+renormalized quantum-seeded waterfall. They are real classical
+statistical field configurations that reproduce a free-field
+symmetrized covariance at the initial time; they do not implement
+quantum commutators, entanglement, or nonlinear quantum evolution.
+The zero-point energy is retained. No vacuum subtraction,
+counterterms, or continuum renormalization are applied, so evolving
+these samples with the classical nonlinear solver retains UV-cutoff
+dependence and is not a physical quantum prediction. The helper
+records the seed, mode stability, adiabaticity diagnostics, and hashes
+of both initial arrays; the lattice solver checks this provenance but
+continues to label the subsequent evolution as classical.
+
+
+
+\paragraph{Two-field inhomogeneous classical extension.}
+The additional module \texttt{ptum\_twofield\_lattice.py} evolves
+both real fields on a periodic grid. Both real fields are spatially
+inhomogeneous in this extension. With
+$\langle\cdots\rangle_V$ denoting the periodic-box average, its field
+equations are
+\begin{align}
+\ddot\Phi+3H\dot\Phi-\frac{\nabla^2\Phi}{a^2}
++V_{{\rm eff},\Phi}
++\frac12\partial_\Phi m_{\rm eff}^2(\Phi)\,\psi^2&=0,
+\label{eq:ptum_twofield_lattice_phi}\\
+\ddot\psi+3H\dot\psi-\frac{\nabla^2\psi}{a^2}
++m_{\rm eff}^2(\Phi)\psi+\lambda_\psi\psi^3&=0.
+\label{eq:ptum_twofield_lattice_psi}
+\end{align}
+The volume-averaged FRW source is computed from the same scalar action:
+\begin{align}
+3M_{\rm Pl}^2H^2
+&=\left\langle
+\frac12(\dot\Phi^2+\dot\psi^2)
++\frac{|\nabla\Phi|^2+|\nabla\psi|^2}{2a^2}
+\right.\nonumber\\
+&\qquad\left.
++V_{\rm eff}(\Phi)
++\frac12m_{\rm eff}^2(\Phi)\psi^2
++\frac{\lambda_\psi}{4}\psi^4
+\right\rangle_V,
+\label{eq:ptum_twofield_lattice_friedmann}\\
+p_{\rm av}
+&=\left\langle
+\frac12(\dot\Phi^2+\dot\psi^2)
+-\frac{|\nabla\Phi|^2+|\nabla\psi|^2}{6a^2}
+\right.\nonumber\\
+&\qquad\left.
+-V_{\rm eff}(\Phi)
+-\frac12m_{\rm eff}^2(\Phi)\psi^2
+-\frac{\lambda_\psi}{4}\psi^4
+\right\rangle_V .
+\label{eq:ptum_twofield_lattice_pressure}
+\end{align}
+The volume-averaged source is used on a spatially flat FRW background;
+metric perturbations are not evolved, and anisotropic-stress backreaction
+is omitted. The code evaluates the discrete energy-balance identity
+using matched periodic Laplacian/gradient operators for both fields.
+A deterministic $4^3$ smoke configuration is included in CI, and the
+homogeneous limit is regression-tested against the earlier one-field-
+inhomogeneous lattice solver.
+
+This extension adds inhomogeneous $\Phi$ dynamics and classical
+nonlinear mode coupling, but it is still a classical finite-cutoff
+calculation with caller-supplied initial fields.
+This is not a renormalized quantum waterfall. It does not implement
+a Hadamard quantum state, vacuum subtraction, counterterms, continuum
+or ensemble convergence, metric perturbations, or SM sources. The RHS energy-balance residual is
+an internal discrete identity. The sampled finite-difference
+continuity residual and a trapezoidal output-grid time-integrated residual
+are both reported; neither is a convergence or conservation proof.
+
+
+The original one-field-inhomogeneous prototype does not evolve $\Phi$ perturbations or the
+SM/Higgs/fermion fields, or demonstrate lattice-spacing, volume,
+timestep, or ensemble convergence. Its nearest-neighbour wall-area
+output is a finite-grid diagnostic, not the analytic scaling area
+factor. The reported chain-rule RHS energy-balance residual is an
+internal identity of the implemented discrete equations, not a
+time-integrated energy-conservation measurement or a continuum
+conservation proof.
 
 Accordingly, this manuscript does \emph{not} claim that a
-$256^3$ or $512^3$ PTUM lattice run, sub-percent energy-conservation
-test, nonlinear Floquet measurement, relic-density determination,
-defect census, or entropy calculation has been independently verified
-from the current public package. Numerical values previously associated
+$256^3$ or $512^3$ PTUM lattice run, a converged quantum-seeded
+waterfall, a sub-percent time-integrated energy-conservation result,
+a nonlinear Floquet measurement, relic-density determination, defect
+census, or entropy calculation has been independently verified from
+the current public package. Numerical values previously associated
 with those outputs are withdrawn from the verified-results record
-until the source, inputs, outputs, and convergence evidence are made
-available. They must not be used as quantitative support for the
-present conclusions.
+until the complete physical initial state, renormalization prescription,
+raw outputs, and convergence evidence are available. They must not be
+used as quantitative support for the present conclusions.
 
-\paragraph{Minimum requirements for a reproducible lattice result.}
-A future release must include: (i) the exact solver source and version,
-(ii) the complete covariant potential and all evolved fields,
-(iii) the lattice action and discretization, box size, grid spacing,
-time integrator, stability/CFL criterion, and boundary conditions,
-(iv) a vacuum or other physically justified initial-state prescription
-with its UV cutoff and renormalization/subtraction scheme, (v) fixed
-random seeds and machine-readable run configuration, (vi) time-resolved
-total and sector energy diagnostics including the expansion work term,
-(vii) power spectra and occupation-number definitions, (viii) defect
-identification rules where applicable, and (ix) resolution, volume,
-timestep, and ensemble convergence studies. Raw outputs and checksums
-must accompany any quoted numerical result.
+
+
+\paragraph{Bare finite-cutoff stress audit.}
+The WKB covariance also fixes the equal-time Gaussian expectation of the
+bare stress tensor on each finite lattice. Define
+$P_k=\lambda_\psi/(2\Omega_k)$,
+$R_k=\lambda_\psi\Omega_k/2$, and
+$\nu_k=-(\Omega_k'/\Omega_k+3h)/2$. At the initial scale factor
+$a=1$, the mode sums are
+\begin{align}
+\sigma_s^2&=\frac{1}{V_c}\sum_{\mathbf{k}}P_k,
+&
+\sigma_v^2&=\frac{1}{V_c}\sum_{\mathbf{k}}
+\left(R_k+\nu_k^2P_k\right),
+\\
+\mathcal G_d&=\frac{1}{V_c}\sum_{\mathbf{k}}
+\widehat{k}^{\,2}P_k,
+&
+\eta&=\frac{m_{\rm eff}^2(\Phi)}{\mu^2}.
+\label{eq:ptum_wkb_bare_variances}
+\end{align}
+For the Gaussian ensemble, Wick's identity gives
+$\langle s^4\rangle=3\sigma_s^4$. The quadratic and Gaussian-quartic
+contributions to the scalar energy and isotropic pressure are therefore
+\begin{align}
+\frac{\rho_{\psi,\mathrm{bare}}}{\mu^2\psi_0^2}
+&=\frac12\left(\sigma_v^2+\mathcal G_d+\eta\sigma_s^2\right)
++\frac34\sigma_s^4,
+\\
+\frac{p_{\psi,\mathrm{bare}}}{\mu^2\psi_0^2}
+&=\frac12\sigma_v^2-\frac16\mathcal G_d
+-\frac12\eta\sigma_s^2-\frac34\sigma_s^4.
+\label{eq:ptum_wkb_bare_stress}
+\end{align}
+The corresponding diagnostic total Friedmann rate and its first
+dimensionless derivative are
+\begin{align}
+\frac{H_{\mathrm{bare}}}{\mu}
+&=\frac{1}{\mu}
+\sqrt{\frac{\rho_\Phi+\rho_{\psi,\mathrm{bare}}}
+{3M_{\mathrm{Pl}}^2}},
+\\
+h'_{\mathrm{bare}}
+&=-\frac{\dot\Phi^2+\mu^2\psi_0^2
+\left(\sigma_v^2+\mathcal G_d/3\right)}
+{2M_{\mathrm{Pl}}^2\mu^2}.
+\label{eq:ptum_wkb_bare_friedmann}
+\end{align}
+The audit evaluates these sums with the same central-difference
+dispersion and Fourier normalization as the sampler. It records the
+difference between these bare total values and the homogeneous-$\Phi$
+test-field values used to construct the WKB frequencies. The Gaussian
+quartic term is an ensemble Wick expectation, not a counterterm.
+At fixed comoving box size, increasing the grid size raises the lattice
+UV cutoff and the unsubtracted zero-point stress. The fixed-box sequence
+therefore isolates UV-cutoff dependence. A complementary sequence holds
+the lattice spacing fixed while increasing the box, isolating finite-volume
+effects in the same Gaussian mode sum. In three spatial dimensions the
+leading bare zero-point stress is expected to scale as the fourth power
+of the UV cutoff; the measured finite-grid slope is recorded as a
+diagnostic of that divergence, not as a renormalized observable.
+
+On the deterministic CI benchmark ($V_0=10^{56}\,\mathrm{GeV}^4$, seed
+20261121, $L=8\mu^{-1}$), the bare $\psi$ stress rises from
+$1.20260\times10^{48}\,\mathrm{GeV}^4$ at $N=4$ to
+$2.00404\times10^{52}\,\mathrm{GeV}^4$ at $N=64$, a factor
+$1.66642\times10^4$. The reported lattice cutoff rises from
+$1.73205\mu$ to $27.7128\mu$, and the $N=32\to64$ log slope is
+$3.88227$, consistent with the expected leading $\Lambda^4$ bare
+zero-point scaling. The relative mismatch between the bare-total and
+homogeneous-$\Phi$ Hubble rates grows from $2.13\times10^{-7}$ to
+$3.55\times10^{-3}$. In the separate fixed-$dx=\mu^{-1}$ sequence
+with $N=8,12,16,24,32,48,64$, the relative spread of the equal-time
+bare energy density is $2.38\times10^{-13}$. This fixed-spacing result
+tests finite-volume stability only; it does not remove the fixed-box
+UV divergence. Neither sequence subtracts the vacuum energy, determines
+renormalized couplings, or defines a physical continuum limit. The bare stress and its Hubble
+mismatch must not be interpreted as a quantum-waterfall prediction.
+
+\paragraph{Minimum requirements for a physically interpretable lattice result.}
+The current prototype supplies a reviewable solver source, periodic
+second-order spatial discretization, a stated comoving box, and an
+adaptive DOP853 time integrator. A physical quantum-lattice result must
+add: (i) a justified vacuum or other initial-state prescription with
+its UV cutoff, (ii) the corresponding renormalization and subtraction
+scheme, (iii) fixed random seeds and machine-readable run configuration,
+(iv) time-resolved total and sector energy diagnostics including the
+expansion work term, (v) power spectra and occupation-number definitions,
+(vi) defect identification rules where applicable, and (vii)
+resolution, volume, timestep, and ensemble convergence studies. Raw
+field configurations, outputs, and checksums must accompany any quoted
+numerical result.
+
+
+
+\subsubsection{Local two-scalar one-loop heat-kernel UV coefficient}
+\label{sec:ptum_scalar_one_loop_uv}
+
+The bare WKB cutoff audit motivates deriving local ultraviolet counterterms
+from the same scalar action before attempting a nonlinear quantum
+initial-value problem. This subsection records only the Gaussian
+one-loop ultraviolet coefficient of the coupled real $(\Phi,\psi)$
+scalar Hessian. It is not a finite in-in effective action or a
+renormalized stress tensor.
+
+The common scalar potential and its Hessian are
+\begin{align}
+V(\Phi,\psi)
+&=V_{\rm eff}(\Phi)
++\frac12m_{\rm eff}^2(\Phi)\psi^2
++\frac{\lambda_\psi}{4}\psi^4,\\
+c_\psi&\equiv\frac{\alpha m_\psi^2}{E_{\rm th}^2},\\
+\mathcal H_{IJ}\equiv V_{,IJ}
+&=
+\begin{pmatrix}
+V_{\rm eff}''(\Phi)+c_\psi\psi^2
+&2c_\psi\Phi\psi\\
+2c_\psi\Phi\psi
+&m_{\rm eff}^2(\Phi)+3\lambda_\psi\psi^2
+\end{pmatrix}.
+\label{eq:ptum_scalar_hessian}
+\end{align}
+The off-diagonal entries are retained: the scalar determinant is not
+approximated as a product of independent $\Phi$ and $\psi$ operators.
+The plateau contribution is
+\begin{equation}
+V_{\rm eff}''(\Phi)=
+\frac{2V_0\lambda_\Phi}{M_{\rm Pl}^2}
+e^{-x}(1-2x),\qquad
+x=\frac{\lambda_\Phi\Phi^2}{M_{\rm Pl}^2}.
+\end{equation}
+
+For a Euclidean Laplace-type operator with canonical scalar field-space
+connection and explicit curvature couplings
+$\Xi=\operatorname{diag}(\xi_\Phi,\xi_\psi)$,
+\begin{equation}
+\mathcal D_E=-\nabla_E^2\mathbf 1+\mathcal H+\Xi R_E.
+\end{equation}
+The local four-dimensional bulk heat-kernel coefficient, modulo
+covariant total derivatives, is
+\begin{equation}
+\begin{aligned}
+a_2^{\rm bulk}
+&=\frac12\operatorname{tr}\!
+\left[
+\left(\mathcal H+
+\left(\Xi-\frac16\mathbf 1\right)R_E\right)^2
+\right]\\
+&\quad+\frac{2}{180}
+\left(
+R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}
+-R_{\mu\nu}R^{\mu\nu}
+\right).
+\end{aligned}
+\label{eq:ptum_scalar_heat_kernel_a2}
+\end{equation}
+For the Euclidean convention
+$\Gamma_E^{(1)}=+\tfrac12\operatorname{Tr}\ln\mathcal D_E$ in
+dimensional regularization with $d=4-\epsilon$ and $\epsilon=4-d$,
+the scalar-sector bulk pole and its cancelling local counterterm are
+\begin{align}
+\frac{\Gamma_{E,\mathrm{div}}^{(1)}}{\int d^4x\sqrt{g_E}}
+&=-\frac{a_2^{\rm bulk}}{16\pi^2\epsilon},\\
+\mathcal L_{E,\mathrm{ct}}^{(1)}
+&=+\frac{a_2^{\rm bulk}}{16\pi^2\epsilon}.
+\label{eq:ptum_scalar_one_loop_pole}
+\end{align}
+This fixes the simple-pole normalization and sign for the stated
+Euclidean operator convention. The displayed coefficients multiply
+$1/\epsilon$; no renormalization scale or $\overline{\mathrm{MS}}$
+finite constant is inserted. The curvature inputs and $\xi_I$ must use
+the same Euclidean operator convention. Total derivatives, boundary
+and initial-surface terms are not included in Eq.~\eqref{eq:ptum_scalar_heat_kernel_a2}.
+
+
+The field derivative of this local pole is also available without
+choosing finite matching conditions. At fixed Euclidean curvature,
+define
+\begin{equation}
+\mathcal A\equiv\mathcal H+
+\left(\Xi-\frac16\mathbf1\right)R_E.
+\end{equation}
+The Hessian derivatives and the trace identity are
+\begin{align}
+\partial_\Phi\mathcal H
+&=
+\begin{pmatrix}
+V_{\rm eff}'''(\Phi)&2c_\psi\psi\\
+2c_\psi\psi&2c_\psi\Phi
+\end{pmatrix},
+&
+\partial_\psi\mathcal H
+&=
+\begin{pmatrix}
+2c_\psi\psi&2c_\psi\Phi\\
+2c_\psi\Phi&6\lambda_\psi\psi
+\end{pmatrix},
+\nonumber\\
+\partial_I a_2^{\rm bulk}
+&=\operatorname{tr}\!\left[
+\mathcal A\,\partial_I\mathcal H
+\right],
+&
+I&\in\{\Phi,\psi\},
+\label{eq:ptum_scalar_heat_kernel_field_derivatives}
+\end{align}
+where
+\begin{equation}
+V_{\rm eff}'''(\Phi)=
+\frac{4V_0\lambda_\Phi^2\Phi}{M_{\rm Pl}^4}
+e^{-x}(2x-3).
+\end{equation}
+Consequently, the field derivative of the Euclidean pole is
+$-\partial_I a_2^{\rm bulk}/(16\pi^2\epsilon)$ and the local
+counterterm derivative has the opposite sign. These are divergent
+bulk coefficients only; they are not a finite renormalized force,
+and no metric variation or renormalized stress tensor is implied.
+
+
+
+
+The local pole can also be varied with respect to the Euclidean inverse
+metric without assigning a finite renormalization condition.  Let
+\begin{equation}
+\begin{aligned}
+\mathcal D_\xi&\equiv\Xi-\frac16\mathbf1,\qquad N=2,\\
+G_{\mu\nu}^{E}&\equiv R_{\mu\nu}-\frac12g_{\mu\nu}R_E,\\
+U_0&\equiv\frac12\operatorname{tr}(\mathcal H^2),\qquad
+F\equiv\operatorname{tr}(\mathcal D_\xi\mathcal H),\\
+A&\equiv\frac12\operatorname{tr}(\mathcal D_\xi^2)-\frac{N}{180},
+\qquad B\equiv\frac{N}{60}.
+\end{aligned}
+\end{equation}
+In exactly four dimensions, the coefficient in
+Eq.~\eqref{eq:ptum_scalar_heat_kernel_a2} can be rewritten as
+\begin{equation}
+a_2^{\rm bulk}
+=U_0+F R_E+A R_E^2+B R_{\mu\nu}R^{\mu\nu}
++\frac{N}{180}\mathcal E_4,
+\end{equation}
+where
+\begin{equation}
+\mathcal E_4\equiv
+R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}
+-4R_{\mu\nu}R^{\mu\nu}+R_E^2
+\end{equation}
+is the four-dimensional Euler density.  Its bulk metric variation
+vanishes in exactly four dimensions; boundary contributions and the
+finite terms generated by multiplying its dimensional continuation by
+the simple pole are not included here.
+
+For variation with respect to the inverse Euclidean metric, define
+the two local curvature tensors
+\begin{align}
+\mathcal H^{(1)}_{\mu\nu}
+&\equiv
+2R_E R_{\mu\nu}
+-\frac12g_{\mu\nu}R_E^2
+-2\nabla_\mu\nabla_\nu R_E
++2g_{\mu\nu}\Box_E R_E,
+\label{eq:ptum_scalar_metric_variation_h1}\\
+\mathcal H^{(2)}_{\mu\nu}
+&\equiv
+2R_{\mu\alpha\nu\beta}R^{\alpha\beta}
+-\frac12g_{\mu\nu}R_{\alpha\beta}R^{\alpha\beta}
+\nonumber\\
+&\quad
+-\nabla_\mu\nabla_\nu R_E
++\frac12g_{\mu\nu}\Box_E R_E
++\Box_E R_{\mu\nu}.
+\label{eq:ptum_scalar_metric_variation_h2}
+\end{align}
+The local metric Euler derivative of the bulk coefficient is then
+\begin{align}
+\mathcal E_{\mu\nu}^{(a_2)}
+&\equiv
+\frac{1}{\sqrt{g_E}}
+\frac{\delta}{\delta g_E^{\mu\nu}}
+\int d^4x\sqrt{g_E}\,a_2^{\rm bulk}
+\nonumber\\
+&=
+-\frac12g_{\mu\nu}U_0
++F G_{\mu\nu}^{E}
+\nonumber\\
+&\quad
++\left(g_{\mu\nu}\Box_E-\nabla_\mu\nabla_\nu\right)F
+\nonumber\\
+&\quad
++A\mathcal H^{(1)}_{\mu\nu}
++B\mathcal H^{(2)}_{\mu\nu}.
+\label{eq:ptum_scalar_pole_metric_variation}
+\end{align}
+Consequently, the coefficients multiplying the simple pole in the
+metric variation of the one-loop action and its cancelling local
+counterterm are respectively
+\begin{equation}
+\frac{1}{\sqrt{g_E}}
+\frac{\delta\Gamma_{E,\mathrm{div}}^{(1)}}{\delta g_E^{\mu\nu}}
+=-\frac{\mathcal E_{\mu\nu}^{(a_2)}}{16\pi^2\epsilon},
+\qquad
+\frac{1}{\sqrt{g_E}}
+\frac{\delta S_{E,\mathrm{ct}}^{(1)}}{\delta g_E^{\mu\nu}}
+=+\frac{\mathcal E_{\mu\nu}^{(a_2)}}{16\pi^2\epsilon}.
+\end{equation}
+The code requires the Euclidean curvature tensors and covariant
+derivatives as explicit inputs and checks their algebraic contractions.
+This is the metric variation of a local divergent bulk coefficient
+only.  It is not a renormalized stress tensor, a finite real-time
+source, or a self-consistent lattice counterterm.  The four-dimensional
+Euler reduction is used only for the simple-pole bulk residue; boundary
+terms and dimensional-continuation finite parts remain outside this
+calculation.
+
+For an explicit local operator-basis audit, define
+$U(\Phi)=V_{\rm eff}''(\Phi)$,
+$M^2(\Phi)=m_{\rm eff}^2(\Phi)$,
+$c=c_\psi$, and $\delta\xi_I=\xi_I-\tfrac16$. Expanding the same
+matrix trace in Eq.~\eqref{eq:ptum_scalar_heat_kernel_a2} gives
+\begin{align}
+a_2^{\rm bulk}
+&=\frac12U^2+\frac12M^4
++\psi^2\left(cU+3\lambda_\psi M^2+4c^2\Phi^2\right)
+\nonumber\\
+&\quad+\frac12\left(c^2+9\lambda_\psi^2\right)\psi^4
++R_E\left(\delta\xi_\Phi U+\delta\xi_\psi M^2\right)
+\nonumber\\
+&\quad+R_E\psi^2\left(\delta\xi_\Phi c
++3\delta\xi_\psi\lambda_\psi\right)
+\nonumber\\
+&\quad+\frac12R_E^2
+\left(\delta\xi_\Phi^2+\delta\xi_\psi^2\right)
++\frac{2}{180}
+\left(R_{\mu\nu\rho\sigma}^2-R_{\mu\nu}^2\right).
+\label{eq:ptum_scalar_heat_kernel_decomposition}
+\end{align}
+In particular,
+\begin{equation}
+\frac12M^4
+=\frac12m_\psi^4
+\left(
+\frac{\alpha^2\Phi^4}{E_{\rm th}^4}
+-\frac{2\alpha\Phi^2}{E_{\rm th}^2}+1
+\right),
+\end{equation}
+and
+\begin{equation}
+\delta\xi_\psi R_E M^2
+=\delta\xi_\psi m_\psi^2R_E
+\left(\frac{\alpha\Phi^2}{E_{\rm th}^2}-1\right).
+\end{equation}
+Thus the waterfall determinant requires the vacuum-energy, $\Phi^2$,
+$\Phi^4$, Einstein-term, and $R_E\Phi^2$ structures, while the
+$U(\Phi)^2$ and $R_EU(\Phi)$ terms retain the non-polynomial plateau
+dependence. The mixed $\psi^2$ and $\psi^4$ terms are displayed in
+Eq.~\eqref{eq:ptum_scalar_heat_kernel_decomposition}; they must not be
+discarded when the background is inhomogeneous or $\psi\ne0$.
+The code's expanded decomposition is checked against the independent
+matrix-trace implementation at nonzero $(\Phi,\psi)$ and at $\psi=0$.
+
+
+At $\psi=0$, the $\psi$ contribution contains
+$m_{\rm eff}^4(\Phi)$ and
+$(\xi_\psi-\tfrac16)m_{\rm eff}^2(\Phi)R_E$. Since
+$m_{\rm eff}^2(\Phi)=m_\psi^2(\alpha\Phi^2/E_{\rm th}^2-1)$,
+these terms generate constant, $\Phi^2$, $\Phi^4$, $R_E$ and
+$R_E\Phi^2$ counterterm structures. The $\Phi$ eigenvalue additionally
+contains $[V_{\rm eff}''(\Phi)]^2$, so the non-polynomial plateau is
+not closed under a finite polynomial truncation of the effective
+potential. At nonzero $\psi$, the mixed Hessian and
+$3\lambda_\psi\psi^2$ generate the corresponding mixed and quartic
+scalar structures. The geometric term requires curvature-squared
+counterterms.
+
+The module \texttt{ptum\_renormalization.py} evaluates this local
+two-scalar $a_2$ coefficient and exposes the Hessian and curvature
+pieces separately. Regressions cover the flat constant-Hessian limit,
+off-diagonal mixing, the conformal maximally symmetric limit, explicit
+$\xi_I$ dependence, and the real polynomial coefficient in the
+tachyonic region. The implementation does not select
+$\Lambda_{\rm EFT}$ or $\mu_R$, fix finite renormalization conditions,
+apply a pole prefactor, include SM/gauge/fermion or graviton loops,
+compute CTP finite parts, or construct the renormalized force and stress
+tensor. It is therefore an R0 algebraic UV-coefficient check only,
+not a completed renormalization prescription
+\cite{Vassilevich2003,MarkkanenTranberg2013}.
+
+
+
+
+\paragraph{One-loop RG extraction in a polynomial control EFT.}
+As an independent normalization and operator-projection check, consider
+the renormalizable two-real-scalar control potential
+\begin{equation}
+\begin{aligned}
+V_{\rm poly}
+&=\rho_{\rm vac}
++\frac12m_\Phi^2\Phi^2
++\frac12m_\psi^2\psi^2\\
+&\quad+\frac{\lambda_{\Phi,4}}4\Phi^4
++\frac{\lambda_\psi}4\psi^4
++\frac c2\Phi^2\psi^2 .
+\end{aligned}
+\end{equation}
+This is a polynomial control theory, not a replacement for the PTUM
+plateau potential. Define
+$\beta_g\equiv\mu_R\,dg/d\mu_R$ and
+$\delta\xi_I\equiv\xi_I-\tfrac16$. Expanding the same two-field
+$a_2^{\rm bulk}/(16\pi^2)$ residue in this basis gives
+\begin{align}
+\beta_{\rho_{\rm vac}}
+&=\frac{m_\Phi^4+m_\psi^4}{32\pi^2},
+&
+\beta_{m_\Phi^2}
+&=\frac{6\lambda_{\Phi,4}m_\Phi^2+2cm_\psi^2}{16\pi^2},
+\nonumber\\
+\beta_{m_\psi^2}
+&=\frac{2cm_\Phi^2+6\lambda_\psi m_\psi^2}{16\pi^2},
+&
+\beta_{\lambda_{\Phi,4}}
+&=\frac{18\lambda_{\Phi,4}^2+2c^2}{16\pi^2},
+\nonumber\\
+\beta_{\lambda_\psi}
+&=\frac{18\lambda_\psi^2+2c^2}{16\pi^2},
+&
+\beta_c
+&=\frac{6c(\lambda_{\Phi,4}+\lambda_\psi)+8c^2}{16\pi^2}.
+\label{eq:ptum_scalar_quartic_beta_potential}
+\end{align}
+For the curvature operators, use
+\begin{equation}
+\begin{aligned}
+\mathcal L_E^{\rm curv}
+&=\zeta_E R_E
++\frac12\xi_\Phi R_E\Phi^2
++\frac12\xi_\psi R_E\psi^2\\
+&\quad+\alpha_E R_E^2
++\beta_E R_{\mu\nu}R^{\mu\nu}
++\gamma_E\mathcal E_4 .
+\end{aligned}
+\end{equation}
+With $N=2$ real fields,
+\begin{align}
+\beta_{\xi_\Phi}
+&=\frac{6\lambda_{\Phi,4}\delta\xi_\Phi
++2c\delta\xi_\psi}{16\pi^2},
+&
+\beta_{\xi_\psi}
+&=\frac{2c\delta\xi_\Phi
++6\lambda_\psi\delta\xi_\psi}{16\pi^2},
+\nonumber\\
+\beta_{\zeta_E}
+&=\frac{\delta\xi_\Phi m_\Phi^2
++\delta\xi_\psi m_\psi^2}{16\pi^2},
+&
+\beta_{\alpha_E}
+&=\frac{A}{16\pi^2},
+\nonumber\\
+\beta_{\beta_E}
+&=\frac{B}{16\pi^2},
+&
+\beta_{\gamma_E}
+&=\frac{N}{180\,16\pi^2},
+\label{eq:ptum_scalar_quartic_beta_curvature}
+\end{align}
+where
+\begin{equation}
+A=\frac12(\delta\xi_\Phi^2+\delta\xi_\psi^2)-\frac{N}{180},
+\qquad B=\frac{N}{60}.
+\end{equation}
+The $R^2$, Ricci-squared and Euler coefficients use the same
+four-dimensional Euler reduction as the metric-variation formula.
+The quartic potential is bounded below when
+$\lambda_{\Phi,4}\ge0$, $\lambda_\psi\ge0$ and
+$c\ge-\sqrt{\lambda_{\Phi,4}\lambda_\psi}$.
+
+The implementation reconstructs the complete local pole residue from
+these beta coefficients and checks it against the independent matrix
+trace for a curved constant-curvature control. Decoupled single-field,
+mixed-coupling and conformal-coupling limits are also tested. This is
+a one-loop MS-bar beta-function oracle for the polynomial scalar
+control model only. The non-polynomial PTUM plateau instead retains
+the functional structures $[V_{\rm eff}''(\Phi)]^2$ and
+$R_E V_{\rm eff}''(\Phi)$; replacing those by a finite quartic
+truncation is not justified by this check. No EFT cutoff, renormalized
+boundary values, finite matching conditions, SM/gauge/fermion loops,
+boundary terms or real-time CTP finite part are selected here.
+
+
+
+
+\paragraph{Exact conformal-scalar radiation-FRW benchmark.}
+A free, massless, conformally coupled real scalar provides an analytic
+curved-spacetime control independent of the interacting waterfall.
+For $v_k=a\varphi_k$ in a spatially flat FLRW geometry,
+\begin{equation}
+v_k''+k^2v_k=0,\qquad
+v_k(\eta)=\frac{e^{-ik\eta}}{\sqrt{2k}},\qquad
+v_kv_k^{*'}-v_k'v_k^*=i .
+\end{equation}
+In a radiation background, $a(t)\propto t^{1/2}$,
+$H=1/(2t)$, $\dot H=-2H^2$, and $R=0$. The conformal-scalar
+bulk heat-kernel coefficient, modulo $\Box R$, is
+\begin{equation}
+a_2^{\rm bulk}=\frac{1}{180}
+\left(R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}
+-R_{\mu\nu}R^{\mu\nu}\right)
+=\frac{H^4}{15}.
+\end{equation}
+Thus the trace anomaly is
+\begin{equation}
+\langle T^\mu{}_\mu\rangle_{\rm ren}
+=\frac{a_2^{\rm bulk}}{16\pi^2}
+=\frac{H^4}{240\pi^2}.
+\end{equation}
+Homogeneous conservation and the trace identity determine the
+conformal-vacuum stress when the additional state-dependent
+$a^{-4}$ component is set to zero:
+\begin{equation}
+\rho_{\rm ren}=\frac{H^4}{960\pi^2},\qquad
+p_{\rm ren}=\frac{H^4}{576\pi^2}.
+\end{equation}
+The code checks the mode Wronskian, the heat-kernel invariant,
+$-\rho_{\rm ren}+3p_{\rm ren}=\langle T^\mu{}_\mu\rangle_{\rm ren}$,
+and $\dot\rho_{\rm ren}+3H(\rho_{\rm ren}+p_{\rm ren})=0$.
+Because $R=0$ on this background, the local $\Box R$ term and the
+finite $R^2$ ambiguity vanish. This is an exact analytic free-field
+benchmark only. It does not renormalize a massive or interacting
+waterfall field, implement a general FLRW adiabatic subtraction, or
+include PTUM backreaction.
+
+
+
+\subsubsection{Fourth-order adiabatic stress-tensor subtraction control}
+\label{sec:ptum_adiabatic_stress_control}
+
+For a real scalar with external homogeneous mass $M^2(\eta)$ and curvature
+coupling $\xi$, define the canonical mode $v_k=a\psi_k$ in conformal time
+(see, e.g., \cite{ParkerFulling1974,BirrellDavies1982}):
+\begin{align}
+v_k''&+\left[k^2+a^2M^2+(6\xi-1)\frac{a''}{a}\right]v_k=0,\\
+\omega_k^2&=k^2+a^2M^2,\qquad
+\sigma=(6\xi-1)\frac{a''}{a}.
+\end{align}
+The WKB frequency $W_k=\omega_k+W_k^{(2)}+W_k^{(4)}$ follows from
+\begin{align}
+W_k^2&=\omega_k^2+\sigma-\frac{W_k''}{2W_k}\\
+&\quad+\frac{3(W_k')^2}{4W_k^2},
+\end{align}
+with
+\begin{align}
+W_k^{(2)}
+&=\frac{\sigma}{2\omega_k}
+-\frac{\omega_k''}{4\omega_k^2}
++\frac{3(\omega_k')^2}{8\omega_k^3},\\
+W_k^{(4)}
+&=\frac{1}{2\omega_k}\Biggl[
+-\frac12\left(
+\frac{W_k^{(2)''}}{\omega_k}
+-\frac{\omega_k''W_k^{(2)}}{\omega_k^2}
+\right)\\
+&\qquad+\frac32\frac{\omega_k'}{\omega_k}
+\left(
+\frac{W_k^{(2)'}}{\omega_k}
+-\frac{\omega_k'W_k^{(2)}}{\omega_k^2}
+\right)\\
+&\qquad-(W_k^{(2)})^2
+\Biggr].
+\end{align}
+Writing $S_k=|v_k|^2=1/(2W_k)$ and
+$A_k=\mathcal H+W_k'/(2W_k)$, the Hilbert energy-density and isotropic
+pressure counterterms are
+\begin{align}
+\rho_{k,\mathrm{ad}}^{(0-4)}
+&=\frac{1}{a^4}\Biggl[
+\frac{W_k}{4}
++\frac{A_k^2+\omega_k^2}{4W_k}\\
+&\qquad+3\xi\left(\mathcal H S_k'-\mathcal H^2S_k\right)
+\Biggr]_{0-4},\\
+p_{k,\mathrm{ad}}^{(0-4)}
+&=\frac{1}{a^4}\Biggl[
+\frac{W_k}{4}
++\frac{A_k^2}{4W_k}
+-\frac{k^2/3+a^2M^2}{4W_k}\\
+&\qquad+\xi\left(-S_k''+3\mathcal H S_k'-3\mathcal H^2S_k\right)
+\Biggr]_{0-4}.
+\end{align}
+The bracket means expand the displayed expressions and retain terms
+through fourth adiabatic order. Derivatives of $S_k$ are retained only
+to the order required by that truncation. The field-variance UV
+counterterm remains order two; the order-four variance completion is
+reported separately only to expose the matched WKB Ward-identity
+diagnostic.
+
+Before renormalization, the external-mass sector identity is
+\begin{equation}
+\dot\rho_\psi+3H(\rho_\psi+p_\psi)
+=\frac12\dot M^2\,\langle\psi^2\rangle .
+\end{equation}
+For $M^2=m_{\rm eff}^2(\Phi)$ and positive $\Phi$ rolling downward,
+$\dot M^2<0$. At the classical/bare level, where $\psi^2\geq0$, this
+corresponds to negative transfer into the $\psi$ sector under the
+declared $(-+++)$ split. A finite renormalized $\langle\psi^2\rangle$
+need not be positive, so the sign of the renormalized finite source
+must be evaluated rather than inferred from $\dot M^2$ alone. The
+regression suite checks the matched order-four WKB counterterm identity,
+the exact conformal-massless and Minkowski-massive limits, and
+independent finite differences of the $W_k^{(2)}$ derivatives.
+
+When the external mass is a function of the homogeneous PTUM field,
+$M^2=M^2(\Phi)$, variation of the same interaction
+$-\tfrac12M^2(\Phi)\psi^2$ contributes the term
+\begin{equation}
+\mathcal C_\Phi^{\rm band}
+=\frac12 M^2_{,\Phi}
+\langle\psi^2\rangle_{\rm band,sub}
+\end{equation}
+to the $\Phi$ equation. With the declared sector split,
+\begin{align}
+Q_\psi^0
+&=\frac12\dot M^2\langle\psi^2\rangle_{\rm band,sub}\\
+&=\dot\Phi\,\mathcal C_\Phi^{\rm band},\\
+Q_\Phi^0&=-Q_\psi^0,\\
+\dot M^2&=M^2_{,\Phi}\dot\Phi .
+\end{align}
+The finite-band helper now exposes this $\Phi$-equation term using both
+the order-zero-to-two variance subtraction and the order-zero-to-four
+matched stress diagnostic, checks the mass chain rule, and reports the
+opposite sector source. In particular, for $M^2_{,\Phi}>0$ and
+$\dot\Phi<0$, the reported $Q_\psi^0$ is negative under this split.
+
+The implementation remains deliberately finite-band and requires positive
+zeroth-order and full mode frequencies on the supplied band. It does
+not extrapolate the infrared or ultraviolet tails, select finite
+renormalization conditions, or compute a finite renormalized force on
+$\Phi$. It does not solve a self-consistent Friedmann system, include
+SM/gauge/fermion loops, or provide nonlinear lattice counterterms.
+It is a local free-field adiabatic subtraction control, not a
+renormalized PTUM stress tensor or a physical quantum-waterfall
+prediction. Gate 5 remains NOT MET.
+
+
+\paragraph{Independent massive de Sitter control.}
+A non-conformal massive free-field check is available in addition to the
+conformal-massless and Minkowski controls. Set $H=1$,
+$a(\eta)=-1/\eta$, $M^2=2$, and $\xi=0$. Then
+$a''/a=2/\eta^2$ and the curvature and mass terms cancel in the canonical
+mode equation:
+\begin{equation}
+\Omega_k^2=k^2+a^2M^2-\frac{a''}{a}=k^2,\qquad
+v_k=\frac{e^{-ik\eta}}{\sqrt{2k}}.
+\end{equation}
+At $\eta=-1$, where $a=\mathcal H=1$, the exact bare Hilbert mode
+contributions are
+\begin{equation}
+\rho_{k,\mathrm{bare}}=\frac{k}{2}+\frac{3}{4k},\qquad
+p_{k,\mathrm{bare}}=\frac{k}{6}-\frac{1}{4k}.
+\end{equation}
+The order-four counterterms reproduce the exact expressions through
+fourth adiabatic order; the tested mode-by-mode residual scales as
+$k^{-7}$ for $k=20,40,80$, as expected when the first omitted terms are
+sixth adiabatic order. The exact mode also has the canonical Wronskian
+$i$. This is an independent analytic free-field UV control, not a
+finite-band continuum limit, a second general renormalization
+prescription, or an interacting PTUM prediction.
 
 \paragraph{Scope of the calculations currently present.}
 The public Python implementation contains a homogeneous two-field
-$(\Phi,\psi)$ background solver and a linear $\chi_k$ mode solver on
-externally supplied expanding-FRW histories. These are useful
-preparatory calculations, but they are not a nonlinear lattice
-simulation of the four-field system. They do not establish
-backreaction, rescattering, thermalization, a relic abundance, or a
-defect probability. The proxy-fluid closure therefore remains
-phenomenological pending the calculations listed above.
+$(\Phi,\psi)$ background solver and a linear waterfall wrapper that
+constructs the expanding $\bar\psi=0$ trajectory from the integrated
+single-field inflationary solution above $\Phi_c$ and evolves it through
+the threshold. Linear $\psi_k$ modes are initialized in a first-order
+adiabatic vacuum while the effective mass is positive and are evolved
+through any tachyonic interval with Wronskian and adiabaticity checks.
+This is a test-field calculation: the quantum mode stress and force do
+not feed back into the Friedmann or $\Phi$ equations. The general linear
+mode utilities can also accept externally supplied expanding-FRW
+histories. The separate nonlinear three-dimensional classical lattice
+has inhomogeneous $\psi$ and homogeneous $\Phi$; it includes classical
+backreaction and nonlinear mode coupling, but it is not a quantum
+renormalized lattice simulation of the full four-field system and does
+not establish quantum-seeded nonlinear dynamics, SM-sector backreaction,
+thermalization, a relic abundance, or a physical defect probability.
+The proxy-fluid closure therefore remains phenomenological pending
+the calculations listed above.
 
 \paragraph{Reproduction status.}
-No Docker command, runtime estimate, grid-convergence claim, or
-historical lattice output is presented here as a reproduction recipe.
-Such instructions will be added only alongside a versioned solver and
-a clean-checkout reproduction log.
+The solver source is versioned, but no complete clean-checkout
+production run with a physically justified quantum initial state,
+renormalization prescription, raw field configurations, and convergence
+logs has been published. No physical-lattice reproduction recipe or
+runtime estimate is claimed.
 
 %============================================================
 % REFERENCES
@@ -5105,6 +6219,27 @@ arXiv:hep-ph/0011159.
 \bibitem{LZ2022}
 LZ Collaboration,
 Phys.\ Rev.\ Lett.\ \textbf{131}, 041002 (2023).
+
+
+% ---- Curved-spacetime one-loop renormalization / heat kernel ----
+\bibitem{ParkerFulling1974}
+L.~Parker and S.~A.~Fulling,
+Phys. Rev. D \textbf{9}, 341--354 (1974).
+
+\bibitem{BirrellDavies1982}
+N.~D.~Birrell and P.~C.~W.~Davies,
+\textit{Quantum Fields in Curved Space}
+(Cambridge University Press, Cambridge, 1982).
+
+\bibitem{Vassilevich2003}
+D.~V.~Vassilevich,
+Phys.\ Rept.\ \textbf{388}, 279--360 (2003),
+arXiv:hep-th/0306138.
+
+\bibitem{MarkkanenTranberg2013}
+T.~Markkanen and A.~Tranberg,
+\textit{A Simple Method for One-Loop Renormalization in Curved Space-Time},
+arXiv:1303.0180 [hep-ph] (2013).
 
 \end{thebibliography}
 

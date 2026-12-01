@@ -178,3 +178,206 @@ no RHS-guard exhaustion and identical regime labels (89/6/5). See
 PTUM_CLAIM_BOUNDARY.md, correction note of the same date, and main.tex
 Section 2.4. The Mukhanov-Sasaki 200-mode result remains author-reported;
 ptum_ms_modes.py is a partial re-implementation with stated assumptions.
+
+
+## 2026-11-27 exact-head repository and CI audit
+
+**Source:** canonical branch head d2f15928ba6af8b75b0dc9d823d0a291acbf22f3.  
+**Tracked tree:** 86 entries, recursive tree response not truncated.
+
+The tracked tree contains PTUM.zip (6,248,335 bytes), the manuscript,
+figures, Python modules, one CI workflow, and regression tests. Outside
+that archive, the tree contains no individually reviewable CLASS patch
+or diff, no production Cobaya YAML configuration, no MCMC chain files,
+and no raw likelihood/data bundle. The archive exists, but its contents
+remain unverified; its presence is not evidence that it contains a
+valid patch or complete pipeline. No claim about the archive's internal
+contents is made here.
+
+Workflow 45971792497 ran on the exact source head above and completed
+successfully:
+- 227 Python tests passed.
+- The four-trajectory, two-scale smoke scan completed 4/4 with zero
+  integration failures. Its strict JSON contains no NaN/Infinity.
+  Exact endpoint matching gives Phi_c/M_Pl=0.9862280831209068, and
+  every row declares quantum_vacuum_seeded=false. The largest sampled
+  chain-rule continuity residual is 3.3603e-12.
+- The 11-grid bare-lattice UV audit passed as a diagnostic. It still
+  records zero-point energy, with vacuum_subtraction_applied=false,
+  counterterms_applied=false and continuum_limit_claimed=false.
+- The manuscript built to a 49-page PDF. On the final LaTeX pass there
+  were 79 Underfull hboxes, zero Overfull hboxes and no unresolved
+  citations/references. Initial-pass forward-reference warnings were
+  resolved on the second pass.
+
+The full 100-row scan, full-grid convergence and scan-convergence jobs
+were skipped by workflow conditions. Their earlier artifacts are not
+revalidated by workflow 45971792497. This addendum supersedes the
+historical 51-test/pending-CI snapshot above.
+
+**Gate 9 remains NOT MET.** The exact CLASS upstream commit, patch
+source/checksum, clean-tree apply/build log, production Cobaya YAMLs,
+likelihood/data versions and independently rerunnable chains are still
+not available as a verified package. No observational result is
+reclassified as independently reproduced.
+
+
+## 2026-11-27 exact-head software/build recheck
+
+The branch head ce5c7fe40ab89ac2efa3a378df7344fea678d8ed was
+verified by workflow [45973043125](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/45973043125):
+228 Python regression cases passed; the two-scale smoke scan completed
+4/4 with zero failed integrations; the 11-grid bare-WKB UV audit passed;
+and the 49-page manuscript PDF built. The final LaTeX pass retained
+81 Underfull hboxes, zero Overfull hboxes, and zero unresolved
+references/citations. The full 100-row scan and paired convergence jobs
+were skipped on this test/documentation-only head. The bare-WKB audit
+still retains zero-point energy, applies no vacuum subtraction or
+counterterms, and makes no continuum-limit claim. The tracked PTUM.zip
+archive remains uninspected; CLASS/Cobaya inputs and chains remain
+unverified.
+
+
+## 2026-11-28 exact-head R1.5 CI and LaTeX follow-up
+
+Workflow [46130156148](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46130156148)
+on head 0fd308c57be4c71acd1a341e1edc98efa4f17e9a passed 231 Python
+tests, 4/4 smoke trajectories, and the 11-grid bare-WKB UV audit. The
+smoke had zero integration failures. The PDF built to 49 pages, but
+the new source equation produced one 49.91374pt Overfull hbox and
+81 Underfull hboxes. The source equation was split into aligned lines
+for exact-head rebuild. The long 100-row scan and paired convergence
+jobs were skipped because the simulation source did not change.
+
+
+## 2026-11-28 exact-head R1.5 artifacts and build
+
+Workflow [46130428147](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46130428147)
+on commit 93d9bea4ac92d64fe8320e36e4d6f22976d0383c passed 232 tests,
+4/4 smoke trajectories with zero failed integrations, the 11-grid
+bare-WKB UV audit, and the 49-page manuscript build. The final LaTeX
+pass has zero Overfull hboxes, 87 Underfull hboxes, zero unresolved
+references/citations and zero final-pass warnings.
+
+The smoke artifact is strict JSON with four rows, exact
+Phi_c/M_Pl=0.9862280831209045, quantum_vacuum_seeded=false and maximum
+chain-rule continuity residual 3.2166235e-12. The two zero-seed rows
+remain exact classical invariant controls; the nonzero seeds are
+classical, not quantum vacuum fluctuations. Its ZIP SHA-256 is
+9e345475f4cfbb62851cff3b799251043f49c44f42bfc44ec36a27782e0753dc;
+the contained JSON SHA-256 is
+d3d85207367776136410b324d078279984224dfe1d707b43590e14700fb6e179.
+
+The UV artifact has 11 grids, high-cutoff bare-stress slope 3.8822732966,
+and fixed-spacing volume-density spread 2.38067e-13. It explicitly
+retains zero-point energy, applies no vacuum subtraction or counterterms,
+and makes no continuum-limit claim. Its ZIP SHA-256 is
+c6dd2af32bd338179e6b8d1a789fb6144745117ccf88bebeca238a7ea86e7f8f;
+the contained JSON SHA-256 is
+260730f3857d1b65433cd131f8c7256c006c85c69e415e1fe816ad1cf95a430.
+
+The full 100-row scan and paired convergence jobs were skipped because
+the simulation source was unchanged. PTUM.zip remains uninspected and
+the independent CLASS/Cobaya pipeline remains unverified.
+
+
+## 2026-11-28 exact-head R1.6 finite-band convergence audit
+
+Exact source head 00784e748d73fded40fd962ddfa912a2c283ea27,
+workflow [46131831457](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46131831457).
+The 234-test regression suite passed. The two-scale homogeneous smoke
+scan completed 4/4 with zero integration failures; the 11-grid bare-WKB
+UV audit passed; the new finite-band adiabatic audit passed; and the
+49-page manuscript built. The final LaTeX pass had zero Overfull
+hboxes, 87 Underfull hboxes and no final-pass unresolved references,
+citations or warnings.
+
+The new audit compares fourth-order stress and second-order variance
+subtraction for a free Minkowski squeezed state with independent adaptive
+quadrature. Finest relative errors were \(3.4540\times10^{-8}\),
+\(5.6879\times10^{-8}\), and \(1.5029\times10^{-8}\) for fixed-band
+resolution; \(9.5435\times10^{-8}\), \(7.3476\times10^{-10}\), and
+\(1.7819\times10^{-7}\) for UV extension; and
+\(1.2206\times10^{-7}\), \(5.6879\times10^{-8}\), and
+\(1.7896\times10^{-7}\) for IR extension (rho, pressure, variance).
+The Wronskian error is below \(10^{-12}\). The artifact ZIP SHA-256 is
+463ff9083d55b67f5c1cdca8b63fe8b59e6bdb2ce49b8fc6f7a17702085a3298;
+the contained JSON SHA-256 is
+83c82117e93b7188a9e5a65ec1a6f51eaefa81c68c0732908a8e0d2ccd475633.
+
+The full 100-row homogeneous scan and paired scan-convergence jobs were
+skipped because the simulation source was unchanged. The separate
+11-grid lattice artifact still retains bare zero-point energy and makes
+no vacuum-subtraction or continuum-limit claim. The new finite-band
+control is not a PTUM waterfall, interacting renormalization,
+self-consistent backreaction or relic calculation. PTUM.zip and the
+independent CLASS/Cobaya package remain unverified.
+
+
+
+
+## 2026-11-29 exact PTUM.zip content inspection
+
+The archive-inventory job in workflow 46250263155 ran on source head
+65e6c28533fc2397828b5eee61d556fe4521de12 and uploaded artifact
+15259012371. The outer inventory artifact SHA-256 is
+8a9de4d0fcf8cf032b7d81e183f7a59c9873c06cb4542ccb463a0dd8d2580a60;
+the inventory JSON SHA-256 is
+286699c629bab94c1afe9e4852357d4a9c4fdfe30138df8d8dc57f60aa1572bb.
+
+The nested PTUM.zip is 6,248,335 bytes, has SHA-256
+d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac,
+passes ZIP CRC validation, and contains 38 non-directory entries. Its
+contents are manuscript/source and PDF files, figures, LaTeX logs and
+auxiliary outputs, journal class files, cover-letter/highlights material,
+and the existing audit/manifest/claim-boundary notes. The complete
+entry list was inspected. The archive contains no CLASS patch/diff/source,
+no production Cobaya YAML, no pinned dependency lock, no MCMC chain,
+no raw likelihood/data bundle, and no CLASS commit metadata. Every
+candidate group in the machine-readable inventory is empty.
+
+The audit scope is explicitly inventory-only:
+patch_applied=false, class_built=false, cobaya_executed=false, and
+posterior_independently_reproduced=false. This is now direct evidence
+about the contents of this exact archive snapshot, rather than an
+uninspected-archive statement. It does not prove that external or private
+copies do not exist. Gate 9 remains NOT MET; the exact upstream CLASS
+commit/patch, complete Cobaya inputs and likelihood data, and rerunnable
+chains are still required.
+
+
+
+
+### 2026-11-29 exact-head software/build check
+
+Workflow 46250263155 on exact head
+65e6c28533fc2397828b5eee61d556fe4521de12 completed successfully:
+244 Python tests passed; the two-scale smoke scan completed 4/4 with
+zero failed integrations; the 11-grid bare-WKB audit and the free-field
+finite-band IR/UV/grid convergence audit passed; and the CLASS/Cobaya
+archive-inventory job completed. The manuscript built to 49 pages.
+The final LaTeX pass had zero Overfull hboxes, 87 Underfull hboxes,
+and no unresolved references/citations or final-pass LaTeX warnings.
+The full 100-row scan and paired scan-convergence jobs were skipped
+because the homogeneous simulation source was unchanged.
+
+
+
+
+## 2026-11-29 exact-head R0.5 and archive regression verification
+
+Exact source head 208b2e0d06ce8a7448e01d2fcf38b674d58169a4 was verified
+by workflow [46250821541](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46250821541):
+- 245 Python regression tests passed, including the local heat-kernel total-derivative/current checks and the pinned PTUM.zip inventory test.
+- The four-trajectory two-scale smoke scan passed 4/4 with zero failed integrations.
+- The 11-grid bare-WKB UV audit, finite-band free-field IR/UV/grid convergence audit, and CLASS/Cobaya archive-inventory job all passed.
+- The manuscript built to 49 pages. The final LaTeX pass had zero Overfull hboxes, 87 Underfull hboxes, and no unresolved references/citations or final-pass LaTeX warnings.
+- The 100-row scan, targeted scan-convergence and paired full-grid convergence jobs were skipped because the homogeneous simulation source was unchanged.
+
+The PTUM.zip inventory test pins the inspected 6,248,335-byte archive
+to SHA-256 d9ba2321f7170b583082f733b14cfebf051a3a9062d6918a947ca5f3186ea4ac.
+It confirms 38 non-directory entries and no CLASS/Cobaya reproduction
+input candidates. The archive audit remains inventory-only and does not
+apply a patch, build CLASS, execute Cobaya, or reproduce a posterior.
+Gate 9 remains NOT MET. Gate 5 remains NOT MET. Gate 10 remains PARTIAL
+because 87 Underfull hboxes persist and the long scan jobs were skipped.
