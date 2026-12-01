@@ -7041,8 +7041,8 @@ def test_manuscript_exposes_each_sector_hilbert_tensor_and_transfer_pair():
         r"Q_\Phi^\nu",
         r"Q_{\rm SM}^\nu",
         r"eq:sm_hilbert_tensor",
-        r"H^\\dagger D^\\nu H+(D^\\nu H)^\\dagger H",
-        r"\\frac{\\mathcal{O}_{\\rm SM}}{\\Lambda}\\nabla^\\nu\\psi",
+        r"H^\dagger D^\nu H+(D^\nu H)^\dagger H",
+        r"\frac{\mathcal{O}_{\rm SM}}{\Lambda}\nabla^\nu\psi",
     ):
         assert expression in source
 
