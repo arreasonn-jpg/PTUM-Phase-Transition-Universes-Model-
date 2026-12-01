@@ -171,8 +171,158 @@ def validate_gauge_anomaly_cancellation():
     )
 
 
+SECTOR_HILBERT_TENSOR_ASSIGNMENTS = {
+    "Phi": ("canonical_kinetic", "V_eff"),
+    "psi": ("canonical_kinetic", "V_psi0", "U_PhiPsi", "U_psiH"),
+    "DM": ("canonical_kinetic", "m_chi2_chi2_over_2", "U_chi_r"),
+    "DE": ("canonical_kinetic", "W"),
+    "SM": (
+        "gauge_kinetic",
+        "Higgs_kinetic",
+        "chiral_fermion_kinetic",
+        "U_SM_Y",
+        "U_Y",
+    ),
+}
+
+SECTOR_TRANSFER_PAIRS = {
+    "waterfall_phi_psi": {
+        "interaction": "U_PhiPsi",
+        "assigned_sector": "psi",
+        "partner_sector": "Phi",
+        "derivative_field": "Phi",
+        "covariant_sector_coefficients": {
+            "psi": Fraction(-1, 1),
+            "Phi": Fraction(1, 1),
+        },
+        "homogeneous_time_coefficients": {
+            "psi": Fraction(1, 1),
+            "Phi": Fraction(-1, 1),
+        },
+        "current_mass_dimension": Fraction(5, 1),
+    },
+    "dark_matter_residual": {
+        "interaction": "U_chi_r",
+        "assigned_sector": "DM",
+        "partner_sector": "DE",
+        "derivative_field": "Phi_res",
+        "covariant_sector_coefficients": {
+            "DM": Fraction(-1, 1),
+            "DE": Fraction(1, 1),
+        },
+        "homogeneous_time_coefficients": {
+            "DM": Fraction(1, 1),
+            "DE": Fraction(-1, 1),
+        },
+        "current_mass_dimension": Fraction(5, 1),
+    },
+    "dimension_five_yukawa": {
+        "interaction": "U_Y",
+        "assigned_sector": "SM",
+        "partner_sector": "psi",
+        "derivative_field": "psi",
+        "covariant_sector_coefficients": {
+            "psi": Fraction(1, 1),
+            "SM": Fraction(-1, 1),
+        },
+        "homogeneous_time_coefficients": {
+            "psi": Fraction(-1, 1),
+            "SM": Fraction(1, 1),
+        },
+        "current_mass_dimension": Fraction(5, 1),
+    },
+    "higgs_portal": {
+        "interaction": "U_psiH",
+        "assigned_sector": "psi",
+        "partner_sector": "SM",
+        "derivative_field": "H",
+        "covariant_sector_coefficients": {
+            "psi": Fraction(-1, 1),
+            "SM": Fraction(1, 1),
+        },
+        "homogeneous_time_coefficients": {
+            "psi": Fraction(1, 1),
+            "SM": Fraction(-1, 1),
+        },
+        "current_mass_dimension": Fraction(5, 1),
+    },
+}
+
+
+def sector_transfer_audit():
+    """Machine-check the manuscript's classical action-sector bookkeeping.
+
+    This registry records the interaction assignment and the equal-and-
+    opposite covariant currents obtained by varying the same classical
+    action. It is not a replacement for the variational derivation and
+    does not demonstrate dynamical or quantum conservation.
+    """
+    assigned_interactions = {
+        "U_PhiPsi", "U_psiH", "U_chi_r", "U_Y"
+    }
+    assignment_counts = {
+        interaction: sum(
+            interaction in terms
+            for terms in SECTOR_HILBERT_TENSOR_ASSIGNMENTS.values()
+        )
+        for interaction in assigned_interactions
+    }
+    interactions = {}
+    for name, specification in SECTOR_TRANSFER_PAIRS.items():
+        covariant_sum = sum(
+            specification["covariant_sector_coefficients"].values(),
+            Fraction(0, 1),
+        )
+        homogeneous_sum = sum(
+            specification["homogeneous_time_coefficients"].values(),
+            Fraction(0, 1),
+        )
+        interactions[name] = {
+            **specification,
+            "covariant_pair_sum": covariant_sum,
+            "homogeneous_pair_sum": homogeneous_sum,
+            "current_dimension_five": (
+                specification["current_mass_dimension"] == Fraction(5, 1)
+            ),
+            "pairwise_conservation": (
+                covariant_sum == 0 and homogeneous_sum == 0
+            ),
+        }
+    return {
+        "scope": "classical_tree_level_action_sector_bookkeeping",
+        "sector_hilbert_tensor_assignments": SECTOR_HILBERT_TENSOR_ASSIGNMENTS,
+        "interaction_assignment_counts": assignment_counts,
+        "interaction_transfer_pairs": interactions,
+        "ordinary_sm_yukawa_internal_to_sm": True,
+        "dynamic_conservation_demonstrated": False,
+        "quantum_conservation_demonstrated": False,
+    }
+
+
+def validate_sector_transfer_audit():
+    """Require unique interaction assignment and exact opposite Q_i^nu pairs."""
+    audit = sector_transfer_audit()
+    expected_sectors = {"Phi", "psi", "DM", "DE", "SM"}
+    return (
+        set(audit["sector_hilbert_tensor_assignments"]) == expected_sectors
+        and all(
+            count == 1
+            for count in audit["interaction_assignment_counts"].values()
+        )
+        and set(audit["interaction_assignment_counts"]) == {
+            "U_PhiPsi", "U_psiH", "U_chi_r", "U_Y"
+        }
+        and len(audit["interaction_transfer_pairs"]) == 4
+        and all(
+            item["pairwise_conservation"] and item["current_dimension_five"]
+            for item in audit["interaction_transfer_pairs"].values()
+        )
+        and audit["ordinary_sm_yukawa_internal_to_sm"]
+    )
+
+
 def validate_action_registry():
-    """Return True only if gauge singlets and dimension-four Lagrangian terms check."""
+    """Check gauge invariance, dimensions, anomalies and classical sector bookkeeping."""
     hypercharge_ok = all(value == 0 for value in yukawa_hypercharge_residuals().values())
     nonabelian_ok = all(
         all(group_checks.values())
@@ -194,4 +344,5 @@ def validate_action_registry():
         and dimensions_ok
         and ptum_singlets_ok
         and validate_gauge_anomaly_cancellation()
+        and validate_sector_transfer_audit()
     )

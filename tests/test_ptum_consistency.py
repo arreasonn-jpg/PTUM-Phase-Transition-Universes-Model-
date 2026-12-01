@@ -6926,3 +6926,74 @@ def test_manuscript_abstract_remains_compact_for_journal_title_block():
     assert "not a first-principles account" in normalized
 
 
+
+def test_ptum_action_sector_transfer_pairs_cancel_with_exact_signature_signs():
+    from fractions import Fraction
+    from ptum_covariant_action import (
+        sector_transfer_audit,
+        validate_sector_transfer_audit,
+    )
+
+    audit = sector_transfer_audit()
+    assert validate_sector_transfer_audit()
+    assert set(audit["sector_hilbert_tensor_assignments"]) == {
+        "Phi", "psi", "DM", "DE", "SM"
+    }
+    assert audit["interaction_assignment_counts"] == {
+        "U_PhiPsi": 1,
+        "U_psiH": 1,
+        "U_chi_r": 1,
+        "U_Y": 1,
+    }
+    expected = {
+        "waterfall_phi_psi": (
+            {"psi": Fraction(-1), "Phi": Fraction(1)},
+            {"psi": Fraction(1), "Phi": Fraction(-1)},
+        ),
+        "dark_matter_residual": (
+            {"DM": Fraction(-1), "DE": Fraction(1)},
+            {"DM": Fraction(1), "DE": Fraction(-1)},
+        ),
+        "dimension_five_yukawa": (
+            {"psi": Fraction(1), "SM": Fraction(-1)},
+            {"psi": Fraction(-1), "SM": Fraction(1)},
+        ),
+        "higgs_portal": (
+            {"psi": Fraction(-1), "SM": Fraction(1)},
+            {"psi": Fraction(1), "SM": Fraction(-1)},
+        ),
+    }
+    for name, (covariant, homogeneous) in expected.items():
+        item = audit["interaction_transfer_pairs"][name]
+        assert item["covariant_sector_coefficients"] == covariant
+        assert item["homogeneous_time_coefficients"] == homogeneous
+        assert item["covariant_pair_sum"] == 0
+        assert item["homogeneous_pair_sum"] == 0
+        assert item["current_mass_dimension"] == Fraction(5)
+        assert item["current_dimension_five"]
+        assert item["pairwise_conservation"]
+    assert audit["ordinary_sm_yukawa_internal_to_sm"]
+    assert not audit["dynamic_conservation_demonstrated"]
+    assert not audit["quantum_conservation_demonstrated"]
+
+
+def test_manuscript_exposes_each_sector_hilbert_tensor_and_transfer_pair():
+    from pathlib import Path
+
+    source = " ".join(Path("main.tex").read_text(encoding="utf-8").split())
+    for expression in (
+        r"T^{\mu\nu}_{\rm DM}",
+        r"T^{\mu\nu}_{\rm DE}",
+        r"T_\psi^{\mu\nu}",
+        r"T_\Phi^{\mu\nu}",
+        r"T_{\rm SM}^{\mu\nu}",
+        r"Q_{\rm DM}^\nu",
+        r"Q_{\rm DE}^\nu",
+        r"Q_\psi^\nu",
+        r"Q_\Phi^\nu",
+        r"Q_{\rm SM}^\nu",
+        r"eq:sm_hilbert_tensor",
+    ):
+        assert expression in source
+
+
