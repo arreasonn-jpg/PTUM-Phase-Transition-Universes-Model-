@@ -553,7 +553,7 @@ Line numbers are deliberately not used (they shifted twice in this session); reg
 | 9 | Phase-shift table (Table 3) | Delta N 0.05/0.1/0.2/0.31 -> 0.23/0.45/0.89/1.40 deg | The derivation and the phase definition | NOT REPRODUCED with the patch and a peak-position definition (0.06-0.27 deg at DeltaN=0.1 and 0.18-0.89 deg at 0.31 vs table 0.45 and 1.40); definition in the text unspecified; S/N not recomputed (no Fisher code); S/N is linear in DeltaN (S4 about 15*DeltaN, HD about 30*DeltaN) |
 
 Not mapped (general statements): abstract, introduction status sentence, closing summary sentences.
-Clusters 1-5 need external code (CLASS, Cobaya, PolyChord, lattice, Fisher) and cannot be opened without it.
+Clusters 1-4 need external code (CLASS, Cobaya, PolyChord, lattice) and cannot be opened without it. Cluster 5 (Fisher) needs the authors' code for their numbers; the repository's own simplified computation (VERIFIED_CLAIMS.md X8-X12) is not a reproduction of them.
 Clusters 1-5 and the Table 3 row were classified from labels and snippets, not from reproduction.
 
 Update (2026-12-01): rows 1, 2, 3 and 9 were updated after the
