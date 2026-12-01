@@ -269,3 +269,45 @@ and does not check the isocurvature or transfer-function claims.
   the base run at ca329a1 succeeded. The archive-inventory job is
   skipped because PTUM.zip is not tracked, so no zip check ran.
   Green CI means the scripts ran and met their own asserts.
+
+## X8 - Fisher forecast of sigma(Delta N): own computation (2026-12-01)
+
+Status: computed here with the patched CLASS (v3.2.0 + class_patch).
+This is NOT a reproduction of the paper's 0.027 / 0.012.
+The paper does not state noise model (T vs P), foreground,
+delensing model, tau prior, Delta N fiducial or the "..." parameters.
+
+My assumptions (my choices, not from the paper):
+- fiducial 100 theta_s=1.0411, omega_b=0.02237, omega_cdm=0.12,
+  tau=0.0544, n_s=0.9649, ln10^10 A_s=3.044, Delta N=0,
+  N_ur=3.044, Y_He=0.2454 fixed, no w_DE;
+- spectra TT, TE, EE only; no BB, no lens reconstruction,
+  no foreground; l_min=30; f_sky 0.4 (S4), 0.5 (HD);
+- S4: the six channels of the paper, l<=5000, lensed;
+- HD: one channel (0.5 uK-arcmin, 0.35 arcmin), not four;
+- tau prior sigma=0.007; P noise = 2 x T noise in the base row;
+- central differences, except Delta N: one-sided because
+  Delta N >= 0 (forward 0.05/0.10/0.20, second-order 0.05/0.10).
+
+Results, sigma(Delta N), marginalised, five derivative variants:
+- S4 base (l<=5000): 0.0247-0.0260 (paper 0.027).
+  P noise = T noise: 0.0238-0.0251; no tau prior: 0.0247-0.0261.
+- S4 with l<=3000: 0.0449-0.0462 (factor ~1.8 larger).
+- HD lensless l<=20000: 0.0153-0.0160 (same at 12000).
+- HD lensed l<=12000: 0.0128-0.0142 (paper 0.012); spread ~10%.
+- S4 unmarginalised: 0.0031 (strong degeneracy with the rest).
+- Derivative checks: n_s step 0.005 vs 0.01 relative L2
+  difference 3e-4 (7.6e-6 for l>1000); Delta N derivative
+  f.05 vs f.20 differ by 1.4%.
+
+Not measured / not claimed:
+- HD with four channels, lensed l<=20000, foreground, delensing,
+  Y_He varied, fiducial Delta N != 0.
+- Lensed l_max=20000 does not run on this 4 GB machine:
+  buf_dxx request ~5.04 GB (printed size is %d, wrapped mod 2^32);
+  l_scalar_max = l_max + delta_l_max (default 500).
+- Linearised Delta N=0.1 over sigma is 3.9 (S4); the paper's
+  2.8 / 5.2 use an unstated definition. No reconciliation claimed.
+- The sigma values are optimistic lower bounds under these
+  assumptions; the paper's 95% limit convention is not applied.
+Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
