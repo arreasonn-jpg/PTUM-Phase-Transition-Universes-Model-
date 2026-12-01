@@ -236,3 +236,36 @@ No independent resampling; no physics validation of the patch.
 - No PolyChord file among 249 yaml/py/sh/md/log/txt files of the
   author's directory (CLASS source trees excluded); only mcmc
   samplers in 26 input.yaml files.
+
+## X7 - Lattice prototype: what the tests measure (2026-12-01)
+
+Code-consistency checks only. This is not a physics verification
+and does not check the isocurvature or transfer-function claims.
+
+- 26 of 282 collected tests match "lattice or wall or twofield";
+  all pass locally (281 passed, 1 skipped overall). By test name,
+  at least five check manuscript wording or a JSON artifact, not
+  numerics.
+- Homogeneous limit (4^3 grid, V0=1e56, tau in [0, 0.03]):
+  run_lattice_waterfall agrees with run_simulation to rtol 5e-8 in
+  Phi, Phi_dot, psi, psi_dot and H (asserted; integrators at rtol
+  1e-10). The two-field lattice agrees with the one-field lattice
+  to rtol 2e-8.
+- Independence: both lattice modules import dveff_dphi,
+  meff_sq_psi and veff_phi from ptum_task1_simulation, so the
+  potential is shared. The lattice rhs is written separately from
+  _dimensionless_rhs_with_scales. Only the lattice rhs was read
+  (Hubble from the summed energy, Phi force with mean(psi^2), psi
+  equation with Laplacian/a^2); the task1 rhs was not read.
+- Two-field lattice, 4^3, tau in [0, 0.02]: the test asserts a
+  rhs energy-balance residual < 1e-10 and an integrated continuity
+  residual < 1e-6. The code itself keeps
+  time_integrated_energy_conservation_demonstrated False. The
+  measured residual values were not printed.
+- Scope flags asserted by the tests: caller-supplied classical
+  fields, no vacuum subtraction or renormalization, no metric
+  perturbations, volume-averaged FRW source, no continuum limit.
+- CI: PR head 57f5b6d had 8 jobs pass and 2 skipped (conditional);
+  the base run at ca329a1 succeeded. The archive-inventory job is
+  skipped because PTUM.zip is not tracked, so no zip check ran.
+  Green CI means the scripts ran and met their own asserts.
