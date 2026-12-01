@@ -302,7 +302,8 @@ Results, sigma(Delta N), marginalised, five derivative variants:
 
 Not measured / not claimed:
 - HD with four channels, lensed l<=20000, foreground, delensing,
-  Y_He varied; fiducial Delta N != 0 only for S4 (see X9).
+  Y_He varied for S4 only (see X10); fiducial Delta N != 0
+  only for S4 (see X9).
 - Lensed l_max=20000 does not run on this 4 GB machine:
   buf_dxx request ~5.04 GB (printed size is %d, wrapped mod 2^32);
   l_scalar_max = l_max + delta_l_max (default 500).
@@ -341,3 +342,43 @@ Not measured: HD at Delta N = 0.1, four-channel HD, foreground,
 delensing, Y_He varied. 0.1/0.0257 = 3.9 is a plain ratio, not the
 paper's S/N (definition not stated there); no reconciliation claimed.
 Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
+
+## X10 - Fisher sigma(Delta N): Y_He treatment, S4 (2026-12-01)
+
+Same assumptions as X8 (fiducial Delta N = 0, S4, l<=5000, lensed,
+TT/TE/EE, tau prior 0.007), only the helium fraction treatment varies.
+Own computation; not a reproduction of the paper (it does not state
+how Y_He is treated).
+
+sigma(Delta N), marginalised, forward 0.05 / second-order 0.05 derivative:
+- Y_He fixed 0.2454 (X8): 0.0254 / 0.0247
+- Y_He free, no prior: 0.1194 / 0.0931
+- Y_He free, prior 0.01: 0.0911 / 0.0774
+- Y_He free, prior 0.003: 0.0454 / 0.0429
+- free Y_He: sigma(Y_He) 0.0071, corr(Y_He, Delta N) = -0.964;
+  the two derivative variants differ by up to 25% here (step of the
+  Y_He derivative, +-0.005, not tested)
+- BBN-consistent (CLASS table sBBN_2017.dat, PArthENoPE v1.2):
+  0.0215 / 0.0210, about 15% below the fixed-Y_He value.
+
+BBN-consistent check:
+- table Y(Delta N=0) = 0.24537, Y(0.1) = 0.24670 vs CLASS log
+  0.2454 and 0.2467 (Delta N enters CLASS BBN through Omega_r);
+- table derivatives at omega_b = 0.02237: dY/domega_b = 0.397,
+  dY/dDeltaN = 0.01338 (spline) / 0.01334 (secant);
+- linear link and direct CLASS runs (YHe = BBN, 5 runs) give the
+  same sigma (0.0215 / 0.0210); derivative differences <= 0.6%
+  (omega_b link: 0.3% for l>1000); bbn_fid vs fid relative L2 5e-6.
+- the BBN link through omega_b alone changes sigma by 0.4%; the
+  link through Delta N gives the 15%.
+
+Reading (hypothesis, not tested): Y_He rising with Delta N makes the
+damping tail respond to Delta N additionally, which partly lifts the
+degeneracy.
+
+Not measured: HD with BBN link or free Y_He, fiducial Delta N = 0.1
+with BBN, four-channel HD, foreground, delensing. The BBN table
+assumes a neutron lifetime of 880.2 s and N_eff = 3.046 convention
+(CLASS handles the 3.044 offset through Delta N_eff = N_eff,bbn - 3.046).
+Files: fisher_forecast_runs/ (paths hard-coded, not run in CI;
+the analysis scripts hard-code the linear-link constants).

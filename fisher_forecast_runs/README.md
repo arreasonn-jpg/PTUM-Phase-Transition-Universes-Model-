@@ -21,3 +21,13 @@ Added 2026-12-01 (fiducial Delta N = 0.1, S4 only):
 - fa3_results.txt: output
 Run from the repository root. The derivative_runs.sh now calls the
 repository copy of the setup script; output paths stay in /tmp.
+
+Added 2026-12-01 (Y_He treatment, S4, X10):
+- ptum_fisher_yhe_setup.py (was /tmp/fr4.py): 2 runs yhe_p/yhe_m
+- ptum_fisher_bbn_setup.py (was /tmp/fr5.py): 5 runs with YHe = BBN
+- ptum_fisher_yhe_analysis.py (was /tmp/fa4.py): fixed/free/prior
+- ptum_fisher_bbn_table_analysis.py (was /tmp/fa5.py): BBN table link
+- ptum_fisher_bbn_direct_analysis.py (was /tmp/fa6.py): direct check
+- fa4/fa5/fa6_results.txt: outputs
+These need the /tmp/fr/s4 runs of the derivative setup first
+(derivative_runs.sh deletes /tmp/fr, so run these afterwards).
