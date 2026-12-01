@@ -450,7 +450,7 @@ Measured:
 - 20 random NON-diagonal vierbeins at a point (e = 1 + 0.3 N(0,1), first derivatives 0.3 N(0,1), seed 12345). omega_{mu ab} = eta_ac e^c_nu nabla_mu e_b^nu is antisymmetric to 2.6e-13.
 - Covariant constancy d_mu g^nu + Gamma^nu_{mu l} g^l + [Omega_mu, g^nu] = 0 with Omega = -1/4 omega g^{ab} (Eq. sm_spinor_derivative): worst residual 1.9e-12 (scale of d g >= 0.51). Negative control Omega = +1/4: smallest worst-case residual 1.6.
 - Omega^dagger g0 + g0 Omega = 0 (psibar psi invariance): residual 0.
-- Non-abelian: for D = d - i g W^I t^I, [D_mu,D_nu] = -i g F^I t^I with F^I = d_mu W_nu^I - d_nu W_mu^I + g f^{IJK} W^J W_nu^K sign +. Random W, dW, g = 0.65: SU(2) residual 1.1e-16, SU(3) 3.3e-16. Opposite sign: 0.69 and 1.46.
+- Non-abelian: for D = d - i g W^I t^I, [D_mu,D_nu] = -i g F^I t^I with F^I = d_mu W_nu^I - d_nu W_mu^I + g f^{IJK} W_mu^J W_nu^K (sign +). Random W, dW, g = 0.65: SU(2) residual 1.1e-16, SU(3) 3.3e-16. Opposite sign: 0.69 and 1.46.
 - Structure constants computed from the generators: SU(2) = Levi-Civita (epsilon^{IJK} of the text); SU(3) f123 = 1, f147 = 0.5, f458 = sqrt(3)/2 (standard values; the text does not define f^{ABC}).
 Supersedes, for the connection only, the earlier statement that the spin-connection sign and off-diagonal components were not checked.
 NOT checked: the fermion action and its stress tensor, curvature (second derivatives), the g'B-H coupling, representation content beyond the generators, quantum effects.
