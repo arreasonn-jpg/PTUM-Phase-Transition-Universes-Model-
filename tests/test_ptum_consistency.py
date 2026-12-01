@@ -6920,8 +6920,9 @@ def test_manuscript_abstract_remains_compact_for_journal_title_block():
     start = source.index(r"\abstract{")
     end = source.index("} % abstract", start)
     abstract = source[start:end]
+    normalized = " ".join(abstract.split())
     assert len(abstract) < 2600
-    assert "not been independently reproduced" in abstract
-    assert "not a first-principles account" in abstract
+    assert "not been independently reproduced" in normalized
+    assert "not a first-principles account" in normalized
 
 
