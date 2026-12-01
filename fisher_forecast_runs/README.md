@@ -37,3 +37,9 @@ Added 2026-12-01 (Y_He treatment, HD single channel, X11):
 - ptum_fisher_hd_yhe_analysis.py (was /tmp/fa7.py)
 - fa7_results.txt: output
 Needs the /tmp/fr/hd12 runs of the derivative setup first.
+
+Added 2026-12-01 (HD lensed l<=14000, X12):
+- ptum_fisher_hd14_setup.py (was /tmp/fr7.py): 16 runs in /tmp/fr/hd14
+  (no n_s second-step runs, unlike the 12000 set which has 18)
+- ptum_fisher_hd14_analysis.py (was /tmp/fa8.py): needs /tmp/fr/hd12 too
+- fa8_results.txt: output

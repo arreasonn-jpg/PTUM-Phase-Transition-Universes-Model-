@@ -414,6 +414,30 @@ the BBN-consistent (0.0107-0.0113) and the fixed-Y_He (0.0128-0.0135)
 values. The paper does not state its Y_He treatment, channel set or
 delensing; no reproduction or contradiction is claimed.
 
-Not measured: four-channel HD, lensed l<=20000 (memory), fiducial
+Not measured: four-channel HD, lensed l<=20000 (memory; 14000: see X12), fiducial
 Delta N = 0.1 for HD, foreground, delensing.
+Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
+
+## X12 - Fisher sigma(Delta N): HD single channel, lensed l<=14000 (2026-12-01)
+
+Same setup as the HD row of X8 (one channel 0.5 uK-arcmin / 0.35 arcmin,
+f_sky 0.5, Y_He fixed 0.2454, fiducial Delta N = 0, TT/TE/EE, tau prior
+0.007, l_min 30), CLASS run with l_max_scalars = 14000 (16 runs, 13-38 s
+each, under the 3.4 GB address-space limit; the n_s second-step runs of
+the 12000 set were not repeated). Own computation, not a reproduction.
+
+sigma(Delta N) for five derivative variants (f.05 f.10 f.20 q.05 q.10):
+- 12000 set, l<=12000: 0.0135 0.0142 0.0141 0.0128 0.0142
+- 14000 set, l<=12000: 0.0135 0.0141 0.0141 0.0128 0.0142
+- 14000 set, l<=14000: 0.0135 0.0141 0.0141 0.0128 0.0141
+
+Reading: raising l_max from 12000 to 14000 changes sigma by less than 1%
+at four digits in this model. The fiducial spectra of the two sets differ
+by 2.0e-7 (relative L2, l<=12000) and the q.05 Delta N derivative by
+3.7e-5, so delta_l_max does not matter here.
+
+Not measured: lensed l<=20000 (buf_dxx would need ~5 GB, see X8), so no
+statement about the paper's setup; Y_He free / BBN-consistent at 14000;
+four channels; foreground; delensing. The lensless 12000 -> 20000 result
+of X8 is not evidence for the lensed case.
 Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
