@@ -302,7 +302,7 @@ Results, sigma(Delta N), marginalised, five derivative variants:
 
 Not measured / not claimed:
 - HD with four channels, lensed l<=20000, foreground, delensing,
-  Y_He varied, fiducial Delta N != 0.
+  Y_He varied; fiducial Delta N != 0 only for S4 (see X9).
 - Lensed l_max=20000 does not run on this 4 GB machine:
   buf_dxx request ~5.04 GB (printed size is %d, wrapped mod 2^32);
   l_scalar_max = l_max + delta_l_max (default 500).
@@ -310,4 +310,34 @@ Not measured / not claimed:
   2.8 / 5.2 use an unstated definition. No reconciliation claimed.
 - The sigma values are optimistic lower bounds under these
   assumptions; the paper's 95% limit convention is not applied.
+Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
+\n
+## X9 - Fisher sigma(Delta N): fiducial Delta N = 0.1, S4 (2026-12-01)
+
+Same assumptions as X8, only the fiducial Delta N moved from 0 to 0.1
+(other parameters unchanged). S4, l<=5000, lensed, 17 CLASS runs.
+Delta N derivative: four variants (central +-0.05, central +-0.1,
+forward 0.05, backward 0.05).
+
+sigma(Delta N), marginalised (Delta N = 0.1 fiducial):
+- base: 0.0251-0.0258 (Delta N = 0: 0.0247-0.0260)
+- P noise = T noise: 0.0243-0.0249 (0: 0.0238-0.0251)
+- no tau prior: 0.0251-0.0261 (0: 0.0247-0.0261)
+- l<=3000: 0.0453-0.0457 (0: 0.0449-0.0462)
+- unmarginalised: 0.0031 (same as at Delta N = 0)
+
+Derivative checks (relative L2, all l / l>1000):
+- forward vs backward at 0.1: 1.8% / 1.3%
+- central 0.05 vs central 0.1: 0.9% / 0.2%
+- derivative at 0.1 vs at 0: 2.9% / 2.0%
+
+Reading: within these assumptions sigma(Delta N) for S4 does not depend
+on the fiducial between 0 and 0.1 beyond the ~5% derivative-variant
+spread; the pre-set 10% threshold was not reached. Mild nonlinearity
+is measurable in the derivative. This is a Gaussian (Fisher)
+statement, not a statement about the posterior shape.
+
+Not measured: HD at Delta N = 0.1, four-channel HD, foreground,
+delensing, Y_He varied. 0.1/0.0257 = 3.9 is a plain ratio, not the
+paper's S/N (definition not stated there); no reconciliation claimed.
 Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
