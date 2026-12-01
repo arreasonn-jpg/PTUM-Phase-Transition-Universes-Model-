@@ -31,3 +31,9 @@ Added 2026-12-01 (Y_He treatment, S4, X10):
 - fa4/fa5/fa6_results.txt: outputs
 These need the /tmp/fr/s4 runs of the derivative setup first
 (derivative_runs.sh deletes /tmp/fr, so run these afterwards).
+
+Added 2026-12-01 (Y_He treatment, HD single channel, X11):
+- ptum_fisher_hd_yhe_setup.py (was /tmp/fr6.py): 7 runs in /tmp/fr/hd12
+- ptum_fisher_hd_yhe_analysis.py (was /tmp/fa7.py)
+- fa7_results.txt: output
+Needs the /tmp/fr/hd12 runs of the derivative setup first.

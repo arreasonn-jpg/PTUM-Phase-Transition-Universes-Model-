@@ -302,7 +302,7 @@ Results, sigma(Delta N), marginalised, five derivative variants:
 
 Not measured / not claimed:
 - HD with four channels, lensed l<=20000, foreground, delensing,
-  Y_He varied for S4 only (see X10); fiducial Delta N != 0
+  Y_He varied: S4 in X10, HD in X11; fiducial Delta N != 0
   only for S4 (see X9).
 - Lensed l_max=20000 does not run on this 4 GB machine:
   buf_dxx request ~5.04 GB (printed size is %d, wrapped mod 2^32);
@@ -376,9 +376,44 @@ Reading (hypothesis, not tested): Y_He rising with Delta N makes the
 damping tail respond to Delta N additionally, which partly lifts the
 degeneracy.
 
-Not measured: HD with BBN link or free Y_He, fiducial Delta N = 0.1
+Not measured here (HD Y_He: see X11): fiducial Delta N = 0.1
 with BBN, four-channel HD, foreground, delensing. The BBN table
 assumes a neutron lifetime of 880.2 s and N_eff = 3.046 convention
 (CLASS handles the 3.044 offset through Delta N_eff = N_eff,bbn - 3.046).
 Files: fisher_forecast_runs/ (paths hard-coded, not run in CI;
 the analysis scripts hard-code the linear-link constants).
+
+## X11 - Fisher sigma(Delta N): Y_He treatment, HD single channel (2026-12-01)
+
+Same method as X10 applied to the HD set: lensed l<=12000, ONE channel
+(0.5 uK-arcmin, 0.35 arcmin; the paper uses four), f_sky 0.5,
+fiducial Delta N = 0, TT/TE/EE, tau prior 0.007, l_min 30.
+Own computation; not a reproduction of the paper's 0.012.
+
+sigma(Delta N), forward 0.05 / second-order 0.05 derivative:
+- Y_He fixed 0.2454: 0.0135 / 0.0128 (reproduces the earlier HD row)
+- Y_He free, no prior: 0.0673 / 0.0462
+- Y_He free, prior 0.01: 0.0614 / 0.0440
+- Y_He free, prior 0.003: 0.0386 / 0.0324
+- free Y_He: sigma(Y_He) 0.0033, corr(Y_He, Delta N) = -0.961;
+  the two derivative variants differ by up to 45% here, so only
+  intervals are given for the free rows (Y_He derivative step
+  +-0.005 not tested)
+- BBN-consistent, linear link: 0.0112 / 0.0107
+- BBN-consistent, direct CLASS runs (YHe = BBN, 5 runs): 0.0113 / 0.0107
+  about 16% below the fixed-Y_He value (S4: 15%).
+
+Checks: linked vs direct Delta N derivative relative L2 0.6% / 0.2%
+(all l); bbn_fid vs fid 5.0e-6. These numbers equal the S4 ones to
+three digits; probable reason (not tested): the L2 norm uses raw C_l
+and is dominated by l ~ 1000-3000, common to both sets.
+The linear-link constants come from the BBN table (X10).
+
+Reading: in this single-channel model the paper's 0.012 lies between
+the BBN-consistent (0.0107-0.0113) and the fixed-Y_He (0.0128-0.0135)
+values. The paper does not state its Y_He treatment, channel set or
+delensing; no reproduction or contradiction is claimed.
+
+Not measured: four-channel HD, lensed l<=20000 (memory), fiducial
+Delta N = 0.1 for HD, foreground, delensing.
+Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
