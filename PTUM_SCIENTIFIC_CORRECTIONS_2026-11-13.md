@@ -3654,3 +3654,18 @@ four sector-current expressions.
 The check is algebraic and conditional on the declared Hilbert split.
 It does not evolve the SM fields or establish dynamical conservation.
 Gate 3 remains PARTIAL.
+
+
+## 2026-12-01 extended classical spatial-refinement ladder
+
+The two-field classical lattice convergence audit now extends its
+fixed-box spatial ladder through \(N=192\), adding \(N=128,160,192\).
+The acceptance logic requires a complete 11-profile ladder, three
+successive finest adjacent pairs within the unchanged 2% threshold,
+and positive finite observed-order estimates on the finest triplet.
+Coarse-pair failures remain visible.
+
+This extension is a numerical-method check only. It does not supply a
+quantum vacuum, renormalization, backreaction, rescattering, or a
+continuum-limit proof. Gate 5 remains NOT MET until the exact-head
+artifact is reviewed and the missing physical ingredients are supplied.

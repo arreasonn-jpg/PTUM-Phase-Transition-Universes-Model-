@@ -2290,3 +2290,14 @@ complex Higgs variations.
 This strengthens the classical algebraic bookkeeping only. It is not
 an independent full-sector numerical conservation proof and adds no
 quantum, reheating, or relic-abundance result. Gate 3 remains PARTIAL.
+
+
+## 2026-12-01 extended spatial-ladder boundary
+
+The classical two-field spatial ladder now includes \(N=128,160,192\).
+The new fine-window criterion is deliberately stricter: all three final
+adjacent comparisons and a positive observed-order estimate on the finest
+triplet are required, while coarse failures remain reported.
+
+No continuum, quantum, or physical ensemble claim follows from this
+finite-cutoff classical refinement. Gate 5 remains NOT MET.

@@ -5284,9 +5284,10 @@ are both reported; neither is a convergence or conservation proof.
 A separate numerical-method audit varies the spatial grid at fixed
 box size, periodic-volume replication at fixed lattice spacing, the maximum
 internal solver step, solver tolerances, and output sampling. The spatial
-ladder extends through $N=96$; the complete coarse-grid ladder is reported
-separately from the finest two adjacent comparisons, so unresolved coarse
-pairs are not hidden by a fine-grid result. The solver-tolerance ladder uses
+ladder extends through $N=192$, adding $N=128,160,192$ above the
+previous $N=96$ ceiling. The complete coarse-grid ladder is reported
+separately from the finest three adjacent comparisons, so unresolved
+coarse pairs are not hidden by a fine-grid result. The solver-tolerance ladder uses
 a longer $2\,\mu^{-1}$ interval and is marked unresolved unless accepted-step
 or RHS-evaluation counts show that adaptive error control was exercised.
 Incomplete profile ladders cannot be classified as passing. The

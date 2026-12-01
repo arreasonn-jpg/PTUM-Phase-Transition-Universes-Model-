@@ -6871,6 +6871,55 @@ def test_twofield_lattice_convergence_audit_claims_remain_classical_only():
     assert "classical phase-sensitivity ensemble" in normalized
     assert "not a quantum vacuum ensemble" in normalized
 
+def test_spatial_asymptotic_refinement_requires_complete_fine_window():
+    from ptum_twofield_lattice_convergence import (
+        SPATIAL_FINE_PAIR_COUNT,
+        SPATIAL_GRID_SIZES,
+        _spatial_asymptotic_refinement_supported,
+    )
+
+    assert SPATIAL_GRID_SIZES[-3:] == (128, 160, 192)
+    assert SPATIAL_FINE_PAIR_COUNT == 3
+    profiles = [{} for _ in SPATIAL_GRID_SIZES]
+    comparisons = [
+        {"within_declared_threshold": False}
+        for _ in range(len(SPATIAL_GRID_SIZES) - SPATIAL_FINE_PAIR_COUNT - 1)
+    ] + [
+        {"within_declared_threshold": True}
+        for _ in range(SPATIAL_FINE_PAIR_COUNT)
+    ]
+    orders = [{
+        "observed_order_from_adjacent_differences": {
+            "rho_over_scale": 1.0,
+            "wall_area_density_over_mu": 1.5,
+        }
+    }]
+    assert _spatial_asymptotic_refinement_supported(
+        profiles,
+        comparisons,
+        orders,
+        expected_profile_count=len(SPATIAL_GRID_SIZES),
+    )
+    assert not _spatial_asymptotic_refinement_supported(
+        profiles[:-1],
+        comparisons[:-1],
+        orders,
+        expected_profile_count=len(SPATIAL_GRID_SIZES),
+    )
+    assert not _spatial_asymptotic_refinement_supported(
+        profiles,
+        comparisons[:-1] + [{"within_declared_threshold": False}],
+        orders,
+        expected_profile_count=len(SPATIAL_GRID_SIZES),
+    )
+    assert not _spatial_asymptotic_refinement_supported(
+        profiles,
+        comparisons,
+        [{"observed_order_from_adjacent_differences": {"rho_over_scale": 0.0}}],
+        expected_profile_count=len(SPATIAL_GRID_SIZES),
+    )
+
+
 def test_twofield_convergence_ladder_requires_complete_expected_profile_count():
     from ptum_twofield_lattice_convergence import _ladder_passes
 

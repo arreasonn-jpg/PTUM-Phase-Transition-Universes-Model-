@@ -38,6 +38,8 @@ DIAGNOSTIC_KEYS = (
 FINAL_KEYS = DIAGNOSTIC_KEYS
 RELATIVE_CHANGE_THRESHOLD = 0.02
 VOLUME_REPLICATION_THRESHOLD = 1.0e-8
+SPATIAL_GRID_SIZES = (8, 12, 16, 24, 32, 48, 64, 96, 128, 160, 192)
+SPATIAL_FINE_PAIR_COUNT = 3
 
 
 def build_classical_initial_fields(
@@ -298,6 +300,42 @@ def _pairwise_comparisons(
     return comparisons
 
 
+def _spatial_asymptotic_refinement_supported(
+    profiles: list[dict[str, Any]],
+    comparisons: list[dict[str, Any]],
+    order_estimates: list[dict[str, Any]],
+    *,
+    expected_profile_count: int,
+    finest_pair_count: int = SPATIAL_FINE_PAIR_COUNT,
+) -> bool:
+    """Require a complete ladder and a resolved finest adjacent-pair window."""
+    if (
+        len(profiles) != expected_profile_count
+        or len(comparisons) != max(0, expected_profile_count - 1)
+        or finest_pair_count < 2
+        or len(comparisons) < finest_pair_count
+        or not order_estimates
+    ):
+        return False
+    if not all(
+        item.get("within_declared_threshold") is True
+        for item in comparisons[-finest_pair_count:]
+    ):
+        return False
+    finest_order_map = order_estimates[-1].get(
+        "observed_order_from_adjacent_differences", {}
+    )
+    return bool(
+        finest_order_map
+        and all(
+            isinstance(value, (int, float))
+            and np.isfinite(value)
+            and value > 0.0
+            for value in finest_order_map.values()
+        )
+    )
+
+
 def _public_profile(profile: dict[str, Any]) -> dict[str, Any]:
     return {key: value for key, value in profile.items() if key != "_histories"}
 
@@ -358,7 +396,7 @@ def build_twofield_lattice_convergence_report(
 
     spatial = [
         execute("spatial_refinement", n=n, box=8.0)
-        for n in (8, 12, 16, 24, 32, 48, 64, 96)
+        for n in SPATIAL_GRID_SIZES
     ]
     volume = [
         execute("periodic_volume_replication", n=n, box=float(n))
@@ -483,7 +521,9 @@ def build_twofield_lattice_convergence_report(
         + tolerance_valid + sampling_valid + ensemble_valid
     )
     spatial_all_pairs_pass = _ladder_passes(
-        spatial_valid, spatial_pairs, expected_profile_count=8
+        spatial_valid,
+        spatial_pairs,
+        expected_profile_count=len(SPATIAL_GRID_SIZES),
     )
     spatial_finest_two_pairs_pass = bool(
         len(spatial_pairs) >= 2
@@ -501,11 +541,18 @@ def build_twofield_lattice_convergence_report(
             for value in finest_order_map.values()
         )
     )
-    spatial_asymptotic_refinement_supported = bool(
-        len(spatial_valid) == 8
-        and len(spatial_pairs) == 7
-        and spatial_finest_two_pairs_pass
-        and finest_order_available
+    spatial_finest_three_pairs_pass = bool(
+        len(spatial_pairs) >= SPATIAL_FINE_PAIR_COUNT
+        and all(
+            item["within_declared_threshold"]
+            for item in spatial_pairs[-SPATIAL_FINE_PAIR_COUNT:]
+        )
+    )
+    spatial_asymptotic_refinement_supported = _spatial_asymptotic_refinement_supported(
+        spatial_valid,
+        spatial_pairs,
+        spatial_order_estimates,
+        expected_profile_count=len(SPATIAL_GRID_SIZES),
     )
     volume_replication_pass = _ladder_passes(
         volume_valid, volume_pairs, expected_profile_count=5
@@ -555,11 +602,17 @@ def build_twofield_lattice_convergence_report(
                 len(spatial_pairs) > 0 and spatial_pairs[-1]["within_declared_threshold"]
             ),
             "finest_two_adjacent_pairs_within_2pct_threshold": spatial_finest_two_pairs_pass,
+            "finest_three_adjacent_pairs_within_2pct_threshold": spatial_finest_three_pairs_pass,
             "finest_triplet_observed_orders_all_positive_and_available": finest_order_available,
             "asymptotic_refinement_supported_on_finest_triplet": spatial_asymptotic_refinement_supported,
-            "finest_refinement_grid_sizes": [48, 64, 96] if len(spatial_valid) == 8 else [],
+            "requested_grid_sizes": list(SPATIAL_GRID_SIZES),
+            "finest_refinement_grid_sizes": (
+                list(SPATIAL_GRID_SIZES[-SPATIAL_FINE_PAIR_COUNT:])
+                if len(spatial_valid) == len(SPATIAL_GRID_SIZES) else []
+            ),
             "coarse_adjacent_pairs_not_within_2pct_threshold_count": sum(
-                not item["within_declared_threshold"] for item in spatial_pairs[:-2]
+                not item["within_declared_threshold"]
+                for item in spatial_pairs[:-SPATIAL_FINE_PAIR_COUNT]
             ),
             "continuum_limit_demonstrated": False,
         },

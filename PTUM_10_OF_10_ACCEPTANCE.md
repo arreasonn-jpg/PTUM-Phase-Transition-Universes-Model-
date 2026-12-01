@@ -3377,3 +3377,21 @@ against the explicit \(Q_i^\nu\) expressions in main.tex.
 This is still an exact algebraic audit of the declared classical action
 split, not a substitute for an independent full variational derivation
 or a numerical full-sector conservation study. Gate 3 remains **PARTIAL**.
+
+
+## 2026-12-01 spatial ladder extension (results pending exact-head CI)
+
+The classical fixed-box spatial-refinement ladder has been extended from
+\(N\le96\) to
+\(N=(8,12,16,24,32,48,64,96,128,160,192)\). The audit now requires a
+complete 11-profile ladder, the final three adjacent comparisons to
+satisfy the predeclared 2% threshold, and positive finite observed-order
+estimates from the finest triplet \((128,160,192)\) before recording
+asymptotic fine-grid support. Coarse comparisons remain reported and are
+not discarded.
+
+This is still a short-time, finite-cutoff, caller-seeded classical
+calculation. The extension is not a quantum waterfall, a continuum
+limit, or a physical ensemble result. Gate 5 remains **NOT MET** pending
+the exact-head numerical artifact and the separate quantum/backreaction
+requirements.
