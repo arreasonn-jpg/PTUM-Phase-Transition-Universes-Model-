@@ -2277,3 +2277,16 @@ dimension or duplicate Hilbert assignment is rejected.
 This is an exact-rational algebraic consistency layer only. It does not
 independently derive the full vierbein variation, evolve SM fields, or
 prove dynamical/quantum conservation. Gate 3 remains PARTIAL.
+
+
+## 2026-12-01 exact interaction-gradient claim boundary
+
+The action registry now differentiates the four declared interaction
+monomials and checks the exact rational coefficients and residual field
+powers in every transfer-current component. Source regressions compare
+these results with the displayed \(Q_i^\nu\) equations, including both
+complex Higgs variations.
+
+This strengthens the classical algebraic bookkeeping only. It is not
+an independent full-sector numerical conservation proof and adds no
+quantum, reheating, or relic-abundance result. Gate 3 remains PARTIAL.

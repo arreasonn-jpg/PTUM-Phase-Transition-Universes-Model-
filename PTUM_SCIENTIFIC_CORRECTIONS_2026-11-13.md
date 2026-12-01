@@ -3639,3 +3639,18 @@ displayed Hilbert-sector current in the manuscript.
 The audit and regressions remain a symbolic bookkeeping check. They do
 not replace the independent action variation or demonstrate numerical
 full-sector conservation. Gate 3 remains PARTIAL.
+
+
+## 2026-12-01 exact interaction-gradient coefficients
+
+The transfer-current audit now differentiates each interaction monomial
+using exact rational prefactors. It reproduces the factors \(1\), \(2\),
+\(1\), and \(1/2\) for the \(\Phi\)--\(\psi\), DM--residual, dimension-five
+Yukawa, and two independent complex Higgs-portal variations, respectively.
+The differentiated monomial powers and the assigned/partner current
+coefficients are recorded explicitly and checked against the manuscript's
+four sector-current expressions.
+
+The check is algebraic and conditional on the declared Hilbert split.
+It does not evolve the SM fields or establish dynamical conservation.
+Gate 3 remains PARTIAL.

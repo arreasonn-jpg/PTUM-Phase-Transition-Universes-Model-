@@ -6983,12 +6983,33 @@ def test_ptum_action_sector_transfer_pairs_cancel_with_exact_signature_signs():
         assert item["covariant_pair_sum"] == 0
         assert item["homogeneous_pair_sum"] == 0
         assert item["pairwise_conservation"]
-        assert all(
-            component["potential_derivative_mass_dimension"] == Fraction(3)
-            and component["field_gradient_mass_dimension"] == Fraction(2)
-            and component["current_mass_dimension"] == Fraction(5)
-            for component in item["current_components"]
-        )
+        expected_component_data = {
+            "waterfall_phi_psi": {
+                "Phi": (Fraction(1), {"Phi": 1, "psi": 2}),
+            },
+            "dark_matter_residual": {
+                "Phi_res": (Fraction(2), {"chi": 2, "Phi_res": 1}),
+            },
+            "dimension_five_yukawa": {
+                "psi": (Fraction(1), {"O_SM": 1}),
+            },
+            "higgs_portal": {
+                "H": (Fraction(1, 2), {"psi": 2, "H_dagger": 1}),
+                "H_dagger": (Fraction(1, 2), {"psi": 2, "H": 1}),
+            },
+        }
+        for component in item["current_components"]:
+            field = component["derivative_field"]
+            derivative_factor, derivative_powers = expected_component_data[name][field]
+            assert component["derivative_coefficient_factor"] == derivative_factor
+            assert component["derivative_monomial_powers"] == derivative_powers
+            assert component["covariant_assigned_sector_coefficient_factor"] == -derivative_factor
+            assert component["covariant_partner_sector_coefficient_factor"] == derivative_factor
+            assert component["homogeneous_assigned_sector_coefficient_factor"] == derivative_factor
+            assert component["homogeneous_partner_sector_coefficient_factor"] == -derivative_factor
+            assert component["potential_derivative_mass_dimension"] == Fraction(3)
+            assert component["field_gradient_mass_dimension"] == Fraction(2)
+            assert component["current_mass_dimension"] == Fraction(5)
     assert audit["ordinary_sm_yukawa_internal_to_sm"]
     assert not audit["dynamic_conservation_demonstrated"]
     assert not audit["quantum_conservation_demonstrated"]
@@ -7043,6 +7064,13 @@ def test_manuscript_exposes_each_sector_hilbert_tensor_and_transfer_pair():
         r"eq:sm_hilbert_tensor",
         r"H^\dagger D^\nu H+(D^\nu H)^\dagger H",
         r"\frac{\mathcal{O}_{\rm SM}}{\Lambda}\nabla^\nu\psi",
+        r"-\alpha m_\psi^2 \frac{\Phi}{E_{\rm th}^2} \psi^2 \partial^\nu\Phi",
+        r"+\alpha m_\psi^2 \frac{\Phi}{E_{\rm th}^2} \psi^2 \partial^\nu\Phi",
+        r"-2g_{\rm DM}\chi^2\Phi_{\rm res}\partial^\nu\Phi_{\rm res}",
+        r"+2g_{\rm DM}\chi^2\Phi_{\rm res}\partial^\nu\Phi_{\rm res}",
+        r"- \frac{g_{\psi H}}{2}\psi^2",
+        r"+ \frac{g_{\psi H}}{2}\psi^2",
+        r"-\frac{\mathcal{O}_{\rm SM}}{\Lambda}\nabla^\nu\psi",
     ):
         assert expression in source
 

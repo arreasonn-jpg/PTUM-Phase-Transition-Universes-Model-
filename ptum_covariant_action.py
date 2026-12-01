@@ -212,6 +212,8 @@ SECTOR_HILBERT_TENSOR_ASSIGNMENTS = {
 ACTION_INTERACTION_REGISTRY = {
     "waterfall_phi_psi": {
         "interaction": "U_PhiPsi",
+        "symbolic_coefficient": "alpha*m_psi^2/E_th^2",
+        "monomial_prefactor": Fraction(1, 2),
         "assigned_sector": "psi",
         "partner_sector": "Phi",
         "coefficient_mass_dimension": Fraction(0, 1),
@@ -220,6 +222,8 @@ ACTION_INTERACTION_REGISTRY = {
     },
     "dark_matter_residual": {
         "interaction": "U_chi_r",
+        "symbolic_coefficient": "g_DM",
+        "monomial_prefactor": Fraction(1, 1),
         "assigned_sector": "DM",
         "partner_sector": "DE",
         "coefficient_mass_dimension": Fraction(0, 1),
@@ -228,6 +232,8 @@ ACTION_INTERACTION_REGISTRY = {
     },
     "dimension_five_yukawa": {
         "interaction": "U_Y",
+        "symbolic_coefficient": "1/Lambda",
+        "monomial_prefactor": Fraction(1, 1),
         "assigned_sector": "SM",
         "partner_sector": "psi",
         "coefficient_mass_dimension": Fraction(-1, 1),
@@ -236,6 +242,8 @@ ACTION_INTERACTION_REGISTRY = {
     },
     "higgs_portal": {
         "interaction": "U_psiH",
+        "symbolic_coefficient": "g_psiH",
+        "monomial_prefactor": Fraction(1, 2),
         "assigned_sector": "psi",
         "partner_sector": "SM",
         "coefficient_mass_dimension": Fraction(0, 1),
@@ -247,6 +255,11 @@ ACTION_INTERACTION_REGISTRY = {
 
 def _interaction_mass_dimension(specification):
     """Derive an interaction's canonical mass dimension from its monomial."""
+    prefactor = specification["monomial_prefactor"]
+    if not isinstance(prefactor, Fraction) or prefactor <= 0:
+        return None
+    if not specification.get("symbolic_coefficient"):
+        return None
     dimension = specification["coefficient_mass_dimension"]
     for field, power in specification["field_powers"].items():
         if (
@@ -258,6 +271,19 @@ def _interaction_mass_dimension(specification):
             return None
         dimension += ACTION_FIELD_MASS_DIMENSIONS[field] * power
     return dimension
+
+
+def _differentiate_interaction_monomial(specification, field):
+    """Differentiate an exact rational monomial with respect to one field."""
+    powers = dict(specification["field_powers"])
+    power = powers.get(field, 0)
+    if isinstance(power, bool) or not isinstance(power, int) or power < 1:
+        return None
+    coefficient_factor = specification["monomial_prefactor"] * power
+    powers[field] = power - 1
+    if powers[field] == 0:
+        del powers[field]
+    return coefficient_factor, powers
 
 
 def sector_transfer_audit():
@@ -297,8 +323,20 @@ def sector_transfer_audit():
                 continue
             potential_derivative_dimension = interaction_dimension - field_dimension
             field_gradient_dimension = field_dimension + Fraction(1, 1)
+            differentiated = _differentiate_interaction_monomial(
+                specification, field
+            )
+            if differentiated is None:
+                continue
+            derivative_factor, derivative_powers = differentiated
             components.append({
                 "derivative_field": field,
+                "derivative_coefficient_factor": derivative_factor,
+                "derivative_monomial_powers": derivative_powers,
+                "covariant_assigned_sector_coefficient_factor": -derivative_factor,
+                "covariant_partner_sector_coefficient_factor": derivative_factor,
+                "homogeneous_assigned_sector_coefficient_factor": derivative_factor,
+                "homogeneous_partner_sector_coefficient_factor": -derivative_factor,
                 "potential_derivative_mass_dimension": potential_derivative_dimension,
                 "field_gradient_mass_dimension": field_gradient_dimension,
                 "current_mass_dimension": (

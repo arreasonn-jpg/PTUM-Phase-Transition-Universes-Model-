@@ -3355,3 +3355,25 @@ registry is not a substitute for an independent vierbein/Noether
 variation, does not evolve the SM fields, and does not demonstrate
 dynamical or quantum conservation. Gate 3 remains **PARTIAL**; no
 acceptance gate is promoted by this audit.
+
+
+## 2026-12-01 exact monomial-derivative transfer coefficients
+
+The action registry now differentiates each declared interaction monomial
+with exact rational prefactors. The resulting derivative coefficients are
+\(1\) for \(U_{\Phi\psi,\Phi}\), \(2\) for
+\(U_{\chi r,\Phi_{\rm res}}\), \(1\) for \(U_{Y,\psi}\), and
+\(1/2\) for each independent \(H\) and \(H^\dagger\) derivative of
+\(U_{\psi H}\). The differentiated field monomials are retained in the
+audit output, not only their dimensions.
+
+The covariant assigned-sector coefficients are the negatives of these
+derivatives; the partner-sector coefficients are their positives.
+The homogeneous time components reverse those signs because
+\(\nabla^0\varphi=-\dot\varphi\) in the \((-+++)\) convention.
+Regression checks compare all four resulting coefficient structures
+against the explicit \(Q_i^\nu\) expressions in main.tex.
+
+This is still an exact algebraic audit of the declared classical action
+split, not a substitute for an independent full variational derivation
+or a numerical full-sector conservation study. Gate 3 remains **PARTIAL**.
