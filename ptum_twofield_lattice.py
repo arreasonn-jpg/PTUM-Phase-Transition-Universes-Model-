@@ -60,6 +60,7 @@ def run_twofield_lattice_waterfall(
     rtol: float = 1.0e-9,
     atol: float = 1.0e-11,
     max_rhs_evaluations: int | None = 500_000,
+    max_step: float | None = None,
 ) -> dict[str, object]:
     """Evolve both Phi and psi as inhomogeneous real fields on a periodic 3-D grid.
 
@@ -112,6 +113,15 @@ def run_twofield_lattice_waterfall(
         raise ValueError("n_output_points must be an integer >= 3")
     if not np.isfinite(rtol) or rtol <= 0.0 or not np.isfinite(atol) or atol <= 0.0:
         raise ValueError("solver tolerances must be finite and positive")
+    if max_step is not None:
+        if isinstance(max_step, (bool, np.bool_)):
+            raise ValueError("max_step must be finite and positive when supplied")
+        try:
+            max_step = float(max_step)
+        except (TypeError, ValueError, OverflowError) as exc:
+            raise ValueError("max_step must be finite and positive when supplied") from exc
+        if not np.isfinite(max_step) or max_step <= 0.0:
+            raise ValueError("max_step must be finite and positive when supplied")
     if max_rhs_evaluations is not None and (
         isinstance(max_rhs_evaluations, (bool, np.bool_))
         or int(max_rhs_evaluations) != max_rhs_evaluations
@@ -240,6 +250,7 @@ def run_twofield_lattice_waterfall(
         method="DOP853",
         rtol=float(rtol),
         atol=float(atol),
+        max_step=np.inf if max_step is None else float(max_step),
     )
     if not solution.success or solution.y.shape[1] != len(tau_eval):
         raise RuntimeError(f"two-field lattice integration failed: {solution.message}")
@@ -408,6 +419,7 @@ def run_twofield_lattice_waterfall(
         "rhs_evaluations": rhs_evaluations,
         "rtol": float(rtol),
         "atol": float(atol),
+        "max_step_over_mu": None if max_step is None else float(max_step),
         "spatially_inhomogeneous_Phi_evolved": True,
         "spatially_inhomogeneous_psi_evolved": True,
         "volume_averaged_FRW_source": True,

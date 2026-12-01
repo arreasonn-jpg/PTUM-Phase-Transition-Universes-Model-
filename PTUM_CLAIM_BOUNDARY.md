@@ -2215,3 +2215,18 @@ Underfull hbox diagnostics; no unresolved references/citations or other
 `LaTeX Warning:` messages remained. Gate 5 remains **NOT MET**; Gates 2
 and 3 remain **PARTIAL**; Gate 4 remains limited to the homogeneous
 post-threshold domain; Gate 10 remains **PARTIAL**.
+
+
+## 2026-12-01 two-field classical lattice convergence claim boundary
+
+The new numerical-method audit varies spatial resolution at fixed box,
+periodic volume at fixed lattice spacing, maximum internal solver step,
+solver tolerances, output sampling, and a fixed-seed classical phase
+sensitivity ensemble. The volume experiment is exact periodic replication
+of a prescribed smooth field pattern, not a stochastic thermodynamic-volume
+limit. The phase ensemble is an arbitrary classical sensitivity ensemble,
+not a quantum vacuum state. No result from this audit may be described as
+quantum vacuum seeding, renormalized dynamics, physical ensemble convergence,
+or a continuum limit. Gate 5 remains **NOT MET** until the renormalized
+quantum initial state, backreaction, metric/anisotropic-stress treatment,
+and defect dynamics are supplied.

@@ -3190,3 +3190,25 @@ Underfull hbox diagnostics; no unresolved references/citations or other
 `LaTeX Warning:` messages remained. Gate 5 remains **NOT MET**; Gates 2
 and 3 remain **PARTIAL**; Gate 4 remains limited to the homogeneous
 post-threshold domain; Gate 10 remains **PARTIAL**.
+
+
+## 2026-12-01 two-field classical lattice convergence audit (new implementation)
+
+A dedicated ptum_twofield_lattice_convergence.py audit has been added for
+the finite-cutoff classical two-real-scalar solver. It separates:
+(i) fixed-box spatial-grid refinement, (ii) fixed-spacing periodic-volume
+replication using the same analytic periodic pattern, (iii) a maximum
+internal solver-step cap, (iv) solver-tolerance refinement, (v) output
+sampling refinement, and (vi) an eight-member fixed-seed classical phase
+sensitivity ensemble. The core solver now accepts a positive finite
+max_step cap and reports it in its result metadata.
+
+The volume check is an exact periodic tiling/normalization control, not a
+statistical finite-volume limit. The phase ensemble uses arbitrary classical
+Fourier phases and is not a quantum vacuum ensemble. All runs remain
+caller-specified classical initial data on a volume-averaged, unperturbed
+FRW background. No vacuum subtraction, counterterms, quantum commutators,
+metric perturbations, anisotropic-stress backreaction, or SM sources are
+added. The audit therefore cannot close Gate 5, and no status is promoted
+before exact-head CI artifacts are inspected. Gate 5 remains **NOT MET**;
+Gate 10 remains **PARTIAL**.

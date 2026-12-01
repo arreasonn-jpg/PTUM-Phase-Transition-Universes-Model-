@@ -3522,3 +3522,18 @@ Underfull hbox diagnostics; no unresolved references/citations or other
 `LaTeX Warning:` messages remained. Gate 5 remains **NOT MET**; Gates 2
 and 3 remain **PARTIAL**; Gate 4 remains limited to the homogeneous
 post-threshold domain; Gate 10 remains **PARTIAL**.
+
+
+## 2026-12-01 classical two-field lattice numerical-method audit
+
+Added ptum_twofield_lattice_convergence.py to separate spatial-grid,
+periodic-volume replication, maximum internal solver-step, solver-tolerance,
+output-sampling, and fixed-seed classical phase-sensitivity checks. The
+periodic-volume test repeats the same smooth physical pattern at fixed
+lattice spacing; it is a normalization/tiling control, not statistical
+finite-volume convergence. The phase ensemble is arbitrary classical data,
+not a quantum vacuum. The core lattice accepts a positive finite max_step
+cap so that internal-step refinement is independently controlled from
+output sampling. Exact-head numerical results are pending; no convergence
+or physical-waterfall claim is made before the strict-JSON artifact and CI
+logs are inspected.

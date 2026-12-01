@@ -6734,3 +6734,92 @@ def test_periodic_planar_domain_wall_area_density_has_correct_physical_scaling()
         2.0 / box_length
     )
     assert _wall_area_density_over_mu(np.ones_like(field), dx, 1.0) == 0.0
+
+
+def test_twofield_lattice_max_step_is_validated_and_reported():
+    from ptum_twofield_lattice import run_twofield_lattice_waterfall
+
+    params = PTUMParameters(V0=1.0e56)
+    n = 4
+    coordinate = np.arange(n, dtype=float)
+    mode = np.cos(2.0 * np.pi * coordinate / n)
+    phi = np.broadcast_to(
+        0.99 * params.Phi_c + 1.0e-5 * params.Phi_c * mode[:, None, None],
+        (n, n, n),
+    ).copy()
+    phi_dot = np.full_like(phi, -0.005 * params.mu * params.Phi_c)
+    psi = np.broadcast_to(
+        0.01 * params.psi_0 * mode[:, None, None], (n, n, n)
+    ).copy()
+    psi_dot = np.zeros_like(psi)
+
+    result = run_twofield_lattice_waterfall(
+        params,
+        Phi_initial=phi,
+        Phi_dot_initial=phi_dot,
+        psi_initial=psi,
+        psi_dot_initial=psi_dot,
+        box_size_over_mu=8.0,
+        tau_span=(0.0, 0.01),
+        n_output_points=3,
+        max_step=0.002,
+    )
+    assert result["max_step_over_mu"] == pytest.approx(0.002)
+
+    for invalid in (0.0, -0.1, np.nan, np.inf, True):
+        with pytest.raises(ValueError, match="max_step"):
+            run_twofield_lattice_waterfall(
+                params,
+                Phi_initial=phi,
+                Phi_dot_initial=phi_dot,
+                psi_initial=psi,
+                psi_dot_initial=psi_dot,
+                box_size_over_mu=8.0,
+                tau_span=(0.0, 0.01),
+                n_output_points=3,
+                max_step=invalid,
+            )
+
+
+def test_twofield_lattice_convergence_initial_data_repeat_at_fixed_physical_dx():
+    from ptum_twofield_lattice_convergence import build_classical_initial_fields
+
+    params = PTUMParameters(V0=1.0e56)
+    small = build_classical_initial_fields(
+        params, grid_size=8, box_size_over_mu=8.0
+    )
+    large = build_classical_initial_fields(
+        params, grid_size=16, box_size_over_mu=16.0
+    )
+    for key in ("Phi", "Phi_dot", "psi", "psi_dot"):
+        assert np.array_equal(small[key], large[key][:8, :8, :8])
+
+    repeated = build_classical_initial_fields(
+        params, grid_size=8, box_size_over_mu=8.0, phase_seed=20261201
+    )
+    repeated_again = build_classical_initial_fields(
+        params, grid_size=8, box_size_over_mu=8.0, phase_seed=20261201
+    )
+    different = build_classical_initial_fields(
+        params, grid_size=8, box_size_over_mu=8.0, phase_seed=20261202
+    )
+    assert np.array_equal(repeated["psi"], repeated_again["psi"])
+    assert not np.array_equal(repeated["psi"], different["psi"])
+
+
+def test_twofield_lattice_convergence_audit_claims_remain_classical_only():
+    from ptum_twofield_lattice_convergence import (
+        RELATIVE_CHANGE_THRESHOLD,
+        VOLUME_REPLICATION_THRESHOLD,
+    )
+
+    assert RELATIVE_CHANGE_THRESHOLD == pytest.approx(0.02)
+    assert VOLUME_REPLICATION_THRESHOLD == pytest.approx(1.0e-8)
+    from pathlib import Path
+
+    source = Path("main.tex").read_text(encoding="utf-8")
+    normalized = " ".join(source.split())
+    assert "periodic-volume replication" in normalized
+    assert "maximum internal solver step" in normalized
+    assert "classical phase-sensitivity ensemble" in normalized
+    assert "not a quantum vacuum ensemble" in normalized
