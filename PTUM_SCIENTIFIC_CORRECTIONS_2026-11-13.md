@@ -3537,3 +3537,41 @@ cap so that internal-step refinement is independently controlled from
 output sampling. Exact-head numerical results are pending; no convergence
 or physical-waterfall claim is made before the strict-JSON artifact and CI
 logs are inspected.
+
+
+## 2026-12-01 first exact-head classical lattice convergence pilot
+
+The first audit implementation ran on exact head c8dee7899d8dd0d952dba7b6d946d5fa8e325cda in workflow
+[46619075077](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46619075077).
+The new convergence job itself completed successfully: 19 unique runs,
+4 cached profile reuses, 23 profile records, and zero integration failures.
+The Python regression step reported 280 passed, 3 skipped and one failed;
+the sole failure was a manuscript-phrase assertion mismatch, not a solver
+failure. The LaTeX and remaining job outcomes are tracked separately.
+
+Pilot diagnostics:
+- Fixed-box spatial profiles N=(8,12,16), L=8 gave adjacent maximum
+  history changes 11.11% and 3.975%; neither pair met the declared 2%
+  threshold. This is evidence that the initial grid ladder was not yet
+  sufficient, not a convergence pass.
+- Fixed-spacing periodic replication N=L=(8,12,16) gave adjacent
+  volume-average changes 2.05e-10 and 4.11e-10. This validates the
+  periodic tiling/normalization control only, not statistical finite-volume
+  convergence.
+- Maximum-step caps 0.01, 0.005 and 0.0025 produced 32, 62 and 122 RHS
+  evaluations respectively; the final-history changes were below 5e-11.
+- The first tolerance ladder used the same 0.0025 maximum-step cap for all
+  profiles and therefore did not independently test tolerance control
+  (all profiles used 122 RHS evaluations). That design is corrected below.
+- Output-sampling residuals decreased from 1.4623e-13 (11 samples) to
+  3.6410e-14 (21) and 8.9548e-15 (41).
+- Eight arbitrary classical phase realizations were measured; this is
+  sensitivity information only, not a quantum or physical ensemble result.
+
+The initial observed-order estimate compared every coarse grid directly
+with the finest grid and was not a valid adjacent-difference Richardson
+estimate. It is withdrawn. The revised audit extends both spatial and
+periodic-volume ladders through N=32, estimates order only from successive
+grid differences, records actual accepted internal steps, and removes the
+maximum-step cap from the solver-tolerance ladder. No physical or quantum
+claim is promoted.

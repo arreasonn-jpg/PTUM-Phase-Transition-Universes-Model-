@@ -140,7 +140,7 @@ def _run_case(
     phase_seed: int | None,
     rtol: float,
     atol: float,
-    max_step: float,
+    max_step: float | None,
     n_output_points: int,
     mode_period_over_mu: float,
     max_rhs_evaluations: int,
@@ -165,6 +165,7 @@ def _run_case(
         atol=atol,
         max_step=max_step,
         max_rhs_evaluations=max_rhs_evaluations,
+        record_internal_steps=True,
     )
     rho_scale = params.mu**2 * params.psi_0**2
     histories = {
@@ -190,7 +191,9 @@ def _run_case(
         "initial_condition_sha256": _initial_hash(fields),
         "rtol": float(rtol),
         "atol": float(atol),
-        "max_step_over_mu": float(max_step),
+        "max_step_over_mu": None if max_step is None else float(max_step),
+        "accepted_step_count": result["accepted_step_count"],
+        "max_accepted_step_over_mu": result["max_accepted_step_over_mu"],
         "n_output_points": int(n_output_points),
         "rhs_evaluations": int(result["rhs_evaluations"]),
         "final_diagnostics": final,
@@ -205,6 +208,32 @@ def _run_case(
         ),
         "_histories": histories,
     }
+
+
+def _observed_power_order(
+    h0: float, h1: float, h2: float, d01: float, d12: float
+) -> float | None:
+    """Estimate p from adjacent differences for q(h)=q0+C*h**p."""
+    if not (h0 > h1 > h2 > 0.0 and d01 > d12 > 0.0):
+        return None
+    observed_ratio = d01 / d12
+
+    def model_ratio(power: float) -> float:
+        denominator = h1**power - h2**power
+        if denominator <= 0.0:
+            return math.inf
+        return (h0**power - h1**power) / denominator
+
+    lower, upper = 0.01, 8.0
+    if observed_ratio < model_ratio(lower) or observed_ratio > model_ratio(upper):
+        return None
+    for _ in range(80):
+        middle = 0.5 * (lower + upper)
+        if model_ratio(middle) < observed_ratio:
+            lower = middle
+        else:
+            upper = middle
+    return float(0.5 * (lower + upper))
 
 
 def _relative_linf_scalar(reference: float, candidate: float) -> float:
@@ -260,7 +289,7 @@ def build_twofield_lattice_convergence_report(
         seed: int | None = None,
         rtol: float = 1.0e-9,
         atol: float = 1.0e-11,
-        max_step: float = 0.0025,
+        max_step: float | None = 0.0025,
         n_output: int = 41,
         period: float = 4.0,
     ) -> dict[str, Any] | None:
@@ -296,11 +325,11 @@ def build_twofield_lattice_convergence_report(
 
     spatial = [
         execute("spatial_refinement", n=n, box=8.0)
-        for n in (8, 12, 16)
+        for n in (8, 12, 16, 24, 32)
     ]
     volume = [
         execute("periodic_volume_replication", n=n, box=float(n))
-        for n in (8, 12, 16)
+        for n in (8, 12, 16, 24, 32)
     ]
     timestep = [
         execute("maximum_internal_step_refinement", n=8, box=8.0, max_step=step)
@@ -308,7 +337,7 @@ def build_twofield_lattice_convergence_report(
     ]
     tolerance = [
         execute("solver_tolerance_refinement", n=8, box=8.0,
-                rtol=rtol, atol=atol, max_step=0.0025)
+                rtol=rtol, atol=atol, max_step=None)
         for rtol, atol in ((1.0e-7, 1.0e-9), (1.0e-9, 1.0e-11), (1.0e-11, 1.0e-13))
     ]
     output_sampling = [
@@ -341,19 +370,31 @@ def build_twofield_lattice_convergence_report(
         threshold=VOLUME_REPLICATION_THRESHOLD,
     )
 
-    spatial_orders: dict[str, float | None] = {}
-    if len(spatial_valid) == 3:
-        coarse, middle, fine = spatial_valid
-        dx_ratio = coarse["dx_over_mu_inverse"] / middle["dx_over_mu_inverse"]
+    spatial_order_estimates: list[dict[str, Any]] = []
+    for offset in range(max(0, len(spatial_valid) - 2)):
+        coarse, middle, fine = spatial_valid[offset:offset + 3]
+        h0 = coarse["dx_over_mu_inverse"]
+        h1 = middle["dx_over_mu_inverse"]
+        h2 = fine["dx_over_mu_inverse"]
+        order_map: dict[str, float | None] = {}
         for key in DIAGNOSTIC_KEYS:
-            coarse_error = _relative_linf(fine["_histories"][key], coarse["_histories"][key])
-            middle_error = _relative_linf(fine["_histories"][key], middle["_histories"][key])
-            if coarse_error > middle_error > 0.0 and dx_ratio > 1.0:
-                spatial_orders[key] = float(
-                    math.log(coarse_error / middle_error) / math.log(dx_ratio)
-                )
-            else:
-                spatial_orders[key] = None
+            q0 = coarse["_histories"][key]
+            q1 = middle["_histories"][key]
+            q2 = fine["_histories"][key]
+            common_scale = max(
+                float(np.max(np.abs(q0))),
+                float(np.max(np.abs(q1))),
+                float(np.max(np.abs(q2))),
+                1.0e-10,
+            )
+            d01 = float(np.max(np.abs(q0 - q1))) / common_scale
+            d12 = float(np.max(np.abs(q1 - q2))) / common_scale
+            order_map[key] = _observed_power_order(h0, h1, h2, d01, d12)
+        spatial_order_estimates.append({
+            "grid_sizes": [coarse["grid_size"], middle["grid_size"], fine["grid_size"]],
+            "dx_over_mu_inverse": [h0, h1, h2],
+            "observed_order_from_adjacent_differences": order_map,
+        })
 
     sampling_summary = []
     if sampling_valid:
@@ -399,8 +440,8 @@ def build_twofield_lattice_convergence_report(
                 "sample_mean": mean,
                 "sample_standard_deviation": std,
                 "standard_error_of_mean": float(sem),
-                "first_half_to_full_mean_relative_shift": float(
-                    abs(half_mean - mean) / max(abs(mean), 1.0e-10)
+                "first_half_to_full_mean_shift_in_sample_std": float(
+                    abs(half_mean - mean) / max(std, 1.0e-10)
                 ),
             }
 
@@ -423,10 +464,13 @@ def build_twofield_lattice_convergence_report(
         "spatial_refinement": {
             "profiles": [_public_profile(item) for item in spatial_valid],
             "adjacent_comparisons": spatial_pairs,
-            "observed_orders_vs_finest": spatial_orders,
+            "observed_order_estimates_from_adjacent_differences": spatial_order_estimates,
             "within_declared_2pct_threshold": bool(
                 len(spatial_pairs) == 2
                 and all(item["within_declared_threshold"] for item in spatial_pairs)
+            ),
+            "finest_adjacent_pair_within_2pct_threshold": bool(
+                len(spatial_pairs) > 0 and spatial_pairs[-1]["within_declared_threshold"]
             ),
             "continuum_limit_demonstrated": False,
         },
@@ -477,6 +521,7 @@ def build_twofield_lattice_convergence_report(
             "physical_ensemble_convergence_demonstrated": False,
             "periodic_volume_replication_is_not_statistical_convergence": True,
             "classical_numerical_method_audit_only": True,
+            "internal_accepted_steps_recorded": True,
         },
     }
     json.dumps(report, allow_nan=False)

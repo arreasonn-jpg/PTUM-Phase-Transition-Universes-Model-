@@ -2230,3 +2230,8 @@ quantum vacuum seeding, renormalized dynamics, physical ensemble convergence,
 or a continuum limit. Gate 5 remains **NOT MET** until the renormalized
 quantum initial state, backreaction, metric/anisotropic-stress treatment,
 and defect dynamics are supplied.
+
+
+## 2026-12-01 pilot convergence artifact: limitations retained
+
+The first classical convergence artifact on commit c8dee7899d8dd0d952dba7b6d946d5fa8e325cda completed 19 unique runs without integration failure. It found 11.11% and 3.975% adjacent fixed-box spatial changes at N=(8,12,16), so the tested spatial ladder did not meet its predeclared 2% comparison threshold. The periodic-volume replication control passed at approximately 2e-10 to 4e-10, but this is not statistical finite-volume convergence. The original tolerance ladder was confounded by an identical maximum-step cap and is not accepted as an independent tolerance study. Its observed-order estimate was also withdrawn because it compared against the finest grid rather than using adjacent differences. The revised audit expands to N=32, records accepted internal steps, and separates tolerance control from the maximum-step cap. Gate 5 remains NOT MET.

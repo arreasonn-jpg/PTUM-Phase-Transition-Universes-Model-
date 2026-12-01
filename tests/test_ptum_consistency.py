@@ -6763,8 +6763,12 @@ def test_twofield_lattice_max_step_is_validated_and_reported():
         tau_span=(0.0, 0.01),
         n_output_points=3,
         max_step=0.002,
+        record_internal_steps=True,
     )
     assert result["max_step_over_mu"] == pytest.approx(0.002)
+    assert result["record_internal_steps"]
+    assert result["accepted_step_count"] >= 1
+    assert result["max_accepted_step_over_mu"] <= 0.002 * (1.0 + 1.0e-12)
 
     for invalid in (0.0, -0.1, np.nan, np.inf, True):
         with pytest.raises(ValueError, match="max_step"):
@@ -6778,6 +6782,7 @@ def test_twofield_lattice_max_step_is_validated_and_reported():
                 tau_span=(0.0, 0.01),
                 n_output_points=3,
                 max_step=invalid,
+                record_internal_steps=True,
             )
 
 
@@ -6815,6 +6820,10 @@ def test_twofield_lattice_convergence_audit_claims_remain_classical_only():
 
     assert RELATIVE_CHANGE_THRESHOLD == pytest.approx(0.02)
     assert VOLUME_REPLICATION_THRESHOLD == pytest.approx(1.0e-8)
+    from ptum_twofield_lattice_convergence import _observed_power_order
+    h0, h1, h2 = 1.0, 2.0 / 3.0, 0.5
+    d01, d12 = h0**2 - h1**2, h1**2 - h2**2
+    assert _observed_power_order(h0, h1, h2, d01, d12) == pytest.approx(2.0)
     from pathlib import Path
 
     source = Path("main.tex").read_text(encoding="utf-8")

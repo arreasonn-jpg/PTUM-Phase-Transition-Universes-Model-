@@ -5276,15 +5276,15 @@ an internal discrete identity. The sampled finite-difference
 continuity residual and a trapezoidal output-grid time-integrated residual
 are both reported; neither is a convergence or conservation proof.
 A separate numerical-method audit now varies the spatial grid at fixed
-box size, the periodic box size at fixed lattice spacing by exact periodic
-replication of the same smooth classical pattern, the maximum internal
-solver step, solver tolerances, and output sampling. An eight-member
-fixed-seed classical phase-sensitivity ensemble is also reported. The
-periodic replication check is not a statistical finite-volume limit, and
-the phase-sensitivity ensemble is not a quantum vacuum ensemble. These
-checks are numerical-method diagnostics only; they do not establish a
-renormalized quantum initial state, physical ensemble convergence, or a
-continuum quantum waterfall.
+box size, periodic-volume replication at fixed lattice spacing, the maximum
+internal solver step, solver tolerances, and output sampling. The
+periodic-volume check repeats the same smooth classical pattern by exact
+tiling. An eight-member fixed-seed classical phase-sensitivity ensemble is
+also reported. Neither the periodic-volume check nor the phase-sensitivity
+ensemble is a quantum vacuum ensemble or a physical statistical-volume
+limit. These checks are numerical-method diagnostics only; they do not
+establish a renormalized quantum initial state, physical ensemble
+convergence, or a continuum quantum waterfall.
 
 
 The original one-field-inhomogeneous prototype does not evolve $\Phi$ perturbations or the
