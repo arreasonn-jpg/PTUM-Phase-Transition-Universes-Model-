@@ -441,3 +441,23 @@ statement about the paper's setup; Y_He free / BBN-consistent at 14000;
 four channels; foreground; delensing. The lensless 12000 -> 20000 result
 of X8 is not evidence for the lensed case.
 Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
+
+## X13 - Spin-connection sign, gauge field strengths (2026-12-02)
+**Status: PARTIAL CHECKS** (not a verification of the covariant action)
+Script ptum_covariant_connection_check.py (numpy only), tests in tests/test_ptum_x13_x14_checks.py (6 tests, run locally; whether CI runs them was not checked).
+Measured:
+- Clifford {g^a,g^b} = -2 eta^{ab}, Dirac representation, eta = diag(-1,1,1,1): residual 0.
+- 20 random NON-diagonal vierbeins at a point (e = 1 + 0.3 N(0,1), first derivatives 0.3 N(0,1), seed 12345). omega_{mu ab} = eta_ac e^c_nu nabla_mu e_b^nu is antisymmetric to 2.6e-13.
+- Covariant constancy d_mu g^nu + Gamma^nu_{mu l} g^l + [Omega_mu, g^nu] = 0 with Omega = -1/4 omega g^{ab} (Eq. sm_spinor_derivative): worst residual 1.9e-12 (scale of d g >= 0.51). Negative control Omega = +1/4: smallest worst-case residual 1.6.
+- Omega^dagger g0 + g0 Omega = 0 (psibar psi invariance): residual 0.
+- Non-abelian: for D = d - i g W^I t^I, [D_mu,D_nu] = -i g F^I t^I with F^I = d_mu W_nu^I - d_nu W_mu^I + g f^{IJK} W^J W_nu^K sign +. Random W, dW, g = 0.65: SU(2) residual 1.1e-16, SU(3) 3.3e-16. Opposite sign: 0.69 and 1.46.
+- Structure constants computed from the generators: SU(2) = Levi-Civita (epsilon^{IJK} of the text); SU(3) f123 = 1, f147 = 0.5, f458 = sqrt(3)/2 (standard values; the text does not define f^{ABC}).
+Supersedes, for the connection only, the earlier statement that the spin-connection sign and off-diagonal components were not checked.
+NOT checked: the fermion action and its stress tensor, curvature (second derivatives), the g'B-H coupling, representation content beyond the generators, quantum effects.
+
+## X14 - Table 3 versus an asymptotic formula (2026-12-02)
+**Status: ARITHMETIC COMPARISON; the origin of Table 3 is a HYPOTHESIS**
+Script ptum_table3_asymptotic_check.py. Formula phi = C eps, eps = f dN / (1 + f (3.046 + dN)), f = 7/8 (4/11)^(4/3) = 0.227107, C = 0.191 pi. C is RECALLED from the literature on the free-streaming phase shift; no source was read in this session.
+Measured (degrees, table vs formula): dN 0.05: 0.23 vs 0.2292; 0.10: 0.45 vs 0.4554; 0.20: 0.89 vs 0.8989; 0.31: 1.40 vs 1.3736. Max abs difference 0.026 (table has two decimals); ratios table/formula within 2%. All-neutrino limit 14.06.
+Variants were explored and A was chosen after seeing the results (post-hoc). B (no dN in denominator): max difference 0.033; C (Neff 3.044): 0.026; D (eps = f dN, no normalisation): 0.39/0.78/1.56/2.42 vs table, ratio 0.57-0.59, does not match.
+Not shown: how Table 3 was produced. The paper's table is fluid minus free-streaming; this equals the free-streaming shift only if the fluid has none (not checked). X6 peak-position differences (0.06-0.27 and 0.18-0.89 deg) lie below the table, about 0.6 times at the upper end; the phase definition may differ. Neither 'reproduced' nor 'wrong' is claimed.
