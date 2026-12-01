@@ -3575,3 +3575,41 @@ periodic-volume ladders through N=32, estimates order only from successive
 grid differences, records actual accepted internal steps, and removes the
 maximum-step cap from the solver-tolerance ladder. No physical or quantum
 claim is promoted.
+
+
+## 2026-12-01 isotropic wall-area estimator and finite-grid audit result
+
+The raw link-count estimator for a scalar zero surface carries a leading
+orientation factor \(\sum_i |n_i|\) for unit normal \(n\). The lattice
+diagnostic now weights each sign-changing link by
+\(\|\nabla\psi\|_2/\|\nabla\psi\|_1\), evaluated from the edge-midpoint
+gradient. This removes that leading factor for smooth planar interfaces.
+An analytic periodic oblique-plane test checks
+\(A/V=2\sqrt{3}/L\) and converges under \(N=8,16,32\) refinement, with
+relative error below \(2\times10^{-5}\) at \(N=32\). This does not validate
+curved networks or defect dynamics.
+
+Exact-head workflow
+[46624091274](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46624091274)
+passed with 286 Python tests and 3 skips. The schema-v2 audit completed
+27 unique integrations, 30 profile records, 3 cache reuses and no
+integration failures. For the fixed \(L=8\) spatial ladder
+\(N=(8,12,16,24,32,48,64,96)\), the adjacent changes were
+11.111%, 3.975%, 2.836%, 3.712%, 2.179%, 1.776%, and 0.618%.
+Five coarse pairs remain above 2%; only the final two pairs pass.
+The finest triplet gives observed orders near 1.995 for the smooth
+field/energy diagnostics and 4.206 for the wall estimator. That wall
+order is recorded empirically and is not promoted to a universal
+asymptotic order.
+
+The periodic tiling control passed at \(1.61\times10^{-10}\) to
+\(5.54\times10^{-10}\). Maximum-step refinement used 2/4/8 accepted
+steps and gave adjacent history changes below \(4.6\times10^{-11}\).
+The independent \(2\,\mu^{-1}\) solver-tolerance ladder used 4/6/10
+accepted steps and 62/92/152 RHS evaluations; both adjacent changes
+were below \(6.5\times10^{-7}\). The fine-grid controls passed, but the
+coarse spatial ladder did not; no continuum claim is made.
+
+The 52-page manuscript built with zero Overfull hboxes, 90 Underfull
+hbox diagnostics, no unresolved references/citations, and no final-pass
+LaTeX warnings. Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.

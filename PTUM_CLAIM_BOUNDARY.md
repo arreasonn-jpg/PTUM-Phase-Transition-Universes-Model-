@@ -2235,3 +2235,31 @@ and defect dynamics are supplied.
 ## 2026-12-01 pilot convergence artifact: limitations retained
 
 The first classical convergence artifact on commit c8dee7899d8dd0d952dba7b6d946d5fa8e325cda completed 19 unique runs without integration failure. It found 11.11% and 3.975% adjacent fixed-box spatial changes at N=(8,12,16), so the tested spatial ladder did not meet its predeclared 2% comparison threshold. The periodic-volume replication control passed at approximately 2e-10 to 4e-10, but this is not statistical finite-volume convergence. The original tolerance ladder was confounded by an identical maximum-step cap and is not accepted as an independent tolerance study. Its observed-order estimate was also withdrawn because it compared against the finest grid rather than using adjacent differences. The revised audit expands to N=32, records accepted internal steps, and separates tolerance control from the maximum-step cap. Gate 5 remains NOT MET.
+
+
+## 2026-12-01 wall-area and lattice-convergence claim boundary
+
+The two-field classical lattice now uses the orientation-weighted
+nearest-neighbour estimator
+\[
+(A/V)_{\rm est}=
+\frac{1}{N^3\,\Delta x\,a}
+\sum_{\text{sign-changing links}}
+\frac{\|\nabla\psi\|_2}{\|\nabla\psi\|_1}.
+\]
+Its analytic oblique-plane regression validates the leading planar
+orientation correction, not curved-wall geometry or a defect network.
+
+The exact-head finite-grid audit passed the final two spatial comparisons
+(48→64: 1.776%; 64→96: 0.618%) and all periodic-tiling, maximum-step,
+and independently exercised solver-tolerance controls. Five earlier
+spatial pairs remained above the declared 2% threshold (up to 11.111%).
+Therefore the complete spatial ladder is not converged. The observed
+finest-triplet order of 4.206 for wall area is an empirical diagnostic
+only; it is not interpreted as a universal continuum order. The report's
+fine-grid status does not establish a continuum limit.
+
+No result from this audit may be described as quantum vacuum seeding,
+renormalized dynamics, physical ensemble convergence, domain-wall
+network formation/scaling, rescattering, or a continuum quantum
+waterfall. Gate 5 remains **NOT MET** and Gate 10 remains **PARTIAL**.

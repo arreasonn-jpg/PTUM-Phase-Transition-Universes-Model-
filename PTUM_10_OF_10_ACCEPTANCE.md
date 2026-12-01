@@ -3250,3 +3250,78 @@ periodic-volume ladders through N=32, estimates order only from successive
 grid differences, records actual accepted internal steps, and removes the
 maximum-step cap from the solver-tolerance ladder. No physical or quantum
 claim is promoted.
+
+
+## 2026-12-01 isotropic wall-area estimator and exact-head lattice convergence audit
+
+The wall-area diagnostic in \`ptum_lattice_waterfall.py\` now corrects the
+leading cubic-grid orientation bias of nearest-neighbour sign-crossing
+counts. Each crossing is weighted by the edge-midpoint ratio
+\[
+\frac{\|\nabla\psi\|_2}{\|\nabla\psi\|_1},
+\]
+so a smooth planar interface is not assigned the raw \(L^1\) orientation
+factor. The periodic oblique-plane control has analytic
+\(A/V=2\sqrt{3}/L\); its relative error decreases over \(N=8,16,32\)
+and is below \(2\times10^{-5}\) at \(N=32\). This is a geometric estimator
+regression only; curved-wall and defect-network dynamics remain untested.
+
+The revised schema-v2 convergence audit ran on code head
+\`1aa534a7901e2e4f4a5aaac722d7898cea256982\` in workflow
+[46624091274](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46624091274),
+which completed successfully. The exact-head Python regression step
+reported **286 passed, 3 skipped**. All executed CI jobs passed; the
+100-row homogeneous waterfall scan and its paired scan-convergence jobs
+were skipped, so this run adds no new homogeneous-scan evidence.
+
+The lattice audit completed **27 unique integrations**, emitted **30
+profile records**, reused 3 cached profiles, and recorded zero integration
+failures. Its diagnostics are:
+
+- Fixed-box spatial ladder \(N=(8,12,16,24,32,48,64,96)\), \(L=8\):
+  adjacent maximum history changes were 11.111%, 3.975%, 2.836%, 3.712%,
+  2.179%, 1.776%, and 0.618%. The first five coarse adjacent pairs fail
+  the 2% threshold. Only the finest two pairs, \(48\to64\) and
+  \(64\to96\), pass. The finest triplet gives empirical observed orders
+  near 1.995 for the smooth field/energy histories and 4.206 for the
+  wall-area estimator. The latter is retained as an empirical finite-grid
+  value, not interpreted as a universal convergence order. The complete
+  coarse-to-fine ladder therefore remains **not converged**.
+- Exact periodic-volume replication passed at all four adjacent
+  comparisons, with maximum relative changes between
+  \(1.61\times10^{-10}\) and \(5.54\times10^{-10}\). This is an exact
+  tiling/normalization control, not a statistical finite-volume limit.
+- Maximum internal steps \(0.01,0.005,0.0025\,\mu^{-1}\) used
+  2, 4, and 8 accepted steps (32, 62, and 122 RHS evaluations).
+  Adjacent history changes were \(3.67\times10^{-11}\) and
+  \(4.58\times10^{-11}\).
+- The independent solver-tolerance ladder ran to \(2\,\mu^{-1}\) with
+  no maximum-step cap. It used 4, 6, and 10 accepted steps (62, 92,
+  and 152 RHS evaluations); adjacent history changes were
+  \(6.42\times10^{-7}\) and \(1.30\times10^{-8}\), both below 2%.
+  This confirms that the tolerance control was actually exercised,
+  unlike the earlier one-step pilot.
+- The report distinguishes integration completion from fine-grid
+  numerical checks. Its
+  \`all_fine_grid_numerical_checks_passed=true\` result means the finest
+  spatial window plus the volume, maximum-step, and tolerance controls
+  passed their declared checks. It does **not** override the five
+  unresolved coarse spatial pairs and does not demonstrate a continuum
+  limit.
+
+The manuscript built to 52 pages. The final LaTeX pass had zero Overfull
+hboxes, 90 Underfull hbox diagnostics, no unresolved references/citations,
+and no remaining \`LaTeX Warning:\` messages. The compacted abstract removed
+the previous first-page \`\\twocolumn\` height warning. PDF SHA-256:
+\`4aa3ccb226343c6ec6dee0627cab0d6b93973dad7f8ff76da164ec939e488c7d\`.
+Strict-JSON convergence artifact SHA-256:
+\`fdcba2cfb887eeefc1ab7c37eb6885ad6ded91d83d2638b60282fcf9f8db8ec6\`;
+artifact ZIP SHA-256:
+\`afa40696fb7832a69059990c2ef94289ef462882b211b245437951cb0a133f52\`.
+
+**Acceptance remains unchanged:** Gate 5 is **NOT MET**; Gate 4 remains
+limited to the homogeneous post-threshold ODE plus a finite-grid
+caller-seeded classical lattice pilot; Gate 10 remains **PARTIAL**.
+No quantum vacuum state, renormalized real-time backreaction, physical
+ensemble limit, rescattering, defect-network evolution, or continuum
+limit has been demonstrated.
