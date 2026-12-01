@@ -6977,6 +6977,8 @@ def test_ptum_action_sector_transfer_pairs_cancel_with_exact_signature_signs():
         assert item["interaction_dimension_four"]
         assert item["current_dimension_five"]
         assert item["assignment_matches"]
+        assert item["field_sectors_match_split"]
+        assert item["derivative_fields_complete"]
         assert item["derivative_fields_match_partner"]
         assert item["covariant_pair_sum"] == 0
         assert item["homogeneous_pair_sum"] == 0
@@ -7008,6 +7010,17 @@ def test_sector_transfer_audit_rejects_double_assigned_interaction(monkeypatch):
         action.SECTOR_HILBERT_TENSOR_ASSIGNMENTS,
         "SM",
         action.SECTOR_HILBERT_TENSOR_ASSIGNMENTS["SM"] + ("U_psiH",),
+    )
+    assert not action.validate_sector_transfer_audit()
+
+
+def test_sector_transfer_audit_rejects_missing_complex_higgs_variation(monkeypatch):
+    import ptum_covariant_action as action
+
+    monkeypatch.setitem(
+        action.ACTION_INTERACTION_REGISTRY["higgs_portal"],
+        "derivative_fields",
+        ("H",),
     )
     assert not action.validate_sector_transfer_audit()
 

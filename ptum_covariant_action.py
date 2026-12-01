@@ -329,6 +329,20 @@ def sector_transfer_audit():
             and assigned_sector in SECTOR_HILBERT_TENSOR_ASSIGNMENTS
             and interaction in SECTOR_HILBERT_TENSOR_ASSIGNMENTS[assigned_sector]
         )
+        field_sectors_match_split = all(
+            ACTION_FIELD_SECTORS.get(field) in {assigned_sector, partner_sector}
+            for field in specification["field_powers"]
+        )
+        expected_external_fields = {
+            field
+            for field in specification["field_powers"]
+            if ACTION_FIELD_SECTORS.get(field) == partner_sector
+        }
+        supplied_external_fields = tuple(specification["derivative_fields"])
+        derivative_fields_complete = (
+            len(supplied_external_fields) == len(set(supplied_external_fields))
+            and set(supplied_external_fields) == expected_external_fields
+        )
         derivative_fields_match_partner = (
             bool(components)
             and all(
@@ -346,6 +360,8 @@ def sector_transfer_audit():
             "interaction_dimension_four": interaction_dimension == Fraction(4, 1),
             "current_dimension_five": current_dimension == Fraction(5, 1),
             "assignment_matches": assignment_matches,
+            "field_sectors_match_split": field_sectors_match_split,
+            "derivative_fields_complete": derivative_fields_complete,
             "derivative_fields_match_partner": derivative_fields_match_partner,
             "covariant_sector_coefficients": covariant_coefficients,
             "homogeneous_time_coefficients": homogeneous_coefficients,
@@ -387,6 +403,8 @@ def validate_sector_transfer_audit():
             item["interaction_dimension_four"]
             and item["current_dimension_five"]
             and item["assignment_matches"]
+            and item["field_sectors_match_split"]
+            and item["derivative_fields_complete"]
             and item["derivative_fields_match_partner"]
             and item["pairwise_conservation"]
             for item in audit["interaction_transfer_pairs"].values()
