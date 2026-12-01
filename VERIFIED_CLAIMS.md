@@ -185,7 +185,7 @@ Measured:
   T^{ab} = (2/sqrt(-g)) d(sqrt(-g) L)/d g_{ab} compared with the closed gauge+Higgs formula of Eq. (sm_hilbert_tensor): the four diagonal differences are exactly 0.
   Negative control: gauge trace coefficient 1/2 instead of 1/4 gives non-zero differences. There is no separate negative control for the Higgs part.
 Checked by hand only (not measured): fermion kinetic term and trace term of T_f, the on-shell reduction K_f = U_SM,Y + U_Y, field-strength signs, Clifford convention, dimension counting of the operators.
-NOT checked: spin-connection sign (omega is not defined in the text), non-abelian terms, off-diagonal components, g'B-H covariant-derivative coupling (h and B are independent in the script), fermion part of the tensor, conservation of the full tensor.
+(Update: spin-connection sign, non-abelian field strengths and off-diagonal vierbein components are partly covered by X13, for the connection only.) NOT checked: spin-connection sign (omega is not defined in the text), non-abelian terms, off-diagonal components, g'B-H covariant-derivative coupling (h and B are independent in the script), fermion part of the tensor, conservation of the full tensor.
 Scope: arithmetic consistency of the quantum numbers and sign/normalization of the diagonal gauge and Higgs stress-energy terms in a minisuperspace. Says nothing about the full action or about reheating rates.
 
 ## X5 - Spin-connection sign, H_c/mu arithmetic, slow-roll gap, CI scope (2026-11-30)

@@ -84,7 +84,7 @@ T_{\rm SM}^{\mu\nu}=T_{{\rm SM},0}^{\mu\nu}-g^{\mu\nu}U_Y.
 ]
 Gauge-representation, hypercharge, non-Abelian singlet, and canonical-dimension checks are implemented in `ptum_covariant_action.py`.
 
-This closes the **classical tree-level action specification** only. Independent vierbein variation, numerical divergence checks with all SM/Higgs/fermion fields active, quantum corrections, EFT/UV matching, and thermal evolution remain incomplete. The current numerical background does not evolve the SM fields.
+This closes the **classical tree-level action specification** only. Independent vierbein variation, numerical divergence checks with all SM/Higgs/fermion fields active, quantum corrections, EFT/UV matching, and thermal evolution remain incomplete. The current numerical background does not evolve the SM fields. Update: the spin-connection sign (random non-diagonal vierbeins at a point) and the SU(2)/SU(3) field-strength signs were checked numerically (VERIFIED_CLAIMS.md X13); the fermion action, its stress tensor, curvature and the g'B-H coupling remain unchecked.
 
 ## 6. Resonance and dark-matter abundance
 
