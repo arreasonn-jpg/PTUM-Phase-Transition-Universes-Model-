@@ -70,14 +70,62 @@ def periodic_laplacian_and_gradient_energy(
 
 
 def _wall_area_density_over_mu(field: np.ndarray, dx: float, scale_factor: float) -> float:
-    """Nearest-neighbour sign-crossing area per physical volume, in units of mu."""
-    crossings = 0
+    """Estimate physical wall area density with an isotropic link correction.
+
+    A raw count of sign-changing nearest-neighbour links converges to the
+    L1-oriented surface measure: a planar interface with unit normal n is
+    over-counted by sum(abs(n_i)). Each crossing is therefore weighted by
+    |grad(field)|_2 / |grad(field)|_1 at the edge midpoint. For a smooth
+    planar level set this removes the leading cubic-grid orientation factor.
+    Curvature, critical zero-gradient points, and network-scale convergence
+    still require independent resolution studies.
+    """
+    values = np.asarray(field, dtype=float)
+    spacing = float(dx)
+    expansion = float(scale_factor)
+    if values.ndim != 3 or not np.all(np.isfinite(values)):
+        raise ValueError("wall-area field must be a finite three-dimensional array")
+    if not np.isfinite(spacing) or spacing <= 0.0:
+        raise ValueError("wall-area lattice spacing must be finite and positive")
+    if not np.isfinite(expansion) or expansion <= 0.0:
+        raise ValueError("wall-area scale factor must be finite and positive")
+
+    vertex_gradients = tuple(
+        (np.roll(values, -1, axis=axis) - np.roll(values, 1, axis=axis))
+        / (2.0 * spacing)
+        for axis in range(3)
+    )
+    weighted_crossings = 0.0
     for axis in range(3):
-        neighbour = np.roll(field, -1, axis=axis)
-        # Treat exact zeros as the non-negative phase so a wall passing
-        # through a lattice site is counted on one adjacent link, not lost.
-        crossings += int(np.count_nonzero((field < 0.0) != (neighbour < 0.0)))
-    return float(crossings / (field.size * dx * scale_factor))
+        neighbour = np.roll(values, -1, axis=axis)
+        # Exact zeros belong to the non-negative phase, so a wall through a
+        # lattice site is counted on one adjacent link rather than lost.
+        crossing = (values < 0.0) != (neighbour < 0.0)
+        if not np.any(crossing):
+            continue
+
+        midpoint_gradient = []
+        for component in range(3):
+            if component == axis:
+                component_gradient = (neighbour - values) / spacing
+            else:
+                component_gradient = 0.5 * (
+                    vertex_gradients[component]
+                    + np.roll(vertex_gradients[component], -1, axis=axis)
+                )
+            midpoint_gradient.append(component_gradient)
+
+        norm_two = np.sqrt(sum(component**2 for component in midpoint_gradient))
+        norm_one = sum(np.abs(component) for component in midpoint_gradient)
+        correction = np.divide(
+            norm_two,
+            norm_one,
+            out=np.ones_like(norm_two),
+            where=norm_one > 0.0,
+        )
+        weighted_crossings += float(np.sum(correction[crossing]))
+
+    return float(weighted_crossings / (values.size * spacing * expansion))
 
 
 

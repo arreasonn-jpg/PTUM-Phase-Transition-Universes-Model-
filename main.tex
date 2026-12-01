@@ -5275,9 +5275,13 @@ or ensemble convergence, metric perturbations, or SM sources. The RHS energy-bal
 an internal discrete identity. The sampled finite-difference
 continuity residual and a trapezoidal output-grid time-integrated residual
 are both reported; neither is a convergence or conservation proof.
-A separate numerical-method audit now varies the spatial grid at fixed
+A separate numerical-method audit varies the spatial grid at fixed
 box size, periodic-volume replication at fixed lattice spacing, the maximum
-internal solver step, solver tolerances, and output sampling. The
+internal solver step, solver tolerances, and output sampling. The spatial
+ladder extends through $N=96$; the solver-tolerance ladder uses a longer
+$2\,\mu^{-1}$ interval and is marked unresolved unless accepted-step or
+RHS-evaluation counts show that adaptive error control was exercised.
+Incomplete profile ladders cannot be classified as passing. The
 periodic-volume check repeats the same smooth classical pattern by exact
 tiling. An eight-member fixed-seed classical phase-sensitivity ensemble is
 also reported. The phase-sensitivity ensemble is not a quantum vacuum ensemble,
@@ -5288,9 +5292,14 @@ convergence, or a continuum quantum waterfall.
 
 The original one-field-inhomogeneous prototype does not evolve $\Phi$ perturbations or the
 SM/Higgs/fermion fields, or demonstrate lattice-spacing, volume,
-timestep, or ensemble convergence. Its nearest-neighbour wall-area
-output is a finite-grid diagnostic, not the analytic scaling area
-factor. The reported chain-rule RHS energy-balance residual is an
+timestep, or ensemble convergence. The shared nearest-neighbour wall-area
+estimator now weights each crossing by the edge-midpoint ratio
+$|\nabla\psi|_2/|\nabla\psi|_1$, removing the leading cubic-grid
+orientation factor for smooth planar level sets. An oblique-plane
+periodic control converges under spatial refinement; curved networks,
+critical zero-gradient points, and statistical network convergence remain
+unverified. The estimator remains a finite-grid diagnostic, not a
+domain-wall scaling solution. The reported chain-rule RHS energy-balance residual is an
 internal identity of the implemented discrete equations, not a
 time-integrated energy-conservation measurement or a continuum
 conservation proof.

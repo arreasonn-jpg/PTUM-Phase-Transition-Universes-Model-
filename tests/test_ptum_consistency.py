@@ -6736,6 +6736,44 @@ def test_periodic_planar_domain_wall_area_density_has_correct_physical_scaling()
     assert _wall_area_density_over_mu(np.ones_like(field), dx, 1.0) == 0.0
 
 
+def test_oblique_planar_domain_wall_area_is_orientation_corrected_and_convergent():
+    from ptum_lattice_waterfall import _wall_area_density_over_mu
+
+    box_length = 8.0
+    expected = 2.0 * np.sqrt(3.0) / box_length
+    errors = []
+    for n in (8, 16, 32):
+        coordinate = np.arange(n, dtype=float) * box_length / n
+        xx, yy, zz = np.meshgrid(
+            coordinate, coordinate, coordinate, indexing="ij"
+        )
+        field = np.sin(2.0 * np.pi * (xx + yy + zz) / box_length)
+        measured = _wall_area_density_over_mu(
+            field, box_length / n, 1.0
+        )
+        errors.append(abs(measured - expected) / expected)
+
+    assert errors[1] < errors[0]
+    assert errors[2] < errors[1]
+    assert errors[2] < 2.0e-5
+
+
+def test_wall_area_estimator_rejects_invalid_spacing_scale_and_field():
+    from ptum_lattice_waterfall import _wall_area_density_over_mu
+
+    field = np.ones((4, 4, 4), dtype=float)
+    for spacing in (0.0, -1.0, np.nan, np.inf):
+        with pytest.raises(ValueError, match="spacing"):
+            _wall_area_density_over_mu(field, spacing, 1.0)
+    for scale_factor in (0.0, -1.0, np.nan, np.inf):
+        with pytest.raises(ValueError, match="scale factor"):
+            _wall_area_density_over_mu(field, 1.0, scale_factor)
+    bad = field.copy()
+    bad[0, 0, 0] = np.nan
+    with pytest.raises(ValueError, match="finite three-dimensional"):
+        _wall_area_density_over_mu(bad, 1.0, 1.0)
+
+
 def test_twofield_lattice_max_step_is_validated_and_reported():
     from ptum_twofield_lattice import run_twofield_lattice_waterfall
 
@@ -6832,3 +6870,45 @@ def test_twofield_lattice_convergence_audit_claims_remain_classical_only():
     assert "maximum internal solver step" in normalized
     assert "classical phase-sensitivity ensemble" in normalized
     assert "not a quantum vacuum ensemble" in normalized
+
+def test_twofield_convergence_ladder_requires_complete_expected_profile_count():
+    from ptum_twofield_lattice_convergence import _ladder_passes
+
+    profiles = [{}, {}, {}]
+    comparisons = [
+        {"within_declared_threshold": True},
+        {"within_declared_threshold": True},
+    ]
+    assert _ladder_passes(
+        profiles, comparisons, expected_profile_count=3
+    )
+    assert not _ladder_passes(
+        profiles[:-1], comparisons[:-1], expected_profile_count=3
+    )
+    assert not _ladder_passes(
+        profiles, comparisons[:1], expected_profile_count=3
+    )
+    assert not _ladder_passes(
+        profiles,
+        comparisons + [{"within_declared_threshold": True}],
+        expected_profile_count=3,
+    )
+
+
+def test_solver_tolerance_refinement_requires_an_exercised_adaptive_control():
+    from ptum_twofield_lattice_convergence import (
+        _solver_tolerance_control_exercised,
+    )
+
+    one_step = [
+        {"rtol": 1.0e-7, "atol": 1.0e-9, "accepted_step_count": 1, "rhs_evaluations": 17},
+        {"rtol": 1.0e-9, "atol": 1.0e-11, "accepted_step_count": 1, "rhs_evaluations": 17},
+        {"rtol": 1.0e-11, "atol": 1.0e-13, "accepted_step_count": 1, "rhs_evaluations": 17},
+    ]
+    exercised = [
+        {"rtol": 1.0e-7, "atol": 1.0e-9, "accepted_step_count": 2, "rhs_evaluations": 32},
+        {"rtol": 1.0e-9, "atol": 1.0e-11, "accepted_step_count": 3, "rhs_evaluations": 47},
+        {"rtol": 1.0e-11, "atol": 1.0e-13, "accepted_step_count": 5, "rhs_evaluations": 77},
+    ]
+    assert not _solver_tolerance_control_exercised(one_step)
+    assert _solver_tolerance_control_exercised(exercised)

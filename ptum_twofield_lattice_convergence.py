@@ -143,6 +143,7 @@ def _run_case(
     max_step: float | None,
     n_output_points: int,
     mode_period_over_mu: float,
+    tau_end: float,
     max_rhs_evaluations: int,
 ) -> dict[str, Any]:
     fields = build_classical_initial_fields(
@@ -159,7 +160,7 @@ def _run_case(
         psi_initial=fields["psi"],
         psi_dot_initial=fields["psi_dot"],
         box_size_over_mu=box_size_over_mu,
-        tau_span=(0.0, 0.02),
+        tau_span=(0.0, float(tau_end)),
         n_output_points=n_output_points,
         rtol=rtol,
         atol=atol,
@@ -195,6 +196,7 @@ def _run_case(
         "accepted_step_count": result["accepted_step_count"],
         "max_accepted_step_over_mu": result["max_accepted_step_over_mu"],
         "n_output_points": int(n_output_points),
+        "tau_end_over_mu": float(tau_end),
         "rhs_evaluations": int(result["rhs_evaluations"]),
         "final_diagnostics": final,
         "max_abs_rhs_energy_balance_residual_relative": float(
@@ -239,6 +241,35 @@ def _observed_power_order(
 def _relative_linf_scalar(reference: float, candidate: float) -> float:
     scale = max(abs(reference), abs(candidate), 1.0e-10)
     return float(abs(candidate - reference) / scale)
+
+
+def _ladder_passes(
+    profiles: list[dict[str, Any]],
+    comparisons: list[dict[str, Any]],
+    *,
+    expected_profile_count: int,
+) -> bool:
+    """Require a complete adjacent ladder; missing runs can never pass."""
+    return bool(
+        len(profiles) == expected_profile_count
+        and len(comparisons) == max(0, expected_profile_count - 1)
+        and all(item["within_declared_threshold"] for item in comparisons)
+    )
+
+
+def _solver_tolerance_control_exercised(profiles: list[dict[str, Any]]) -> bool:
+    """Reject a tolerance 'pass' when the adaptive solver took one identical step."""
+    if len(profiles) != 3:
+        return False
+    rtol = [float(item["rtol"]) for item in profiles]
+    atol = [float(item["atol"]) for item in profiles]
+    if not all(rtol[i] > rtol[i + 1] and atol[i] > atol[i + 1] for i in range(2)):
+        return False
+    accepted = [int(item["accepted_step_count"]) for item in profiles]
+    rhs = [int(item["rhs_evaluations"]) for item in profiles]
+    if min(accepted) < 2:
+        return False
+    return len(set(accepted)) > 1 or len(set(rhs)) > 1
 
 
 def _pairwise_comparisons(
@@ -292,9 +323,10 @@ def build_twofield_lattice_convergence_report(
         max_step: float | None = 0.0025,
         n_output: int = 41,
         period: float = 4.0,
+        tau_end: float = 0.02,
     ) -> dict[str, Any] | None:
         nonlocal cache_hits
-        key = (n, box, seed, rtol, atol, max_step, n_output, period)
+        key = (n, box, seed, rtol, atol, max_step, n_output, period, tau_end)
         if key in cache:
             cache_hits += 1
             return cache[key]
@@ -309,6 +341,7 @@ def build_twofield_lattice_convergence_report(
                 max_step=max_step,
                 n_output_points=n_output,
                 mode_period_over_mu=period,
+                tau_end=tau_end,
                 max_rhs_evaluations=max_rhs_evaluations,
             )
             cache[key] = profile
@@ -325,7 +358,7 @@ def build_twofield_lattice_convergence_report(
 
     spatial = [
         execute("spatial_refinement", n=n, box=8.0)
-        for n in (8, 12, 16, 24, 32)
+        for n in (8, 12, 16, 24, 32, 48, 64, 96)
     ]
     volume = [
         execute("periodic_volume_replication", n=n, box=float(n))
@@ -337,7 +370,7 @@ def build_twofield_lattice_convergence_report(
     ]
     tolerance = [
         execute("solver_tolerance_refinement", n=8, box=8.0,
-                rtol=rtol, atol=atol, max_step=None)
+                rtol=rtol, atol=atol, max_step=None, tau_end=2.0)
         for rtol, atol in ((1.0e-7, 1.0e-9), (1.0e-9, 1.0e-11), (1.0e-11, 1.0e-13))
     ]
     output_sampling = [
@@ -449,10 +482,62 @@ def build_twofield_lattice_convergence_report(
         spatial_valid + volume_valid + timestep_valid
         + tolerance_valid + sampling_valid + ensemble_valid
     )
+    spatial_all_pairs_pass = _ladder_passes(
+        spatial_valid, spatial_pairs, expected_profile_count=8
+    )
+    spatial_finest_two_pairs_pass = bool(
+        len(spatial_pairs) >= 2
+        and all(item["within_declared_threshold"] for item in spatial_pairs[-2:])
+    )
+    finest_order_map = (
+        spatial_order_estimates[-1]["observed_order_from_adjacent_differences"]
+        if spatial_order_estimates else {}
+    )
+    finest_order_available = bool(
+        finest_order_map
+        and all(
+            isinstance(value, (int, float))
+            and np.isfinite(value) and value > 0.0
+            for value in finest_order_map.values()
+        )
+    )
+    spatial_asymptotic_refinement_supported = bool(
+        len(spatial_valid) == 8
+        and len(spatial_pairs) == 7
+        and spatial_finest_two_pairs_pass
+        and finest_order_available
+    )
+    volume_replication_pass = _ladder_passes(
+        volume_valid, volume_pairs, expected_profile_count=5
+    )
+    timestep_refinement_pass = _ladder_passes(
+        timestep_valid, timestep_pairs, expected_profile_count=3
+    )
+    tolerance_control_exercised = _solver_tolerance_control_exercised(tolerance_valid)
+    tolerance_refinement_pass = bool(
+        tolerance_control_exercised
+        and _ladder_passes(tolerance_valid, tolerance_pairs, expected_profile_count=3)
+    )
+    all_numerical_checks_passed = bool(
+        spatial_asymptotic_refinement_supported
+        and volume_replication_pass
+        and timestep_refinement_pass
+        and tolerance_refinement_pass
+    )
+    integration_success = len(failures) == 0
     report = {
         "schema": "ptum.twofield_classical_lattice_convergence",
-        "schema_version": 1,
-        "success": len(failures) == 0,
+        "schema_version": 2,
+        "success": integration_success,
+        "integration_success": integration_success,
+        "all_declared_numerical_checks_passed": all_numerical_checks_passed,
+        "audit_outcome": (
+            "ALL_DECLARED_NUMERICAL_CHECKS_PASSED_WITHOUT_CONTINUUM_CLAIM"
+            if all_numerical_checks_passed
+            else "COMPLETED_WITH_UNRESOLVED_NUMERICAL_CHECKS"
+            if integration_success
+            else "INTEGRATION_FAILURES_PRESENT"
+        ),
         "method": "finite_cutoff_classical_two_real_scalar_lattice",
         "background": "spatially_flat_FRW_with_volume_averaged_scalar_source",
         "tau_start": 0.0,
@@ -465,39 +550,32 @@ def build_twofield_lattice_convergence_report(
             "profiles": [_public_profile(item) for item in spatial_valid],
             "adjacent_comparisons": spatial_pairs,
             "observed_order_estimates_from_adjacent_differences": spatial_order_estimates,
-            "within_declared_2pct_threshold": bool(
-                len(spatial_pairs) == 2
-                and all(item["within_declared_threshold"] for item in spatial_pairs)
-            ),
+            "within_declared_2pct_threshold": spatial_all_pairs_pass,
             "finest_adjacent_pair_within_2pct_threshold": bool(
                 len(spatial_pairs) > 0 and spatial_pairs[-1]["within_declared_threshold"]
             ),
+            "finest_two_adjacent_pairs_within_2pct_threshold": spatial_finest_two_pairs_pass,
+            "finest_triplet_observed_orders_all_positive_and_available": finest_order_available,
+            "asymptotic_refinement_supported_on_finest_triplet": spatial_asymptotic_refinement_supported,
             "continuum_limit_demonstrated": False,
         },
         "periodic_volume_replication": {
             "profiles": [_public_profile(item) for item in volume_valid],
             "adjacent_comparisons": volume_pairs,
-            "periodic_replication_invariance_passed": bool(
-                len(volume_pairs) == 2
-                and all(item["within_declared_threshold"] for item in volume_pairs)
-            ),
+            "periodic_replication_invariance_passed": volume_replication_pass,
             "statistical_finite_volume_convergence_demonstrated": False,
         },
         "maximum_internal_step_refinement": {
             "profiles": [_public_profile(item) for item in timestep_valid],
             "adjacent_comparisons": timestep_pairs,
-            "within_declared_2pct_threshold": bool(
-                len(timestep_pairs) == 2
-                and all(item["within_declared_threshold"] for item in timestep_pairs)
-            ),
+            "within_declared_2pct_threshold": timestep_refinement_pass,
         },
         "solver_tolerance_refinement": {
             "profiles": [_public_profile(item) for item in tolerance_valid],
             "adjacent_comparisons": tolerance_pairs,
-            "within_declared_2pct_threshold": bool(
-                len(tolerance_pairs) == 2
-                and all(item["within_declared_threshold"] for item in tolerance_pairs)
-            ),
+            "tau_end_over_mu": 2.0,
+            "control_exercised": tolerance_control_exercised,
+            "within_declared_2pct_threshold": tolerance_refinement_pass,
         },
         "output_sampling_refinement": {
             "profiles": sampling_summary,
@@ -545,7 +623,7 @@ def main() -> None:
         encoding="utf-8",
     )
     print(json.dumps(report, indent=2, sort_keys=True, allow_nan=False))
-    if not report["success"]:
+    if not report["integration_success"]:
         raise SystemExit(1)
 
 
