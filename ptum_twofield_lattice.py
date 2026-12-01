@@ -263,7 +263,7 @@ def run_twofield_lattice_waterfall(
         solution = solve_ivp(
             rhs, span, initial_state, t_eval=tau_eval, **solver_options
         )
-        sampled_state = np.asarray(sampled_state, dtype=float)
+        sampled_state = np.asarray(solution.y, dtype=float)
         internal_step_sizes = np.empty(0, dtype=float)
     if not solution.success or sampled_state.shape[1] != len(tau_eval):
         raise RuntimeError(f"two-field lattice integration failed: {solution.message}")
