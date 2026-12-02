@@ -1,9 +1,10 @@
 """Arithmetic comparison of Table 3 with an asymptotic formula.
 
 phi = C * eps, eps = f dN / (1 + f (Neff + dN)),
-f = 7/8 (4/11)^(4/3). The coefficient C = 0.191 pi is RECALLED
-from the literature on the free-streaming phase shift; it is not
-verified here. The script only measures how close the printed
+f = 7/8 (4/11)^(4/3). The coefficient C = 0.191 pi appears in
+Baumann et al., arXiv:1508.06342v3, Eq. (2.67). Its Eq. (2.53)
+defines epsilon_X = rho_X/(rho_gamma + rho_X), matching the
+fraction used here. The script only measures how close the printed
 Table 3 is to this formula. It does not show how Table 3 was made.
 """
 import numpy as np
