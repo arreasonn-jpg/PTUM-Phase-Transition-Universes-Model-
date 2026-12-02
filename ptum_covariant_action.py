@@ -481,7 +481,7 @@ def validate_action_registry():
         and validate_sector_transfer_audit()
     )
 
- 
+
 def generation_universal_z2_yukawa_audit(
     active_ptum_operators=("down", "up", "charged_lepton"),
 ):
