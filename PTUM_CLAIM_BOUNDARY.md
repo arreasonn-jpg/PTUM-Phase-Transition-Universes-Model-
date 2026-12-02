@@ -2311,7 +2311,7 @@ analytic periodic planar controls and is used in the exact-head
 high-resolution numerical-method audit.
 
 The exact-head audit on commit
-\`40b21ae30913e650fde7656b04df32bcfcd53578\` completed 31 unique
+`40b21ae30913e650fde7656b04df32bcfcd53578` completed 31 unique
 integrations, 33 profile records, two cache hits, and zero failures.
 The final three adjacent spatial comparisons passed the declared 2%
 threshold, and the finest-triplet wall-area observed order was 1.97829.

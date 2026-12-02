@@ -3692,7 +3692,7 @@ calculation.
 
 Exact-head workflow
 [46854911064](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46854911064)
-on commit \`40b21ae30913e650fde7656b04df32bcfcd53578\` completed successfully:
+on commit `40b21ae30913e650fde7656b04df32bcfcd53578` completed successfully:
 - 305 Python tests passed, 3 skipped; the two-scale smoke completed 4/4.
 - The two-field classical lattice smoke completed on a \(4^3\) grid,
   \(L=8\,\mu^{-1}\), \(\tau\in[0,0.02]\), 11 output samples and 17 RHS
@@ -3715,9 +3715,9 @@ on commit \`40b21ae30913e650fde7656b04df32bcfcd53578\` completed successfully:
   decreased from \(1.4623\times10^{-13}\) (11 samples) to
   \(8.9548\times10^{-15}\) (41 samples).
 - Strict-JSON artifact SHA-256:
-  \`af7a61fa0c9857d502cb5d60f304f30ef9ba5562b6698bac38788dcd687bfc94\`;
+  `af7a61fa0c9857d502cb5d60f304f30ef9ba5562b6698bac38788dcd687bfc94`;
   ZIP SHA-256:
-  \`859d79251a265c3e0c93db5db46d6cdbad6fb70322f8a421e3a82cce90d4f3bf\`.
+  `859d79251a265c3e0c93db5db46d6cdbad6fb70322f8a421e3a82cce90d4f3bf`.
 
 The audit reports fine-grid numerical checks passed, but the complete
 spatial ladder did not: five coarse adjacent pairs remain above the
