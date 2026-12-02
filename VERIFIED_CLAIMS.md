@@ -236,3 +236,208 @@ No independent resampling; no physics validation of the patch.
 - No PolyChord file among 249 yaml/py/sh/md/log/txt files of the
   author's directory (CLASS source trees excluded); only mcmc
   samplers in 26 input.yaml files.
+
+## X7 - Lattice prototype: what the tests measure (2026-12-01)
+
+Code-consistency checks only. This is not a physics verification
+and does not check the isocurvature or transfer-function claims.
+
+- 26 of 282 collected tests match "lattice or wall or twofield";
+  all pass locally (281 passed, 1 skipped overall). By test name,
+  at least five check manuscript wording or a JSON artifact, not
+  numerics.
+- Homogeneous limit (4^3 grid, V0=1e56, tau in [0, 0.03]):
+  run_lattice_waterfall agrees with run_simulation to rtol 5e-8 in
+  Phi, Phi_dot, psi, psi_dot and H (asserted; integrators at rtol
+  1e-10). The two-field lattice agrees with the one-field lattice
+  to rtol 2e-8.
+- Independence: both lattice modules import dveff_dphi,
+  meff_sq_psi and veff_phi from ptum_task1_simulation, so the
+  potential is shared. The lattice rhs is written separately from
+  _dimensionless_rhs_with_scales. Only the lattice rhs was read
+  (Hubble from the summed energy, Phi force with mean(psi^2), psi
+  equation with Laplacian/a^2); the task1 rhs was not read.
+- Two-field lattice, 4^3, tau in [0, 0.02]: the test asserts a
+  rhs energy-balance residual < 1e-10 and an integrated continuity
+  residual < 1e-6. The code itself keeps
+  time_integrated_energy_conservation_demonstrated False. The
+  measured residual values were not printed.
+- Scope flags asserted by the tests: caller-supplied classical
+  fields, no vacuum subtraction or renormalization, no metric
+  perturbations, volume-averaged FRW source, no continuum limit.
+- CI: PR head 57f5b6d had 8 jobs pass and 2 skipped (conditional);
+  the base run at ca329a1 succeeded. The archive-inventory job is
+  skipped because PTUM.zip is not tracked, so no zip check ran.
+  Green CI means the scripts ran and met their own asserts.
+
+## X8 - Fisher forecast of sigma(Delta N): own computation (2026-12-01)
+
+Status: computed here with the patched CLASS (v3.2.0 + class_patch).
+This is NOT a reproduction of the paper's 0.027 / 0.012.
+The paper does not state noise model (T vs P), foreground,
+delensing model, tau prior, Delta N fiducial or the "..." parameters.
+
+My assumptions (my choices, not from the paper):
+- fiducial 100 theta_s=1.0411, omega_b=0.02237, omega_cdm=0.12,
+  tau=0.0544, n_s=0.9649, ln10^10 A_s=3.044, Delta N=0,
+  N_ur=3.044, Y_He=0.2454 fixed, no w_DE;
+- spectra TT, TE, EE only; no BB, no lens reconstruction,
+  no foreground; l_min=30; f_sky 0.4 (S4), 0.5 (HD);
+- S4: the six channels of the paper, l<=5000, lensed;
+- HD: one channel (0.5 uK-arcmin, 0.35 arcmin), not four;
+- tau prior sigma=0.007; P noise = 2 x T noise in the base row;
+- central differences, except Delta N: one-sided because
+  Delta N >= 0 (forward 0.05/0.10/0.20, second-order 0.05/0.10).
+
+Results, sigma(Delta N), marginalised, five derivative variants:
+- S4 base (l<=5000): 0.0247-0.0260 (paper 0.027).
+  P noise = T noise: 0.0238-0.0251; no tau prior: 0.0247-0.0261.
+- S4 with l<=3000: 0.0449-0.0462 (factor ~1.8 larger).
+- HD lensless l<=20000: 0.0153-0.0160 (same at 12000).
+- HD lensed l<=12000: 0.0128-0.0142 (paper 0.012); spread ~10%.
+- S4 unmarginalised: 0.0031 (strong degeneracy with the rest).
+- Derivative checks: n_s step 0.005 vs 0.01 relative L2
+  difference 3e-4 (7.6e-6 for l>1000); Delta N derivative
+  f.05 vs f.20 differ by 1.4%.
+
+Not measured / not claimed:
+- HD with four channels, lensed l<=20000, foreground, delensing,
+  Y_He varied: S4 in X10, HD in X11; fiducial Delta N != 0
+  only for S4 (see X9).
+- Lensed l_max=20000 does not run on this 4 GB machine:
+  buf_dxx request ~5.04 GB (printed size is %d, wrapped mod 2^32);
+  l_scalar_max = l_max + delta_l_max (default 500).
+- Linearised Delta N=0.1 over sigma is 3.9 (S4); the paper's
+  2.8 / 5.2 use an unstated definition. No reconciliation claimed.
+- The sigma values are optimistic lower bounds under these
+  assumptions; the paper's 95% limit convention is not applied.
+Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
+
+## X9 - Fisher sigma(Delta N): fiducial Delta N = 0.1, S4 (2026-12-01)
+
+Same assumptions as X8, only the fiducial Delta N moved from 0 to 0.1
+(other parameters unchanged). S4, l<=5000, lensed, 17 CLASS runs.
+Delta N derivative: four variants (central +-0.05, central +-0.1,
+forward 0.05, backward 0.05).
+
+sigma(Delta N), marginalised (Delta N = 0.1 fiducial):
+- base: 0.0251-0.0258 (Delta N = 0: 0.0247-0.0260)
+- P noise = T noise: 0.0243-0.0249 (0: 0.0238-0.0251)
+- no tau prior: 0.0251-0.0261 (0: 0.0247-0.0261)
+- l<=3000: 0.0453-0.0457 (0: 0.0449-0.0462)
+- unmarginalised: 0.0031 (same as at Delta N = 0)
+
+Derivative checks (relative L2, all l / l>1000):
+- forward vs backward at 0.1: 1.8% / 1.3%
+- central 0.05 vs central 0.1: 0.9% / 0.2%
+- derivative at 0.1 vs at 0: 2.9% / 2.0%
+
+Reading: within these assumptions sigma(Delta N) for S4 does not depend
+on the fiducial between 0 and 0.1 beyond the ~5% derivative-variant
+spread; the pre-set 10% threshold was not reached. Mild nonlinearity
+is measurable in the derivative. This is a Gaussian (Fisher)
+statement, not a statement about the posterior shape.
+
+Not measured: HD at Delta N = 0.1, four-channel HD, foreground,
+delensing, Y_He varied. 0.1/0.0257 = 3.9 is a plain ratio, not the
+paper's S/N (definition not stated there); no reconciliation claimed.
+Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
+
+## X10 - Fisher sigma(Delta N): Y_He treatment, S4 (2026-12-01)
+
+Same assumptions as X8 (fiducial Delta N = 0, S4, l<=5000, lensed,
+TT/TE/EE, tau prior 0.007), only the helium fraction treatment varies.
+Own computation; not a reproduction of the paper (it does not state
+how Y_He is treated).
+
+sigma(Delta N), marginalised, forward 0.05 / second-order 0.05 derivative:
+- Y_He fixed 0.2454 (X8): 0.0254 / 0.0247
+- Y_He free, no prior: 0.1194 / 0.0931
+- Y_He free, prior 0.01: 0.0911 / 0.0774
+- Y_He free, prior 0.003: 0.0454 / 0.0429
+- free Y_He: sigma(Y_He) 0.0071, corr(Y_He, Delta N) = -0.964;
+  the two derivative variants differ by up to 25% here (step of the
+  Y_He derivative, +-0.005, not tested)
+- BBN-consistent (CLASS table sBBN_2017.dat, PArthENoPE v1.2):
+  0.0215 / 0.0210, about 15% below the fixed-Y_He value.
+
+BBN-consistent check:
+- table Y(Delta N=0) = 0.24537, Y(0.1) = 0.24670 vs CLASS log
+  0.2454 and 0.2467 (Delta N enters CLASS BBN through Omega_r);
+- table derivatives at omega_b = 0.02237: dY/domega_b = 0.397,
+  dY/dDeltaN = 0.01338 (spline) / 0.01334 (secant);
+- linear link and direct CLASS runs (YHe = BBN, 5 runs) give the
+  same sigma (0.0215 / 0.0210); derivative differences <= 0.6%
+  (omega_b link: 0.3% for l>1000); bbn_fid vs fid relative L2 5e-6.
+- the BBN link through omega_b alone changes sigma by 0.4%; the
+  link through Delta N gives the 15%.
+
+Reading (hypothesis, not tested): Y_He rising with Delta N makes the
+damping tail respond to Delta N additionally, which partly lifts the
+degeneracy.
+
+Not measured here (HD Y_He: see X11): fiducial Delta N = 0.1
+with BBN, four-channel HD, foreground, delensing. The BBN table
+assumes a neutron lifetime of 880.2 s and N_eff = 3.046 convention
+(CLASS handles the 3.044 offset through Delta N_eff = N_eff,bbn - 3.046).
+Files: fisher_forecast_runs/ (paths hard-coded, not run in CI;
+the analysis scripts hard-code the linear-link constants).
+
+## X11 - Fisher sigma(Delta N): Y_He treatment, HD single channel (2026-12-01)
+
+Same method as X10 applied to the HD set: lensed l<=12000, ONE channel
+(0.5 uK-arcmin, 0.35 arcmin; the paper uses four), f_sky 0.5,
+fiducial Delta N = 0, TT/TE/EE, tau prior 0.007, l_min 30.
+Own computation; not a reproduction of the paper's 0.012.
+
+sigma(Delta N), forward 0.05 / second-order 0.05 derivative:
+- Y_He fixed 0.2454: 0.0135 / 0.0128 (reproduces the earlier HD row)
+- Y_He free, no prior: 0.0673 / 0.0462
+- Y_He free, prior 0.01: 0.0614 / 0.0440
+- Y_He free, prior 0.003: 0.0386 / 0.0324
+- free Y_He: sigma(Y_He) 0.0033, corr(Y_He, Delta N) = -0.961;
+  the two derivative variants differ by up to 45% here, so only
+  intervals are given for the free rows (Y_He derivative step
+  +-0.005 not tested)
+- BBN-consistent, linear link: 0.0112 / 0.0107
+- BBN-consistent, direct CLASS runs (YHe = BBN, 5 runs): 0.0113 / 0.0107
+  about 16% below the fixed-Y_He value (S4: 15%).
+
+Checks: linked vs direct Delta N derivative relative L2 0.6% / 0.2%
+(all l); bbn_fid vs fid 5.0e-6. These numbers equal the S4 ones to
+three digits; probable reason (not tested): the L2 norm uses raw C_l
+and is dominated by l ~ 1000-3000, common to both sets.
+The linear-link constants come from the BBN table (X10).
+
+Reading: in this single-channel model the paper's 0.012 lies between
+the BBN-consistent (0.0107-0.0113) and the fixed-Y_He (0.0128-0.0135)
+values. The paper does not state its Y_He treatment, channel set or
+delensing; no reproduction or contradiction is claimed.
+
+Not measured: four-channel HD, lensed l<=20000 (memory; 14000: see X12), fiducial
+Delta N = 0.1 for HD, foreground, delensing.
+Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
+
+## X12 - Fisher sigma(Delta N): HD single channel, lensed l<=14000 (2026-12-01)
+
+Same setup as the HD row of X8 (one channel 0.5 uK-arcmin / 0.35 arcmin,
+f_sky 0.5, Y_He fixed 0.2454, fiducial Delta N = 0, TT/TE/EE, tau prior
+0.007, l_min 30), CLASS run with l_max_scalars = 14000 (16 runs, 13-38 s
+each, under the 3.4 GB address-space limit; the n_s second-step runs of
+the 12000 set were not repeated). Own computation, not a reproduction.
+
+sigma(Delta N) for five derivative variants (f.05 f.10 f.20 q.05 q.10):
+- 12000 set, l<=12000: 0.0135 0.0142 0.0141 0.0128 0.0142
+- 14000 set, l<=12000: 0.0135 0.0141 0.0141 0.0128 0.0142
+- 14000 set, l<=14000: 0.0135 0.0141 0.0141 0.0128 0.0141
+
+Reading: raising l_max from 12000 to 14000 changes sigma by less than 1%
+at four digits in this model. The fiducial spectra of the two sets differ
+by 2.0e-7 (relative L2, l<=12000) and the q.05 Delta N derivative by
+3.7e-5, so delta_l_max does not matter here.
+
+Not measured: lensed l<=20000 (buf_dxx would need ~5 GB, see X8), so no
+statement about the paper's setup; Y_He free / BBN-consistent at 14000;
+four channels; foreground; delensing. The lensless 12000 -> 20000 result
+of X8 is not evidence for the lensed case.
+Files: fisher_forecast_runs/ (paths hard-coded, not run in CI).
