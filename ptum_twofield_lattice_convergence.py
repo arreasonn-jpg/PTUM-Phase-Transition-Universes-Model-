@@ -40,6 +40,10 @@ RELATIVE_CHANGE_THRESHOLD = 0.02
 VOLUME_REPLICATION_THRESHOLD = 1.0e-8
 SPATIAL_GRID_SIZES = (8, 12, 16, 24, 32, 48, 64, 96, 128, 160, 192)
 SPATIAL_FINE_PAIR_COUNT = 3
+# Large spatial states use a short common output grid and avoid retaining every
+# DOP853 dense interpolant. Temporal sampling is checked separately below.
+SPATIAL_OUTPUT_POINTS = 5
+SPATIAL_RECORD_INTERNAL_STEPS = False
 
 
 def build_classical_initial_fields(
@@ -147,6 +151,7 @@ def _run_case(
     mode_period_over_mu: float,
     tau_end: float,
     max_rhs_evaluations: int,
+    record_internal_steps: bool = True,
 ) -> dict[str, Any]:
     fields = build_classical_initial_fields(
         params,
@@ -168,7 +173,7 @@ def _run_case(
         atol=atol,
         max_step=max_step,
         max_rhs_evaluations=max_rhs_evaluations,
-        record_internal_steps=True,
+        record_internal_steps=record_internal_steps,
     )
     rho_scale = params.mu**2 * params.psi_0**2
     histories = {
@@ -195,6 +200,7 @@ def _run_case(
         "rtol": float(rtol),
         "atol": float(atol),
         "max_step_over_mu": None if max_step is None else float(max_step),
+        "record_internal_steps": bool(result["record_internal_steps"]),
         "accepted_step_count": result["accepted_step_count"],
         "max_accepted_step_over_mu": result["max_accepted_step_over_mu"],
         "n_output_points": int(n_output_points),
@@ -362,9 +368,10 @@ def build_twofield_lattice_convergence_report(
         n_output: int = 41,
         period: float = 4.0,
         tau_end: float = 0.02,
+        record_internal_steps: bool = True,
     ) -> dict[str, Any] | None:
         nonlocal cache_hits
-        key = (n, box, seed, rtol, atol, max_step, n_output, period, tau_end)
+        key = (n, box, seed, rtol, atol, max_step, n_output, period, tau_end, record_internal_steps)
         if key in cache:
             cache_hits += 1
             return cache[key]
@@ -381,6 +388,7 @@ def build_twofield_lattice_convergence_report(
                 mode_period_over_mu=period,
                 tau_end=tau_end,
                 max_rhs_evaluations=max_rhs_evaluations,
+                record_internal_steps=record_internal_steps,
             )
             cache[key] = profile
             return profile
@@ -395,7 +403,13 @@ def build_twofield_lattice_convergence_report(
             return None
 
     spatial = [
-        execute("spatial_refinement", n=n, box=8.0)
+        execute(
+            "spatial_refinement",
+            n=n,
+            box=8.0,
+            n_output=SPATIAL_OUTPUT_POINTS,
+            record_internal_steps=SPATIAL_RECORD_INTERNAL_STEPS,
+        )
         for n in SPATIAL_GRID_SIZES
     ]
     volume = [
@@ -606,6 +620,9 @@ def build_twofield_lattice_convergence_report(
             "finest_triplet_observed_orders_all_positive_and_available": finest_order_available,
             "asymptotic_refinement_supported_on_finest_triplet": spatial_asymptotic_refinement_supported,
             "requested_grid_sizes": list(SPATIAL_GRID_SIZES),
+            "output_points_per_profile": SPATIAL_OUTPUT_POINTS,
+            "internal_dense_output_retained": SPATIAL_RECORD_INTERNAL_STEPS,
+            "temporal_sampling_controlled_separately": True,
             "finest_refinement_grid_sizes": (
                 list(SPATIAL_GRID_SIZES[-SPATIAL_FINE_PAIR_COUNT:])
                 if len(spatial_valid) == len(SPATIAL_GRID_SIZES) else []
@@ -656,7 +673,9 @@ def build_twofield_lattice_convergence_report(
             "physical_ensemble_convergence_demonstrated": False,
             "periodic_volume_replication_is_not_statistical_convergence": True,
             "classical_numerical_method_audit_only": True,
-            "internal_accepted_steps_recorded": True,
+            "internal_accepted_steps_recorded_for_step_and_tolerance_controls": True,
+            "internal_accepted_steps_recorded_for_spatial_profiles": SPATIAL_RECORD_INTERNAL_STEPS,
+            "spatial_profile_temporal_sampling_refined_separately": True,
         },
     }
     json.dumps(report, allow_nan=False)
