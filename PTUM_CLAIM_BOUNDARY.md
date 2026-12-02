@@ -1,6 +1,6 @@
 # PTUM Claim Boundary and Verification Status
 
-**Snapshot:** 2026-11-19  
+**Snapshot:** 2026-12-02  
 **Canonical repository:** https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-  
 **Scientific correction branch:** `ptum/scientific-consistency-fixes-2026-11-13`
 
@@ -2215,3 +2215,139 @@ Underfull hbox diagnostics; no unresolved references/citations or other
 `LaTeX Warning:` messages remained. Gate 5 remains **NOT MET**; Gates 2
 and 3 remain **PARTIAL**; Gate 4 remains limited to the homogeneous
 post-threshold domain; Gate 10 remains **PARTIAL**.
+
+
+## 2026-12-01 two-field classical lattice convergence claim boundary
+
+The new numerical-method audit varies spatial resolution at fixed box,
+periodic volume at fixed lattice spacing, maximum internal solver step,
+solver tolerances, output sampling, and a fixed-seed classical phase
+sensitivity ensemble. The volume experiment is exact periodic replication
+of a prescribed smooth field pattern, not a stochastic thermodynamic-volume
+limit. The phase ensemble is an arbitrary classical sensitivity ensemble,
+not a quantum vacuum state. No result from this audit may be described as
+quantum vacuum seeding, renormalized dynamics, physical ensemble convergence,
+or a continuum limit. Gate 5 remains **NOT MET** until the renormalized
+quantum initial state, backreaction, metric/anisotropic-stress treatment,
+and defect dynamics are supplied.
+
+
+## 2026-12-01 pilot convergence artifact: limitations retained
+
+The first classical convergence artifact on commit c8dee7899d8dd0d952dba7b6d946d5fa8e325cda completed 19 unique runs without integration failure. It found 11.11% and 3.975% adjacent fixed-box spatial changes at N=(8,12,16), so the tested spatial ladder did not meet its predeclared 2% comparison threshold. The periodic-volume replication control passed at approximately 2e-10 to 4e-10, but this is not statistical finite-volume convergence. The original tolerance ladder was confounded by an identical maximum-step cap and is not accepted as an independent tolerance study. Its observed-order estimate was also withdrawn because it compared against the finest grid rather than using adjacent differences. The revised audit expands to N=32, records accepted internal steps, and separates tolerance control from the maximum-step cap. Gate 5 remains NOT MET.
+
+
+## 2026-12-01 wall-area and lattice-convergence claim boundary
+
+The two-field classical lattice now uses the orientation-weighted
+nearest-neighbour estimator
+\[
+(A/V)_{\rm est}=
+\frac{1}{N^3\,\Delta x\,a}
+\sum_{\text{sign-changing links}}
+\frac{\|\nabla\psi\|_2}{\|\nabla\psi\|_1}.
+\]
+Its analytic oblique-plane regression validates the leading planar
+orientation correction, not curved-wall geometry or a defect network.
+
+The exact-head finite-grid audit passed the final two spatial comparisons
+(48→64: 1.776%; 64→96: 0.618%) and all periodic-tiling, maximum-step,
+and independently exercised solver-tolerance controls. Five earlier
+spatial pairs remained above the declared 2% threshold (up to 11.111%).
+Therefore the complete spatial ladder is not converged. The observed
+finest-triplet order of 4.206 for wall area is an empirical diagnostic
+only; it is not interpreted as a universal continuum order. The report's
+fine-grid status does not establish a continuum limit.
+
+No result from this audit may be described as quantum vacuum seeding,
+renormalized dynamics, physical ensemble convergence, domain-wall
+network formation/scaling, rescattering, or a continuum quantum
+waterfall. Gate 5 remains **NOT MET** and Gate 10 remains **PARTIAL**.
+
+
+## 2026-12-01 action-derived transfer-current audit boundary
+
+The transfer registry now derives the interaction dimensions, each
+potential-derivative/field-gradient dimension, and the opposite sector
+current signs from the declared action assignments. It explicitly keeps
+both \(H\) and \(H^\dagger\) variations in the complex Higgs-portal
+current. Negative tests verify that a malformed conjugate-field
+dimension or duplicate Hilbert assignment is rejected.
+
+This is an exact-rational algebraic consistency layer only. It does not
+independently derive the full vierbein variation, evolve SM fields, or
+prove dynamical/quantum conservation. Gate 3 remains PARTIAL.
+
+
+## 2026-12-01 exact interaction-gradient claim boundary
+
+The action registry now differentiates the four declared interaction
+monomials and checks the exact rational coefficients and residual field
+powers in every transfer-current component. Source regressions compare
+these results with the displayed \(Q_i^\nu\) equations, including both
+complex Higgs variations.
+
+This strengthens the classical algebraic bookkeeping only. It is not
+an independent full-sector numerical conservation proof and adds no
+quantum, reheating, or relic-abundance result. Gate 3 remains PARTIAL.
+
+
+## 2026-12-01 extended spatial-ladder boundary
+
+The classical two-field spatial ladder now includes \(N=128,160,192\).
+The new fine-window criterion is deliberately stricter: all three final
+adjacent comparisons and a positive observed-order estimate on the finest
+triplet are required, while coarse failures remain reported.
+
+No continuum, quantum, or physical ensemble claim follows from this
+finite-cutoff classical refinement. Gate 5 remains NOT MET.
+
+## 2026-12-02 two-field classical lattice and coarea-estimator claim boundary
+
+The two-field lattice now evolves both real scalar fields inhomogeneously
+with nonlinear coupling, classical rescattering, and a volume-averaged
+unperturbed FRW source. Its Gaussian coarea wall-area estimator has
+analytic periodic planar controls and is used in the exact-head
+high-resolution numerical-method audit.
+
+The exact-head audit on commit
+`40b21ae30913e650fde7656b04df32bcfcd53578` completed 31 unique
+integrations, 33 profile records, two cache hits, and zero failures.
+The final three adjacent spatial comparisons passed the declared 2%
+threshold, and the finest-triplet wall-area observed order was 1.97829.
+However, five earlier coarse spatial pairs failed the threshold, so the
+complete fixed-box spatial ladder is not converged. Periodic replication
+is an exact tiling control, not statistical finite-volume convergence.
+The eight-member phase ensemble is arbitrary classical sensitivity data,
+not a quantum vacuum ensemble.
+
+The finite-cutoff classical audit does **not** demonstrate a continuum
+limit, quantum vacuum initialization, vacuum subtraction, counterterms,
+renormalized stress/force, metric perturbations, anisotropic-stress
+backreaction, SM sources, physical ensemble convergence, or
+domain-wall-network formation/scaling. It does not supply a quantum
+waterfall or relic abundance. Gate 5 remains **NOT MET**; Gate 10 remains
+**PARTIAL**.
+
+
+## 2026-12-02 generation-universal Z2 charge audit for the dimension-five Yukawa operator
+
+The action contains the same gauge-invariant fermion-Higgs field monomials
+in the ordinary SM Yukawa potential and in
+\(\psi\mathcal O_{\rm SM}/\Lambda\). For a generation-universal binary
+\(\mathbb Z_2\) assignment with \(q_\psi=1\), invariance of an ordinary
+Yukawa monomial requires its parity to be zero. Its \(\psi\)-dressed copy
+then has parity one. The exact audit in the
+generation_universal_z2_yukawa_audit function exhaustively checks all
+64 assignments: eight preserve all three ordinary Yukawa sectors, and
+zero also preserve any selected nonempty set of \(\psi\)-dressed sectors.
+
+This is a conditional no-go for generation-universal charges with fixed
+(non-spurion) couplings. It does not rule out every possible
+generation-dependent flavour construction. Such a construction would
+require explicit supports for the ordinary \(Y_f\) and PTUM \(C_f\)
+matrices and a compatibility check with observed flavour mixing; those
+inputs are not specified. The audit does not calculate a renormalized
+\(\langle\mathcal O_{\rm SM}\rangle_T\), a finite vacuum bias, or a wall
+annihilation time. It therefore sharpens the symmetry claim but does not
+close Gate 5.

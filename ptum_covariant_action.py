@@ -1,10 +1,12 @@
-"""Machine-checkable field and operator registry for the classical PTUM+SM EFT.
+"""Machine-checkable field, operator, and discrete-charge audits for PTUM+SM.
 
-This module validates representation and canonical-dimension bookkeeping only.
-It does not evolve Standard Model fields, compute quantum corrections, or
-replace the variational derivation in main.tex.
+This module validates representation, canonical-dimension, anomaly, and
+explicitly declared symmetry bookkeeping. It does not evolve Standard Model
+fields, compute quantum corrections, or replace the variational derivation
+in main.tex.
 """
 from fractions import Fraction
+from itertools import product
 
 
 SM_FIELD_REPRESENTATIONS = {
@@ -171,8 +173,290 @@ def validate_gauge_anomaly_cancellation():
     )
 
 
+ACTION_FIELD_MASS_DIMENSIONS = {
+    "Phi": Fraction(1, 1),
+    "psi": Fraction(1, 1),
+    "chi": Fraction(1, 1),
+    "Phi_res": Fraction(1, 1),
+    "H": Fraction(1, 1),
+    "H_dagger": Fraction(1, 1),
+    "O_SM": Fraction(4, 1),
+}
+
+ACTION_FIELD_SECTORS = {
+    "Phi": "Phi",
+    "psi": "psi",
+    "chi": "DM",
+    "Phi_res": "DE",
+    "H": "SM",
+    "H_dagger": "SM",
+    "O_SM": "SM",
+}
+
+SECTOR_HILBERT_TENSOR_ASSIGNMENTS = {
+    "Phi": ("canonical_kinetic", "V_eff"),
+    "psi": ("canonical_kinetic", "V_psi0", "U_PhiPsi", "U_psiH"),
+    "DM": ("canonical_kinetic", "m_chi2_chi2_over_2", "U_chi_r"),
+    "DE": ("canonical_kinetic", "W"),
+    "SM": (
+        "gauge_kinetic",
+        "Higgs_kinetic",
+        "chiral_fermion_kinetic",
+        "U_SM_Y",
+        "U_Y",
+    ),
+}
+
+# Each entry is one interaction in the same action used for the Hilbert split.
+# The coefficient dimension plus the field monomial dimension must equal four.
+# Complex H and H^dagger are independent variational variables, so both
+# derivatives must occur in the Higgs-portal transfer current.
+ACTION_INTERACTION_REGISTRY = {
+    "waterfall_phi_psi": {
+        "interaction": "U_PhiPsi",
+        "symbolic_coefficient": "alpha*m_psi^2/E_th^2",
+        "monomial_prefactor": Fraction(1, 2),
+        "assigned_sector": "psi",
+        "partner_sector": "Phi",
+        "coefficient_mass_dimension": Fraction(0, 1),
+        "field_powers": {"Phi": 2, "psi": 2},
+        "derivative_fields": ("Phi",),
+    },
+    "dark_matter_residual": {
+        "interaction": "U_chi_r",
+        "symbolic_coefficient": "g_DM",
+        "monomial_prefactor": Fraction(1, 1),
+        "assigned_sector": "DM",
+        "partner_sector": "DE",
+        "coefficient_mass_dimension": Fraction(0, 1),
+        "field_powers": {"chi": 2, "Phi_res": 2},
+        "derivative_fields": ("Phi_res",),
+    },
+    "dimension_five_yukawa": {
+        "interaction": "U_Y",
+        "symbolic_coefficient": "1/Lambda",
+        "monomial_prefactor": Fraction(1, 1),
+        "assigned_sector": "SM",
+        "partner_sector": "psi",
+        "coefficient_mass_dimension": Fraction(-1, 1),
+        "field_powers": {"psi": 1, "O_SM": 1},
+        "derivative_fields": ("psi",),
+    },
+    "higgs_portal": {
+        "interaction": "U_psiH",
+        "symbolic_coefficient": "g_psiH",
+        "monomial_prefactor": Fraction(1, 2),
+        "assigned_sector": "psi",
+        "partner_sector": "SM",
+        "coefficient_mass_dimension": Fraction(0, 1),
+        "field_powers": {"psi": 2, "H": 1, "H_dagger": 1},
+        "derivative_fields": ("H", "H_dagger"),
+    },
+}
+
+
+def _interaction_mass_dimension(specification):
+    """Derive an interaction's canonical mass dimension from its monomial."""
+    prefactor = specification["monomial_prefactor"]
+    if not isinstance(prefactor, Fraction) or prefactor <= 0:
+        return None
+    if not specification.get("symbolic_coefficient"):
+        return None
+    dimension = specification["coefficient_mass_dimension"]
+    for field, power in specification["field_powers"].items():
+        if (
+            field not in ACTION_FIELD_MASS_DIMENSIONS
+            or isinstance(power, bool)
+            or not isinstance(power, int)
+            or power < 0
+        ):
+            return None
+        dimension += ACTION_FIELD_MASS_DIMENSIONS[field] * power
+    return dimension
+
+
+def _differentiate_interaction_monomial(specification, field):
+    """Differentiate an exact rational monomial with respect to one field."""
+    powers = dict(specification["field_powers"])
+    power = powers.get(field, 0)
+    if isinstance(power, bool) or not isinstance(power, int) or power < 1:
+        return None
+    coefficient_factor = specification["monomial_prefactor"] * power
+    powers[field] = power - 1
+    if powers[field] == 0:
+        del powers[field]
+    return coefficient_factor, powers
+
+
+def sector_transfer_audit():
+    """Derive action-split current signs and dimensions from interaction data.
+
+    For an interaction U assigned to sector A, the on-shell Noether identity
+    gives Q_A^nu = -sum_b (dU/db) nabla^nu b for fields b outside A.
+    The complementary sector receives the opposite current. In homogeneous
+    (-+++) FRW, nabla^0 b = -dot(b), so the time-component coefficients flip.
+
+    This exact bookkeeping audit is not a replacement for the full vierbein
+    variation, and it does not demonstrate dynamical or quantum conservation.
+    """
+    assigned_interactions = {
+        "U_PhiPsi", "U_psiH", "U_chi_r", "U_Y"
+    }
+    assignment_counts = {
+        interaction: sum(
+            interaction in terms
+            for terms in SECTOR_HILBERT_TENSOR_ASSIGNMENTS.values()
+        )
+        for interaction in assigned_interactions
+    }
+    interactions = {}
+    for name, specification in ACTION_INTERACTION_REGISTRY.items():
+        interaction = specification["interaction"]
+        interaction_dimension = _interaction_mass_dimension(specification)
+        components = []
+        for field in specification["derivative_fields"]:
+            field_dimension = ACTION_FIELD_MASS_DIMENSIONS.get(field)
+            if (
+                interaction_dimension is None
+                or field_dimension is None
+                or field not in specification["field_powers"]
+                or specification["field_powers"][field] < 1
+            ):
+                continue
+            potential_derivative_dimension = interaction_dimension - field_dimension
+            field_gradient_dimension = field_dimension + Fraction(1, 1)
+            differentiated = _differentiate_interaction_monomial(
+                specification, field
+            )
+            if differentiated is None:
+                continue
+            derivative_factor, derivative_powers = differentiated
+            components.append({
+                "derivative_field": field,
+                "derivative_coefficient_factor": derivative_factor,
+                "derivative_monomial_powers": derivative_powers,
+                "covariant_assigned_sector_coefficient_factor": -derivative_factor,
+                "covariant_partner_sector_coefficient_factor": derivative_factor,
+                "homogeneous_assigned_sector_coefficient_factor": derivative_factor,
+                "homogeneous_partner_sector_coefficient_factor": -derivative_factor,
+                "potential_derivative_mass_dimension": potential_derivative_dimension,
+                "field_gradient_mass_dimension": field_gradient_dimension,
+                "current_mass_dimension": (
+                    potential_derivative_dimension + field_gradient_dimension
+                ),
+            })
+
+        assigned_sector = specification["assigned_sector"]
+        partner_sector = specification["partner_sector"]
+        covariant_coefficients = {
+            assigned_sector: Fraction(-1, 1),
+            partner_sector: Fraction(1, 1),
+        }
+        homogeneous_coefficients = {
+            sector: -coefficient
+            for sector, coefficient in covariant_coefficients.items()
+        }
+        component_dimensions = {
+            item["current_mass_dimension"] for item in components
+        }
+        current_dimension = (
+            next(iter(component_dimensions))
+            if len(component_dimensions) == 1
+            else None
+        )
+        assignment_matches = (
+            assignment_counts.get(interaction) == 1
+            and assigned_sector in SECTOR_HILBERT_TENSOR_ASSIGNMENTS
+            and interaction in SECTOR_HILBERT_TENSOR_ASSIGNMENTS[assigned_sector]
+        )
+        field_sectors_match_split = all(
+            ACTION_FIELD_SECTORS.get(field) in {assigned_sector, partner_sector}
+            for field in specification["field_powers"]
+        )
+        expected_external_fields = {
+            field
+            for field in specification["field_powers"]
+            if ACTION_FIELD_SECTORS.get(field) == partner_sector
+        }
+        supplied_external_fields = tuple(specification["derivative_fields"])
+        derivative_fields_complete = (
+            len(supplied_external_fields) == len(set(supplied_external_fields))
+            and set(supplied_external_fields) == expected_external_fields
+        )
+        derivative_fields_match_partner = (
+            bool(components)
+            and all(
+                ACTION_FIELD_SECTORS.get(item["derivative_field"]) == partner_sector
+                for item in components
+            )
+        )
+        covariant_sum = sum(covariant_coefficients.values(), Fraction(0, 1))
+        homogeneous_sum = sum(homogeneous_coefficients.values(), Fraction(0, 1))
+        interactions[name] = {
+            **specification,
+            "interaction_mass_dimension": interaction_dimension,
+            "current_components": components,
+            "current_mass_dimension": current_dimension,
+            "interaction_dimension_four": interaction_dimension == Fraction(4, 1),
+            "current_dimension_five": current_dimension == Fraction(5, 1),
+            "assignment_matches": assignment_matches,
+            "field_sectors_match_split": field_sectors_match_split,
+            "derivative_fields_complete": derivative_fields_complete,
+            "derivative_fields_match_partner": derivative_fields_match_partner,
+            "covariant_sector_coefficients": covariant_coefficients,
+            "homogeneous_time_coefficients": homogeneous_coefficients,
+            "covariant_pair_sum": covariant_sum,
+            "homogeneous_pair_sum": homogeneous_sum,
+            "pairwise_conservation": covariant_sum == 0 and homogeneous_sum == 0,
+        }
+
+    ordinary_sm_yukawa_internal_to_sm = (
+        "U_SM_Y" in SECTOR_HILBERT_TENSOR_ASSIGNMENTS["SM"]
+        and all(
+            "U_SM_Y" not in terms
+            for sector, terms in SECTOR_HILBERT_TENSOR_ASSIGNMENTS.items()
+            if sector != "SM"
+        )
+    )
+    return {
+        "scope": "classical_tree_level_action_sector_bookkeeping",
+        "sector_hilbert_tensor_assignments": SECTOR_HILBERT_TENSOR_ASSIGNMENTS,
+        "interaction_assignment_counts": assignment_counts,
+        "interaction_transfer_pairs": interactions,
+        "ordinary_sm_yukawa_internal_to_sm": ordinary_sm_yukawa_internal_to_sm,
+        "dynamic_conservation_demonstrated": False,
+        "quantum_conservation_demonstrated": False,
+    }
+
+
+def validate_sector_transfer_audit():
+    """Require unique action assignment, dimension-five currents and Q_i cancellation."""
+    audit = sector_transfer_audit()
+    expected_sectors = {"Phi", "psi", "DM", "DE", "SM"}
+    expected_interactions = {"U_PhiPsi", "U_psiH", "U_chi_r", "U_Y"}
+    return (
+        set(audit["sector_hilbert_tensor_assignments"]) == expected_sectors
+        and set(audit["interaction_assignment_counts"]) == expected_interactions
+        and all(count == 1 for count in audit["interaction_assignment_counts"].values())
+        and len(audit["interaction_transfer_pairs"]) == 4
+        and all(
+            item["interaction_dimension_four"]
+            and item["current_dimension_five"]
+            and item["assignment_matches"]
+            and item["field_sectors_match_split"]
+            and item["derivative_fields_complete"]
+            and item["derivative_fields_match_partner"]
+            and item["pairwise_conservation"]
+            for item in audit["interaction_transfer_pairs"].values()
+        )
+        and audit["interaction_transfer_pairs"]["higgs_portal"]["derivative_fields"]
+        == ("H", "H_dagger")
+        and audit["ordinary_sm_yukawa_internal_to_sm"]
+    )
+
+
 def validate_action_registry():
-    """Return True only if gauge singlets and dimension-four Lagrangian terms check."""
+    """Check gauge invariance, dimensions, anomalies and classical sector bookkeeping."""
     hypercharge_ok = all(value == 0 for value in yukawa_hypercharge_residuals().values())
     nonabelian_ok = all(
         all(group_checks.values())
@@ -194,4 +478,96 @@ def validate_action_registry():
         and dimensions_ok
         and ptum_singlets_ok
         and validate_gauge_anomaly_cancellation()
+        and validate_sector_transfer_audit()
     )
+
+
+def generation_universal_z2_yukawa_audit(
+    active_ptum_operators=("down", "up", "charged_lepton"),
+):
+    """Exhaustively test generation-universal Z2 charges for the Yukawa sector.
+
+    The ordinary SM Yukawa monomials and the dimension-five PTUM operators
+    use the same gauge-invariant fermion-Higgs field monomials. With
+    generation-universal binary charges and q_psi=1, invariance of an
+    ordinary Yukawa monomial fixes its parity to zero, while invariance of
+    its psi-dressed copy would require that same parity to be one.
+
+    active_ptum_operators lists the nonzero C_f sectors to test. The audit
+    assumes the corresponding ordinary SM Yukawa sector is present.
+    Generation-dependent flavour charges, matrix textures, and CKM/PMNS
+    constraints are deliberately not inferred from unspecified matrices.
+    """
+    if isinstance(active_ptum_operators, str):
+        raise ValueError("active_ptum_operators must be an iterable of operator names")
+    try:
+        active = tuple(active_ptum_operators)
+    except TypeError as exc:
+        raise ValueError(
+            "active_ptum_operators must be an iterable of operator names"
+        ) from exc
+    allowed = {"down", "up", "charged_lepton"}
+    if any(name not in allowed for name in active):
+        raise ValueError(
+            "active_ptum_operators must contain only down, up, charged_lepton"
+        )
+    if len(set(active)) != len(active):
+        raise ValueError("active_ptum_operators must not contain duplicates")
+
+    ordinary_preserving = []
+    simultaneous_preserving = []
+    for q_q, q_l, q_h, q_u, q_d, q_e in product((0, 1), repeat=6):
+        charges = {
+            "q_Q_L": q_q,
+            "q_L_L": q_l,
+            "q_H": q_h,
+            "q_u_R": q_u,
+            "q_d_R": q_d,
+            "q_e_R": q_e,
+            "q_psi": 1,
+        }
+        ordinary = {
+            "down": (q_q + q_h + q_d) % 2,
+            "up": (q_q + q_h + q_u) % 2,
+            "charged_lepton": (q_l + q_h + q_e) % 2,
+        }
+        if not all(value == 0 for value in ordinary.values()):
+            continue
+
+        dressed = {
+            name: (1 + ordinary[name]) % 2
+            for name in active
+        }
+        record = {
+            "charges": charges,
+            "ordinary_yukawa_parities": ordinary,
+            "psi_dressed_parities": dressed,
+        }
+        ordinary_preserving.append(record)
+        if all(value == 0 for value in dressed.values()):
+            simultaneous_preserving.append(record)
+
+    no_go = bool(active) and not simultaneous_preserving
+    return {
+        "scope": "generation_universal_Z2_charge_assignment",
+        "assignments_examined": 64,
+        "psi_parity": 1,
+        "active_ptum_operators": list(active),
+        "ordinary_yukawa_invariant_assignment_count": len(ordinary_preserving),
+        "simultaneous_invariant_assignment_count": len(simultaneous_preserving),
+        "generation_universal_no_go": no_go,
+        "ordinary_yukawa_invariant_assignments": ordinary_preserving,
+        "simultaneous_invariant_assignments": simultaneous_preserving,
+        "assumptions": {
+            "ordinary_down_up_and_charged_lepton_yukawa_sectors_present": True,
+            "generation_universal_binary_charges": True,
+            "H_tilde_has_same_Z2_parity_as_H": True,
+            "ordinary_and_PTUM_operators_share_the_same_field_monomials": True,
+            "fixed_yukawa_and_C_f_coefficients_do_not_transform_as_spurions": True,
+            "generation_dependent_flavour_assignments_assessed": False,
+            "flavour_matrix_supports_supplied": False,
+            "CKM_or_PMNS_constraints_included": False,
+            "renormalized_thermal_bias_calculated": False,
+            "domain_wall_network_evolution_calculated": False,
+        },
+    }

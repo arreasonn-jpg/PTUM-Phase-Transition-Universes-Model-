@@ -46,24 +46,30 @@ with a Unified Dark Sector}
 \date{}
 
 \abstract{%
-The dark sector of the standard cosmological model comprises dark matter, dark energy, and possible dark radiation, whose common origin remains unexplained. We present the Phase Transition Universes Model (PTUM), an effective discharge-based cosmological scenario in which a scalar fuel field $\Phi$ rolls toward a critical threshold and triggers a tachyonic waterfall in a proxy field $\psi$. The framework parametrizes candidate dark-matter ($\chi$), residual dark-energy-like ($\Phi_{\rm res}$), and proxy-fluid dark-radiation sectors; their microscopic production and energy partition are not yet established by the present homogeneous calculation. A falsifiable prediction of PTUM is that, \emph{within the effective linear proxy-fluid description}, the pfd component carries $w=1/3$, $c_s^2=1/3$, and zero anisotropic stress ($\sigma=0$). This produces no neutrino-induced CMB acoustic peak phase shift, distinguishing it from free-streaming dark radiation---a signature that may be tested at high significance by next-generation CMB experiments such as CMB-S4, depending on the realized pfd abundance. The authors report implementing the effective phenomenological system in \texttt{CLASS} at background and perturbation levels \emph{(patch in \texttt{class\_patch/}; not independently validated)}. The creation sector supports a plateau-type slow-roll phase compatible with current CMB constraints, fixing the discharge scale to $V_0^{1/4}\sim 10^{15}$--$10^{16}\,\mathrm{GeV}$. The dark-energy sector admits a broad near-$\Lambda$ viable region with $w_{\rm DE}\approx -1$. A Bayesian benchmark analysis using Planck 2018, BAO, and Pantheon+ data is reported to yield $\Delta N_{\rm fluid} < 0.31$ at $95\%$ credibility \emph{(recomputed from the author's stored chains, which are not distributed; not an independent resampling)}. Model comparison, from the lowest sampled $\chi^2$ in the stored chains (not best fits), gives $\Delta\chi^2\equiv\chi^2_{\rm PTUM}-\chi^2_{\Lambda\rm CDM}=+0.26$ and $\Delta\mathrm{AIC}=2.26$; these sampled values carry no sign interpretation and show no detectable fit improvement from the extra parameter, and PTUM remains viable as a falsifiable effective extension. The benchmark is reported to satisfy BBN bounds and elementary linear-stability checks (author-reported); full EFT control and the microscopic realization of the proxy-fluid closure remain conditional on additional calculations. \textbf{Critical caveat:} For the exact threshold match
-$\Phi_c=\Phi_{\rm end}^{(H)}\simeq0.986228M_{\rm Pl}$ at
-$\lambda_\Phi=0.02$, the potential-dominated local estimate gives
-$3H_{c,V}/(2\mu)\simeq3.50$ using the potential-only
-Hubble estimate, while including the exact kinetic contribution at
-$\epsilon_H=1$ gives $3H_c/(2\mu)\simeq4.29$. The plateau estimate
-is $3H_*/(2\mu)\simeq25$. All indicate an overdamped benchmark, but
-the actual transition still requires the coupled background
-solution. A microscopic quartic proxy-fluid regime has not yet been
-established. The exact-head homogeneous scan finds five
-classifier-positive trajectories only in a low-scale control with
-the largest manually specified classical seed, and none in the
-high-scale threshold-matched set. The paired output-grid and
-solver-tolerance study confirms that these homogeneous labels are
-stable across the tested refinements; inhomogeneous dynamics remain
-outstanding. The proxy-fluid closure
-therefore remains phenomenological. Independent verification of the plateau slow-roll predictions and the eight-point exact-background scan is provided in the accompanying repository; the 200-mode Mukhanov--Sasaki spectrum is author-reported, with only a partial re-implementation in the repository that depends on stated assumptions, and the Bayesian, BBN, and CLASS-level results likewise remain author-reported pending public chains. The formulation should be read as an effective phenomenological framework rather than as a first-principles derivation of the pre-discharge background, a solution of the cosmological-constant hierarchy, or a UV completion.%
-} % abstract'ın kapanış parantezi
+The dark sector of the standard cosmological model comprises dark matter,
+dark energy, and possible dark radiation, whose common origin remains
+unexplained. We present the Phase Transition Universes Model (PTUM), an
+effective discharge-based scenario in which a scalar fuel field $\Phi$
+approaches a critical threshold and activates a tachyonic waterfall field
+$\psi$. The framework parametrizes candidate dark-matter ($\chi$),
+residual dark-energy-like ($\Phi_{\rm res}$), and radiation-like proxy-fluid
+sectors, but their microscopic production and energy partition are not yet
+established. Within the phenomenological linear proxy-fluid closure, the
+pfd component is assigned $w=1/3$, $c_s^2=1/3$, and zero anisotropic stress;
+this predicts no free-streaming-radiation acoustic phase shift, conditional
+on a non-negligible pfd abundance. The authors report a CLASS implementation
+and a Bayesian benchmark using Planck 2018, BAO, and Pantheon+ data. The
+stored chains are not distributed and these observational results have not
+been independently reproduced; the reported summaries include
+$\Delta N_{\rm fluid}<0.31$ at $95\%$ credibility and sampled
+$\Delta\chi^2=+0.26$, $\Delta{\rm AIC}=2.26$. For
+$\lambda_\Phi=0.02$, the exact single-field $\epsilon_H=1$ endpoint is
+$\Phi_c\simeq0.986228M_{\rm Pl}$. The benchmark remains overdamped, and
+the coupled threshold crossing, quantum-seeded inhomogeneous waterfall,
+and microscopic quartic proxy-fluid regime are not yet demonstrated.
+PTUM is therefore presented as an effective phenomenological extension,
+not a first-principles account of cosmic origin or a UV completion.%
+} % abstract
 \PACS{
       {98.80.Cq}{Particle-theory and field-theory models of the early Universe} \and
       {95.36.+x}{Dark energy} \and
@@ -1078,13 +1084,20 @@ The symmetry structure of the effective theory includes:
       the displayed dark-matter action and protects the lightest
       \(\chi\) excitation when no additional \(\chi\)-odd operator is added.
 \item The real-\(\psi\) scalar truncation has a \(\mathbb{Z}_2\)
-      symmetry \(\psi\to-\psi\). In the full EFT this symmetry is
-      explicitly broken when any \(C_f\ne0\), because
-      \(\psi\mathcal O_{\rm SM}/\Lambda\) is odd if SM fields are
-      untransformed. The Higgs portal alone is even in \(\psi\).
-      The induced vacuum bias and the fate of any domain-wall network
-      are not determined without the quantum/thermal effective
-      potential and an inhomogeneous calculation.
+      symmetry \(\psi\to-\psi\). In the full EFT it is explicitly broken when any
+      \(C_f\ne0\) and the SM fields and fixed couplings are untransformed.
+      A generation-universal \(\mathbb{Z}_2\) assignment cannot preserve
+      both the ordinary SM Yukawa monomials and their \(\psi\)-dressed
+      dimension-five copies: ordinary Yukawa invariance makes each
+      monomial even, so multiplication by odd \(\psi\) makes the PTUM
+      operator odd. An exhaustive binary-charge audit checks all 64
+      assignments; eight preserve the ordinary Yukawa sector and none
+      also preserve any active \(\psi\)-dressed copy. Generation-dependent
+      flavour assignments are not ruled out, but require explicit
+      \(Y_f,C_f\) textures and compatibility with flavour mixing, none
+      of which is specified here. The Higgs portal alone is even in
+      \(\psi\). The renormalized vacuum bias and domain-wall evolution
+      remain undetermined.
 \item No exact or technically protected shift symmetry is assumed
       for \(\Phi_{\rm res}\): the specified \(W(\Phi_{\rm res})\)
       explicitly breaks continuous shifts. Its small-slope behaviour
@@ -1130,10 +1143,15 @@ minima,
 \]
 so the scalar potential by itself has a $Z_2$ domain-wall
 problem in a spatially inhomogeneous waterfall. The dimension-five
-fermion-Higgs operator introduced below is odd in $\psi$ and can
-break this symmetry explicitly, but the induced vacuum bias and
-wall lifetime depend on its Wilson coefficients and any additional
-discrete charge assignments. This real-scalar model does not by
+fermion-Higgs operator introduced below explicitly breaks the
+$\psi$ reflection when the SM fields and fixed couplings are
+untransformed. The generation-universal charge audit finds no
+$\mathbb Z_2$ assignment that preserves both the ordinary SM Yukawa
+terms and any nonzero $\psi$-dressed copy. A generation-dependent
+alternative is not established and would require explicit flavour
+matrices and a check of their compatibility with flavour mixing.
+The renormalized vacuum bias and wall lifetime are not determined by
+the operator's presence alone. This real-scalar model does not by
 itself produce cosmic strings; the string-theory analogy and the
 separate winding analysis of $\Phi_{\rm res}$ do not establish the
 absence of $\psi$ domain walls. A defect-safe completion requires
@@ -2160,11 +2178,14 @@ The scalar portal is specified as the gauge-invariant operator
 $-\tfrac12g_{\psi H}\psi^2H^\dagger H$. It allows Higgs-pair
 production and coherent Higgs-mode excitation; by itself, an exact
 $\psi\mapsto-\psi$ symmetry forbids a single-$\psi$ decay. The
-dimension-five fermion operator is odd in $\psi$ and generally
-breaks that symmetry unless an additional discrete charge
-assignment is supplied. Its effect on the two-vacuum bias and
-domain-wall evolution must therefore be calculated rather than
-assumed.
+dimension-five fermion operator is odd in $\psi$ and breaks that
+symmetry for generation-universal SM charges: the ordinary Yukawa
+terms require each shared fermion-Higgs monomial to be even, whereas
+the $\psi$-dressed copy is odd. A generation-dependent assignment
+has not been demonstrated because the flavour matrices and their
+mixing constraints are unspecified. The operator's contribution to
+the two-vacuum bias and domain-wall evolution must therefore be
+calculated rather than assumed.
 
 \subsubsection{Curved-space chiral Standard Model action}
 \label{sec:sm_covariant_action}
@@ -5304,13 +5325,41 @@ or ensemble convergence, metric perturbations, or SM sources. The RHS energy-bal
 an internal discrete identity. The sampled finite-difference
 continuity residual and a trapezoidal output-grid time-integrated residual
 are both reported; neither is a convergence or conservation proof.
+A separate numerical-method audit varies the spatial grid at fixed
+box size, periodic-volume replication at fixed lattice spacing, the maximum
+internal solver step, solver tolerances, and output sampling. The spatial
+ladder extends through $N=192$, adding $N=128,160,192$ above the
+previous $N=96$ ceiling. The complete coarse-grid ladder is reported
+separately from the finest three adjacent comparisons, so unresolved
+coarse pairs are not hidden by a fine-grid result. The solver-tolerance ladder uses
+a longer $2\,\mu^{-1}$ interval and is marked unresolved unless accepted-step
+or RHS-evaluation counts show that adaptive error control was exercised.
+Incomplete profile ladders cannot be classified as passing. The
+periodic-volume check repeats the same smooth classical pattern by exact
+tiling. An eight-member fixed-seed classical phase-sensitivity ensemble is
+also reported. The phase-sensitivity ensemble is not a quantum vacuum ensemble,
+and periodic-volume replication is not a statistical finite-volume limit. These checks are numerical-method diagnostics only; they do not
+establish a renormalized quantum initial state, physical ensemble
+convergence, or a continuum quantum waterfall.
 
 
 The original one-field-inhomogeneous prototype does not evolve $\Phi$ perturbations or the
 SM/Higgs/fermion fields, or demonstrate lattice-spacing, volume,
 timestep, or ensemble convergence. Its nearest-neighbour wall-area
-output is a finite-grid diagnostic, not the analytic scaling area
-factor. The reported chain-rule RHS energy-balance residual is an
+estimator now weights each crossing by the edge-midpoint ratio
+$|\nabla\psi|_2/|\nabla\psi|_1$, removing the leading cubic-grid
+orientation factor for smooth planar level sets. An oblique-plane
+periodic control converges under spatial refinement; curved networks,
+critical zero-gradient points, and statistical network convergence remain
+unverified. The estimator remains a finite-grid diagnostic, not a
+domain-wall scaling solution. The later two-field extension uses the local
+Gaussian coarea approximation
+\[
+\frac{A}{V}\simeq \frac{1}{a}\left\langle\frac{\exp[-(\psi/(\Delta x|\nabla\psi|))^2]}{\sqrt{\pi}\Delta x}\right\rangle,
+\]
+a delta-sequence estimate of $a^{-1}\langle\delta(\psi)|\nabla\psi|\rangle$;
+it is likewise a finite-grid geometric diagnostic, not a defect-network
+scaling result. The reported chain-rule RHS energy-balance residual is an
 internal identity of the implemented discrete equations, not a
 time-integrated energy-conservation measurement or a continuum
 conservation proof.
