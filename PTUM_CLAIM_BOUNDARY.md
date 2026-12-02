@@ -2328,3 +2328,26 @@ backreaction, SM sources, physical ensemble convergence, or
 domain-wall-network formation/scaling. It does not supply a quantum
 waterfall or relic abundance. Gate 5 remains **NOT MET**; Gate 10 remains
 **PARTIAL**.
+
+
+## 2026-12-02 generation-universal Z2 charge audit for the dimension-five Yukawa operator
+
+The action contains the same gauge-invariant fermion-Higgs field monomials
+in the ordinary SM Yukawa potential and in
+\(\psi\mathcal O_{\rm SM}/\Lambda\). For a generation-universal binary
+\(\mathbb Z_2\) assignment with \(q_\psi=1\), invariance of an ordinary
+Yukawa monomial requires its parity to be zero. Its \(\psi\)-dressed copy
+then has parity one. The exact audit in the
+generation_universal_z2_yukawa_audit function exhaustively checks all
+64 assignments: eight preserve all three ordinary Yukawa sectors, and
+zero also preserve any selected nonempty set of \(\psi\)-dressed sectors.
+
+This is a conditional no-go for generation-universal charges with fixed
+(non-spurion) couplings. It does not rule out every possible
+generation-dependent flavour construction. Such a construction would
+require explicit supports for the ordinary \(Y_f\) and PTUM \(C_f\)
+matrices and a compatibility check with observed flavour mixing; those
+inputs are not specified. The audit does not calculate a renormalized
+\(\langle\mathcal O_{\rm SM}\rangle_T\), a finite vacuum bias, or a wall
+annihilation time. It therefore sharpens the symmetry claim but does not
+close Gate 5.

@@ -3729,3 +3729,30 @@ lattice includes classical mode coupling, rescattering and a
 volume-averaged FRW source only. This adds finite-cutoff classical
 numerical evidence, not a quantum-waterfall or domain-wall-network
 result. Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
+
+
+## 2026-12-02 generation-universal Z2 no-go for the shared Yukawa monomials
+
+A new exact binary-charge audit was added to
+ptum_covariant_action.py. It enumerates all 64 generation-universal
+\(\mathbb Z_2\) assignments for
+\(Q_L,L_L,H,u_R,d_R,e_R\), with \(q_\psi=1\). The ordinary down-, up-,
+and charged-lepton Yukawa monomials must all be even. Exactly eight
+assignments satisfy those ordinary-Yukawa constraints. For any
+nonempty selection of the PTUM coefficients \(C_d,C_u,C_e\), the
+corresponding \(\psi\)-dressed monomial is then odd, and the simultaneous
+invariant-assignment count is zero.
+
+The result is limited to generation-universal charges and fixed
+couplings. It does not exclude generation-dependent flavour charges,
+because the supports of \(Y_f\) and \(C_f\), and their compatibility
+with CKM/PMNS mixing, are not specified in the action. No flavour
+texture is invented. The manuscript now states this limitation
+explicitly and removes the implication that an unspecified universal
+charge assignment could restore the symmetry.
+
+This is an algebraic symmetry result only. It does not compute the
+renormalized thermal expectation of \(\mathcal O_{\rm SM}\), the
+finite vacuum bias, the radiatively matched odd-scalar counterterms,
+or domain-wall network evolution. Gate 5 remains **NOT MET**; no
+physical bias or defect-removal claim is promoted.

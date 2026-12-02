@@ -1,10 +1,12 @@
-"""Machine-checkable field and operator registry for the classical PTUM+SM EFT.
+"""Machine-checkable field, operator, and discrete-charge audits for PTUM+SM.
 
-This module validates representation and canonical-dimension bookkeeping only.
-It does not evolve Standard Model fields, compute quantum corrections, or
-replace the variational derivation in main.tex.
+This module validates representation, canonical-dimension, anomaly, and
+explicitly declared symmetry bookkeeping. It does not evolve Standard Model
+fields, compute quantum corrections, or replace the variational derivation
+in main.tex.
 """
 from fractions import Fraction
+from itertools import product
 
 
 SM_FIELD_REPRESENTATIONS = {
@@ -478,3 +480,94 @@ def validate_action_registry():
         and validate_gauge_anomaly_cancellation()
         and validate_sector_transfer_audit()
     )
+
+ 
+def generation_universal_z2_yukawa_audit(
+    active_ptum_operators=("down", "up", "charged_lepton"),
+):
+    """Exhaustively test generation-universal Z2 charges for the Yukawa sector.
+
+    The ordinary SM Yukawa monomials and the dimension-five PTUM operators
+    use the same gauge-invariant fermion-Higgs field monomials. With
+    generation-universal binary charges and q_psi=1, invariance of an
+    ordinary Yukawa monomial fixes its parity to zero, while invariance of
+    its psi-dressed copy would require that same parity to be one.
+
+    active_ptum_operators lists the nonzero C_f sectors to test. The audit
+    assumes the corresponding ordinary SM Yukawa sector is present.
+    Generation-dependent flavour charges, matrix textures, and CKM/PMNS
+    constraints are deliberately not inferred from unspecified matrices.
+    """
+    if isinstance(active_ptum_operators, str):
+        raise ValueError("active_ptum_operators must be an iterable of operator names")
+    try:
+        active = tuple(active_ptum_operators)
+    except TypeError as exc:
+        raise ValueError(
+            "active_ptum_operators must be an iterable of operator names"
+        ) from exc
+    allowed = {"down", "up", "charged_lepton"}
+    if any(name not in allowed for name in active):
+        raise ValueError(
+            "active_ptum_operators must contain only down, up, charged_lepton"
+        )
+    if len(set(active)) != len(active):
+        raise ValueError("active_ptum_operators must not contain duplicates")
+
+    ordinary_preserving = []
+    simultaneous_preserving = []
+    for q_q, q_l, q_h, q_u, q_d, q_e in product((0, 1), repeat=6):
+        charges = {
+            "q_Q_L": q_q,
+            "q_L_L": q_l,
+            "q_H": q_h,
+            "q_u_R": q_u,
+            "q_d_R": q_d,
+            "q_e_R": q_e,
+            "q_psi": 1,
+        }
+        ordinary = {
+            "down": (q_q + q_h + q_d) % 2,
+            "up": (q_q + q_h + q_u) % 2,
+            "charged_lepton": (q_l + q_h + q_e) % 2,
+        }
+        if not all(value == 0 for value in ordinary.values()):
+            continue
+
+        dressed = {
+            name: (1 + ordinary[name]) % 2
+            for name in active
+        }
+        record = {
+            "charges": charges,
+            "ordinary_yukawa_parities": ordinary,
+            "psi_dressed_parities": dressed,
+        }
+        ordinary_preserving.append(record)
+        if all(value == 0 for value in dressed.values()):
+            simultaneous_preserving.append(record)
+
+    no_go = bool(active) and not simultaneous_preserving
+    return {
+        "scope": "generation_universal_Z2_charge_assignment",
+        "assignments_examined": 64,
+        "psi_parity": 1,
+        "active_ptum_operators": list(active),
+        "ordinary_yukawa_invariant_assignment_count": len(ordinary_preserving),
+        "simultaneous_invariant_assignment_count": len(simultaneous_preserving),
+        "generation_universal_no_go": no_go,
+        "ordinary_yukawa_invariant_assignments": ordinary_preserving,
+        "simultaneous_invariant_assignments": simultaneous_preserving,
+        "assumptions": {
+            "ordinary_down_up_and_charged_lepton_yukawa_sectors_present": True,
+            "generation_universal_binary_charges": True,
+            "H_tilde_has_same_Z2_parity_as_H": True,
+            "ordinary_and_PTUM_operators_share_the_same_field_monomials": True,
+            "fixed_yukawa_and_C_f_coefficients_do_not_transform_as_spurions": True,
+            "generation_dependent_flavour_assignments_assessed": False,
+            "flavour_matrix_supports_supplied": False,
+            "CKM_or_PMNS_constraints_included": False,
+            "renormalized_thermal_bias_calculated": False,
+            "domain_wall_network_evolution_calculated": False,
+        },
+    }
