@@ -3669,3 +3669,63 @@ This extension is a numerical-method check only. It does not supply a
 quantum vacuum, renormalization, backreaction, rescattering, or a
 continuum-limit proof. Gate 5 remains NOT MET until the exact-head
 artifact is reviewed and the missing physical ingredients are supplied.
+
+## 2026-12-02 coarea wall-area estimator and exact-head classical lattice audit
+
+The two-field lattice now estimates smooth zero-level-set area with the
+Gaussian delta-sequence form
+\[
+\frac{A}{V}\simeq\frac{1}{a}
+\left\langle
+\frac{\exp[-(\psi/(\Delta x|\nabla\psi|))^2]}
+{\sqrt{\pi}\Delta x}
+\right\rangle .
+\]
+This follows from the coarea identity
+\(A/V=a^{-1}\langle\delta(\psi)|\nabla\psi|\rangle\), using a local
+field-space width \(\epsilon=\Delta x|\nabla\psi|\). The default width is
+one comoving cell. The regression tests cover periodic axis-aligned and
+oblique planes, amplitude invariance, inverse-scale-factor dilution,
+and invalid inputs. The estimator is a finite-grid geometric diagnostic
+for smooth resolved level sets; it is not a defect-network scaling
+calculation.
+
+Exact-head workflow
+[46854911064](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46854911064)
+on commit \`40b21ae30913e650fde7656b04df32bcfcd53578\` completed successfully:
+- 305 Python tests passed, 3 skipped; the two-scale smoke completed 4/4.
+- The two-field classical lattice smoke completed on a \(4^3\) grid,
+  \(L=8\,\mu^{-1}\), \(\tau\in[0,0.02]\), 11 output samples and 17 RHS
+  evaluations. The integrated-continuity residual was
+  \(4.0131\times10^{-14}\), measured but not demonstrated as a
+  conservation proof.
+- The high-resolution classical numerical-method audit completed 31
+  unique integrations, 33 profile records, two cache hits and zero
+  integration failures. For the fixed-box ladder
+  \(N=(8,12,16,24,32,48,64,96,128,160,192)\), the adjacent maximum
+  history changes were 26.1565%, 12.8696%, 11.3605%, 5.0048%, 3.5772%,
+  1.2340%, 0.8807%, 0.3128%, 0.1448%, and 0.07894%. Five coarse pairs
+  fail 2%; the final five pass. The finest-triplet wall-area observed
+  order is 1.97829 and all other diagnostic orders are positive.
+- Periodic replication, maximum-step refinement and independent
+  solver-tolerance controls passed. The periodic replication result is
+  exact tiling, not statistical finite-volume convergence. Eight phase
+  realizations are classical sensitivity samples, not a quantum
+  ensemble. The output-sampling integrated-continuity residual
+  decreased from \(1.4623\times10^{-13}\) (11 samples) to
+  \(8.9548\times10^{-15}\) (41 samples).
+- Strict-JSON artifact SHA-256:
+  \`af7a61fa0c9857d502cb5d60f304f30ef9ba5562b6698bac38788dcd687bfc94\`;
+  ZIP SHA-256:
+  \`859d79251a265c3e0c93db5db46d6cdbad6fb70322f8a421e3a82cce90d4f3bf\`.
+
+The audit reports fine-grid numerical checks passed, but the complete
+spatial ladder did not: five coarse adjacent pairs remain above the
+declared 2% threshold. It also explicitly reports no continuum limit,
+quantum vacuum seed, vacuum subtraction, counterterms, renormalized
+stress/force, metric perturbations, anisotropic-stress backreaction,
+SM sources, or physical ensemble convergence. The nonlinear scalar
+lattice includes classical mode coupling, rescattering and a
+volume-averaged FRW source only. This adds finite-cutoff classical
+numerical evidence, not a quantum-waterfall or domain-wall-network
+result. Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.

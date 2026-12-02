@@ -10,12 +10,10 @@ This file defines the evidence required before PTUM can be called scientifically
 | 2. Inflation-to-waterfall connection | Exact inflation endpoint; threshold crossing in the same coupled background; stability of all modes before crossing; quantum seed prescription | **PARTIAL**. The wrapper initializes from the integrated single-field inflationary trajectory at Phi=(1+start_fraction)Phi_c and evolves the expanding psi-bar=0 invariant background through Phi_c. Linear psi_k modes are initialized in a first-order adiabatic vacuum in the stable phase and evolved through tachyonic intervals with Wronskian and adiabaticity checks; the exact-head regression verifies that the initial field and velocity match the inflationary trajectory. A new finite-band pre-threshold audit now evaluates the physical mass/frequency and the canonical X_k=a^(3/2)psi_k frequency separately, includes the one-sided threshold limit, reports the sampled k_min required for positive canonical frequency, and exposes per-mode first-order adiabaticity. It distinguishes a low-k canonical-WKB failure caused by expansion from a physical tachyonic mass instability. This is not a self-consistent coupled quantum background: the audit is only on a supplied finite k-grid and sampled time grid, mode stress/force does not backreact, continuum all-mode stability and an IR/UV-complete initial-state prescription are not demonstrated, and nonlinear rescattering/SM sources are absent |
 | 3. Hilbert tensors and conservation | Every sector tensor derived from the same action; all Q_i^nu derived; sum of currents cancels; numerical conservation converges independently with solver tolerance and timestep | **PARTIAL**. The classical tree-level gauge, Higgs, chiral-fermion and PTUM Hilbert tensors and all interaction currents are now written from one action; the current solver does not evolve SM fields, and full-sector numerical conservation/timestep-tolerance convergence is not yet demonstrated |
 | 4. Background numerical solution | Stable expanding-FRW integration; positivity/domain checks; independent energy and continuity diagnostics with robust background-energy normalization; timestep and solver-tolerance convergence | **MET for the homogeneous two-field post-threshold background domain**. Exact simulation source head \texttt{b388bfe371b46b229266320a4a3edc9812a65e18}: 100/100 baseline trajectories and the paired 500/500 integration, 400-comparison study passed. All 100 output-grid comparisons passed; every finite-difference continuity residual decreased on the 4,001-to-256,001 grid refinement (median observed order 0.9906; minimum reduction factor 1.3797). Successive tolerance refinements passed 98/100, 99/100, and 100/100; three intermediate comparisons exceeded strict limits but were resolved by subsequent refinement. State/classification error envelopes were monotonic, all 100 regime flags and metric-availability patterns were unchanged across five profiles, and the finest adjacent comparison passed 100/100. This gate remains limited to homogeneous post-threshold equations and does not close Gates 2 or 5 |
-| 5. Waterfall/tachyonic dynamics | Inhomogeneous mode evolution, correct vacuum initial conditions, lattice or validated mode treatment, backreaction, rescattering and defect-topology analysis | **NOT MET**. The real-\(\psi\) scalar truncation has a \(\mathbb Z_2\) domain-wall risk. The analytic bias helper now reports the required linearized source relative to the spinodal and flags when it exceeds the declared small-bias fraction. A free-field finite-band audit now verifies Wronskian normalization and IR/UV/grid convergence in a squeezed Minkowski control. The R0.3 scalar heat-kernel helper differentiates the two-field UV-pole residue with respect to both real fields, compares matrix-trace and expanded-operator derivatives, and tests the real-psi Z2 parity. R0.4 adds the flat-space scalar-only MS-bar beta functional for the actual non-polynomial PTUM potential, with field gradients and a polynomial-control-limit cross-check. Neither helper selects the EFT truncation or finite matching conditions, integrates the RG flow, or supplies a renormalized force or PTUM waterfall calculation. The Wilson coefficient, renormalized SM condensate, thermal history, self-consistent quantum backreaction and defect-network dynamics remain unspecified |
+| 5. Waterfall/tachyonic dynamics | Inhomogeneous mode evolution, correct vacuum initial conditions, lattice or validated mode treatment, backreaction, rescattering and defect-topology analysis | **NOT MET**. The two-field classical lattice now evolves both \(\Phi(\mathbf x)\) and \(\psi(\mathbf x)\), includes nonlinear scalar mode coupling, classical rescattering and a volume-averaged FRW source. Exact-head workflow [46854911064](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46854911064) on commit \`40b21ae30913e650fde7656b04df32bcfcd53578\` completed 31 unique classical integrations, 33 profile records, and zero integration failures. The Gaussian delta-sequence coarea estimator gives a positive finest-triplet observed order of 1.9783 for wall area; the final three adjacent spatial comparisons are below 2% (96→128: 0.3128%; 128→160: 0.1448%; 160→192: 0.07894%). The final five spatial pairs pass, but the first five coarse pairs remain above 2%, so the complete spatial ladder is not converged. Periodic replication is an exact tiling control, not statistical finite-volume convergence; the eight-member phase ensemble is classical sensitivity only. The audit explicitly reports no continuum limit, quantum-vacuum seed, vacuum subtraction, counterterms, renormalized stress/force, metric perturbations, anisotropic-stress backreaction, or SM sources. This is useful finite-grid classical numerical evidence, not a quantum waterfall or defect-network result. The real-\(\psi\) \(\mathbb Z_2\) domain-wall risk, renormalized SM bias, self-consistent quantum backreaction, and defect-network dynamics remain unresolved |
 | 6. Resonance and relic abundance | Expanding-background mode equations; converged monodromy/Floquet growth; momentum integration; backreaction; thermalization and entropy dilution; independently reproduced relic abundance | **NOT MET**. The waterfall wrapper evolves a finite band of linear modes through the tachyonic interval on a supplied single-field FRW background. A separate free Minkowski squeezed-state oracle now verifies finite-band IR/UV cutoff and momentum-grid convergence against adaptive quadrature, but the actual PTUM expanding-background spectrum remains unconverged. There is no self-consistent quantum backreaction, converged PTUM monodromy/Floquet/relic calculation, nonlinear rescattering, thermalization or entropy dilution |
 | 7. Proxy-fluid realization | Demonstrate a stable parameter region with the required averaged equation of state, sound speed and anisotropic stress from the dynamics; show convergence and perturbative stability | **NOT MET**. The exact-head 100-row scan has 5/100 quartic-classifier rows, all in the low-scale underdamped control with the largest manually imposed classical seed \(\psi_{\rm init}=5\psi_0\) and offset \(0.01\Phi_c\); none of the 50 high-scale threshold-matched trajectories passes. Their \(w_{\psi,\rm exc}=0.3722\text{--}0.3736\), \(Q=10.65\text{--}11.07\), virial ratio \(0.9061\text{--}0.9096\), and \(H/\omega\simeq6.9\times10^{-5}\text{--}7.0\times10^{-5}\) are stable across all five tested homogeneous grid/tolerance profiles. This is a narrow classical control, not a quantum-seeded attractor or microscopic proxy-fluid. Sound speed, anisotropic stress, inhomogeneous stability and robust parameter-volume evidence remain absent |
-| 8. Reheating and entropy | Full energy partition from the coupled trajectory; decay/thermalization rates; BBN-compatible thermal history; comoving entropy calculation | **PARTIAL**. The repository includes conditional broken-phase scalar/pseudoscalar two-body and electroweak-symmetric chiral three-body vacuum widths, plus a continuous constant-\(w_c\), constant-\(\Gamma\), constant-\(g_*\) condensate/radiation FRW integrator. On exact head `150487c`, the BDF stiff-tail correction passes the 178-test regression, including five continuous-history tests. The integrator includes radiation in \(H\), independent cumulative condensate/radiation/total energy-budget residuals, \(T(N)\), sampled \(T_{\max}\), \(H=\Gamma\), radiation-domination events and \(S_{\rm com}(N)\). This remains a conditional constant-parameter benchmark, not a PTUM-derived prediction: Wilson matrices, cutoff, quasiparticle mass history, coupled energy partition, thermal thresholds, blocking/enhancement, inverse processes, portal pair production and nonperturbative preheating are unresolved. |
-| 9. Observational reproducibility | Public exact CLASS patch; pinned version/commit; complete configs, likelihoods, data, chains and commands; independent rerun reproduces posteriors and model comparison | **NOT MET**. Reported numbers are author-reported; patch availability and chains remain unverified |
-| 10. Software and manuscript reproducibility | Pinned environment; deterministic seeds; strict data schemas; full CI; clean LaTeX build; no unresolved references or contradictory claims; artifact hashes | **PARTIAL**. Exact-head workflow [46131831457](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46131831457) on commit 00784e748d73fded40fd962ddfa912a2c283ea27 passed 234 Python tests, 4/4 smoke trajectories, the 11-grid bare-WKB audit, the new finite-band IR/UV/grid convergence audit and the 49-page PDF build. Final LaTeX pass: zero Overfull hboxes, 87 Underfull hboxes, zero final-pass unresolved references/citations and zero final-pass warnings. The new strict-JSON artifact hashes are recorded below. The full 100-row scan and paired scan-convergence jobs were skipped. Clean-room reproducibility and remaining Underfull warnings keep this gate PARTIAL |
+| 8. Reheating and entropy | Full energy partition from the coupled trajectory; decay/thermalization rates; BBN-compatible thermal history; comoving entropy calculation | **PARTIAL**. The repository includes conditional broken-phase scalar/pseudoscalar two-body and electroweak-symmetric chiral three-body vacuum widths, plus a continuous constant-\(w_c\), constant-\(\Gamma\), constant-\(g_*\) condensate/radiation FRW integrator. On exact head `150487c`, the BDF stiff-tail correction passes the 178-test regression, including five continuous-history tests. The integrator includes radiation in \(H\), independent cumulative condensate/radiation/total energy-budget residuals, \(T(N)\), sampled \(T_{\max}\), \(H=\Gamma\), radiation-domination events and \(S_{\rm com}(N)\). This remains a conditional constant-parameter benchmark, not a PTUM-derived prediction: Wilson matrices, cutoff, quasiparticle mass history, coupled energy partition, thermal thresholds, blocking/| 10. Software and manuscript reproducibility | Pinned environment; deterministic seeds; strict data schemas; full CI; clean LaTeX build; no unresolved references or contradictory claims; artifact hashes | **PARTIAL**. Exact-head workflow [46854911064](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46854911064) on commit \`40b21ae30913e650fde7656b04df32bcfcd53578\` passed **305 Python tests, 3 skipped**, the 4/4 two-scale smoke, bare-WKB UV-cutoff audit, finite-band adiabatic IR/UV/grid audit, pre-threshold mode-grid audit, two-field lattice smoke, and the 31-run classical lattice convergence audit. The manuscript built to 52 pages; the final LaTeX pass had zero Overfull hboxes, 90 Underfull hbox diagnostics, zero final-pass unresolved references/citations, and zero final-pass LaTeX warnings. The full 100-row waterfall scan and paired scan-convergence jobs were skipped because the homogeneous ODE sources were unchanged. The CLASS/Cobaya archive-inventory step was skipped because \`PTUM.zip\` is not tracked at this branch head; no observational reproduction was performed. Clean-room reproducibility and the remaining Underfull boxes keep this gate PARTIAL |te-band IR/UV/grid convergence audit and the 49-page PDF build. Final LaTeX pass: zero Overfull hboxes, 87 Underfull hboxes, zero final-pass unresolved references/citations and zero final-pass warnings. The new strict-JSON artifact hashes are recorded below. The full 100-row scan and paired scan-convergence jobs were skipped. Clean-room reproducibility and remaining Underfull warnings keep this gate PARTIAL |
 
 ## Current implementation evidence
 
@@ -3395,3 +3393,77 @@ calculation. The extension is not a quantum waterfall, a continuum
 limit, or a physical ensemble result. Gate 5 remains **NOT MET** pending
 the exact-head numerical artifact and the separate quantum/backreaction
 requirements.
+
+## 2026-12-02 Gaussian coarea wall-area estimator and exact-head classical lattice convergence
+
+The two-field classical lattice replaces the discontinuous nearest-neighbour
+wall count with the local Gaussian delta-sequence coarea estimate
+\[
+\frac{A}{V}\simeq\frac{1}{a}
+\left\langle
+\frac{\exp[-(\psi/(\Delta x|\nabla\psi|))^2]}
+{\sqrt{\pi}\Delta x}
+\right\rangle ,
+\]
+corresponding to \(A/V=a^{-1}\langle\delta(\psi)|\nabla\psi|\rangle\) with a local
+field-space width \(\epsilon=\Delta x|\nabla\psi|\). The implemented
+width is one comoving cell. Analytic periodic axis-aligned and oblique
+plane tests, amplitude invariance, \(a^{-1}\) dilution, and invalid-input
+checks pass. This is a finite-grid estimator for smooth resolved
+zero-level sets, not a discontinuous-field or defect-network scaling
+oracle.
+
+Exact code head \`40b21ae30913e650fde7656b04df32bcfcd53578\` passed workflow
+[46854911064](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46854911064):
+
+- **305 Python tests passed, 3 skipped**; the four-trajectory two-scale
+  smoke passed 4/4 with no failed integrations.
+- The two-field classical lattice smoke completed on a \(4^3\) grid,
+  \(L=8\,\mu^{-1}\), \(\tau\in[0,0.02]\), 11 output samples and 17 RHS
+  evaluations. Its trapezoidal integrated-continuity residual was
+  \(4.0131\times10^{-14}\), measured but not demonstrated as a
+  conservation proof.
+- The high-resolution numerical-method audit completed **31 unique
+  integrations**, **33 profile records**, **2 cache hits**, and **zero
+  integration failures**. The fixed-box spatial ladder was
+  \(N=(8,12,16,24,32,48,64,96,128,160,192)\), \(L=8\,\mu^{-1}\).
+  Adjacent maximum history changes were 26.1565%, 12.8696%, 11.3605%,
+  5.0048%, 3.5772%, 1.2340%, 0.8807%, 0.3128%, 0.1448%, and
+  0.07894%. The first five coarse pairs fail the predeclared 2%
+  threshold; the final five pass. The finest triplet
+  \((128,160,192)\) has positive observed orders for every diagnostic:
+  the wall-area order is 1.97829, while the main energy, pressure,
+  expansion and gradient diagnostics are approximately second order.
+- The fixed-spacing periodic replication control passed all four pairs
+  at relative changes \(1.61\times10^{-10}\) to
+  \(5.53\times10^{-10}\); this is exact periodic tiling, not a
+  statistical finite-volume limit. Maximum-step and independent
+  solver-tolerance controls passed. The output-sampling integrated
+  continuity residual decreased from \(1.4623\times10^{-13}\) at 11
+  samples to \(8.9548\times10^{-15}\) at 41 samples. The eight-member
+  phase ensemble is explicitly arbitrary classical sensitivity data,
+  not a physical quantum ensemble.
+- The strict-JSON convergence artifact SHA-256 is
+  \`af7a61fa0c9857d502cb5d60f304f30ef9ba5562b6698bac38788dcd687bfc94\`;
+  its ZIP SHA-256 is
+  \`859d79251a265c3e0c93db5db46d6cdbad6fb70322f8a421e3a82cce90d4f3bf\`.
+- The same workflow passed the bare-WKB UV, finite-band adiabatic,
+  pre-threshold mode-grid, Python regression, lattice smoke and LaTeX
+  jobs. The manuscript built to 52 pages with zero Overfull hboxes,
+  90 Underfull hbox diagnostics, and no final-pass unresolved
+  references/citations or LaTeX warnings. The 100-row homogeneous scan
+  and its paired convergence jobs were skipped; the CLASS/Cobaya archive
+  inventory was skipped because \`PTUM.zip\` was not tracked.
+
+The report sets
+\`all_fine_grid_numerical_checks_passed=true\`, but also sets the complete
+spatial-ladder criterion false because five coarse pairs remain above 2%.
+It explicitly keeps \`continuum_limit_demonstrated=false\`,
+\`quantum_vacuum_seeded=false\`,
+\`physical_ensemble_convergence_demonstrated=false\`,
+\`vacuum_renormalized=false\`, and
+\`anisotropic_stress_backreaction_included=false\`. The classical scalar
+lattice has volume-averaged FRW backreaction and nonlinear rescattering;
+it does not supply a renormalized quantum waterfall, metric perturbations,
+SM sources, a continuum limit, or a defect-network scaling result.
+Gate 5 remains **NOT MET** and Gate 10 remains **PARTIAL**.

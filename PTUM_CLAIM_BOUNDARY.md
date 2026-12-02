@@ -1,6 +1,6 @@
 # PTUM Claim Boundary and Verification Status
 
-**Snapshot:** 2026-11-19  
+**Snapshot:** 2026-12-02  
 **Canonical repository:** https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-  
 **Scientific correction branch:** `ptum/scientific-consistency-fixes-2026-11-13`
 
@@ -2301,3 +2301,30 @@ triplet are required, while coarse failures remain reported.
 
 No continuum, quantum, or physical ensemble claim follows from this
 finite-cutoff classical refinement. Gate 5 remains NOT MET.
+
+## 2026-12-02 two-field classical lattice and coarea-estimator claim boundary
+
+The two-field lattice now evolves both real scalar fields inhomogeneously
+with nonlinear coupling, classical rescattering, and a volume-averaged
+unperturbed FRW source. Its Gaussian coarea wall-area estimator has
+analytic periodic planar controls and is used in the exact-head
+high-resolution numerical-method audit.
+
+The exact-head audit on commit
+\`40b21ae30913e650fde7656b04df32bcfcd53578\` completed 31 unique
+integrations, 33 profile records, two cache hits, and zero failures.
+The final three adjacent spatial comparisons passed the declared 2%
+threshold, and the finest-triplet wall-area observed order was 1.97829.
+However, five earlier coarse spatial pairs failed the threshold, so the
+complete fixed-box spatial ladder is not converged. Periodic replication
+is an exact tiling control, not statistical finite-volume convergence.
+The eight-member phase ensemble is arbitrary classical sensitivity data,
+not a quantum vacuum ensemble.
+
+The finite-cutoff classical audit does **not** demonstrate a continuum
+limit, quantum vacuum initialization, vacuum subtraction, counterterms,
+renormalized stress/force, metric perturbations, anisotropic-stress
+backreaction, SM sources, physical ensemble convergence, or
+domain-wall-network formation/scaling. It does not supply a quantum
+waterfall or relic abundance. Gate 5 remains **NOT MET**; Gate 10 remains
+**PARTIAL**.
