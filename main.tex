@@ -5301,14 +5301,21 @@ convergence, or a continuum quantum waterfall.
 
 The original one-field-inhomogeneous prototype does not evolve $\Phi$ perturbations or the
 SM/Higgs/fermion fields, or demonstrate lattice-spacing, volume,
-timestep, or ensemble convergence. The shared nearest-neighbour wall-area
+timestep, or ensemble convergence. Its nearest-neighbour wall-area
 estimator now weights each crossing by the edge-midpoint ratio
 $|\nabla\psi|_2/|\nabla\psi|_1$, removing the leading cubic-grid
 orientation factor for smooth planar level sets. An oblique-plane
 periodic control converges under spatial refinement; curved networks,
 critical zero-gradient points, and statistical network convergence remain
 unverified. The estimator remains a finite-grid diagnostic, not a
-domain-wall scaling solution. The reported chain-rule RHS energy-balance residual is an
+domain-wall scaling solution. The later two-field extension uses the local
+Gaussian coarea approximation
+\[
+\frac{A}{V}\simeq \frac{1}{a}\left\langle\frac{\exp[-(\psi/(\Delta x|\nabla\psi|))^2]}{\sqrt{\pi}\Delta x}\right\rangle,
+\]
+a delta-sequence estimate of $a^{-1}\langle\delta(\psi)|\nabla\psi|\rangle$;
+it is likewise a finite-grid geometric diagnostic, not a defect-network
+scaling result. The reported chain-rule RHS energy-balance residual is an
 internal identity of the implemented discrete equations, not a
 time-integrated energy-conservation measurement or a continuum
 conservation proof.

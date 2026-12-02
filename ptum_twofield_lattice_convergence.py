@@ -204,6 +204,8 @@ def _run_case(
         "accepted_step_count": result["accepted_step_count"],
         "max_accepted_step_over_mu": result["max_accepted_step_over_mu"],
         "n_output_points": int(n_output_points),
+        "wall_area_method": result["wall_area_method"],
+        "wall_area_delta_width_in_cells": result["wall_area_delta_width_in_cells"],
         "tau_end_over_mu": float(tau_end),
         "rhs_evaluations": int(result["rhs_evaluations"]),
         "final_diagnostics": final,

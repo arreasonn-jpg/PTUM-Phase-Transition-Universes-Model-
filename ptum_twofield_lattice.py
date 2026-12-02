@@ -24,7 +24,8 @@ import numpy as np
 from scipy.integrate import solve_ivp
 
 from ptum_lattice_waterfall import (
-    _wall_area_density_over_mu,
+    COAREA_WALL_WIDTH_IN_CELLS,
+    _wall_area_density_coarea_over_mu,
     periodic_laplacian_and_gradient_energy,
 )
 from ptum_task1_simulation import (
@@ -364,8 +365,9 @@ def run_twofield_lattice_waterfall(
         phi_variance_history[index] = float(np.var(phi_physical))
         psi_mean_history[index] = float(np.mean(psi_physical))
         psi_variance_history[index] = float(np.var(psi_physical))
-        wall_area_history[index] = _wall_area_density_over_mu(
-            s, dx, scale_factor
+        wall_area_history[index] = _wall_area_density_coarea_over_mu(
+            s, dx, scale_factor,
+            width_in_cells=COAREA_WALL_WIDTH_IN_CELLS,
         )
 
     rho_norm_history = rho_history / rho_scale
@@ -418,6 +420,8 @@ def run_twofield_lattice_waterfall(
         "psi_mean": psi_mean_history,
         "psi_variance": psi_variance_history,
         "wall_area_density_over_mu": wall_area_history,
+        "wall_area_method": "gaussian_delta_sequence_coarea_local_gradient_width",
+        "wall_area_delta_width_in_cells": COAREA_WALL_WIDTH_IN_CELLS,
         "continuity_residual_relative": continuity_relative,
         "max_abs_continuity_residual_relative": float(np.max(continuity_relative)),
         "integrated_continuity_residual_normalized": integrated_continuity_residual,
