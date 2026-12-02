@@ -24,7 +24,8 @@ import numpy as np
 from scipy.integrate import solve_ivp
 
 from ptum_lattice_waterfall import (
-    _wall_area_density_over_mu,
+    COAREA_WALL_WIDTH_IN_CELLS,
+    _wall_area_density_coarea_over_mu,
     periodic_laplacian_and_gradient_energy,
 )
 from ptum_task1_simulation import (
@@ -60,6 +61,8 @@ def run_twofield_lattice_waterfall(
     rtol: float = 1.0e-9,
     atol: float = 1.0e-11,
     max_rhs_evaluations: int | None = 500_000,
+    max_step: float | None = None,
+    record_internal_steps: bool = False,
 ) -> dict[str, object]:
     """Evolve both Phi and psi as inhomogeneous real fields on a periodic 3-D grid.
 
@@ -112,6 +115,17 @@ def run_twofield_lattice_waterfall(
         raise ValueError("n_output_points must be an integer >= 3")
     if not np.isfinite(rtol) or rtol <= 0.0 or not np.isfinite(atol) or atol <= 0.0:
         raise ValueError("solver tolerances must be finite and positive")
+    if max_step is not None:
+        if isinstance(max_step, (bool, np.bool_)):
+            raise ValueError("max_step must be finite and positive when supplied")
+        try:
+            max_step = float(max_step)
+        except (TypeError, ValueError, OverflowError) as exc:
+            raise ValueError("max_step must be finite and positive when supplied") from exc
+        if not np.isfinite(max_step) or max_step <= 0.0:
+            raise ValueError("max_step must be finite and positive when supplied")
+    if not isinstance(record_internal_steps, (bool, np.bool_)):
+        raise ValueError("record_internal_steps must be boolean")
     if max_rhs_evaluations is not None and (
         isinstance(max_rhs_evaluations, (bool, np.bool_))
         or int(max_rhs_evaluations) != max_rhs_evaluations
@@ -232,24 +246,35 @@ def run_twofield_lattice_waterfall(
             np.asarray([h]),
         ))
 
-    solution = solve_ivp(
-        rhs,
-        span,
-        initial_state,
-        t_eval=tau_eval,
-        method="DOP853",
-        rtol=float(rtol),
-        atol=float(atol),
-    )
-    if not solution.success or solution.y.shape[1] != len(tau_eval):
+    solver_options = {
+        "method": "DOP853",
+        "rtol": float(rtol),
+        "atol": float(atol),
+        "max_step": np.inf if max_step is None else float(max_step),
+    }
+    if record_internal_steps:
+        solution = solve_ivp(
+            rhs, span, initial_state, dense_output=True, **solver_options
+        )
+        if not solution.success or solution.sol is None:
+            raise RuntimeError(f"two-field lattice integration failed: {solution.message}")
+        sampled_state = np.asarray(solution.sol(tau_eval), dtype=float)
+        internal_step_sizes = np.diff(np.asarray(solution.t, dtype=float))
+    else:
+        solution = solve_ivp(
+            rhs, span, initial_state, t_eval=tau_eval, **solver_options
+        )
+        sampled_state = np.asarray(solution.y, dtype=float)
+        internal_step_sizes = np.empty(0, dtype=float)
+    if not solution.success or sampled_state.shape[1] != len(tau_eval):
         raise RuntimeError(f"two-field lattice integration failed: {solution.message}")
 
     n_times = len(tau_eval)
-    x_history = solution.y[:n_cells].T.reshape((n_times,) + shape)
-    u_history = solution.y[n_cells:2 * n_cells].T.reshape((n_times,) + shape)
-    s_history = solution.y[2 * n_cells:3 * n_cells].T.reshape((n_times,) + shape)
-    v_history = solution.y[3 * n_cells:4 * n_cells].T.reshape((n_times,) + shape)
-    log_a_history = solution.y[-1]
+    x_history = sampled_state[:n_cells].T.reshape((n_times,) + shape)
+    u_history = sampled_state[n_cells:2 * n_cells].T.reshape((n_times,) + shape)
+    s_history = sampled_state[2 * n_cells:3 * n_cells].T.reshape((n_times,) + shape)
+    v_history = sampled_state[3 * n_cells:4 * n_cells].T.reshape((n_times,) + shape)
+    log_a_history = sampled_state[-1]
     scale_factor_history = np.exp(log_a_history)
 
     rho_history = np.empty(n_times)
@@ -340,8 +365,9 @@ def run_twofield_lattice_waterfall(
         phi_variance_history[index] = float(np.var(phi_physical))
         psi_mean_history[index] = float(np.mean(psi_physical))
         psi_variance_history[index] = float(np.var(psi_physical))
-        wall_area_history[index] = _wall_area_density_over_mu(
-            s, dx, scale_factor
+        wall_area_history[index] = _wall_area_density_coarea_over_mu(
+            s, dx, scale_factor,
+            width_in_cells=COAREA_WALL_WIDTH_IN_CELLS,
         )
 
     rho_norm_history = rho_history / rho_scale
@@ -394,6 +420,8 @@ def run_twofield_lattice_waterfall(
         "psi_mean": psi_mean_history,
         "psi_variance": psi_variance_history,
         "wall_area_density_over_mu": wall_area_history,
+        "wall_area_method": "gaussian_delta_sequence_coarea_local_gradient_width",
+        "wall_area_delta_width_in_cells": COAREA_WALL_WIDTH_IN_CELLS,
         "continuity_residual_relative": continuity_relative,
         "max_abs_continuity_residual_relative": float(np.max(continuity_relative)),
         "integrated_continuity_residual_normalized": integrated_continuity_residual,
@@ -408,6 +436,15 @@ def run_twofield_lattice_waterfall(
         "rhs_evaluations": rhs_evaluations,
         "rtol": float(rtol),
         "atol": float(atol),
+        "max_step_over_mu": None if max_step is None else float(max_step),
+        "record_internal_steps": bool(record_internal_steps),
+        "accepted_step_count": (
+            int(internal_step_sizes.size) if record_internal_steps else None
+        ),
+        "max_accepted_step_over_mu": (
+            float(np.max(internal_step_sizes))
+            if record_internal_steps and internal_step_sizes.size else None
+        ),
         "spatially_inhomogeneous_Phi_evolved": True,
         "spatially_inhomogeneous_psi_evolved": True,
         "volume_averaged_FRW_source": True,

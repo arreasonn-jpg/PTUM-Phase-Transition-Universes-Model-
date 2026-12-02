@@ -3522,3 +3522,237 @@ Underfull hbox diagnostics; no unresolved references/citations or other
 `LaTeX Warning:` messages remained. Gate 5 remains **NOT MET**; Gates 2
 and 3 remain **PARTIAL**; Gate 4 remains limited to the homogeneous
 post-threshold domain; Gate 10 remains **PARTIAL**.
+
+
+## 2026-12-01 classical two-field lattice numerical-method audit
+
+Added ptum_twofield_lattice_convergence.py to separate spatial-grid,
+periodic-volume replication, maximum internal solver-step, solver-tolerance,
+output-sampling, and fixed-seed classical phase-sensitivity checks. The
+periodic-volume test repeats the same smooth physical pattern at fixed
+lattice spacing; it is a normalization/tiling control, not statistical
+finite-volume convergence. The phase ensemble is arbitrary classical data,
+not a quantum vacuum. The core lattice accepts a positive finite max_step
+cap so that internal-step refinement is independently controlled from
+output sampling. Exact-head numerical results are pending; no convergence
+or physical-waterfall claim is made before the strict-JSON artifact and CI
+logs are inspected.
+
+
+## 2026-12-01 first exact-head classical lattice convergence pilot
+
+The first audit implementation ran on exact head c8dee7899d8dd0d952dba7b6d946d5fa8e325cda in workflow
+[46619075077](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46619075077).
+The new convergence job itself completed successfully: 19 unique runs,
+4 cached profile reuses, 23 profile records, and zero integration failures.
+The Python regression step reported 280 passed, 3 skipped and one failed;
+the sole failure was a manuscript-phrase assertion mismatch, not a solver
+failure. The LaTeX and remaining job outcomes are tracked separately.
+
+Pilot diagnostics:
+- Fixed-box spatial profiles N=(8,12,16), L=8 gave adjacent maximum
+  history changes 11.11% and 3.975%; neither pair met the declared 2%
+  threshold. This is evidence that the initial grid ladder was not yet
+  sufficient, not a convergence pass.
+- Fixed-spacing periodic replication N=L=(8,12,16) gave adjacent
+  volume-average changes 2.05e-10 and 4.11e-10. This validates the
+  periodic tiling/normalization control only, not statistical finite-volume
+  convergence.
+- Maximum-step caps 0.01, 0.005 and 0.0025 produced 32, 62 and 122 RHS
+  evaluations respectively; the final-history changes were below 5e-11.
+- The first tolerance ladder used the same 0.0025 maximum-step cap for all
+  profiles and therefore did not independently test tolerance control
+  (all profiles used 122 RHS evaluations). That design is corrected below.
+- Output-sampling residuals decreased from 1.4623e-13 (11 samples) to
+  3.6410e-14 (21) and 8.9548e-15 (41).
+- Eight arbitrary classical phase realizations were measured; this is
+  sensitivity information only, not a quantum or physical ensemble result.
+
+The initial observed-order estimate compared every coarse grid directly
+with the finest grid and was not a valid adjacent-difference Richardson
+estimate. It is withdrawn. The revised audit extends both spatial and
+periodic-volume ladders through N=32, estimates order only from successive
+grid differences, records actual accepted internal steps, and removes the
+maximum-step cap from the solver-tolerance ladder. No physical or quantum
+claim is promoted.
+
+
+## 2026-12-01 isotropic wall-area estimator and finite-grid audit result
+
+The raw link-count estimator for a scalar zero surface carries a leading
+orientation factor \(\sum_i |n_i|\) for unit normal \(n\). The lattice
+diagnostic now weights each sign-changing link by
+\(\|\nabla\psi\|_2/\|\nabla\psi\|_1\), evaluated from the edge-midpoint
+gradient. This removes that leading factor for smooth planar interfaces.
+An analytic periodic oblique-plane test checks
+\(A/V=2\sqrt{3}/L\) and converges under \(N=8,16,32\) refinement, with
+relative error below \(2\times10^{-5}\) at \(N=32\). This does not validate
+curved networks or defect dynamics.
+
+Exact-head workflow
+[46624091274](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46624091274)
+passed with 286 Python tests and 3 skips. The schema-v2 audit completed
+27 unique integrations, 30 profile records, 3 cache reuses and no
+integration failures. For the fixed \(L=8\) spatial ladder
+\(N=(8,12,16,24,32,48,64,96)\), the adjacent changes were
+11.111%, 3.975%, 2.836%, 3.712%, 2.179%, 1.776%, and 0.618%.
+Five coarse pairs remain above 2%; only the final two pairs pass.
+The finest triplet gives observed orders near 1.995 for the smooth
+field/energy diagnostics and 4.206 for the wall estimator. That wall
+order is recorded empirically and is not promoted to a universal
+asymptotic order.
+
+The periodic tiling control passed at \(1.61\times10^{-10}\) to
+\(5.54\times10^{-10}\). Maximum-step refinement used 2/4/8 accepted
+steps and gave adjacent history changes below \(4.6\times10^{-11}\).
+The independent \(2\,\mu^{-1}\) solver-tolerance ladder used 4/6/10
+accepted steps and 62/92/152 RHS evaluations; both adjacent changes
+were below \(6.5\times10^{-7}\). The fine-grid controls passed, but the
+coarse spatial ladder did not; no continuum claim is made.
+
+The 52-page manuscript built with zero Overfull hboxes, 90 Underfull
+hbox diagnostics, no unresolved references/citations, and no final-pass
+LaTeX warnings. Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
+
+
+## 2026-12-01 action-derived transfer-current audit refinement
+
+The sector-transfer registry was strengthened to derive interaction and
+current dimensions from exact rational field dimensions instead of
+storing the current dimension as a constant. It also derives the relative
+covariant-current signs from the declared sector receiving the interaction.
+The \((-+++)\) homogeneous time-component signs follow from
+\(\nabla^0\varphi=-\dot\varphi\).
+
+For the complex Higgs portal
+\(U_{\psi H}=\tfrac12g_{\psi H}\psi^2H^\dagger H\), both independent
+variations are now represented:
+\[
+\frac{\partial U_{\psi H}}{\partial H}D^\nu H
++\frac{\partial U_{\psi H}}{\partial H^\dagger}D^\nu H^\dagger
+=\frac{g_{\psi H}}{2}\psi^2
+\left[H^\dagger D^\nu H+(D^\nu H)^\dagger H\right].
+\]
+The derived current has mass dimension five. This agrees with the
+displayed Hilbert-sector current in the manuscript.
+
+The audit and regressions remain a symbolic bookkeeping check. They do
+not replace the independent action variation or demonstrate numerical
+full-sector conservation. Gate 3 remains PARTIAL.
+
+
+## 2026-12-01 exact interaction-gradient coefficients
+
+The transfer-current audit now differentiates each interaction monomial
+using exact rational prefactors. It reproduces the factors \(1\), \(2\),
+\(1\), and \(1/2\) for the \(\Phi\)--\(\psi\), DM--residual, dimension-five
+Yukawa, and two independent complex Higgs-portal variations, respectively.
+The differentiated monomial powers and the assigned/partner current
+coefficients are recorded explicitly and checked against the manuscript's
+four sector-current expressions.
+
+The check is algebraic and conditional on the declared Hilbert split.
+It does not evolve the SM fields or establish dynamical conservation.
+Gate 3 remains PARTIAL.
+
+
+## 2026-12-01 extended classical spatial-refinement ladder
+
+The two-field classical lattice convergence audit now extends its
+fixed-box spatial ladder through \(N=192\), adding \(N=128,160,192\).
+The acceptance logic requires a complete 11-profile ladder, three
+successive finest adjacent pairs within the unchanged 2% threshold,
+and positive finite observed-order estimates on the finest triplet.
+Coarse-pair failures remain visible.
+
+This extension is a numerical-method check only. It does not supply a
+quantum vacuum, renormalization, backreaction, rescattering, or a
+continuum-limit proof. Gate 5 remains NOT MET until the exact-head
+artifact is reviewed and the missing physical ingredients are supplied.
+
+## 2026-12-02 coarea wall-area estimator and exact-head classical lattice audit
+
+The two-field lattice now estimates smooth zero-level-set area with the
+Gaussian delta-sequence form
+\[
+\frac{A}{V}\simeq\frac{1}{a}
+\left\langle
+\frac{\exp[-(\psi/(\Delta x|\nabla\psi|))^2]}
+{\sqrt{\pi}\Delta x}
+\right\rangle .
+\]
+This follows from the coarea identity
+\(A/V=a^{-1}\langle\delta(\psi)|\nabla\psi|\rangle\), using a local
+field-space width \(\epsilon=\Delta x|\nabla\psi|\). The default width is
+one comoving cell. The regression tests cover periodic axis-aligned and
+oblique planes, amplitude invariance, inverse-scale-factor dilution,
+and invalid inputs. The estimator is a finite-grid geometric diagnostic
+for smooth resolved level sets; it is not a defect-network scaling
+calculation.
+
+Exact-head workflow
+[46854911064](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/46854911064)
+on commit `40b21ae30913e650fde7656b04df32bcfcd53578` completed successfully:
+- 305 Python tests passed, 3 skipped; the two-scale smoke completed 4/4.
+- The two-field classical lattice smoke completed on a \(4^3\) grid,
+  \(L=8\,\mu^{-1}\), \(\tau\in[0,0.02]\), 11 output samples and 17 RHS
+  evaluations. The integrated-continuity residual was
+  \(4.0131\times10^{-14}\), measured but not demonstrated as a
+  conservation proof.
+- The high-resolution classical numerical-method audit completed 31
+  unique integrations, 33 profile records, two cache hits and zero
+  integration failures. For the fixed-box ladder
+  \(N=(8,12,16,24,32,48,64,96,128,160,192)\), the adjacent maximum
+  history changes were 26.1565%, 12.8696%, 11.3605%, 5.0048%, 3.5772%,
+  1.2340%, 0.8807%, 0.3128%, 0.1448%, and 0.07894%. Five coarse pairs
+  fail 2%; the final five pass. The finest-triplet wall-area observed
+  order is 1.97829 and all other diagnostic orders are positive.
+- Periodic replication, maximum-step refinement and independent
+  solver-tolerance controls passed. The periodic replication result is
+  exact tiling, not statistical finite-volume convergence. Eight phase
+  realizations are classical sensitivity samples, not a quantum
+  ensemble. The output-sampling integrated-continuity residual
+  decreased from \(1.4623\times10^{-13}\) (11 samples) to
+  \(8.9548\times10^{-15}\) (41 samples).
+- Strict-JSON artifact SHA-256:
+  `af7a61fa0c9857d502cb5d60f304f30ef9ba5562b6698bac38788dcd687bfc94`;
+  ZIP SHA-256:
+  `859d79251a265c3e0c93db5db46d6cdbad6fb70322f8a421e3a82cce90d4f3bf`.
+
+The audit reports fine-grid numerical checks passed, but the complete
+spatial ladder did not: five coarse adjacent pairs remain above the
+declared 2% threshold. It also explicitly reports no continuum limit,
+quantum vacuum seed, vacuum subtraction, counterterms, renormalized
+stress/force, metric perturbations, anisotropic-stress backreaction,
+SM sources, or physical ensemble convergence. The nonlinear scalar
+lattice includes classical mode coupling, rescattering and a
+volume-averaged FRW source only. This adds finite-cutoff classical
+numerical evidence, not a quantum-waterfall or domain-wall-network
+result. Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
+
+
+## 2026-12-02 generation-universal Z2 no-go for the shared Yukawa monomials
+
+A new exact binary-charge audit was added to
+ptum_covariant_action.py. It enumerates all 64 generation-universal
+\(\mathbb Z_2\) assignments for
+\(Q_L,L_L,H,u_R,d_R,e_R\), with \(q_\psi=1\). The ordinary down-, up-,
+and charged-lepton Yukawa monomials must all be even. Exactly eight
+assignments satisfy those ordinary-Yukawa constraints. For any
+nonempty selection of the PTUM coefficients \(C_d,C_u,C_e\), the
+corresponding \(\psi\)-dressed monomial is then odd, and the simultaneous
+invariant-assignment count is zero.
+
+The result is limited to generation-universal charges and fixed
+couplings. It does not exclude generation-dependent flavour charges,
+because the supports of \(Y_f\) and \(C_f\), and their compatibility
+with CKM/PMNS mixing, are not specified in the action. No flavour
+texture is invented. The manuscript now states this limitation
+explicitly and removes the implication that an unspecified universal
+charge assignment could restore the symmetry.
+
+This is an algebraic symmetry result only. It does not compute the
+renormalized thermal expectation of \(\mathcal O_{\rm SM}\), the
+finite vacuum bias, the radiatively matched odd-scalar counterterms,
+or domain-wall network evolution. Gate 5 remains **NOT MET**; no
+physical bias or defect-removal claim is promoted.

@@ -665,3 +665,30 @@ Strict JSON artifact SHA-256: `4524189f8e804b89eb6a826b8164d5bb8c7b2879a35907f4b
 
 This is an output-time-grid convergence result for a **finite prescribed comoving band** on a single-field background. It is not a continuum-time theorem, all-k stability proof, fourth-order/Hadamard state, physical quantum seed, inhomogeneous threshold-crossing simulation, interacting renormalization, or quantum backreaction. The background is not evolved with the mode stress. Gate 2 remains **PARTIAL**; Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
 
+
+
+## 2026-12-02 discrete-symmetry breaking and odd-scalar EFT matching
+
+The dimension-five operator uses the same fermion-Higgs field monomials
+as the ordinary SM Yukawa potential. For generation-universal
+\(\mathbb Z_2\) charges with \(q_\psi=1\), ordinary Yukawa invariance
+forces each active \(\mathcal O_{\rm SM}\) monomial to be even, so its
+\(\psi\)-dressed copy is odd. The exact source audit checks all 64
+binary assignments: eight preserve the ordinary Yukawa sector, and
+none also preserve a nonzero selected \(\psi\)-dressed operator.
+Generation-dependent flavour charges are not excluded, but cannot be
+assessed without explicit \(Y_f,C_f\) matrices and flavour-mixing
+constraints.
+
+Consequently the real-\(\psi\) reflection is not an exact symmetry of
+the stated full action for the declared generation-universal
+assignment. At minimum, a gauge-singlet linear \(\psi\) term is no
+longer symmetry-forbidden. The renormalized coefficient of this
+tadpole, and any other retained odd scalar operators allowed by the
+chosen EFT symmetries, must be fixed by matching conditions or shown
+to vanish by an additional specified symmetry. This note does not
+claim that a particular loop has generated a particular finite
+coefficient: the SM-loop mixing, thermal
+\(\langle\mathcal O_{\rm SM}\rangle_T\), finite vacuum bias and
+domain-wall lifetime have not been calculated. Gate 5 remains
+**NOT MET**.
