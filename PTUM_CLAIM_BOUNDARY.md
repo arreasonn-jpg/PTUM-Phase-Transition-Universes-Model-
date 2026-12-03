@@ -2351,3 +2351,17 @@ inputs are not specified. The audit does not calculate a renormalized
 \(\langle\mathcal O_{\rm SM}\rangle_T\), a finite vacuum bias, or a wall
 annihilation time. It therefore sharpens the symmetry claim but does not
 close Gate 5.
+
+
+## 2026-12-03 conditional MS-bar fermion determinant
+
+The repository now contains a matrix-valued Dirac-fermion one-loop
+Coleman-Weinberg helper for a supplied complex mass matrix and its
+background derivative. It is a fermion-only constant-background
+determinant with explicit \(N_c\) multiplicity and MS-bar convention.
+It does not infer Yukawa or PTUM Wilson matrices, select finite matching
+conditions, or calculate the Higgs/SM thermal condensate. When the
+supplied Dirac mass matrix vanishes at zero Higgs background, this
+fermion determinant vanishes; it does not establish a bias for the
+real-\(\psi\) vacua. No domain-wall removal or quantum backreaction is
+claimed. Gate 5 remains **NOT MET**.
