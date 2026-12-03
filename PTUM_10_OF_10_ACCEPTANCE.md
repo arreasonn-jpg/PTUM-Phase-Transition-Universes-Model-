@@ -3483,3 +3483,22 @@ calculation of the finite-temperature condensate or vacuum bias.
 Generation-dependent flavour assignments remain untested because the
 \(Y_f,C_f\) supports and flavour-mixing constraints are unspecified.
 Gate 5 remains **NOT MET**; no domain-wall removal is claimed.
+
+
+## 2026-12-03 conditional fermion determinant
+
+A matrix-valued MS-bar Dirac-fermion Coleman-Weinberg helper evaluates
+\(V_1=-N_c\operatorname{Tr}[B^2(\ln(B/\mu^2)-3/2)]/(16\pi^2)\),
+where \(B=M^\dagger M\), and its derivative for a supplied
+background-dependent mass matrix. The derivative uses the Hermitian
+matrix-function trace identity and is regression-tested against finite
+differences for a complex flavour-mixing matrix.
+
+This is a conditional fermion-only determinant, not the full SM effective
+potential or a real-time renormalized stress/force. It requires explicit
+\(M(\psi,H)\), matching scale and counterterm conditions before use in
+a PTUM prediction. At zero Higgs background, the ordinary Dirac mass
+matrix from Yukawa terms vanishes; this helper then gives zero fermion
+determinant and does not calculate Higgs/thermal condensate effects.
+Scalar, gauge, Goldstone, thermal, derivative and curvature terms are
+not included. Gate 5 remains **NOT MET**; Gates 2, 3 and 6 are unchanged.
