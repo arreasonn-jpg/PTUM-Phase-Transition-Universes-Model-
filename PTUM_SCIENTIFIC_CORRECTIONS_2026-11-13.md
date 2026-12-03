@@ -3756,3 +3756,32 @@ renormalized thermal expectation of \(\mathcal O_{\rm SM}\), the
 finite vacuum bias, the radiatively matched odd-scalar counterterms,
 or domain-wall network evolution. Gate 5 remains **NOT MET**; no
 physical bias or defect-removal claim is promoted.
+
+
+## 2026-12-03: conditional flavour-matrix fermion determinant
+
+Added a general complex-matrix MS-bar Dirac-fermion determinant helper.
+For \(B=M^\dagger M\), it evaluates
+\[
+V_1=-\frac{N_c}{16\pi^2}\operatorname{Tr}
+\left[B^2\left(\ln\frac{B}{\mu^2}-\frac32 I\right)\right],
+\]
+and, for a supplied \(M'=\partial M/\partial\psi\),
+\[
+\frac{\partial V_1}{\partial\psi}
+=-\frac{N_c}{4\pi^2}\operatorname{ReTr}
+\left[B\left(\ln\frac{B}{\mu^2}-I\right)M^\dagger M'\right].
+\]
+The derivative follows from the trace identity for Hermitian matrix
+functions and does not differentiate eigenvectors. Zero eigenvalues use
+the continuous limits \(x^2\ln x\to0\) and \(x\ln x\to0\).
+Tests compare the scalar closed form and finite differences of a complex
+flavour-mixing matrix.
+
+This calculation is conditional on an externally supplied Dirac mass
+matrix and renormalization scale. It is not the full SM one-loop
+potential: scalar, gauge, Goldstone, thermal, derivative and curvature
+contributions are omitted. It does not determine finite counterterms or
+Wilson matrices. At zero Higgs background, a Yukawa-derived Dirac mass
+matrix vanishes and this fermion determinant alone produces no
+\(\psi\)-dependent vacuum bias. Gate 5 remains **NOT MET**.
