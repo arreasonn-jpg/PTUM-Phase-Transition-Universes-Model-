@@ -692,3 +692,23 @@ coefficient: the SM-loop mixing, thermal
 \(\langle\mathcal O_{\rm SM}\rangle_T\), finite vacuum bias and
 domain-wall lifetime have not been calculated. Gate 5 remains
 **NOT MET**.
+
+
+## 2026-12-03: matrix-valued Dirac MS-bar determinant
+
+A conditional fermion-only one-loop helper is now available for arbitrary
+finite complex Dirac mass matrices \(M\) and supplied derivatives
+\(\partial M/\partial\psi\). It uses the spectral matrix function of
+\(M^\dagger M\), with the MS-bar constant \(3/2\), and returns both
+the constant-background determinant and its \(\psi\) derivative.
+The derivative is evaluated through a trace identity and tested against
+finite differences for non-diagonal complex matrices.
+
+This is a calculational building block only. It does not choose
+\(Y_f,C_f\), a Higgs background, a renormalization scale, matching
+conditions, finite counterterms, or the EFT operator basis. It omits
+scalar, gauge, Goldstone, thermal, derivative and curvature terms and
+cannot be used as a real-time renormalized force. If the Higgs background
+vanishes, the ordinary Dirac mass matrix from the Yukawa sector vanishes;
+the fermion determinant then cannot by itself generate a vacuum bias.
+Gate 5 remains **NOT MET**.
