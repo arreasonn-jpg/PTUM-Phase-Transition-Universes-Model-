@@ -3785,3 +3785,15 @@ contributions are omitted. It does not determine finite counterterms or
 Wilson matrices. At zero Higgs background, a Yukawa-derived Dirac mass
 matrix vanishes and this fermion determinant alone produces no
 \(\psi\)-dependent vacuum bias. Gate 5 remains **NOT MET**.
+
+
+### 2026-12-05 fermion determinant identity audit
+
+Added two strict regression controls for the existing Dirac MS-bar
+Coleman-Weinberg helper: independent left/right unitary flavour-basis
+invariance of both the potential and its field derivative, and the
+explicit \(\partial V_1/\partial\ln\mu_R\) trace identity at fixed
+mass matrix. These tests guard matrix-index ordering and scale-sign
+errors. They do not resolve the missing physical mass matrices,
+renormalization conditions, scalar/gauge sectors, curved-spacetime
+counterterms, or real-time backreaction.
