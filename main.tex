@@ -4191,43 +4191,39 @@ of $\chi$ have not yet been analysed in comparable detail.
 
 \subsubsection{Nested-sampling Bayesian evidence}
 \label{sec:nested_sampling}
-% status-note-nested-v1
-\emph{Status in this version.} No \texttt{PolyChord} configuration, output or script was found among the 249 configuration, script, log and text files searched in the author's working directory (CLASS source trees excluded). The evidence values, the Bayes factor and the agreement with the MCMC limit quoted in this section are therefore author-reported and have not been checked here. For scale, recomputing the 95\% upper limit on $\Delta N_{\rm fluid}$ separately for each of the four stored baseline chains gives values between 0.297 and 0.332, so an agreement at the level of $0.01$ would be finer than the chain-to-chain scatter of the MCMC limit itself.
 
+\emph{Status in this version.} The reported PolyChord evidence values
+and Bayes factor are withdrawn from the quantitative conclusions of
+this manuscript. No PolyChord configuration, nested-sampling output,
+or processing script was available for independent inspection in the
+audited artifact set. In particular, the quoted prior
+Uniform\([0,3]\) for \(\Delta N_{\rm fluid}\) is not supported by the
+stored production MCMC configurations, which use Uniform\([0,0.5]\).
+The numerical values previously quoted for
+\(\ln\mathcal{Z}_{\rm PTUM}\),
+\(\ln\mathcal{Z}_{\Lambda{\rm CDM}}\), and
+\(\ln B_{\rm PTUM,\Lambda CDM}\) must therefore not be interpreted as
+verified Bayesian evidence or as a model-preference result.
 
-The authors report having computed the Bayesian evidence
-\(\mathcal{Z}\) for PTUM and \(\Lambda\)CDM using nested sampling
-with \texttt{PolyChord} \emph{(author-reported; nested-sampling chains
-not yet public)}
-\cite{Handley2015a,Handley2015b} via the \texttt{Cobaya} interface.
-The nested sampling runs used 2000 live points with a stopping
-criterion of \(\Delta\ln\mathcal{Z} < 0.01\). The prior volumes
-were reported to be identical to the MCMC priors: flat priors on all standard cosmological parameters and Uniform\([0,3]\) on \(\Delta N_{\rm fluid}\) \emph{(author-reported; the stored MCMC configurations use Uniform\([0,0.5]\); no PolyChord configuration, output or script was found among 249 yaml, py, sh, md, log and txt files in the author's working directory, so the quoted \([0,3]\) is not supported)}.
+A valid evidence comparison requires the two likelihood calculations
+to use the same data and likelihood conventions, documented and
+normalized prior densities for all shared and additional parameters,
+and independently inspectable nested-sampling outputs with numerical
+convergence diagnostics. The nested-model relation at
+\(\Delta N_{\rm fluid}=0\) also requires the shared-parameter priors
+and likelihood implementation to be identical before a
+Savage--Dickey calculation can be used. Neither an evidence value
+inferred from \(-\chi^2_{\min}/2\) nor a Bayes factor inferred from a
+plotted posterior ordinate substitutes for that calculation.
 
-The log-evidence values are:
-\begin{align}
-\ln\mathcal{Z}_{\rm PTUM} &= -1198.61 \pm 0.12,\\
-\ln\mathcal{Z}_{\Lambda{\rm CDM}} &= -1198.48 \pm 0.11,
-\end{align}
-giving a log-Bayes factor
-\begin{equation}
-\ln B_{\rm PTUM,\Lambda CDM} = \ln\mathcal{Z}_{\rm PTUM} -
-\ln\mathcal{Z}_{\Lambda{\rm CDM}} = -0.13 \pm 0.16.
-\end{equation}
-
-The Bayes factor is consistent with unity (\(|\ln B| < 1\)),
-indicating that the current data do not significantly prefer either
-model. This is fully consistent with the AIC result
-(\(\Delta{\rm AIC}=2.26\)) and the sampled \(\Delta\chi^2=+0.26\) from the MCMC chains (a lowest-sampled difference, Section~\ref{sec:tbl_6_6}). The nested sampling posterior constraints on
-\(\Delta N_{\rm fluid}\) agree with the MCMC results to within
-\(<0.01\) on the 95\% CL upper limit, providing an independent
-validation of the MCMC convergence.
-
-The nested sampling runs also provide the posterior weights for
-each live point, enabling importance-sampling reweighting for
-alternative priors without re-running the sampler. The
-\texttt{PolyChord} chains and evidence outputs will be included in
-the reproducibility release (Section~\ref{app:code-availability}).
+Until the configurations, chains, likelihood inputs, and evidence
+post-processing are released and independently rerun, this paper
+makes no quantitative claim about the Bayesian evidence or the
+Bayes factor between PTUM and \(\Lambda\)CDM. The sampled
+\(\Delta\chi^2\) and AIC diagnostics reported in
+Section~\ref{sec:tbl_6_6} remain explicitly limited to the stored
+MCMC samples; they are not global likelihood minima and do not
+constitute a Bayesian model comparison.
 
 %============================================================
 \subsection{Observational predictions and discriminators}
