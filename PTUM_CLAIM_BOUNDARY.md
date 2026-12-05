@@ -2365,3 +2365,14 @@ supplied Dirac mass matrix vanishes at zero Higgs background, this
 fermion determinant vanishes; it does not establish a bias for the
 real-\(\psi\) vacua. No domain-wall removal or quantum backreaction is
 claimed. Gate 5 remains **NOT MET**.
+
+
+### 2026-12-05 fermion Coleman-Weinberg scope
+
+The Dirac MS-bar matrix helper is now regression-tested under independent
+unitary flavour-basis changes and against its explicit renormalization-scale
+derivative identity. This establishes basis covariance and a scale-dependence
+check for the supplied constant-background fermion mass matrix only. It
+does not establish a PTUM prediction, specify physical flavour Wilson
+matrices or matching conditions, or provide a renormalized real-time
+force/stress tensor. No quantum waterfall or relic claim follows.
