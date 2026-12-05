@@ -3511,7 +3511,7 @@ additional regression controls: invariance of its potential and field
 derivative under independent unitary left/right flavour-basis rotations,
 and the explicit renormalization-scale derivative identity
 \(\partial V_1/\partial\ln\mu_R
-=N_c\operatorname{Tr}[(M^\dagger M)^2]/(4\pi^2)\).
+=N_c\operatorname{Tr}[(M^\dagger M)^2]/(8\pi^2)\).
 These checks strengthen the algebraic validation of the fermion-only
 constant-background helper. They do not specify the physical PTUM/SM
 flavour matrices or finite EFT matching conditions and do not constitute
