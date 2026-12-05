@@ -712,3 +712,22 @@ cannot be used as a real-time renormalized force. If the Higgs background
 vanishes, the ordinary Dirac mass matrix from the Yukawa sector vanishes;
 the fermion determinant then cannot by itself generate a vacuum bias.
 Gate 5 remains **NOT MET**.
+
+
+### 2026-12-05 fermion determinant covariance and scale-identity regressions
+
+The supplied-matrix Dirac MS-bar helper now has two additional independent
+regression identities. First, its potential and field derivative are
+invariant under independent unitary left/right flavour-basis rotations
+of both the mass matrix and its field derivative. Second, the explicit
+renormalization-scale derivative at fixed mass matrix is checked against
+\[
+\frac{\partial V_1}{\partial\ln\mu_R}
+=\frac{N_c}{4\pi^2}\operatorname{Tr}[(M^\dagger M)^2].
+\]
+These are algebraic consistency tests of the same fermion-only,
+constant-background determinant, not an independent loop computation
+or a choice of finite matching conditions. They do not supply the
+actual PTUM/SM Wilson matrices, Higgs condensate, scalar/gauge loops,
+curved-space counterterms, CTP force, or renormalized stress tensor.
+Gate 5 remains NOT MET.
