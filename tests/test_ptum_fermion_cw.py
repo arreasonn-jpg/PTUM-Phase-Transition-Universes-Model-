@@ -107,5 +107,5 @@ def test_explicit_renormalization_scale_derivative_matches_trace_identity():
     minus = dirac_fermion_cw_msbar(mass, slope, mu*np.exp(-step), nc)["potential"]
     numerical = (plus-minus)/(2*step)
     gram = mass.conj().T @ mass
-    expected = nc/(4*math.pi**2) * float(np.trace(gram @ gram).real)
+    expected = nc/(8*math.pi**2) * float(np.trace(gram @ gram).real)
     assert numerical == pytest.approx(expected, rel=2e-9, abs=2e-10)
