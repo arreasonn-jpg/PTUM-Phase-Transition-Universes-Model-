@@ -723,7 +723,7 @@ of both the mass matrix and its field derivative. Second, the explicit
 renormalization-scale derivative at fixed mass matrix is checked against
 \[
 \frac{\partial V_1}{\partial\ln\mu_R}
-=\frac{N_c}{4\pi^2}\operatorname{Tr}[(M^\dagger M)^2].
+=\frac{N_c}{8\pi^2}\operatorname{Tr}[(M^\dagger M)^2].
 \]
 These are algebraic consistency tests of the same fermion-only,
 constant-background determinant, not an independent loop computation
