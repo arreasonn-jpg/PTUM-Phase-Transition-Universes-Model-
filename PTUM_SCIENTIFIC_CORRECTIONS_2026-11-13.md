@@ -3797,3 +3797,18 @@ mass matrix. These tests guard matrix-index ordering and scale-sign
 errors. They do not resolve the missing physical mass matrices,
 renormalization conditions, scalar/gauge sectors, curved-spacetime
 counterterms, or real-time backreaction.
+
+
+## 2026-12-05 exact-head verification of fermion determinant identity checks
+
+Branch head `bb06d7b5b717c4464966b2692d81e80eb46b94cc` passed workflow [47521295294](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/47521295294) on 2026-12-05:
+
+- Python regression: **323 passed, 3 skipped**.
+- Two-scale CI smoke: **4/4 integrations succeeded**, zero integration failures; its four cases are smoke controls, not the 100-row study.
+- Pre-threshold finite-band mode-grid, finite-band IR/UV/momentum-grid oracle, bare-WKB UV audit, two-field classical lattice smoke, and classical lattice convergence job all completed successfully.
+- The lattice convergence job's process succeeded, but its scientific JSON flag remains `within_declared_2pct_threshold=false`: five coarse adjacent spatial pairs still fail the predeclared 2% criterion. The final five pairs pass. No continuum or quantum convergence is inferred.
+- LaTeX produced a **52-page** PDF (3,297,252 bytes) with zero Overfull hboxes. Underfull hbox diagnostics remain. The initial LaTeX pass emitted expected unresolved-reference/citation warnings while auxiliary files were being generated; the final pass completed without a fatal build error. This does not constitute a clean-room build.
+- The CLASS/Cobaya archive audit ran, but its inventory step was skipped because `PTUM.zip` is not tracked at this branch head. No CLASS/Cobaya reproduction occurred.
+- The full 100-row homogeneous scan and paired scan-convergence jobs were skipped because the relevant homogeneous ODE sources were unchanged. The smoke scan is not a substitute.
+
+These results verify the 2026-12-05 fermion determinant flavour-basis covariance and renormalization-scale identity regressions on the exact head. They do not provide physical flavour matrices, EFT matching/counterterms, a renormalized in-in force/stress, quantum backreaction, or defect resolution. Gates 5 and 6 remain **NOT MET**; Gates 2, 3, 8, 10 remain **PARTIAL**; Gate 9 remains **NOT MET**. PTUM is not 10/10.
