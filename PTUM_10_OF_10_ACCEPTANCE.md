@@ -3533,3 +3533,10 @@ Branch head `bb06d7b5b717c4464966b2692d81e80eb46b94cc` passed workflow [47521295
 - The full 100-row homogeneous scan and paired scan-convergence jobs were skipped because the relevant homogeneous ODE sources were unchanged. The smoke scan is not a substitute.
 
 These results verify the 2026-12-05 fermion determinant flavour-basis covariance and renormalization-scale identity regressions on the exact head. They do not provide physical flavour matrices, EFT matching/counterterms, a renormalized in-in force/stress, quantum backreaction, or defect resolution. Gates 5 and 6 remain **NOT MET**; Gates 2, 3, 8, 10 remain **PARTIAL**; Gate 9 remains **NOT MET**. PTUM is not 10/10.
+
+
+## 2026-12-07 conditional thin-wall bias bounds
+
+Added `ptum_domain_wall_bias.py` as a parameterized analytic diagnostic for the local broken-phase quartic potential `V(psi)=lambda_psi(psi^2-v^2)^2/4-J psi`. At zero bias the planar kink tension is `sigma=2 sqrt(2 lambda_psi) v^3/3`. In the small-bias regime the vacuum splitting is `DeltaV=2 |J| v`; under the explicitly declared scaling estimate `rho_wall=C_wall sigma H`, the annihilation and domination scales are `H_ann=DeltaV/sigma` and `H_dom=C_wall sigma/(3 Mbar_Pl^2)`. The necessary estimate for annihilation before both the supplied BBN epoch and wall domination is `DeltaV >= sigma max(H_BBN,H_dom)`.
+
+The helper reports when the linear-bias approximation exceeds its declared small-bias domain and exposes the network geometry coefficient. It does not infer `J`, `v`, or `lambda_psi` from PTUM, solve the evolving `Phi`-dependent wall profile, simulate a network, or establish the scaling coefficient. This is a conditional thin-wall bound only. The generation-universal Yukawa audit already shows that the declared full action does not possess the assumed exact real-psi Z2; the actual renormalized odd operators and vacuum splitting still require EFT matching. Gate 5 remains **NOT MET**; no defect removal or BBN-safe PTUM prediction is claimed.
