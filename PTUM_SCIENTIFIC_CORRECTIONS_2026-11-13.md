@@ -3812,3 +3812,10 @@ Branch head `bb06d7b5b717c4464966b2692d81e80eb46b94cc` passed workflow [47521295
 - The full 100-row homogeneous scan and paired scan-convergence jobs were skipped because the relevant homogeneous ODE sources were unchanged. The smoke scan is not a substitute.
 
 These results verify the 2026-12-05 fermion determinant flavour-basis covariance and renormalization-scale identity regressions on the exact head. They do not provide physical flavour matrices, EFT matching/counterterms, a renormalized in-in force/stress, quantum backreaction, or defect resolution. Gates 5 and 6 remain **NOT MET**; Gates 2, 3, 8, 10 remain **PARTIAL**; Gate 9 remains **NOT MET**. PTUM is not 10/10.
+
+
+## 2026-12-07 conditional thin-wall bias diagnostic
+
+Added a small analytic helper for the local broken-phase quartic approximation `V=lambda_psi(psi^2-v^2)^2/4-J psi`. The zero-bias planar kink tension follows from the first integral of the static field equation, `sigma=integral dpsi sqrt(2V)=2 sqrt(2 lambda_psi) v^3/3`. For `|J| << lambda_psi v^3`, first-order perturbation theory gives `DeltaV=2|J|v`. With a declared scaling estimate `rho_wall=C_wall sigma H`, pressure/tension balance gives `H_ann~DeltaV/sigma`, while wall domination is estimated at `H_dom~C_wall sigma/(3 Mbar_Pl^2)`. The necessary splitting estimate for annihilation before BBN and domination is `DeltaV_min=sigma max(H_BBN,H_dom)`.
+
+The module validates inputs, exposes the small-bias expansion parameter and does not supply PTUM values for the bias, vev, coupling, or network coefficient. It also does not replace the actual `Phi`-dependent wall profile or network evolution. No physical domain-wall lifetime or BBN compatibility is claimed. New regression tests check the kink tension, linear splitting, competing lower bounds, approximation-domain flag and invalid inputs. Gate 5 remains **NOT MET**.
