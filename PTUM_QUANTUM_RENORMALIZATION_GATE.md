@@ -731,3 +731,28 @@ or a choice of finite matching conditions. They do not supply the
 actual PTUM/SM Wilson matrices, Higgs condensate, scalar/gauge loops,
 curved-space counterterms, CTP force, or renormalized stress tensor.
 Gate 5 remains NOT MET.
+
+
+## 2026-12-07 conditional thin-wall domain-wall bias bound (not a PTUM result)
+
+For a local broken-phase quartic approximation
+\[
+V(\psi)=\frac{\lambda_\psi}{4}(\psi^2-v^2)^2-J\psi,
+\]
+the unbiased planar kink satisfies the static first-integral relation `(dpsi/dx)^2/2=V_0(psi)`. Its tension is
+\[
+\sigma=\int_{-v}^{v}d\psi\sqrt{2V_0(\psi)}
+=\frac{2\sqrt{2\lambda_\psi}}{3}v^3.
+\]
+For a perturbatively small linear bias, evaluating `-J psi` on the unperturbed vacua gives `Delta V=2|J|v+O(J^3)` (the first-order shift is sufficient for the leading splitting). If a scaling network is parameterized as `rho_wall=C_wall sigma H`, the estimates are
+\[
+H_{\rm ann}\sim\frac{\Delta V}{\sigma},\qquad
+H_{\rm dom}\sim\frac{C_{\rm wall}\sigma}{3\bar M_{\rm Pl}^2}.
+\]
+Thus a necessary thin-wall estimate for annihilation before both a supplied BBN epoch and wall domination is
+\[
+\Delta V\gtrsim\sigma\max(H_{\rm BBN},H_{\rm dom}).
+\]
+`ptum_domain_wall_bias.py` implements these expressions and reports the expansion parameter `|J|/(lambda_psi v^3)` against a declared maximum fraction. The geometry coefficient is explicit because it depends on network evolution and is not universal.
+
+This does not fix the PTUM odd-operator Wilson coefficients or renormalized tadpole, does not calculate the finite-temperature condensate, and does not evolve a wall network. The local quartic approximation also freezes the fuel field and omits the actual `Phi`-dependent profile and expansion corrections to the wall solution. The output is a conditional bound only; it cannot establish a PTUM wall lifetime or BBN safety. Gate 5 remains **NOT MET**.
