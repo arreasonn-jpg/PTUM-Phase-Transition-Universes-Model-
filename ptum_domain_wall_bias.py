@@ -27,6 +27,11 @@ def quartic_wall_bias_audit(
     H_ann ≈ ΔV/σ. Requiring annihilation before both domination and the
     supplied BBN epoch yields ΔV_min = σ max(H_BBN, H_dom).
 
+    The returned validity flag checks both the supplied bias and the
+    minimum bias required by the BBN/no-domination estimate. If the latter
+    lies outside the declared small-bias domain, that bound cannot be
+    interpreted using the linearized splitting.
+
     These are conditional analytic estimates, not a wall-network simulation.
     """
     values = {
@@ -54,12 +59,14 @@ def quartic_wall_bias_audit(
     mpl = float(reduced_planck_mass)
     h_bbn = float(hubble_bbn)
     c_wall = float(wall_density_coefficient)
+    max_bias_fraction = float(max_linear_bias_fraction)
 
     tension = (2.0 * math.sqrt(2.0 * lam) / 3.0) * v**3
     h_dom = c_wall * tension / (3.0 * mpl**2)
     delta_v_min = tension * max(h_bbn, h_dom)
     source_min = delta_v_min / (2.0 * v)
     bias_fraction = j / (lam * v**3)
+    minimum_bias_fraction = source_min / (lam * v**3)
     delta_v = 2.0 * j * v
     h_ann = delta_v / tension if j > 0 else 0.0
 
@@ -73,11 +80,15 @@ def quartic_wall_bias_audit(
         "minimum_bias_energy_for_bbn_and_no_domination": delta_v_min,
         "minimum_linear_source_magnitude": source_min,
         "linear_bias_fraction": bias_fraction,
-        "linear_bias_approximation_valid": bias_fraction <= max_linear_bias_fraction,
+        "linear_bias_approximation_valid": bias_fraction <= max_bias_fraction,
+        "minimum_required_bias_fraction": minimum_bias_fraction,
+        "minimum_required_bias_within_linear_approximation": (
+            minimum_bias_fraction <= max_bias_fraction
+        ),
         "annihilates_before_bbn_estimate": h_ann >= h_bbn,
         "annihilates_before_domination_estimate": h_ann >= h_dom,
         "network_geometry_coefficient": c_wall,
-        "max_linear_bias_fraction": float(max_linear_bias_fraction),
+        "max_linear_bias_fraction": max_bias_fraction,
         "physical_bias_derived_from_ptum": False,
         "network_dynamics_simulated": False,
     }
