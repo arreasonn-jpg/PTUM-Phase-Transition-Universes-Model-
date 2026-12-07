@@ -2391,3 +2391,10 @@ Branch head `bb06d7b5b717c4464966b2692d81e80eb46b94cc` passed workflow [47521295
 - The full 100-row homogeneous scan and paired scan-convergence jobs were skipped because the relevant homogeneous ODE sources were unchanged. The smoke scan is not a substitute.
 
 These results verify the 2026-12-05 fermion determinant flavour-basis covariance and renormalization-scale identity regressions on the exact head. They do not provide physical flavour matrices, EFT matching/counterterms, a renormalized in-in force/stress, quantum backreaction, or defect resolution. Gates 5 and 6 remain **NOT MET**; Gates 2, 3, 8, 10 remain **PARTIAL**; Gate 9 remains **NOT MET**. PTUM is not 10/10.
+
+
+## 2026-12-07 conditional real-scalar wall-bias estimate
+
+`ptum_domain_wall_bias.py` provides an analytic, parameterized thin-wall estimate for a quartic double well with a supplied linear bias. It computes the unbiased kink tension, leading-order vacuum splitting, pressure/tension annihilation scale, a scaling-network domination estimate, and the minimum splitting required to annihilate before a supplied BBN Hubble scale and before domination. The wall-density geometry coefficient is an explicit input, not a derived universal constant.
+
+This helper is not a PTUM prediction. No physical bias coefficient, Wilson matching, thermal condensate, evolving wall profile, network area factor, or defect-network dynamics is supplied. Its linear splitting is valid only when the returned `linear_bias_approximation_valid` flag is true. It must not be used to claim that the real-psi wall problem is solved. Gate 5 remains **NOT MET**.
