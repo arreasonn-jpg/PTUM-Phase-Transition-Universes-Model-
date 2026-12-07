@@ -44,6 +44,19 @@ def test_required_bias_is_maximum_of_bbn_and_domination_conditions():
     assert result["minimum_linear_source_magnitude"] == pytest.approx(
         expected_delta / 3.0
     )
+    expected_fraction = result["minimum_linear_source_magnitude"] / (
+        0.2 * 1.5**3
+    )
+    assert result["minimum_required_bias_fraction"] == pytest.approx(
+        expected_fraction
+    )
+    assert result["minimum_required_bias_within_linear_approximation"] is True
+
+
+def test_required_bias_is_flagged_when_bound_exceeds_linear_regime():
+    result = _audit(hubble_bbn=1e4)
+    assert result["minimum_required_bias_fraction"] > 0.1
+    assert result["minimum_required_bias_within_linear_approximation"] is False
 
 
 def test_linear_approximation_is_explicitly_flagged_outside_small_bias_domain():
