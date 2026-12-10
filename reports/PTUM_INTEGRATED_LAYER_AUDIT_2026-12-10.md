@@ -249,3 +249,52 @@ Three things should **not** be upgraded on the strength of this audit:
 | §5.1 — NPZ archival decision | `PTUM_REPRODUCIBILITY_NOTES.md` §3a: raw binaries neither committed nor LFS-tracked; in-tree SHA-256 + command + JSON summary; frozen external DOI archive for binaries; stale 105 MB claim corrected | Remote repo size re-measured (9,940 KB) |
 
 Gate verdicts remain unchanged: 1 MET, 4 MET, 2/3/8/10 PARTIAL, 5/6/7/9 NOT MET.
+
+---
+
+## 8. Bridge A↔B: lattice dispersion vs linear mode theory
+
+Section 6 listed, as the remaining link between the two dynamical layers, a comparison of the
+lattice's plane-wave dispersion with the linear mode equation. Implemented as
+`tests/test_ptum_twofield_lattice_dispersion.py` (5 tests, 6 s).
+
+A single `cos(k x)` ψ mode of amplitude `1e-6 ψ_0` is placed on a uniform `Φ = 1.05 Φ_c`
+background (stable phase, `m_eff²/μ² = 5.15`, oscillatory) and compared against
+
+```
+ψ'' + 3h ψ' + (k_disc²/a² + m_eff²(Φ)/μ²) ψ = 0
+```
+
+integrated on the lattice's own `a(τ)`, `h(τ)`, `Φ(τ)` histories by a reference integrator that
+shares no code with the solver.
+
+| grid | dx | agreement with `k_disc²` | agreement with naive `k²` |
+|---|---|---|---|
+| 8³ | 1.00 | 3.07e-9 | 1.32e-2 |
+| 16³ | 0.50 | 3.09e-9 | 3.35e-3 |
+| 32³ | 0.25 | 3.13e-9 | 8.41e-4 |
+
+with `k_disc² = 4 sin²(k dx/2)/dx²`. Shape preservation (projection of each time slice onto the
+initial profile) is `≤ 3.2e-14`, so no spurious mode coupling is generated at linear order.
+
+**Three statements this supports.**
+
+1. The lattice's gradient operator is *exactly* the operator whose eigenvalue is `k_disc²`. The
+   agreement is resolution independent at 3.1e-9, i.e. limited by background interpolation and
+   solver tolerance, not by the grid.
+2. The continuum limit is second order: the residual of the naive-`k²` hypothesis falls 3.94× and
+   3.99× per refinement (observed order 1.98, 2.00). This is a genuine convergence statement about
+   the spatial operator, not a tolerance that happened to pass.
+3. The `k²/a²` coefficient in `ptum_waterfall_modes` and the `a⁻²∇²` term in `ptum_twofield_lattice`
+   are the *same* operator up to discretisation, so a mode may be tracked through both layers
+   without a hidden convention mismatch.
+
+**What this does not support.** The check is classical, on a supplied uniform background, in the
+stable phase only. It does not touch the tachyonic band, a quantum vacuum state, backreaction, or
+the inhomogeneous nonlinear evolution. **Gate 5 remains NOT MET**, and Gate 2 is unaffected: the
+pre-threshold mode audit is still a finite-band statement on a supplied background.
+
+What it does remove is a specific silent-failure mode. Until now, a convention mismatch between
+the two `k²/a²` implementations would have been invisible, because each layer only ever checked
+itself. Any future A↔B comparison — the natural next step toward Gate 5 — now rests on verified
+common ground.
