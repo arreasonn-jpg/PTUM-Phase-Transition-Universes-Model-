@@ -1,0 +1,14 @@
+ell range 2.0 12000.0
+sanity: bbn_fid vs fid rel L2 (all l) 5.03e-06
+HD lensed l<=12000, dN=0: sigma(dN)
+                               f.05     q.05
+Y fixed (check)              0.0135   0.0128
+Y free, no prior             0.0673   0.0462
+Y free, prior 0.01           0.0614   0.0440
+Y free, prior 0.003          0.0386   0.0324
+BBN linear link              0.0112   0.0107
+BBN direct CLASS runs        0.0113   0.0107
+dN deriv f.05 linked vs direct: all l 0.00613, l>1000 0.00377
+dN deriv q.05 linked vs direct: all l 0.00203, l>1000 0.00609
+omega_b deriv linked vs direct: all l 0.00136, l>1000 0.00289
+free Y_He: sigma(YHe) 0.0033, corr(YHe,dN) -0.961

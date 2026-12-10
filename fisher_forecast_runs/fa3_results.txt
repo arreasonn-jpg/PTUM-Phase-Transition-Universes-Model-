@@ -1,0 +1,15 @@
+fiducial dN=0.1: sigma(dN)
+                              c.05    c.10    f.05    b.05
+S4 base Pn=2Tn tau0.007     0.0257  0.0258  0.0251  0.0258
+S4 Pnoise=Tnoise            0.0248  0.0249  0.0243  0.0249
+S4 no tau prior             0.0258  0.0259  0.0251  0.0261
+S4 lmax 3000                0.0455  0.0455  0.0457  0.0453
+fiducial dN=0 reference (S4 base): f.05, q.05
+f.05 0.0254
+q.05 0.0247
+dN=0.1 c.05 all sigmas ['omega_b', 'omega_cdm', 'theta', 'tau', 'n_s', 'lnA', 'dN']
+3.34e-05 0.000575 8.3e-05 0.00423 0.00231 0.00728 0.0257
+unmarginalised dN 0.00310729333379061
+dN=0.1 deriv f.05 vs b.05: all l 0.0179, l>1000 0.0125
+dN=0.1 deriv c.05 vs c.10: all l 0.00879, l>1000 0.00215
+deriv at 0.1 (c.05) vs at 0 (q.05): all l 0.0287, l>1000 0.0202
