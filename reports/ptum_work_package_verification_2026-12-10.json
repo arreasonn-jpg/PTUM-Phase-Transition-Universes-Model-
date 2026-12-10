@@ -1,0 +1,384 @@
+{
+  "evidence_sha256": "7b913124e50651158cbf9d0e3f6a847f8101e118bfd40e12b402710bf3e36c39",
+  "reporting_date": "2026-12-10",
+  "schema": "ptum.work_package_verification.2026-12-10",
+  "wp1_wp2_wp3_wp11_conservation_and_frw": {
+    "wp11_friedmann_raychaudhuri": {
+      "integrated_H_relative_closure": -5.704629722337108e-14,
+      "max_friedmann_relative_residual": 2.1688071935300042e-16,
+      "positive_H_dot_samples": 0,
+      "raychaudhuri_vs_fd_max_relative": 2.868233674693704e-09,
+      "raychaudhuri_vs_fd_median_relative": 4.626282922866188e-10,
+      "raychaudhuri_vs_fd_p95_relative": 1.3504886171206556e-09
+    },
+    "wp1_sector_transfer": {
+      "exact_cancellation": true,
+      "max_abs_Q_psi": 4.2064422924944694e+60,
+      "max_abs_Q_sum": 0.0
+    },
+    "wp2_energy_conservation": {
+      "delta_rho_phi_GeV4": -4.625879761200891e+52,
+      "delta_rho_psi_GeV4": -1.5583671422634877e+49,
+      "delta_rho_total_GeV4": -4.6274381283431566e+52,
+      "predicted_delta_rho_phi_GeV4": -4.6258797612006594e+52,
+      "predicted_delta_rho_psi_GeV4": -1.5583671421661542e+49,
+      "predicted_delta_rho_total_GeV4": -4.627438128342826e+52,
+      "relative_closure_phi": -5.011314051204584e-14,
+      "relative_closure_psi": -6.245864417707426e-11,
+      "relative_closure_total": -7.146760608762536e-14
+    },
+    "wp3_analytic_chain_rule": {
+      "max_relative_residual": 2.256262951999462e-16,
+      "median_relative_residual": 5.576762818043544e-17
+    },
+    "wp8_tachyonic_and_moving_minimum": {
+      "amplification_factor": 1795.1858656159543,
+      "complete_half_cycles": 5,
+      "effective_curvature_sign_changes": 7,
+      "excitation_balance_relative_error": -8.284065025382776e-11,
+      "final_Phi_over_Phi_c": 0.9805156991980525,
+      "initial_m_eff_sq_GeV2": -1.9899999999999807e+24,
+      "integrated_hubble_damping_GeV4": -2.074938148601805e+47,
+      "integrated_moving_minimum_work_GeV4": 1.1951275236714798e+49,
+      "max_V4_over_abs_V2": 0.9699167923790614,
+      "max_abs_psi_over_psi_0": 1.7951858656159543,
+      "negative_effective_curvature_fraction": 0.5621474664458368,
+      "positive_effective_curvature_fraction": 0.4378525335541632,
+      "positive_moving_minimum_work_fraction": 0.7845971156700676,
+      "rho_psi_exc_final_GeV4": 2.164401162039146e+49,
+      "rho_psi_exc_initial_GeV4": 9.900230199509704e+48,
+      "sustained_quartic_verdict": "QUARTIC_REGIME_NOT_ESTABLISHED",
+      "turning_point_count": 6
+    }
+  },
+  "wp4_wp6_wp7_mesh_and_reproducibility": {
+    "wp4_cross_solver": {
+      "BDF": {
+        "accepted_intervals": 1115,
+        "max_analytic_vs_rhs_symmetric_rms": 0.026946904411892347,
+        "max_final_relative_difference_vs_DOP853": 5.908580441819915e-07,
+        "per_field_relative_difference": {
+          "H": 5.451897356564366e-13,
+          "Phi": 4.3430246888419168e-16,
+          "Phi_dot": 1.5042499336529633e-13,
+          "psi": 3.4740951040347476e-07,
+          "psi_dot": 5.908580441819915e-07,
+          "rho_total": 1.0903048761837321e-12
+        },
+        "startup_audited_intervals": 20
+      },
+      "Radau": {
+        "accepted_intervals": 2858,
+        "max_analytic_vs_rhs_symmetric_rms": 2.2835572524876155e-07,
+        "max_final_relative_difference_vs_DOP853": 2.6948324558860647e-11,
+        "per_field_relative_difference": {
+          "H": 2.0968835986786024e-15,
+          "Phi": 2.3886635788630544e-15,
+          "Phi_dot": 9.92249296604857e-16,
+          "psi": 2.6948324558860647e-11,
+          "psi_dot": 2.3227065264159617e-11,
+          "rho_total": 4.1070646787333135e-15
+        },
+        "startup_audited_intervals": 20
+      }
+    },
+    "wp6_adaptive_mesh_critical_windows": {
+      "dop853_accepted_intervals": 111,
+      "dop853_max_step_dtau": 0.3739452111511099,
+      "dop853_median_step_dtau": 0.16096470675282504,
+      "dop853_min_step_dtau": 0.03448488635512567,
+      "first_turning_point_tau": 0.0,
+      "startup_audit_sample_count": 220,
+      "startup_window_intervals_in_tau_0_to_1": 4,
+      "turning_point_count": 7,
+      "turning_root_refinement_converged": true
+    },
+    "wp7_independent_physical_rk45": {
+      "max_final_state_relative_difference_vs_dimensionless_DOP853": 2.9929330379813123e-09,
+      "nfev": 4274,
+      "per_field_relative_difference": {
+        "Phi": 1.0857561722104792e-15,
+        "Phi_dot": 1.3891490152468e-15,
+        "psi": 1.571631055557548e-09,
+        "psi_dot": 2.9929330379813123e-09
+      },
+      "success": true
+    }
+  },
+  "wp5_energy_derivative_reconstruction": {
+    "branches": {
+      "hubble_flow_scan_ic": {
+        "Phi_dot_init_GeV2": -1.386418472086031e+27,
+        "Phi_init_over_Phi_c": 0.9900000000000001,
+        "dense_vs_rhs_relative": 7.994170360723663e-08,
+        "drho_dt_dense_GeV5": -2.3216213511110553e+63,
+        "drho_dt_rhs_GeV5": -2.321621536705436e+63,
+        "drho_dtau_dense_GeV4": -1.6457537409486938e+51,
+        "drho_dtau_rhs_GeV4": -1.6457538725130622e+51,
+        "fd3_from_tau_converted_GeV5": -2.3216213495151613e+63,
+        "fd3_vs_rhs_relative": 8.06291085072861e-08,
+        "fd5_from_tau_converted_GeV5": -2.321621350155198e+63,
+        "fd5_vs_dense_relative": 4.117198145906404e-10,
+        "fd5_vs_rhs_relative": 8.03534233889137e-08,
+        "psi_dot_init_over_mu_psi_0": 5.0,
+        "psi_init_over_psi_0": 5.0,
+        "t_GeV_inv": 2.9899280074992364e-12,
+        "tau": 4.2178125
+      },
+      "potential_slow_roll_ic": {
+        "Phi_dot_init_GeV2": -1.609796383000844e+27,
+        "Phi_init_over_Phi_c": 0.9900000000000001,
+        "dense_vs_rhs_relative": 2.20427198490785e-09,
+        "drho_dt_dense_GeV5": -3.297331281314988e+63,
+        "drho_dt_rhs_GeV5": -3.297331288583203e+63,
+        "drho_dtau_dense_GeV4": -2.33741617201026e+51,
+        "drho_dtau_rhs_GeV4": -2.3374161771625613e+51,
+        "fd3_from_tau_converted_GeV5": -3.297331278484366e+63,
+        "fd3_vs_rhs_relative": 3.0627303891230906e-09,
+        "fd5_from_tau_converted_GeV5": -3.297331279508425e+63,
+        "fd5_vs_dense_relative": 5.478863815998142e-10,
+        "fd5_vs_rhs_relative": 2.7521583652999735e-09,
+        "psi_dot_init_over_mu_psi_0": 5.0,
+        "psi_init_over_psi_0": 5.0,
+        "t_GeV_inv": 2.9899280074992364e-12,
+        "tau": 4.2178125
+      }
+    },
+    "cross_branch_discrepancy_explanation": {
+      "hubble_flow_drho_dt_GeV5": -2.321621536705436e+63,
+      "phi_dot_init_squared_ratio": 1.3481965836258383,
+      "relative_difference_slow_roll_vs_hubble_flow": 0.4202708017578785,
+      "root_cause": "Initial fuel velocity mismatch at Phi=0.99*Phi_c between create_initial_conditions() (potential slow-roll approximation, Phi_dot=-1.6098e27 GeV^2) and ptum_task1_scan (integrated single-field Hubble-flow state, Phi_dot=-1.3864e27 GeV^2). On identical trajectories, dense-output and RHS analytic energy derivatives agree to ~8e-8 at rtol=1e-10.",
+      "slow_roll_drho_dt_GeV5": -3.297331281314988e+63
+    },
+    "mu_GeV": 1410673597966.5815,
+    "schema": "ptum.energy_derivative_reconstruction.v2",
+    "target_tau": 4.2178125,
+    "unit_conversion_applied": "dE/dt = mu * dE/dtau"
+  },
+  "wp5_fd_raw_trace_benchmark": {
+    "mu_GeV": 1410673597966.5815,
+    "n_points": 64001,
+    "schema": "ptum.fd_raw_trace_benchmark.v4",
+    "target_tau": 4.2178125,
+    "time_variable_differentiated": "t (physical GeV^-1)",
+    "tolerance_ladder": [
+      {
+        "atol": 1e-12,
+        "dense_interpolant_defect_relative": 6.066488144146168e-07,
+        "drho_dt_dense_GeV5": -2.3216229449750807e+63,
+        "drho_dt_rhs_GeV5": -2.321621536566128e+63,
+        "expansion_term_GeV5": 2.321621536566128e+63,
+        "fd3_drho_dt_GeV5": -2.321622942545495e+63,
+        "fd3_vs_rhs_relative": 6.056023106375731e-07,
+        "fd5_drho_dt_GeV5": -2.3216229429499513e+63,
+        "fd5_vs_dense_relative": 8.72290387539176e-10,
+        "fd5_vs_rhs_relative": 6.057765234979037e-07,
+        "floating_point_ulp_floor_relative": 1.2299723509139136e-09,
+        "max_analytic_chain_rule_relative": 6.502997910818825e-15,
+        "rtol": 1e-09,
+        "sample_index": 13497,
+        "t_GeV_inv": 2.9899280074992364e-12,
+        "tau": 4.2178125
+      },
+      {
+        "atol": 1e-13,
+        "dense_interpolant_defect_relative": 7.994170360723663e-08,
+        "drho_dt_dense_GeV5": -2.3216213511110553e+63,
+        "drho_dt_rhs_GeV5": -2.321621536705436e+63,
+        "expansion_term_GeV5": 2.321621536705436e+63,
+        "fd3_drho_dt_GeV5": -2.3216213487501324e+63,
+        "fd3_vs_rhs_relative": 8.095863201745866e-08,
+        "fd5_drho_dt_GeV5": -2.3216213501551975e+63,
+        "fd5_vs_dense_relative": 4.117199719700551e-10,
+        "fd5_vs_rhs_relative": 8.03534235462931e-08,
+        "floating_point_ulp_floor_relative": 1.2299723508613584e-09,
+        "max_analytic_chain_rule_relative": 6.263791977889597e-15,
+        "rtol": 1e-10,
+        "sample_index": 13497,
+        "t_GeV_inv": 2.9899280074992364e-12,
+        "tau": 4.2178125
+      },
+      {
+        "atol": 1e-14,
+        "dense_interpolant_defect_relative": 7.66533559623385e-07,
+        "drho_dt_dense_GeV5": -2.3216197571318133e+63,
+        "drho_dt_rhs_GeV5": -2.3216215367326336e+63,
+        "expansion_term_GeV5": 2.3216215367326336e+63,
+        "fd3_drho_dt_GeV5": -2.3216197564872655e+63,
+        "fd3_vs_rhs_relative": 7.668111877478525e-07,
+        "fd5_drho_dt_GeV5": -2.321619755696349e+63,
+        "fd5_vs_dense_relative": 6.183029113623854e-10,
+        "fd5_vs_rhs_relative": 7.671518619034181e-07,
+        "floating_point_ulp_floor_relative": 1.2299723508511279e-09,
+        "max_analytic_chain_rule_relative": 6.5009373352184174e-15,
+        "rtol": 1e-11,
+        "sample_index": 13497,
+        "t_GeV_inv": 2.9899280074992364e-12,
+        "tau": 4.2178125
+      },
+      {
+        "atol": 1e-15,
+        "dense_interpolant_defect_relative": 4.588608300615604e-09,
+        "drho_dt_dense_GeV5": -2.321621547398125e+63,
+        "drho_dt_rhs_GeV5": -2.3216215367451122e+63,
+        "expansion_term_GeV5": 2.3216215367451122e+63,
+        "fd3_drho_dt_GeV5": -2.3216215449095617e+63,
+        "fd3_vs_rhs_relative": 3.516701284843565e-09,
+        "fd5_drho_dt_GeV5": -2.3216215472864296e+63,
+        "fd5_vs_dense_relative": 4.811088299821854e-11,
+        "fd5_vs_rhs_relative": 4.540497732155429e-09,
+        "floating_point_ulp_floor_relative": 1.229972350846437e-09,
+        "max_analytic_chain_rule_relative": 5.769239312214256e-15,
+        "rtol": 1e-12,
+        "sample_index": 13497,
+        "t_GeV_inv": 2.9899280074992364e-12,
+        "tau": 4.2178125
+      }
+    ]
+  },
+  "wp5_time_normalization_audit": {
+    "all_sectors_verified": true,
+    "conversion_formula": "dE/dt = mu * (dE/dtau)",
+    "mu_GeV": 1410673597966.5815,
+    "schema": "ptum.time_normalization_audit.v2",
+    "sectors": {
+      "phi_sector": {
+        "converted_fd5_vs_peak_rhs_max_relative": 3.1724233127589163e-09,
+        "converted_fd5_vs_physical_rhs_max_relative": 3.1879358300581234e-09,
+        "tau_to_t_identity_max_relative_error": 1.1615506830745533e-09,
+        "tau_to_t_ulp_floor_bound": 1.9800593190314578e-08,
+        "unconverted_dtau_vs_physical_rhs_max_relative": 0.9999999999992912,
+        "unit_conversion_verified": true
+      },
+      "psi_excitation_above_moving_min": {
+        "converted_fd5_vs_peak_rhs_max_relative": 4.1437497920828723e-07,
+        "converted_fd5_vs_physical_rhs_max_relative": 2.9681659578203598e-05,
+        "tau_to_t_identity_max_relative_error": 2.227778559700142e-11,
+        "tau_to_t_ulp_floor_bound": 2.0196766275802843e-10,
+        "unconverted_dtau_vs_physical_rhs_max_relative": 0.9999999999992912,
+        "unit_conversion_verified": true
+      },
+      "psi_sector": {
+        "converted_fd5_vs_peak_rhs_max_relative": 1.874006183017909e-07,
+        "converted_fd5_vs_physical_rhs_max_relative": 5.429808781184439e-07,
+        "tau_to_t_identity_max_relative_error": 1.5507092162950886e-11,
+        "tau_to_t_ulp_floor_bound": 5.880785723038066e-11,
+        "unconverted_dtau_vs_physical_rhs_max_relative": 0.9999999999992912,
+        "unit_conversion_verified": true
+      },
+      "total_energy": {
+        "converted_fd5_vs_peak_rhs_max_relative": 3.025492423577425e-09,
+        "converted_fd5_vs_physical_rhs_max_relative": 3.0461914942222723e-09,
+        "tau_to_t_identity_max_relative_error": 6.423023837310227e-10,
+        "tau_to_t_ulp_floor_bound": 1.9800593150735213e-08,
+        "unconverted_dtau_vs_physical_rhs_max_relative": 0.9999999999992912,
+        "unit_conversion_verified": true
+      }
+    }
+  },
+  "wp8_parameter_regime_sensitivity": {
+    "high_scale_quartic_count": 0,
+    "low_scale_classical_5psi0_control_quartic_count": 1,
+    "low_scale_sub_or_unit_seed_quartic_count": 0,
+    "rows": [
+      {
+        "Q_final": 1.0022872364042696,
+        "V0_GeV4": 1e+64,
+        "damping_ratio_3Hc_over_2mu": 4.285825362442748,
+        "n_oscillations": 58,
+        "quartic_achieved": false,
+        "regime": "non_quartic",
+        "scale_label": "high_scale_benchmark",
+        "seed_over_psi_0": 0.001,
+        "virial_final": 0.00229355185819335,
+        "w_final": -0.0009422626624142599
+      },
+      {
+        "Q_final": 1.0007350240993171,
+        "V0_GeV4": 1e+64,
+        "damping_ratio_3Hc_over_2mu": 4.285825362442748,
+        "n_oscillations": 60,
+        "quartic_achieved": false,
+        "regime": "non_quartic",
+        "scale_label": "high_scale_benchmark",
+        "seed_over_psi_0": 0.1,
+        "virial_final": 0.0007412696327625148,
+        "w_final": -0.0003329699056534721
+      },
+      {
+        "Q_final": 1.000185221718546,
+        "V0_GeV4": 1e+64,
+        "damping_ratio_3Hc_over_2mu": 4.285825362442748,
+        "n_oscillations": 62,
+        "quartic_achieved": false,
+        "regime": "non_quartic",
+        "scale_label": "high_scale_benchmark",
+        "seed_over_psi_0": 1.0,
+        "virial_final": 0.00018848800992939002,
+        "w_final": -0.00011393924176397523
+      },
+      {
+        "Q_final": 1.000035503682884,
+        "V0_GeV4": 1e+64,
+        "damping_ratio_3Hc_over_2mu": 4.285825362442748,
+        "n_oscillations": 64,
+        "quartic_achieved": false,
+        "regime": "non_quartic",
+        "scale_label": "high_scale_benchmark",
+        "seed_over_psi_0": 5.0,
+        "virial_final": 4.281580213071452e-05,
+        "w_final": -0.00039278826414949864
+      },
+      {
+        "Q_final": 1.1842301063012894,
+        "V0_GeV4": 1e+56,
+        "damping_ratio_3Hc_over_2mu": 0.0004285825362442747,
+        "n_oscillations": 6,
+        "quartic_achieved": false,
+        "regime": "non_quartic",
+        "scale_label": "low_scale_control",
+        "seed_over_psi_0": 0.001,
+        "virial_final": 0.155476168377018,
+        "w_final": -0.10088622915241957
+      },
+      {
+        "Q_final": 1.1391130007663837,
+        "V0_GeV4": 1e+56,
+        "damping_ratio_3Hc_over_2mu": 0.0004285825362442747,
+        "n_oscillations": 8,
+        "quartic_achieved": false,
+        "regime": "non_quartic",
+        "scale_label": "low_scale_control",
+        "seed_over_psi_0": 0.1,
+        "virial_final": 0.12206644132127246,
+        "w_final": -0.06773542181141529
+      },
+      {
+        "Q_final": 1.000119389233793,
+        "V0_GeV4": 1e+56,
+        "damping_ratio_3Hc_over_2mu": 0.0004285825362442747,
+        "n_oscillations": 10,
+        "quartic_achieved": false,
+        "regime": "non_quartic",
+        "scale_label": "low_scale_control",
+        "seed_over_psi_0": 1.0,
+        "virial_final": 0.00012277877591570987,
+        "w_final": -0.0933024929974543
+      },
+      {
+        "Q_final": 10.651062185683749,
+        "V0_GeV4": 1e+56,
+        "damping_ratio_3Hc_over_2mu": 0.0004285825362442747,
+        "n_oscillations": 25,
+        "quartic_achieved": true,
+        "regime": "quartic",
+        "scale_label": "low_scale_control",
+        "seed_over_psi_0": 5.0,
+        "virial_final": 0.9060744323949296,
+        "w_final": 0.373626740327475
+      }
+    ],
+    "scientific_conclusion": "Sustained quartic oscillation is absent across all tested high-scale (V0=1e64) trajectories (overdamped, 3H_c/(2mu) >> 1) and across all small/unit seeds (psi_init <= psi_0) at V0=1e56. Only the manually displaced classical control seed psi_init = 5*psi_0 at V0=1e56 enters a quartic-dominated regime; thus a quantum-seeded or high-scale sustained quartic phase is NOT established."
+  }
+}

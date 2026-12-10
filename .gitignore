@@ -11,6 +11,7 @@
 # Python caches and test artifacts
 __pycache__/
 .pytest_cache/
+.venv/
 *.py[cod]
 .coverage
 htmlcov/
@@ -40,6 +41,7 @@ PTUM_BDF_*.zip
 !task1_parameter_scan_results.json
 !colab_environment.json
 !ptum_task1_18point_scan_colab.json
+!reports/*.json
 
 # Metrics and audit outputs (reproducible, not source)
 ptum_*_pilot.json

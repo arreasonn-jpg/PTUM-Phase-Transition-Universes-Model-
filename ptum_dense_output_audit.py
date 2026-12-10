@@ -647,3 +647,149 @@ def audit_dense_solution(row, params, rhs_function, max_segments=4096):
         "five_point_derivative_vs_rhs_by_stencil": fd_metrics,
         "five_point_vs_analytic_derivative_by_stencil": fd_analytic_metrics,
     }
+
+
+def dense_energy_derivative_point(
+    dense,
+    tau: float,
+    params,
+    state_scales,
+    energy_gradient_fn,
+    rhs_physical_fn,
+) -> dict[str, float]:
+    """Evaluate exact physical-time and tau-time energy derivatives from a
+    SciPy dense interpolant at ``tau = mu * t``.
+
+    Because the solver integrates ``tau = mu * t`` and scaled state
+    ``y_scaled = y_physical / state_scales``, the chain rule requires the
+    explicit Jacobian factor ``mu * state_scales``:
+
+        dy_physical / dt = mu * state_scales * (dy_scaled / dtau)
+        drho / dt        = grad_y(rho) . (dy_physical / dt) = mu * (drho / dtau)
+
+    Comparing ``drho / dtau`` directly against a physical-time expansion rate
+    ``-3 H (rho + p)`` omits ``mu`` and introduces an artificial unit mismatch.
+    """
+    tau_val = float(tau)
+    mu = float(params.mu)
+    if not np.isfinite(mu) or mu <= 0.0:
+        raise ValueError("Invalid dimensionless time scale mu")
+    scales = np.asarray(state_scales, dtype=float)
+    if scales.shape != (4,) or not np.all(np.isfinite(scales)) or np.any(scales <= 0.0):
+        raise ValueError("Invalid physical state scales")
+
+    mesh = np.asarray(dense.ts, dtype=float)
+    interpolants = dense.interpolants
+    if tau_val < float(mesh[0]) or tau_val > float(mesh[-1]):
+        raise ValueError("Requested tau is outside the dense-output span")
+    interval_index = int(np.searchsorted(mesh, tau_val, side="right") - 1)
+    interval_index = max(0, min(interval_index, len(interpolants) - 1))
+    interpolant = interpolants[interval_index]
+
+    y_scaled = np.asarray(interpolant(tau_val), dtype=float)
+    dy_dtau_scaled = dense_interpolant_derivative(interpolant, tau_val)
+
+    y_physical = y_scaled * scales
+    dy_dtau_physical = dy_dtau_scaled * scales
+    dy_dt_physical = mu * dy_dtau_physical
+
+    grad_rho = np.asarray(energy_gradient_fn(y_physical, params), dtype=float)
+    rhs_physical = np.asarray(
+        rhs_physical_fn(tau_val / mu, y_physical, params), dtype=float
+    )
+    if grad_rho.shape != (4,) or rhs_physical.shape != (4,):
+        raise ValueError("Energy gradient and physical RHS must have shape (4,)")
+
+    drho_dtau_dense = float(grad_rho @ dy_dtau_physical)
+    drho_dt_dense = float(mu * drho_dtau_dense)
+    drho_dt_rhs = float(grad_rho @ rhs_physical)
+    drho_dtau_rhs = float(drho_dt_rhs / mu)
+
+    denom = max(abs(drho_dt_rhs), abs(drho_dt_dense), _RELATIVE_FLOOR)
+    interpolant_defect_rel = abs(drho_dt_dense - drho_dt_rhs) / abs(drho_dt_rhs)
+    interpolant_defect_sym = abs(drho_dt_dense - drho_dt_rhs) / (
+        abs(drho_dt_dense) + abs(drho_dt_rhs)
+    )
+
+    return {
+        "interval_index": int(interval_index),
+        "tau": tau_val,
+        "t_GeV_inv": float(tau_val / mu),
+        "mu_GeV": mu,
+        "drho_dtau_dense_GeV4": drho_dtau_dense,
+        "drho_dt_dense_GeV5": drho_dt_dense,
+        "drho_dtau_rhs_GeV4": drho_dtau_rhs,
+        "drho_dt_rhs_GeV5": drho_dt_rhs,
+        "interpolant_defect_GeV5": float(drho_dt_dense - drho_dt_rhs),
+        "interpolant_defect_rhs_relative": float(interpolant_defect_rel),
+        "interpolant_defect_symmetric_relative": float(interpolant_defect_sym),
+        "scale_GeV5": float(denom),
+    }
+
+
+def sampled_time_normalized_energy_derivative(
+    energy: np.ndarray,
+    tau: np.ndarray,
+    mu: float,
+    *,
+    stencil_order: int = 2,
+) -> dict[str, np.ndarray]:
+    """Compute both ``dE/dtau`` and properly converted ``dE/dt = mu * dE/dtau``
+    on a uniform ``tau = mu * t`` grid.
+
+    ``stencil_order=2`` uses second-order central differences (FD3, matching
+    ``np.gradient(..., edge_order=2)``); ``stencil_order=4`` uses the interior
+    five-point fourth-order central stencil (FD5) with second-order boundaries.
+    """
+    energy_arr = np.asarray(energy, dtype=float)
+    tau_arr = np.asarray(tau, dtype=float)
+    mu_val = float(mu)
+    if (
+        energy_arr.ndim != 1
+        or tau_arr.ndim != 1
+        or energy_arr.shape != tau_arr.shape
+        or energy_arr.size < 5
+    ):
+        raise ValueError("energy and tau must be matching 1D arrays of length >= 5")
+    if not np.isfinite(mu_val) or mu_val <= 0.0:
+        raise ValueError("mu must be finite and positive")
+
+    dtau_steps = np.diff(tau_arr)
+    if np.any(dtau_steps <= 0.0) or not np.all(np.isfinite(dtau_steps)):
+        raise ValueError("tau must be strictly increasing and finite")
+
+    if stencil_order == 2:
+        dtau_median = float(np.median(dtau_steps))
+        span = float(tau_arr[-1] - tau_arr[0])
+        if np.max(np.abs(dtau_steps - dtau_median)) <= max(
+            1.0e-9 * dtau_median, 64.0 * np.finfo(float).eps * span
+        ):
+            dtau_uniform = span / float(tau_arr.size - 1)
+            dE_dtau = np.gradient(energy_arr, dtau_uniform, edge_order=2)
+        else:
+            dE_dtau = np.gradient(energy_arr, tau_arr, edge_order=2)
+    elif stencil_order == 4:
+        dtau_median = float(np.median(dtau_steps))
+        span = float(tau_arr[-1] - tau_arr[0])
+        tol = max(1.0e-9 * dtau_median, 64.0 * np.finfo(float).eps * span)
+        if np.max(np.abs(dtau_steps - dtau_median)) > tol:
+            raise ValueError("stencil_order=4 requires a uniform tau grid")
+        dtau = span / float(tau_arr.size - 1)
+        dE_dtau = np.gradient(energy_arr, dtau, edge_order=2)
+        dE_dtau[2:-2] = (
+            energy_arr[:-4]
+            - 8.0 * energy_arr[1:-3]
+            + 8.0 * energy_arr[3:-1]
+            - energy_arr[4:]
+        ) / (12.0 * dtau)
+    else:
+        raise ValueError("stencil_order must be 2 or 4")
+
+    dE_dt = mu_val * dE_dtau
+    return {
+        "tau": tau_arr,
+        "t_GeV_inv": tau_arr / mu_val,
+        "dE_dtau": dE_dtau,
+        "dE_dt": dE_dt,
+    }
+

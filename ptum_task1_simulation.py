@@ -409,7 +409,8 @@ def run_simulation(params: PTUMParameters,
                    rtol: float = 1e-9,
                    atol: float = 1e-12,
                    max_rhs_evaluations: Optional[int] = DEFAULT_MAX_RHS_EVALUATIONS,
-                   solver_method: str = "DOP853") -> Dict:
+                   solver_method: str = "DOP853",
+                   retain_dense_solution: bool = False) -> Dict:
     """
     Run a single background simulation with a deterministic RHS-work guard.
 
@@ -670,7 +671,11 @@ def run_simulation(params: PTUMParameters,
         'quadratic_virial_ratio': quadratic_virial_ratio,
         'Q': Q_arr,
         'params': params,
-        'ic': ic
+        'ic': ic,
+        **(
+            {'_dense_solution': sol.sol}
+            if retain_dense_solution else {}
+        ),
     }
 
 
