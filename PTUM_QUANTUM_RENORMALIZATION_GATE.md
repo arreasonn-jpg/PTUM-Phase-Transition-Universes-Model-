@@ -665,3 +665,94 @@ Strict JSON artifact SHA-256: `4524189f8e804b89eb6a826b8164d5bb8c7b2879a35907f4b
 
 This is an output-time-grid convergence result for a **finite prescribed comoving band** on a single-field background. It is not a continuum-time theorem, all-k stability proof, fourth-order/Hadamard state, physical quantum seed, inhomogeneous threshold-crossing simulation, interacting renormalization, or quantum backreaction. The background is not evolved with the mode stress. Gate 2 remains **PARTIAL**; Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**.
 
+
+
+## 2026-12-02 discrete-symmetry breaking and odd-scalar EFT matching
+
+The dimension-five operator uses the same fermion-Higgs field monomials
+as the ordinary SM Yukawa potential. For generation-universal
+\(\mathbb Z_2\) charges with \(q_\psi=1\), ordinary Yukawa invariance
+forces each active \(\mathcal O_{\rm SM}\) monomial to be even, so its
+\(\psi\)-dressed copy is odd. The exact source audit checks all 64
+binary assignments: eight preserve the ordinary Yukawa sector, and
+none also preserve a nonzero selected \(\psi\)-dressed operator.
+Generation-dependent flavour charges are not excluded, but cannot be
+assessed without explicit \(Y_f,C_f\) matrices and flavour-mixing
+constraints.
+
+Consequently the real-\(\psi\) reflection is not an exact symmetry of
+the stated full action for the declared generation-universal
+assignment. At minimum, a gauge-singlet linear \(\psi\) term is no
+longer symmetry-forbidden. The renormalized coefficient of this
+tadpole, and any other retained odd scalar operators allowed by the
+chosen EFT symmetries, must be fixed by matching conditions or shown
+to vanish by an additional specified symmetry. This note does not
+claim that a particular loop has generated a particular finite
+coefficient: the SM-loop mixing, thermal
+\(\langle\mathcal O_{\rm SM}\rangle_T\), finite vacuum bias and
+domain-wall lifetime have not been calculated. Gate 5 remains
+**NOT MET**.
+
+
+## 2026-12-03: matrix-valued Dirac MS-bar determinant
+
+A conditional fermion-only one-loop helper is now available for arbitrary
+finite complex Dirac mass matrices \(M\) and supplied derivatives
+\(\partial M/\partial\psi\). It uses the spectral matrix function of
+\(M^\dagger M\), with the MS-bar constant \(3/2\), and returns both
+the constant-background determinant and its \(\psi\) derivative.
+The derivative is evaluated through a trace identity and tested against
+finite differences for non-diagonal complex matrices.
+
+This is a calculational building block only. It does not choose
+\(Y_f,C_f\), a Higgs background, a renormalization scale, matching
+conditions, finite counterterms, or the EFT operator basis. It omits
+scalar, gauge, Goldstone, thermal, derivative and curvature terms and
+cannot be used as a real-time renormalized force. If the Higgs background
+vanishes, the ordinary Dirac mass matrix from the Yukawa sector vanishes;
+the fermion determinant then cannot by itself generate a vacuum bias.
+Gate 5 remains **NOT MET**.
+
+
+### 2026-12-05 fermion determinant covariance and scale-identity regressions
+
+The supplied-matrix Dirac MS-bar helper now has two additional independent
+regression identities. First, its potential and field derivative are
+invariant under independent unitary left/right flavour-basis rotations
+of both the mass matrix and its field derivative. Second, the explicit
+renormalization-scale derivative at fixed mass matrix is checked against
+\[
+\frac{\partial V_1}{\partial\ln\mu_R}
+=\frac{N_c}{8\pi^2}\operatorname{Tr}[(M^\dagger M)^2].
+\]
+These are algebraic consistency tests of the same fermion-only,
+constant-background determinant, not an independent loop computation
+or a choice of finite matching conditions. They do not supply the
+actual PTUM/SM Wilson matrices, Higgs condensate, scalar/gauge loops,
+curved-space counterterms, CTP force, or renormalized stress tensor.
+Gate 5 remains NOT MET.
+
+
+## 2026-12-07 conditional thin-wall domain-wall bias bound (not a PTUM result)
+
+For a local broken-phase quartic approximation
+\[
+V(\psi)=\frac{\lambda_\psi}{4}(\psi^2-v^2)^2-J\psi,
+\]
+the unbiased planar kink satisfies the static first-integral relation `(dpsi/dx)^2/2=V_0(psi)`. Its tension is
+\[
+\sigma=\int_{-v}^{v}d\psi\sqrt{2V_0(\psi)}
+=\frac{2\sqrt{2\lambda_\psi}}{3}v^3.
+\]
+For a perturbatively small linear bias, evaluating `-J psi` on the unperturbed vacua gives `Delta V=2|J|v+O(J^3)` (the first-order shift is sufficient for the leading splitting). If a scaling network is parameterized as `rho_wall=C_wall sigma H`, the estimates are
+\[
+H_{\rm ann}\sim\frac{\Delta V}{\sigma},\qquad
+H_{\rm dom}\sim\frac{C_{\rm wall}\sigma}{3\bar M_{\rm Pl}^2}.
+\]
+Thus a necessary thin-wall estimate for annihilation before both a supplied BBN epoch and wall domination is
+\[
+\Delta V\gtrsim\sigma\max(H_{\rm BBN},H_{\rm dom}).
+\]
+`ptum_domain_wall_bias.py` implements these expressions and reports the expansion parameter `|J|/(lambda_psi v^3)` against a declared maximum fraction. The geometry coefficient is explicit because it depends on network evolution and is not universal.
+
+This does not fix the PTUM odd-operator Wilson coefficients or renormalized tadpole, does not calculate the finite-temperature condensate, and does not evolve a wall network. The local quartic approximation also freezes the fuel field and omits the actual `Phi`-dependent profile and expansion corrections to the wall solution. The output is a conditional bound only; it cannot establish a PTUM wall lifetime or BBN safety. Gate 5 remains **NOT MET**.

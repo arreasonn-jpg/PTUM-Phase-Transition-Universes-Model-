@@ -6734,3 +6734,393 @@ def test_periodic_planar_domain_wall_area_density_has_correct_physical_scaling()
         2.0 / box_length
     )
     assert _wall_area_density_over_mu(np.ones_like(field), dx, 1.0) == 0.0
+
+
+def test_oblique_planar_domain_wall_area_is_orientation_corrected_and_convergent():
+    from ptum_lattice_waterfall import _wall_area_density_over_mu
+
+    box_length = 8.0
+    expected = 2.0 * np.sqrt(3.0) / box_length
+    errors = []
+    for n in (8, 16, 32):
+        coordinate = np.arange(n, dtype=float) * box_length / n
+        xx, yy, zz = np.meshgrid(
+            coordinate, coordinate, coordinate, indexing="ij"
+        )
+        field = np.sin(2.0 * np.pi * (xx + yy + zz) / box_length)
+        measured = _wall_area_density_over_mu(
+            field, box_length / n, 1.0
+        )
+        errors.append(abs(measured - expected) / expected)
+
+    assert errors[1] < errors[0]
+    assert errors[2] < errors[1]
+    assert errors[2] < 2.0e-5
+
+
+def test_wall_area_estimator_rejects_invalid_spacing_scale_and_field():
+    from ptum_lattice_waterfall import _wall_area_density_over_mu
+
+    field = np.ones((4, 4, 4), dtype=float)
+    for spacing in (0.0, -1.0, np.nan, np.inf):
+        with pytest.raises(ValueError, match="spacing"):
+            _wall_area_density_over_mu(field, spacing, 1.0)
+    for scale_factor in (0.0, -1.0, np.nan, np.inf):
+        with pytest.raises(ValueError, match="scale factor"):
+            _wall_area_density_over_mu(field, 1.0, scale_factor)
+    bad = field.copy()
+    bad[0, 0, 0] = np.nan
+    with pytest.raises(ValueError, match="finite three-dimensional"):
+        _wall_area_density_over_mu(bad, 1.0, 1.0)
+
+
+def test_twofield_lattice_max_step_is_validated_and_reported():
+    from ptum_twofield_lattice import run_twofield_lattice_waterfall
+
+    params = PTUMParameters(V0=1.0e56)
+    n = 4
+    coordinate = np.arange(n, dtype=float)
+    mode = np.cos(2.0 * np.pi * coordinate / n)
+    phi = np.broadcast_to(
+        0.99 * params.Phi_c + 1.0e-5 * params.Phi_c * mode[:, None, None],
+        (n, n, n),
+    ).copy()
+    phi_dot = np.full_like(phi, -0.005 * params.mu * params.Phi_c)
+    psi = np.broadcast_to(
+        0.01 * params.psi_0 * mode[:, None, None], (n, n, n)
+    ).copy()
+    psi_dot = np.zeros_like(psi)
+
+    result = run_twofield_lattice_waterfall(
+        params,
+        Phi_initial=phi,
+        Phi_dot_initial=phi_dot,
+        psi_initial=psi,
+        psi_dot_initial=psi_dot,
+        box_size_over_mu=8.0,
+        tau_span=(0.0, 0.01),
+        n_output_points=3,
+        max_step=0.002,
+        record_internal_steps=True,
+    )
+    assert result["max_step_over_mu"] == pytest.approx(0.002)
+    assert result["record_internal_steps"]
+    assert result["accepted_step_count"] >= 1
+    assert result["max_accepted_step_over_mu"] <= 0.002 * (1.0 + 1.0e-12)
+
+    for invalid in (0.0, -0.1, np.nan, np.inf, True):
+        with pytest.raises(ValueError, match="max_step"):
+            run_twofield_lattice_waterfall(
+                params,
+                Phi_initial=phi,
+                Phi_dot_initial=phi_dot,
+                psi_initial=psi,
+                psi_dot_initial=psi_dot,
+                box_size_over_mu=8.0,
+                tau_span=(0.0, 0.01),
+                n_output_points=3,
+                max_step=invalid,
+                record_internal_steps=True,
+            )
+
+
+def test_twofield_lattice_convergence_initial_data_repeat_at_fixed_physical_dx():
+    from ptum_twofield_lattice_convergence import build_classical_initial_fields
+
+    params = PTUMParameters(V0=1.0e56)
+    small = build_classical_initial_fields(
+        params, grid_size=8, box_size_over_mu=8.0
+    )
+    large = build_classical_initial_fields(
+        params, grid_size=16, box_size_over_mu=16.0
+    )
+    for key in ("Phi", "Phi_dot", "psi", "psi_dot"):
+        assert np.array_equal(small[key], large[key][:8, :8, :8])
+
+    repeated = build_classical_initial_fields(
+        params, grid_size=8, box_size_over_mu=8.0, phase_seed=20261201
+    )
+    repeated_again = build_classical_initial_fields(
+        params, grid_size=8, box_size_over_mu=8.0, phase_seed=20261201
+    )
+    different = build_classical_initial_fields(
+        params, grid_size=8, box_size_over_mu=8.0, phase_seed=20261202
+    )
+    assert np.array_equal(repeated["psi"], repeated_again["psi"])
+    assert not np.array_equal(repeated["psi"], different["psi"])
+
+
+def test_twofield_lattice_convergence_audit_claims_remain_classical_only():
+    from ptum_twofield_lattice_convergence import (
+        RELATIVE_CHANGE_THRESHOLD,
+        VOLUME_REPLICATION_THRESHOLD,
+    )
+
+    assert RELATIVE_CHANGE_THRESHOLD == pytest.approx(0.02)
+    assert VOLUME_REPLICATION_THRESHOLD == pytest.approx(1.0e-8)
+    from ptum_twofield_lattice_convergence import _observed_power_order
+    h0, h1, h2 = 1.0, 2.0 / 3.0, 0.5
+    d01, d12 = h0**2 - h1**2, h1**2 - h2**2
+    assert _observed_power_order(h0, h1, h2, d01, d12) == pytest.approx(2.0)
+    from pathlib import Path
+
+    source = Path("main.tex").read_text(encoding="utf-8")
+    normalized = " ".join(source.split())
+    assert "periodic-volume replication" in normalized
+    assert "maximum internal solver step" in normalized
+    assert "classical phase-sensitivity ensemble" in normalized
+    assert "not a quantum vacuum ensemble" in normalized
+
+def test_spatial_asymptotic_refinement_requires_complete_fine_window():
+    from ptum_twofield_lattice_convergence import (
+        SPATIAL_FINE_PAIR_COUNT,
+        SPATIAL_GRID_SIZES,
+        _spatial_asymptotic_refinement_supported,
+    )
+
+    assert SPATIAL_GRID_SIZES[-3:] == (128, 160, 192)
+    assert SPATIAL_FINE_PAIR_COUNT == 3
+    profiles = [{} for _ in SPATIAL_GRID_SIZES]
+    comparisons = [
+        {"within_declared_threshold": False}
+        for _ in range(len(SPATIAL_GRID_SIZES) - SPATIAL_FINE_PAIR_COUNT - 1)
+    ] + [
+        {"within_declared_threshold": True}
+        for _ in range(SPATIAL_FINE_PAIR_COUNT)
+    ]
+    orders = [{
+        "observed_order_from_adjacent_differences": {
+            "rho_over_scale": 1.0,
+            "wall_area_density_over_mu": 1.5,
+        }
+    }]
+    assert _spatial_asymptotic_refinement_supported(
+        profiles,
+        comparisons,
+        orders,
+        expected_profile_count=len(SPATIAL_GRID_SIZES),
+    )
+    assert not _spatial_asymptotic_refinement_supported(
+        profiles[:-1],
+        comparisons[:-1],
+        orders,
+        expected_profile_count=len(SPATIAL_GRID_SIZES),
+    )
+    assert not _spatial_asymptotic_refinement_supported(
+        profiles,
+        comparisons[:-1] + [{"within_declared_threshold": False}],
+        orders,
+        expected_profile_count=len(SPATIAL_GRID_SIZES),
+    )
+    assert not _spatial_asymptotic_refinement_supported(
+        profiles,
+        comparisons,
+        [{"observed_order_from_adjacent_differences": {"rho_over_scale": 0.0}}],
+        expected_profile_count=len(SPATIAL_GRID_SIZES),
+    )
+
+
+def test_twofield_convergence_ladder_requires_complete_expected_profile_count():
+    from ptum_twofield_lattice_convergence import _ladder_passes
+
+    profiles = [{}, {}, {}]
+    comparisons = [
+        {"within_declared_threshold": True},
+        {"within_declared_threshold": True},
+    ]
+    assert _ladder_passes(
+        profiles, comparisons, expected_profile_count=3
+    )
+    assert not _ladder_passes(
+        profiles[:-1], comparisons[:-1], expected_profile_count=3
+    )
+    assert not _ladder_passes(
+        profiles, comparisons[:1], expected_profile_count=3
+    )
+    assert not _ladder_passes(
+        profiles,
+        comparisons + [{"within_declared_threshold": True}],
+        expected_profile_count=3,
+    )
+
+
+def test_solver_tolerance_refinement_requires_an_exercised_adaptive_control():
+    from ptum_twofield_lattice_convergence import (
+        _solver_tolerance_control_exercised,
+    )
+
+    one_step = [
+        {"rtol": 1.0e-7, "atol": 1.0e-9, "accepted_step_count": 1, "rhs_evaluations": 17},
+        {"rtol": 1.0e-9, "atol": 1.0e-11, "accepted_step_count": 1, "rhs_evaluations": 17},
+        {"rtol": 1.0e-11, "atol": 1.0e-13, "accepted_step_count": 1, "rhs_evaluations": 17},
+    ]
+    exercised = [
+        {"rtol": 1.0e-7, "atol": 1.0e-9, "accepted_step_count": 2, "rhs_evaluations": 32},
+        {"rtol": 1.0e-9, "atol": 1.0e-11, "accepted_step_count": 3, "rhs_evaluations": 47},
+        {"rtol": 1.0e-11, "atol": 1.0e-13, "accepted_step_count": 5, "rhs_evaluations": 77},
+    ]
+    assert not _solver_tolerance_control_exercised(one_step)
+    assert _solver_tolerance_control_exercised(exercised)
+
+def test_manuscript_abstract_remains_compact_for_journal_title_block():
+    from pathlib import Path
+
+    source = Path("main.tex").read_text(encoding="utf-8")
+    start = source.index(r"\abstract{")
+    end = source.index("} % abstract", start)
+    abstract = source[start:end]
+    normalized = " ".join(abstract.split())
+    assert len(abstract) < 2600
+    assert "not been independently reproduced" in normalized
+    assert "not a first-principles account" in normalized
+
+
+
+def test_ptum_action_sector_transfer_pairs_cancel_with_exact_signature_signs():
+    from fractions import Fraction
+    from ptum_covariant_action import (
+        sector_transfer_audit,
+        validate_sector_transfer_audit,
+    )
+
+    audit = sector_transfer_audit()
+    assert validate_sector_transfer_audit()
+    assert set(audit["sector_hilbert_tensor_assignments"]) == {
+        "Phi", "psi", "DM", "DE", "SM"
+    }
+    assert audit["interaction_assignment_counts"] == {
+        "U_PhiPsi": 1,
+        "U_psiH": 1,
+        "U_chi_r": 1,
+        "U_Y": 1,
+    }
+    expected = {
+        "waterfall_phi_psi": (
+            {"psi": Fraction(-1), "Phi": Fraction(1)},
+            {"psi": Fraction(1), "Phi": Fraction(-1)},
+            ("Phi",),
+        ),
+        "dark_matter_residual": (
+            {"DM": Fraction(-1), "DE": Fraction(1)},
+            {"DM": Fraction(1), "DE": Fraction(-1)},
+            ("Phi_res",),
+        ),
+        "dimension_five_yukawa": (
+            {"SM": Fraction(-1), "psi": Fraction(1)},
+            {"SM": Fraction(1), "psi": Fraction(-1)},
+            ("psi",),
+        ),
+        "higgs_portal": (
+            {"psi": Fraction(-1), "SM": Fraction(1)},
+            {"psi": Fraction(1), "SM": Fraction(-1)},
+            ("H", "H_dagger"),
+        ),
+    }
+    for name, (covariant, homogeneous, derivative_fields) in expected.items():
+        item = audit["interaction_transfer_pairs"][name]
+        assert item["derivative_fields"] == derivative_fields
+        assert item["covariant_sector_coefficients"] == covariant
+        assert item["homogeneous_time_coefficients"] == homogeneous
+        assert item["interaction_mass_dimension"] == Fraction(4)
+        assert item["current_mass_dimension"] == Fraction(5)
+        assert item["interaction_dimension_four"]
+        assert item["current_dimension_five"]
+        assert item["assignment_matches"]
+        assert item["field_sectors_match_split"]
+        assert item["derivative_fields_complete"]
+        assert item["derivative_fields_match_partner"]
+        assert item["covariant_pair_sum"] == 0
+        assert item["homogeneous_pair_sum"] == 0
+        assert item["pairwise_conservation"]
+        expected_component_data = {
+            "waterfall_phi_psi": {
+                "Phi": (Fraction(1), {"Phi": 1, "psi": 2}),
+            },
+            "dark_matter_residual": {
+                "Phi_res": (Fraction(2), {"chi": 2, "Phi_res": 1}),
+            },
+            "dimension_five_yukawa": {
+                "psi": (Fraction(1), {"O_SM": 1}),
+            },
+            "higgs_portal": {
+                "H": (Fraction(1, 2), {"psi": 2, "H_dagger": 1}),
+                "H_dagger": (Fraction(1, 2), {"psi": 2, "H": 1}),
+            },
+        }
+        for component in item["current_components"]:
+            field = component["derivative_field"]
+            derivative_factor, derivative_powers = expected_component_data[name][field]
+            assert component["derivative_coefficient_factor"] == derivative_factor
+            assert component["derivative_monomial_powers"] == derivative_powers
+            assert component["covariant_assigned_sector_coefficient_factor"] == -derivative_factor
+            assert component["covariant_partner_sector_coefficient_factor"] == derivative_factor
+            assert component["homogeneous_assigned_sector_coefficient_factor"] == derivative_factor
+            assert component["homogeneous_partner_sector_coefficient_factor"] == -derivative_factor
+            assert component["potential_derivative_mass_dimension"] == Fraction(3)
+            assert component["field_gradient_mass_dimension"] == Fraction(2)
+            assert component["current_mass_dimension"] == Fraction(5)
+    assert audit["ordinary_sm_yukawa_internal_to_sm"]
+    assert not audit["dynamic_conservation_demonstrated"]
+    assert not audit["quantum_conservation_demonstrated"]
+
+
+def test_sector_transfer_audit_rejects_dimensionally_inconsistent_higgs_portal(monkeypatch):
+    from fractions import Fraction
+    import ptum_covariant_action as action
+
+    monkeypatch.setitem(action.ACTION_FIELD_MASS_DIMENSIONS, "H_dagger", Fraction(2))
+    assert not action.validate_sector_transfer_audit()
+    assert not action.validate_action_registry()
+
+
+def test_sector_transfer_audit_rejects_double_assigned_interaction(monkeypatch):
+    import ptum_covariant_action as action
+
+    monkeypatch.setitem(
+        action.SECTOR_HILBERT_TENSOR_ASSIGNMENTS,
+        "SM",
+        action.SECTOR_HILBERT_TENSOR_ASSIGNMENTS["SM"] + ("U_psiH",),
+    )
+    assert not action.validate_sector_transfer_audit()
+
+
+def test_sector_transfer_audit_rejects_missing_complex_higgs_variation(monkeypatch):
+    import ptum_covariant_action as action
+
+    monkeypatch.setitem(
+        action.ACTION_INTERACTION_REGISTRY["higgs_portal"],
+        "derivative_fields",
+        ("H",),
+    )
+    assert not action.validate_sector_transfer_audit()
+
+
+def test_manuscript_exposes_each_sector_hilbert_tensor_and_transfer_pair():
+    from pathlib import Path
+
+    source = " ".join(Path("main.tex").read_text(encoding="utf-8").split())
+    for expression in (
+        r"T^{\mu\nu}_{\rm DM}",
+        r"T^{\mu\nu}_{\rm DE}",
+        r"T_\psi^{\mu\nu}",
+        r"T_\Phi^{\mu\nu}",
+        r"T_{\rm SM}^{\mu\nu}",
+        r"Q_{\rm DM}^\nu",
+        r"Q_{\rm DE}^\nu",
+        r"Q_\psi^\nu",
+        r"Q_\Phi^\nu",
+        r"Q_{\rm SM}^\nu",
+        r"eq:sm_hilbert_tensor",
+        r"H^\dagger D^\nu H+(D^\nu H)^\dagger H",
+        r"\frac{\mathcal{O}_{\rm SM}}{\Lambda}\nabla^\nu\psi",
+        r"-\alpha m_\psi^2 \frac{\Phi}{E_{\rm th}^2} \psi^2 \partial^\nu\Phi",
+        r"+\alpha m_\psi^2 \frac{\Phi}{E_{\rm th}^2} \psi^2 \partial^\nu\Phi",
+        r"-2g_{\rm DM}\chi^2\Phi_{\rm res}\partial^\nu\Phi_{\rm res}",
+        r"+2g_{\rm DM}\chi^2\Phi_{\rm res}\partial^\nu\Phi_{\rm res}",
+        r"- \frac{g_{\psi H}}{2}\psi^2",
+        r"+ \frac{g_{\psi H}}{2}\psi^2",
+        r"-\frac{\mathcal{O}_{\rm SM}}{\Lambda}\nabla^\nu\psi",
+    ):
+        assert expression in source
+
+
