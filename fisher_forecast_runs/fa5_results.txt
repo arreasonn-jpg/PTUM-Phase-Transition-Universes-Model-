@@ -1,0 +1,11 @@
+table header (48, 11) rows 528
+omega_b grid 0.00499 0.03993, deltaN grid -3.000 7.000
+table Y(dN=0) 0.24537, Y(dN=0.1) 0.24670
+CLASS log:  0.2454 and 0.2467
+dY/domega_b 0.3970, dY/ddN: spline 0.01338, secant0.05 0.01334
+S4 base, fiducial dN=0: sigma(dN)
+                                       f.05     q.05
+Y fixed (check)                      0.0254   0.0247
+BBN link omega_b only                0.0253   0.0246
+BBN link dN only                     0.0216   0.0211
+BBN link both                        0.0215   0.0210
