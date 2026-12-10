@@ -1,0 +1,329 @@
+diff --git a/include/background.h b/include/background.h
+index 809c1260..d19c52d5 100644
+--- a/include/background.h
++++ b/include/background.h
+@@ -69,6 +69,10 @@ struct background
+ 
+   double Omega0_ur; /**< \f$ \Omega_{0 \nu r} \f$: ultra-relativistic neutrinos */
+ 
++  double Delta_N_fluid;
++
++  double Omega0_pfd;
++
+   double Omega0_cdm;      /**< \f$ \Omega_{0 cdm} \f$: cold dark matter */
+ 
+   double Omega0_idm; /**< \f$ \Omega_{0 idm} \f$: interacting dark matter with photons, baryons, and idr */
+@@ -174,6 +178,8 @@ struct background
+   int index_bg_w_fld;         /**< fluid equation of state */
+   int index_bg_rho_idr;       /**< density of interacting dark radiation */
+   int index_bg_rho_ur;        /**< relativistic neutrinos/relics density */
++  int index_bg_rho_pfd;
++  int index_bg_p_pfd;
+   int index_bg_rho_dcdm;      /**< dcdm density */
+   int index_bg_rho_dr;        /**< dr density */
+ 
+diff --git a/include/perturbations.h b/include/perturbations.h
+index 410d26df..0c3142ea 100644
+--- a/include/perturbations.h
++++ b/include/perturbations.h
+@@ -477,6 +477,8 @@ struct perturbations_vector
+   int index_pt_phi_prime_scf;  /**< scalar field velocity */
+   int index_pt_delta_ur; /**< density of ultra-relativistic neutrinos/relics */
+   int index_pt_theta_ur; /**< velocity of ultra-relativistic neutrinos/relics */
++  int index_pt_delta_pfd; /**< pfd density contrast */
++  int index_pt_theta_pfd; /**< pfd velocity divergence */
+   int index_pt_shear_ur; /**< shear of ultra-relativistic neutrinos/relics */
+   int index_pt_l3_ur;    /**< l=3 of ultra-relativistic neutrinos/relics */
+   int l_max_ur;          /**< max momentum in Boltzmann hierarchy (at least 3) */
+diff --git a/source/background.c b/source/background.c
+index 1ef09247..0ce54234 100644
+--- a/source/background.c
++++ b/source/background.c
+@@ -47,7 +47,7 @@
+  *
+  * - background_solve() integrates the quantities {B} and {C} with
+  *    respect to log(a/a_0); this integration requires many calls to
+- *    background_functions().
++ *   background_functions().
+  *
+  * - the result is stored in the form of a big table in the background
+  *    structure. There is one column for the scale factor, and one for
+@@ -379,7 +379,8 @@ int background_functions(
+   /** Summary: */
+ 
+   /** - define local variables */
+-
++  double rho_pfd = 0.;
++  double p_pfd = 0.;
+   /* total density */
+   double rho_tot;
+   /* critical density */
+@@ -564,6 +565,24 @@ int background_functions(
+     rho_r += pvecback[pba->index_bg_rho_ur];
+   }
+ 
++  /* PTUM proxy fluid dark radiation */
++  if (pba->Omega0_pfd > 0.) {
++    rho_pfd = pba->Omega0_pfd * pow(pba->H0,2) / pow(a,4);
++    p_pfd = rho_pfd / 3.;
++    pvecback[pba->index_bg_rho_pfd] = rho_pfd;
++    pvecback[pba->index_bg_p_pfd]   = p_pfd;
++    rho_tot += rho_pfd;
++    p_tot   += p_pfd;
++    dp_dloga += -(4./3.) * rho_pfd;
++    rho_r += rho_pfd;
++  }
++  else {
++    pvecback[pba->index_bg_rho_pfd] = 0.;
++    pvecback[pba->index_bg_p_pfd]   = 0.;
++  }
++
++    // --- EKLEME BITIŞI ---
++
+   /* interacting dark radiation */
+   if (pba->has_idr == _TRUE_) {
+     pvecback[pba->index_bg_rho_idr] = pba->Omega0_idr * pow(pba->H0,2) / pow(a,4);
+@@ -826,6 +845,11 @@ int background_init(
+              pba->error_message,
+              pba->error_message);
+ 
++  /* PTUM proxy fluid: compute Omega0_pfd once */
++  pba->Omega0_pfd = pba->Delta_N_fluid
++    * 7./8. * pow(4./11., 4./3.)
++    * pba->Omega0_g;
++    
+   /** - check that input parameters make sense and write additional information about them */
+   class_call(background_checks(ppr,pba),
+              pba->error_message,
+@@ -1078,6 +1102,8 @@ int background_indices(
+ 
+   /* - index for ultra-relativistic neutrinos/species */
+   class_define_index(pba->index_bg_rho_ur,pba->has_ur,index_bg,1);
++  class_define_index(pba->index_bg_rho_pfd, _TRUE_, index_bg, 1);
++  class_define_index(pba->index_bg_p_pfd,   _TRUE_, index_bg, 1);
+ 
+   /* - index for total density */
+   class_define_index(pba->index_bg_rho_tot,_TRUE_,index_bg,1);
+@@ -2089,7 +2115,7 @@ int background_solve(
+   /**  - store information in the background structure */
+   pba->Omega0_m = pba->background_table[(pba->bt_size-1)*pba->bg_size+pba->index_bg_Omega_m];
+   pba->Omega0_r = pba->background_table[(pba->bt_size-1)*pba->bg_size+pba->index_bg_Omega_r];
+-  pba->Omega0_de = 1. - (pba->Omega0_m + pba->Omega0_r + pba->Omega0_k);
++  pba->Omega0_de = 1. - (pba->Omega0_m + pba->Omega0_r + pba->Omega0_k + pba->Omega0_ur + pba->Omega0_pfd);
+ 
+   /* Compute the density fraction of non-free-streaming matter (in the minimal LambdaCDM model, this would be just Omega_b + Omega_cdm). This definition takes into account interating, decaying and warm dark matter, but it would need to be refined if some part of the matter component was modelled by the fluid (fld) or the scalar field (scf). */
+   pba->Omega0_nfsm =  pba->Omega0_b;
+@@ -2199,6 +2225,9 @@ int background_initial_conditions(
+   if (pba->has_ur == _TRUE_) {
+     Omega_rad += pba->Omega0_ur;
+   }
++  if (pba->Omega0_pfd > 0.) {
++    Omega_rad += pba->Omega0_pfd;
++  }
+   if (pba->has_idr == _TRUE_) {
+     Omega_rad += pba->Omega0_idr;
+   }
+diff --git a/source/input.c b/source/input.c
+index 6f3e3c85..140f0a36 100644
+--- a/source/input.c
++++ b/source/input.c
+@@ -2381,6 +2381,20 @@ int input_read_parameters_species(struct file_content * pfc,
+    * an allowed parameter name, although it is deprecated and its use is discouraged.
+    * */
+   /* Read */
++  /** PTUM proxy fluid **/
++  class_call(parser_read_double(pfc,"Delta_N_fluid",&param1,&flag1,errmsg),
++             errmsg,
++             errmsg);
++  if (flag1 == _TRUE_) {
++    pba->Delta_N_fluid = param1;
++  }
++  else {
++    pba->Delta_N_fluid = 0.;
++  }
++  class_test(pba->Delta_N_fluid < 0.,
++             errmsg,
++             "Delta_N_fluid must be >= 0");
++
+   class_call(parser_read_double(pfc,"N_ur",&param1,&flag1,errmsg),
+              errmsg,
+              errmsg);
+diff --git a/source/perturbations.c b/source/perturbations.c
+index db8d7fea..cde96a91 100644
+--- a/source/perturbations.c
++++ b/source/perturbations.c
+@@ -4053,6 +4053,7 @@ int perturbations_vector_init(
+ 
+       class_define_index(ppv->index_pt_delta_ur,_TRUE_,index_pt,1); /* density of ultra-relativistic neutrinos/relics */
+       class_define_index(ppv->index_pt_theta_ur,_TRUE_,index_pt,1); /* velocity of ultra-relativistic neutrinos/relics */
++
+       class_define_index(ppv->index_pt_shear_ur,_TRUE_,index_pt,1); /* shear of ultra-relativistic neutrinos/relics */
+ 
+       if (ppw->approx[ppw->index_ap_ufa] == (int)ufa_off) {
+@@ -4063,6 +4064,11 @@ int perturbations_vector_init(
+ 
+     /* interacting dark radiation */
+ 
++  if (pba->Omega0_pfd > 0.) {
++    class_define_index(ppv->index_pt_delta_pfd,_TRUE_,index_pt,1);
++    class_define_index(ppv->index_pt_theta_pfd,_TRUE_,index_pt,1);
++  }
++
+     if (pba->has_idr == _TRUE_){
+       if (ppw->approx[ppw->index_ap_rsa_idr]==(int)rsa_idr_off) {
+         class_define_index(ppv->index_pt_delta_idr,_TRUE_,index_pt,1); /* density of interacting dark radiation */
+@@ -4560,6 +4566,13 @@ int perturbations_vector_init(
+ 
+           ppv->y[ppv->index_pt_shear_ur] =
+             ppw->pv->y[ppw->pv->index_pt_shear_ur];
++            /* pfd state copy */
++            if (pba->Omega0_pfd > 0.) {
++              ppv->y[ppv->index_pt_delta_pfd] =
++                ppw->pv->y[ppw->pv->index_pt_delta_pfd];
++              ppv->y[ppv->index_pt_theta_pfd] =
++                ppw->pv->y[ppw->pv->index_pt_theta_pfd];
++            }
+ 
+           if (ppw->approx[ppw->index_ap_ufa] == (int)ufa_off) {
+ 
+@@ -4749,6 +4762,13 @@ int perturbations_vector_init(
+ 
+             ppv->y[ppv->index_pt_shear_ur] =
+               ppw->pv->y[ppw->pv->index_pt_shear_ur];
++            /* pfd state copy */
++            if (pba->Omega0_pfd > 0.) {
++              ppv->y[ppv->index_pt_delta_pfd] =
++                ppw->pv->y[ppw->pv->index_pt_delta_pfd];
++              ppv->y[ppv->index_pt_theta_pfd] =
++                ppw->pv->y[ppw->pv->index_pt_theta_pfd];
++            }
+           }
+ 
+           if (pba->has_idr == _TRUE_){
+@@ -4859,6 +4879,13 @@ int perturbations_vector_init(
+ 
+               ppv->y[ppv->index_pt_shear_ur] =
+                 ppw->pv->y[ppw->pv->index_pt_shear_ur];
++            /* pfd state copy */
++            if (pba->Omega0_pfd > 0.) {
++              ppv->y[ppv->index_pt_delta_pfd] =
++                ppw->pv->y[ppw->pv->index_pt_delta_pfd];
++              ppv->y[ppv->index_pt_theta_pfd] =
++                ppw->pv->y[ppw->pv->index_pt_theta_pfd];
++            }
+ 
+               if (ppw->approx[ppw->index_ap_ufa] == (int)ufa_off) {
+ 
+@@ -4971,6 +4998,13 @@ int perturbations_vector_init(
+ 
+               ppv->y[ppv->index_pt_shear_ur] =
+                 ppw->pv->y[ppw->pv->index_pt_shear_ur];
++            /* pfd state copy */
++            if (pba->Omega0_pfd > 0.) {
++              ppv->y[ppv->index_pt_delta_pfd] =
++                ppw->pv->y[ppw->pv->index_pt_delta_pfd];
++              ppv->y[ppv->index_pt_theta_pfd] =
++                ppw->pv->y[ppw->pv->index_pt_theta_pfd];
++            }
+ 
+               if (ppw->approx[ppw->index_ap_ufa] == (int)ufa_off) {
+ 
+@@ -5069,6 +5103,13 @@ int perturbations_vector_init(
+ 
+               ppv->y[ppv->index_pt_shear_ur] =
+                 ppw->pv->y[ppw->pv->index_pt_shear_ur];
++            /* pfd state copy */
++            if (pba->Omega0_pfd > 0.) {
++              ppv->y[ppv->index_pt_delta_pfd] =
++                ppw->pv->y[ppw->pv->index_pt_delta_pfd];
++              ppv->y[ppv->index_pt_theta_pfd] =
++                ppw->pv->y[ppw->pv->index_pt_theta_pfd];
++            }
+ 
+               if (ppw->approx[ppw->index_ap_ufa] == (int)ufa_off) {
+ 
+@@ -5876,6 +5917,12 @@ int perturbations_initial_conditions(struct precision * ppr,
+ 
+     }
+ 
++    /** - (e.pfd) pfd initial conditions */
++    if (pba->Omega0_pfd > 0.) {
++      ppw->pv->y[ppw->pv->index_pt_delta_pfd] = delta_ur;
++      ppw->pv->y[ppw->pv->index_pt_theta_pfd] = theta_ur;
++    }
++
+     if (pba->has_idr == _TRUE_){
+       if (ppw->approx[ppw->index_ap_rsa_idr]==(int)rsa_idr_off) { // TODO: check if needed?
+         ppw->pv->y[ppw->pv->index_pt_delta_idr] = delta_ur;
+@@ -6908,6 +6955,28 @@ int perturbations_total_stress_energy(
+ 
+     }
+ 
++    /** - ---> (a.2b.) pfd (proxy fluid dark radiation) */
++
++    double delta_pfd = 0.;
++    double theta_pfd = 0.;
++
++    if (pba->Omega0_pfd > 0.) {
++
++      if (ppw->approx[ppw->index_ap_rsa] == (int)rsa_off) {
++
++        delta_pfd = y[ppw->pv->index_pt_delta_pfd];
++        theta_pfd = y[ppw->pv->index_pt_theta_pfd];
++
++      }
++      else {
++
++        delta_pfd = 0.;
++        theta_pfd = 0.;
++
++      }
++
++    }
++
+     /** - ---> (a.3.) baryon pressure perturbation */
+ 
+     if ((ppt->has_perturbed_recombination == _TRUE_) &&(ppw->approx[ppw->index_ap_tca] == (int)tca_off)) {
+@@ -7054,6 +7123,16 @@ int perturbations_total_stress_energy(
+       ppw->rho_plus_p_tot += 4./3. * ppw->pvecback[pba->index_bg_rho_idr];
+     }
+ 
++
++    /* pfd Einstein source contribution */
++    if (pba->Omega0_pfd > 0.) {
++      ppw->delta_rho += ppw->pvecback[pba->index_bg_rho_pfd] * delta_pfd;
++      ppw->delta_p += 1./3. * ppw->pvecback[pba->index_bg_rho_pfd] * delta_pfd;
++      ppw->rho_plus_p_theta += 4./3. * ppw->pvecback[pba->index_bg_rho_pfd] * theta_pfd;
++      ppw->rho_plus_p_tot += 4./3. * ppw->pvecback[pba->index_bg_rho_pfd];
++      /* no shear: sigma_pfd = 0 by construction */
++    }
++
+     /* infer delta_cb abd theta_cb (perturbations from CDM and baryons) before adding ncdm */
+     if ((ppt->has_source_delta_m == _TRUE_) && (ppt->has_source_delta_cb == _TRUE_))
+       ppw->delta_cb = delta_rho_m/rho_m;
+@@ -9405,6 +9484,25 @@ int perturbations_derivs(double tau,
+ 
+     /** - ---> ultra-relativistic neutrino/relics (ur) */
+ 
++
++    /** - ---> pfd evolution */
++    if (pba->Omega0_pfd > 0.) {
++
++      if (ppw->approx[ppw->index_ap_rsa] == (int)rsa_off) {
++
++        dy[pv->index_pt_delta_pfd] =
++          -4./3.*(y[pv->index_pt_theta_pfd] + metric_continuity);
++
++        dy[pv->index_pt_theta_pfd] =
++          k2/4. * y[pv->index_pt_delta_pfd] + metric_euler;
++
++      }
++      else {
++        dy[pv->index_pt_delta_pfd] = 0.;
++        dy[pv->index_pt_theta_pfd] = 0.;
++      }
++
++    }
+     if (pba->has_ur == _TRUE_) {
+ 
+       /** - ----> if radiation streaming approximation is off */
