@@ -236,3 +236,16 @@ Three things should **not** be upgraded on the strength of this audit:
    the linear mode equations, accounting for the discrete `4sin²(k dx/2)/dx²` correction. This is
    the missing link between Layers A and B, and it is the natural first step from "classical
    lattice" toward "validated mode treatment".
+
+---
+
+## 7. Follow-ups implemented from this audit (same day)
+
+| Action | Change | Verification |
+|---|---|---|
+| §2.3 — normalisation-level regression test | New `tests/test_ptum_twofield_lattice_homogeneous_limit.py`, 5 tests: (a) discrete Laplacian/gradient adjointness at machine precision for 4³/8³/16³, (b) homogeneous lattice vs independent physical-unit ODE at `1e-12`, (c) negative control `friction=2.9`, (d) negative control `λ_ψψ³ = 0`, (e) premise guard on the uniformity assertion | Positive comparison measures **2.15e-16** (Φ) and **1.82e-16** (ψ); the two negative controls measure **2.0e-10** and **4.5e-6**, i.e. the tolerance sits nine orders below the smallest injected defect. Full suite: **365 passed, 3 skipped** in 38.6 s. |
+| §1.1 — green-but-empty job | Workflow now runs a `detect-bundled-archive` job first; `class-cobaya-archive-audit` is gated on its output. With `PTUM.zip` absent the audit job reports **skipped**, not success | YAML parses; job graph re-read from the file |
+| §5.2 — Gate 9 contradiction | Gate 9 justification rewritten: the CLASS patch is stated as reproducible in-tree (v3.2.0 `aa92943e`, `git apply --check`, 15/15 file hashes), and the NOT MET verdict is now grounded only on the genuinely missing items (configs, likelihoods, chains, independent rerun, unconverged sampler) | Matches `PTUM_REPRODUCIBILITY_NOTES.md` §2 |
+| §5.1 — NPZ archival decision | `PTUM_REPRODUCIBILITY_NOTES.md` §3a: raw binaries neither committed nor LFS-tracked; in-tree SHA-256 + command + JSON summary; frozen external DOI archive for binaries; stale 105 MB claim corrected | Remote repo size re-measured (9,940 KB) |
+
+Gate verdicts remain unchanged: 1 MET, 4 MET, 2/3/8/10 PARTIAL, 5/6/7/9 NOT MET.
