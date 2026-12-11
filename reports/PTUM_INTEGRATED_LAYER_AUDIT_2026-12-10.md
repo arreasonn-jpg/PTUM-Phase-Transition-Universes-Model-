@@ -298,3 +298,69 @@ What it does remove is a specific silent-failure mode. Until now, a convention m
 the two `k²/a²` implementations would have been invisible, because each layer only ever checked
 itself. Any future A↔B comparison — the natural next step toward Gate 5 — now rests on verified
 common ground.
+
+---
+
+## 9. Tachyonic-band bridge: lattice amplification vs linear mode theory
+
+Section 8 validated the spatial operator where the mode only oscillates. Gates 5 and 6 live in
+the opposite regime — the crossing, where `m_eff²(Φ)` changes sign and infrared modes grow.
+`tests/test_ptum_twofield_lattice_tachyonic_bridge.py` (6 tests, 20 s) carries one `cos(k x)` mode
+through `Φ = Φ_c` (`Φ_0 = 1.02 Φ_c`, `dΦ/dτ = −0.02 Φ_c`, crossing at `τ = 1.005`, `τ ∈ [0, 6]`)
+and compares the **full history**, not just its endpoint.
+
+| grid | amplification `A` | \|lattice − linear(k_disc)\| | naive-`k²` deviation |
+|---|---|---|---|
+| 8³ | 4348.7 | 8.1e-12 | 1.38e-2 |
+| 16³ | 4305.0 | 7.0e-12 | 3.60e-3 |
+| 32³ | 4293.5 | — | 9.08e-4 |
+
+**Four statements this supports.**
+
+1. The lattice reproduces the linear tachyonic evolution to ~1e-11 relative across the crossing.
+   The two solvers agree on the *time-dependent* growth, not merely on a final number.
+2. The growth is caused by the crossing, not by numerics: before `Φ = Φ_c` the normalized
+   amplitude peaks at 1.0000, and it is only after the sign change that `A` reaches 4.3e3.
+3. `A_k` is a convergent physical quantity: successive differences fall 43.7 → 11.5, ratio 3.80,
+   observed order 1.93. Richardson extrapolation gives `A_∞ ≈ 4290` with a sub-0.5% discretisation
+   uncertainty at 32³.
+4. The check is sensitive: the naive continuum dispersion still fails at 1e-3–1e-2, and it fails
+   *quadratically* in `dx`, so the pass is not a tolerance artefact.
+
+**What this does not support.** The mode is seeded *classically* with an explicit amplitude of
+`1e-8 ψ_0`. There is no quantum vacuum state, no mode-function normalization, no backreaction on
+`Φ` or `a`, no rescattering, and no momentum integration over a converged band; the background is
+supplied rather than self-consistent. **Gates 5 and 6 remain NOT MET.** What has changed is that
+`A_k` can now be measured on two independent solvers with a verified common convention, which is
+the precondition for any future relic-abundance calculation — not the calculation itself.
+
+---
+
+## 10. Gate 9 inventory and why the four open gates stay open
+
+`ptum_gate9_evidence_inventory.py` (+ 3 tests) scans a root for the artifacts Gate 9 names and
+reports which are present. It is deliberately a scan, not a verdict:
+
+- A missing artifact is decisive.
+- A present artifact is only necessary. No filesystem can demonstrate an *independent* rerun, so
+  `independent_rerun_demonstrated` is hard-wired `False` and the reported status never leaves
+  NOT MET, even when every file it can see is present (asserted in
+  `test_artifacts_are_detected_without_ever_closing_the_gate`).
+- On this tree it reports **3 / 9**: patch source, patch checksum and upstream pin are present;
+  apply log, build log, Cobaya configs, likelihood/dataset metadata, chains and the rerun are not.
+
+This is the mechanism that keeps a green file count from being mistaken for a satisfied gate.
+
+### 10.1 Status of the four open gates, stated once and plainly
+
+| gate | what would have to exist | does it exist | can this repository produce it alone |
+|---|---|---|---|
+| 5 | quantum vacuum state, renormalized mode stress, self-consistent backreaction, continuum limit, defect network | no | no — needs new physics work, not new files |
+| 6 | converged PTUM Floquet/monodromy spectrum, momentum integration, thermalization, entropy dilution, independent relic abundance | no | partly; would still fail without backreaction |
+| 7 | a stable region with the required `w`, `c_s²`, anisotropic stress *derived* from dynamics, plus inhomogeneous stability | no (5/100 rows, all low-scale with an imposed seed; 0/50 high-scale) | measurement is possible; the required region is not established |
+| 9 | public configs, likelihoods, chains and an independent posterior rerun | 3/9 artifacts, no rerun | no — the chains and the third party are outside this repository |
+
+No amount of code in this branch changes those verdicts. What this branch changed is the
+*quality* of the ground underneath them: the two dynamical layers now rest on verified common
+conventions (§8, §9), and the one gate whose evidence is a file inventory can no longer be
+inflated by counting files (§10).
