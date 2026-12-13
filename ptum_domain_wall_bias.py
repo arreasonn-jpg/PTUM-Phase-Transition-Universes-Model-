@@ -85,6 +85,20 @@ def quartic_wall_bias_audit(
         "minimum_required_bias_within_linear_approximation": (
             minimum_bias_fraction <= max_bias_fraction
         ),
+        # The metastable minimum disappears at the tilted-quartic spinodal.
+        "spinodal_bias_fraction": 2.0 / (3.0 * math.sqrt(3.0)),
+        "linear_bias_below_spinodal": (
+            bias_fraction < 2.0 / (3.0 * math.sqrt(3.0))
+        ),
+        "minimum_required_bias_below_spinodal": (
+            minimum_bias_fraction < 2.0 / (3.0 * math.sqrt(3.0))
+        ),
+        "thin_wall_metastable_vacuum_exists_for_supplied_bias": (
+            bias_fraction < 2.0 / (3.0 * math.sqrt(3.0))
+        ),
+        "thin_wall_metastable_vacuum_exists_for_required_bound": (
+            minimum_bias_fraction < 2.0 / (3.0 * math.sqrt(3.0))
+        ),
         "annihilates_before_bbn_estimate": h_ann >= h_bbn,
         "annihilates_before_domination_estimate": h_ann >= h_dom,
         "network_geometry_coefficient": c_wall,
