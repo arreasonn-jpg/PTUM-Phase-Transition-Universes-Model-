@@ -2398,3 +2398,8 @@ These results verify the 2026-12-05 fermion determinant flavour-basis covariance
 `ptum_domain_wall_bias.py` provides an analytic, parameterized thin-wall estimate for a quartic double well with a supplied linear bias. It computes the unbiased kink tension, leading-order vacuum splitting, pressure/tension annihilation scale, a scaling-network domination estimate, and the minimum splitting required to annihilate before a supplied BBN Hubble scale and before domination. The wall-density geometry coefficient is an explicit input, not a derived universal constant.
 
 This helper is not a PTUM prediction. No physical bias coefficient, Wilson matching, thermal condensate, evolving wall profile, network area factor, or defect-network dynamics is supplied. Its linear splitting is valid only when the returned `linear_bias_approximation_valid` flag is true. It must not be used to claim that the real-psi wall problem is solved. Gate 5 remains **NOT MET**.
+
+
+## 2026-12-13 thin-wall spinodal validity guard
+
+The conditional thin-wall bias helper now reports the quartic spinodal fraction, 2/(3 sqrt(3)), separately for the supplied source and the minimum source required by the BBN/no-domination estimate. Crossing this value removes the metastable minimum of the tilted quartic, so a metastable thin-wall interpretation is not available. This is distinct from the user-selected small-bias approximation threshold: passing one test does not imply passing the other. Regression tests cover both supplied-bias and required-bound spinodal crossings. These diagnostics still do not derive a PTUM Wilson coefficient or renormalized SM condensate and do not simulate a wall network; Gate 5 remains NOT MET.
