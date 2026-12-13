@@ -82,3 +82,20 @@ def test_linear_approximation_is_explicitly_flagged_outside_small_bias_domain():
 def test_invalid_parameters_fail_closed(override):
     with pytest.raises(ValueError):
         _audit(**override)
+
+
+
+def test_spinodal_is_reported_for_supplied_and_required_bias():
+    result = _audit(linear_bias=0.5 * 0.2 * 1.5**3, max_linear_bias_fraction=0.8)
+    spinodal = 2.0 / (3.0 * math.sqrt(3.0))
+    assert result["spinodal_bias_fraction"] == pytest.approx(spinodal)
+    assert result["linear_bias_below_spinodal"] is False
+    assert result["thin_wall_metastable_vacuum_exists_for_supplied_bias"] is False
+    assert result["minimum_required_bias_below_spinodal"] is True
+
+
+def test_required_bias_bound_can_exceed_spinodal():
+    result = _audit(hubble_bbn=1e8)
+    assert result["minimum_required_bias_fraction"] > 2.0 / (3.0 * math.sqrt(3.0))
+    assert result["minimum_required_bias_below_spinodal"] is False
+    assert result["thin_wall_metastable_vacuum_exists_for_required_bound"] is False
