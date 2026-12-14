@@ -99,3 +99,20 @@ def test_required_bias_bound_can_exceed_spinodal():
     assert result["minimum_required_bias_fraction"] > 2.0 / (3.0 * math.sqrt(3.0))
     assert result["minimum_required_bias_below_spinodal"] is False
     assert result["thin_wall_metastable_vacuum_exists_for_required_bound"] is False
+
+
+def test_annihilation_estimate_is_withheld_outside_declared_validity_domain():
+    outside_linear = _audit(linear_bias=0.1)
+    assert outside_linear["linear_bias_approximation_valid"] is False
+    assert outside_linear["annihilation_estimate_valid"] is False
+    assert outside_linear["annihilation_hubble_estimate"] is None
+    assert outside_linear["annihilates_before_bbn_estimate"] is None
+    assert outside_linear["annihilates_before_domination_estimate"] is None
+
+    beyond_spinodal = _audit(
+        linear_bias=0.5 * 0.2 * 1.5**3,
+        max_linear_bias_fraction=0.8,
+    )
+    assert beyond_spinodal["thin_wall_metastable_vacuum_exists_for_supplied_bias"] is False
+    assert beyond_spinodal["annihilation_estimate_valid"] is False
+    assert beyond_spinodal["annihilation_hubble_estimate"] is None
