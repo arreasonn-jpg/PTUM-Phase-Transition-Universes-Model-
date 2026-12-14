@@ -68,7 +68,19 @@ def quartic_wall_bias_audit(
     bias_fraction = j / (lam * v**3)
     minimum_bias_fraction = source_min / (lam * v**3)
     delta_v = 2.0 * j * v
-    h_ann = delta_v / tension if j > 0 else 0.0
+    spinodal_fraction = 2.0 / (3.0 * math.sqrt(3.0))
+    metastable_exists = bias_fraction < spinodal_fraction
+    annihilation_estimate_valid = (
+        metastable_exists and bias_fraction <= max_bias_fraction
+    )
+    # A pressure/tension annihilation scale is meaningful only while the
+    # false vacuum exists and the linear splitting is within its declared
+    # approximation domain. Fail closed rather than returning a plausible
+    # number outside that domain.
+    h_ann = (
+        delta_v / tension if annihilation_estimate_valid and j > 0
+        else 0.0 if annihilation_estimate_valid else None
+    )
 
     return {
         "scope": "conditional_quartic_thin_wall_scaling_estimate",
@@ -86,21 +98,22 @@ def quartic_wall_bias_audit(
             minimum_bias_fraction <= max_bias_fraction
         ),
         # The metastable minimum disappears at the tilted-quartic spinodal.
-        "spinodal_bias_fraction": 2.0 / (3.0 * math.sqrt(3.0)),
-        "linear_bias_below_spinodal": (
-            bias_fraction < 2.0 / (3.0 * math.sqrt(3.0))
-        ),
+        "spinodal_bias_fraction": spinodal_fraction,
+        "linear_bias_below_spinodal": metastable_exists,
         "minimum_required_bias_below_spinodal": (
-            minimum_bias_fraction < 2.0 / (3.0 * math.sqrt(3.0))
+            minimum_bias_fraction < spinodal_fraction
         ),
-        "thin_wall_metastable_vacuum_exists_for_supplied_bias": (
-            bias_fraction < 2.0 / (3.0 * math.sqrt(3.0))
-        ),
+        "thin_wall_metastable_vacuum_exists_for_supplied_bias": metastable_exists,
         "thin_wall_metastable_vacuum_exists_for_required_bound": (
-            minimum_bias_fraction < 2.0 / (3.0 * math.sqrt(3.0))
+            minimum_bias_fraction < spinodal_fraction
         ),
-        "annihilates_before_bbn_estimate": h_ann >= h_bbn,
-        "annihilates_before_domination_estimate": h_ann >= h_dom,
+        "annihilation_estimate_valid": annihilation_estimate_valid,
+        "annihilates_before_bbn_estimate": (
+            None if h_ann is None else h_ann >= h_bbn
+        ),
+        "annihilates_before_domination_estimate": (
+            None if h_ann is None else h_ann >= h_dom
+        ),
         "network_geometry_coefficient": c_wall,
         "max_linear_bias_fraction": max_bias_fraction,
         "physical_bias_derived_from_ptum": False,
