@@ -2403,3 +2403,8 @@ This helper is not a PTUM prediction. No physical bias coefficient, Wilson match
 ## 2026-12-13 thin-wall spinodal validity guard
 
 The conditional thin-wall bias helper now reports the quartic spinodal fraction, 2/(3 sqrt(3)), separately for the supplied source and the minimum source required by the BBN/no-domination estimate. Crossing this value removes the metastable minimum of the tilted quartic, so a metastable thin-wall interpretation is not available. This is distinct from the user-selected small-bias approximation threshold: passing one test does not imply passing the other. Regression tests cover both supplied-bias and required-bound spinodal crossings. These diagnostics still do not derive a PTUM Wilson coefficient or renormalized SM condensate and do not simulate a wall network; Gate 5 remains NOT MET.
+
+
+## 2026-12-14 fail-closed thin-wall annihilation estimate
+
+The simplified `ptum_domain_wall_bias.py` helper previously returned a numerical pressure/tension annihilation scale even when the supplied bias exceeded its declared linear regime or had crossed the quartic spinodal. Such a number could be mistaken for a physical estimate despite the accompanying validity flags. It now returns `annihilation_hubble_estimate=None` and unknown before-BBN/before-domination booleans unless both a metastable minimum exists and the supplied bias lies inside the declared small-bias domain. The exact tilted-minima calculation in `ptum_defects.py` remains a separate, more complete local-potential diagnostic. This is a fail-closed API correction, not a PTUM bias prediction or wall-network result; Gate 5 remains **NOT MET**.
