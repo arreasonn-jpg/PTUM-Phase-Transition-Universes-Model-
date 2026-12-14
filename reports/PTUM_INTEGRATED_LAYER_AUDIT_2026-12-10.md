@@ -364,3 +364,61 @@ No amount of code in this branch changes those verdicts. What this branch change
 *quality* of the ground underneath them: the two dynamical layers now rest on verified common
 conventions (§8, §9), and the one gate whose evidence is a file inventory can no longer be
 inflated by counting files (§10).
+
+---
+
+## 11. Physical foundation decisions and the first Gate 5 component
+
+The three open questions that blocked Gates 5/6/7 were resolved as **decisions**, recorded in
+`PTUM_PHYSICS_DECISIONS_2026-12-10.md` with an explicit evidence ledger and an explicit statement
+that a decision is not a result:
+
+- **D1 (Gate 5).** ψ stays a real scalar; complexification is rejected as a domain-wall
+  workaround. The Z₂ bias must be derived from the dimension-5 operator and checked against
+  `ΔV_vac ≳ σ_wall max(H_BBN, H_dom)`; the existing order-of-magnitude benchmark is a *conditional*
+  estimate and must not be cited as a PTUM prediction. The initial state comes from the quantum
+  vacuum; the nonlinear evolution is classical-statistical, and exact commutators are not required
+  step by step.
+- **D2 (Gate 6).** `Γ_ψ` derived from operators, with a log scan bounded below by
+  `H_BBN/H_end = 2.75e-36` (verified here: `g_*=10.75`, `T=5 MeV` gives `H=1.11e-23 GeV`).
+  `g_*(T)` temperature dependent; `T_reh` computed, not chosen; four targets kept separate.
+- **D3 (Gate 7).** The proxy fluid is the ψ quartic condensate; `w=1/3, c_s²=1/3, σ=0` are
+  measurement targets. `c_s²` must come from perturbations and `σ` from the full stress tensor.
+
+The acceptance matrix now cites these decisions in the Gate 5/6/7 cells. **No verdict changed** —
+the wording says explicitly that the decision fixes what must be computed.
+
+### 11.1 `ptum_vacuum_ensemble.py` (+11 tests) — first Gate 5 component
+
+The ensemble generator that D1.4 step 3 requires. For a real field on a periodic box it draws
+`(ψ, ψ̇)` with the **symmetrized** vacuum covariance, per mode:
+
+```
+<|ψ_k|²> = |u_k|²,   <|ψ̇_k|²> = |u̇_k|²,   Re<ψ_k ψ̇_k^*> = Re(u_k u̇_k^*)
+```
+
+with `ψ` and `ψ̇` exactly real. The cross-correlation is carried by a two-stage Gaussian, not
+dropped: a non-adiabatic admixture `u̇ = (γ − iω)u` is reproduced at the expected `γ/(2ω)` and is
+detectable above 3σ in the infrared modes, so a construction that silently dropped the correlation
+would fail the test.
+
+**What is not reproduced, by construction:** the antisymmetric part of the two-point function —
+the commutator, i.e. the Wronskian itself. No classical ensemble can carry it; that is the
+definition of the classical-statistical approximation, and the module says so in its docstring
+rather than implying otherwise.
+
+**Cross-module lock.** The Wronskian convention `u u̇^* − u̇ u^* = i` was derived by hand and then
+verified against the actual solver: `ptum_floquet.integrate_expanding_mode` returns
+`W(t₀) = 1.000000000000000i` with defect `1.1e-16` at `k = 0.5, 1, 3`. A test now seeds the
+ensemble from *those* mode functions and requires the same defect, so a future change to either
+side fails loudly instead of silently rescaling the ensemble.
+
+**Guard against a silent failure mode.** `realize_vacuum_ensemble` refuses mode functions whose
+Wronskian defect exceeds tolerance. Seeding from a mis-normalized basis would otherwise scale the
+entire energy budget without any error surfacing.
+
+**Still missing for Gate 5** (unchanged verdict): wiring the ensemble into
+`ptum_twofield_lattice.py`, vacuum subtraction, UV-cutoff and lattice-convergence study of the
+ensemble-averaged stress tensor, occupation-number tracking through the tachyonic phase, and the
+3D defect-network run with the derived bias. The module also does no evolution and no
+renormalization — it produces initial conditions only, and states that in its docstring.
