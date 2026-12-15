@@ -80,7 +80,12 @@ def fft_wavenumbers(shape: tuple[int, int, int], box_size: float):
 
 
 def vacuum_wronskian(mode_function, mode_derivative):
-    """Return ``u u_dot^* - u_dot u^*``; it must equal ``i`` for this convention."""
+    """Return ``u u_dot^* - u_dot u^*``; it equals ``i`` in physical units.
+
+    For a rescaled field ``s = psi / psi_0`` evolved in ``tau = mu t`` the same
+    physical normalization requires ``i / (mu psi_0^2)``; pass that value as the
+    target where the mode functions are not in physical units.
+    """
     u = np.asarray(mode_function, dtype=complex)
     u_dot = np.asarray(mode_derivative, dtype=complex)
     if u.shape != u_dot.shape:
@@ -90,7 +95,9 @@ def vacuum_wronskian(mode_function, mode_derivative):
     return u * np.conj(u_dot) - u_dot * np.conj(u)
 
 
-def wronskian_defect(mode_function, mode_derivative) -> float:
+def wronskian_defect(
+    mode_function, mode_derivative, target=WRONSKIAN_TARGET
+) -> float:
     """Largest relative departure of the Wronskian from ``i`` over all modes.
 
     Zero means the mode functions are normalized in the convention this module
@@ -98,7 +105,8 @@ def wronskian_defect(mode_function, mode_derivative) -> float:
     round-off.
     """
     wronskian = vacuum_wronskian(mode_function, mode_derivative)
-    return float(np.max(np.abs(wronskian - WRONSKIAN_TARGET)))
+    reference = np.asarray(target, dtype=complex)
+    return float(np.max(np.abs(wronskian - reference)) / np.max(np.abs(reference)))
 
 
 def occupation_number(mode_function, mode_derivative, frequency):
@@ -153,6 +161,8 @@ def realize_vacuum_ensemble(
     mode_derivative: Callable[[np.ndarray], np.ndarray] | np.ndarray,
     rng: np.random.Generator,
     *,
+    occupation: float | np.ndarray = 0.0,
+    wronskian_target=WRONSKIAN_TARGET,
     enforce_wronskian_tolerance: float | None = 1.0e-6,
 ):
     """Draw one real field and its real momentum with the vacuum covariance.
@@ -166,6 +176,13 @@ def realize_vacuum_ensemble(
 
     where ``V = box_size**3`` and ``psi_k`` is the unnormalized FFT coefficient
     ``fftn(psi)[k]``.
+
+    ``occupation`` seeds a number-diagonal state with mean occupation ``n_k``
+    instead of the vacuum: the amplitudes are scaled by ``sqrt(2 n_k + 1)``,
+    which leaves the Wronskian of the basis untouched (it is a property of the
+    mode functions, not of the state) and turns the measured occupation number
+    into ``n_k``. This is the knob needed to test the ``n_k >> 1`` validity
+    condition of D1.4.
 
     The Wronskian of the supplied modes is checked by default: seeding from mode
     functions that are not normalized in the ``u u_dot^* - c.c. = i`` convention
@@ -188,7 +205,7 @@ def realize_vacuum_ensemble(
     u_dot = _evaluate(mode_derivative, "mode_derivative")
 
     if enforce_wronskian_tolerance is not None:
-        defect = wronskian_defect(u, u_dot)
+        defect = wronskian_defect(u, u_dot, wronskian_target)
         if defect > enforce_wronskian_tolerance:
             raise ValueError(
                 "mode functions are not normalized to u u_dot^* - u_dot u^* = i: "
@@ -208,13 +225,20 @@ def realize_vacuum_ensemble(
         np.isfinite(correlation), np.clip(correlation, -1.0, 1.0), 0.0
     )
 
+    occupation_values = np.broadcast_to(
+        np.asarray(occupation, dtype=float), magnitude.shape
+    )
+    if np.any(occupation_values < 0.0) or not np.all(np.isfinite(occupation_values)):
+        raise ValueError("occupation must be finite and non-negative")
+    occupation_factor = np.sqrt(2.0 * occupation_values + 1.0)
+
     noise_psi = _hermitian_gaussian(rng, tuple(int(n) for n in shape))
     noise_independent = _hermitian_gaussian(rng, tuple(int(n) for n in shape))
 
     # Hermitian-symmetric amplitudes with <|A_k|^2> = V |u_k|^2 and likewise for
     # the momentum; the second is correlated with the first by `correlation`.
-    coefficient_psi = np.sqrt(volume) * amplitude_u
-    coefficient_dot = np.sqrt(volume) * amplitude_dot
+    coefficient_psi = np.sqrt(volume) * amplitude_u * occupation_factor
+    coefficient_dot = np.sqrt(volume) * amplitude_dot * occupation_factor
 
     field_k = coefficient_psi * noise_psi
     momentum_k = (
@@ -271,3 +295,94 @@ def expected_vacuum_variance(mode_function, box_size: float, shape) -> float:
     values = np.broadcast_to(np.asarray(values, dtype=complex), magnitude.shape)
     volume = float(box_size) ** 3
     return float(np.sum(np.abs(values) ** 2) / volume)
+
+
+def expected_vacuum_energy_density(
+    mass: float, shape, box_size: float, *, discrete_gradient: bool = False
+) -> dict:
+    """Return the free-field vacuum energy density, split into its three parts.
+
+    For the adiabatic vacuum ``u = 1/sqrt(2 omega)``,
+
+        <rho> = (1/V) sum_k omega_k / 2
+              = kinetic + gradient + mass,
+
+    with each term shown separately. All three diverge as the cutoff rises: the
+    kinetic and gradient parts quartically, the mass part quadratically. That is
+    why a mass counterterm alone cannot remove the vacuum energy, and why any
+    physical number requires subtraction before it is quoted.
+
+    With ``discrete_gradient=True`` the gradient term uses the eigenvalue of the
+    same periodic central-difference Laplacian the lattice evolves,
+
+        k_disc^2 = sum_i 4 sin^2(k_i dx / 2) / dx^2,
+
+    instead of the continuum ``k^2``. This matters: the vacuum energy is
+    UV-dominated, so the continuum sum exceeds what a finite-difference lattice
+    can represent by a large, slowly converging margin (measured on this
+    repository: 0.870, 0.838, 0.823 of the continuum value at 8^3, 16^3, 32^3).
+    """
+    m = float(mass)
+    if not np.isfinite(m) or m < 0.0:
+        raise ValueError("mass must be finite and non-negative")
+    volume = float(box_size) ** 3
+    if not np.isfinite(volume) or volume <= 0.0:
+        raise ValueError("box_size must be finite and positive")
+
+    kx, ky, kz, magnitude = fft_wavenumbers(shape, box_size)
+    omega = np.sqrt(magnitude**2 + m**2)
+    nonzero = omega > 0.0
+    u = np.zeros_like(omega)
+    u[nonzero] = 1.0 / np.sqrt(2.0 * omega[nonzero])
+    u_dot = -1j * omega * u
+
+    kinetic = float(np.sum(0.5 * np.abs(u_dot) ** 2) / volume)
+    if discrete_gradient:
+        spacing = float(box_size) / int(shape[0])
+        laplacian_eigenvalue = (
+            4.0 * np.sin(kx * spacing / 2.0) ** 2 / spacing**2
+            + 4.0 * np.sin(ky * spacing / 2.0) ** 2 / spacing**2
+            + 4.0 * np.sin(kz * spacing / 2.0) ** 2 / spacing**2
+        )
+        gradient = float(
+            np.sum(0.5 * laplacian_eigenvalue * np.abs(u) ** 2) / volume
+        )
+    else:
+        gradient = float(np.sum(0.5 * magnitude**2 * np.abs(u) ** 2) / volume)
+    potential = float(np.sum(0.5 * m**2 * np.abs(u) ** 2) / volume)
+    return {
+        "kinetic": kinetic,
+        "gradient": gradient,
+        "potential": potential,
+        "total": kinetic + gradient + potential,
+    }
+
+
+def mode_occupation_numbers(field, momentum, box_size: float, frequency) -> np.ndarray:
+    """Return ``n_k`` for each mode of a real field realization.
+
+    ``n_k = (|psi_dot_k|^2/omega_k + omega_k |psi_k|^2)/2 - 1/2`` with the
+    per-mode amplitudes read off the FFT, so ``<n_k> = 0`` for the vacuum
+    ensemble and ``<n_k> = n`` for a state seeded with occupation ``n``.
+
+    The classical-statistical approximation is valid where ``n_k >> 1``; this is
+    the diagnostic that has to be tracked through the tachyonic phase (D1.4).
+    """
+    values = np.asarray(field, dtype=float)
+    rates = np.asarray(momentum, dtype=float)
+    if values.shape != rates.shape or values.ndim != 3:
+        raise ValueError("field and momentum must be three-dimensional and aligned")
+    omega = np.asarray(frequency, dtype=float)
+    if omega.shape != values.shape:
+        raise ValueError("frequency must be supplied on the same grid")
+    if np.any(omega[omega > 0.0] <= 0.0) or not np.all(np.isfinite(omega)):
+        raise ValueError("frequency must be finite")
+
+    volume = float(box_size) ** 3
+    n_cells = values.size
+    amplitude = np.fft.fftn(values) * volume / n_cells
+    rate = np.fft.fftn(rates) * volume / n_cells
+
+    safe_omega = np.where(omega > 0.0, omega, 1.0)
+    numbers = 0.5 * (np.abs(rate) ** 2 / safe_omega + safe_omega * np.abs(amplitude) ** 2) - 0.5
+    return np.where(omega > 0.0, numbers, np.nan)
