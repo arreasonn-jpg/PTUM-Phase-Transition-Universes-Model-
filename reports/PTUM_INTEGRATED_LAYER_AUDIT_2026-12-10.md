@@ -422,3 +422,91 @@ entire energy budget without any error surfacing.
 ensemble-averaged stress tensor, occupation-number tracking through the tachyonic phase, and the
 3D defect-network run with the derived bias. The module also does no evolution and no
 renormalization — it produces initial conditions only, and states that in its docstring.
+
+### 11.2 The five Gate 5 steps (same day, in order)
+
+The list at the end of §11.1 was then worked through in sequence. Each step is a module with its
+own tests, and each records what it did **not** establish.
+
+| step | module | tests | what it fixed | what it did not |
+|---|---|---|---|---|
+| 1 | `ptum_lattice_ensemble.py` | 6 | ensemble → lattice units | no evolution, no renormalization |
+| 2 | `ptum_lattice_subtraction.py` | 9 | paired vacuum subtraction; cutoff/lattice convergence of the stress | no counterterm, no continuum limit |
+| 3 | `ptum_mode_occupation.py` | 8 | what `n_k` means per mode and per lattice mode set | `n_k >> 1` **not** establishable on a ψ=0 background |
+| 4 | `ptum_postspinodal_occupation.py` | 8 | backreacted homogeneous background; `n_k` measured after closure | no fragmentation, no spectrum |
+| 5 | `ptum_wall_network.py` | 5 | 3D network formation, coarsening, measured `C_wall` | disappearance not simulated |
+
+**Step 1 — unit conversion.** The lattice evolves `s = ψ/ψ₀` in `τ = μt` with dimensionless
+wavenumbers, so the physical canonical normalization becomes
+`|u_s|² = μ²/(2ψ₀²ω_s)` and the Wronskian target `iμ²/ψ₀²`, not the physical `i/(μψ₀²)`. Two
+units slips were caught by the round trip before any physics ran: a missing `μ⁻³` from
+`(1/V)Σ_k` over dimensionless `k`, and a mass term evaluated at `mean(ψ)` instead of at the
+background `Φ` (a vacuum realization has zero mean, so that silently returned the tachyonic mass).
+Seeded ensemble vs analytic mode sum: 0.99806 at 8³, 1.00098 at 16³.
+
+**Step 2 — subtraction is not renormalization.** Paired subtraction (same random numbers, same
+grid) removes the lattice zero-point energy exactly: a zero-occupation state subtracts to 0.0. At a
+fixed physical box the three behaviours then separate:
+
+| `N` | `k_cut/μ` | bare `ρ` | quadratic `ρ` | quad/continuum | subtracted quartic | quartic share |
+|---|---|---|---|---|---|---|
+| 8 | 3.14 | 2.02e49 | 1.349e49 | 0.949 | 9.3e46 | 0.7% |
+| 16 | 6.28 | 1.01e50 | 1.390e49 | 0.978 | 2.4e47 | 1.7% |
+| 24 | 9.42 | 4.30e50 | 1.434e49 | 1.009 | 5.0e47 | 3.3% |
+| 32 | 12.57 | 1.30e51 | 1.420e49 | 0.999 | 8.6e47 | 5.7% |
+
+The bare stress grows by 64× with log slopes 2.31, 3.58, 3.85; the **gradient** part reaches 4.02
+while the **mass** part only reaches 1.71, so no mass counterterm can cancel it. The quadratic
+sector tracks the continuum integral to 5% and its deviation shrinks from 0.051 to 0.0014. The
+subtracted **quartic does not settle** — it grows 9.2× (slope 1.9) — because
+`<ψ⁴> = 3<ψ²>²` and the vacuum variance diverges, so subtraction leaves a term proportional to it.
+A `δλ` counterterm or normal ordering is required and **neither is applied**. This is also why
+`w_total` is not quotable while `w_quadratic` is: at `Φ = 1.05Φ_c`, `w_quad = 0.109 ± 0.013`
+against a continuum 0.115, and scanning toward `Φ_c` it goes 0.109, 0.235, 0.309, **0.336** for
+`m/μ = 2.27, 1.01, 0.45, 0.14` against continuum 0.115, 0.235, 0.305, 0.330. `w = 1/3` is
+therefore *measured* as the massless limit of a computed pressure, which is what D3 asked for.
+
+**Step 3 — the validity condition could not be closed, and that is the result.** In PTUM
+`m_eff²(Φ_c) = 0` and then runs to `−50.25 μ²` as `Φ → 0`: the waterfall has no stable phase after
+the crossing. Measured on `V0 = 1e56`, `start_fraction = 0.01`: spinodal onset coincides with the
+threshold crossing, 39% of the window is spinodal, band edge 0.81 μ, and the trajectory never
+returns. `n_k` is therefore NaN through the whole growth phase, and at the last instant it is
+defined it is 2.6, 3.7, 3.2 for `k = 0.1, 0.3, 0.6` — order one, not `≫1`. What the step does
+establish is the squeezing amplitude (3.9e3 at `k = 0.1`), its agreement with the closed-form
+spinodal exponent (8.27 vs 8.14), Wronskian preservation per mode (1.3e-9), and — after feeding the
+quantum integrator `√λ_k` so both sides solve one equation — 1.6e-10 agreement between the lattice
+mode set and the per-mode calculation. At fixed `|k|` the modes instead spread by `e³·⁵` across
+directions, the finite-difference dispersion deciding the outcome.
+
+**Step 4 — `n_k ≫ 1` is real, on a bounded band, with an energy check.** With the self-consistent
+homogeneous background, the occupation is defined again after the band closes. At first closure
+(`start = 1.003Φ_c`, `τ* = 20.4`): `n = 5.8e4, 1.9e4, 3.3e3, 1.1e2, 2.7, 0.081, 0.012` for
+`k = 0.1 … 1.0`, band `n ≥ 100` up to `k = 0.45 μ`, modes above `1 μ` unoccupied. The amplified
+modes carry `3.9e-6` of the total energy, so the linear treatment is self-consistent *at the moment
+it is evaluated*. Evaluating later is not meaningful: the homogeneous `ψ̄` oscillates through the
+unstable point, re-opens the band twice per period, and the implied mode energy rises to 0.67 of
+the total. That is a homogeneity artefact, recorded as `late_time_artifact`, and it is the
+quantitative argument for the 3D nonlinear run. The magnitude is exponentially sensitive: 1.001 vs
+1.003 Φ_c moves `n(0.3μ)` from 4.2e6 to 5.8e4, a factor 70, while the inequality survives.
+
+**Step 5 — the network, and why its disappearance cannot be simulated.** `V0 = 1e64`, 16³:
+formation at `τ = 1.0`, variance jump 656×, `v = 22.39 μ`, coarsening index `−0.646`, residual/peak
+area 0.141, and a **measured** `C_wall = A/H = 0.72`. That last number matters because the existing
+benchmark assumes `C_wall = 1`; measured it is within 30% of that, so the assumption is supported
+rather than overturned. With `C_wall = 1` the module reproduces the documented benchmark to 0.5%
+(tension 9.396e39 vs 9.42809e39 GeV³, `H_dom` 528.2 vs 530.035 GeV, minimum source 7.856e28 vs
+7.90130e28 GeV³) — a regression test, not a coincidence.
+
+The leftover requirement is `H_dom = 383 GeV ≫ H_BBN = 1.11e-23 GeV`, so wall domination, not BBN,
+sets the bound, and `ΔV_min = 3.6e42 GeV⁴ = 3.6e-22 V0`. **The disappearance itself cannot be
+simulated**: annihilation happens at `H_ann/μ ≈ 2.7e-10`, i.e. `ln(H_end/H_ann) ≈ 25` e-folds of
+expansion after the transition, whereas the box holds the network over ~1 e-fold. Resolving it
+directly would need a comoving dynamic range of order `1e11` between wall thickness and box. The
+inequality, with measured `σ` and measured `C_wall`, is therefore the strongest available evidence,
+and the residual area density in a periodic box is a bound on `C_wall` rather than a decay.
+
+**Gate 5 verdict: unchanged — NOT MET.** What changed is that the remaining shortfall is now
+specific and quantified: step 2 shows the quartic divergence needs a counterterm, step 4 shows
+`n_k ≫ 1` holds only on the low-`k` band after closure, and step 5 shows the disappearance is a
+bias requirement that no lattice run in this repository can demonstrate. None of those are reasons
+to raise the verdict, and none were treated as such.
