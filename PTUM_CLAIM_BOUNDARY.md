@@ -2398,3 +2398,68 @@ These results verify the 2026-12-05 fermion determinant flavour-basis covariance
 `ptum_domain_wall_bias.py` provides an analytic, parameterized thin-wall estimate for a quartic double well with a supplied linear bias. It computes the unbiased kink tension, leading-order vacuum splitting, pressure/tension annihilation scale, a scaling-network domination estimate, and the minimum splitting required to annihilate before a supplied BBN Hubble scale and before domination. The wall-density geometry coefficient is an explicit input, not a derived universal constant.
 
 This helper is not a PTUM prediction. No physical bias coefficient, Wilson matching, thermal condensate, evolving wall profile, network area factor, or defect-network dynamics is supplied. Its linear splitting is valid only when the returned `linear_bias_approximation_valid` flag is true. It must not be used to claim that the real-psi wall problem is solved. Gate 5 remains **NOT MET**.
+
+
+## 2026-12-10 declared Z2 breaking: the Lagrangian now carries a parameter
+
+**This section supersedes the "the bias will be derived from the dimension-five operator" reading of
+every earlier entry.** It does not delete them; it states what the model now contains and what it no
+longer claims.
+
+### The Lagrangian
+
+```
+L = 1/2 (dPhi)^2 + 1/2 (dpsi)^2 - V_phi(Phi)
+    - 1/2 m_eff^2(Phi) psi^2 - lambda_psi psi^4 / 4
+    - epsilon_psi psi                                   <-- declared, not derived
+    + psi O_SM / Lambda                                 <-- computed, insufficient
+```
+
+`epsilon_psi` has mass dimension three. It is an **independent phenomenological parameter of PTUM**,
+chosen so that the wall network annihilates before BBN. It is not obtained from `psi O_SM/Lambda`,
+whose contribution is computed and is ten to eighteen orders of magnitude too small
+(`ptum_bias_scan.py`: 10.7 dex for the dimension-3 `psi H^dag H` portal, 18.0 dex for the
+dimension-five fermion-Higgs route at any cutoff `Lambda >= v_psi`).
+
+The field remains a real scalar. Nothing about D1.1's complexification argument changes: a real
+tadpole is still a real scalar, and the defect topology is unchanged.
+
+### What is derived, what is declared, what is measured
+
+| quantity | status |
+|---|---|
+| wall tension `sigma`, wall profile, kink | **derived** from `lambda_psi v^3` |
+| `Delta V = 2 epsilon v` and the barrier limit `epsilon_max` | **derived** from the declared `epsilon` |
+| `epsilon_psi` itself | **declared**, [`GeV^3`] |
+| the SM contribution to the bias | **computed and insufficient**, 10.7–18.0 dex short |
+| one-loop additive correction to `epsilon` | **derived**: zero, because `V_1'` is odd |
+| `C_wall = 0.72` | **measured** on the lattice |
+| annihilation before BBN | **conditional** on the declared `epsilon`; not simulated |
+| disappearance of a formed network under a bias | **NOT VALIDATED** at this dynamic range |
+
+### The numbers the declaration must carry
+
+With `mu = 1.41e12 GeV`, `m_psi = 1e13 GeV`, `lambda_psi = 0.1`, `v = 3.16e13 GeV`:
+
+| quantity | value |
+|---|---|
+| required tilt | `epsilon = 4.4e28 GeV^3 = 1.57e-8 mu^3` |
+| dimensionless ratios | `epsilon/(lambda v^3) = 1.39e-11`, `epsilon/epsilon_max = 3.61e-11`, `epsilon/m^3 = 4.40e-11` |
+| vacuum splitting | `Delta V = 2.78e42 GeV^4`, `1.11e-10` of the barrier |
+| barrier limit | `epsilon_max = 1.217e39 GeV^3`, so the barrier survives by 11 orders |
+| minimum shift | `7.0e-12` of `v`; growth rate `7.089 mu` unchanged |
+| annihilation | `H_ann = 295.2 GeV`, 58.5 e-folds above `H_BBN` |
+| threshold tilt | `epsilon_min = 1.66e3 GeV^3`, so the declared value is `2.7e25` times it |
+
+### Gate status
+
+**Gate 5 remains NOT MET.** Two criteria block the current claim:
+`conditional_analytic_disappearance_before_bbn` (CONDITIONAL — analytic, not simulated) and
+`wall_annihilation_under_bias` (NOT_VALIDATED — both attempts blocked by box-scale curvature).
+`sm_derived_bias` is **FAIL** and remains visible; it stops blocking only because the claim was
+weakened, and it still blocks the original claim together with the declared parameter itself.
+
+**Prohibited phrasings after this section.** Do not write that PTUM derives the Z2 breaking, that the
+dimension-five operator supplies the bias, or that the domain-wall problem is solved. Do not quote
+`Delta V/V_barrier = 1e-10` without the coupling-level ratios, which are three orders smaller.
+Do not describe the annihilation as simulated or observed.

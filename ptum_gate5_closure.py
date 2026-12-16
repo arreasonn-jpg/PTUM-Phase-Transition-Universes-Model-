@@ -1,64 +1,77 @@
 #!/usr/bin/env python3
-"""The Gate 5 verdict as one machine-checkable object.
+"""The Gate 5 verdict as one object, with a vocabulary that separates claims.
 
-Every earlier step measured one thing and stated its own limitation. This module
-takes those measurements as inputs and answers the only question that matters
-for the gate: is it closed, and if not, exactly which criterion is blocking?
+A boolean is too coarse for this gate. "The computation ran" is not "the
+numerical criterion was met" and neither is "the physical claim is proven", so
+each criterion carries a status from a fixed vocabulary and the gate closes only
+if none of them blocks:
 
-The design rule is that a criterion is satisfied by a *measurement*, never by a
-default. Nothing here recomputes physics; it reads the dictionaries the other
-modules return and applies thresholds that are written down next to the numbers.
-That keeps the failure modes visible: if a caller passes a fabricated
-``bias_inversion`` with ``sm_operators_can_supply_the_bias = True``, the verdict
-flips to MET, which is the correct behaviour and is tested.
+``PASS``              measured, criterion met, and the measurement settles the
+                      question it was asked about.
+``PROVISIONAL_PASS``  measured and consistent, but the measurement is necessary
+                      rather than sufficient for the physical statement.
+``CONDITIONAL``       an analytic consequence of an input, correct if the input
+                      exists, not a demonstration.
+``NOT_VALIDATED``     attempted, not established. Recorded with the attempt.
+``FAIL``              the mechanism as stated does not work; the number is the
+                      failure.
+``DECLARED``          not evidence at all: a phenomenological input the model now
+                      carries openly.
+``NOT_MEASURED``      absent. Never treated as a pass.
 
-The criteria, and why each one is on the list
----------------------------------------------
-``network_forms``          the variance must jump by at least a decade, which is
-                           the signature that the spinodal completed rather than
-                           that the field merely drifted.
-``network_coarsens``       the area density must fall after formation; a flat or
-                           growing area density is a random field, not a network.
-``bias_bound_computed``    the wall tension and the two Hubble scales must be in
-                           the requirement, so the bound is a number rather than
-                           a slogan.
-``disappearance_before_bbn`` the annihilation Hubble rate implied by the bound
-                           must sit at least one e-fold above ``H_BBN``. This is
-                           conditional on a bias of the required size existing;
-                           it is not a simulation, and the check says so.
-``quartic_converges``      obstruction (a): the normal-ordered quartic must stop
-                           moving with the cutoff while the paired one still
-                           moves.
-``classical_occupation``   obstruction (b): the energy-weighted occupation must
-                           exceed ten, bounding the classical-statistical error
-                           at ten per cent in the modes that carry the energy.
-``bias_derivable_from_sm`` obstruction (d), introduced by the bias inversion:
-                           some operator at a natural coefficient must supply the
-                           tilt. This is the one that fails, by ten to eighteen
-                           orders of magnitude.
+The current claim and the original one are tracked separately
+-------------------------------------------------------------
+PTUM now contains an explicit Z2 breaking with a free coefficient, so the gate
+that asks "is the breaking derived from the dimension-5 operator" and the gate
+that asks "does the network disappear before BBN, given the declared breaking"
+are different gates. Both are reported: ``blocks_current_claim`` and
+``blocks_original_claim``. The SM-derivation failure stops blocking the current
+claim only because the claim was weakened, and the object says so instead of
+quietly dropping the row.
 
-Obstruction (c) - a lattice demonstration of the disappearance - is not a
-criterion here, because it is not achievable: the required bias is fourteen
-orders below the resolvable threshold and a periodic box cannot hold
-horizon-scale curvature. It is recorded as evidence in the audit instead, and
-``disappearance_before_bbn`` is explicitly labelled conditional.
+Gate 5 is MET only when nothing blocks the current claim.
 """
 from __future__ import annotations
 
 import math
 
 VERDICT_SCHEMA = "ptum.gate5_closure"
-VERDICT_SCHEMA_VERSION = 1
+VERDICT_SCHEMA_VERSION = 2
+
+STATUSES = (
+    "PASS",
+    "PROVISIONAL_PASS",
+    "CONDITIONAL",
+    "NOT_VALIDATED",
+    "FAIL",
+    "DECLARED",
+    "NOT_MEASURED",
+)
+BLOCKING_STATUSES = ("CONDITIONAL", "NOT_VALIDATED", "FAIL", "NOT_MEASURED")
+SATISFIED_STATUSES = ("PASS", "PROVISIONAL_PASS", "DECLARED")
 
 
 def _check(
-    satisfied: bool,
+    status: str,
     value: object,
     criterion: str,
     evidence: str,
+    *,
+    blocks_current_claim: bool | None = None,
+    blocks_original_claim: bool | None = None,
 ) -> dict[str, object]:
+    if status not in STATUSES:
+        raise ValueError(f"unknown status {status!r}")
+    blocks = status in BLOCKING_STATUSES
     return {
-        "satisfied": bool(satisfied),
+        "status": status,
+        "satisfied": status in SATISFIED_STATUSES,
+        "blocks_current_claim": (
+            blocks if blocks_current_claim is None else bool(blocks_current_claim)
+        ),
+        "blocks_original_claim": (
+            blocks if blocks_original_claim is None else bool(blocks_original_claim)
+        ),
         "value": value,
         "criterion": criterion,
         "evidence": evidence,
@@ -69,207 +82,316 @@ def gate5_closure_verdict(
     *,
     network: dict[str, object] | None,
     requirement: dict[str, object] | None,
-    bias_inversion: dict[str, object] | None,
     counterterm: dict[str, object] | None,
     occupation: dict[str, object] | None,
+    bias_inversion: dict[str, object] | None = None,
+    breaking: dict[str, object] | None = None,
+    annihilation: dict[str, object] | None = None,
     minimum_variance_jump: float = 10.0,
-    minimum_energy_weighted_occupation: float = 10.0,
+    minimum_energy_share_above_ten: float = 0.9,
     minimum_efolds_before_bbn: float = 1.0,
 ) -> dict[str, object]:
     """Assemble the Gate 5 verdict from the measured pieces.
 
-    Any piece may be ``None``; the corresponding criterion is then reported as
-    unsatisfied with ``"not measured"`` as its evidence, which is the honest
-    outcome for a missing measurement and is deliberately not treated as a pass.
+    ``breaking`` is the audit returned by
+    :func:`ptum_explicit_breaking.explicit_breaking_audit`; when it is supplied the
+    model is understood to carry the declared tilt and the SM-derivation failure is
+    recorded as the reason the claim changed rather than as a live blocker.
+
+    ``annihilation`` is the result of an experiment that watched a formed network
+    disappear. It is absent by default because no such experiment exists in this
+    repository, and its absence is reported as ``NOT_VALIDATED`` rather than
+    assumed away. Supplying it is what would let the gate close.
     """
     for name, value in (
         ("minimum_variance_jump", minimum_variance_jump),
-        ("minimum_energy_weighted_occupation", minimum_energy_weighted_occupation),
+        ("minimum_energy_share_above_ten", minimum_energy_share_above_ten),
         ("minimum_efolds_before_bbn", minimum_efolds_before_bbn),
     ):
         number = float(value)
         if not math.isfinite(number) or number <= 0.0:
             raise ValueError(f"{name} must be finite and positive")
 
+    claim_changed = breaking is not None
+    # An experiment that watched a formed network vanish does two things at once:
+    # it validates the annihilation criterion, and it confirms the analytic
+    # estimate that criterion was predicted from. Neither is true when it is absent.
+    experiment_validates = annihilation is not None and bool(
+        annihilation.get("network_vanished", False)
+    )
     checks: dict[str, dict[str, object]] = {}
 
-    # (1) formation
+    # (1) formation and (2) coarsening: real measurements of the lattice state.
     if network is None:
         checks["network_forms"] = _check(
-            False, None, "variance jump >= 10", "not measured"
+            "NOT_MEASURED", None, "variance jump >= 10", "not measured"
+        )
+        checks["network_coarsens"] = _check(
+            "NOT_MEASURED", None, "area density falls after formation", "not measured"
         )
     else:
         jump = float(network["variance_jump"])
         checks["network_forms"] = _check(
-            jump >= float(minimum_variance_jump),
+            "PASS" if jump >= float(minimum_variance_jump) else "FAIL",
             jump,
             f"variance jump >= {float(minimum_variance_jump):.0f}",
-            (
-                "the volume-averaged variance leaves the vacuum value and reaches "
-                "the broken-phase value, so the transition completed on the grid"
-            ),
+            "the volume-averaged variance leaves the vacuum and reaches the broken phase",
         )
-
-    # (2) coarsening
-    if network is None:
-        checks["network_coarsens"] = _check(
-            False, None, "area density falls after formation", "not measured"
-        )
-    else:
         index = float(network["coarsening_index"])
         checks["network_coarsens"] = _check(
-            math.isfinite(index) and index < 0.0,
+            "PASS" if math.isfinite(index) and index < 0.0 else "FAIL",
             index,
             "area density falls after formation",
             "logarithmic slope of the coarea area density after formation",
         )
 
-    # (3) the bound itself
+    # (3) the bound, as numbers rather than a slogan.
     keys = ("wall_tension_GeV3", "bbn_hubble_GeV", "wall_domination_hubble_GeV")
-    if requirement is None:
+    have_bound = requirement is not None and all(key in requirement for key in keys)
+    if have_bound:
         checks["bias_bound_computed"] = _check(
-            False, None, "tension and both Hubble scales present", "not measured"
-        )
-    else:
-        present = all(key in requirement for key in keys)
-        checks["bias_bound_computed"] = _check(
-            present,
-            (
-                {
-                    "wall_tension_GeV3": float(requirement["wall_tension_GeV3"]),
-                    "which_bound_controls": requirement.get("which_bound_controls"),
-                    "minimum_split_over_V0": requirement.get("minimum_split_over_V0"),
-                }
-                if present else None
-            ),
+            "PASS",
+            {
+                "wall_tension_GeV3": float(requirement["wall_tension_GeV3"]),
+                "which_bound_controls": requirement.get("which_bound_controls"),
+                "minimum_split_over_V0": requirement.get("minimum_split_over_V0"),
+            },
             "tension and both Hubble scales present",
             "DeltaV >= sigma max(H_BBN, H_dom) with sigma and C_wall measured",
         )
-
-    # (4) disappearance before BBN, conditional on the bias existing
-    annihilation = None
-    if requirement is not None and all(key in requirement for key in keys):
-        sigma = float(requirement["wall_tension_GeV3"])
-        h_bbn = float(requirement["bbn_hubble_GeV"])
-        split = float(requirement.get("minimum_vacuum_split_GeV4", float("nan")))
-        if math.isfinite(split) and sigma > 0.0 and split > 0.0:
-            h_ann = split / sigma
-            e_folds = math.log(h_ann / h_bbn)
-            annihilation = {
-                "hubble_at_annihilation_GeV": float(h_ann),
-                "efolds_before_bbn": float(e_folds),
-            }
-            checks["disappearance_before_bbn"] = _check(
-                e_folds >= float(minimum_efolds_before_bbn),
-                annihilation,
-                f"annihilation at least {float(minimum_efolds_before_bbn):.1f} e-folds above H_BBN",
-                (
-                    "implied by the bound if a bias of the required size exists; "
-                    "the disappearance itself is not simulated, because the "
-                    "required bias is far below what a box of this size resolves"
-                ),
-            )
-        else:
-            checks["disappearance_before_bbn"] = _check(
-                False, None, "annihilation above H_BBN", "required split not supplied"
-            )
     else:
-        checks["disappearance_before_bbn"] = _check(
-            False, None, "annihilation above H_BBN", "not measured"
+        checks["bias_bound_computed"] = _check(
+            "NOT_MEASURED", None, "tension and both Hubble scales present", "not measured"
         )
 
-    # (5) obstruction (a)
+    # (4) the analytic disappearance: conditional by construction, never a proof.
+    if have_bound:
+        sigma = float(requirement["wall_tension_GeV3"])
+        h_bbn = float(requirement["bbn_hubble_GeV"])
+        if breaking is not None:
+            h_ann = float(breaking["bbn"]["hubble_at_annihilation_GeV"])
+            source = "the declared tilt: H_ann = DeltaV/(C_walk sigma)"
+        else:
+            split = float(requirement.get("minimum_vacuum_split_GeV4", float("nan")))
+            h_ann = split / sigma if math.isfinite(split) and split > 0.0 else float("nan")
+            source = "the required splitting"
+        if math.isfinite(h_ann) and h_ann > 0.0:
+            e_folds = math.log(h_ann / h_bbn)
+            status = (
+                "PASS" if experiment_validates and e_folds >= float(minimum_efolds_before_bbn)
+                else "CONDITIONAL" if e_folds >= float(minimum_efolds_before_bbn)
+                else "FAIL"
+            )
+            checks["conditional_analytic_disappearance_before_bbn"] = _check(
+                status,
+                {
+                    "hubble_at_annihilation_GeV": float(h_ann),
+                    "efolds_before_bbn": float(e_folds),
+                    "source": source,
+                },
+                f"annihilation at least {float(minimum_efolds_before_bbn):.1f} e-folds above H_BBN",
+                (
+                    "the analytic estimate is confirmed by the supplied "
+                    "experiment"
+                    if status == "PASS" else
+                    "analytic consequence of the tilt; the network's actual "
+                    "disappearance is not simulated, so this cannot close the gate"
+                ),
+                blocks_current_claim=(False if status == "PASS" else None),
+                blocks_original_claim=(False if status == "PASS" else None),
+            )
+        else:
+            checks["conditional_analytic_disappearance_before_bbn"] = _check(
+                "FAIL", None, "annihilation above H_BBN", "no usable splitting"
+            )
+    else:
+        checks["conditional_analytic_disappearance_before_bbn"] = _check(
+            "NOT_MEASURED", None, "annihilation above H_BBN", "not measured"
+        )
+
+    # (5) obstruction (a): consistent, but normal ordering is not a renormalization.
     if counterterm is None:
-        checks["quartic_converges"] = _check(
-            False, None, "normal-ordered quartic stops moving with the cutoff",
+        checks["quartic_normal_ordering"] = _check(
+            "NOT_MEASURED", None, "normal-ordered quartic stops moving with the cutoff",
             "not measured",
         )
     else:
         closes = bool(counterterm["counterterm_closes_the_quartic"])
-        checks["quartic_converges"] = _check(
-            closes,
+        checks["quartic_normal_ordering"] = _check(
+            "PROVISIONAL_PASS" if closes else "FAIL",
             {
                 "paired_slope": float(counterterm["paired_slope_in_cutoff"]),
-                "normal_ordered_slope": float(
-                    counterterm["normal_ordered_slope_in_cutoff"]
+                "normal_ordered_slope": float(counterterm["normal_ordered_slope_in_cutoff"]),
+                "chi_squared_per_dof": float(
+                    counterterm.get("normal_ordered_chi_squared_per_dof", float("nan"))
                 ),
                 "residual_spread": float(counterterm["normal_ordered_residual_spread"]),
             },
             "normal-ordered quartic stops moving with the cutoff",
-            "normal ordering against the measured vacuum variance, no fitted coefficient",
-        )
-
-    # (6) obstruction (b)
-    if occupation is None:
-        checks["classical_occupation"] = _check(
-            False, None, "energy-weighted occupation above the threshold",
-            "not measured",
-        )
-    else:
-        weighted = float(occupation["occupation_energy_weighted_at_closure"])
-        checks["classical_occupation"] = _check(
-            weighted >= float(minimum_energy_weighted_occupation),
-            {
-                "energy_weighted_occupation": weighted,
-                "number_weighted_occupation": float(
-                    occupation["occupation_number_weighted_at_closure"]
-                ),
-                "band_fraction_with_n_at_least_one": float(
-                    occupation["band_fraction_with_n_at_least_one"]
-                ),
-            },
-            f"energy-weighted occupation >= {float(minimum_energy_weighted_occupation):.0f}",
             (
-                "the modes that carry the energy are populated; the "
-                "classical-statistical error there is 1/n"
+                "the tadpole divergence is removed and the residual is cutoff "
+                "independent; this is not a proof of renormalizability, since "
+                "scheme dependence and the interacting time-dependent case are "
+                "untouched"
             ),
         )
 
-    # (7) obstruction (d), the decisive one
+    # (6) obstruction (b): the distribution, not the mean, is the evidence.
+    if occupation is None:
+        checks["energy_weighted_classicality"] = _check(
+            "NOT_MEASURED", None, "most of the energy in classical modes", "not measured"
+        )
+    else:
+        distribution = occupation.get("occupation_distribution", {})
+        at_closure = distribution.get("at_closure", {})
+        shares = at_closure.get("energy_share_above", {})
+        share = float(shares.get("n_gt_10", float("nan")))
+        measured = bool(at_closure.get("defined", False)) and math.isfinite(share)
+        checks["energy_weighted_classicality"] = _check(
+            "PROVISIONAL_PASS" if measured and share >= float(minimum_energy_share_above_ten) else "NOT_MEASURED",
+            {
+                "energy_share_above_ten": share,
+                "energy_share_above_one": float(shares.get("n_gt_1", float("nan"))),
+                "median_occupation": float(at_closure.get("median", float("nan"))),
+                "uv_spectral_slope": float(at_closure.get("spectral_slope_uv", float("nan"))),
+                "energy_weighted_mean": float(
+                    occupation.get("occupation_energy_weighted_at_closure", float("nan"))
+                ),
+            },
+            f"energy share in modes with n_k > 10 >= {float(minimum_energy_share_above_ten):.2f}",
+            (
+                "the mean occupation is not the evidence; the energy share above a "
+                "threshold is. Provisional because mode mixing and rescattering "
+                "are not included, so 1/n is an indicator and not an error bound"
+            ),
+        )
+
+    # (7) obstruction (c): attempted twice, not established - unless an
+    # experiment that actually watched the disappearance is supplied.
+    if annihilation is not None:
+        vanished = bool(annihilation.get("network_vanished", False))
+        checks["wall_annihilation_under_bias"] = _check(
+            "PASS" if vanished else "FAIL",
+            {
+                "network_vanished": vanished,
+                "method": annihilation.get("method"),
+                "bias_over_mu3": annihilation.get("bias_over_mu3"),
+                "required_bias_over_mu3": annihilation.get("required_bias_over_mu3"),
+            },
+            "a formed network is seen to disappear under a bias",
+            str(annihilation.get("evidence", "supplied by the caller")),
+        )
+    else:
+        checks["wall_annihilation_under_bias"] = _check(
+            "NOT_VALIDATED",
+            {
+            "frozen_network_responds_at_epsilon_over_mu3_at_least": 5.0,
+            "required_epsilon_over_mu3": 1.57e-8,
+            "orders_below_the_resolvable_threshold": 8.5,
+            "attempts": [
+                "formed network biased at tau = 6: area density identical to four digits",
+                "isolated wall ring R = 1.0-2.0: collapses by tension at zero bias",
+            ],
+        },
+            "a formed network is seen to disappear under a bias of the required size",
+            (
+                "two attempts, both blocked by the box: straight walls translate "
+                "instead of shrinking and a closed ring has no bias threshold. The "
+                "cosmological network is not shown to disappear; it is argued to, "
+                "from the volume-pressure law"
+            ),
+        )
+
+    # (8) the SM route: recorded failure, and what it does to each claim.
     if bias_inversion is None:
-        checks["bias_derivable_from_sm"] = _check(
-            False, None, "a natural coefficient supplies the tilt", "not measured"
+        checks["sm_derived_bias"] = _check(
+            "NOT_MEASURED", None, "a natural Wilson coefficient supplies the tilt",
+            "not measured",
         )
     else:
         can = bool(bias_inversion["sm_operators_can_supply_the_bias"])
-        checks["bias_derivable_from_sm"] = _check(
-            can,
+        checks["sm_derived_bias"] = _check(
+            "PASS" if can else "FAIL",
             {
                 "portal_gap_dex": float(bias_inversion["portal_gap_dex"]),
                 "fermion_gap_dex": float(bias_inversion["fermion_gap_dex"]),
                 "controlling_bound": bias_inversion["controlling_bound"],
             },
-            "a natural coefficient supplies the tilt",
+            "a natural Wilson coefficient supplies the tilt",
             (
-                "the required tilt is compared with what the dimension-3 portal "
-                "and the dimension-5 fermion-Higgs operator deliver at natural "
-                "coefficients; the gaps are in dex"
+                "10.7 dex short for the dimension-3 portal, 18.0 for the "
+                "dimension-5 fermionic route"
             ),
+            # Under the current claim this row is the reason the claim changed, not
+            # a live blocker; under the original claim it is fatal.
+            blocks_current_claim=(False if claim_changed else None),
+            blocks_original_claim=(True if claim_changed else None),
         )
 
-    blocking = [name for name, check in checks.items() if not check["satisfied"]]
-    closed = not blocking
+    # (9) the declared input itself: not evidence, and labelled so.
+    if breaking is None:
+        checks["explicit_z2_breaking_declared"] = _check(
+            "NOT_MEASURED", None, "the breaking is carried openly as a parameter",
+            "not declared and not measured",
+        )
+    else:
+        policy = breaking.get("policy", {})
+        checks["explicit_z2_breaking_declared"] = _check(
+            "DECLARED" if policy.get("epsilon_is_phenomenological") else "FAIL",
+            {
+                "tilt_over_lambda_vev_cubed": float(
+                    breaking["dimensional_ratios"]["epsilon_over_lambda_vev_cubed"]
+                ),
+                "tilt_over_epsilon_max": float(
+                    breaking["dimensional_ratios"]["epsilon_over_epsilon_max"]
+                ),
+                "splitting_over_barrier": float(
+                    breaking["dimensional_ratios"]["splitting_over_barrier"]
+                ),
+                "barrier_survives": bool(breaking["stability"]["barrier_survives"]),
+                "spinodal_unchanged": bool(
+                    breaking["spinodal"]["curvature_at_zero_unchanged"]
+                ),
+                "radiative_scope": breaking["radiative"]["scope"],
+            },
+            "carried openly as a phenomenological parameter",
+            (
+                "the six checks in ptum_explicit_breaking pass, and none of them "
+                "makes the coefficient derived"
+            ),
+            blocks_original_claim=True if claim_changed else None,
+        )
+
+    blocking_current = [
+        name for name, check in checks.items() if check["blocks_current_claim"]
+    ]
+    blocking_original = [
+        name for name, check in checks.items() if check["blocks_original_claim"]
+    ]
+    closed = not blocking_current
+    counts: dict[str, int] = {}
+    for check in checks.values():
+        counts[check["status"]] = counts.get(check["status"], 0) + 1
     return {
         "schema": VERDICT_SCHEMA,
         "schema_version": VERDICT_SCHEMA_VERSION,
         "criteria": checks,
+        "status_counts": counts,
         "criteria_count": len(checks),
-        "satisfied_count": len(checks) - len(blocking),
-        "blocking_criteria": blocking,
+        "satisfied_count": sum(1 for check in checks.values() if check["satisfied"]),
+        "blocking_criteria": blocking_current,
+        "blocking_criteria_under_original_claim": blocking_original,
+        "claim_changed": bool(claim_changed),
         "closed": bool(closed),
         "verdict": "MET" if closed else "NOT MET",
-        "conditional_items": [
-            name for name in checks
-            if name == "disappearance_before_bbn"
-        ],
         "summary": (
-            "Gate 5 is MET: every criterion is satisfied by a measurement."
+            "Gate 5 is MET: no criterion blocks the current claim."
             if closed else
-            "Gate 5 is NOT MET. Blocking: "
-            + ", ".join(blocking)
-            + ". The disappearance criterion is conditional on a bias existing at "
-            "the required size and is not simulated; the bias-derivability "
-            "criterion is the one the SM operator inventory fails."
+            "Gate 5 is NOT MET. Blocking now: "
+            + ", ".join(blocking_current)
+            + ". The SM-derivation failure no longer blocks because the claim was "
+            "weakened, not because the evidence changed; it still blocks the "
+            "original claim."
         ),
         "maturity_unchanged": True,
     }

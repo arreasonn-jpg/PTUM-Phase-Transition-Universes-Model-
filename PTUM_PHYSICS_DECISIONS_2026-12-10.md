@@ -217,7 +217,7 @@ independent attempts. The full numbers are in
 |---|---|
 | (a) subtracted quartic does not converge | **closed**: it is a missing tadpole counterterm. Paired slope +1.564 in the cutoff, normal-ordered +0.009, residual spread 8.2 %, `δλ = −6λV₀` measured |
 | (b) `n_k ≫ 1` only on a bounded band | **closed to a stated accuracy**: the energy-weighted occupation is 45.2, so the classical-statistical error in the modes that carry the energy is 2.2 % |
-| (c) disappearance cannot be simulated | **not closable here**: a frozen network in a periodic box translates instead of shrinking (area density identical to four digits at `ε = 24 μ³`), and an isolated ring collapses by tension with no bias at all. The required bias is fourteen orders below the resolvable threshold |
+| (c) disappearance cannot be simulated | **not closable here**: a frozen network in a periodic box translates instead of shrinking (area density identical to four digits at `ε = 24 μ³`), and an isolated ring collapses by tension with no bias at all. The required bias is eight to nine orders below the resolvable threshold |
 | (d) the bias cannot be derived from SM operators | **open, and decisive**: 10.7 dex (dimension-3 portal) and 18.0 dex (dimension-5 fermion route) |
 
 **Seven criteria, one blocking.** `ptum_gate5_closure.gate5_closure_verdict` returns

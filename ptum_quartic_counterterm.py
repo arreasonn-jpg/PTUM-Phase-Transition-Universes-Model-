@@ -143,6 +143,9 @@ def quartic_counterterm_scan(
                 "paired_quartic_stderr": float(lam / 4.0 * paired_err),
                 "normal_ordered_quartic_over_lambda4": float(lam / 4.0 * ordered_mean),
                 "normal_ordered_quartic_stderr": float(lam / 4.0 * ordered_err),
+                "normal_ordered_relative_stderr": float(
+                    ordered_err / ordered_mean if ordered_mean != 0.0 else float("nan")
+                ),
                 "delta_lambda_over_lambda": float(-6.0 * v0_mean),
                 "delta_mass_squared": float(-3.0 * lam * v0_mean),
             }
@@ -157,13 +160,23 @@ def quartic_counterterm_scan(
     ordered_slope = slope("normal_ordered_quartic_over_lambda4")
     ordered_values = np.array([row["normal_ordered_quartic_over_lambda4"] for row in rows])
     ordered_errors = np.array([row["normal_ordered_quartic_stderr"] for row in rows])
-    weighted_mean = float(np.average(ordered_values, weights=1.0 / ordered_errors**2))
+    weights = 1.0 / ordered_errors**2
+    weighted_mean = float(np.average(ordered_values, weights=weights))
+    weighted_mean_stderr = float(np.sqrt(1.0 / float(np.sum(weights))))
     residual_spread = float(
         np.max(np.abs(ordered_values - weighted_mean) / weighted_mean)
     )
+    # The constancy of the normal-ordered value is a statistical statement, so it
+    # is tested as one: chi^2 against the weighted mean with N-1 degrees of
+    # freedom. A spread quoted without its errors would be unreadable, since the
+    # per-grid errors below are a few per cent and the point is that they overlap.
+    chi_squared = float(np.sum(((ordered_values - weighted_mean) / ordered_errors) ** 2))
+    dof = len(rows) - 1
+    chi_squared_per_dof = chi_squared / dof if dof > 0 else float("nan")
     closes = bool(
         abs(ordered_slope) < 0.25
         and residual_spread < 0.5
+        and chi_squared_per_dof < 2.0
         and abs(paired_slope) > 0.3
     )
     return {
@@ -176,7 +189,17 @@ def quartic_counterterm_scan(
         "paired_slope_in_cutoff": paired_slope,
         "normal_ordered_slope_in_cutoff": ordered_slope,
         "normal_ordered_weighted_mean": weighted_mean,
+        "normal_ordered_weighted_mean_stderr": weighted_mean_stderr,
         "normal_ordered_residual_spread": residual_spread,
+        "normal_ordered_chi_squared": chi_squared,
+        "normal_ordered_chi_squared_per_dof": chi_squared_per_dof,
+        "uncertainty_definition": (
+            "per-grid errors are the standard error of the mean over "
+            "n_realizations (sample standard deviation divided by sqrt(R)), in "
+            "the same units as the quoted value; the constancy test is chi^2 "
+            "against the inverse-variance weighted mean with N-1 degrees of "
+            "freedom"
+        ),
         "counterterm_form": "delta_m2 = -3 lambda V_0, delta_lambda = -6 lambda V_0",
         "counterterm_closes_the_quartic": closes,
         "policy": {

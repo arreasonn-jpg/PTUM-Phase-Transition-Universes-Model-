@@ -280,6 +280,84 @@ def postspinodal_occupation(
     occupation_number_weighted = float(np.mean(n_at_closure[finite]))
     band_fraction_classical = float(np.mean(n_at_closure[finite] >= 1.0))
 
+    # A mean is not a distribution. The classical-statistical question is what
+    # fraction of the *energy* sits in modes that are already classical, so the
+    # energy share above several thresholds is measured rather than inferred, and
+    # the percentiles of the tracked grid are reported alongside.
+    def energy_shares(n_values: np.ndarray, mask: np.ndarray) -> dict[str, float]:
+        weight = k_values[mask] ** 2 * omega[mask] * n_values[mask]
+        total = float(np.sum(weight))
+        if total <= 0.0:
+            return {key: float("nan") for key in ("n_gt_1", "n_gt_10", "n_gt_100")}
+        return {
+            f"n_gt_{int(threshold)}": float(
+                np.sum(weight[n_values[mask] > threshold]) / total
+            )
+            for threshold in (1.0, 10.0, 100.0)
+        }
+
+    def distribution_at(index: int) -> dict[str, object]:
+        values = occupation[:, index]
+        local_mask = np.isfinite(values) & (values > 0.0)
+        if np.count_nonzero(local_mask) < 2:
+            return {"defined": False}
+        local_scale = float(np.interp(
+            times[index], np.asarray(background["tau"]), background["scale_factor"]
+        ))
+        local_mass = float(np.interp(
+            times[index],
+            np.asarray(background["tau"]),
+            background["fluctuation_mass_sq_over_mu2"],
+        ))
+        local_omega = np.sqrt(
+            np.maximum(k_values**2 / local_scale**2 + local_mass, 0.0)
+        )
+        ordered = np.sort(values[local_mask])
+        weight = k_values[local_mask] ** 2 * local_omega[local_mask] * values[local_mask]
+        total = float(np.sum(weight))
+        shares = {
+            f"n_gt_{int(threshold)}": float(
+                np.sum(
+                    k_values[local_mask] ** 2 * local_omega[local_mask]
+                    * values[local_mask] * (values[local_mask] > threshold)
+                ) / total
+            )
+            if total > 0.0 else float("nan")
+            for threshold in (1.0, 10.0, 100.0)
+        }
+        return {
+            "defined": True,
+            "tau_over_mu": float(times[index]),
+            "percentiles": {
+                f"p{int(p)}": float(np.percentile(ordered, p))
+                for p in (10, 25, 50, 75, 90)
+            },
+            "median": float(np.percentile(ordered, 50)),
+            "energy_share_above": shares,
+            "spectral_slope_uv": float(
+                np.polyfit(
+                    np.log(k_values[local_mask][-3:]),
+                    np.log(weight[-3:]),
+                    1,
+                )[0]
+            ) if np.count_nonzero(local_mask) >= 3 else float("nan"),
+        }
+
+    distribution = distribution_at(closure_index)
+    stability_times = [closure_index]
+    # Not `fraction`: that name already holds the mode energy fraction above, and
+    # reusing it here silently overwrote it with 0.5 (caught by the energy-budget
+    # test, which is why that test exists).
+    for span_fraction in (0.25, 0.5):
+        candidate = closure_index + int(
+            round(span_fraction * (times.size - 1 - closure_index))
+        )
+        if candidate < times.size and candidate not in stability_times:
+            stability_times.append(candidate)
+    time_stability = [
+        distribution_at(index) for index in stability_times
+    ]
+
     late_n = occupation[:, -1]
     late_finite = np.isfinite(late_n)
     late_energy = 0.0
@@ -315,6 +393,19 @@ def postspinodal_occupation(
         "occupation_energy_weighted_at_closure": occupation_energy_weighted,
         "occupation_number_weighted_at_closure": occupation_number_weighted,
         "band_fraction_with_n_at_least_one": band_fraction_classical,
+        "occupation_distribution": {
+            "at_closure": distribution,
+            "time_stability": time_stability,
+            "percentile_weighting": "equal weight over the tracked k grid",
+            "energy_share_weighting": "k^2 omega, the same spectral weight as the energy integral",
+            "ir_cutoff_over_mu": float(np.min(k_values)),
+            "uv_note": (
+                "The spectral slope is fitted on the three largest tracked k. A "
+                "strongly negative slope means the energy is negligible in the UV "
+                "after vacuum subtraction, which is the statement the classical "
+                "description needs."
+            ),
+        },
         "mode_energy_fraction_at_closure": fraction,
         "mode_energy_fraction_at_end": late_fraction,
         "growth_after_closure": growth_after_closure,

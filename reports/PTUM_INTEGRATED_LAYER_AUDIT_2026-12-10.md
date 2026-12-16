@@ -615,8 +615,8 @@ This fails differently: the ring collapses under its own tension at *zero* bias 
 the thin ring at R = 1.0 dissolves into a non-collapsing configuration. A single loop has no bias
 threshold, so the experiment cannot calibrate the `ΔV ≳ σH` law.
 
-Both failures are the same physics: the required bias, `ε = 4.4e28 GeV³ = 4.4e-11 μ³`, is fourteen
-orders below the threshold at which a box of this size responds, because the law acts on
+Both failures are the same physics: the required bias, `ε = 4.4e28 GeV³ = 1.57e-8 μ³`, is eight to
+nine orders below the threshold at which a box of this size responds (5–20 μ³), because the law acts on
 horizon-scale curvature and the box holds box-scale curvature. The criterion therefore stays
 **conditional**, and is labelled so in the verdict object.
 
@@ -645,3 +645,85 @@ change it. Either PTUM carries an explicit breaking in the ψ sector at `≈1e-1
 the wall-domination problem stands, or the dimension-5 route is dropped from D1 and the gate is
 rewritten to say the breaking is an input. Choosing among those three is a physics decision, not a
 measurement, and this audit does not make it.
+
+**Correction, same day.** §11.4 said the required bias is "fourteen orders" below the threshold at
+which the box responds. That was a units slip: `ε = 4.4e28 GeV³` is `1.57e-8 μ³` with
+`μ = 1.41e12 GeV`, not `4.4e-11 μ³` (which is the value of the *dimensionless* ratio
+`ε/(λ v³)`). Against a response threshold of 5–20 μ³ the shortfall is **eight to nine orders**, and
+the sentence has been corrected rather than left standing. Slips #4 and #5 in this programme were
+of the same family and are recorded in §11.4's step list: a length computed with an extra factor of
+`μ`, and a seed displacement labelled `over_mu` while carrying GeV.
+
+### 11.5 Response to review: statuses, distributions, and the declared breaking
+
+Four points were raised against §11.4, all of them correct, and all four changed the work.
+
+**(a) The error bars were unreadable as reported.** The table quoted `1.55e-4 ± 0.09e-4` and the
+prose dropped the exponent, which reads as an uncertainty 500 times the value. The errors are the
+standard error of the mean over 32 realizations (sample standard deviation over `√R`), and they are
+**6–12 % of the value**: 9.2e-6, 1.3e-5, 1.4e-5, 1.7e-5. The module now returns
+`normal_ordered_relative_stderr` and an `uncertainty_definition`, and the constancy test is a
+`χ²` against the inverse-variance weighted mean instead of an eyeballed spread:
+
+`weighted mean = 1.6284e-4 ± 6.2e-6`, **`χ²/dof = 0.93`** across `N = 8, 16, 24, 32`.
+
+A `χ²/dof` of 0.93 means the four values are statistically indistinguishable: the scatter is exactly
+what the errors predict. That is a stronger statement than the 8.2 % spread and it is the one the
+verdict now uses, together with `|slope| < 0.25`. The status remains **PROVISIONAL_PASS**, because
+normal ordering against the measured variance is not a renormalization proof: reference-state
+dependence, scheme dependence of the finite parts, the interacting time-dependent case and
+`δλ/λ = −1.74` at `32³` are all still open, and the last of those says the quartic is strongly
+cutoff dependent on these lattices.
+
+**(b) The mean occupation was doing too much work.** It was: the median occupation is **2.74** and
+`p10 = 6.7e-4`, so half the tracked grid is not classical at all. What carries the physics is where
+the energy sits, and `ptum_postspinodal_occupation` now reports it:
+
+| statistic | value |
+|---|---|
+| `p10 / p25 / median / p75 / p90` | 6.7e-4 / 0.012 / 2.74 / 3.3e3 / 2.7e4 |
+| energy share in `n_k > 1` | **0.9999** |
+| energy share in `n_k > 10` | **0.9988** |
+| energy share in `n_k > 100` | 0.9988 |
+| UV spectral slope (three largest `k`) | −3.51 |
+| stability at `τ = 35.2 / 50.2` | share `> 10`: 1.000 / 1.000 |
+
+So 99.9 % of the energy is in modes with `n_k > 10`. The criterion in the verdict is that share,
+not `1/n̄`, and `1/n̄` is described as an indicator rather than an error bound for all observables.
+Status **PROVISIONAL_PASS**, since mode mixing and rescattering are still absent.
+
+**(c) Two failed experiments are not two independent proofs.** Accepted: both failures trace to the
+same box-scale curvature limitation, so they are one diagnosis with two symptoms. The criterion is
+renamed `conditional_analytic_disappearance_before_bbn` and its status is **CONDITIONAL**;
+`wall_annihilation_under_bias` is its own criterion with status **NOT_VALIDATED**, carrying both
+attempts in its value. The verdict can only close if a caller supplies an experiment that watched a
+formed network vanish, and a test fabricates exactly that to prove the object can return MET.
+
+**(d) The breaking is now declared, not derived.** `ptum_explicit_breaking.py` implements
+`V_total = V_PTUM − ε_ψ ψ` with `ε_ψ` a phenomenological parameter and runs the six checks:
+
+| check | result |
+|---|---|
+| minima | `ΔV = 2εv` to 1e-6; minimum shift `7.0e-12` of `v`; `+` well favoured |
+| stability | barrier survives; `ε/ε_max = 3.6e-11`, with `ε_max = 1.217e39 GeV³` and death confirmed at `1.01 ε_max` |
+| spinodal | growth rate `7.089 μ` unchanged; unstable-point displacement `9.9e-8` of the seed |
+| radiative | **no additive one-loop correction** (`V_1'` is odd); `δm²/m²`, `δλ/λ` leading-log only, scope labelled |
+| BBN | `H_ann = 295.2 GeV`, 58.5 e-folds above `H_BBN`, `ε/ε_min = 2.7e25` |
+| cross-check | tension and `H_ann` agree with `ptum_domain_wall_bias` to machine precision |
+
+The dimensionless ratios are the honest way to state the size, and they differ by orders from the
+"1e-10 of the barrier" phrasing: `ΔV/V_barrier = 1.11e-10`, but `ε/(λ v³) = 1.39e-11`,
+`ε/ε_max = 3.61e-11` and `ε/m³ = 4.40e-11`.
+
+**The verdict object, rewritten with the agreed vocabulary** (`ptum_gate5_closure`, now schema v2):
+`PASS` ×3, `PROVISIONAL_PASS` ×2, `CONDITIONAL` ×1, `NOT_VALIDATED` ×1, `FAIL` ×1, `DECLARED` ×1.
+`blocking_criteria = [conditional_analytic_disappearance_before_bbn, wall_annihilation_under_bias]`
+and `blocking_criteria_under_original_claim` additionally holds `sm_derived_bias` and
+`explicit_z2_breaking_declared`. **Gate 5 remains NOT MET**, and the SM-derivation failure stops
+blocking only because the claim was weakened — which the object states in words rather than by
+dropping the row.
+
+**One bug worth recording.** The distribution code used `for fraction in (0.25, 0.5)`, which rebound
+the name holding the mode energy fraction and silently set it to 0.5. The energy-budget test caught
+it immediately; the loop variable is now `span_fraction` and the reason is in a comment. Suite
+432 → 454 passed, 3 skipped.

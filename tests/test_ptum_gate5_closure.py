@@ -8,6 +8,7 @@ import numpy as np
 import pytest
 
 from ptum_bias_scan import invert_requirement
+from ptum_explicit_breaking import explicit_breaking_audit
 from ptum_gate5_closure import gate5_closure_verdict
 from ptum_lattice_ensemble import seed_lattice_configuration
 from ptum_postspinodal_occupation import (
@@ -41,77 +42,125 @@ def pieces():
         PTUMParameters(V0=1.0e56), phi_over_phi_c=1.003
     )
     occupation = postspinodal_occupation(background, k_over_mu=K_VALUES)
+    tilt = float(requirement["minimum_vacuum_split_GeV4"]) / (2.0 * network["vev_GeV"])
+    breaking = explicit_breaking_audit(params, epsilon=tilt)
     return {
         "network": network,
         "requirement": requirement,
         "bias_inversion": inversion,
         "counterterm": counterterm,
         "occupation": occupation,
+        "breaking": breaking,
     }
 
 
-def test_six_of_seven_criteria_are_measured_and_pass(pieces):
-    """The verdict is MET except for one criterion, and it is named.
+def test_the_statuses_match_the_agreed_table(pieces):
+    """Each criterion carries the status the review assigned to it.
 
-    Formation, coarsening, the computed bound, the conditional disappearance, the
-    counterterm and the classical occupation all pass. The bias-derivability
-    criterion fails, so the gate stays NOT MET with a single blocking item rather
-    than a vague list.
+    Three pass outright, two are provisional because the measurement is necessary
+    but not sufficient, one is conditional, one is not validated, one fails, and
+    the declared parameter is labelled as a declaration rather than evidence.
     """
     verdict = gate5_closure_verdict(**pieces)
+    statuses = {name: check["status"] for name, check in verdict["criteria"].items()}
+    assert statuses == {
+        "network_forms": "PASS",
+        "network_coarsens": "PASS",
+        "bias_bound_computed": "PASS",
+        "conditional_analytic_disappearance_before_bbn": "CONDITIONAL",
+        "quartic_normal_ordering": "PROVISIONAL_PASS",
+        "energy_weighted_classicality": "PROVISIONAL_PASS",
+        "wall_annihilation_under_bias": "NOT_VALIDATED",
+        "sm_derived_bias": "FAIL",
+        "explicit_z2_breaking_declared": "DECLARED",
+    }
     assert verdict["verdict"] == "NOT MET"
     assert verdict["closed"] is False
-    assert verdict["blocking_criteria"] == ["bias_derivable_from_sm"]
-    assert verdict["satisfied_count"] == 6
-    assert verdict["criteria_count"] == 7
-    for name in (
-        "network_forms",
-        "network_coarsens",
-        "bias_bound_computed",
-        "disappearance_before_bbn",
-        "quartic_converges",
-        "classical_occupation",
-    ):
-        assert verdict["criteria"][name]["satisfied"] is True
-    assert verdict["maturity_unchanged"] is True
+    assert set(verdict["blocking_criteria"]) == {
+        "conditional_analytic_disappearance_before_bbn",
+        "wall_annihilation_under_bias",
+    }
+    assert verdict["status_counts"]["PROVISIONAL_PASS"] == 2
 
 
-def test_the_verdict_flips_when_the_bias_becomes_derivable(pieces):
-    """A fabricated successful bias flips the verdict to MET.
+def test_changing_the_claim_is_recorded_not_hidden(pieces):
+    """The SM failure stops blocking only because the claim was weakened.
 
-    This is the guard against a verdict function that cannot say anything but
-    NOT MET: the only thing standing between the gate and MET is the operator
-    inventory, so supplying a viable coefficient must close it.
+    Under the original gate text the derivation was the point, so the same object
+    must still list it as blocking there, together with the declared parameter.
+    """
+    verdict = gate5_closure_verdict(**pieces)
+    assert verdict["claim_changed"] is True
+    assert verdict["criteria"]["sm_derived_bias"]["status"] == "FAIL"
+    assert verdict["criteria"]["sm_derived_bias"]["blocks_current_claim"] is False
+    assert verdict["criteria"]["sm_derived_bias"]["blocks_original_claim"] is True
+    assert "sm_derived_bias" in verdict["blocking_criteria_under_original_claim"]
+    assert "explicit_z2_breaking_declared" in verdict["blocking_criteria_under_original_claim"]
+    assert "weakened" in verdict["summary"]
+
+
+def test_an_annihilation_experiment_can_close_the_gate(pieces):
+    """The verdict is not welded shut: supplying the missing experiment flips it.
+
+    With the declared breaking and an experiment that watched a formed network
+    vanish, nothing blocks the current claim. This is what the gate is waiting
+    for, and the test fixes the shape of the evidence that would close it.
     """
     fabricated = copy.deepcopy(pieces)
-    fabricated["bias_inversion"]["sm_operators_can_supply_the_bias"] = True
-    verdict = gate5_closure_verdict(**fabricated)
+    verdict = gate5_closure_verdict(
+        **fabricated,
+        annihilation={
+            "network_vanished": True,
+            "method": "expanding box, bias switched on after formation",
+            "bias_over_mu3": 1.6e-8,
+            "required_bias_over_mu3": 1.6e-8,
+            "evidence": "area density falls to zero after the ramp",
+        },
+    )
+    assert verdict["criteria"]["wall_annihilation_under_bias"]["status"] == "PASS"
+    assert verdict["blocking_criteria"] == []
     assert verdict["verdict"] == "MET"
     assert verdict["closed"] is True
-    assert verdict["blocking_criteria"] == []
+
+    failing = gate5_closure_verdict(
+        **fabricated, annihilation={"network_vanished": False}
+    )
+    assert failing["verdict"] == "NOT MET"
 
 
-def test_missing_measurements_never_pass(pieces):
+def test_missing_measurements_never_pass():
     """An absent piece is reported as unsatisfied, not as a silent default."""
     verdict = gate5_closure_verdict(
-        network=None, requirement=None, bias_inversion=None,
-        counterterm=None, occupation=None,
+        network=None, requirement=None, counterterm=None, occupation=None
     )
     assert verdict["verdict"] == "NOT MET"
-    assert len(verdict["blocking_criteria"]) == 7
-    for check in verdict["criteria"].values():
+    for name, check in verdict["criteria"].items():
+        if name == "wall_annihilation_under_bias":
+            continue
+        assert check["status"] == "NOT_MEASURED"
         assert check["satisfied"] is False
-        assert check["evidence"] == "not measured"
+    assert verdict["claim_changed"] is False
 
 
-def test_annihilation_is_placed_relative_to_bbn(pieces):
-    """The conditional disappearance sits tens of e-folds above H_BBN."""
+def test_the_conditional_disappearance_is_placed_relative_to_bbn(pieces):
+    """The analytic statement sits dozens of e-folds above H_BBN and says so."""
     verdict = gate5_closure_verdict(**pieces)
-    annihilation = verdict["criteria"]["disappearance_before_bbn"]["value"]
-    assert annihilation["hubble_at_annihilation_GeV"] > 100.0
-    assert annihilation["efolds_before_bbn"] > 50.0
-    assert verdict["conditional_items"] == ["disappearance_before_bbn"]
-    assert "not simulated" in verdict["criteria"]["disappearance_before_bbn"]["evidence"]
+    check = verdict["criteria"]["conditional_analytic_disappearance_before_bbn"]
+    assert check["status"] == "CONDITIONAL"
+    assert check["value"]["hubble_at_annihilation_GeV"] > 100.0
+    assert check["value"]["efolds_before_bbn"] > 50.0
+    assert "not simulated" in check["evidence"]
+    assert check["value"]["source"].startswith("the declared tilt")
+
+
+def test_the_classicality_check_uses_the_energy_share_not_the_mean(pieces):
+    """The mean occupation is reported but the energy share decides."""
+    verdict = gate5_closure_verdict(**pieces)
+    check = verdict["criteria"]["energy_weighted_classicality"]
+    assert check["status"] == "PROVISIONAL_PASS"
+    assert check["value"]["energy_share_above_ten"] > 0.9
+    assert check["value"]["median_occupation"] < 10.0
+    assert check["value"]["uv_spectral_slope"] < -1.0
 
 
 def test_verdict_validates_its_thresholds(pieces):

@@ -157,3 +157,32 @@ def test_energy_weighted_occupation_is_the_classicality_statistic(occupation):
         1.0 / weighted, rel=1e-12
     )
     assert 0.0 < occupation["band_fraction_with_n_at_least_one"] <= 1.0
+
+
+def test_occupation_distribution_reports_energy_shares(occupation):
+    """A mean is not a distribution: the energy share above a threshold is.
+
+    The measured claim is that the modes carrying the energy are classical, which
+    is a statement about where the energy sits, not about the average occupation.
+    The percentiles are ordered, the shares are nested, and the UV spectral slope
+    is strongly negative so the high-k modes contribute nothing after subtraction.
+    """
+    distribution = occupation["occupation_distribution"]
+    at_closure = distribution["at_closure"]
+    assert at_closure["defined"] is True
+    shares = at_closure["energy_share_above"]
+    assert shares["n_gt_10"] > 0.9
+    assert shares["n_gt_1"] >= shares["n_gt_10"] >= shares["n_gt_100"]
+    assert at_closure["median"] < occupation["occupation_number_weighted_at_closure"]
+    assert at_closure["spectral_slope_uv"] < -1.0
+
+    percentiles = at_closure["percentiles"]
+    ordered = [percentiles[key] for key in ("p10", "p25", "p50", "p75", "p90")]
+    assert ordered == sorted(ordered)
+    assert percentiles["p50"] == pytest.approx(at_closure["median"])
+
+    stability = distribution["time_stability"]
+    assert len(stability) >= 2
+    assert all(entry["defined"] for entry in stability)
+    assert stability[0]["tau_over_mu"] == pytest.approx(occupation["closure_tau"])
+    assert distribution["ir_cutoff_over_mu"] == pytest.approx(float(np.min(occupation["k_over_mu"])))
