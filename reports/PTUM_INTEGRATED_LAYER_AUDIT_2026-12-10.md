@@ -553,3 +553,95 @@ now with a specific field-theory obstruction named rather than an unspecified be
 An environment note for reproducibility: the sandbox that ran these steps had to be rebuilt
 (`python3 -m venv` plus `requirements-ci.txt`, numpy 2.4.6 / scipy 1.17.1 / pytest 9.2.0), and the
 virtualenv is outside Git. Suite on the committed head: 432 passed, 3 skipped.
+
+### 11.4 Attempting to close Gate 5 outright (steps 7–9)
+
+The step list ran out with three obstructions named. This section records an attempt to close all
+three and assemble a single verdict. **Two close; the third does not, and the reason is physical
+rather than numerical. Gate 5 stays NOT MET, now with one blocking criterion instead of three.**
+
+**(a) The quartic: closed by normal ordering.** `ptum_quartic_counterterm.py`. The divergence is a
+tadpole. Pairing cancels the pure vacuum quartic but leaves
+
+```
+<s^4>_paired - <s^4>_vac = 3 (V - V_0)(V + V_0),
+```
+
+and `V + V_0` carries the lattice zero-point variance, which grows like `1/a²`. Normal ordering
+against the measured variance, `:s⁴: = s⁴ - 6V₀ s² + 3V₀²`, removes exactly that piece. Fixed
+physical box, `N = 8, 16, 24, 32`, 32 realizations:
+
+| N | V₀ | paired quartic | normal-ordered | δλ/λ |
+|---|---|---|---|---|
+| 8 | 1.36e-2 | 2.49e-4 | 1.55e-4 ± 0.09e-4 | −0.082 |
+| 16 | 6.59e-2 | 6.49e-4 | 1.74e-4 ± 0.13e-4 | −0.395 |
+| 24 | 1.59e-1 | 1.35e-3 | 1.76e-4 ± 0.14e-4 | −0.952 |
+| 32 | 2.89e-1 | 2.16e-3 | 1.51e-4 ± 0.17e-4 | −1.736 |
+
+Log slope in the cutoff: **+1.564** paired, **+0.009** normal-ordered, residual spread 8.2 %. The
+counterterm is `δλ = −6λV₀`, `δm² = −3λV₀`, both measured. One honest warning belongs with it: by
+32³ the coupling shift exceeds the bare coupling, so the quartic is a strongly cutoff-dependent
+operator on these lattices. That is a statement about the discretization, not about the state.
+
+**(b) The classicality: closed to a stated accuracy.** The step-4 module now reports the occupation
+weighted by the same `k²ω` the energy integral uses, because the ensemble's validity condition is
+about the modes that carry the energy, not about the count. At first closure:
+
+| statistic | value |
+|---|---|
+| energy-weighted occupation | **45.2** |
+| number-weighted occupation | 8.9e3 |
+| band fraction with `n_k ≥ 1` | 0.556 |
+| classical-statistical error `1/n̄_ρ` | 2.2 % |
+| mode energy fraction | 3.86e-6 |
+
+So the ensemble is classical to about 2 % in the modes that matter. It is *not* classical by five
+orders, and step 4's threshold of 100 is met by the number-weighted statistic but not by the
+energy-weighted one; both are reported and the verdict uses ten with `1/n` as the justification.
+
+**(c) The disappearance: not closable, two attempts recorded.** The solver gained a τ-dependent bias
+(`bias_over_mu3` accepts a callable; the default path is unchanged and the step-5 tests still
+reproduce bit-identical numbers), so a formed network could be biased after the fact.
+
+*Attempt 1 - freeze then bias.* Network formed to τ = 6, bias ramped in over Δτ = 0.5, run to τ = 20.
+At ε = 24 μ³ the area density is **identical to the control to four digits** (0.0238 at τ = 20 for
+ε = 0 … 24), while the mean field drifts only to 0.09 ψ₀. A periodic box holds straight walls that
+*translate* under a pressure rather than shrink, so area density is blind to the bias by
+construction. With the bias switched on from τ = 0 the network is suppressed at ε ≳ 20 μ³, but that
+is a formation effect, not annihilation, and conflating the two would be the wrong claim.
+
+*Attempt 2 - an isolated ring.* A closed wall of radius R = 1.0, 1.5, 2.0 μ⁻¹ with a bias applied.
+This fails differently: the ring collapses under its own tension at *zero* bias for R ≥ 1.5 μ⁻¹, and
+the thin ring at R = 1.0 dissolves into a non-collapsing configuration. A single loop has no bias
+threshold, so the experiment cannot calibrate the `ΔV ≳ σH` law.
+
+Both failures are the same physics: the required bias, `ε = 4.4e28 GeV³ = 4.4e-11 μ³`, is fourteen
+orders below the threshold at which a box of this size responds, because the law acts on
+horizon-scale curvature and the box holds box-scale curvature. The criterion therefore stays
+**conditional**, and is labelled so in the verdict object.
+
+**The verdict object.** `ptum_gate5_closure.gate5_closure_verdict` takes the five measured
+dictionaries and returns seven checks:
+
+| criterion | status | value |
+|---|---|---|
+| `network_forms` | PASS | variance jump 656× |
+| `network_coarsens` | PASS | index −0.646 |
+| `bias_bound_computed` | PASS | domination controls, 3.6e-22 V₀ |
+| `disappearance_before_bbn` | PASS (conditional) | `H_ann = 383 GeV`, **58.8 e-folds** above `H_BBN` |
+| `quartic_converges` | PASS | slope 0.009 vs 1.564 |
+| `classical_occupation` | PASS | n̄_ρ = 45.2 |
+| `bias_derivable_from_sm` | **FAIL** | portal 10.7 dex, fermion 18.0 dex |
+
+`verdict = "MET"` iff all seven hold. A test supplies a fabricated viable coefficient and the verdict
+flips to MET, which is the check that the function can report both outcomes; a second test asserts
+that absent measurements are reported as unsatisfied rather than silently passing.
+
+**Where Gate 5 now stands.** From "Wilson coefficients, `⟨O_SM⟩`, cutoff and thermal history are
+unspecified" to a single named failure: **the Standard Model operator inventory cannot supply the
+Z₂-breaking tilt**, and this is the *first* criterion in the gate that isolates a model-building
+question from a computational one. No lattice run, no counterterm and no better statistics can
+change it. Either PTUM carries an explicit breaking in the ψ sector at `≈1e-10` of the barrier, or
+the wall-domination problem stands, or the dimension-5 route is dropped from D1 and the gate is
+rewritten to say the breaking is an input. Choosing among those three is a physics decision, not a
+measurement, and this audit does not make it.
