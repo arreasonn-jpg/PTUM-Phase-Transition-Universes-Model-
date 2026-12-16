@@ -206,6 +206,47 @@ demonstrated at the accessible comoving dynamic range (~25 e-folds needed, ~1 av
 — it can only be expressed as a bias requirement, which step 6 then shows the SM cannot
 meet.
 
+## Gate 5 closure attempt (steps 7–9, added the same day)
+
+An attempt was made to close the gate outright rather than itemise it further. Two of the three
+remaining obstructions closed; the third was shown to be unclosable at this dynamic range by two
+independent attempts. The full numbers are in
+`reports/PTUM_INTEGRATED_LAYER_AUDIT_2026-12-10.md` §11.4.
+
+| obstruction | outcome |
+|---|---|
+| (a) subtracted quartic does not converge | **closed**: it is a missing tadpole counterterm. Paired slope +1.564 in the cutoff, normal-ordered +0.009, residual spread 8.2 %, `δλ = −6λV₀` measured |
+| (b) `n_k ≫ 1` only on a bounded band | **closed to a stated accuracy**: the energy-weighted occupation is 45.2, so the classical-statistical error in the modes that carry the energy is 2.2 % |
+| (c) disappearance cannot be simulated | **not closable here**: a frozen network in a periodic box translates instead of shrinking (area density identical to four digits at `ε = 24 μ³`), and an isolated ring collapses by tension with no bias at all. The required bias is fourteen orders below the resolvable threshold |
+| (d) the bias cannot be derived from SM operators | **open, and decisive**: 10.7 dex (dimension-3 portal) and 18.0 dex (dimension-5 fermion route) |
+
+**Seven criteria, one blocking.** `ptum_gate5_closure.gate5_closure_verdict` returns
+`verdict = "NOT MET"` with `blocking_criteria = ["bias_derivable_from_sm"]`. Six criteria pass on
+measurement: formation (variance jump 656×), coarsening (index −0.646), the computed bound
+(`3.6e-22 V₀`), the conditional disappearance (`H_ann = 383 GeV`, 58.8 e-folds above `H_BBN`), the
+counterterm, and the energy-weighted classicality. A test supplies a fabricated viable coefficient
+and the verdict flips to MET, so the object can report both outcomes.
+
+**What this means for D1, stated plainly.** For the first time the gate is blocked by a
+*model-building* question rather than by a computation. No lattice run, counterterm or better
+statistics changes criterion (d). D1 as written requires the breaking to be *derived* from the
+dimension-5 fermion–Higgs operator with renormalized SM VEVs, and that derivation fails by more than
+ten orders of magnitude. Three options follow, and the choice is a physics decision that this
+document does not make on the author's behalf:
+
+1. **An explicit Z₂ breaking in the ψ sector** at `ΔV ≈ 1e-10` of the barrier. The real-scalar
+   content of D1.1 survives untouched — a tadpole `μ³ψ` is still a real scalar, and there is no
+   reason to complexify ψ — but D1's *derivation route* would be replaced by a parameter, and the
+   claim boundary must say so.
+2. **Keep the derivation route and accept wall domination**, which is not viable: the walls
+   dominate at `H ≈ 4e2 GeV`, roughly `T ≈ 1e10 GeV`, long before BBN.
+3. **Reopen the operator inventory**: a new singlet, a different symmetry-breaking sector, or a
+   dimension-6 operator at a lower cutoff. Note that `C ∝ Λ` makes the fermionic route worse, not
+   better, as `Λ` rises; a lower cutoff is already at its floor `Λ = v_ψ`.
+
+Option 1 is the only one that keeps the model's cosmology; it is also the one that changes what D1
+claims. Recorded here so the choice is visible, not implied. Gate 5 stays **NOT MET** until it is
+made and the claim boundary is updated.
 ---
 
 ## Evidence ledger: what would overturn each decision
