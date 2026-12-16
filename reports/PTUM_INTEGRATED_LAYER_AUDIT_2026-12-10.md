@@ -727,3 +727,65 @@ dropping the row.
 the name holding the mode energy fraction and silently set it to 0.5. The energy-budget test caught
 it immediately; the loop variable is now `span_fraction` and the reason is in a comment. Suite
 432 → 454 passed, 3 skipped.
+
+### 11.6 The last two gaps: running of the bias, and the box limitation measured
+
+The review left two items open: radiative stability beyond a one-loop assertion, and a quantitative
+statement of what the annihilation experiment would need. Both are now computed.
+
+**(i) The bias at one loop: the ratio does not run, and that is an invariance.** `ptum_bias_rge.py`.
+A linear term is the field operator itself, so `ε₀ = Z_ψ^{-1/2} ε` and
+`γ_ε = −γ_ψ/2`; in a quartic theory `γ_ψ` vanishes at one loop, so `dε/d ln μ = 0` and the leading
+correction is second order. With `β(λ) = 18λ²/16π²` and `β(m²) = 6λm²/16π²` (vertex `6λ`), the two
+are related by `d ln m²/d ln λ = 1/3`, which makes
+
+`X = ε/(λ v³)`, with `λ v³ ~ λ^{1/2}`, **one-loop invariant**.
+
+| μ (GeV) | λ | v (GeV) | X | `H_ann` (GeV) |
+|---|---|---|---|---|
+| 3.16e13 | 0.100000 | 3.1600e13 | 1.39441302e-11 | 295.59 |
+| 2.15e15 | 0.105055 | 3.1085e13 | 1.39441302e-11 | 298.03 |
+| 1.47e17 | 0.110649 | 3.0552e13 | 1.39441302e-11 | 300.61 |
+| 1.00e19 | 0.116872 | 3.0000e13 | 1.39441302e-11 | 303.37 |
+
+Drifts over 12.6 e-folds: `λ` **+16.9 %**, `v` **−5.1 %**, `X` **2.2e-16** (machine precision),
+`H_ann` **+2.63 %**. The annihilation margin is 58.5 e-folds, so the running moves it by 1.5
+e-folds of the margin — irrelevant, and now measured rather than asserted. The integrator is checked
+against the closed form to 3.6e-16 so the invariance is not an artefact of one code path. Two-loop
+size `(λ/16π²)² = 4.0e-7`, reported and uncomputed; no finite-scheme matching to a lattice
+observable. **Status of the radiative item: closed at one loop, open at two, and labelled so.**
+
+**(ii) Why this box cannot show the disappearance, in numbers.** `ptum_network_scale_audit.py` runs
+the same lattice as step 5 but keeps `a(τ)`, which `run_wall_network` discards, and measures the
+three ratios that decide whether a box can stand in for the cosmology:
+
+| quantity | initial | final |
+|---|---|---|
+| `H ξ` (wall thickness `ξ = 0.141 μ⁻¹`) | 0.346 | 0.0046 |
+| `a L H` (box in Hubble radii) | 19.6 | 5.54 |
+| `σ/(v a L)` (bias box curvature can overcome) | 18.7 μ³ | 0.886 μ³ |
+| expansion achieved | 1 | **21.1** |
+
+The scaling window needs `H ξ < 0.1` **and** `0.3 ≤ a L H ≤ 3`. The first holds from `τ = 1`; the
+second never does — **zero entries**. That is the frozen-network result stated as a measurement
+instead of an explanation: the box is always more than five Hubble radii across, so its walls are
+superhorizon and translate under a pressure instead of shrinking.
+
+The shortfall then has two numbers, both asserted in the tests so that a future run which changes
+them breaks the claim rather than the documentation:
+
+* **7.75 orders** between the bias box curvature can deliver (0.886 μ³) and the required tilt
+  (1.57e-8 μ³);
+* **17.8 e-folds** of expansion between what the run achieved (21.1) and what would close the gap
+  (1.19e9).
+
+What this does *not* say is that a cosmological network cannot disappear. The policy block refuses
+that phrasing explicitly (`cosmological_impossibility_claimed: False`,
+`box_limitation_measured: True`), and a test enforces it. It says that this box cannot be made to
+demonstrate it, and how far away the demonstration is.
+
+**Where the two items leave Gate 5.** Unchanged: **NOT MET**, blocking on the conditional analytic
+disappearance and the unvalidated annihilation. What changed is the quality of the record: the
+declared parameter now has a one-loop running analysis with an invariance at its centre, and the
+experiment that remains undone has a stated cost of eighteen e-folds. Suite 454 → 464 passed, 3
+skipped.

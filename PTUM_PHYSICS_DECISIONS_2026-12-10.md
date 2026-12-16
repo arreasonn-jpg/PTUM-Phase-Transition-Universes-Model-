@@ -306,14 +306,19 @@ weakened, and the verdict object says so in words; it still blocks the original 
 ### Next, in the review's order
 
 1. Claim boundary and Lagrangian — **done** (`PTUM_CLAIM_BOUNDARY.md`, 2026-12-10 section).
-2. Radiative stability audit — **leading one-loop done**; the full RGE and finite-scheme matching
-   remain open.
+2. Radiative stability audit — **one loop done and quantified**: `dε/d ln μ = 0`, the ratio
+   `ε/(λv³)` is exactly one-loop invariant (2.2e-16), `H_ann` drifts +2.63 % over 12.6 e-folds
+   against a 58.5 e-fold margin, two-loop size 4.0e-7 uncomputed. Finite-scheme matching to a
+   lattice observable remains open.
 3. Energy-weighted `n_k` distribution — **done** (percentiles, shares, UV slope, time stability).
 4. Normal-ordering uncertainties and cutoff convergence — **clarified** (`χ²/dof`, relative errors);
    scheme dependence and the interacting case remain open.
-5. Expanding multi-domain-wall bias-switching experiment — **not done**; needs a box that resolves
-   horizon-scale curvature, which is the obstruction recorded in §11.4.
-6. Verification of real pre-BBN network disappearance — **blocked** on (5).
+5. Expanding multi-domain-wall bias-switching experiment — **not done, and now costed**: the scaling
+   window `Hξ < 0.1` and `0.3 ≤ aLH ≤ 3` is entered zero times in the step-5 geometry (`aLH` goes
+   19.6 → 5.54), box curvature can deliver 0.886 μ³ against a required 1.57e-8 μ³, and closing the
+   gap needs **17.8 more e-folds of expansion** than the run achieved.
+6. Verification of real pre-BBN network disappearance — **blocked** on (5), with the blocking
+   measured rather than argued.
 ---
 
 ## Evidence ledger: what would overturn each decision
