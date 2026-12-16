@@ -247,6 +247,73 @@ document does not make on the author's behalf:
 Option 1 is the only one that keeps the model's cosmology; it is also the one that changes what D1
 claims. Recorded here so the choice is visible, not implied. Gate 5 stays **NOT MET** until it is
 made and the claim boundary is updated.
+## Decision taken: D1 keeps the real field and declares the breaking (2026-12-10)
+
+Option 1 is adopted, under the condition the review attached to it.
+
+**The model now contains an explicit breaking as an input.**
+
+```
+V_total = V_PTUM - epsilon_psi psi,     [epsilon_psi] = GeV^3
+```
+
+It is a *phenomenological parameter*, chosen so that the wall network annihilates before BBN. It is
+**not** derived from `psi O_SM/Lambda`, whose contribution is computed and is 10.7 to 18.0 orders of
+magnitude too small. The real scalar is untouched; the defect topology is untouched; what changes is
+the claim, which is weaker than before.
+
+The six checks the decision requires are implemented in `ptum_explicit_breaking.py` and pass:
+
+| check | result |
+|---|---|
+| 1. minima | `ΔV = 2εv` to 1e-6; the positive well favoured; minimum shifts `7.0e-12` of `v` |
+| 2. stability | barrier survives: `ε/ε_max = 3.6e-11` against `ε_max = 1.217e39 GeV³`, and the collapse is confirmed at `1.01 ε_max` |
+| 3. waterfall | curvature at `ψ=0` unchanged, growth rate `7.089 μ` independent of `ε`; unstable-point displacement `9.9e-8` of the seed |
+| 4. network | a tilt from `τ=0` suppresses the network at `ε ≳ 20 μ³`; this is a *formation* effect and is not counted as annihilation |
+| 5. radiative | no additive one-loop correction, because `V_1'(ψ)` is odd; `δm²`, `δλ` leading-log only, scope labelled |
+| 6. BBN | `H_ann = 295.2 GeV`, 58.5 e-folds above `H_BBN`; threshold tilt `1.66e3 GeV³`, i.e. `2.7e25` times smaller than the declared value |
+
+**Size stated properly.** "1e-10 of the barrier" refers to the energy splitting. The coupling-level
+ratios are three orders smaller and are what the spinodal threshold should be compared against:
+`ε/(λ v³) = 1.39e-11`, `ε/ε_max = 3.61e-11`, `ε/m³ = 4.40e-11`, `ΔV/V_barrier = 1.11e-10`, with
+`ε = 4.4e28 GeV³ = 1.57e-8 μ³`.
+
+### Revised Gate 5 table
+
+| sub-criterion | status |
+|---|---|
+| quartic normal ordering | PROVISIONAL_PASS (`χ²/dof = 0.93`; not a renormalization proof) |
+| energy-weighted classicality | PROVISIONAL_PASS (99.88 % of the energy in `n_k > 10`) |
+| network formation / coarsening | PASS |
+| wall annihilation under bias | NOT_VALIDATED |
+| analytic pre-BBN disappearance | CONDITIONAL |
+| SM-derived bias | FAIL |
+| declared explicit breaking | DECLARED |
+
+**Gate 5: NOT MET.** Blocking: the conditional analytic disappearance and the unvalidated
+annihilation. The SM-derivation failure no longer blocks the current claim only because the claim was
+weakened, and the verdict object says so in words; it still blocks the original claim.
+
+### What was wrong in the previous entry and is now corrected
+
+* The annihilation shortfall was quoted as fourteen orders. It is **eight to nine**:
+  `ε = 1.57e-8 μ³` against a response threshold of 5–20 μ³. The fourteen-order figure confused
+  `ε/(λ v³)` with `ε/μ³`.
+* The counterterm error bars were quoted without their exponent, reading as 500 times the value.
+  They are 6–12 % of it, and the four grids are consistent at `χ²/dof = 0.93`.
+* The occupation mean was over-read. The median is 2.74; the energy share is the evidence.
+
+### Next, in the review's order
+
+1. Claim boundary and Lagrangian — **done** (`PTUM_CLAIM_BOUNDARY.md`, 2026-12-10 section).
+2. Radiative stability audit — **leading one-loop done**; the full RGE and finite-scheme matching
+   remain open.
+3. Energy-weighted `n_k` distribution — **done** (percentiles, shares, UV slope, time stability).
+4. Normal-ordering uncertainties and cutoff convergence — **clarified** (`χ²/dof`, relative errors);
+   scheme dependence and the interacting case remain open.
+5. Expanding multi-domain-wall bias-switching experiment — **not done**; needs a box that resolves
+   horizon-scale curvature, which is the obstruction recorded in §11.4.
+6. Verification of real pre-BBN network disappearance — **blocked** on (5).
 ---
 
 ## Evidence ledger: what would overturn each decision
