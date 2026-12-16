@@ -158,8 +158,8 @@ what they do to the decision.
 5. `ptum_postspinodal_occupation.py` — `n_k ≫ 1` **measured**, but only on the
    post-closure low-k band (`n_k = 5.8e4 … 1.4e-4` for `k/μ = 0.1 … 2.0`); on a ψ = 0
    background the condition cannot hold, and superhorizon modes are not covered.
-6. `ptum_wall_network.py` — 3D formation and coarsening with a measured
-   `C_wall = 0.72`, `σ_wall = 9.40e39 GeV³`, coarsening index −0.65, energy balance to
+6. `ptum_wall_network.py` — 3D formation and (misread) coarsening with a
+   an `A/H = 0.72` that is **not** a scaling coefficient, `σ_wall = 9.40e39 GeV³`, area slope −0.65, energy balance to
    1e-15.
 7. `ptum_bias_scan.py` — the step-5 bound inverted into a required coefficient.
 
@@ -222,7 +222,7 @@ independent attempts. The full numbers are in
 
 **Seven criteria, one blocking.** `ptum_gate5_closure.gate5_closure_verdict` returns
 `verdict = "NOT MET"` with `blocking_criteria = ["bias_derivable_from_sm"]`. Six criteria pass on
-measurement: formation (variance jump 656×), coarsening (index −0.646), the computed bound
+measurement: formation (variance jump 656×), ~~coarsening (index −0.646)~~ *(retracted: the index is the expansion exponent; see §11.7 of the audit)*, the computed bound
 (`3.6e-22 V₀`), the conditional disappearance (`H_ann = 383 GeV`, 58.8 e-folds above `H_BBN`), the
 counterterm, and the energy-weighted classicality. A test supplies a fabricated viable coefficient
 and the verdict flips to MET, so the object can report both outcomes.
@@ -284,7 +284,7 @@ ratios are three orders smaller and are what the spinodal threshold should be co
 |---|---|
 | quartic normal ordering | PROVISIONAL_PASS (`χ²/dof = 0.93`; not a renormalization proof) |
 | energy-weighted classicality | PROVISIONAL_PASS (99.88 % of the energy in `n_k > 10`) |
-| network formation / coarsening | PASS |
+| network formation / coarsening | **FAIL**: formation passes; coarsening does not occur (area slope −0.653 = expansion exponent +0.653, `A a` constant to 0.2 %, sign structure frozen) |
 | wall annihilation under bias | NOT_VALIDATED |
 | analytic pre-BBN disappearance | CONDITIONAL |
 | SM-derived bias | FAIL |
@@ -319,6 +319,19 @@ weakened, and the verdict object says so in words; it still blocks the original 
    gap needs **17.8 more e-folds of expansion** than the run achieved.
 6. Verification of real pre-BBN network disappearance — **blocked** on (5), with the blocking
    measured rather than argued.
+### Retraction recorded the same day (coarsening and `C_wall`)
+
+The Gate 5 verdict changed after §11.7 of the audit: the measured area slope is the expansion
+exponent with a minus sign, the comoving area `A a` is constant to 0.2 %, and the sign structure
+does not move at all. The simulated network **does not coarsen**; it freezes in a superhorizon box
+and dilutes as `1/a`. Two earlier statements are withdrawn:
+
+* "the network coarsens, index −0.646" — **retracted**, it is `−d ln a/d ln τ`;
+* "`C_wall = 0.72` corroborates the benchmark" — **retracted**, a frozen network's `A/H` is not a
+  scaling coefficient. The requirement now uses the conservative `C_wall = 1.0` and says so.
+
+Gate 5 blocking is now three items: the conditional analytic disappearance, the unvalidated
+annihilation, and the failed coarsening criterion.
 ---
 
 ## Evidence ledger: what would overturn each decision
