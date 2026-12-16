@@ -3550,3 +3550,8 @@ The conditional thin-wall bias helper now reports the quartic spinodal fraction,
 ## 2026-12-14 fail-closed thin-wall annihilation estimate
 
 The simplified `ptum_domain_wall_bias.py` helper previously returned a numerical pressure/tension annihilation scale even when the supplied bias exceeded its declared linear regime or had crossed the quartic spinodal. Such a number could be mistaken for a physical estimate despite the accompanying validity flags. It now returns `annihilation_hubble_estimate=None` and unknown before-BBN/before-domination booleans unless both a metastable minimum exists and the supplied bias lies inside the declared small-bias domain. The exact tilted-minima calculation in `ptum_defects.py` remains a separate, more complete local-potential diagnostic. This is a fail-closed API correction, not a PTUM bias prediction or wall-network result; Gate 5 remains **NOT MET**.
+
+
+## 2026-12-16 exact-head CI verification and full-scan request
+
+The exact-head workflow `49251197485` on commit `086df69b4e43d011580e39bb4fbcbff386e1ba85` completed successfully: **339 Python tests passed, 3 skipped**. The two-field lattice convergence job completed and produced an artifact; its process success is not equivalent to passing the complete spatial-ladder scientific threshold. The full 100-row waterfall scan, targeted scan convergence, and paired full-grid convergence jobs were skipped because this was not a `[FULL-SCAN]` run. No gate is promoted by this CI result. This commit explicitly requests the complete scan and paired convergence jobs on the unchanged scientific source, so the resulting JSON evidence can be reviewed independently.
