@@ -510,3 +510,46 @@ specific and quantified: step 2 shows the quartic divergence needs a counterterm
 `n_k ≫ 1` holds only on the low-`k` band after closure, and step 5 shows the disappearance is a
 bias requirement that no lattice run in this repository can demonstrate. None of those are reasons
 to raise the verdict, and none were treated as such.
+
+### 11.3 The bias bound, inverted (Gate 5, step 6)
+
+Step 5 left `ΔV_min = 3.6e42 GeV⁴ = 3.6e-22 V0` and read it as small. That reading
+compares the requirement with the potential; it should compare it with what an operator can
+deliver, and the answer is different. `ptum_bias_scan.py` (6 tests) inverts the bound:
+
+```
+ΔV = 2 ε v,   y_ψ = C_f v_H/(√2 Λ),   ε = y_ψ Δ_T<f̄f>
+```
+
+| quantity | measured network | benchmark (`C_wall = 1`) |
+|---|---|---|
+| required tilt ε | 4.40e28 GeV³ | 7.9e28 GeV³ |
+| split scale ΔV^¼ | 4.08e10 GeV | — |
+| ε / (λ v³) | 1.40e-11 | 6.49e-11 (documented) |
+| ΔV / barrier | 1.11e-10 | — |
+| portal coefficient `ψH†H` | 1.45e24 GeV = 4.6e10 × v | — |
+| best fermionic (top, T = 1e10) | `y = 5.1e6`, `C = 9.2e17` at `Λ = v` | — |
+
+**The gap is 10.7 orders for the dimension-3 Higgs portal and 18.0 for the dimension-5
+fermionic route.** A dimension-3 tadpole needs no `1/Λ` and is the least suppressed candidate the
+SM offers; if it misses by ten orders, the fermionic route cannot rescue the mechanism at any
+cutoff, since `C ∝ Λ` and `Λ ≥ v`.
+
+**The result is a fork, and the fork is the finding.** If the network only had to disappear before
+BBN, `H_ann ≥ 1.11e-23 GeV` would require `ε = 1.7e3 GeV³` — a portal coefficient of 0.055 GeV or
+a Yukawa of 3.5e-8, i.e. essentially any explicit breaking at all. Because the scaling estimate
+puts wall domination at `H_dom = 383 GeV` with the measured `C_wall = 0.72`, twenty-five orders
+earlier, the binding requirement is the domination one and no SM operator meets it with a natural
+coefficient. Varying the measured `C_wall` by a factor of ten moves the requirement by ten, against
+a gap of ten to thirty orders: the conclusion is not sensitive to the measurement.
+
+**Consequence for D1.** The stated mechanism — derive the Z₂ breaking from the dimension-5
+fermion–Higgs operator with Wilson coefficients and renormalized SM VEVs — **does not close**.
+Either PTUM carries an explicit Z₂ breaking in the ψ sector at `ΔV ≈ 1e-10` of the barrier, or it
+has a wall-domination problem. Neither option is chosen here; the module reports the gap per
+operator and states that no Wilson coefficient is derived. Gate 5 therefore remains **NOT MET**,
+now with a specific field-theory obstruction named rather than an unspecified benchmark.
+
+An environment note for reproducibility: the sandbox that ran these steps had to be rebuilt
+(`python3 -m venv` plus `requirements-ci.txt`, numpy 2.4.6 / scipy 1.17.1 / pytest 9.2.0), and the
+virtualenv is outside Git. Suite on the committed head: 432 passed, 3 skipped.
