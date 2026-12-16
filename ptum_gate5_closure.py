@@ -138,11 +138,28 @@ def gate5_closure_verdict(
             "the volume-averaged variance leaves the vacuum and reaches the broken phase",
         )
         index = float(network["coarsening_index"])
+        diagnostics = network.get("coarsening_diagnostics", {})
+        coarsens = bool(diagnostics.get("coarsening_detected", False))
         checks["network_coarsens"] = _check(
-            "PASS" if math.isfinite(index) and index < 0.0 else "FAIL",
-            index,
-            "area density falls after formation",
-            "logarithmic slope of the coarea area density after formation",
+            "PASS" if coarsens else "FAIL",
+            {
+                "coarsening_index": index,
+                "network_regime": network.get("network_regime"),
+                "area_slope": diagnostics.get("area_slope"),
+                "expansion_exponent": diagnostics.get("expansion_exponent"),
+                "scaled_area_slope": diagnostics.get("scaled_area_slope"),
+                "sign_structure_frozen": diagnostics.get("sign_structure_frozen"),
+            },
+            "domain count falls, i.e. the network coarsens",
+            (
+                "a negative area slope is not coarsening on its own: it must "
+                "survive scaling by the expansion. Here the scaled area is "
+                "constant and the sign structure never changes, so the slope is "
+                "the 1/a dilution of a frozen superhorizon network"
+                if not coarsens else
+                "the scaled area falls and the sign structure moves, so the "
+                "network is coarsening"
+            ),
         )
 
     # (3) the bound, as numbers rather than a slogan.

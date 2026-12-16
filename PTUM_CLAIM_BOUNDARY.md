@@ -2438,6 +2438,8 @@ tadpole is still a real scalar, and the defect topology is unchanged.
 | whether a lattice can exhibit the annihilation | **measured**: scaling window entered `0` times, `17.8` e-folds of expansion short |
 | `C_wall = 0.72` | **measured** on the lattice |
 | annihilation before BBN | **conditional** on the declared `epsilon`; not simulated |
+| network coarsening | **not established**: the falling area is `1/a` dilution of a frozen superhorizon network (`A a` constant to 0.2 %, sign structure unchanged) |
+| `C_wall` | **not measured**: the 0.72 in earlier entries is `A/H` of a frozen network, not a scaling coefficient; the requirement uses the conservative 1.0 |
 | disappearance of a formed network under a bias | **NOT VALIDATED** at this dynamic range |
 
 ### The numbers the declaration must carry
@@ -2467,4 +2469,6 @@ dimension-five operator supplies the bias, or that the domain-wall problem is so
 `Delta V/V_barrier = 1e-10` without the coupling-level ratios, which are three orders smaller.
 Do not describe the annihilation as simulated or observed. Do not claim two-loop radiative
 stability: the one-loop invariance is established, the two-loop coefficient is not. Do not say that
-cosmological domain-wall disappearance is impossible — only that this box cannot demonstrate it.
+cosmological domain-wall disappearance is impossible — only that this box cannot demonstrate it. Do not
+claim that the simulated network coarsens, and do not quote `C_wall = 0.72` as a measurement of the
+scaling coefficient.

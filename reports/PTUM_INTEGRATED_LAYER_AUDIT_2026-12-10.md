@@ -789,3 +789,56 @@ disappearance and the unvalidated annihilation. What changed is the quality of t
 declared parameter now has a one-loop running analysis with an invariance at its centre, and the
 experiment that remains undone has a stated cost of eighteen e-folds. Suite 454 → 464 passed, 3
 skipped.
+
+### 11.7 Retraction: the network does not coarsen, and `C_wall` was never measured
+
+Chasing the remaining gap turned up a wrong reading of step 5. Both claims built on it are withdrawn.
+
+**What was claimed.** That the area density falls as a power law (index −0.646), that this is the
+coarsening of the network, and that the measured `C_wall = A/H = 0.72` corroborates the conservative
+`C_wall = 1` benchmark.
+
+**What is measured.** Two independent diagnostics in `ptum_network_diagnostics.py`:
+
+| diagnostic | value |
+|---|---|
+| log slope of the area, `d ln A/d ln τ` | **−0.6533** |
+| log slope of the expansion, `d ln a/d ln τ` | **+0.6525** |
+| log slope of the *scaled* area, `d ln(A a)/d ln τ` | −0.00085 |
+| relative drift of `A a` over the run | **0.2 %** |
+| sign-change fraction along all three axes | **0.4305013020833333** at every time after formation |
+| relative drift of the sign structure | **0.0** |
+
+The area slope is the expansion exponent with a minus sign. The comoving area `A a` is constant. The
+sign structure — the only thing that could show domains merging — does not move at all: not slowly,
+identically, to sixteen digits. The run is a **frozen superhorizon network diluting as `1/a`**, and
+the `−0.646` index was never a coarsening measurement.
+
+**Why it freezes.** `a L H` runs 19.6 → 5.5 over τ ∈ [0, 20] and, in an extended probe to τ = 60,
+only reaches 3.86 asymptotically — **the scaling window `0.3 ≤ a L H ≤ 3` is never entered**, at any
+duration. A wall cannot cross a box that is five Hubble radii wide within a Hubble time, so nothing
+can merge. This is the failed-annihilation obstruction seen from the other side: the same superhorizon
+geometry that prevents annihilation also prevents coarsening, so the two failures are one fact.
+
+**What follows for `C_wall`.** `C_wall = A/H` is a scaling coefficient only for a scaling network.
+Here it is the ratio of a frozen configuration's area density to `H`, and it neither supports nor
+overturns the benchmark. `bbn_bias_requirement` therefore now defaults to the conservative **1.0** with
+`coefficient_source = "conservative benchmark: the measured A/H belongs to a frozen superhorizon
+network and is not a scaling coefficient"`, and the numbers return to the documented ones:
+`σ = 9.36e39 GeV³`, `ΔV = 4.968e42 GeV⁴ = 4.97e-22 V0`, `H_dom = 528.5 GeV` against the published
+530.035, the difference being the measured VEV.
+
+**Verdict change.** `network_coarsens` moves from **PASS** to **FAIL**, with both slopes and the
+sign-structure drift in its value. Blocking is now three items:
+
+`conditional_analytic_disappearance_before_bbn`, `wall_annihilation_under_bias`, `network_coarsens`.
+
+Gate 5 remains **NOT MET**, and the correction makes the answer *worse*, which is the point: a gate
+that closes on a misread diagnostic is not closed. Two tests were rewritten to assert dilution rather
+than coarsening, and a third asserts that fabricating an annihilation experiment alone no longer
+closes the gate — the coarsening criterion now blocks independently.
+
+**How the error survived.** The coarea measure is a *physical* area density in an expanding box, so
+`A ∝ 1/a` produces exactly the negative slope that coarsening would. One diagnostic cannot separate
+them, and no second diagnostic was run. The extension to τ = 60 was what forced the question: a
+network that coarsens should keep coarsening, and this one stopped moving while its area kept falling.

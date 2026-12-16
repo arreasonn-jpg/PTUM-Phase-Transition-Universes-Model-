@@ -65,7 +65,9 @@ def test_the_statuses_match_the_agreed_table(pieces):
     statuses = {name: check["status"] for name, check in verdict["criteria"].items()}
     assert statuses == {
         "network_forms": "PASS",
-        "network_coarsens": "PASS",
+        # Downgraded from PASS: the area slope is the expansion exponent, and the
+        # network never coarsens. The correction is in ptum_network_diagnostics.
+        "network_coarsens": "FAIL",
         "bias_bound_computed": "PASS",
         "conditional_analytic_disappearance_before_bbn": "CONDITIONAL",
         "quartic_normal_ordering": "PROVISIONAL_PASS",
@@ -79,6 +81,7 @@ def test_the_statuses_match_the_agreed_table(pieces):
     assert set(verdict["blocking_criteria"]) == {
         "conditional_analytic_disappearance_before_bbn",
         "wall_annihilation_under_bias",
+        "network_coarsens",
     }
     assert verdict["status_counts"]["PROVISIONAL_PASS"] == 2
 
@@ -107,6 +110,10 @@ def test_an_annihilation_experiment_can_close_the_gate(pieces):
     for, and the test fixes the shape of the evidence that would close it.
     """
     fabricated = copy.deepcopy(pieces)
+    # The gate also needs a network that actually coarsens, since the measured one
+    # does not: a negative area slope turned out to be 1/a dilution.
+    fabricated["network"]["coarsening_diagnostics"]["coarsening_detected"] = True
+    fabricated["network"]["coarsening_diagnostics"]["network_regime"] = "coarsening"
     verdict = gate5_closure_verdict(
         **fabricated,
         annihilation={
@@ -126,6 +133,14 @@ def test_an_annihilation_experiment_can_close_the_gate(pieces):
         **fabricated, annihilation={"network_vanished": False}
     )
     assert failing["verdict"] == "NOT MET"
+    # Without the coarsening correction the fabricated experiment alone is not
+    # enough, which is the guard that the downgrade is load-bearing.
+    uncorrected = copy.deepcopy(pieces)
+    still_blocked = gate5_closure_verdict(
+        **uncorrected,
+        annihilation={"network_vanished": True, "method": "supplied"},
+    )
+    assert "network_coarsens" in still_blocked["blocking_criteria"]
 
 
 def test_missing_measurements_never_pass():

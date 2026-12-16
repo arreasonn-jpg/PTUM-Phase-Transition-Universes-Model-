@@ -15,15 +15,19 @@ physics:
 
 * the volume-averaged ``psi`` variance, which jumps from the vacuum value to the
   broken-phase value ``v^2`` when the spinodal completes, and
-* the coarea wall area density, whose fall after the jump is the coarsening of
-  the network.
+* the coarea wall area density, whose fall after the jump was *read* as the
+  coarsening of the network. It is not: the corrected reading is in
+  ``ptum_network_diagnostics``, which shows that the comoving area ``A a`` is
+  constant to 0.2 % and the sign structure never changes, so the fall is the
+  ``1/a`` dilution of a frozen superhorizon network. The ``coarsening_index``
+  field is retained for continuity but its magnitude is the expansion exponent.
 
-The network coefficient ``C_wall`` in ``rho_wall = C_wall sigma H`` is then
-*measured* as ``A/H`` instead of being set to one. Measured on a 16^3 box at
-tau = 20 it comes out at 0.72, so the conservative ``C_wall = 1`` used in the
-existing benchmark is supported rather than overturned - worth stating, because
-the opposite outcome was equally possible and would have changed the bias
-requirement accordingly.
+The network coefficient ``C_wall`` in ``rho_wall = C_wall sigma H`` was then read
+off as ``A/H``, giving 0.72 on a 16^3 box at tau = 20. That number is **not** a
+scaling coefficient: a critical-density scaling network does not exist in this
+box, which is frozen and superhorizon. So 0.72 neither supports nor overturns the
+conservative ``C_wall = 1``; ``bbn_bias_requirement`` now defaults to 1.0 and says
+which value it used and why.
 
 What is not measured
 --------------------
@@ -46,6 +50,7 @@ import numpy as np
 
 from ptum_domain_wall_bias import quartic_wall_bias_audit
 from ptum_lattice_ensemble import seed_lattice_configuration
+from ptum_network_diagnostics import coarsening_or_dilution
 from ptum_task1_simulation import M_PL, PTUMParameters
 from ptum_twofield_lattice import run_twofield_lattice_waterfall
 
@@ -141,6 +146,7 @@ def run_wall_network(
         if np.count_nonzero(positive) >= 3
         else float("nan")
     )
+    diagnostics = coarsening_or_dilution(result)
     residual_area = float(area[-1])
     peak_after_formation = float(np.max(area[formation_index:]))
     network_coefficient = (
@@ -166,6 +172,9 @@ def run_wall_network(
             residual_area / peak_after_formation if peak_after_formation > 0.0 else float("nan")
         ),
         "network_coefficient_C_wall": network_coefficient,
+        "network_regime": diagnostics["network_regime"],
+        "C_wall_is_a_scaling_coefficient": diagnostics["c_wall_is_a_scaling_coefficient"],
+        "coarsening_diagnostics": diagnostics,
         "energy_balance_residual_relative": float(
             result["max_abs_rhs_energy_balance_residual_relative"]
         ),
@@ -179,6 +188,10 @@ def run_wall_network(
             "bias_included": False,
             "network_can_vanish_in_periodic_box": False,
             "network_dynamics_simulated": True,
+            "coarsening_measured": bool(diagnostics["coarsening_detected"]),
+            "area_fall_is_dilution": bool(
+                diagnostics["dilution_explains_area_history"]
+            ),
         },
     }
 
@@ -194,21 +207,28 @@ def bbn_bias_requirement(
     """Return the vacuum bias the measured network needs to disappear in time.
 
     The requirement is the one D1 states, ``DeltaV >= sigma max(H_BBN, H_dom)``,
-    with ``sigma`` from the measured VEV and ``C_wall`` from the measured area
-    density. Passing ``wall_density_coefficient=None`` uses the measurement;
-    passing ``1.0`` reproduces the conservative textbook scaling assumption and
-    the documented benchmark with it.
+    with ``sigma`` from the measured VEV. ``C_wall`` is only taken from the
+    measurement when the network was actually found to be scaling; a frozen
+    network's ``A/H`` is not a scaling coefficient, so the conservative 1.0 is used
+    instead and ``coefficient_source`` says so. Supplying a number overrides both.
 
     The returned ``requirement_is_small`` compares ``DeltaV_min`` with ``V0``. A
     small value means the bias needed is numerically tiny compared with the
     potential, so the open question is whether any bias exists at all - the
     Wilson coefficients - rather than how large it must be.
     """
-    coefficient = (
-        float(network["network_coefficient_C_wall"])
-        if wall_density_coefficient is None
-        else float(wall_density_coefficient)
-    )
+    if wall_density_coefficient is not None:
+        coefficient = float(wall_density_coefficient)
+        coefficient_source = "caller supplied"
+    elif bool(network.get("C_wall_is_a_scaling_coefficient", False)):
+        coefficient = float(network["network_coefficient_C_wall"])
+        coefficient_source = "measured scaling coefficient"
+    else:
+        coefficient = 1.0
+        coefficient_source = (
+            "conservative benchmark: the measured A/H belongs to a frozen "
+            "superhorizon network and is not a scaling coefficient"
+        )
     if not np.isfinite(coefficient) or coefficient <= 0.0:
         raise ValueError("wall density coefficient must be finite and positive")
     vev = float(network["vev_GeV"])
@@ -227,6 +247,7 @@ def bbn_bias_requirement(
     return {
         "wall_tension_GeV3": float(audit["wall_tension"]),
         "wall_density_coefficient": coefficient,
+        "coefficient_source": coefficient_source,
         "wall_domination_hubble_GeV": dominating_hubble,
         "bbn_hubble_GeV": float(hubble_bbn),
         "minimum_vacuum_split_GeV4": minimum_split,

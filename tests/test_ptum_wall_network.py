@@ -37,27 +37,40 @@ def test_walls_form_when_the_spinodal_completes(network):
     assert network["energy_balance_residual_relative"] < 1.0e-12
 
 
-def test_the_network_coarsens_but_does_not_vanish(network):
-    """Area falls as a power law and stops well above zero.
+def test_the_area_falls_by_dilution_and_the_network_does_not_vanish(network):
+    """The falling area is ``1/a`` dilution of a frozen network, not coarsening.
 
-    In a periodic box a winding configuration cannot disappear without a bias, so
-    the residual is a residual. Reporting it as a decay to zero would be the
-    mistake the periodic topology invites.
+    Step 5 read the negative slope as coarsening. The diagnostics say otherwise:
+    the comoving area ``A a`` is constant, the sign structure never changes, and
+    the slope magnitude equals the expansion exponent. The network is frozen
+    because the box is superhorizon, and it cannot vanish for the same reason.
     """
     area = np.asarray(network["wall_area_density_over_mu"])
-    assert -1.5 < network["coarsening_index"] < -0.2
+    assert network["network_regime"] == "frozen_superhorizon"
+    assert network["policy"]["coarsening_measured"] is False
+    assert network["policy"]["area_fall_is_dilution"] is True
+    diagnostics = network["coarsening_diagnostics"]
+    assert abs(diagnostics["scaled_area_slope"]) < 0.02
+    assert diagnostics["sign_structure_frozen"] is True
+    assert diagnostics["coarsening_detected"] is False
+    assert diagnostics["slope_accounted_for_by_expansion"] is True
+    # The retained index is the expansion exponent with a minus sign.
+    assert network["coarsening_index"] == pytest.approx(
+        -diagnostics["expansion_exponent"], abs=0.15
+    )
     assert 0.0 < network["residual_over_peak"] < 0.3
     assert area[-1] < 0.5 * np.max(area)
     assert network["residual_area_density_over_mu"] > 0.0
     assert network["policy"]["network_can_vanish_in_periodic_box"] is False
 
 
-def test_network_coefficient_is_measured_not_assumed(network):
-    """``C_wall`` is read off the run, and it lands near the conservative value.
+def test_the_network_coefficient_is_not_a_scaling_coefficient(network):
+    """``A/H`` is reported, and it is refused as a measurement of ``C_wall``.
 
-    ``rho_wall = C_wall sigma H`` with ``C_wall`` of order one is the usual
-    scaling assumption. Here it is computed as ``A/H`` from the simulation, and
-    the measured 0.72 means the assumption was reasonable rather than lucky.
+    A scaling coefficient needs a scaling network. This box has none, so the
+    ratio belongs to a frozen configuration and cannot corroborate ``C_wall = 1``.
+    The requirement therefore defaults to the conservative value and says which
+    value it used and why.
     """
     coefficient = float(network["network_coefficient_C_wall"])
     assert np.isfinite(coefficient) and coefficient > 0.0
@@ -65,7 +78,17 @@ def test_network_coefficient_is_measured_not_assumed(network):
         network["hubble_over_mu"][-1]
     )
     assert coefficient == pytest.approx(expected)
-    assert 0.1 < coefficient < 5.0
+    assert network["C_wall_is_a_scaling_coefficient"] is False
+
+    default = bbn_bias_requirement(PARAMS, network)
+    assert default["wall_density_coefficient"] == pytest.approx(1.0)
+    assert "not a scaling coefficient" in default["coefficient_source"]
+    explicit = bbn_bias_requirement(PARAMS, network, wall_density_coefficient=1.0)
+    assert explicit["wall_density_coefficient"] == pytest.approx(1.0)
+    assert explicit["coefficient_source"] == "caller supplied"
+    assert explicit["minimum_vacuum_split_GeV4"] == pytest.approx(
+        default["minimum_vacuum_split_GeV4"]
+    )
     assert float(network["vev_over_mu"]) > 1.0
 
 
