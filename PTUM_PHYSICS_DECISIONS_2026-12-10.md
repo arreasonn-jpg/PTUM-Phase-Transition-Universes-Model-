@@ -141,6 +141,73 @@ results.**
 
 ---
 
+## Status of D1 after the Gate 5 steps 1–6 (same day)
+
+Seven components were built against D1. Their numbers are in
+`reports/PTUM_INTEGRATED_LAYER_AUDIT_2026-12-10.md` §11.1–§11.3; what matters here is
+what they do to the decision.
+
+**Built and recorded.**
+
+1. `ptum_vacuum_ensemble.py` — quantum adiabatic vacuum, Wronskian-consistent 3D
+   configurations, per-realisation subtraction.
+2. `ptum_lattice_ensemble.py` — ensemble statistics with component standard errors.
+3. `ptum_lattice_subtraction.py` — UV cutoff and lattice-convergence bookkeeping.
+4. `ptum_mode_occupation.py` — `n_k` from the lattice, cross-checked against
+   `verify_lattice_against_quantum`.
+5. `ptum_postspinodal_occupation.py` — `n_k ≫ 1` **measured**, but only on the
+   post-closure low-k band (`n_k = 5.8e4 … 1.4e-4` for `k/μ = 0.1 … 2.0`); on a ψ = 0
+   background the condition cannot hold, and superhorizon modes are not covered.
+6. `ptum_wall_network.py` — 3D formation and coarsening with a measured
+   `C_wall = 0.72`, `σ_wall = 9.40e39 GeV³`, coarsening index −0.65, energy balance to
+   1e-15.
+7. `ptum_bias_scan.py` — the step-5 bound inverted into a required coefficient.
+
+**What the inversion says, and why it is not a detail.** The requirement is
+`ε = 4.4e28 GeV³`, i.e. `1.4e-11 λ_ψ v³` and `1.1e-10` of the barrier. Compared with
+`V0` that looks comfortably small, which is how the benchmark has been read. Compared
+with what an operator can deliver it is not small at all:
+
+| route | required coefficient | shortfall |
+|---|---|---|
+| `ψ H†H` portal, dimension 3 | `1.45e24 GeV = 4.6e10 × v_ψ` | 10.7 dex |
+| `(C/Λ) ψ H f̄f`, dimension 5 | `y = 5.1e6`, `C = 9.2e17` at `Λ = v_ψ` | 18.0 dex |
+
+A dimension-3 tadpole needs no `1/Λ`, so it is the least suppressed candidate the SM
+offers; since the fermionic coefficient scales as `Λ` and `Λ ≥ v_ψ`, no cutoff choice
+rescues that route. The conclusion does not depend on the measured `C_wall` within a
+factor of ten, because the gap is ten to thirty orders.
+
+**The fork, stated rather than hidden.** If the network only had to vanish before BBN,
+`H_ann ≥ 1.11e-23 GeV` gives `ε = 1.7e3 GeV³` — a portal coefficient of 0.055 GeV or a
+Yukawa of 3.5e-8, satisfied by essentially any explicit breaking. It is the
+wall-domination bound, at `H_dom ≈ 4e2 GeV` and twenty-five orders earlier, that is
+binding. Whether that bound applies is therefore the single assumption carrying the
+conclusion, and it rests on the standard `ρ_wall = C_wall σ H` scaling.
+
+**Effect on D1.** The real-scalar content of D1.1 is untouched — an explicit real
+tadpole `μ³ψ` or `ψ H†H` is still a real scalar, and this result gives no reason to
+complexify ψ. What fails is **D1's derivation route**: the Z₂ breaking is not derivable
+from dimension-5 fermion–Higgs operators with renormalized SM VEVs at natural Wilson
+coefficients. It has to be put in by hand at roughly `1e-10` of the barrier, or PTUM has
+a wall-domination problem. **The evidence ledger below is not amended**; D1.1's own row
+is now triggered, and that is recorded here as the scientific result it is, not
+neutralised by rewording the criterion.
+
+Caveats bounding the claim: the condensate is the ideal-gas value
+(`N_c m T²/6`), three fermions and two temperatures were scanned, and `Λ ≥ v_ψ` was
+assumed. A factor-of-a-few error in `⟨f̄f⟩` changes nothing against eighteen orders;
+nothing in the SM at `T ≈ 1e10 GeV` makes the condensate `1e18` times larger.
+
+**Gate 5 remains NOT MET.** Three specific obstructions now stand where "unspecified"
+stood before: the subtracted quartic does not converge without a `δλ` counterterm,
+`n_k ≫ 1` holds only on a bounded band, and the required disappearance cannot be
+demonstrated at the accessible comoving dynamic range (~25 e-folds needed, ~1 available)
+— it can only be expressed as a bias requirement, which step 6 then shows the SM cannot
+meet.
+
+---
+
 ## Evidence ledger: what would overturn each decision
 
 | decision | falsified if |
@@ -155,3 +222,12 @@ results.**
 
 A falsified decision is a scientific result, not a failure of this document. What is not
 permitted is quietly amending a decision to preserve a gate.
+
+**Status of these rows on 2026-12-10.** D1.1's row is **triggered** for the SM-operator
+route: no admissible Wilson coefficient satisfies the bound, by 10.7 dex (dimension-3
+portal) or 18.0 dex (dimension-5 fermion–Higgs). The row stands as written rather than
+being relaxed, and the consequence — an explicit Z₂ breaking at `≈1e-10` of the
+barrier, or a wall-domination problem — is recorded in the status section above. D1.4's
+row is **partly resolved**: `n_k ≫ 1` holds on the post-closure low-k band and fails
+outside it, so the row is neither confirmed nor cleared. D1.2's row remains **untestable**
+on any lattice in this repository and is expressed as a bias requirement instead.
