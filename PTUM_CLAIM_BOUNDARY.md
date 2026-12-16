@@ -2433,6 +2433,9 @@ tadpole is still a real scalar, and the defect topology is unchanged.
 | `epsilon_psi` itself | **declared**, [`GeV^3`] |
 | the SM contribution to the bias | **computed and insufficient**, 10.7–18.0 dex short |
 | one-loop additive correction to `epsilon` | **derived**: zero, because `V_1'` is odd |
+| running of `epsilon/(lambda v^3)` | **derived at one loop**: invariant to `2.2e-16`; two loops and finite-scheme matching not computed |
+| running of `H_ann` | **derived at one loop**: `+2.63 %` over 12.6 e-folds, against a `58.5` e-fold BBN margin |
+| whether a lattice can exhibit the annihilation | **measured**: scaling window entered `0` times, `17.8` e-folds of expansion short |
 | `C_wall = 0.72` | **measured** on the lattice |
 | annihilation before BBN | **conditional** on the declared `epsilon`; not simulated |
 | disappearance of a formed network under a bias | **NOT VALIDATED** at this dynamic range |
@@ -2462,4 +2465,6 @@ weakened, and it still blocks the original claim together with the declared para
 **Prohibited phrasings after this section.** Do not write that PTUM derives the Z2 breaking, that the
 dimension-five operator supplies the bias, or that the domain-wall problem is solved. Do not quote
 `Delta V/V_barrier = 1e-10` without the coupling-level ratios, which are three orders smaller.
-Do not describe the annihilation as simulated or observed.
+Do not describe the annihilation as simulated or observed. Do not claim two-loop radiative
+stability: the one-loop invariance is established, the two-loop coefficient is not. Do not say that
+cosmological domain-wall disappearance is impossible — only that this box cannot demonstrate it.
