@@ -269,6 +269,17 @@ def postspinodal_occupation(
     )
     fraction = mode_energy / total_energy if total_energy > 0.0 else float("nan")
 
+    # Which modes carry the energy? The classicality criterion is about the modes
+    # that dominate the dynamics, so the occupation is averaged with the same
+    # spectral weight (k^2 omega) the energy integral uses, not uniformly in k.
+    spectral_weight = k_values[finite] ** 2 * omega[finite]
+    weight_sum = float(np.sum(spectral_weight))
+    occupation_energy_weighted = float(
+        np.sum(spectral_weight * n_at_closure[finite]) / weight_sum
+    ) if weight_sum > 0.0 else float("nan")
+    occupation_number_weighted = float(np.mean(n_at_closure[finite]))
+    band_fraction_classical = float(np.mean(n_at_closure[finite] >= 1.0))
+
     late_n = occupation[:, -1]
     late_finite = np.isfinite(late_n)
     late_energy = 0.0
@@ -301,12 +312,33 @@ def postspinodal_occupation(
         "band_edge_10x_over_mu": band_edge(10.0),
         "band_edge_100x_over_mu": band_edge(100.0),
         "max_n_k": float(np.nanmax(n_at_closure)),
+        "occupation_energy_weighted_at_closure": occupation_energy_weighted,
+        "occupation_number_weighted_at_closure": occupation_number_weighted,
+        "band_fraction_with_n_at_least_one": band_fraction_classical,
         "mode_energy_fraction_at_closure": fraction,
         "mode_energy_fraction_at_end": late_fraction,
         "growth_after_closure": growth_after_closure,
         "classicality": {
             "established": established,
-            "criterion": "n_k >= 100 at first closure in at least one tracked mode",
+            "energy_weighted_at_least_ten": bool(
+                np.isfinite(occupation_energy_weighted) and occupation_energy_weighted >= 10.0
+            ),
+            "energy_weighted_at_least_hundred": bool(
+                np.isfinite(occupation_energy_weighted) and occupation_energy_weighted >= 100.0
+            ),
+            "energy_weighted_relative_error": (
+                float(1.0 / occupation_energy_weighted)
+                if np.isfinite(occupation_energy_weighted) and occupation_energy_weighted > 0.0
+                else float("nan")
+            ),
+            "criterion": (
+                "n_k >= 100 at first closure in at least one tracked mode. The "
+                "energy-weighted mean occupation is reported separately, because "
+                "the ensemble's validity condition applies to the modes that "
+                "carry the energy; the classical-statistical error in those "
+                "modes is 1/n, so a threshold of ten already bounds it at 10 %."
+            ),
+            "energy_weighted_occupation": occupation_energy_weighted,
             "band_over_mu": [float(np.min(k_values)), band_edge(1.0)],
             "energy_fraction": fraction,
             "energy_stays_small": bool(np.isfinite(fraction) and fraction < 1.0e-2),

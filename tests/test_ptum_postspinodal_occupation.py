@@ -137,3 +137,23 @@ def test_closure_values_do_not_depend_on_the_integration_length(background, occu
         short_occupation["n_k_at_closure"][1] / reference["n_k_at_closure"][1]
     )
     assert 0.5 < ratio < 2.0
+
+
+def test_energy_weighted_occupation_is_the_classicality_statistic(occupation):
+    """The modes that carry the energy are the ones the criterion must judge.
+
+    The number-weighted mean counts every tracked mode equally, including the
+    high-k ones where the occupation is tiny and irrelevant. Weighting by the
+    same ``k^2 omega`` the energy integral uses gives the occupation of the modes
+    that actually matter, and its reciprocal is the classical-statistical error.
+    """
+    weighted = occupation["occupation_energy_weighted_at_closure"]
+    number = occupation["occupation_number_weighted_at_closure"]
+    assert weighted >= 10.0
+    assert weighted < number
+    assert occupation["classicality"]["energy_weighted_at_least_ten"] is True
+    assert occupation["classicality"]["energy_weighted_at_least_hundred"] is False
+    assert occupation["classicality"]["energy_weighted_relative_error"] == pytest.approx(
+        1.0 / weighted, rel=1e-12
+    )
+    assert 0.0 < occupation["band_fraction_with_n_at_least_one"] <= 1.0
