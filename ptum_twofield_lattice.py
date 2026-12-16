@@ -63,12 +63,20 @@ def run_twofield_lattice_waterfall(
     max_rhs_evaluations: int | None = 500_000,
     max_step: float | None = None,
     record_internal_steps: bool = False,
+    bias_over_mu3: float | object = 0.0,
 ) -> dict[str, object]:
     """Evolve both Phi and psi as inhomogeneous real fields on a periodic 3-D grid.
 
     The action density is
       L = 1/2 (dPhi)^2 + 1/2 (dpsi)^2 - V_phi(Phi)
-          - 1/2 m_eff^2(Phi) psi^2 - lambda_psi psi^4/4.
+          - 1/2 m_eff^2(Phi) psi^2 - lambda_psi psi^4/4 + epsilon psi.
+
+    ``epsilon`` is the Z2-breaking linear tilt, supplied as
+    ``bias_over_mu3 = epsilon/mu^3`` and zero by default, so every existing
+    caller keeps the symmetric potential. It enters both the psi force and the
+    energy density, so the scale factor responds to it consistently. A callable
+    is also accepted and is evaluated at the current tau, which allows the bias
+    to be switched on after the network has formed.
     Both field equations follow by variation of this same action. The scale
     factor is sourced by the volume-averaged rho and isotropic pressure.
     This is a classical scalar truncation on an unperturbed FRW metric.
@@ -126,6 +134,29 @@ def run_twofield_lattice_waterfall(
             raise ValueError("max_step must be finite and positive when supplied")
     if not isinstance(record_internal_steps, (bool, np.bool_)):
         raise ValueError("record_internal_steps must be boolean")
+    mu_cubed = float(params.mu) ** 3
+    if callable(bias_over_mu3):
+        bias_profile = bias_over_mu3
+
+        def bias_epsilon_at(tau: float) -> float:
+            value = float(bias_profile(float(tau)))
+            if not np.isfinite(value):
+                raise ValueError("bias_over_mu3 callable returned a non-finite value")
+            return value * mu_cubed
+
+    else:
+        try:
+            bias_constant = float(bias_over_mu3)
+        except (TypeError, ValueError, OverflowError) as exc:
+            raise ValueError(
+                "bias_over_mu3 must be a finite number or a callable"
+            ) from exc
+        if not np.isfinite(bias_constant):
+            raise ValueError("bias_over_mu3 must be a finite number or a callable")
+        bias_constant *= mu_cubed
+
+        def bias_epsilon_at(_tau: float) -> float:
+            return bias_constant
     if max_rhs_evaluations is not None and (
         isinstance(max_rhs_evaluations, (bool, np.bool_))
         or int(max_rhs_evaluations) != max_rhs_evaluations
@@ -138,6 +169,8 @@ def run_twofield_lattice_waterfall(
     dx = box_length / shape[0]
     rho_scale = mu**2 * psi_scale**2
     phi_kinetic_coefficient = (phi_scale / psi_scale) ** 2
+    # epsilon psi with psi = psi_scale s, measured in rho_scale = mu^2 psi_scale^2
+    bias_normalization = float(params.mu) ** 2 * psi_scale
     phi_psi_force_coefficient = (
         params.m_psi**2 * params.alpha
         / (params.lambda_psi * params.E_th**2)
@@ -160,6 +193,7 @@ def run_twofield_lattice_waterfall(
         s: np.ndarray,
         v: np.ndarray,
         log_a: float,
+        bias_force: float = 0.0,
     ) -> tuple[float, float, float, float, np.ndarray]:
         if not np.isfinite(log_a):
             raise ValueError("the logarithmic scale factor became non-finite")
@@ -187,11 +221,11 @@ def run_twofield_lattice_waterfall(
         )
         rho_psi = float(np.mean(
             0.5 * v**2 + 0.5 * inverse_a2 * grad_s_sq
-            + 0.5 * eta * s**2 + 0.25 * s**4
+            + 0.5 * eta * s**2 + 0.25 * s**4 - bias_force * s
         ))
         pressure_psi = float(np.mean(
             0.5 * v**2 - inverse_a2 * grad_s_sq / 6.0
-            - 0.5 * eta * s**2 - 0.25 * s**4
+            - 0.5 * eta * s**2 - 0.25 * s**4 + bias_force * s
         ))
         return (
             rho_phi + rho_psi,
@@ -219,7 +253,10 @@ def run_twofield_lattice_waterfall(
                 f"two-field lattice RHS evaluation budget exceeded: {max_rhs_evaluations}"
             )
         x, u, s, v, log_a = unpack(state)
-        rho_norm, _pressure_norm, _gx, _gs, eta = energy_pressure(x, u, s, v, log_a)
+        bias_force = bias_epsilon_at(_tau) / bias_normalization
+        rho_norm, _pressure_norm, _gx, _gs, eta = energy_pressure(
+            x, u, s, v, log_a, bias_force
+        )
         if not np.isfinite(rho_norm) or rho_norm <= 0.0:
             raise ValueError("two-field lattice reached non-positive total energy")
         h = hubble_prefactor * np.sqrt(rho_norm)
@@ -236,7 +273,7 @@ def run_twofield_lattice_waterfall(
             - phi_psi_force_coefficient * x * s**2
         )
         psi_acceleration = (
-            inverse_a2 * lap_s - 3.0 * h * v - eta * s - s**3
+            inverse_a2 * lap_s - 3.0 * h * v - eta * s - s**3 + bias_force
         )
         return np.concatenate((
             u.ravel(),
@@ -296,7 +333,7 @@ def run_twofield_lattice_waterfall(
         v = v_history[index]
         log_a = float(log_a_history[index])
         rho_norm, pressure_norm, grad_x_mean, grad_s_mean, eta = energy_pressure(
-            x, u, s, v, log_a
+            x, u, s, v, log_a, bias_epsilon_at(float(tau_eval[index])) / bias_normalization
         )
         if not np.isfinite(rho_norm) or rho_norm <= 0.0:
             raise ValueError("non-positive two-field lattice energy in output history")

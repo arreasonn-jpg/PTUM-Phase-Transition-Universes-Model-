@@ -35,7 +35,7 @@ The legacy URL returned HTTP 404 through the GitHub repository API during the 20
 | Covariant action registry | Present | `ptum_covariant_action.py`; algebraic representation/dimension checks only |
 | Python regression tests | Present | `tests/`; 147 tests pass locally (clean clone at a4356ba: 132 passed, 2 skipped without sympy); CI runs only `tests/test_ptum_consistency.py` |
 | CLASS v3.2.0 patch source | Present (local commit b3f1c91; push pending licence check) | `class_patch/ptum_pfd_class_v3.2.0.patch`, SHA-256 `370310fee44e4f84da2579960f5fa86549345d9fb6351b355aaae0276f6b71de`; force-added because `.gitignore` ignores `*.patch`; the v3.2.0 tree has no licence file and the upstream licence has not been checked |
-| PTUM.zip archive | Removed by the author (not needed) | Not needed for the checks below; its 105 MB blob remains in git history |
+| PTUM.zip archive | Removed by the author (not needed) | Not needed for the checks below. **Correction (2026-12-10):** an earlier version of this row stated that a 105 MB `PTUM.zip` blob "remains in git history". That is stale. The remote repository measures 9,940 KB through the GitHub API and a fresh full clone packs 6.3 MiB, so no such blob is present and **no history rewrite is required**. The archival decision below is therefore free of legacy constraints. |
 | CLASS patch clean-tree apply check | Reproduced locally | `git apply --check` passes on a `git archive` of tag v3.2.0 (aa92943e); patched-file hashes are in `class_patch/patched_files.sha256`; 15 of 15 compared source files are identical to the author's `class_patch_build` and `class_public_pfd_perturb` trees; the patched code was built and gives unpatched TT/EE at DeltaN=0; the author's 2026-05-02 `class` binary gives identical TT/EE (difference 0.0) to this build at DeltaN=0, 0.1 and 0.31 |
 | Production Cobaya YAML files | Present on the author's machine, not in the repository | Read-only inspection of likelihoods, priors and sampler settings; final runs use Uniform[0,0.5] on `Delta_N_fluid` (0.3 in one test run); no [0,1] or [0,3] reruns found |
 | Full MCMC chains | Present on the author's machine, not in the repository | Posterior summaries recomputed from the stored chains (not an independent resampling); convergence statements in the paper replaced by recomputed values; the Planck+BAO production run is not converged (sampler R-1 0.39 to 0.78) |
@@ -44,6 +44,29 @@ The legacy URL returned HTTP 404 through the GitHub repository API during the 20
 The workflow is `.github/workflows/ptum-scientific-tests.yml`; its Python dependencies are pinned in `requirements-ci.txt`.
 Run numbers quoted in earlier versions of this file (43400134268, 43405427845) are historical and superseded; query the current state with `gh run list --branch <branch>`.
 Until 2026-12-01 the pytest step ran only `tests/test_ptum_consistency.py`. The workflow was then changed to run the whole `tests/` directory (sympy-dependent tests are skipped because sympy is not in `requirements-ci.txt`). The first CI run after that change must be checked; a passing local run is not a CI result.
+## 3a. Raw-evidence archiving policy (2026-12-10)
+
+The numerical claims in this repository are evidenced by machine-readable JSON plus SHA-256
+checksums (`reports/ptum_work_package_verification_2026-12-10.json`, `audit/`). The raw `.npz`
+field dumps and logs behind those numbers live outside Git. Policy, adopted after the audit in
+`reports/PTUM_INTEGRATED_LAYER_AUDIT_2026-12-10.md`:
+
+1. **Raw binaries are not committed to Git** and are not added to Git LFS. LFS bandwidth quotas
+   become a reproducibility hazard for reviewers who clone, and binary churn makes the history
+   unreadable.
+2. **In-tree, per-artifact:** the SHA-256 digest, the generating script path, the exact command and
+   the strict-JSON summary. This is the existing `evidence_sha256` pattern and it is sufficient to
+   prove that a published binary is the one the report was computed from.
+3. **Out-of-tree, raw binaries:** one versioned external archive (Zenodo or OSF) with a DOI,
+   cited here and in the manuscript's data-availability statement. The archive is frozen per
+   release; no file is overwritten in place.
+4. **No history rewrite is needed.** The remote repository is 9,940 KB, so the archival decision
+   does not have to work around any legacy large blob.
+
+Nothing about this policy weakens Gates 9 or 10: both require an *accessible* record, not a Git
+record. What they still require — and what is still missing — is an independent rerun, not more
+storage.
+
 ## 4. Requirements to make the CLASS/Cobaya claim reproducible
 
 To claim that the CLASS v3.2.0 patch is publicly available and independently applicable, the repository must expose:

@@ -329,7 +329,29 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
 
+  detect-bundled-archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      archive_present: ${{ steps.detect.outputs.archive_present }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Detect whether a bundled PTUM.zip archive is tracked
+        id: detect
+        run: |
+          if [ -f PTUM.zip ]; then
+            echo "archive_present=true" >> "$GITHUB_OUTPUT"
+            echo "::notice::PTUM.zip is tracked; the archive inventory will run"
+          else
+            echo "archive_present=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::PTUM.zip is not tracked in this tree; the archive inventory job is SKIPPED rather than reported as a pass"
+          fi
+
   class-cobaya-archive-audit:
+    needs: detect-bundled-archive
+    # An absent archive is a skipped check, not a passing one. Reporting this
+    # job as success while performing no check would be false reassurance.
+    if: needs.detect-bundled-archive.outputs.archive_present == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -337,11 +359,9 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
-      - name: Note when the archive is not tracked
-        if: ${{ hashFiles('PTUM.zip') == '' }}
-        run: echo "::notice::PTUM.zip is not tracked in this tree; archive inventory skipped (no check was run)"
+      - name: Confirm the archive is present at the start of the job
+        run: test -f PTUM.zip
       - name: Inventory bundled CLASS and Cobaya inputs
-        if: ${{ hashFiles('PTUM.zip') != '' }}
         run: python ptum_class_cobaya_archive_audit.py --archive PTUM.zip --output ptum_class_cobaya_archive_audit.json
       - name: Upload archive inventory and source archive for inspection
         if: always()
