@@ -76,10 +76,12 @@ def run_wall_network(
     neighbourhood of zero; ``vev_over_mu`` is read from the late-time variance,
     ``sqrt(<psi^2>)``, which equals ``v`` once the field has settled.
 
-    ``coarsening_index`` is the logarithmic slope of the area density between
-    formation and the end of the run. A scaling network in a non-expanding box
-    gives about ``-1``; a smaller magnitude means coarsening is still in progress
-    and the residual is not yet asymptotic.
+    ``coarsening_index`` is retained for continuity as the logarithmic slope of
+    the physical area density after formation. On an expanding box where a
+    superhorizon network stays frozen, physical area dilutes as ``1/a``, so this
+    slope tracks ``-d ln a / d ln tau`` rather than domain merging. Always read
+    ``coarsening_diagnostics`` (from ``ptum_network_diagnostics``) before
+    interpreting it as coarsening.
     """
     tau_start, tau_end = (float(value) for value in tau_span)
     if tau_end <= tau_start:
@@ -265,11 +267,13 @@ def bbn_bias_requirement(
         "network_dynamics_simulated": True,
         "interpretation": (
             "Annihilation before BBN is a requirement on the vacuum bias, not a "
-            "result of this simulation. With the measured network coefficient "
-            "the required splitting is a minute fraction of V0, so the "
-            "controlling question is whether the dimension-five operator "
-            "produces any bias at all, not whether it is large enough. The "
-            "periodic box cannot demonstrate the disappearance itself: it can "
-            "only bound the residual area density and hence C_wall."
+            "result of this simulation. With the supplied or conservative "
+            "benchmark network coefficient the required splitting is a minute "
+            "fraction of V0, so the controlling question is whether the "
+            "dimension-five operator produces any bias at all, not whether it "
+            "is large enough. The periodic box cannot demonstrate the "
+            "disappearance itself: it can only bound the residual area density "
+            "and report A/H (which is not a scaling coefficient for a frozen "
+            "superhorizon network)."
         ),
     }

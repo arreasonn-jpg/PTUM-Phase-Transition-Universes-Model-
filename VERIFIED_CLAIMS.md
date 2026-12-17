@@ -176,7 +176,7 @@ Scope: linear modes on a frozen background; says nothing about backreaction or t
 ### X4. SM quantum-number arithmetic and gauge/Higgs Hilbert tensor (partial checks, scope-limited)
 **Status: PARTIAL CHECKS** (this is NOT a verification of the covariant action of Sec. 3.5.3)
 Measured:
-- `ptum_sm_charge_check.py` (standard library only; tested locally via `tests/test_ptum_sm_charge_check.py`. The CI workflow runs only `tests/test_ptum_consistency.py`, so CI does NOT run this test; corrected 2026-11-30), table of Eq. (sm_representations):
+- `ptum_sm_charge_check.py` (standard library only; tested via `tests/test_ptum_sm_charge_check.py`. Note updated 2026-12-16: `.github/workflows/ptum-scientific-tests.yml` now runs `python -m pytest -q tests`, so this test runs in CI; sympy-dependent tests remain skipped when sympy is absent), table of Eq. (sm_representations):
   grav-U(1), U(1)^3, SU(3)^2 U(1), SU(2)^2 U(1) sums are all 0; Witten count 12 (even);
   hypercharge of Qbar H d, Qbar Htilde u, Lbar H e is 0; electric charge of both SU(2) components is 0.
   Negative control: setting Y(u_R)=1/2 is detected (test_checks_detect_a_wrong_hypercharge).
@@ -193,7 +193,7 @@ Scope: arithmetic consistency of the quantum numbers and sign/normalization of t
 - Spin connection (Eq. sm_spinor_derivative): `tests/test_ptum_spin_connection_check.py` (sympy; skipped without sympy, so not run by CI). Convention {gamma^a,gamma^b}=-2 eta^{ab}, eta=diag(-1,1,1,1), omega_{mu ab}=eta_{ac} e^c_nu nabla_mu e_b^nu. Diagonal vierbein diag(A,B,C,D)(t,x) with four arbitrary functions: omega is antisymmetric; sign -1/4 gives 0/16 violations of nabla_mu gamma^nu = 0, sign +1/4 gives 10/16. NOT tested: non-diagonal or rotated vierbeins, the fermion kinetic term, the gauge connection.
 - H_c/mu: `tests/test_hc_ratio_arithmetic.py` checks internal arithmetic only: 3.50*sqrt(1.5)=4.287 -> 4.29 and 2*4.29/3=2.86 (manuscript previously said 2.84; corrected in commit 1709935). The quoted 3.50 itself is not recomputed here.
 - Slow-roll vs Hubble-flow n_s gap: `tests/test_inflation_slowroll_gap.py` asserts the quoted range 4.9-5.8e-4 and the 1.3-1.5% r difference against `ptum_inflation_scan.json` (8 points; 7118 bytes; SHA-256 aaac8867892182f175b7d295b1290341ff423ed0389efb24bb5e3cbedb212440; force-added because `*.json` is in .gitignore; before it was tracked a clean clone failed this test, and earlier "145-147 passed" counts were working-directory results). A one-off recomputation with `compute_observables` agreed with the JSON (max relative difference 0.0).
-- CI scope: `.github/workflows/ptum-scientific-tests.yml` runs `pytest tests/test_ptum_consistency.py` only. Tests in other files are local-only unless the workflow is changed. No CI run for commits after 2026-11-15 was seen on this branch (PR #11 is open).
+- CI scope (updated 2026-12-16; supersedes 2026-11-30 note): `.github/workflows/ptum-scientific-tests.yml` now runs `python -m pytest -q tests` plus smoke, audit, lattice, and LaTeX jobs. Tests requiring optional packages not in `requirements-ci.txt` (e.g. `sympy`) are skipped unless those packages are installed.
 
 ## X6 - CLASS patch, chain recomputation, Table 3 phase (2026-12-01)
 
@@ -236,6 +236,7 @@ No independent resampling; no physics validation of the patch.
 - No PolyChord file among 249 yaml/py/sh/md/log/txt files of the
   author's directory (CLASS source trees excluded); only mcmc
   samplers in 26 input.yaml files.
+- **Independent sandbox reproduction (2026-12-16, upstream `codeload.github.com/lesgourg/class_public` tag `v3.2.0`):** patch SHA-256 `370310fe...71de`, `git apply --check` OK, 5/5 `patched_files.sha256` OK, clean and patched `class` binaries compiled cleanly. Verified `clean` vs `patched` (`Delta_N_fluid=0`): `max_rel_TT = max_rel_EE = max_rel_Pk = 0.000e+00`; `H_pfd/H_fs - 1` (`DeltaN=0.31` vs `N_ur=3.354`): `1.919e-6` (`z<1`), `5.922e-7` (`1..1e3`), `2.003e-13` (`1e3..1e6`); `l_max=5000` finite with `TT > 0`. Captured in `class_patch/clean_tree_apply_log.txt` and `class_patch/build_and_test_log.txt` (`ptum_gate9_evidence_inventory.py`: `5/9` present, Gate 9 remains `NOT MET` without Cobaya configs, likelihoods, chains, and independent MCMC rerun).
 
 ## X7 - Lattice prototype: what the tests measure (2026-12-01)
 

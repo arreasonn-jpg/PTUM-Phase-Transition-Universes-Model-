@@ -2,10 +2,12 @@
 """Turn the measured wall-network bound into a requirement on the Z2 breaking.
 
 Step 6 of the Gate 5 work, and the second half of D1. Step 5 produced the
-inequality ``DeltaV >= sigma max(H_BBN, H_dom)`` with ``sigma`` and ``C_wall``
-measured on the lattice. This module inverts it: what linear tilt ``epsilon`` in
-``U_bias = -epsilon psi`` does that imply, and can any SM-sourced operator supply
-it at a natural coefficient?
+inequality ``DeltaV >= sigma max(H_BBN, H_dom)`` with ``sigma`` from the
+measured VEV and ``C_wall`` taken from a scaling measurement or the conservative
+``C_wall = 1.0`` benchmark (see ``ptum_network_diagnostics``: the frozen-network
+``A/H = 0.72`` is not a scaling coefficient). This module inverts it: what linear
+tilt ``epsilon`` in ``U_bias = -epsilon psi`` does that imply, and can any
+SM-sourced operator supply it at a natural coefficient?
 
 The chain, with every step dimensionally explicit
 -------------------------------------------------
@@ -35,8 +37,9 @@ Which Hubble scale appears in the bound decides everything.
 The standard scaling estimate says the second case is the physical one, because a
 network with ``C_wall sigma`` per Hubble volume dominates once
 ``3 M_Pl^2 H^2 ~ C_wall sigma H``. The discrepancy is far too large to be an O(1)
-uncertainty in ``C_wall``: varying the measured 0.72 by a factor of ten moves the
-required tilt by a factor of ten against a gap of eleven to thirty orders.
+uncertainty in ``C_wall``: varying an O(1) benchmark (e.g. ``C_wall = 1.0``, or
+the retracted frozen-network ratio 0.72) by a factor of ten moves the required
+tilt by a factor of ten against a gap of eleven to thirty orders.
 
 So the honest output is not "the bias is small and therefore available", which is
 what comparing ``DeltaV`` with ``V0`` suggests, but "the SM-sourced operators
@@ -194,8 +197,10 @@ def invert_requirement(
             "domination_is_the_binding_requirement": controlling == "wall_domination",
             "what_decides": (
                 "Whether the network dominates before BBN. It does, if the "
-                "scaling estimate rho_wall = C_wall sigma H holds with the "
-                "measured C_wall, because 3 M_Pl^2 H^2 reaches C_wall sigma H at "
+                "scaling estimate rho_wall = C_wall sigma H holds with an O(1) "
+                "scaling coefficient (conservative benchmark C_wall = 1.0; the "
+                "frozen-network A/H = 0.72 is not a measured scaling "
+                "coefficient), because 3 M_Pl^2 H^2 reaches C_wall sigma H at "
                 "H ~ few hundred GeV, twenty-five orders above H_BBN."
             ),
         },

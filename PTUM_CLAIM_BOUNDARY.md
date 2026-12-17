@@ -2436,10 +2436,10 @@ tadpole is still a real scalar, and the defect topology is unchanged.
 | running of `epsilon/(lambda v^3)` | **derived at one loop**: invariant to `2.2e-16`; two loops and finite-scheme matching not computed |
 | running of `H_ann` | **derived at one loop**: `+2.63 %` over 12.6 e-folds, against a `58.5` e-fold BBN margin |
 | whether a lattice can exhibit the annihilation | **measured**: scaling window entered `0` times, `17.8` e-folds of expansion short |
-| `C_wall = 0.72` | **measured** on the lattice |
+| `C_wall = 0.72` (earlier entry) | **retracted** — `A/H` of a frozen superhorizon network, not a scaling coefficient |
 | annihilation before BBN | **conditional** on the declared `epsilon`; not simulated |
-| network coarsening | **not established**: the falling area is `1/a` dilution of a frozen superhorizon network (`A a` constant to 0.2 %, sign structure unchanged) |
-| `C_wall` | **not measured**: the 0.72 in earlier entries is `A/H` of a frozen network, not a scaling coefficient; the requirement uses the conservative 1.0 |
+| network coarsening | **not established**: the falling area is `1/a` dilution of a frozen superhorizon network (`A a` constant to ~0.2 %, 3D sign mask, periodic connected components, Euler characteristic, and `S(k)` all unchanged across 4 seeds) |
+| `C_wall` | **not measured**: the 0.72 (0.7246 at `tau = 20`) in earlier entries is `A/H` of a frozen network, not a scaling coefficient; the requirement uses the conservative benchmark `1.0` |
 | disappearance of a formed network under a bias | **NOT VALIDATED** at this dynamic range |
 
 ### The numbers the declaration must carry
@@ -2453,16 +2453,18 @@ With `mu = 1.41e12 GeV`, `m_psi = 1e13 GeV`, `lambda_psi = 0.1`, `v = 3.16e13 Ge
 | vacuum splitting | `Delta V = 2.78e42 GeV^4`, `1.11e-10` of the barrier |
 | barrier limit | `epsilon_max = 1.217e39 GeV^3`, so the barrier survives by 11 orders |
 | minimum shift | `7.0e-12` of `v`; growth rate `7.089 mu` unchanged |
-| annihilation | `H_ann = 295.2 GeV`, 58.5 e-folds above `H_BBN` |
+| annihilation | `H_ann = 295.2 GeV`, 58.5 e-folds above `H_BBN` (at declared `epsilon = 4.4e28 GeV^3`, `C_wall = 1.0` benchmark; conservative domination bound with `C_wall = 1.0` and measured 16³ VEV is `H_dom = 528.2 GeV` at `J_min = 7.856e28 GeV^3`; pre-retraction `H_ann/H_dom ≈ 383 GeV` used the retracted `A/H = 0.7246`) |
 | threshold tilt | `epsilon_min = 1.66e3 GeV^3`, so the declared value is `2.7e25` times it |
 
 ### Gate status
 
-**Gate 5 remains NOT MET.** Two criteria block the current claim:
-`conditional_analytic_disappearance_before_bbn` (CONDITIONAL — analytic, not simulated) and
-`wall_annihilation_under_bias` (NOT_VALIDATED — both attempts blocked by box-scale curvature).
+**Gate 5 remains NOT MET.** Three criteria block the current claim (`ptum_gate5_closure.py`, schema v3):
+`network_coarsens` (**FAIL** — frozen superhorizon `1/a` dilution confirmed by 3D sign-mask Hamming, periodic connected components, Euler characteristic, and `S(k)` across 4 seeds),
+`conditional_analytic_disappearance_before_bbn` (**CONDITIONAL** — analytic, not simulated), and
+`wall_annihilation_under_bias` (**NOT_VALIDATED** — both attempts blocked by box-scale curvature).
 `sm_derived_bias` is **FAIL** and remains visible; it stops blocking only because the claim was
-weakened, and it still blocks the original claim together with the declared parameter itself.
+weakened (preserved as a historical requirement on the original claim), and it still blocks the
+original claim together with the declared parameter itself.
 
 **Prohibited phrasings after this section.** Do not write that PTUM derives the Z2 breaking, that the
 dimension-five operator supplies the bias, or that the domain-wall problem is solved. Do not quote

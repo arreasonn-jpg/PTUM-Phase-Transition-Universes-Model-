@@ -1,0 +1,29 @@
+# CLASS v3.2.0 clean-tree patch apply log
+generated_utc: 2026-12-16T22:52:31Z
+upstream_url: https://codeload.github.com/lesgourg/class_public/tar.gz/refs/tags/v3.2.0
+upstream_tarball_sha256: 16c65189995c0569bc3053ff8bdb69fe4901abaaaba6dd88c030c17e26f1e9ba
+patch_file: class_patch/ptum_pfd_class_v3.2.0.patch
+patch_sha256: 370310fee44e4f84da2579960f5fa86549345d9fb6351b355aaae0276f6b71de
+
+$ rm -rf /tmp/class_ptum_check/apply_verify && mkdir -p /tmp/class_ptum_check/apply_verify
+$ tar -xzf /tmp/class_ptum_check/class_v3.2.0.tar.gz --strip-components=1 -C /tmp/class_ptum_check/apply_verify
+$ git apply --check /home/user/PTUM-Phase-Transition-Universes-Model-/class_patch/ptum_pfd_class_v3.2.0.patch
+git_apply_check_exit=0
+$ git apply --stat /home/user/PTUM-Phase-Transition-Universes-Model-/class_patch/ptum_pfd_class_v3.2.0.patch
+ include/background.h    |    6 +++
+ include/perturbations.h |    2 +
+ source/background.c     |   35 +++++++++++++++--
+ source/input.c          |   14 +++++++
+ source/perturbations.c  |   98 +++++++++++++++++++++++++++++++++++++++++++++++
+ 5 files changed, 152 insertions(+), 3 deletions(-)
+$ git apply /home/user/PTUM-Phase-Transition-Universes-Model-/class_patch/ptum_pfd_class_v3.2.0.patch
+/home/user/PTUM-Phase-Transition-Universes-Model-/class_patch/ptum_pfd_class_v3.2.0.patch:94: trailing whitespace.
+    
+warning: 1 line adds whitespace errors.
+$ sha256sum -c /home/user/PTUM-Phase-Transition-Universes-Model-/class_patch/patched_files.sha256
+include/background.h: OK
+include/perturbations.h: OK
+source/background.c: OK
+source/input.c: OK
+source/perturbations.c: OK
+status: PASS
