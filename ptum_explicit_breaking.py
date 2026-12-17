@@ -37,11 +37,13 @@ The six checks the decision requires
 
 The dimensionless ratios matter more than "1e-10 of the barrier"
 -----------------------------------------------------------------
-``Delta V/V_barrier = 1.1e-10`` is a statement about the energy splitting. The
-coupling-level ratios are thirteen orders smaller still: ``epsilon/(lambda v^3)``
-and ``epsilon/epsilon_max`` are both ~1e-13, and ``epsilon/m_eff^3 ~ 1e-13``.
-Reporting only the first would overstate how large the tilt is; reporting only the
-second would hide that it is still enough to bias the network. Both are returned.
+``Delta V/V_barrier = 1.11e-10`` is a statement about the energy splitting. The
+coupling-level ratios are smaller by a factor of a few to an order of magnitude:
+at ``epsilon = 4.4e28 GeV^3`` and ``v = 3.16e13 GeV``,
+``epsilon/(lambda v^3) = 1.39e-11``, ``epsilon/epsilon_max = 3.61e-11``, and
+``epsilon/m_eff^3 = 4.40e-11``. Reporting only the first would overstate how
+large the tilt is; reporting only the second would hide that it is still enough
+to bias the network. Both are returned.
 
 Honest scope: this is not a derivation, and the radiative section is a leading
 one-loop statement rather than a full renormalization-group analysis. It exists so

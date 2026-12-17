@@ -62,6 +62,7 @@ def test_the_statuses_match_the_agreed_table(pieces):
     the declared parameter is labelled as a declaration rather than evidence.
     """
     verdict = gate5_closure_verdict(**pieces)
+    assert verdict["schema_version"] == 3
     statuses = {name: check["status"] for name, check in verdict["criteria"].items()}
     assert statuses == {
         "network_forms": "PASS",
@@ -76,6 +77,12 @@ def test_the_statuses_match_the_agreed_table(pieces):
         "sm_derived_bias": "FAIL",
         "explicit_z2_breaking_declared": "DECLARED",
     }
+    coarsen_val = verdict["criteria"]["network_coarsens"]["value"]
+    assert coarsen_val["sign_mask_frozen"] is True
+    assert coarsen_val["wall_translation_detected"] is False
+    assert coarsen_val["domain_count_first"] == coarsen_val["domain_count_last"] > 2
+    assert coarsen_val["euler_characteristic_abs_drift"] == 0
+    assert coarsen_val["spectrum_l1_drift"] == 0.0
     assert verdict["verdict"] == "NOT MET"
     assert verdict["closed"] is False
     assert set(verdict["blocking_criteria"]) == {
@@ -112,8 +119,13 @@ def test_an_annihilation_experiment_can_close_the_gate(pieces):
     fabricated = copy.deepcopy(pieces)
     # The gate also needs a network that actually coarsens, since the measured one
     # does not: a negative area slope turned out to be 1/a dilution.
-    fabricated["network"]["coarsening_diagnostics"]["coarsening_detected"] = True
-    fabricated["network"]["coarsening_diagnostics"]["network_regime"] = "coarsening"
+    diag = fabricated["network"]["coarsening_diagnostics"]
+    diag["coarsening_detected"] = True
+    diag["network_regime"] = "coarsening"
+    diag["sign_structure_frozen"] = False
+    diag["sign_mask_frozen"] = False
+    diag["wall_translation_detected"] = False
+    diag["topology"]["topology_changed"] = True
     verdict = gate5_closure_verdict(
         **fabricated,
         annihilation={
@@ -128,6 +140,27 @@ def test_an_annihilation_experiment_can_close_the_gate(pieces):
     assert verdict["blocking_criteria"] == []
     assert verdict["verdict"] == "MET"
     assert verdict["closed"] is True
+
+    # Fail-closed guard: flipping coarsening_detected alone while frozen or
+    # translating flags stay True must not pass network_coarsens.
+    inconsistent_frozen = copy.deepcopy(pieces)
+    inconsistent_frozen["network"]["coarsening_diagnostics"]["coarsening_detected"] = True
+    inconsistent_frozen["network"]["coarsening_diagnostics"]["network_regime"] = "coarsening"
+    blocked_frozen = gate5_closure_verdict(
+        **inconsistent_frozen,
+        annihilation={"network_vanished": True, "method": "supplied"},
+    )
+    assert blocked_frozen["criteria"]["network_coarsens"]["status"] == "FAIL"
+    assert blocked_frozen["verdict"] == "NOT MET"
+
+    inconsistent_translation = copy.deepcopy(fabricated)
+    inconsistent_translation["network"]["coarsening_diagnostics"]["wall_translation_detected"] = True
+    blocked_translation = gate5_closure_verdict(
+        **inconsistent_translation,
+        annihilation={"network_vanished": True, "method": "supplied"},
+    )
+    assert blocked_translation["criteria"]["network_coarsens"]["status"] == "FAIL"
+    assert blocked_translation["verdict"] == "NOT MET"
 
     failing = gate5_closure_verdict(
         **fabricated, annihilation={"network_vanished": False}

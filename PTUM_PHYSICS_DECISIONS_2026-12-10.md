@@ -158,8 +158,8 @@ what they do to the decision.
 5. `ptum_postspinodal_occupation.py` — `n_k ≫ 1` **measured**, but only on the
    post-closure low-k band (`n_k = 5.8e4 … 1.4e-4` for `k/μ = 0.1 … 2.0`); on a ψ = 0
    background the condition cannot hold, and superhorizon modes are not covered.
-6. `ptum_wall_network.py` — 3D formation and (misread) coarsening with a
-   an `A/H = 0.72` that is **not** a scaling coefficient, `σ_wall = 9.40e39 GeV³`, area slope −0.65, energy balance to
+6. `ptum_wall_network.py` — 3D formation and (misread) coarsening with
+   an `A/H = 0.72` (`0.72456` at `τ = 20`) that is **not** a scaling coefficient, `σ_wall = 9.40e39 GeV³`, area slope −0.65, energy balance to
    1e-15.
 7. `ptum_bias_scan.py` — the step-5 bound inverted into a required coefficient.
 
@@ -220,10 +220,10 @@ independent attempts. The full numbers are in
 | (c) disappearance cannot be simulated | **not closable here**: a frozen network in a periodic box translates instead of shrinking (area density identical to four digits at `ε = 24 μ³`), and an isolated ring collapses by tension with no bias at all. The required bias is eight to nine orders below the resolvable threshold |
 | (d) the bias cannot be derived from SM operators | **open, and decisive**: 10.7 dex (dimension-3 portal) and 18.0 dex (dimension-5 fermion route) |
 
-**Seven criteria, one blocking.** `ptum_gate5_closure.gate5_closure_verdict` returns
-`verdict = "NOT MET"` with `blocking_criteria = ["bias_derivable_from_sm"]`. Six criteria pass on
+**Historical snapshot — superseded by the decision and retraction sections below.** Seven criteria, one blocking at that stage: `ptum_gate5_closure.gate5_closure_verdict` then returned
+`verdict = "NOT MET"` with `blocking_criteria = ["bias_derivable_from_sm"]`. Six criteria passed on
 measurement: formation (variance jump 656×), ~~coarsening (index −0.646)~~ *(retracted: the index is the expansion exponent; see §11.7 of the audit)*, the computed bound
-(`3.6e-22 V₀`), the conditional disappearance (`H_ann = 383 GeV`, 58.8 e-folds above `H_BBN`), the
+(`3.6e-22 V₀` using the retracted `A/H = 0.7246`; `4.96e-22 V₀` with the conservative `C_wall = 1.0` benchmark), the conditional disappearance (`H_ann = 383 GeV` using the retracted `A/H = 0.7246`, 58.8 e-folds above `H_BBN`; superseded by `H_ann = 295.2 GeV` at the declared `ε = 4.4e28 GeV³` with `C_wall = 1.0`, and `H_dom = 528.2 GeV` at `J_min = 7.856e28 GeV³` with `C_wall = 1.0` and the measured 16³ VEV), the
 counterterm, and the energy-weighted classicality. A test supplies a fabricated viable coefficient
 and the verdict flips to MET, so the object can report both outcomes.
 
@@ -290,8 +290,7 @@ ratios are three orders smaller and are what the spinodal threshold should be co
 | SM-derived bias | FAIL |
 | declared explicit breaking | DECLARED |
 
-**Gate 5: NOT MET.** Blocking: the conditional analytic disappearance and the unvalidated
-annihilation. The SM-derivation failure no longer blocks the current claim only because the claim was
+**Gate 5: NOT MET.** *(Pre-retraction snapshot: two blockers at this point — `conditional_analytic_disappearance_before_bbn` and `wall_annihilation_under_bias`. After the coarsening retraction below, three criteria block the current claim: add `network_coarsens` (`FAIL`).)* The SM-derivation failure no longer blocks the current claim only because the claim was
 weakened, and the verdict object says so in words; it still blocks the original claim.
 
 ### What was wrong in the previous entry and is now corrected
@@ -332,6 +331,22 @@ and dilutes as `1/a`. Two earlier statements are withdrawn:
 
 Gate 5 blocking is now three items: the conditional analytic disappearance, the unvalidated
 annihilation, and the failed coarsening criterion.
+
+### Current Gate 5 record (synchronized 2026-12-16)
+
+- **Active blockers (3, `verdict = "NOT MET"`, `ptum_gate5_closure.py` schema v3):**
+  1. `network_coarsens` (**FAIL**): confirmed by 5 independent diagnostics in `ptum_network_diagnostics.py` (schema v2) — scaled area `A a`, crossing drift, 3D sign-mask Hamming distance, periodic 6-connected components and exact cubical Euler characteristic `chi = V - E + F - C`, and 3D sign-field structure factor `S(k)`/`k_peak`/`k_mean`/`L_corr` plus autocorrelation length. All four tested seeds (`11, 23, 37, 42` on 12³, plus `11` on 16³) stay `frozen_superhorizon` with exact zero Hamming, domain-count, Euler, and spectral drift.
+  2. `wall_annihilation_under_bias` (**NOT_VALIDATED**): neither box-scale experiment demonstrates annihilation of a formed cosmological network.
+  3. `conditional_analytic_disappearance_before_bbn` (**CONDITIONAL**): analytic consequence only.
+- **Historical vs current claim:** D1.2 (SM-derived bias) remains preserved as a **historical** criterion (`blocks_original_claim = True`, `blocks_current_claim = False`); the explicit breaking `V_bias = -epsilon_psi psi` is carried openly (`DECLARED`).
+- **`C_wall` and `H_ann`/`H_dom` provenance:** `C_wall = 1.0` is a conservative benchmark, not a measured scaling coefficient. Pre-retraction `H_dom ≈ 383 GeV` (`382.7 GeV`) used the retracted frozen-network `A/H = 0.7246`; with conservative `C_wall = 1.0` and the measured 16³ VEV, `H_dom = 528.2 GeV` (`J_min = 7.856e28 GeV³`). At the declared `ε = 4.4e28 GeV³` with `C_wall = 1.0` and analytic `v = 3.162e13 GeV`, `H_ann = 295.2 GeV` (58.5 e-folds above `H_BBN`).
+
+### Priority 2 evidence update (2026-12-16; Gate 5 stays NOT MET)
+
+Two new diagnostic modules advance §§5.2–5.5 without closing Gate 5:
+- `ptum_renormalization_scheme.py`: exact discrete-FFT tadpole matches MC across `N=8..32` (`max |z|=2.12`, `a_crit=0.3293/mu`, `N_crit=24.29`, `delta_lambda/lambda=-1.735` at `32^3`); mass-difference `V_0(m)-V_0(2m)` fits `ln(1/a)` (`R^2=0.98935`); joint energy/pressure/force normal ordering flattens all three (`E_no slope=-0.0081`, `F_bare slope=+0.7668` vs `F_no slope=+0.0034`, `E+p=0`, `dE/ds_bar = F` to `9.58e-11`); finite reference-vacuum shifts close to `1.76e-15`. Two-loop and interacting time-dependent renormalization remain open.
+- `ptum_wall_annihilation.py`: isolates Peierls–Nabarro grid pinning inside `0.3 <= aLH <= 3.0` (`V0=1e62, L=4, N=8..24`), demonstrates vacuum-seeded coarsening inside the scaling window at `V0=1e60` (`L=12,16,20`, distinct from subhorizon collapse at `L=3,4,6`), and verifies barrier-intact 3D minimal-surface bias annihilation (`Schwarz-P`, `Gyroid`, `2x2x2 Schwarz-P`) down to `eps=0.25 mu^3` (`0.20%` of cusp) with `eps=0` control, exact `±5` `Z_2` antisymmetry, `N=12->16->24` convergence, and barrier-erasure rejection (`eps=200`). Still `~1.6e7x` above the cosmological `1.57e-8 mu^3` benchmark and not a spontaneous Kibble–Zurek network, so `network_coarsens` (`FAIL`), `wall_annihilation_under_bias` (`NOT_VALIDATED`), and `conditional_analytic_disappearance_before_bbn` (`CONDITIONAL`) stay unchanged.
+
 ---
 
 ## Evidence ledger: what would overturn each decision

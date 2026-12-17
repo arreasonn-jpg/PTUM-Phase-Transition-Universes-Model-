@@ -52,6 +52,14 @@ def test_the_area_falls_by_dilution_and_the_network_does_not_vanish(network):
     diagnostics = network["coarsening_diagnostics"]
     assert abs(diagnostics["scaled_area_slope"]) < 0.02
     assert diagnostics["sign_structure_frozen"] is True
+    assert diagnostics["sign_mask_frozen"] is True
+    assert diagnostics["sign_mask_hamming_max"] == 0.0
+    assert diagnostics["wall_translation_detected"] is False
+    assert diagnostics["topology"]["domain_count_first"] == (
+        diagnostics["topology"]["domain_count_last"]
+    )
+    assert diagnostics["topology"]["euler_characteristic_abs_drift"] == 0
+    assert diagnostics["structure_factor"]["spectrum_l1_drift"] == 0.0
     assert diagnostics["coarsening_detected"] is False
     assert diagnostics["slope_accounted_for_by_expansion"] is True
     # The retained index is the expansion exponent with a minus sign.

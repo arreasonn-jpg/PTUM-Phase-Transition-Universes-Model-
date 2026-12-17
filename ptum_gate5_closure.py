@@ -36,7 +36,7 @@ from __future__ import annotations
 import math
 
 VERDICT_SCHEMA = "ptum.gate5_closure"
-VERDICT_SCHEMA_VERSION = 2
+VERDICT_SCHEMA_VERSION = 3
 
 STATUSES = (
     "PASS",
@@ -139,26 +139,54 @@ def gate5_closure_verdict(
         )
         index = float(network["coarsening_index"])
         diagnostics = network.get("coarsening_diagnostics", {})
-        coarsens = bool(diagnostics.get("coarsening_detected", False))
+        topo = diagnostics.get("topology", {})
+        spec = diagnostics.get("structure_factor", {})
+        raw_coarsens = bool(diagnostics.get("coarsening_detected", False))
+        frozen_flag = bool(diagnostics.get("sign_structure_frozen", False))
+        translation_flag = bool(diagnostics.get("wall_translation_detected", False))
+        regime = diagnostics.get("network_regime", network.get("network_regime"))
+        # Fail-closed guard: frozen or purely translating histories cannot pass
+        # coarsening even if a caller flips coarsening_detected in isolation.
+        coarsens = bool(
+            raw_coarsens
+            and not frozen_flag
+            and not translation_flag
+            and regime == "coarsening"
+        )
         checks["network_coarsens"] = _check(
             "PASS" if coarsens else "FAIL",
             {
                 "coarsening_index": index,
-                "network_regime": network.get("network_regime"),
+                "network_regime": regime,
                 "area_slope": diagnostics.get("area_slope"),
                 "expansion_exponent": diagnostics.get("expansion_exponent"),
                 "scaled_area_slope": diagnostics.get("scaled_area_slope"),
                 "sign_structure_frozen": diagnostics.get("sign_structure_frozen"),
+                "sign_mask_frozen": diagnostics.get("sign_mask_frozen"),
+                "sign_mask_hamming_max": diagnostics.get("sign_mask_hamming_max"),
+                "wall_translation_detected": diagnostics.get("wall_translation_detected"),
+                "domain_count_first": topo.get("domain_count_first"),
+                "domain_count_last": topo.get("domain_count_last"),
+                "euler_characteristic_abs_drift": topo.get(
+                    "euler_characteristic_abs_drift"
+                ),
+                "topology_changed": topo.get("topology_changed"),
+                "k_peak_mode_index_first": spec.get("k_peak_mode_index_first"),
+                "k_peak_mode_index_last": spec.get("k_peak_mode_index_last"),
+                "k_mean_relative_change": spec.get("k_mean_relative_change"),
+                "correlation_length_ratio": spec.get("correlation_length_ratio"),
+                "autocorr_length_ratio": spec.get("autocorr_length_ratio"),
+                "spectrum_l1_drift": spec.get("spectrum_l1_drift"),
             },
-            "domain count falls, i.e. the network coarsens",
+            "domain count falls and independent 3D topology/spectral diagnostics confirm coarsening",
             (
                 "a negative area slope is not coarsening on its own: it must "
-                "survive scaling by the expansion. Here the scaled area is "
-                "constant and the sign structure never changes, so the slope is "
-                "the 1/a dilution of a frozen superhorizon network"
+                "survive scaling by the expansion and be confirmed by 3D sign-mask, "
+                "periodic connected-component, Euler-characteristic, and structure-factor "
+                "diagnostics. A frozen or rigidly translating network does not coarsen"
                 if not coarsens else
-                "the scaled area falls and the sign structure moves, so the "
-                "network is coarsening"
+                "the scaled area falls and independent 3D topological/spectral "
+                "diagnostics confirm domain growth or merging"
             ),
         )
 
@@ -172,9 +200,11 @@ def gate5_closure_verdict(
                 "wall_tension_GeV3": float(requirement["wall_tension_GeV3"]),
                 "which_bound_controls": requirement.get("which_bound_controls"),
                 "minimum_split_over_V0": requirement.get("minimum_split_over_V0"),
+                "wall_density_coefficient": requirement.get("wall_density_coefficient"),
+                "coefficient_source": requirement.get("coefficient_source"),
             },
             "tension and both Hubble scales present",
-            "DeltaV >= sigma max(H_BBN, H_dom) with sigma and C_wall measured",
+            "DeltaV >= sigma max(H_BBN, H_dom) with sigma from measured VEV and C_wall from scaling measurement or conservative 1.0 benchmark",
         )
     else:
         checks["bias_bound_computed"] = _check(

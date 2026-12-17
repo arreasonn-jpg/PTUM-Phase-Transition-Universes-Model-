@@ -1,0 +1,64 @@
+# CLASS v3.2.0 clean vs patched build and numerical verification log
+generated_utc: 2026-12-16T22:52:31Z
+compiler: gcc (Debian 12.2.0-14+deb12u1) 12.2.0
+make: GNU Make 4.3
+upstream_tarball_sha256: 16c65189995c0569bc3053ff8bdb69fe4901abaaaba6dd88c030c17e26f1e9ba
+patch_sha256: 370310fee44e4f84da2579960f5fa86549345d9fb6351b355aaae0276f6b71de
+
+$ make -C /tmp/class_ptum_check/clean -j2 class
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/perturbations.c -o perturbations.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/primordial.c -o primordial.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/fourier.c -o fourier.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/transfer.c -o transfer.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/harmonic.c -o harmonic.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/lensing.c -o lensing.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/distortions.c -o distortions.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/RecfastCLASS/wrap_recfast.c -o wrap_recfast.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/heating/injection.c -o injection.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/heating/noninjection.c -o noninjection.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/HyRec2020/hyrectools.c -o hyrectools.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/HyRec2020/helium.c -o helium.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/HyRec2020/hydrogen.c -o hydrogen.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/HyRec2020/history.c -o history.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/HyRec2020/wrap_hyrec.c -o wrap_hyrec.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/HyRec2020/energy_injection.c -o energy_injection.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/output.c -o output.o
+cd /tmp/class_ptum_check/clean/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/clean"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../main/class.c -o class.o
+gcc -O3 -fopenmp -g -fPIC -o class build/growTable.o build/dei_rkck.o build/sparse.o build/evolver_rkck.o build/evolver_ndf15.o build/arrays.o build/parser.o build/quadrature.o build/hyperspherical.o build/common.o build/trigonometric_integrals.o build/input.o build/background.o build/thermodynamics.o build/perturbations.o build/primordial.o build/fourier.o build/transfer.o build/harmonic.o build/lensing.o build/distortions.o build/wrap_recfast.o build/injection.o build/noninjection.o build/hyrectools.o build/helium.o build/hydrogen.o build/history.o build/wrap_hyrec.o build/energy_injection.o build/output.o build/class.o -lm
+make: Leaving directory '/tmp/class_ptum_check/clean'
+clean_binary: -rwxr-xr-x 1 user user 3.5M Dec 16 22:48 /tmp/class_ptum_check/clean/class
+clean_binary_sha256: d4c8b08eeae128a7f23ff1e94def8ec5ce2f9a5e56f9990e75ade1133d5f78d2
+
+$ make -C /tmp/class_ptum_check/patched -j2 class
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/perturbations.c -o perturbations.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/primordial.c -o primordial.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/fourier.c -o fourier.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/transfer.c -o transfer.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/harmonic.c -o harmonic.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/lensing.c -o lensing.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/distortions.c -o distortions.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/RecfastCLASS/wrap_recfast.c -o wrap_recfast.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/heating/injection.c -o injection.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/heating/noninjection.c -o noninjection.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/HyRec2020/hyrectools.c -o hyrectools.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/HyRec2020/helium.c -o helium.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/HyRec2020/hydrogen.c -o hydrogen.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/HyRec2020/history.c -o history.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/HyRec2020/wrap_hyrec.c -o wrap_hyrec.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../external/HyRec2020/energy_injection.c -o energy_injection.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../source/output.c -o output.o
+cd /tmp/class_ptum_check/patched/build;gcc -O3 -fopenmp -g -fPIC -D__CLASSDIR__='"/tmp/class_ptum_check/patched"' -DHYREC -I../include -I../external/RecfastCLASS -I../external/heating -I../external/HyRec2020 -c ../main/class.c -o class.o
+gcc -O3 -fopenmp -g -fPIC -o class build/growTable.o build/dei_rkck.o build/sparse.o build/evolver_rkck.o build/evolver_ndf15.o build/arrays.o build/parser.o build/quadrature.o build/hyperspherical.o build/common.o build/trigonometric_integrals.o build/input.o build/background.o build/thermodynamics.o build/perturbations.o build/primordial.o build/fourier.o build/transfer.o build/harmonic.o build/lensing.o build/distortions.o build/wrap_recfast.o build/injection.o build/noninjection.o build/hyrectools.o build/helium.o build/hydrogen.o build/history.o build/wrap_hyrec.o build/energy_injection.o build/output.o build/class.o -lm
+make: Leaving directory '/tmp/class_ptum_check/patched'
+patched_binary: -rwxr-xr-x 1 user user 3.5M Dec 16 22:48 /tmp/class_ptum_check/patched/class
+patched_binary_sha256: ef09babf9976cc49685fc92bc6a4f5997deeb301a2128cd1b4c9ce2d7985ed67
+
+=== Numerical verification (reproduced from clean upstream v3.2.0) ===
+clean vs patched (Delta_N_fluid=0): max_rel_TT=0.000e+00 max_rel_EE=0.000e+00 max_rel_Pk=0.000e+00
+bg H_pfd/H_fs - 1 (DeltaN=0.31 vs N_ur=3.354): z<1=1.919e-06, 1..1e3=5.922e-07, 1e3..1e6=2.003e-13
+TT(pfd=0.31)/TT(0) at l>=2000: min=0.9849 max=1.0831
+TT(pfd=0.31)/TT(fs=0.31) at l>=1000: min=1.0202 max=1.0297
+l_max=5000 finite=True all_TT_pos=True max_l=5000
+note: This verifies patch application, build, and CLASS v3.2.0 run behaviour only.
+note: Cobaya YAML configs, likelihoods/data, MCMC chains, and independent posterior rerun remain absent; Gate 9 remains NOT MET.
+status: PASS

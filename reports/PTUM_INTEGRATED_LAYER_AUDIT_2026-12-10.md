@@ -490,15 +490,15 @@ quantitative argument for the 3D nonlinear run. The magnitude is exponentially s
 1.003 Φ_c moves `n(0.3μ)` from 4.2e6 to 5.8e4, a factor 70, while the inequality survives.
 
 **Step 5 — the network, and why its disappearance cannot be simulated.** `V0 = 1e64`, 16³:
-formation at `τ = 1.0`, variance jump 656×, `v = 22.39 μ`, coarsening index `−0.646`, residual/peak
-area 0.141, and a **measured** `C_wall = A/H = 0.72`. That last number matters because the existing
+formation at `τ = 1.0`, variance jump 656×, `v = 22.39 μ`, ~~coarsening index `−0.646`~~ *(retracted in §11.7: equals `−d ln a/d ln τ`)*, residual/peak
+area 0.141, and a ~~**measured** `C_wall = A/H = 0.72`~~ *(retracted in §11.7: frozen-network `A/H = 0.7246`, not a scaling coefficient)*. That last number matters because the existing
 benchmark assumes `C_wall = 1`; measured it is within 30% of that, so the assumption is supported
-rather than overturned. With `C_wall = 1` the module reproduces the documented benchmark to 0.5%
+rather than overturned *(retracted in §11.7: `C_wall = 1.0` stands as a conservative benchmark, not corroborated by `0.72`)*. With `C_wall = 1` the module reproduces the documented benchmark to 0.5%
 (tension 9.396e39 vs 9.42809e39 GeV³, `H_dom` 528.2 vs 530.035 GeV, minimum source 7.856e28 vs
 7.90130e28 GeV³) — a regression test, not a coincidence.
 
-The leftover requirement is `H_dom = 383 GeV ≫ H_BBN = 1.11e-23 GeV`, so wall domination, not BBN,
-sets the bound, and `ΔV_min = 3.6e42 GeV⁴ = 3.6e-22 V0`. **The disappearance itself cannot be
+The leftover requirement is `H_dom = 383 GeV` *(retracted in §11.7: pre-retraction `A/H = 0.7246`; `528.2 GeV` at conservative `C_wall = 1.0`)* `≫ H_BBN = 1.11e-23 GeV`, so wall domination, not BBN,
+sets the bound, and `ΔV_min = 3.6e42 GeV⁴ = 3.6e-22 V0` (`4.96e42 GeV⁴ = 4.96e-22 V0` at `C_wall = 1.0`). **The disappearance itself cannot be
 simulated**: annihilation happens at `H_ann/μ ≈ 2.7e-10`, i.e. `ln(H_end/H_ann) ≈ 25` e-folds of
 expansion after the transition, whereas the box holds the network over ~1 e-fold. Resolving it
 directly would need a comoving dynamic range of order `1e11` between wall thickness and box. The
@@ -538,10 +538,10 @@ cutoff, since `C ∝ Λ` and `Λ ≥ v`.
 **The result is a fork, and the fork is the finding.** If the network only had to disappear before
 BBN, `H_ann ≥ 1.11e-23 GeV` would require `ε = 1.7e3 GeV³` — a portal coefficient of 0.055 GeV or
 a Yukawa of 3.5e-8, i.e. essentially any explicit breaking at all. Because the scaling estimate
-puts wall domination at `H_dom = 383 GeV` with the measured `C_wall = 0.72`, twenty-five orders
+puts wall domination at `H_dom = 383 GeV` with the ~~measured `C_wall = 0.72`~~ *(retracted in §11.7: frozen-network `A/H = 0.7246`; `H_dom = 528.2 GeV` at conservative `C_wall = 1.0`)*, twenty-five orders
 earlier, the binding requirement is the domination one and no SM operator meets it with a natural
-coefficient. Varying the measured `C_wall` by a factor of ten moves the requirement by ten, against
-a gap of ten to thirty orders: the conclusion is not sensitive to the measurement.
+coefficient. Varying an O(1) `C_wall` by a factor of ten moves the requirement by ten, against
+a gap of ten to thirty orders: the conclusion is not sensitive to the `C_wall` benchmark.
 
 **Consequence for D1.** The stated mechanism — derive the Z₂ breaking from the dimension-5
 fermion–Higgs operator with Wilson coefficients and renormalized SM VEVs — **does not close**.
@@ -558,7 +558,7 @@ virtualenv is outside Git. Suite on the committed head: 432 passed, 3 skipped.
 
 The step list ran out with three obstructions named. This section records an attempt to close all
 three and assemble a single verdict. **Two close; the third does not, and the reason is physical
-rather than numerical. Gate 5 stays NOT MET, now with one blocking criterion instead of three.**
+rather than numerical. Gate 5 stays NOT MET, *(historical §11.4 snapshot: one blocking criterion at that stage; superseded by §11.5 and §11.7 — currently three active blockers).***
 
 **(a) The quartic: closed by normal ordering.** `ptum_quartic_counterterm.py`. The divergence is a
 tadpole. Pairing cancels the pure vacuum quartic but leaves
@@ -626,9 +626,9 @@ dictionaries and returns seven checks:
 | criterion | status | value |
 |---|---|---|
 | `network_forms` | PASS | variance jump 656× |
-| `network_coarsens` | PASS | index −0.646 |
-| `bias_bound_computed` | PASS | domination controls, 3.6e-22 V₀ |
-| `disappearance_before_bbn` | PASS (conditional) | `H_ann = 383 GeV`, **58.8 e-folds** above `H_BBN` |
+| `network_coarsens` | ~~PASS~~ *(retracted → FAIL in §11.7)* | index −0.646 |
+| `bias_bound_computed` | PASS | domination controls, 3.6e-22 V₀ *(4.96e-22 V₀ at `C_wall = 1.0`)* |
+| `disappearance_before_bbn` | PASS (conditional) | `H_ann = 383 GeV` *(retracted `A/H = 0.7246`; `295.2 GeV` at declared `ε = 4.4e28 GeV³` with `C_wall = 1.0`)*, **58.8 e-folds** above `H_BBN` |
 | `quartic_converges` | PASS | slope 0.009 vs 1.564 |
 | `classical_occupation` | PASS | n̄_ρ = 45.2 |
 | `bias_derivable_from_sm` | **FAIL** | portal 10.7 dex, fermion 18.0 dex |
@@ -717,7 +717,7 @@ The dimensionless ratios are the honest way to state the size, and they differ b
 
 **The verdict object, rewritten with the agreed vocabulary** (`ptum_gate5_closure`, now schema v2):
 `PASS` ×3, `PROVISIONAL_PASS` ×2, `CONDITIONAL` ×1, `NOT_VALIDATED` ×1, `FAIL` ×1, `DECLARED` ×1.
-`blocking_criteria = [conditional_analytic_disappearance_before_bbn, wall_annihilation_under_bias]`
+`blocking_criteria = [conditional_analytic_disappearance_before_bbn, wall_annihilation_under_bias]` *(historical §11.5 snapshot — superseded in §11.7 by adding `network_coarsens` as the third blocker)*
 and `blocking_criteria_under_original_claim` additionally holds `sm_derived_bias` and
 `explicit_z2_breaking_declared`. **Gate 5 remains NOT MET**, and the SM-derivation failure stops
 blocking only because the claim was weakened — which the object states in words rather than by
@@ -842,3 +842,134 @@ closes the gate — the coarsening criterion now blocks independently.
 `A ∝ 1/a` produces exactly the negative slope that coarsening would. One diagnostic cannot separate
 them, and no second diagnostic was run. The extension to τ = 60 was what forced the question: a
 network that coarsens should keep coarsening, and this one stopped moving while its area kept falling.
+
+### 11.8 Priority 1 closure: 3D topological diagnostics and record synchronization (2026-12-16)
+
+Because `crossing_drift` alone only tracks the mean nearest-neighbour sign-change fraction (and can
+remain identically zero during a topology-changing corner reconnection or rigid wall motion),
+`ptum_network_diagnostics.py` (schema v2) now combines `A a` dilution scaling with five independent
+3D checks:
+
+1. **Cell-level 3D sign-mask Hamming distance** (mean-subtracted and raw `psi > 0` masks).
+2. **Periodic 3D 6-connected component counts** (total domains and largest-domain fraction on `T³`).
+3. **Exact periodic 3D cubical-complex Euler characteristic** `χ = V - E + F - C` for both phases.
+4. **3D order-parameter structure factor `S(k)`** on `sign(psi - mean(psi))`: shell-averaged `S(m)`,
+   `k_peak`, unbinned `k_mean`, comoving correlation length `L_corr`, and mode-wise L1 spectral drift.
+5. **3-axis real-space autocorrelation length** (first lag with `C(r) <= 0.5`).
+
+It classifies histories into `frozen_superhorizon`, `translating_wall_motion`, `coarsening`, and
+`undetermined` (fixing the earlier branch that returned `"coarsening"` whenever `scaled_slope`
+exceeded tolerance even with frozen topology).
+
+**Measured on the real lattice (`.venv` matching `requirements-ci.txt`):**
+
+| run | regime | domains (`+`/`−`) | `χ+` / `χ−` (drift) | `k_peak` mode (`k_peak/μ`) | `L_corr/μ⁻¹` | `ac_L/L` | max Hamming | spectral L1 drift |
+|---|---|---|---|---|---|---|---|---|
+| 16³, seed 11, 61 pts | `frozen_superhorizon` | 41 → 41 (18/23) | −227 / −252 (0) | 3 (2.356) | 1.153 | 0.0363 | 0.0 | 0.0 |
+| 12³, seed 11, 41 pts | `frozen_superhorizon` | 17 → 17 (9/8) | −111 / −108 (0) | 1 | 1.495 | 0.0468 | 0.0 | 0.0 |
+| 12³, seed 23, 41 pts | `frozen_superhorizon` | 23 → 23 (10/13) | −111 / −93 (0) | 2 | 1.504 | 0.0469 | 0.0 | 0.0 |
+| 12³, seed 37, 41 pts | `frozen_superhorizon` | 26 → 26 (9/17) | −81 / −123 (0) | 1 | 1.490 | 0.0462 | 0.0 | 0.0 |
+| 12³, seed 42, 41 pts | `frozen_superhorizon` | 11 → 11 (6/5) | −123 / −127 (0) | 1 | 1.450 | 0.0450 | 0.0 | 0.0 |
+
+*(For 12³, `L_corr/μ⁻¹ = L_corr/L × 8.0`; `max_abs_scaled_area_slope = 0.000933` across the 4 seeds.
+On 16³ seed 11: `area_slope = -0.65336`, `expansion_exponent = +0.65245`,
+`scaled_area_slope = -0.000908`, `scaled_area_relative_drift = 0.001687`, `crossing_drift = 0.0`,
+`raw_hamming_max = 0.0`.)*
+
+**Synthetic positive/negative controls and counter-example:** tests cover percolating random
+coarsening, deterministic periodic domain merging (`domain_count` and `k_peak` both drop), rigid
+periodic wall translation (`translating_wall_motion`, nonzero Hamming with zero topological/spectral
+drift), frozen field with artificially falling area (`undetermined`), fragmenting network
+(`undetermined`), exact periodic topology primitives (empty, full torus, single voxel, cavity,
+wrapping slab, disjoint vs corner-touching cubes, shift invariance), and a counter-example where
+`crossing_drift == 0.0` identically while `χ+` drops `2 → 1`, Hamming `> 0`, and `S(k)` drifts.
+
+**Verdict object & record synchronization:** `ptum_gate5_closure.py` (schema v3) surfaces the new
+3D metrics in `network_coarsens.value` and enforces fail-closed consistency so frozen or purely
+translating flags cannot pass `network_coarsens` even if `coarsening_detected` is toggled alone.
+Stale docstrings were corrected in `ptum_wall_network.py`, `ptum_explicit_breaking.py`,
+`ptum_bias_scan.py`, and `ptum_gate5_closure.py`. `PTUM_10_OF_10_ACCEPTANCE.md`,
+`PTUM_CLAIM_BOUNDARY.md`, `PTUM_PHYSICS_DECISIONS_2026-12-10.md`, and this audit are now
+synchronized around the three active Gate 5 blockers (`network_coarsens`,
+`wall_annihilation_under_bias`, `conditional_analytic_disappearance_before_bbn`), the historical
+status of D1.2 (`sm_derived_bias`), the conservative `C_wall = 1.0` benchmark, and the provenance
+of `383 GeV` vs `295.2 GeV` vs `528.2 GeV`. **Gate 5 remains NOT MET.**
+
+### 11.9 Priority 2 diagnostics: renormalization scheme, pinning, scaling window, and minimal-surface annihilation (2026-12-16)
+
+#### A. Finite-scheme renormalization (`ptum_renormalization_scheme.py`, §5.2)
+
+Evaluated on `V0 = 1e64`, `L = 8/mu`, `Phi = 1.05 Phi_c`, `s_bar = 0.5`, `24` realizations per grid (`seed = 20261216`):
+
+| `N` | `V0_analytic` | `V0_MC` (`z`) | `V0(m)-V0(2m)` | `E_NO` | `F_bare` | `F_NO` | `|dE/ds - F|/F` |
+|---|---|---|---|---|---|---|---|
+| 8 | 0.01344 | 0.01366 (`+1.10`) | 0.004327 | 3.322e-3 | 2.076e-2 | 1.877e-2 | 3.67e-11 |
+| 16 | 0.06627 | 0.06691 (`+2.12`) | 0.012249 | 3.690e-3 | 3.045e-2 | 2.036e-2 | 2.68e-11 |
+| 24 | 0.15844 | 0.15806 (`-0.86`) | 0.018692 | 3.570e-3 | 4.431e-2 | 2.009e-2 | 6.76e-11 |
+| 32 | 0.28918 | 0.28893 (`-0.54`) | 0.023745 | 3.212e-3 | 6.119e-2 | 1.850e-2 | 9.58e-11 |
+
+- `V_0` cutoff slope: `2.2176`; critical `|delta_lambda / lambda| = 1`: `a_crit = 0.3293/mu`, `N_crit = 24.29` at `L = 8/mu` (`delta_lambda/lambda = -1.7351` at `32^3`).
+- `V_0(m) - V_0(2m)` grows logarithmically (`R^2 = 0.98935` against `ln(1/a)`).
+- Joint slopes with the **same** `V_0`: `E_NO = -0.0081`, `F_bare = +0.7668`, `F_NO = +0.0034`, `E + p = 0.0`.
+- Finite reference-vacuum scheme shifts (`m_ref/m_eff = 0.5, 1.0, 2.0, 4.0`): `max rel residual = 1.76e-15`.
+- Explicitly open: two-loop lattice-to-MS-bar matching, interacting time-dependent renormalization, and continuum limit.
+
+#### B. Peierls–Nabarro grid pinning vs superhorizon freezing (`ptum_wall_annihilation.py::pinning_resolution_audit`)
+
+Fixed `V0 = 1e62`, `L = 4.0/mu` (`a L H = 0.98 -> 0.59`, inside `[0.3, 3.0]` throughout `tau in [0, 16]`), `seed = 11`:
+
+| `N` | `a dx / xi_eff` | regime | `sign_mask_hamming_max` | `scaled_area_slope` | `domains` |
+|---|---|---|---|---|---|
+| 8 | 3.53 → 15.06 | `frozen_superhorizon` | 0.000 | -0.0113 | — |
+| 12 | 2.35 → 10.04 | `frozen_superhorizon` | 0.000 | -0.0337 | — |
+| 16 | 1.77 → 7.53 | `undetermined` | 0.002 | -0.0567 | 5 → 2 |
+| 24 | 1.18 → 5.02 | `undetermined` | 0.020 | -0.0956 | 18 → 3 |
+
+Thus the `V0 = 1e64, L = 8, N = 16` benchmark is doubly obstructed (superhorizon *and* pinned), and `V0 = 1e60, L = 12, N = 16` pins after `tau ~ 20` (`a dx / xi_eff = 6.5 -> 11.3`; `eps = 0..35` gives identical `pos_end = 0.3628`).
+
+#### C. Barrier-intact 3D minimal-surface bias annihilation (`ptum_wall_annihilation.py::minimal_surface_bias_annihilation`)
+
+On the expanding PTUM lattice (`V0 = 1e60, Phi = 0.75 Phi_c, tau_on = 1.5, ramp_width = 0.3, emax_min = 125.5–127.2 mu^3`), zero-mean-curvature `Schwarz-P` (`L = 4, N = 16`):
+
+- **Threshold & span (`tau in [0, 20]`):** `eps = 0.00` survives (`area 0.4071 -> 0.23444, pos = 0.4536, ann = False`); `eps = 0.25 (0.20% cusp)` -> `0.00000, pos = 1.0000, t95 = 7.25, t10 = 8.0`; `eps = 0.50 (0.39%)` -> `0.00190, pos = 0.9998, t95 = 6.5, t10 = 7.75`; `eps = 1.00 (0.79%)` -> `0.01246, pos = 0.9985, t95 = 6.0, t10 = 7.5`; `eps = 2.00 (1.57%)` -> `0.01667, pos = 0.9968, t95 = 5.5, t10 = 6.75` (`ebal <= 2.21e-17`).
+- **Z₂ control & higher bias (`tau in [0, 12]`):** `eps = +5.0` (`area -> 0.01890, pos = 0.9963, t95 = 4.5, t10 = 6.0`) and `eps = -5.0` (`area -> 0.01890, pos = 0.0037, t95 = 4.5, t10 = 6.0`) are exact mirror images; `eps = 10.0` (`t95 = 4.0, t10 = 5.75`); `eps = 20.0` (`t95 = 3.5, t10 = 5.0`).
+- **Resolution convergence (`tau in [0, 12]`, `N = 12 -> 16 -> 24`):** at `eps = 0`, `pos_end` converges monotonically toward `0.5` (`0.4664 -> 0.4800 -> 0.4906`); at `eps = 2.0`, `t95 = 5.5 -> 5.5 -> 5.25`, `t10 = 6.5 -> 6.75 -> 6.5`, `pos_end = 0.9965 -> 1.0000 -> 1.0000`.
+- **Negative control (barrier erasure):** `eps = 200` gives `|eps|/emax_min > 1` and is explicitly rejected (`barrier_intact_throughout = False`, `network_consumed_under_barrier_intact_bias = False`).
+- **Open gap keeping Gate 5 `NOT MET`:** controlled minimal-surface IC (not spontaneous Kibble–Zurek), and `eps = 0.25 mu^3` is still `~1.6e7x` above the cosmological `1.57e-8 mu^3` requirement (`C_wall = 1.0`).
+
+### 11.10 Spontaneous KZ bias switching, 200× scaling fit, and multi-seed `V0=1e60` `A/H` (2026-12-16)
+
+- **Spontaneous quantum-seeded KZ (`ptum_wall_annihilation.py::spontaneous_kz_bias_check`, `V0=1e60, Phi_init=1.05 Phi_c, tau_on=7.0, tau=0..22`):**
+  - `L=6, N=16` (`|eps|/emax_min <= 0.174`): `eps=0` (`area 0.1741->0.06532, pos 0.736->0.8733`), `eps=+10` (`0.04045, 0.9507`), `eps=-10` (`0.08577, 0.7932`), **`eps=+20` (`0.00051, 0.9998`)**, **`eps=-20` (`0.11284, 0.6841`, split `0.3157`)**.
+  - `L=8, N=20` (`dom 5->2`, `|eps|/emax_min <= 0.174`): `eps=0` (`pos 0.350->0.3144`), `eps=+10` (`0.3708`), `eps=-10` (`0.2371`), `eps=+20` (`0.4437`), `eps=-20` (`0.1529`, split `0.2908`).
+- **`Schwarz-P` `dt95(eps)` across 200× (`L=4, N=16, tau=0..25`):** `eps=0.10` (`0.08%` cusp) reaches `fav=0.9998, area_f=0.00080, dt95=6.50, dt10=8.50`. Fit: `dt95 = 4.5023 - 0.8601 * ln(eps)` (`R^2=0.99763, max_err=0.1180`) — linear saddle-mode instability growth, NOT valid as proof of cosmological `eps=1.57e-8 mu^3` annihilation.
+- **Multi-seed `V0=1e60` `A/H` (`tau=0..20`):** `L=12, N=16` seeds `(11,23,37)` give `dom=60->2, 63->2, 51->2` and `A/H(20)=4.73, 4.61, 4.00`; `L=16, N=16` (`s=11`): `66->2, A/H(20)=5.22`; `L=12, N=20` (`s=11, dx/xi=5.21`): `114->2, A/H(20)=3.73`. Still grid-limited (`dx/xi=5.2-8.7`), so conservative `C_wall=1.0` benchmark is not replaced. **Gate 5 remains `NOT MET`.**
+
+### 11.11 Pre-Gate-10 Gates 1–9 achievable-items sweep (2026-12-16)
+
+- **Gate 2 (`ptum_gate2_prethreshold_audit.py`):** Coupled pre-threshold backreaction (`V0=1e64`, `k/mu in [20, 200]`): `min(omega_phys^2/mu^2)=356.83`, `min(Omega_canon^2/mu^2)=350.72`, `max|rho_psi_ren|/rho_phi=2.78e-11`, `max|<psi^2>_ren|/psi_0^2=0.0256`, `W_err=7.31e-8`, `|delta tau_c|=2.061e-14 mu^-1`. Gate 2 stays `PARTIAL`.
+- **Gate 3 (`ptum_gate3_conservation_audit.py`):** 5-sector `Q_i^nu` cancellation `max_rel=4.62e-18` (drop-`DE` control: `2.93e-4`); `rtol=1e-5..1e-11` monotonic (`C_FRW: 6.02e-8 -> 1.16e-12`, state err `1.71e-5 -> 3.06e-11`); `dt` refinement `401..3201` (`C_FRW: 1.70e-11 -> 5.35e-13`, order `1.69`; double-counted `U_int` control: `2.88e-3`). Gate 3 stays `PARTIAL`.
+- **Gate 6 UV-cutoff `k_max` (`q=-2.0`):** `k_max=1.5->4.0` converges `n_chi: 0.040805 -> 0.041422 -> 0.041699 -> 0.041737` (`0.09%` `3->4`, `W_err <= 1.67e-7`). Gate 6 stays `NOT MET`.
+- **Gate 7 quantum-seeded 3D lattice (`L=12, N=16, tau=0..20, seed=11`):** `V0=1e60` (`w=1.14292, c_a^2=-1.0726, sigma_mean=0.04867, sigma_max=0.66764, R_vir=0.0181, Q=0.37389` -> `False`); `V0=1e56` (`w=0.22053, c_a^2=0.18144, sigma_mean=0.00815, R_vir=161.62, Q=0.00915, grad=0.32838` -> `False`). Gate 7 stays `NOT MET`.
+- **Gate 8 variable-`g_*` vs constant-`g_*=100` (`rho0=1e48, w_c=1/3`):** at `log10(Gamma)=-22`, `T_var=1.1598e-2 GeV` (`g_*=10.75`) is `+70.8%` hotter than analytic constant-`g_*=100` (`T_var/T_var_analytic=0.9779`); `-16,-8,-2` agree to `<=5.8%`; `+2` captures early ramp-up (`0.2130`). Thermal mass shutoff: `m_f/M_psi = 0..0.50` -> `1.1937e7..0.0 GeV`. Gate 8 stays `PARTIAL`.
+- **Gate 9 Table 3 asymptotic check (`ptum_table3_asymptotic_check.py`):** `diff <= 0.0264 deg` (`dN=0.05..0.31`); `5/9` inventory artifacts present; Gate 9 stays `NOT MET`.
+
+### 11.12 Attempt to close `NOT MET` Gates 5, 6, 7, 9 (2026-12-16)
+
+- **Gate 5 (`ptum_gate5_continuum_bias.py`):** 1D planar kink PDE (`N=4096, dx=0.025/mu, sigma=2 sqrt(2)/3`) matches exact relativistic thin-wall at **`eps/mu^3=+-1.57e-8`** (`ratio=1.00166`, zero control `1.13e-15`) and up to `v/c=0.937` (`ratio=0.99965`). 2D radiation-era KZ (`256^2, dx_c=0.25, eta=15..65`) gives 3-seed plateau `C_wall^(2D)=1.900 +/- 0.070` and barrier-intact annihilation at `eps=+-0.050` (`A/V: 0.3532->0.0005/0.0006, f_pos->0.9997/0.0003`). Gate 5 stays `NOT MET` (3D `N~10^10`, 2D!=3D, 2-loop open).
+- **Gate 6 (`ptum_gate6_preheating_3d.py`):** PTUM-matched Hartree (`V0=1e60, g_dm=8.0`): `f_chi=0.904, n_chi_com=0.443`, `m_chi(Omega h^2=0.12)=1.63e4..1.63e-4 GeV` (`T_reh=1e6..1e14 GeV`); `V0=1e64, g_dm=8.0`: `f_chi=0.255, m_chi(0.12)=3.32e10..332 GeV`. 3D classical lattice (`32^3, phi0=5.0`) vs Hartree: `g_dm=0.32 (q=-4)` gives `f_chi=0.1621, f_grad_phi=0.0540` vs Hartree `0.1969`; `g_dm=0.80 (q=-10)` gives `f_chi=0.1441, f_grad_phi=0.0789` vs Hartree `0.6656` (`4.6x` saturation). Gate 6 stays `NOT MET`.
+- **Gate 7 (`ptum_gate7_nogo_audit.py`):** Minimum-subtracted `w_exc` removes the `w_raw~+1.0` vacuum-offset artifact: quantum-seeded `V0=1e60` (`Q=0.494, w_exc=-0.261`), `V0=1e64, m=1e13` (`Q=0.499, w_exc=-0.067`), `V0=1e64, m=1e14` (`Q=0.498, w_exc=-0.206`). Structural double-well bound traps `w_exc in [-2/3, 0]`, `Q->0.500`. Gate 7 stays `NOT MET`.
+- **Gate 9:** GitHub API check confirmed no releases/sibling repos host `PTUM.zip`/chains. In-tree `records/colab/04_mcmc_setup.py` and `records/x15_table3_class_peaks/t3{a,b,c}_output.txt` are documented; `4/9` external assets remain missing. Gate 9 stays `NOT MET`.
+
+### 11.13 Gate 10 software & manuscript reproducibility audit (2026-12-16)
+
+- **Full test suite (46/46 files, pinned `requirements-ci.txt`: `numpy==2.4.6, scipy==1.17.1, pytest==9.2.0`):** Batch 1 (23 files) `378 passed, 2 skipped in 76.00s`; Batch 2 (23 files) `123 passed, 1 skipped in 153.66s` -> **total `501 passed, 3 skipped, 0 failed`**.
+- **Static `main.tex` audit (288,597 bytes, 6,319 lines):** `labels=159 (unique=159, dup=0)`, `refs=85 (missing=0)`, `bibitems=54, cites=54 (missing=0)`, `includegraphics=11 (all present under figures/)`, `brace_balance=0`, zero un-retracted `C_wall=0.72` / stale `3/9` / contradictory phrases.
+- **Schema coverage:** all 20 returned records across the 11 new P2–P4/Gate 2–7 modules declare explicit `"schema"` keys.
+- **Artifact SHA-256 prefixes (16 hex chars):** `main.tex` `0d326d5ed388a3bd`, `requirements-ci.txt` `387ddb7971d62c3d`, `class_patch/ptum_pfd_class_v3.2.0.patch` `370310fee44e4f84`, `class_patch/patched_files.sha256` `2553f240b5e9db90`, `class_patch/clean_tree_apply_log.txt` `89cd5b89c56b40c5`, `class_patch/build_and_test_log.txt` `72f7354db1eedee5`, `ptum_gate2_prethreshold_audit.py` `a6af8002c1e6f882`, `ptum_gate3_conservation_audit.py` `7a5fc10c7eeba1c7`, `ptum_gate5_continuum_bias.py` `125358c47442a384`, `ptum_gate6_preheating_3d.py` `9e96b34a58fd2468`, `ptum_gate7_nogo_audit.py` `3afc19746921a4d5`, `ptum_renormalization_scheme.py` `ac157ecca51db463`, `ptum_wall_annihilation.py` `9a210dc80abc7b1a`, `ptum_resonance_relic.py` `f2c2efc9cd839a0a`, `ptum_proxy_fluid.py` `f08267424dd3d0bc`, `ptum_thermal_history.py` `f0d960fcfad9d91a`, `ptum_mcmc_convergence.py` `51be4f1ec6676184`.
+- **Git hygiene:** branch `arena/095c993d-ptum-phase-transition-universe`, `36` dirty text files (`834,886` bytes total, no stray binaries; largest `PTUM_10_OF_10_ACCEPTANCE.md` `251 KB`, `PTUM_CLAIM_BOUNDARY.md` `155 KB`).
+- **Why Gate 10 stays `PARTIAL`:** `pdflatex`/`latexmk` are not installed in this sandbox, so a fresh `main.pdf` build must run in GitHub Actions `latex-build` after push; prior TeX run (`40b21ae3`) had 90 Underfull hboxes; `PTUM.zip` is untracked; and the working tree is not yet committed/pushed.
+
+
+
+
