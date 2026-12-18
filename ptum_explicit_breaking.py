@@ -255,25 +255,36 @@ def bbn_condition(
     epsilon: float,
     vev: float,
     quartic_coupling: float,
-    wall_density_coefficient: float = 1.0,
     hubble_bbn: float = HUBBLE_BBN_GEV,
 ) -> dict[str, object]:
     """Check the pre-BBN annihilation condition at the declared tilt.
 
-    Volume pressure ``Delta V = 2 epsilon v`` against ``P_tension ~ C_wall sigma H``
-    gives ``H_ann = Delta V/(C_wall sigma)``. Requiring ``H_ann > H_BBN`` bounds the
-    tilt from below; the bound is reported in both directions so the declared value
-    can be checked rather than merely satisfied.
+    The canonical annihilation rate is the local pressure/tension balance
+    ``H_ann = Delta V/sigma`` with ``Delta V = 2 epsilon v`` and
+    ``sigma = (2 sqrt(2 lambda)/3) v^3`` — the same convention as
+    ``ptum_domain_wall_bias`` and ``ptum_bias_rge``: the bias pressure must
+    overcome the wall tension at the characteristic curvature ``R = xi/H``.
+    This is a reference analytic estimate at ``xi = 1``, not an identity; the
+    general form is ``H_ann ~ xi Delta V/sigma`` with the network curvature
+    parameter ``xi`` (independent of ``C_wall``), assumed unity until real
+    network dynamics is validated. The
+    network density coefficient ``C_wall`` belongs to the wall *density*
+    (``rho_wall = C_wall sigma H``, hence ``H_dom``), not to this local rate; an
+    earlier version of this function divided ``H_ann`` by ``C_wall`` as well,
+    which agreed with the canonical convention only at the benchmark
+    ``C_wall = 1.0`` (the divergence is quantified in
+    ``ptum_gate5_consistency_audit``). Requiring ``H_ann > H_BBN`` bounds the
+    tilt from below; the bound is reported in both directions so the declared
+    value can be checked rather than merely satisfied.
     """
     tilt = float(epsilon)
     scale = _positive("vev", vev)
     lam = _positive("quartic_coupling", quartic_coupling)
-    coefficient = _positive("wall_density_coefficient", wall_density_coefficient)
     h_bbn = _positive("hubble_bbn", hubble_bbn)
     tension = 2.0 * math.sqrt(2.0 * lam) * scale**3 / 3.0
     splitting = 2.0 * abs(tilt) * scale
-    h_ann = splitting / (coefficient * tension)
-    required = coefficient * tension * h_bbn / (2.0 * scale)
+    h_ann = splitting / tension
+    required = tension * h_bbn / (2.0 * scale)
     return {
         "wall_tension_GeV3": float(tension),
         "vacuum_splitting_GeV4": float(splitting),
@@ -282,7 +293,6 @@ def bbn_condition(
         "minimum_tilt_GeV3": float(required),
         "tilt_over_minimum": float(abs(tilt) / required) if required > 0.0 else float("inf"),
         "condition_holds": bool(h_ann > h_bbn),
-        "wall_density_coefficient": float(coefficient),
     }
 
 
@@ -293,7 +303,6 @@ def explicit_breaking_audit(
     vev: float | None = None,
     quartic_coupling: float | None = None,
     phi_gev: float = 0.0,
-    wall_density_coefficient: float = 1.0,
     cutoff_over_mass: float = 1.0e10,
 ) -> dict[str, object]:
     """Run the six checks the declared parameter requires, in one object."""
@@ -320,7 +329,6 @@ def explicit_breaking_audit(
     )
     bbn = bbn_condition(
         params, epsilon=tilt, vev=scale, quartic_coupling=lam,
-        wall_density_coefficient=wall_density_coefficient,
     )
     ratios = {
         "epsilon_over_lambda_vev_cubed": float(abs(tilt) / (lam * scale**3)),
@@ -340,7 +348,6 @@ def explicit_breaking_audit(
         linear_bias=tilt,
         reduced_planck_mass=M_PL,
         hubble_bbn=HUBBLE_BBN_GEV,
-        wall_density_coefficient=wall_density_coefficient,
     )
     return {
         "schema": "ptum.explicit_breaking_audit",

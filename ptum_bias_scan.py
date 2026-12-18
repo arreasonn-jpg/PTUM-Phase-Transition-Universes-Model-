@@ -29,10 +29,14 @@ Which Hubble scale appears in the bound decides everything.
 * If only BBN has to be beaten, ``H_ann >= H_BBN = 1.1e-23 GeV`` and the required
   tilt is ``epsilon ~ 1.7e3 GeV^3``: a portal coefficient of ``0.05 GeV`` or a
   fermionic Yukawa of ``2e-19`` suffices. Any explicit breaking at all would do.
-* If wall domination has to be avoided, ``H_ann >= H_dom ~ 4e2 GeV`` and the
-  required tilt is ``epsilon ~ 4.4e28 GeV^3`` - eleven orders of magnitude above
-  what a portal coefficient at the natural scale ``v_psi`` can give, and eighteen
-  or more above what the fermionic route can give at any cutoff.
+* If wall domination has to be avoided, ``H_ann >= H_dom ~ 5.3e2 GeV`` and the
+  required tilt is ``epsilon ~ 7.9e28 GeV^3`` (``J_min = 7.856e28 GeV^3`` at the
+  measured 16^3 VEV, i.e. ``2.8e-8 mu^3`` at ``C_wall = 1.0``) - eleven orders of
+  magnitude above what a portal coefficient at the natural scale ``v_psi`` can
+  give, and eighteen or more above what the fermionic route can give at any
+  cutoff. The *declared* tilt ``epsilon = 4.4e28 GeV^3`` (``1.57e-8 mu^3``) sits
+  below this domination bound: it beats BBN by fifty-eight e-folds, not
+  domination.
 
 The standard scaling estimate says the second case is the physical one, because a
 network with ``C_wall sigma`` per Hubble volume dominates once

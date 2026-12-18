@@ -217,7 +217,7 @@ def gate5_closure_verdict(
         h_bbn = float(requirement["bbn_hubble_GeV"])
         if breaking is not None:
             h_ann = float(breaking["bbn"]["hubble_at_annihilation_GeV"])
-            source = "the declared tilt: H_ann = DeltaV/(C_walk sigma)"
+            source = "the declared tilt: H_ann = DeltaV/sigma"
         else:
             split = float(requirement.get("minimum_vacuum_split_GeV4", float("nan")))
             h_ann = split / sigma if math.isfinite(split) and split > 0.0 else float("nan")
@@ -357,17 +357,19 @@ def gate5_closure_verdict(
         )
     else:
         can = bool(bias_inversion["sm_operators_can_supply_the_bias"])
+        portal_gap = float(bias_inversion["portal_gap_dex"])
+        fermion_gap = float(bias_inversion["fermion_gap_dex"])
         checks["sm_derived_bias"] = _check(
             "PASS" if can else "FAIL",
             {
-                "portal_gap_dex": float(bias_inversion["portal_gap_dex"]),
-                "fermion_gap_dex": float(bias_inversion["fermion_gap_dex"]),
+                "portal_gap_dex": portal_gap,
+                "fermion_gap_dex": fermion_gap,
                 "controlling_bound": bias_inversion["controlling_bound"],
             },
             "a natural Wilson coefficient supplies the tilt",
             (
-                "10.7 dex short for the dimension-3 portal, 18.0 for the "
-                "dimension-5 fermionic route"
+                f"{portal_gap:.1f} dex short for the dimension-3 portal, "
+                f"{fermion_gap:.1f} for the dimension-5 fermionic route"
             ),
             # Under the current claim this row is the reason the claim changed, not
             # a live blocker; under the original claim it is fatal.
