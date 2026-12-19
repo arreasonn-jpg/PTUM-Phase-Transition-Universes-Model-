@@ -44,13 +44,15 @@ rho_total, pressure_total, scale_factor, wall_area_density_over_mu, …` (float6
 | network_diagnostics.structure_factor (windowed histories, k_peak mean) | **R4** | windowed over history |
 | network_diagnostics.structure_factor.k_peak_over_mu_last, mode indices | R1 | final snapshot / stride-preserved last point |
 | network_diagnostics.topology (domain_count first/last, euler drift) | R1 | npz `psi_initial` / `psi_final` |
-| network_diagnostics.correlation/autocorrelation lengths, network_regime | R4 / R1 | history-derived → R4; regime rule over counts → R1 |
+| network_diagnostics.correlation/autocorrelation lengths | **R4** | history-derived → R4 |
+| network_regime | **R4** | the enum needs the full 161-snapshot float64 ψ-history (lost with the summaries); the strided-fp32 recompute classifies dilution-branch runs `undetermined` (dilution_tolerance=0.15). The acceptance first-run line "all rungs coarsening" (L3670) predates this regime logic and is **not** in the regen-verified list (L3674); the arm-level fact that IS exactly rebuildable — every full-history A·a slope < 0 — is a hard gate of the rebuild |
 | measurements.correlation_length_ratio, autocorrelation_length_ratio, correlation_length_over_mu | **R4** | from history |
 | measurements.xi_over_mu_2pi_over_k_peak, xi_over_box, k_peak_over_mu_post_formation_mean | **R4** | from scale_report (history) |
 | measurements.k_peak_birth_over_mu_mean, xi_birth_over_mu | **R4** | birth-window mean over strided history ≠ original full-window mean; **not quoted in any tracked doc** |
 | measurements.birth_window_tau_max, k_min_over_mu | R2 | config |
 | measurements.k_peak_over_mu_last, k_peak_over_kmin_last, k_peak_mode_index_first/last | R1 | final snapshot |
-| measurements.domain_count_first/last, euler_characteristic_abs_drift, network_regime, wall_area_density_final_over_mu | R1 | npz snapshots / scalar |
+| measurements.domain_count_first/last, euler_characteristic_abs_drift, wall_area_density_final_over_mu | R1 | npz snapshots (float64 `psi_initial`/`psi_final` bit-exact) / scalar |
+| **acceptance "Raw domains 2/2/3/24/164 (UV)" (L3671)** | **O(report)** | fp64 τ=20 sign-mask component sum, computed in memory at run time; npz stores only strided fp32 history + fp64 first/last → **never re-derived** (npz analogues at fp32-τ20 / fp64-τ40 differ and are disclosed as SOFT by the rebuild) |
 | **energy_diagnostics.max_abs_rhs_energy_balance_residual_relative** | **L** | integration-time RHS residual |
 | **energy_diagnostics.max_abs_continuity_residual_relative** | **L** | integration-time |
 | energy_diagnostics.rho_total_final_GeV4, pressure_total_final_GeV4, scale_factor_final | R1 | npz scalars |
@@ -58,7 +60,7 @@ rho_total, pressure_total, scale_factor, wall_area_density_over_mu, …` (float6
 | **solver.rhs_evaluations** | **L** | integration counter |
 | policy.* (14 fields) | R2 | module constants |
 | parameters.* (Stage-2 protocol block) | R2 | constants |
-| protocol_fingerprint | R2 | `protocol_fingerprint(summary)` — deterministic |
+| protocol_fingerprint | R2 | `protocol_fingerprint(summary)` — deterministic; value `2f09fd0e…` = the fingerprint carried by the lost JSONs (session record). Acceptance L3670 still quotes `65caa222` from the first-run era — discrepancy documented by the rebuild, not gated |
 | stage2_run_identity | R2 | config + NPZ sha256 (verifiable); original pre-identity archives lacked it — rebuild adds it only with the §3 provenance block |
 
 ### 1.2 S2-matrix — `reports/kz_stage2/stage2_matrix_summary.json` (1 file)
@@ -73,7 +75,8 @@ rho_total, pressure_total, scale_factor, wall_area_density_over_mu, …` (float6
 | rows[].tau_form, network_formed | R1 | patched window; accepted means 12.583/12.500/12.500/12.583/11.833 |
 | rows[].k_peak_birth, xi_birth | **R4** | strided birth-window mean (see §1.1) |
 | rows[].k_peak_last, k_min, k_peak_over_kmin_last, k_peak_tau6 | R1 | τ=6 census → 13/21 (acceptance-quoted) |
-| rows[].domain_count_last, network_regime | R1 | npz |
+| rows[].domain_count_last | R1 | npz `psi_final` float64 component sum (τ=40) |
+| rows[].network_regime | **R4** | strided-fp32 recompute (see §1.1) |
 | **rows[].rhs_residual, continuity_residual** | **L** | integration-time |
 | rows[].birth_shared_power | R1 | `_birth_shared_mode_powers` reads the same NPZ (original did too) |
 | rows[].protocol_fingerprint | R2 | deterministic |
