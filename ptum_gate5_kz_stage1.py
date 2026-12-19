@@ -543,9 +543,18 @@ def run_kz_stage1(
 
     # Formation, with the same convention as ptum_wall_network: the
     # volume-averaged variance reaching half the settled broken-phase value.
+    # The settled reference is the ABSOLUTE window tau in [16, 20] — on a
+    # (0, 20) run this is exactly the old "last 20 %" slice (index 64..80
+    # at 81 outputs), but it stays span-independent for (0, 40) matrices.
+    # Verified 2026-12-18: this rule reproduces the accepted Stage-2
+    # tau_form rung means 12.58/12.50/12.50/12.58/11.83 exactly, while a
+    # fraction-of-array slice drifted to tau ~17.5 on (0, 40) runs.
     variance = np.asarray(result["psi_variance"], dtype=float)
-    settled = slice(int(0.8 * variance.size), None)
-    late_vev_sq = float(np.mean(variance[settled]))
+    tau_grid = np.asarray(result["tau"], dtype=float)
+    settled_mask = (tau_grid >= 16.0) & (tau_grid <= 20.0)
+    if not np.any(settled_mask):
+        settled_mask = np.arange(variance.size) >= int(0.8 * variance.size)
+    late_vev_sq = float(np.mean(variance[settled_mask]))
     formed_indices = (
         np.flatnonzero(variance / max(late_vev_sq, 1.0e-300) >= 0.5)
         if late_vev_sq > 0.0

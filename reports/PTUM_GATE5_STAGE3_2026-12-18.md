@@ -43,12 +43,24 @@ the **null in the cosmological regime and its explanation** (§3.1, §5).
   3.1622776601683793×10¹³ GeV** (`ptum_domain_wall_bias` L70; reproduces
   audit ΔV_min to its 0.11 % internal spread — the approved reading);
   `H_ann = ΔV/σ` (L74), ξ=1 bare-tension label.
-* **τ_ann ≥ 3 independent definitions** (A/V is dx-dependent, so no
-  single threshold may decide): `av50`, `av10` (A/V thresholds),
-  `f10` (sign-fraction threshold), plus coarse-grained `neg0`
-  (negative-phase extinction). B-group metrics use the τ=15 epoch
-  baseline (a peak baseline made ordinary coarsening look like
-  annihilation — caught in the first B run and corrected offline).
+* **τ_ann ≥ 5 recorded definitions, each with its threshold written out**
+  (A/V is dx-dependent, so no single threshold may decide). All are
+  **ratios to the run's own baseline** unless marked absolute:
+  * `av50`: first τ with A/V(τ) ≤ **0.50 × A/V_baseline**;
+  * `av10`: first τ with A/V(τ) ≤ **0.10 × A/V_baseline**;
+  * `av01`: first τ with A/V(τ) ≤ **0.01 × A/V_baseline**;
+  * `f10`: first τ with f_neg(τ) ≤ **0.10 × f_neg_baseline**
+    (ratio to the baseline sign fraction — not an absolute f cut);
+  * `neg0` **(absolute)**: first Δτ = 1 snapshot with **zero σ=2μ
+    coarse-grained negative components and f_neg < 0.005** — this is the
+    only *topological* extinction test; the other four are volume/area
+    ratios and can fire while pockets still exist.
+  B-group metrics use the τ=15 epoch baseline (a peak baseline made
+  ordinary coarsening look like annihilation — caught in the first B run
+  and corrected offline). Expected ordering when a network really dies:
+  τ_ann^(f) < τ_ann^(50) < τ_ann^(10); the sign fraction collapses before
+  the wall area does, because thin negative pockets lose volume while
+  their interface area lingers.
 
 ### Level table
 
@@ -94,7 +106,13 @@ the **null in the cosmological regime and its explanation** (§3.1, §5).
 | τ_ann^(10) (A/V −90 %) | 34.0 / 32.0 / 32.5 | 29.5 / 29.75 / 29.5 | 1.0 (3.1 %) | −9 % |
 | τ_ann^(neg0) (sign extinction) | not reached (residual pockets f = 0.3 %) | same | — | — |
 
-* Final state: A/V 0.122 → 0.0054–0.0072, f 0.60 → 0.0027–0.0032.
+* Final state: A/V 0.122 → 0.0054–0.0072, f 0.60 → **0.0027–0.0032 —
+  down to the measurement floor (≈0.3 % of the volume), not to zero.**
+  The volume ratio approaching its floor is *not* topological extinction:
+  small negative pockets persist at τ40 (0.3 % residual), and the
+  absolute `neg0` test never fires (§7). PC100 therefore demonstrates
+  *suppression to the measurement floor* — sufficient for the mechanism
+  claim, explicitly not a claim of sign-extinct vacuum.
 * **The three definitions genuinely bracket the process** (first sign
   collapse ≈ τ16 with an oscillatory partial rebound, area half ≈ τ21,
   area 90 % down ≈ τ32) — validating the user's requirement to keep
@@ -175,8 +193,12 @@ reference bias in a physically acceptable time*. Stage 3 shows:
 * 3 seeds = `exploratory_3_seed` (mean/std/median/bootstrap CI), never
   confidence-grade; annihilation-time seed spread reported separately
   (§3.1).
-* Full sign extinction (`neg0`) was not reached for PC100 (0.3 % residual
-  pockets at τ40); reported honestly alongside av50/av10/f10.
+* Full sign extinction (`neg0`, absolute: zero coarse negative components
+  plus f < 0.005) was not reached for PC100 — residual pockets hold
+  f ≈ 0.003 (0.3 % of the volume) at τ40. Volume-ratio thresholds
+  (`av50`/`av10`/`av01`/`f10`, all relative to baseline) firing while
+  `neg0` stays null is the expected separation between "area/volume
+  collapsed to the floor" and "sign structure gone"; both are reported.
 * Cross-history A/V (A vs B vs Stage-2) is never compared (probe:
   16–42 % history sensitivity); only same-source pairs form ratios.
 * Stage-2 raw artifacts were lost in the 2026-12-18 workspace reset;

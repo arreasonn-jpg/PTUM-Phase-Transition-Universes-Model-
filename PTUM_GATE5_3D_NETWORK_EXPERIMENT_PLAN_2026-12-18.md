@@ -49,12 +49,20 @@ High-bias annihilation is easy to observe and does not close Gate 5.
 > 21 runs (18 approved + 3× N64 contingency), protocol fingerprint
 > `65caa222`, τ_c = 5.758 ± 1e-8, τ_Q = 0.6017 ± 1e-9, residuals
 > ≤ 2.8e-17, formation 21/21, all rungs in the coarsening regime.
-> Seeds executed: 13, 14, 15 (design's 11–13 superseded to avoid
-> Stage-1 pilot reuse). Ladder: L=16 × N={16,24,32,48,64} (dx 1→0.25)
+> Seeds executed: **11, 12, 13** (the design seeds — the earlier
+> "13, 14, 15 superseded" line in this block was a pre-loss
+> transcription error, corrected 2026-12-18: rung means over 11/12/13
+> reproduce the accepted A/V ladder exactly, e.g. L16N16 mean
+> 0.1012003 vs accepted 0.1012; the N64 triple maps to
+> s11=0.0719 / s12=0.0616 / s13=0.0389 with s13 dom(τ20)=447). Ladder: L=16 × N={16,24,32,48,64} (dx 1→0.25)
 > + volume arm L={16,24,32} N=48 (dx=0.5).
 >
 > **Results (final numbers; raw NPZ/summaries lost in the 2026-12-18
-> workspace reset — regeneration queued, values preserved here):**
+> workspace reset — REGENERATED 2026-12-18 with seeds 11/12/13: every
+> quoted value below reproduced within ≤0.07 % (4-dp rounding) — A/V
+> ladder, successive changes −10.5/−8.2/−20.9/−12.6 exact, coarse
+> domains 2/2/2/2/2 (0.0 %), k_peak locks 13/21 & 21/21 exact,
+> τ_form 12.58/12.50/12.50/12.58/11.83 exact):**
 >
 > - **Resolution arm A/V(τ=20):** 0.1012 / 0.0905 / 0.0831 / 0.0657 /
 >   0.0575 → successive changes −10.5 / −8.2 / −20.9 / −12.6 % — **no
@@ -257,7 +265,8 @@ dependence; A/V non-convergence stated (fixed-dx only, dx-labelled).
 A/V dx-dependent (0.072 vs 0.094 at τ40); 3 seeds =
 `exploratory_3_seed`; neg0 not reached for PC100; cross-history A/V
 never compared (16–42 % history sensitivity); Stage-2 raw artifacts
-lost in the 2026-12-18 workspace reset (regeneration run alongside;
+lost in the 2026-12-18 workspace reset (regenerated 2026-12-18 with
+seeds 11/12/13 — all preserved numbers reproduced within ≤0.07 %;
 numbers preserved above).
 
 ### Historical design note (pre-approval sketch)

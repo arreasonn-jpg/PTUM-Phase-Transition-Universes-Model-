@@ -50,7 +50,12 @@ STAGE2_LADDER: tuple[tuple[float, int], ...] = (
     (24.0, 48), (32.0, 64),
 )
 STAGE2_LADDER_WITH_N64: tuple[tuple[float, int], ...] = STAGE2_LADDER + ((16.0, 64),)
-SEEDS: tuple[int, ...] = (13, 14, 15)
+# Executed seed set of the accepted Stage-2 record: the DESIGN seeds
+# 11, 12, 13 (verified 2026-12-18: rung means over these seeds reproduce
+# the accepted A/V(tau=20) ladder exactly, e.g. L16N16 mean 0.1012003 vs
+# accepted 0.1012; the earlier "13, 14, 15" line in the plan doc was a
+# pre-loss transcription error).
+SEEDS: tuple[int, ...] = (11, 12, 13)
 TAU_SPAN = (0.0, 40.0)
 N_OUTPUT_POINTS = 161           # dt_out = 0.25
 FIELD_HISTORY_STRIDE = 8        # psi_history: 21 snapshots, keeps tau 6 and 20
@@ -173,7 +178,12 @@ def coarse_grained_topology_report(
             psi = np.asarray(npz["psi_history"][i20], dtype=float)
             sigma_px = sigma_over_mu * n_cells / box
             sm = gaussian_filter(psi, sigma=sigma_px, mode="wrap")
-            mask = np.asarray(sm > 0.0, dtype=np.float32)
+            # Documented Stage-1/2 convention: sign(psi - mean(psi)) — the
+            # level set sits mid-way between the +/- psi_0 phases (psi_mean
+            # is NOT zero once f_neg != 0.5, so a bare `sm > 0` shifts the
+            # cut and can split components; it reproduced neither the
+            # convention nor the accepted 2/2/2/2/2 record).
+            mask = np.asarray(sm > float(np.mean(sm)), dtype=np.float32)
             n_plus, _ = _periodic_component_stats(mask)
             n_minus, _ = _periodic_component_stats(~mask.astype(bool))
             euler = int(_periodic_cubical_euler_characteristic(mask))
