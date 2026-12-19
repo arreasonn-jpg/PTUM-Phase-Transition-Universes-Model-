@@ -11,7 +11,7 @@ user-approved checkpoints passed between groups) · **Gate 5: NOT MET**
 |---|---|---|
 | **B0–B4** | `cosmological_bias_regime` | **no measurable annihilation** — R_A = 1 ± 4×10⁻⁵ |
 | **PC17** | `spinodal_threshold_control` — *measure, never assume* | **never annihilates** (2/3 seeds partial A/V halving only; 0/3 at dx=0.667) |
-| **PC100** | `mechanism_positive_control` | annihilates 6/6 — **not a Gate-5 result** |
+| **PC100** | `mechanism_positive_control` | f10 crossing 6/6 + strong suppression; **topological extinction 0/6** — **not a Gate-5 result** |
 | **Gate 5** | `NOT_MET` | unchanged by PC100; the cosmological null *is* the exam |
 
 PC100 proves the bias machinery works on the lattice (ψ spinodal collapse
@@ -97,7 +97,7 @@ the **null in the cosmological regime and its explanation** (§3.1, §5).
 
 ## 3. Checkpoint APC — threshold measured, mechanism demonstrated
 
-### 3.1 PC100 — mechanism positive control (6/6 annihilations)
+### 3.1 PC100 — mechanism positive control (6/6 f10 threshold crossing + strong suppression; 0/6 topological extinction)
 
 | definition | dx=0.5 (n48) 3 seeds | dx=0.667 (n36) 3 seeds | seed σ (n48) | resolution shift |
 |---|---|---|---|---|
@@ -113,6 +113,13 @@ the **null in the cosmological regime and its explanation** (§3.1, §5).
   absolute `neg0` test never fires (§7). PC100 therefore demonstrates
   *suppression to the measurement floor* — sufficient for the mechanism
   claim, explicitly not a claim of sign-extinct vacuum.
+  **Standard wording (binding): both resolutions show strong spinodal
+  network suppression and the negative phase fraction approaching the
+  measurement floor; the defined coarse-scale topological-extinction
+  criterion is met in no run — 6/6 f10 threshold crossing + strong
+  suppression, 0/6 topological extinction (neg0 never fires).**
+  `neg0` is operational on the σ = 2/μ coarse grain: it does not prove
+  that all microscopic components vanish mathematically.
 * **The three definitions genuinely bracket the process** (first sign
   collapse ≈ τ16 with an oscillatory partial rebound, area half ≈ τ21,
   area 90 % down ≈ τ32) — validating the user's requirement to keep
@@ -123,7 +130,8 @@ the **null in the cosmological regime and its explanation** (§3.1, §5).
 
 ### 3.2 PC17 — spinodal threshold control (never assumed, now measured)
 
-* **No run annihilates:** `f10`/`neg0` = null in **6/6**;
+* **No threshold crossing:** `f10`/`neg0` = null in **6/6** (no
+  annihilation by any definition);
   `av50` fires only in 2/3 n48 seeds (τ = 31.75, 37.0) and **0/3 n36**;
   f_final 0.27–0.54 (46–78 % of baseline remains).
 * Verdict: at F = 0.758 ≈ F_c the network *shrinks measurably and

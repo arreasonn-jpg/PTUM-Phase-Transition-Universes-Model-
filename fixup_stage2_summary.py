@@ -15,6 +15,7 @@ import numpy as np
 sys.path.insert(0, ".")
 from ptum_gate5_kz_stage2 import (  # noqa: E402
     exploratory_stats,
+    is_fundamental_shell,
     successive_relative_changes,
 )
 
@@ -125,7 +126,8 @@ def main() -> None:
             j = int(np.argmin([abs(t - 6.0) for t in taus]))
             if abs(taus[j] - 6.0) <= 0.5:
                 k6 = hist[j]
-        hit = bool(k6 is not None and kmin and round(k6 / kmin) == 1)
+        # Single source of truth: the module helper (mode-index rule).
+        hit = is_fundamental_shell(k6, kmin)
         hit_exact = bool(k6 is not None and kmin and abs(k6 - kmin) < 1e-9)
         lock6 += int(hit)
         lock6_exact += int(hit_exact)

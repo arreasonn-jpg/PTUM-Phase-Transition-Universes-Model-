@@ -2511,3 +2511,14 @@ units. Condition hierarchy: annihilation before BBN is necessary, annihilation b
 domination is stronger and binds at the benchmark inputs — `H_ann < H_dom` at the declared tilt, so
 the domination problem persists. Agreement of the three call paths certifies software/accounting
 consistency only, not physics.
+
+**Stage-3 control terminology (2026-12-18, binding).** PC100 is a mechanism positive control, never
+a Gate-5 result: the standard wording is **"6/6 f10 threshold crossing with strong network
+suppression; 0/6 topological extinction"** — never "6/6 annihilations". The code field
+`annihilated_in_window` means `neg0` only: no negative components on the σ = 2/μ coarse grain AND
+f < 0.005 at the same epoch (first such epoch, post-baseline). `neg0` is operational on the coarse
+grain — it does not prove that all microscopic components vanish mathematically; f → 0 is reported
+as the measurement floor, never as exact zero; volume-ratio collapse ≠ topological extinction; and
+f10/av50/av10/av01/neg0 are never used interchangeably. PC17 is the spinodal threshold probe:
+measured, never assumed. τ_ann values are only searched post-baseline (pre-switch coarsening is
+not annihilation). Gate 5 remains NOT MET.

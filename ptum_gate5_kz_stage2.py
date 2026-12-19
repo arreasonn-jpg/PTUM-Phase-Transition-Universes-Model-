@@ -131,6 +131,46 @@ def _aligned_time_index(tau: np.ndarray, target: float, tol: float = 1e-9) -> in
     return idx
 
 
+def _history_value_at_tau(
+    summary: dict[str, Any],
+    history_key: str,
+    target_tau: float,
+    *,
+    atol: float = 1e-8,
+) -> float | None:
+    """Return a scale_from_crossing history value at an explicitly matched tau."""
+    scale = summary.get("scale_from_crossing") or {}
+    taus = np.asarray(scale.get("tau_history_used", []), dtype=float)
+    values = np.asarray(scale.get(history_key, []), dtype=float)
+    if taus.size == 0 or values.size == 0 or taus.size != values.size:
+        return None
+    finite = np.isfinite(taus) & np.isfinite(values)
+    if not np.any(finite):
+        return None
+    indices = np.flatnonzero(finite)
+    local = int(np.argmin(np.abs(taus[finite] - target_tau)))
+    idx = int(indices[local])
+    if abs(float(taus[idx]) - target_tau) > atol:
+        return None
+    return float(values[idx])
+
+
+def is_fundamental_shell(k_peak: float | None, k_min: float | None) -> bool:
+    """Mode-index lock rule: the peak belongs to the fundamental shell m=1.
+
+    ``k_peak`` from ``scale_from_crossing`` is the SHELL-MEAN |k| of the
+    winning integer shell (e.g. 0.5011 for m=1 on L=16), so it never
+    equals ``k_min`` exactly; the accepted Stage-2 birth-lock census of
+    13/21 is ``rint(k_peak / k_min) == 1``. Exact-float comparison
+    against k_min can never fire on shell-mean values.
+    """
+    if k_peak is None or k_min is None:
+        return False
+    if not np.isfinite(k_peak) or not np.isfinite(k_min) or k_min <= 0:
+        return False
+    return int(np.rint(k_peak / k_min)) == 1
+
+
 def _birth_shared_mode_powers(npz: dict[str, Any], n_cells: int,
                               box: float) -> dict[str, Any]:
     """Shell power of psi at the shared birth mode k = 2*pi/8 (tau = 6)."""
@@ -220,6 +260,84 @@ def _load_summary(path: str) -> dict[str, Any]:
         return json.load(handle)
 
 
+def _sha256_file(path: str) -> str:
+    digest = hashlib.sha256()
+    with open(path, "rb") as handle:
+        for chunk in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def _stage2_run_identity(summary: dict[str, Any], npz_path: str, *,
+                         box: float, n_cells: int, seed: int) -> dict[str, Any]:
+    """Run identity stored alongside every freshly written summary."""
+    return {
+        "box": float(box),
+        "n_cells": int(n_cells),
+        "seed": int(seed),
+        "tau_span": [float(v) for v in TAU_SPAN],
+        "n_output_points": int(N_OUTPUT_POINTS),
+        "solver": {"rtol": 1.0e-7, "atol": 1.0e-9},
+        "protocol_fingerprint": str(summary.get("protocol_fingerprint", "")),
+        "raw_npz_sha256": _sha256_file(npz_path),
+    }
+
+
+def _validate_stage2_resume(
+    summary: dict[str, Any],
+    identity: Any,
+    *,
+    box: float,
+    n_cells: int,
+    seed: int,
+    npz_path: str,
+) -> list[str]:
+    """Fail-closed resume gate: every mismatch is an error, never a pass.
+
+    A resume without ``stage2_run_identity`` (pre-identity archives) is
+    rejected; a hash/fingerprint/config mismatch means the archive does
+    not belong to the current run configuration and must not be reused.
+    """
+    errors: list[str] = []
+    if not isinstance(identity, dict) or not identity:
+        return ["summary missing stage2_run_identity (pre-identity archive; "
+                "stamp it offline or rerun this cell)"]
+    for key, expected in (("box", float(box)), ("n_cells", int(n_cells)),
+                          ("seed", int(seed))):
+        if identity.get(key) != expected:
+            errors.append(f"identity {key}={identity.get(key)!r} != {expected!r}")
+    expected_span = [float(v) for v in TAU_SPAN]
+    if identity.get("tau_span") != expected_span:
+        errors.append(f"identity tau_span={identity.get('tau_span')!r} != {expected_span!r}")
+    if identity.get("n_output_points") != int(N_OUTPUT_POINTS):
+        errors.append(f"identity n_output_points={identity.get('n_output_points')!r} "
+                      f"!= {int(N_OUTPUT_POINTS)!r}")
+    solver = identity.get("solver") or {}
+    if solver.get("rtol") != 1.0e-7 or solver.get("atol") != 1.0e-9:
+        errors.append(f"identity solver={solver!r} != rtol=1e-7/atol=1e-9")
+    stored_fp = str(summary.get("protocol_fingerprint", ""))
+    if identity.get("protocol_fingerprint") != stored_fp:
+        errors.append("identity protocol_fingerprint != summary protocol_fingerprint")
+    try:
+        recomputed_fp = protocol_fingerprint(summary)
+    except Exception as exc:  # noqa: BLE001 — reported, never swallowed
+        recomputed_fp = None
+        errors.append(f"protocol_fingerprint recompute failed: "
+                      f"{type(exc).__name__}: {exc}")
+    if recomputed_fp is not None and recomputed_fp != stored_fp:
+        errors.append("summary protocol_fingerprint stale vs recomputed fingerprint")
+    params_span = [float(v) for v in
+                   (summary.get("parameters") or {}).get("tau_span", [])]
+    if params_span and params_span != expected_span:
+        errors.append(f"summary parameters.tau_span={params_span!r} != {expected_span!r}")
+    expected_hash = str(identity.get("raw_npz_sha256", ""))
+    actual_hash = _sha256_file(npz_path)
+    if expected_hash != actual_hash:
+        errors.append(f"raw NPZ sha256 mismatch (identity {expected_hash[:16]}… "
+                      f"vs file {actual_hash[:16]}…)")
+    return errors
+
+
 def run_stage2_matrix(args: argparse.Namespace) -> int:
     output_dir = str(args.output_dir)
     os.makedirs(output_dir, exist_ok=True)
@@ -236,8 +354,25 @@ def run_stage2_matrix(args: argparse.Namespace) -> int:
             npz_path = os.path.join(output_dir, f"{label}.npz")
             json_path = os.path.join(output_dir, f"{label}.summary.json")
             summary: dict[str, Any]
-            if args.resume and os.path.exists(npz_path) and os.path.exists(json_path):
+            npz_exists = os.path.exists(npz_path)
+            json_exists = os.path.exists(json_path)
+            if args.resume and npz_exists != json_exists:
+                # Half a pair: never silently overwrite verified raw data.
+                raise SystemExit(
+                    f"incomplete artifact pair for {label}: "
+                    f"npz={'present' if npz_exists else 'missing'} "
+                    f"summary={'present' if json_exists else 'missing'}; "
+                    "restore the missing file, or pass --no-resume to "
+                    "explicitly rerun and overwrite this cell")
+            if args.resume and npz_exists and json_exists:
                 summary = _load_summary(json_path)
+                problems = _validate_stage2_resume(
+                    summary, summary.get("stage2_run_identity"),
+                    box=box, n_cells=n_cells, seed=seed, npz_path=npz_path)
+                if problems:
+                    raise SystemExit(
+                        f"resume validation failed for {label}: "
+                        + "; ".join(problems))
                 resumed += 1
                 print(f"  resume {label}", flush=True)
             else:
@@ -266,6 +401,8 @@ def run_stage2_matrix(args: argparse.Namespace) -> int:
                     "bias_over_mu3": 0.0,
                 }
                 summary["protocol_fingerprint"] = protocol_fingerprint(summary)
+                summary["stage2_run_identity"] = _stage2_run_identity(
+                    summary, npz_path, box=box, n_cells=n_cells, seed=seed)
                 with open(json_path, "w", encoding="utf-8") as handle:
                     json.dump(_jsonable(summary), handle, indent=2,
                               sort_keys=True, allow_nan=False)
@@ -289,6 +426,8 @@ def run_stage2_matrix(args: argparse.Namespace) -> int:
                 "k_peak_birth": meas.get("k_peak_birth_over_mu_mean"),
                 "k_peak_last": meas.get("k_peak_over_mu_last"),
                 "k_peak_over_kmin_last": meas.get("k_peak_over_kmin_last"),
+                "k_peak_tau6": _history_value_at_tau(
+                    summary, "k_peak_over_mu_history", MATCHED_TAU[0]),
                 "xi_birth": meas.get("xi_birth_over_mu"),
                 "k_min": meas.get("k_min_over_mu"),
                 "domain_count_last": meas.get("domain_count_last"),
@@ -327,15 +466,16 @@ def run_stage2_matrix(args: argparse.Namespace) -> int:
             }
         return report
 
-    kpk_lock_birth = sum(
-        1 for r in rows
-        if r["k_peak_birth"] is not None and r["k_min"] is not None
-        and abs(r["k_peak_birth"] - r["k_min"]) < 1e-9
+    # Birth lock at tau = 6 via the MODE-INDEX rule on the shell-mean
+    # k_peak history (accepted census: 13/21). Exact-float comparison
+    # against k_min is wrong for shell-mean values — never use it here.
+    kpk_lock_tau6 = sum(
+        1 for r in rows if is_fundamental_shell(r["k_peak_tau6"], r["k_min"])
     )
+    # End lock: k_peak_over_kmin_last is already normalised by k_min.
     kpk_lock_end = sum(
         1 for r in rows
-        if r["k_peak_last"] is not None and r["k_min"] is not None
-        and abs(r["k_peak_last"] - r["k_min"]) < 1e-9
+        if is_fundamental_shell(r["k_peak_over_kmin_last"], 1.0)
     )
 
     matrix = {
@@ -362,9 +502,11 @@ def run_stage2_matrix(args: argparse.Namespace) -> int:
                 for key in ("av_tau20", "xi_birth", "k_peak_birth")
             },
             "k_peak_locks": {
-                "birth_lock_count": kpk_lock_birth,
-                "end_lock_count": kpk_lock_end,
+                "tau6_mode_index_lock_count": kpk_lock_tau6,
+                "end_mode_index_lock_count": kpk_lock_end,
                 "total_rows": len(rows),
+                "tau6_rule": "round(k_peak_tau6 / k_min) == 1 "
+                             "(shell-mean k_peak; exact-float never fires)",
             },
             "shared_mode_birth": {
                 "k": SHARED_BIRTH_K,
@@ -388,7 +530,7 @@ def run_stage2_matrix(args: argparse.Namespace) -> int:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Stage 2 KZ convergence matrix")
     parser.add_argument("--output-dir", default="reports/kz_stage2")
-    parser.add_argument("--seeds", default=None, help="comma list, default 13,14,15")
+    parser.add_argument("--seeds", default=None, help="comma list, default 11,12,13")
     parser.add_argument("--with-n64", action="store_true",
                         help="append the N=64 contingency rung (dx=0.25)")
     parser.add_argument("--no-resume", dest="resume", action="store_false")

@@ -19,6 +19,7 @@ from ptum_gate5_kz_stage3 import (
     h_ann_reference, level_eps, level_table, load_source_snapshot,
     make_source_snapshot, paired_r_a, run_arm, run_quench_arm,
     save_source_snapshot, snapshot_hash, stage3_matrix,
+    validate_stage3_checkpoint,
 )
 from ptum_gate5_kz_stage1 import kz_initial_conditions
 from ptum_task1_simulation import PTUMParameters
@@ -234,3 +235,104 @@ def test_paired_r_a_is_one_for_b0_pair():
     out = paired_r_a([base, other])
     assert list(out) == ["B2_s11_n8"]
     np.testing.assert_allclose(out["B2_s11_n8"]["r_a"], [1.0, 1.0, 1.0])
+
+
+# ------------------------------------- Patch 2: post-baseline tau_ann
+def test_annihilation_post_baseline_ignores_pre_baseline_crossing():
+    """A B-group-style run already coarsened BEFORE its tau=15 baseline:
+    pre-baseline crossings must not be reported as annihilation."""
+    tau = np.arange(0.0, 21.0, 0.25)
+    baseline = int(np.argmin(np.abs(tau - 15.0)))       # tau=15 epoch
+    av = np.full_like(tau, 0.5)
+    av[(tau >= 2.0) & (tau < 15.0)] = 0.01  # pre-baseline coarsening dip
+    av[baseline] = 0.5                     # baseline epoch value
+    f = np.full_like(tau, 0.5)
+    f[tau < 15.0] = 0.001                  # pre-baseline sign collapse
+    neg_tau = tau[::4]
+    neg = np.where(neg_tau < 15.0, 0, 2).astype(float)
+    m = annihilation_times(tau, av, f, neg_tau, neg,
+                           av_switch_index=baseline)
+    # old whole-array scan would report the pre-tau15 dip/collapse
+    assert m["tau_ann_av50"] is None      # post-baseline av never halves
+    assert m["tau_ann_f10"] is None       # post-baseline f never crosses
+    assert m["tau_ann_neg0"] is None      # pre-baseline neg0 ignored
+    assert m["annihilated_in_window"] is False
+    # control: baseline at 0 (A-group) keeps the same data's crossings
+    m0 = annihilation_times(tau, av, f, neg_tau, neg, av_switch_index=0)
+    assert m0["tau_ann_av50"] == pytest.approx(2.0)
+    assert m0["tau_ann_neg0"] == pytest.approx(0.0)
+
+
+def test_neg0_requires_simultaneous_conditions():
+    """neg0 = first epoch with BOTH zero coarse components AND f<0.005;
+    an early zero-component epoch with high f must not fire it."""
+    tau = np.arange(0.0, 21.0, 0.25)
+    neg_tau = tau[::4]
+    neg = np.where(neg_tau >= 12.0, 0, 2).astype(float)  # zeros from tau12
+    f = np.where(tau < 16.0, 0.6, 0.001)                # f collapses at16
+    m = annihilation_times(tau, np.full_like(tau, 0.5), f,
+                           neg_tau, neg, av_switch_index=0)
+    assert m["tau_ann_neg0"] == pytest.approx(16.0)      # first BOTH-true
+    assert m["annihilated_in_window"] is True
+    # same zeros but f never below 0.005 -> no neg0 at all
+    f_high = np.full_like(tau, 0.6)
+    m2 = annihilation_times(tau, np.full_like(tau, 0.5), f_high,
+                            neg_tau, neg, av_switch_index=0)
+    assert m2["tau_ann_neg0"] is None
+    assert m2["annihilated_in_window"] is False
+
+
+# ------------------------------------- Patch 4: A->APC->B checkpoint gate
+def _full_a_rows(seeds=(11, 12, 13)):
+    rows = []
+    for seed in seeds:
+        for level in BIAS_LEVELS:                     # reference rung n48
+            rows.append({"group": "A", "level": level, "seed": seed,
+                         "n_cells": 48, "success": True,
+                         "continuity_resid_max": 1e-12,
+                         "rhs_balance_resid_max": 1e-12})
+        for level in ("B0", "B2"):                    # extra res rung n36
+            rows.append({"group": "A", "level": level, "seed": seed,
+                         "n_cells": 36, "success": True,
+                         "continuity_resid_max": 1e-12,
+                         "rhs_balance_resid_max": 1e-12})
+    return rows
+
+
+def test_checkpoint_gate_rejects_incomplete_a_before_apc():
+    """Negative test: missing A rows must block APC."""
+    for existing in (None, {"runs": []}, {"runs": _full_a_rows()[:5]}):
+        errors = validate_stage3_checkpoint(existing, "APC", (11, 12, 13), False)
+        assert errors and "missing prior checkpoint" in errors[0]
+
+
+def test_checkpoint_gate_rejects_missing_apc_before_b():
+    """Negative test: complete A but no APC rows must block B."""
+    errors = validate_stage3_checkpoint({"runs": _full_a_rows()}, "B",
+                                        (11, 12, 13), False)
+    assert errors and "missing prior checkpoint" in errors[0]
+    assert any("APC" in e for e in errors)
+
+
+def test_checkpoint_gate_rejects_failed_or_dirty_prior_run():
+    """Negative test: a prior run with success=False or a residual above
+    1e-8 must fail closed even when the key set is complete."""
+    rows = _full_a_rows()
+    rows[0] = dict(rows[0], success=False)
+    errors = validate_stage3_checkpoint({"runs": rows}, "APC", (11, 12, 13), False)
+    assert any("success=False" in e for e in errors)
+    rows = _full_a_rows()
+    rows[3] = dict(rows[3], continuity_resid_max=1e-6)
+    errors = validate_stage3_checkpoint({"runs": rows}, "APC", (11, 12, 13), False)
+    assert any("continuity_resid_max" in e for e in errors)
+    # complete + clean -> gate passes
+    assert validate_stage3_checkpoint({"runs": _full_a_rows()}, "APC",
+                                      (11, 12, 13), False) == []
+
+
+def test_single_group_per_invocation_enforced():
+    """--groups A,APC,B must be rejected before any run happens."""
+    args = argparse.Namespace(output_dir="/tmp/stage3_single_group_gate",
+                              groups="A,APC,B", seeds=None, reference_only=True)
+    with pytest.raises(SystemExit, match="exactly one group"):
+        stage3_matrix(args)

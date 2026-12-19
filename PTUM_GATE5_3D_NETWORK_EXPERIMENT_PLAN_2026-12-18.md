@@ -237,7 +237,8 @@ payload: B0–B4 `cosmological_bias_regime`, PC17
   wall drift — the null and its force-scale explanation
   (F(B2)=1.25×10⁻⁹ vs spinodal F_c≈0.77 → 6×10⁸ deficit) are the
   scientific deliverable of this stage.**
-- **PC100 (mechanism control): 6/6 annihilations** — τ_ann^(f) =
+- **PC100 (mechanism control): 6/6 f10 threshold crossing + strong
+  suppression; 0/6 topological extinction (neg0 never fires)** — τ_ann^(f) =
   16.25/16.00/16.25 (n48) and 16.25×3 (n36): seed σ 0.9 %, resolution
   shift +0.5 %; τ_ann^(50) = 21.1±0.8 (n48) / 20.8±0.1 (n36);
   τ_ann^(10) = 32–34 (n48) / 29.5–29.75 (n36); full sign extinction not
@@ -256,7 +257,8 @@ payload: B0–B4 `cosmological_bias_regime`, PC17
 ### Acceptance mapping (user's 7) — all met, see report §6
 
 Conversion validated on all paths; paired ICs from same NPZ; zero-bias
-control in every group; PC100 truly annihilates (PC17 separate);
+control in every group; PC100 crosses f10 6/6 with strong suppression,
+topological extinction 0/6 (PC17 separate; neg0 never fires);
 cosmological vs high-bias never pooled; τ_ann with seed+resolution
 dependence; A/V non-convergence stated (fixed-dx only, dx-labelled).
 

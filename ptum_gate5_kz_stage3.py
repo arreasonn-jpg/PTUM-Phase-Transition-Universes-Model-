@@ -16,7 +16,8 @@ Control-role separation (binding for every artifact):
 
 Run order (user): A (15 paired) → checkpoint → APC (12) → checkpoint →
 B (12); no group starts until zero-bias control / PC behaviour are
-verified.  CLI: ``--groups A,APC,B`` runs a subset; source snapshots are
+verified.  CLI: exactly one of ``--groups A`` / ``APC`` / ``B`` per invocation
+(run order A -> APC -> B, machine-verified prior checkpoints); source snapshots are
 saved as NPZ and reused across groups; ``stage3_matrix_summary.json`` is
 merged across invocations.
 
@@ -306,8 +307,11 @@ def _arm_metrics(res: dict[str, object], *, level: str, group: str, eps: float,
             res, box_size_over_mu=float(box_over_mu),
             start_tau=(10.0 if group == "B" else float(tau[0])),
         )
-    except Exception:                                     # noqa: BLE001
-        scale = {"available": False, "reason": "report failed"}
+    except (ValueError, KeyError, IndexError) as exc:
+        # Expected data-insufficiency only (e.g. no settled epoch inside
+        # the window). Anything else — a real bug — propagates loudly.
+        scale = {"available": False,
+                 "reason": f"{type(exc).__name__}: {exc}"}
     return {
         "group": group, "level": level, "role": LEVEL_ROLES[level], "seed": seed,
         "n_cells": int(n_cells), "box_over_mu": float(box_over_mu),
@@ -350,9 +354,15 @@ def annihilation_times(
     """
     av0 = float(av[av_switch_index])
     f0 = float(f_neg[av_switch_index])
+    tau_start = float(tau[av_switch_index])
+
     def first_le(arr, t, thr):
-        hit = np.where(arr <= thr)[0]
+        # Post-baseline only: pre-switch coarsening is NOT annihilation
+        # (a B-group run already coarsened before tau_start).
+        mask = t >= tau_start - 1.0e-9
+        hit = np.where(mask & (arr <= thr))[0]
         return float(t[hit[0]]) if hit.size else None
+
     out: dict[str, object] = {
         "tau_ann_av50": first_le(av, tau, 0.5 * av0),
         "tau_ann_av10": first_le(av, tau, 0.1 * av0),
@@ -361,10 +371,16 @@ def annihilation_times(
         "tau_ann_neg0": None,
         "annihilated_in_window": False,
     }
-    gone = np.where(neg_components <= 0)[0]
-    if gone.size and float(f_neg[np.searchsorted(tau, neg_tau[gone[0]])]) < 0.005:
-        out["tau_ann_neg0"] = float(neg_tau[gone[0]])
-        out["annihilated_in_window"] = True
+    # neg0 = FIRST epoch where BOTH hold on the sigma=2/mu coarse grain:
+    # no negative components AND f < 0.005 — simultaneous, post-baseline.
+    # Operational: microscopic components may survive below the coarse grain.
+    if neg_tau.size:
+        f_on_neg = np.interp(neg_tau, tau, f_neg)
+        valid = (neg_components <= 0) & (f_on_neg < 0.005) & (neg_tau >= tau_start - 1.0e-9)
+        hit = np.flatnonzero(valid)
+        if hit.size:
+            out["tau_ann_neg0"] = float(neg_tau[hit[0]])
+            out["annihilated_in_window"] = True
     return out
 
 
@@ -416,12 +432,80 @@ def _merge_summary(existing: dict[str, object] | None,
     return merged
 
 
+def validate_stage3_checkpoint(
+    existing: dict[str, Any] | None,
+    group: str,
+    seeds: tuple[int, ...],
+    reference_only: bool,
+) -> list[str]:
+    """Fail-closed ordering gate: prior groups must be complete and clean.
+
+    Run order is A -> APC -> B (user-approved, machine-enforced). This
+    validator is the only path that may authorise APC/B: it requires the
+    prior groups' rows in the merged matrix summary with ``success`` and
+    residuals within the acceptance bound (1e-8). Never bypass it.
+    """
+    ladder = REFERENCE_LADDER if not reference_only else (REFERENCE_LADDER[0],)
+    cosmo_levels = tuple(BIAS_LEVELS)
+    expected: set[tuple[str, str, int, int]] = set()
+    for box, n_cells in ladder:
+        for seed in seeds:
+            a_levels = (cosmo_levels if (box, n_cells) == REFERENCE_LADDER[0]
+                        else ("B0", "B2"))
+            for level in a_levels:
+                expected.add(("A", level, seed, int(n_cells)))
+            for level in POSITIVE_CONTROL:
+                expected.add(("APC", level, seed, int(n_cells)))
+    for seed in seeds:
+        for level in B_LEVELS:
+            expected.add(("B", level, seed, int(REFERENCE_LADDER[0][1])))
+    required_groups = {"A"} if group == "APC" else {"A", "APC"} if group == "B" else set()
+    prior = {(str(r.get("group")), str(r.get("level")), int(r.get("seed")),
+              int(r.get("n_cells")))
+             for r in (existing or {}).get("runs", [])
+             if r.get("group") in required_groups}
+    missing = sorted(required for required in expected
+                     if required[0] in required_groups and required not in prior)
+    if missing:
+        return [f"missing prior checkpoint rows: {missing[:6]}"
+                + (" …" if len(missing) > 6 else "")]
+    bad = []
+    for r in (existing or {}).get("runs", []):
+        key = (str(r.get("group")), str(r.get("level")))
+        if key[0] not in required_groups:
+            continue
+        if not r.get("success", False):
+            bad.append(f"{key} success=False")
+        for field in ("continuity_resid_max", "rhs_balance_resid_max"):
+            value = r.get(field)
+            if value is None or not np.isfinite(float(value)) or float(value) > 1e-8:
+                bad.append(f"{key} {field}={value!r} > 1e-8")
+    return bad
+
+
 def stage3_matrix(args: argparse.Namespace) -> int:
     out_dir = Path(args.output_dir); out_dir.mkdir(parents=True, exist_ok=True)
     requested = {g.strip().upper() for g in str(args.groups).split(",") if g.strip()}
     valid = {"A", "APC", "B"}
     if not requested <= valid:
         raise SystemExit(f"unknown groups {requested - valid}; choose from {valid}")
+    if len(requested) != 1:
+        raise SystemExit(
+            "stage3 requires exactly one group per invocation "
+            "(A, APC or B); the ordering checkpoint gates A->APC->B and "
+            "may not be bypassed with --groups A,APC,B")
+    group = next(iter(requested))
+    summary_path = out_dir / "stage3_matrix_summary.json"
+    existing = json.loads(summary_path.read_text()) if summary_path.exists() else None
+    if group in ("APC", "B"):
+        seeds = ((11, 12, 13) if args.seeds is None
+                 else tuple(int(s) for s in str(args.seeds).split(",")))
+        problems = validate_stage3_checkpoint(
+            existing, group, seeds, reference_only=bool(args.reference_only))
+        if problems:
+            raise SystemExit(
+                f"checkpoint validation failed for group {group}: "
+                + "; ".join(problems))
     params = PTUMParameters(V0=1.0e60)
     seeds = (11, 12, 13) if args.seeds is None else tuple(int(s) for s in args.seeds.split(","))
     ladder = REFERENCE_LADDER if not args.reference_only else (REFERENCE_LADDER[0],)
@@ -552,7 +636,10 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description="Stage 3 bias scan")
     p.add_argument("--output-dir", default="reports/kz_stage3")
     p.add_argument("--groups", default="A,APC,B",
-                   help="subset of A,APC,B (run in this order, checkpoint between)")
+                   help="EXACTLY ONE of A, APC or B per invocation (default "
+                        "A,APC,B is the documented run order checklist and "
+                        "will be rejected by the ordering gate); A -> APC -> B "
+                        "with machine-verified prior checkpoints")
     p.add_argument("--seeds", default=None, help="comma list, default 11,12,13")
     p.add_argument("--reference-only", action="store_true",
                    help="skip the dx=0.667 extra-resolution arm")
