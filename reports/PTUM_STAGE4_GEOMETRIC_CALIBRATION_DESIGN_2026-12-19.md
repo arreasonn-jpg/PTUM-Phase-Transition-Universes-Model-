@@ -177,7 +177,7 @@ formed as ratios of like units so no μ factors are re-derived by hand.
 | T2 | sphere radius R = L/8 at N ∈ {16, 32, 64} | `R_curv` within **5 %** of **R/2** (Laplace pressure radius) at N = 64 and error decreasing with N — prototype: 0.78 % @ N64 |
 | T3 | cylinder radius R (axis along one lattice direction) | `R_curv` within **5 %** of R — prototype: 0.20 % @ N64 |
 | T4 | amplitude invariance ψ → c·ψ (c ∈ {1e-3, 1e3}) | `𝒜`, `R_curv` unchanged to 1e-6 relative |
-| T5 | pure-expansion dilution: synthetic a(τ) with frozen comoving field | `𝒜 ∝ a⁻³`, `C_wall` reproduces the analytic ratio to 1e-6 |
+| T5 | pure-expansion dilution: synthetic a(τ) with frozen comoving field | `𝒜 ∝ a⁻¹` (area ∝ a⁻² over volume ∝ a³ — matches §2.1 and the implementation; erratum: this row once read `a⁻³`, corrected before any Stage-4 data existed), `C_wall` reproduces the analytic ratio to 1e-6 |
 | T6 | field registry: `xi_geom`, `xi_eff`, `C_wall`, `xi_spec_2pi_over_k_peak` are distinct keys; annihilation writers never touch `xi_geom` and geometry writers never touch `xi_eff` | hard failure on cross-write (mirrors the Stage-3 separation tests) |
 | T7 | box-lock flags fire on a box-filling mode (`k_peak = k_min`) and on `R_curv > L/4` synthetic | flags set, row excluded from aggregates, value retained |
 

@@ -1,8 +1,8 @@
-# PTUM verified-archive manifest - regenerated 2026-12-19 22:13 UTC
+# PTUM verified-archive manifest - regenerated 2026-12-19 22:58 UTC
 # Supersedes the pre-loss inventory; the pre-loss file is preserved UNCHANGED as:
 #   reports/SHA256SUMS_2026-12-18_PRE_LOSS.txt  (sha256 8c4c62667029d547fa214fd4aa9ee575d142a331562945048d3d809b4f5ae318)
 # Classes (per reports/SHA256SUMS_2026-12-18_CLASSES.md): O=86 original-identical, A=3 amended,
-#   R=76 REBUILT from NPZ after loss (NOT original output - see provenance in each JSON), N=4 new recovery artifacts.
+#   R=76 REBUILT from NPZ after loss (NOT original output - see provenance in each JSON), N=5 new recovery artifacts.
 # These hashes prove CURRENT-FILE INTEGRITY ONLY. For class R/A files they do NOT prove originality.
 # Verify: sha256sum -c reports/SHA256SUMS_2026-12-18.txt   (from repo root)
 05431001e89fd17641583320a3c830d95b9059e87e0f7a45982b304d4d5a004f  reports/PTUM_EPSILON_TO_DELTA_V_CONVERSION_CHECK_2026-12-18.md
@@ -163,6 +163,7 @@ ccfe41b79b30c00c40983339d04a7476d9b6496772cb4f4652a4fb5d9ed31a12  reports/ptum_w
 69598c7b9cb67b133d856090a20d629e3a4be5d1ed5d05ea84b2b418c2a643c7  PTUM_10_OF_10_ACCEPTANCE.md
 2b734ee073bfbd9e489d6672868b9ae154f38a43851edb8b0a71fd0b8833a0d1  PTUM_GATE5_3D_NETWORK_EXPERIMENT_PLAN_2026-12-18.md
 4feb7fd7b5ed8065c5113dadfa7fa684f0bba0574b1f2d42a1a5a2059a882671  reports/PTUM_JSON_RECOVERY_MATRIX_2026-12-18.md
+d0d1f965e5d97c3e4c8a98d3c756059eb496dc8b06ad23d94c450a5a7270c362  reports/PTUM_STAGE4_GEOMETRIC_CALIBRATION_DESIGN_2026-12-19.md
 db7a57c16e3fef13930d3ccc0a93f66f45da383ccef7a39945d46167aa8393b2  reports/kz_stage1/quench_start_1p10.summary.json
 e86074f039d13fe60cbc687ed65c49305f6227b53eab7cb9343fef8aa81f6194  reports/kz_stage1/quench_velocity_-0p1.summary.json
 f6b8d099520901c2885c53cd4d844c1e510c35ed6d4cd58d66ba444622de0c37  reports/kz_stage1/resolution_N12.summary.json
