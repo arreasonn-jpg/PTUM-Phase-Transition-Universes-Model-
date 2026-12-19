@@ -1,0 +1,124 @@
+{
+  "environment": {
+    "generated_at": "2026-12-19T23:09:23+00:00",
+    "git_commit": "ab07aaceee476f7308e331dfb61fa75bfe822721",
+    "git_dirty_at_generation": true,
+    "numpy": "2.4.6",
+    "platform": "Linux-6.1.158+-x86_64-with-glibc2.36",
+    "python": "3.11.2",
+    "source_sha256": {
+      "ptum_stage4_geometry.py": "4ba0e7c1de2c19d3f7a302ca92acdd8bd5fe2d08640f2195f691e12bb1f7204b",
+      "reports/PTUM_STAGE4_GEOMETRIC_CALIBRATION_DESIGN_2026-12-19.md": "d0d1f965e5d97c3e4c8a98d3c756059eb496dc8b06ad23d94c450a5a7270c362",
+      "tests/test_ptum_stage4_geometry.py": "408d1aef668d4e18a09312806cb3739ca8c3f1daa49cd38c8ab14b5e555f9207"
+    }
+  },
+  "estimator": {
+    "aggregation": "R_curv = 1 / sum(w*|kappa|)/sum(w)  (area-weighted L1 mean)",
+    "area": "Gaussian coarea weights, same w as the curvature average",
+    "kappa": "div(n), n = grad(psi)/|grad(psi)|, periodic central differences (Laplace/sum convention: sphere -> 2/R, cylinder -> 1/R)",
+    "snapshot_parameters": {
+      "H_over_mu": 0.02,
+      "box_over_mu": 8.0,
+      "scale_factor": 1.0
+    },
+    "thresholds": {
+      "CURVATURE_R_OVER_L_MAX": 0.25,
+      "KAPPA_NULL_IF_KAPPA_TIMES_DX_LE": 1e-06,
+      "SPECTRAL_KPEAK_KMIN_TOL": 1.05,
+      "SPECTRAL_XI_OVER_L_MAX": 0.4
+    },
+    "width_in_cells": 1.0
+  },
+  "expected": {
+    "R_curv_over_mu": 0.5,
+    "reasoning": "kappa = div n = k1+k2 = 2/R on a sphere; R_curv = 1/<|kappa|> reproduces the pressure radius"
+  },
+  "gates": {
+    "error_decreasing": true,
+    "finest_within_5pct": true,
+    "no_box_lock": true
+  },
+  "geometry": {
+    "definition": "psi = |x - c| - R, cell-centred grid, periodic box, R = L/8 = 1.0, centre at box centre",
+    "name": "sphere",
+    "radius_over_mu": 1.0,
+    "resolutions_N": [
+      16,
+      32,
+      64
+    ]
+  },
+  "measurements": [
+    {
+      "N": 16,
+      "dx": 0.5,
+      "expected_R_curv_over_mu": 0.5,
+      "expected_convention": "Laplace pressure radius R/2 (P = 2*sigma/R)",
+      "measured_R_curv_over_mu": 0.5776695197067659,
+      "relative_error": 0.1553390394135319,
+      "snapshot": {
+        "C_wall": 1.3222523046077905,
+        "R_curv_over_mu": 0.5776695197067659,
+        "area_density_link_over_mu": 0.02310160969862872,
+        "area_density_over_mu": 0.02644504609215581,
+        "box_locked_curvature": false,
+        "box_locked_spectral": false,
+        "curvature_below_resolution": false,
+        "kappa_abs_area_mean": 1.7310935853212674,
+        "kappa_rms_area": 1.791641810290944,
+        "kappa_signed_area_mean": 1.7310935853212674,
+        "no_hubble": false,
+        "single_phase": false,
+        "xi_geom": 0.011553390394135318
+      }
+    },
+    {
+      "N": 32,
+      "dx": 0.25,
+      "expected_R_curv_over_mu": 0.5,
+      "expected_convention": "Laplace pressure radius R/2 (P = 2*sigma/R)",
+      "measured_R_curv_over_mu": 0.5165715092115525,
+      "relative_error": 0.033143018423104964,
+      "snapshot": {
+        "C_wall": 1.2503068677195752,
+        "R_curv_over_mu": 0.5165715092115525,
+        "area_density_link_over_mu": 0.025276738988712955,
+        "area_density_over_mu": 0.025006137354391507,
+        "box_locked_curvature": false,
+        "box_locked_spectral": false,
+        "curvature_below_resolution": false,
+        "kappa_abs_area_mean": 1.9358404057674583,
+        "kappa_rms_area": 1.9649766056734668,
+        "kappa_signed_area_mean": 1.9358404057674583,
+        "no_hubble": false,
+        "single_phase": false,
+        "xi_geom": 0.01033143018423105
+      }
+    },
+    {
+      "N": 64,
+      "dx": 0.125,
+      "expected_R_curv_over_mu": 0.5,
+      "expected_convention": "Laplace pressure radius R/2 (P = 2*sigma/R)",
+      "measured_R_curv_over_mu": 0.5039599121322259,
+      "relative_error": 0.007919824264451814,
+      "snapshot": {
+        "C_wall": 1.2329367744043878,
+        "R_curv_over_mu": 0.5039599121322259,
+        "area_density_link_over_mu": 0.025425826789074443,
+        "area_density_over_mu": 0.024658735488087755,
+        "box_locked_curvature": false,
+        "box_locked_spectral": false,
+        "curvature_below_resolution": false,
+        "kappa_abs_area_mean": 1.9842848129904949,
+        "kappa_rms_area": 1.9920081830976841,
+        "kappa_signed_area_mean": 1.9842848129904949,
+        "no_hubble": false,
+        "single_phase": false,
+        "xi_geom": 0.010079198242644518
+      }
+    }
+  ],
+  "schema": "ptum.stage4.synthetic_evidence",
+  "schema_version": 1
+}

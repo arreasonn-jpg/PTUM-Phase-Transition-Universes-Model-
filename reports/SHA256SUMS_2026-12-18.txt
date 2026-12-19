@@ -1,8 +1,8 @@
-# PTUM verified-archive manifest - regenerated 2026-12-19 22:58 UTC
+# PTUM verified-archive manifest - regenerated 2026-12-19 23:14 UTC
 # Supersedes the pre-loss inventory; the pre-loss file is preserved UNCHANGED as:
 #   reports/SHA256SUMS_2026-12-18_PRE_LOSS.txt  (sha256 8c4c62667029d547fa214fd4aa9ee575d142a331562945048d3d809b4f5ae318)
 # Classes (per reports/SHA256SUMS_2026-12-18_CLASSES.md): O=86 original-identical, A=3 amended,
-#   R=76 REBUILT from NPZ after loss (NOT original output - see provenance in each JSON), N=5 new recovery artifacts.
+#   R=76 REBUILT from NPZ after loss (NOT original output - see provenance in each JSON), N=11 new recovery artifacts.
 # These hashes prove CURRENT-FILE INTEGRITY ONLY. For class R/A files they do NOT prove originality.
 # Verify: sha256sum -c reports/SHA256SUMS_2026-12-18.txt   (from repo root)
 05431001e89fd17641583320a3c830d95b9059e87e0f7a45982b304d4d5a004f  reports/PTUM_EPSILON_TO_DELTA_V_CONVERSION_CHECK_2026-12-18.md
@@ -172,6 +172,12 @@ f6b8d099520901c2885c53cd4d844c1e510c35ed6d4cd58d66ba444622de0c37  reports/kz_sta
 4c421b5e31a6f0be62672fdf6a0245e399d1e446505590a80b3a6b80687eba52  reports/kz_stage1/seed_12.summary.json
 9477f19080fa8c76c3f2647a369d7a0ff10dccd7c0b0e6556db3ef7cb0121301  reports/kz_stage1/seed_13.summary.json
 59666657ab77516ef181cc6c2e61c6051efc5b2cb350a20e8a23fb50f8e25652  reports/kz_stage1/stage1_pilot_summary.json
+86e8a69641ddabdc1f77bbc6d7931c2bacf377839d961498ceef81dfee0ce257  reports/kz_stage4/SHA256SUMS
+d8f68513019e72d5143ca72eb189a7013b0d5d27fa24a32e9cf6314140c0794d  reports/kz_stage4/SYNTHETIC_VALIDATION_REPORT_2026-12-19.md
+be97b4152980846bc2afde89f2494968d3cd517b8d569f91527d282e99537fea  reports/kz_stage4/synthetic_cylinder_evidence.json
+4675df1abebce64209cfb2c4019b3553308132a75324f35b28d786defb160ef5  reports/kz_stage4/synthetic_invariance_evidence.json
+dcc55b9c1db87caded874f913cd4a64efadfc0a0c1cdf8b183f7c7e99eef3475  reports/kz_stage4/synthetic_plane_evidence.json
+954af9e1934339643fff3725b56836c8371f0299bd88cd52c7b151ba75849d58  reports/kz_stage4/synthetic_sphere_evidence.json
 989eed77e065fd8479a706273458aa3de809fe0ab0615d052934a278695ce48b  fixup_stage2_summary.py
 5bd98a07c5ad8e7c5806b005e6b8a6766196253e6beede13f98bb683527c15f3  rebuild_stage2_summaries.py
 2e2c1696e88e42006df468b4f83a677c3372fed0854dcf4e7650029dd3901cf1  rebuild_stage3_summaries.py

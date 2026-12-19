@@ -35,7 +35,7 @@ her dosyanın sınıfını belgeler. Manifest fazı7 adım (kullanıcı onayı) 
 | **N** | Yeni | Envanter sonrası eklenen kurtarma araçları (rebuild script'leri + matris dokümanı) |
 | **LOST** | Kayıp özgün | Orijinal dosyalar hiçbir koşulda geri gelmez — hash'leri yalnız tarihi kayıt |
 
-Toplam yeni manifest girdisi: **170** (O=86, A=3, R=76, N=5); eksik yol: 0.
+Toplam yeni manifest girdisi: **176** (O=86, A=3, R=76, N=11); eksik yol: 0.
 
 ## A sınıfı (tashih edilmiş) — PRE_LOSS hash → güncel hash
 
@@ -140,6 +140,12 @@ Kaynak sütunu: Stage-2/3 = PRE_LOSS (157); Stage-1 = `git show 6ef9632:reports/
 | `fixup_stage2_summary.py` | `989eed77e065fd84…` | Stage-2 düzeltme betiği |
 | `reports/PTUM_JSON_RECOVERY_MATRIX_2026-12-18.md` | `4feb7fd7b5ed8065…` | Saha-sınıflandırma matris dokümanı (§1.3/§1.4, §4.3, §5, §6, §7) |
 | `reports/PTUM_STAGE4_GEOMETRIC_CALIBRATION_DESIGN_2026-12-19.md` | `d0d1f965e5d97c3e…` | Stage-4 geometrik kalibrasyon tasarım dokümanı (donmuş tanımlar + estimator) |
+| `reports/kz_stage4/synthetic_plane_evidence.json` | `dcc55b9c1db87cad…` | Stage-4 sentetik kanıt: düzlem JSON |
+| `reports/kz_stage4/synthetic_sphere_evidence.json` | `954af9e193433964…` | Stage-4 sentetik kanıt: küre JSON |
+| `reports/kz_stage4/synthetic_cylinder_evidence.json` | `be97b4152980846b…` | Stage-4 sentetik kanıt: silindir JSON |
+| `reports/kz_stage4/synthetic_invariance_evidence.json` | `4675df1abebce642…` | Stage-4 sentetik kanıt: değişmezlik JSON |
+| `reports/kz_stage4/SYNTHETIC_VALIDATION_REPORT_2026-12-19.md` | `d8f68513019e72d5…` | Stage-4 sentetik doğrulama raporu (MD) |
+| `reports/kz_stage4/SHA256SUMS` | `86e8a69641ddabdc…` | Stage-4 sentetik kanıt paketi SHA256SUMS |
 
 ## LOST özgün hash'ler (8 Stage-1 özeti) — orijinal dosyalar kayıp, yeniden inşa edildi
 
@@ -159,8 +165,8 @@ Dosyaların kendisi hiçbir koşulda geri gelmez; yerlerini R sınıfı yeniden 
 
 ## Kapsam notu
 
-- Yeni manifest = PRE_LOSS kapsamı (157 yol) + kullanıcı kapsam uzantısı (5 varlık)
-  + kurtarılan8 Stage-1 özeti = 170 girdi.
+- Yeni manifest = PRE_LOSS kapsamı (157 yol) + kullanıcı kapsam uzantısı (11 varlık)
+  + kurtarılan8 Stage-1 özeti = 176 girdi.
 - Stage-1/2/3 NPZ'ler (7+21+51) O sınıfı olarak manifestte; hepsi git'te track'li.
 - Eski29-satır manifestin daha geniş kök kapsamı (main.tex, requirements-ci.txt, gate5 audit
   kodu, stage-1 test'leri) bu manifestte taşınmadı; bu dosyalar git'te track'li olduğundan
@@ -174,10 +180,10 @@ Bu manifestteki hash'ler dosyaların **şu anki bütünlüğünü** kanıtlar. R
 Gelecekte yeniden üretim: `rebuild_stage1_summaries.py` / `rebuild_stage2_summaries.py` /
 `rebuild_stage3_summaries.py` (sınıf kuralları: `reports/PTUM_JSON_RECOVERY_MATRIX_2026-12-18.md`).
 
-## Doğrulama (adım5) — GEÇTİ (v2,170 girdi)
+## Doğrulama (adım5) — GEÇTİ (v2,176 girdi)
 
-1. `sha256sum -c reports/SHA256SUMS_2026-12-18.txt` → **170/170 OK, exit 0**.
-2. Ayrı python doğrulayıcısı → `SECOND-READ-v2-PASS entries=170 O=86 A=3 R=76 N=5 pre=157`: 
+1. `sha256sum -c reports/SHA256SUMS_2026-12-18.txt` → **176/176 OK, exit 0**.
+2. Ayrı python doğrulayıcısı → `SECOND-READ-v2-PASS entries=176 O=86 A=3 R=76 N=11 pre=157`: 
    küme denklemi (yeni = PRE_LOSS ∪ N ∪ Stage-1-8), PRE_LOSS byte-identical
    (`8c4c6266…`), Stage-2/3 R orijinal zinciri PRE_LOSS'ta, Stage-1 R zinciri
    `git show 6ef9632:…`, defter her R yolunu içeriyor.
@@ -185,6 +191,8 @@ Gelecekte yeniden üretim: `rebuild_stage1_summaries.py` / `rebuild_stage2_summa
 ## Test sonucu (adım6) — GEÇTİ (v2)
 
 - Tarih: 2026-12-19 · Komut: `pytest tests/ -q` · Sonuç: **564 passed,3 skipped**
-  (234.33s) — Stage-4 T1–T7 sentetik geometri testleri (+12) dahil;
+  (241.05s) — Stage-4 T1–T7 sentetik geometri testleri (+12) dahil;
   PRE_LOSS değişmedi (`8c4c6266…`).
+- Kanıt paketi: `reports/kz_stage4/SHA256SUMS` **5/5 OK** (4 JSON + rapor);
+  üretici `ptum_stage4_synthetic_evidence.py` kapıları yeniden doğrular.
 

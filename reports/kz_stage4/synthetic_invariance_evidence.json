@@ -1,0 +1,128 @@
+{
+  "environment": {
+    "generated_at": "2026-12-19T23:09:23+00:00",
+    "git_commit": "ab07aaceee476f7308e331dfb61fa75bfe822721",
+    "git_dirty_at_generation": true,
+    "numpy": "2.4.6",
+    "platform": "Linux-6.1.158+-x86_64-with-glibc2.36",
+    "python": "3.11.2",
+    "source_sha256": {
+      "ptum_stage4_geometry.py": "4ba0e7c1de2c19d3f7a302ca92acdd8bd5fe2d08640f2195f691e12bb1f7204b",
+      "reports/PTUM_STAGE4_GEOMETRIC_CALIBRATION_DESIGN_2026-12-19.md": "d0d1f965e5d97c3e4c8a98d3c756059eb496dc8b06ad23d94c450a5a7270c362",
+      "tests/test_ptum_stage4_geometry.py": "408d1aef668d4e18a09312806cb3739ca8c3f1daa49cd38c8ab14b5e555f9207"
+    }
+  },
+  "estimator": {
+    "aggregation": "R_curv = 1 / sum(w*|kappa|)/sum(w)  (area-weighted L1 mean)",
+    "area": "Gaussian coarea weights, same w as the curvature average",
+    "kappa": "div(n), n = grad(psi)/|grad(psi)|, periodic central differences (Laplace/sum convention: sphere -> 2/R, cylinder -> 1/R)",
+    "snapshot_parameters": {
+      "H_over_mu": 0.02,
+      "box_over_mu": 8.0,
+      "scale_factor": 1.0
+    },
+    "thresholds": {
+      "CURVATURE_R_OVER_L_MAX": 0.25,
+      "KAPPA_NULL_IF_KAPPA_TIMES_DX_LE": 1e-06,
+      "SPECTRAL_KPEAK_KMIN_TOL": 1.05,
+      "SPECTRAL_XI_OVER_L_MAX": 0.4
+    },
+    "width_in_cells": 1.0
+  },
+  "expected": {
+    "amplitude": "area and R_curv unchanged",
+    "dilution": "A and C_wall scale as 1/a; R_curv and xi_geom are comoving-stable",
+    "sign": "area and R_curv unchanged; signed mean flips sign",
+    "translation": "area and R_curv unchanged"
+  },
+  "gates": {
+    "amplitude_invariant": true,
+    "dilution_inverse_a": true,
+    "geometry_comoving_stable": true,
+    "registry_separated": true,
+    "sign_flip_invariant": true,
+    "signed_mean_flips": true,
+    "spectral_flags": true,
+    "translation_invariant": true
+  },
+  "geometry": {
+    "definition": "sphere fixture (R = L/8, N = 64) under amplitude rescaling, sign flip, integer translation, and pure-expansion dilution; spectral flag truth table",
+    "name": "invariance_suite",
+    "resolutions_N": [
+      64
+    ]
+  },
+  "measurements": {
+    "amplitude": {
+      "0.001": {
+        "R_rel_dev": 0.0,
+        "area_rel_dev": 0.0
+      },
+      "1000.0": {
+        "R_rel_dev": 0.0,
+        "area_rel_dev": 0.0
+      }
+    },
+    "base_snapshot": {
+      "C_wall": 1.2329367744043878,
+      "R_curv_over_mu": 0.5039599121322259,
+      "area_density_link_over_mu": 0.025425826789074443,
+      "area_density_over_mu": 0.024658735488087755,
+      "box_locked_curvature": false,
+      "box_locked_spectral": false,
+      "curvature_below_resolution": false,
+      "kappa_abs_area_mean": 1.9842848129904949,
+      "kappa_rms_area": 1.9920081830976841,
+      "kappa_signed_area_mean": 1.9842848129904949,
+      "no_hubble": false,
+      "single_phase": false,
+      "xi_geom": 0.010079198242644518
+    },
+    "dilution": {
+      "C_wall_ratio_a2_over_a1": 0.5,
+      "R_rel_dev": 0.0,
+      "area_ratio_a2_over_a1": 0.5,
+      "expected_area_ratio": 0.5,
+      "xi_geom_rel_dev": 0.0
+    },
+    "registry": {
+      "geometry_fields": [
+        "C_wall",
+        "R_curv_over_mu",
+        "area_density_link_over_mu",
+        "area_density_over_mu",
+        "kappa_abs_area_mean",
+        "kappa_rms_area",
+        "kappa_signed_area_mean",
+        "xi_geom"
+      ],
+      "note": "xi_eff is never a geometry key (T6); it requires physical annihilation evidence in a separate record",
+      "xi_eff_present_in_snapshot": false
+    },
+    "sign_flip": {
+      "R_rel_dev": 0.0,
+      "area_rel_dev": 0.0,
+      "kappa_signed_base": 1.9842848129904949,
+      "kappa_signed_flipped": -1.9842848129904949,
+      "signed_mean_flip_rel_dev": 0.0
+    },
+    "spectral_flags": {
+      "peak_at_tol": true,
+      "peak_clear": false,
+      "peak_on_fundamental": true,
+      "xi_over_L_clear": false,
+      "xi_over_L_locked": true
+    },
+    "translation": {
+      "R_rel_dev": 0.0,
+      "area_rel_dev": 1.406984941960892e-16,
+      "shift_cells": [
+        2,
+        3,
+        1
+      ]
+    }
+  },
+  "schema": "ptum.stage4.synthetic_evidence",
+  "schema_version": 1
+}
