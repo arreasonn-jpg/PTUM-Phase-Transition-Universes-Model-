@@ -232,6 +232,42 @@ def geometry_snapshot(
     return out
 
 
+def synthetic_plane(n: int, *, box_over_mu: float = 8.0, oblique: bool = False) -> np.ndarray:
+    """Periodic synthetic plane (T1 fixture, single source for tests+evidence).
+
+    psi = sin(2*pi*phase/L): the zero set is flat (two walls per box — a
+    periodic scalar field must alternate normal signs), gradient direction is
+    constant along each wall so the exact curvature is zero.
+    """
+    box = float(box_over_mu)
+    coordinate = np.arange(n, dtype=float) * box / n
+    if oblique:
+        xx, yy, zz = np.meshgrid(coordinate, coordinate, coordinate, indexing="ij")
+        phase = xx + yy + zz
+    else:
+        phase = np.broadcast_to(coordinate[:, None, None], (n, n, n))
+    return np.sin(2.0 * np.pi * phase / box)
+
+
+def synthetic_sphere(n: int, radius: float, *, box_over_mu: float = 8.0) -> np.ndarray:
+    """Cell-centred sphere psi = |x - c| - R (T2/T4 fixtures)."""
+    box = float(box_over_mu)
+    dx = box / n
+    coordinate = (np.arange(n, dtype=float) + 0.5) * dx - box / 2.0
+    xx, yy, zz = np.meshgrid(coordinate, coordinate, coordinate, indexing="ij")
+    return np.sqrt(xx ** 2 + yy ** 2 + zz ** 2) - float(radius)
+
+
+def synthetic_cylinder(n: int, radius: float, *, box_over_mu: float = 8.0) -> np.ndarray:
+    """Cell-centred cylinder along x, psi = sqrt(y^2+z^2) - R (T3/T7 fixtures)."""
+    box = float(box_over_mu)
+    dx = box / n
+    coordinate = (np.arange(n, dtype=float) + 0.5) * dx - box / 2.0
+    yy, zz = np.meshgrid(coordinate, coordinate, indexing="ij")
+    radial = np.sqrt(yy ** 2 + zz ** 2) - float(radius)
+    return np.broadcast_to(radial, (n, n, n)).copy()
+
+
 def window_mask(
     tau: np.ndarray,
     name: str,

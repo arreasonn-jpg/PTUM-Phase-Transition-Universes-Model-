@@ -22,11 +22,19 @@ from ptum_stage4_geometry import (
     coarea_weights,
     geometry_snapshot,
     spectral_box_lock_flag,
+    synthetic_cylinder,
+    synthetic_plane,
+    synthetic_sphere,
     window_mask,
 )
 
 BOX = 8.0
 H_FIX = 0.02
+
+# Single source of truth: the evidence generator measures the same fixtures.
+_plane = synthetic_plane
+_sphere = synthetic_sphere
+_cylinder = synthetic_cylinder
 
 
 def _snapshot(field: np.ndarray, n: int, **kwargs) -> dict:
@@ -35,31 +43,6 @@ def _snapshot(field: np.ndarray, n: int, **kwargs) -> dict:
     kwargs.setdefault("box_over_mu", BOX)
     kwargs.setdefault("H_over_mu", H_FIX)
     return geometry_snapshot(field, dx=dx, **kwargs)
-
-
-def _plane(n: int, *, oblique: bool) -> np.ndarray:
-    coordinate = np.arange(n, dtype=float) * BOX / n
-    if oblique:
-        xx, yy, zz = np.meshgrid(coordinate, coordinate, coordinate, indexing="ij")
-        phase = xx + yy + zz
-    else:
-        phase = np.broadcast_to(coordinate[:, None, None], (n, n, n))
-    return np.sin(2.0 * np.pi * phase / BOX)
-
-
-def _sphere(n: int, radius: float) -> np.ndarray:
-    dx = BOX / n
-    coordinate = (np.arange(n, dtype=float) + 0.5) * dx - BOX / 2.0
-    xx, yy, zz = np.meshgrid(coordinate, coordinate, coordinate, indexing="ij")
-    return np.sqrt(xx ** 2 + yy ** 2 + zz ** 2) - radius
-
-
-def _cylinder(n: int, radius: float) -> np.ndarray:
-    dx = BOX / n
-    coordinate = (np.arange(n, dtype=float) + 0.5) * dx - BOX / 2.0
-    yy, zz = np.meshgrid(coordinate, coordinate, indexing="ij")
-    radial = np.sqrt(yy ** 2 + zz ** 2) - radius
-    return np.broadcast_to(radial, (n, n, n)).copy()
 
 
 # --------------------------------------------------------------------------
