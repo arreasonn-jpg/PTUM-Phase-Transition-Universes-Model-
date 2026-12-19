@@ -1,0 +1,126 @@
+{
+  "annihilated_in_window": false,
+  "av_final": 0.07231511920690536,
+  "box_over_mu": 24.0,
+  "delta_v_GeV4": 9.937803448434651e+42,
+  "dx": 0.5,
+  "eps_GeV3": 1.571304691806459e+29,
+  "eps_over_mu3": 5.597328459110708e-08,
+  "f_neg_final": 0.47513383626937866,
+  "gate5_status": "NOT_MET",
+  "group": "A",
+  "h_ann_xi1_GeV": 1057.6632022599726,
+  "level": "B3",
+  "method": "periodic_3d_two_real_scalar_classical_lattice",
+  "n_cells": 48,
+  "protocol_fingerprint": "b5f0f62d4c43914173ccabab42172bfce89594a38eae982f92bda40ba9148ae2",
+  "reconstruction": {
+    "provenance": {
+      "builder": "rebuild_stage3_summaries.py",
+      "classes": {
+        "O_report": [
+          "success@report: Stage-3 complete 45/45",
+          "tau_ann_neg0=null, annihilated_in_window=false@report \u00a75/\u00a77 + acceptance (21 A: no annihilation)"
+        ],
+        "R1": [
+          "tau_switch",
+          "tau_end",
+          "source_fingerprint"
+        ],
+        "R1-fp32": [
+          "av_final",
+          "f_neg_final"
+        ],
+        "R1\u2020": [
+          "tau_ann_av50",
+          "tau_ann_av10",
+          "tau_ann_av01",
+          "tau_ann_f10"
+        ],
+        "R2": [
+          "group",
+          "level",
+          "seed",
+          "n_cells",
+          "box_over_mu",
+          "dx",
+          "role",
+          "eps_GeV3",
+          "eps_over_mu3",
+          "delta_v_GeV4",
+          "h_ann_xi1_GeV",
+          "method",
+          "protocol_fingerprint",
+          "gate5_status"
+        ]
+      },
+      "deviations": [
+        "R1-fp32: av_final/f_neg_final (and r_a curves) read from float32 NPZ scalars \u2014 \u22646e-8 relative vs the original float64 values",
+        "R1\u2020: tau_ann under the PATCHED post-baseline rule. A/APC are rule-equivalent to the original run and reproduce the report \u00a73.1/\u00a73.2 grid tables; B-group values are NEW-RULE recalculations (originals unrecoverable) \u2014 B-PC100 av50/av10/f10 = 15.25/20.75/22.0 (s11,s12) and 15.25/20.75/21.75 (s13). B-PC100 values are never mixed with the APC-PC100 report tables",
+        "L: residuals, phi_bound, barrier, scale/xi/k_peak omitted at natural path (unrecoverable_fields) \u2014 never estimated"
+      ],
+      "evidence": "reports/SHA256SUMS_2026-12-18.txt (pre-loss manifest) + reports/PTUM_GATE5_STAGE3_2026-12-18.md",
+      "method": "offline_reconstruction",
+      "original_json_available": false,
+      "rebuilt_at": "2026-12-19T14:37:07.177456+00:00",
+      "source": [
+        "reports/kz_stage3/A_B3_s13_n48.npz",
+        "reports/kz_stage3/source_s13_n48.npz",
+        "code:ptum_gate5_kz_stage3",
+        "config constants"
+      ]
+    },
+    "reconstructed_fields": [
+      "annihilated_in_window",
+      "av_final",
+      "box_over_mu",
+      "delta_v_GeV4",
+      "dx",
+      "eps_GeV3",
+      "eps_over_mu3",
+      "f_neg_final",
+      "gate5_status",
+      "group",
+      "h_ann_xi1_GeV",
+      "level",
+      "method",
+      "n_cells",
+      "protocol_fingerprint",
+      "role",
+      "seed",
+      "source_fingerprint",
+      "success",
+      "tau_ann_av01",
+      "tau_ann_av10",
+      "tau_ann_av50",
+      "tau_ann_f10",
+      "tau_ann_neg0",
+      "tau_end",
+      "tau_switch"
+    ],
+    "reconstruction_status": "R-partial",
+    "unrecoverable_fields": {
+      "barrier_intact": null,
+      "barrier_ratio_max": null,
+      "continuity_resid_integrated": null,
+      "continuity_resid_max": null,
+      "k_peak_over_mu_last": null,
+      "k_peak_over_mu_mean": null,
+      "phi_bound_max": null,
+      "rhs_balance_resid_max": null,
+      "scale_report_available": null,
+      "xi_over_mu": null
+    }
+  },
+  "role": "cosmological_bias_regime",
+  "seed": 13,
+  "source_fingerprint": "2ddb47fc2fbdfcbd2f897a7238c46facaf2c8c276109bcd2ebffc1a68323607f",
+  "success": true,
+  "tau_ann_av01": null,
+  "tau_ann_av10": null,
+  "tau_ann_av50": null,
+  "tau_ann_f10": null,
+  "tau_ann_neg0": null,
+  "tau_end": 40.0,
+  "tau_switch": 15.0
+}

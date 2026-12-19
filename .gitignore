@@ -42,6 +42,9 @@ PTUM_BDF_*.zip
 !colab_environment.json
 !ptum_task1_18point_scan_colab.json
 !reports/*.json
+# Stage-1/2/3 run summaries + matrix JSONs are part of the evidence record
+# (lost once on 2026-12-18 because of the bare *.json rule — never again)
+!reports/kz_stage*/*.json
 
 # Metrics and audit outputs (reproducible, not source)
 ptum_*_pilot.json
