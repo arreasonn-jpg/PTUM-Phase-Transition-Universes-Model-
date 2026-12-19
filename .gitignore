@@ -54,6 +54,11 @@ ptum_validation80_*.json
 amplification_breakdown_summary.txt
 dense_eom_*.txt
 
+# Transient run directories (resume checkpoints + stdout; obsolete once the run
+# completes — archive policy §6.2: anything unique must be promoted into
+# reports/ before the stage closes)
+ptum_gate5*_runs/
+
 # Backup directories
 backup_per_field_ulp_*/
 

@@ -10,6 +10,7 @@ and honest policy flags (zero bias, controlled experiment, Gate 5 untouched).
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -307,3 +308,94 @@ def test_post_formation_scale_report_rejects_uniform_history(params):
         fake_result, formation_index=0, box_size_over_mu=BOX
     )
     assert report["available"] is False
+
+
+# ---------------------------------------------------------------------------
+# Rebuilt-artifact record (2026-12-19 recovery): the eight summary JSONs are
+# NPZ+code reconstructions — labelled, L fields omitted, report-gated, and
+# listed in the verified manifest. They are NOT original experiment output.
+# ---------------------------------------------------------------------------
+
+_STAGE1_LABELS = (
+    "resolution_N8",
+    "resolution_N12",
+    "resolution_N16",
+    "seed_12",
+    "seed_13",
+    "quench_start_1p10",
+    "quench_velocity_-0p1",
+)
+_L_SOLVER = "rhs_evaluations"
+_L_ENERGY = (
+    "max_abs_rhs_energy_balance_residual_relative",
+    "max_abs_continuity_residual_relative",
+)
+
+
+def test_rebuilt_stage1_summaries_are_labelled_l_omitted_and_report_gated():
+    root = Path(__file__).resolve().parents[1]
+    reports = root / "reports" / "kz_stage1"
+    manifest = (root / "reports" / "SHA256SUMS_2026-12-18.txt").read_text()
+
+    for label in _STAGE1_LABELS:
+        path = reports / f"{label}.summary.json"
+        assert path.is_file(), f"missing rebuilt summary {label}"
+        data = json.loads(path.read_text())
+        rec = data["reconstruction"]
+        assert rec["reconstruction_status"] == "R-partial"
+        assert rec["provenance"]["original_json_available"] is False
+        assert rec["provenance"]["builder"] == "rebuild_stage1_summaries.py"
+        # L fields omitted at the natural path, recorded null in the map
+        assert _L_SOLVER not in data["solver"]
+        for key in _L_ENERGY:
+            assert key not in data["energy_diagnostics"]
+        assert set(rec["unrecoverable_fields"]) == {_L_SOLVER, *_L_ENERGY}
+        assert all(v is None for v in rec["unrecoverable_fields"].values())
+        # report-gated values (table of PTUM_GATE5_KZ_STAGE1_2026-12-18.md)
+        assert data["measurements"]["correlation_length_ratio"] is None
+        assert data["measurements"]["correlation_length_over_mu"] is None
+        assert data["policy"]["bias_over_mu3"] == 0.0
+        assert data["policy"]["gate5_met"] is False
+        assert f"reports/kz_stage1/{label}.summary.json" in manifest
+        assert f"`reports/kz_stage1/{label}.summary.json`" in (
+            root / "reports" / "SHA256SUMS_2026-12-18_CLASSES.md"
+        ).read_text()
+
+    n16 = json.loads((reports / "resolution_N16.summary.json").read_text())
+    assert n16["formation"]["formation_tau"] == 9.75
+    assert n16["measurements"]["domain_count_first"] == 57
+    assert n16["measurements"]["domain_count_last"] == 12
+    assert n16["measurements"]["network_regime"] == "coarsening"
+
+    vel = json.loads((reports / "quench_velocity_-0p1.summary.json").read_text())
+    assert round(vel["quench"]["tau_Q_dimensionless"], 4) == 0.1097
+    assert vel["measurements"]["network_regime"] == "frozen_superhorizon"
+
+    n12 = json.loads((reports / "resolution_N12.summary.json").read_text())
+    assert any("351" in note for note in n12["reconstruction"]["provenance"]["deviations"])
+
+
+def test_rebuilt_stage1_pilot_aggregate_is_complete_and_labelled():
+    root = Path(__file__).resolve().parents[1]
+    pilot = json.loads(
+        (root / "reports" / "kz_stage1" / "stage1_pilot_summary.json").read_text()
+    )
+    assert pilot["reconstruction"]["reconstruction_status"] == "R-partial"
+    assert (
+        pilot["reconstruction"]["provenance"]["original_json_available"] is False
+    )
+    assert len(pilot["rows"]) == 7
+    assert [row["label"] for row in pilot["rows"]] == list(_STAGE1_LABELS)
+    for row in pilot["rows"]:
+        assert _L_SOLVER not in row
+        assert "rhs_balance_residual" not in row
+    assert pilot["policy"]["gate5_met"] is False
+    assert pilot["policy"]["kz_scaling_law_established"] is False
+    assert (
+        pilot["reports"]["resolution_dependence"][
+            "correlation_length_ratio_spread"
+        ]
+        == {"n": 0}
+    )
+    xi = pilot["reports"]["resolution_dependence"]["xi_over_mu_spread"]
+    assert xi["n"] == 3 and round(xi["min"], 3) == round(xi["max"], 3) == 6.269

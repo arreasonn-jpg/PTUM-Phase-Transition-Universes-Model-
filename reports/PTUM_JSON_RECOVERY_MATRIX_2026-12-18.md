@@ -302,19 +302,47 @@ those groups only). No Stage-3 re-invocation is currently planned (the record is
 complete); if one is ever needed, choose between (i) rerunning the prior group or
 (ii) an explicit report-attested residual bound in the gate. Recorded, not resolved.
 
-## 6. Archive policy (proposal for approval)
+## 6. Archive policy (final — approved 2026-12-19)
 
-1. NPZ + summary JSON + report + manifest are ONE unit: never commit a report whose
-   JSON/NPZ pairs are absent, and never leave JSON untracked (`.gitignore` whitelist
-   `!reports/kz_stage*/*.json` applied this round).
-2. Every future run writes `stage2_run_identity` (hash + config) at write time;
-   resume validates fail-closed (already in code).
-3. Manifest = hash list of every tracked artifact (NPZ + JSON + report), regenerated
-   at each commit boundary; superseded manifests kept as `*_PRE_LOSS`/`*_vN` files.
-4. Workspace durability: unpushed work is lost on re-provision (events,
-   2026-12-18) → commit/push at stage boundaries, not at session end.
-5. Option (b) full reruns (Stage-2 ≈ 5133 s, Stage-3 ≈ 2.6 h) stay **deferred**:
-   reserved for L fields only if a consumer ever requires per-run residuals.
+Status: **closed**. Adopted after the 2026-12-18 loss event (68 summary JSONs)
+and the 2026-12-19 re-provision event; every rule is enforced by an artifact or
+check that already exists in the repo (practiced commits: `d9b5285`, `f7ca891`,
+`c52c686`, plus the Stage-1 recovery commit).
+
+1. **Unit rule (NPZ + JSON + report + manifest).** Never commit a report whose
+   JSON/NPZ pairs are absent, never leave an evidence JSON untracked
+   (`.gitignore` whitelist `!reports/kz_stage*/*.json`), and update the manifest
+   entry for the unit in the SAME commit.
+2. **Three-tier classification — every file is exactly one of:**
+   - **RAW** (tracked, never rewritten): `reports/kz_stage1|2|3/*.npz`
+     (7 + 21 + 51 files), `reports/kz_stage3/source_*.npz` (6),
+     `fisher_forecast_runs/*.txt`, `records/`, the original report documents.
+   - **DERIVED** (tracked, class-labelled in the manifest): rebuilt summaries
+     (class R — `rebuild_stage1/2/3_summaries.py`), reports (O/A), figures.
+   - **TRANSIENT** (never tracked; regenerable or disposable): `__pycache__/`,
+     `.pytest_cache/`, `/tmp/ptum-venv`, LaTeX build products, and run
+     directories `ptum_gate5*_runs/` (resume checkpoints + stdout — obsolete
+     once a run completes). Rule: a transient directory may hold only
+     regenerable content; anything unique must be promoted into `reports/`
+     before the stage closes. `.gitignore` now declares `ptum_gate5*_runs/`.
+3. **Run identity + resume**: every future run writes `stage2_run_identity`
+   (hash + config) at write time; resume validates fail-closed (in code).
+4. **Manifest at every commit boundary**: hash list of every tracked artifact;
+   superseded manifests kept as `*_PRE_LOSS`/`*_vN` (practiced: PRE_LOSS
+   byte-identical `8c4c6266…`, `c52c686`, v2 `169` entries).
+5. **Durability**: unpushed/untracked work is lost on re-provision — proven
+   twice (2026-12-18: 68 summary JSONs; 2026-12-19: the re-provision reverted
+   the workspace and took the never-committed Stage-1 summaries plus every
+   `ptum_gate5*_runs/` directory). Rule: commit and push at stage boundaries,
+   not at session end; `git status --short` must be empty at every push.
+6. **Loss register (tracked)**: §2 below (68 files), the PRE_LOSS manifest,
+   `reports/SHA256SUMS_2026-12-18_CLASSES.md` (O/A/R/N + LOST with original
+   hashes). Stage-1's 8 summaries: lost, then rebuilt 2026-12-19 from NPZ
+   (class R; original hashes from `git show 6ef9632:…` in the CLASSES ledger) —
+   the originals remain unrecoverable and the rebuilds are not original output.
+7. **Option (b) full reruns** (Stage-2 ≈ 5133 s, Stage-3 ≈ 2.6 h) stay
+   **deferred**: reserved for L fields only if a consumer ever requires
+   per-run residuals.
 
 ## 7. Scientific status (unchanged)
 
