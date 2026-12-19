@@ -9,6 +9,7 @@ deterministic parts."""
 
 import argparse
 import json
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -336,3 +337,64 @@ def test_single_group_per_invocation_enforced():
                               groups="A,APC,B", seeds=None, reference_only=True)
     with pytest.raises(SystemExit, match="exactly one group"):
         stage3_matrix(args)
+
+
+# --------- Offline recovery vs experiment checkpoint separation (2026-12-19)
+def _rebuilt_style(rows):
+    """Shape of OFFLINE-REBUILT rows (recovery matrix §3 provenance): every
+    L field omitted at its natural path; ``success`` kept from O(report).
+    These rows are the recovery record — never an experiment checkpoint."""
+    l_fields = ("continuity_resid_max", "continuity_resid_integrated",
+                "rhs_balance_resid_max")
+    return [{k: v for k, v in r.items() if k not in l_fields} for r in rows]
+
+
+def _full_apc_rows(seeds=(11, 12, 13)):
+    rows = []
+    for seed in seeds:
+        for n_cells in (48, 36):
+            for level in ("PC17", "PC100"):
+                rows.append({"group": "APC", "level": level, "seed": seed,
+                             "n_cells": n_cells, "success": True,
+                             "continuity_resid_max": 1e-12,
+                             "rhs_balance_resid_max": 1e-12})
+    return rows
+
+
+def test_offline_rebuilt_a_rows_do_not_authorize_apc():
+    """Recovery separation: rebuilt A rows (residuals = class L, absent)
+    must never satisfy the A->APC experiment checkpoint — the gate fails
+    closed on the missing residuals, not on missing rows."""
+    errors = validate_stage3_checkpoint(
+        {"runs": _rebuilt_style(_full_a_rows())}, "APC", (11, 12, 13), False)
+    assert errors, "offline-rebuilt rows must never authorize APC"
+    assert not any("missing prior checkpoint" in e for e in errors)
+    assert any("continuity_resid_max" in e for e in errors)
+    assert any("rhs_balance_resid_max" in e for e in errors)
+
+
+def test_offline_rebuilt_rows_do_not_authorize_b():
+    """Same separation for rebuilt A+APC rows before B."""
+    runs = _rebuilt_style(_full_a_rows()) + _rebuilt_style(_full_apc_rows())
+    errors = validate_stage3_checkpoint({"runs": runs}, "B", (11, 12, 13), False)
+    assert errors
+    assert not any("missing prior checkpoint" in e for e in errors)
+    assert any("continuity_resid_max" in e for e in errors)
+
+
+def test_real_rebuilt_stage3_matrix_never_authorizes():
+    """Artifact-pinned: the tracked rebuilt stage3_matrix_summary.json, when
+    present, must fail the checkpoint for APC and B — rows exist, cleanliness
+    does not. Absent artifacts must fail closed as well."""
+    path = Path("reports/kz_stage3/stage3_matrix_summary.json")
+    if not path.exists():
+        for group in ("APC", "B"):
+            errors = validate_stage3_checkpoint(None, group, (11, 12, 13), False)
+            assert errors and "missing prior checkpoint" in errors[0]
+        return
+    existing = json.loads(path.read_text())
+    for group in ("APC", "B"):
+        errors = validate_stage3_checkpoint(existing, group, (11, 12, 13), False)
+        assert errors, f"rebuilt matrix must never authorize {group}"
+        assert not any("missing prior checkpoint" in e for e in errors)
+        assert any("resid" in e for e in errors)
