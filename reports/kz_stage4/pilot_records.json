@@ -11,6 +11,7 @@
   "measurement_single_source": "ptum_stage4_stage1_feasibility.measure_run -> ptum_stage4_geometry.geometry_snapshot",
   "phase_validity_rules_added_2026_12_19": "formation_rule_misfire (tau_form at/below the second output step -> W_form/W_coarse null) and window_precedes_quench (window ends before tau_c) \u2014 definitional phase requirements observed necessary after the (L8,N24,seed11) formation-rule misfire; disclosed, gates untouched, no tolerance changed",
   "ladder_aggregation": "complete-case seed means: a rung value exists for a ladder only when all three seeds have a valid window there",
+  "records_regenerated_2026_12_20": "transient pilot_npz/ lost in workspace re-provision; all18 archives re-created by the frozen protocol and verified SHA-256-IDENTICAL to the originals (18/18), gates/verdicts/cross-check byte-identical; dual-classification fields (*_first) added per user directive (pre-rule validity and nulled aggregates preserved alongside the post-rule state)",
   "gates": {
    "G-A1_max_rel": 0.15,
    "G-A2_max_rel": 0.15,
@@ -24,8 +25,8 @@
  "environment": {
   "python": "3.11.2",
   "numpy": "2.4.6",
-  "utc": "2026-12-20T12:06:16+00:00",
-  "commit": "16a5c074099d1676fd0251ca7471bb97cd9964bb",
+  "utc": "2026-12-20T23:10:09+00:00",
+  "commit": "223352ab18b30f465ace0cd4c520d4458549ac43",
   "dirty": "true"
  },
  "matrix": [
@@ -732,7 +733,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -765,7 +768,9 @@
       46,
       47
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -788,7 +793,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -829,7 +836,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -1949,7 +1958,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -1982,7 +1993,18 @@
       8,
       9
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null,
+     "C_wall_mean_first": 39.15257219654799,
+     "C_wall_std_first": 0.6221371153769608,
+     "xi_geom_mean_first": 0.010174161198666614,
+     "xi_geom_std_first": 4.8425653222702435e-05,
+     "area_coarea_mean_first": 0.9583466760953328,
+     "area_link_mean_first": 2.9978808264763632,
+     "dual_area_rel_diff_first": 2.1281799178256295,
+     "k_peak_mean_first": 1.0855897413160978,
+     "xi_spec_mean_first": 5.970810717071085
     },
     "Late coarsening": {
      "n_frames_in_window": 17,
@@ -2023,7 +2045,18 @@
       32,
       33
      ],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "valid",
+     "validity_reason_first": null,
+     "C_wall_mean_first": 34.700267874161284,
+     "C_wall_std_first": 1.533836587863365,
+     "xi_geom_mean_first": 0.010053147439739,
+     "xi_geom_std_first": 0.0001885529219569899,
+     "area_coarea_mean_first": 0.837238586348898,
+     "area_link_mean_first": 2.5319263065234288,
+     "dual_area_rel_diff_first": 2.0241395317968687,
+     "k_peak_mean_first": 1.0022798774922104,
+     "xi_spec_mean_first": 6.268892999129795
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -2064,7 +2097,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -3184,7 +3219,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -3217,7 +3254,9 @@
       57,
       58
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -3240,7 +3279,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -3281,7 +3322,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -4401,7 +4444,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -4434,7 +4479,9 @@
       58,
       59
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -4457,7 +4504,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -4498,7 +4547,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -5618,7 +5669,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -5651,7 +5704,9 @@
       57,
       58
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -5674,7 +5729,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -5715,7 +5772,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -6835,7 +6894,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -6868,7 +6929,18 @@
       7,
       8
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null,
+     "C_wall_mean_first": 78.70205259079898,
+     "C_wall_std_first": 1.3837765674897247,
+     "xi_geom_mean_first": 0.005119252852328989,
+     "xi_geom_std_first": 1.447617247752806e-05,
+     "area_coarea_mean_first": 1.926580023182557,
+     "area_link_mean_first": 5.953091394406285,
+     "dual_area_rel_diff_first": 2.0899787824916047,
+     "k_peak_mean_first": 1.8174698126802886,
+     "xi_spec_mean_first": 4.021006545137581
     },
     "Late coarsening": {
      "n_frames_in_window": 17,
@@ -6909,7 +6981,18 @@
       31,
       32
      ],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "valid",
+     "validity_reason_first": null,
+     "C_wall_mean_first": 70.3591261471848,
+     "C_wall_std_first": 1.715404016924049,
+     "xi_geom_mean_first": 0.005060626142746113,
+     "xi_geom_std_first": 3.78872680507931e-05,
+     "area_coarea_mean_first": 1.6998094062082838,
+     "area_link_mean_first": 5.227294047581452,
+     "dual_area_rel_diff_first": 2.0752236271252475,
+     "k_peak_mean_first": 1.222805987614265,
+     "xi_spec_mean_first": 5.479851664268505
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -6950,7 +7033,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -8070,7 +8155,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -8103,7 +8190,9 @@
       56,
       57
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -8126,7 +8215,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -8167,7 +8258,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -9287,7 +9380,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -9320,7 +9415,9 @@
       53,
       54
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -9343,7 +9440,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -9384,7 +9483,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -10504,7 +10605,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -10537,7 +10640,9 @@
       60,
       61
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -10560,7 +10665,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -10601,7 +10708,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -11721,7 +11830,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -11754,7 +11865,9 @@
       58,
       59
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -11777,7 +11890,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -11818,7 +11933,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -12938,7 +13055,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -12971,7 +13090,9 @@
       57,
       58
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -12994,7 +13115,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -13035,7 +13158,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -14155,7 +14280,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -14188,7 +14315,18 @@
       7,
       8
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null,
+     "C_wall_mean_first": 78.6864955458065,
+     "C_wall_std_first": 1.396638370233633,
+     "xi_geom_mean_first": 0.00512646760746968,
+     "xi_geom_std_first": 1.0875150199084353e-05,
+     "area_coarea_mean_first": 1.9261991538215,
+     "area_link_mean_first": 5.930306694905728,
+     "dual_area_rel_diff_first": 2.0787609282977013,
+     "k_peak_mean_first": 1.6528628492988575,
+     "xi_spec_mean_first": 4.667312994033825
     },
     "Late coarsening": {
      "n_frames_in_window": 17,
@@ -14229,7 +14367,18 @@
       31,
       32
      ],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "valid",
+     "validity_reason_first": null,
+     "C_wall_mean_first": 70.31688721409434,
+     "C_wall_std_first": 1.7183159789184541,
+     "xi_geom_mean_first": 0.005057576148650997,
+     "xi_geom_std_first": 3.39687284005955e-05,
+     "area_coarea_mean_first": 1.6987889289529257,
+     "area_link_mean_first": 5.213223256109027,
+     "dual_area_rel_diff_first": 2.0687881038418796,
+     "k_peak_mean_first": 1.1345955435654431,
+     "xi_spec_mean_first": 5.795468198213021
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -14270,7 +14419,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -15390,7 +15541,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -15423,7 +15576,9 @@
       57,
       58
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -15446,7 +15601,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -15487,7 +15644,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -16607,7 +16766,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -16640,7 +16801,9 @@
       46,
       47
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -16663,7 +16826,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -16704,7 +16869,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -17824,7 +17991,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -17857,7 +18026,9 @@
       58,
       59
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -17880,7 +18051,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -17921,7 +18094,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -19041,7 +19216,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -19074,7 +19251,18 @@
       7,
       8
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null,
+     "C_wall_mean_first": 52.487384678688784,
+     "C_wall_std_first": 0.8580916942175588,
+     "xi_geom_mean_first": 0.007665641883244455,
+     "xi_geom_std_first": 3.2158871771937725e-05,
+     "area_coarea_mean_first": 1.284859732226498,
+     "area_link_mean_first": 3.943158593245468,
+     "dual_area_rel_diff_first": 2.068940907979486,
+     "k_peak_mean_first": 1.168899605139985,
+     "xi_spec_mean_first": 5.672728435012377
     },
     "Late coarsening": {
      "n_frames_in_window": 17,
@@ -19115,7 +19303,18 @@
       31,
       32
      ],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "valid",
+     "validity_reason_first": null,
+     "C_wall_mean_first": 46.743043326346864,
+     "C_wall_std_first": 1.377557477282078,
+     "xi_geom_mean_first": 0.007594907571360454,
+     "xi_geom_std_first": 8.009740798560917e-05,
+     "area_coarea_mean_first": 1.1293082632894493,
+     "area_link_mean_first": 3.4546163761435262,
+     "dual_area_rel_diff_first": 2.0590552539489253,
+     "k_peak_mean_first": 1.0022798774922104,
+     "xi_spec_mean_first": 6.268892999129795
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -19156,7 +19355,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -20276,7 +20477,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -20309,7 +20512,9 @@
       57,
       58
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Late coarsening": {
      "n_frames_in_window": 0,
@@ -20332,7 +20537,9 @@
      "single_phase_frac": null,
      "curvature_below_resolution_frac": null,
      "frame_indices": [],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "null",
+     "validity_reason_first": "window_not_covered_frozen_guard_tau_form_plus_8_gt_16"
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -20373,7 +20580,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {
@@ -21493,7 +21702,9 @@
       31,
       32
      ],
-     "design_window": "W_birth"
+     "design_window": "W_birth",
+     "validity_first": "valid",
+     "validity_reason_first": null
     },
     "Early coarsening": {
      "n_frames_in_window": 9,
@@ -21526,7 +21737,18 @@
       7,
       8
      ],
-     "design_window": "W_form"
+     "design_window": "W_form",
+     "validity_first": "valid",
+     "validity_reason_first": null,
+     "C_wall_mean_first": 78.67742499940103,
+     "C_wall_std_first": 1.3453428672945131,
+     "xi_geom_mean_first": 0.0051168805255644685,
+     "xi_geom_std_first": 1.7795431803459472e-05,
+     "area_coarea_mean_first": 1.925977081822503,
+     "area_link_mean_first": 5.934139079412044,
+     "dual_area_rel_diff_first": 2.0811057594707822,
+     "k_peak_mean_first": 1.0855897413160978,
+     "xi_spec_mean_first": 5.970810717071085
     },
     "Late coarsening": {
      "n_frames_in_window": 17,
@@ -21567,7 +21789,18 @@
       31,
       32
      ],
-     "design_window": "W_coarse"
+     "design_window": "W_coarse",
+     "validity_first": "valid",
+     "validity_reason_first": null,
+     "C_wall_mean_first": 70.29051604674066,
+     "C_wall_std_first": 1.7070560053890749,
+     "xi_geom_mean_first": 0.005045122390811149,
+     "xi_geom_std_first": 4.1326895063601975e-05,
+     "area_coarea_mean_first": 1.6981519638532405,
+     "area_link_mean_first": 5.209473558819681,
+     "dual_area_rel_diff_first": 2.067731080438158,
+     "k_peak_mean_first": 1.1787007655898538,
+     "xi_spec_mean_first": 5.637659931240763
     },
     "Final": {
      "n_frames_in_window": 17,
@@ -21608,7 +21841,9 @@
       79,
       80
      ],
-     "design_window": "W_late"
+     "design_window": "W_late",
+     "validity_first": "valid",
+     "validity_reason_first": null
     }
    },
    "series": {

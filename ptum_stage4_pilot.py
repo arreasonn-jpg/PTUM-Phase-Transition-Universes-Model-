@@ -310,7 +310,13 @@ def seed_means(measurements: dict[str, dict], rung_key: str,
 
 def _invalidate_window(window: dict, reason: str) -> None:
     """Null a window's validity AND its aggregates (flags/frames kept for
-    diagnostics) so no gate can read a number from an invalid window."""
+    diagnostics) so no gate can read a number from an invalid window.
+
+    Dual-classification policy (user directive 2026-12-19): the FIRST
+    (pre-rule) classification and every nulled aggregate are preserved as
+    ``validity_first`` / ``<field>_first`` so the later-added phase-validity
+    rules' effect on results can be examined independently.
+    """
     window["validity"] = "null"
     window["validity_reason"] = reason
     window["xi_geom_validity"] = "null"
@@ -319,6 +325,7 @@ def _invalidate_window(window: dict, reason: str) -> None:
         "area_coarea_mean", "area_link_mean", "dual_area_rel_diff",
         "k_peak_mean", "xi_spec_mean",
     ):
+        window.setdefault(f"{field}_first", window[field])
         window[field] = None
 
 
@@ -349,6 +356,12 @@ def apply_phase_validity_rules(measurements: dict[str, dict],
         misfire = bool(tau_form <= second_output)
         for window_name, _ in WINDOWS:
             window = measured["windows"][window_name]
+            # Dual classification (directive 2026-12-19): keep the pre-rule
+            # state on every window before any rule can add a null.
+            window.setdefault("validity_first", window["validity"])
+            window.setdefault(
+                "validity_reason_first", window["validity_reason"]
+            )
             indices = window["frame_indices"]
             if not indices:
                 continue
@@ -605,6 +618,14 @@ def build_report(payload: dict) -> str:
     add("- Measurement: archives read back through the same "
         "`measure_run`/`geometry_snapshot` as Adım-2 (single source). "
         "Archives are local (`pilot_npz/`, gitignored); SHA-256 below.")
+    add("- Records regenerated 2026-12-20 after a transient-tier loss: all "
+        "18 archives re-created by the frozen protocol and verified "
+        "**SHA-256-identical to the originals (18/18)**; gates, verdicts "
+        "and the Stage-1 cross-check are unchanged. Per directive, every "
+        "window now stores its pre-rule classification "
+        "(`validity_first` / `*_first` aggregates) next to the post-rule "
+        "state, so the effect of the later-added phase-validity rules can "
+        "be examined independently.")
     add("")
     add("| rung | arm | L | N | dx |")
     add("|---|---|---|---|---|")
@@ -938,6 +959,14 @@ def main(argv: list[str] | None = None) -> int:
             "ladder_aggregation": (
                 "complete-case seed means: a rung value exists for a ladder "
                 "only when all three seeds have a valid window there"
+            ),
+            "records_regenerated_2026_12_20": (
+                "transient pilot_npz/ lost in workspace re-provision; all18 "
+                "archives re-created by the frozen protocol and verified "
+                "SHA-256-IDENTICAL to the originals (18/18), gates/verdicts/"
+                "cross-check byte-identical; dual-classification fields "
+                "(*_first) added per user directive (pre-rule validity and "
+                "nulled aggregates preserved alongside the post-rule state)"
             ),
             "gates": {
                 "G-A1_max_rel": GATE_A1_MAX_REL,

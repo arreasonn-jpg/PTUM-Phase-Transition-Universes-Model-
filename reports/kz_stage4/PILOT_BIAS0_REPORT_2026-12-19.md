@@ -1,6 +1,6 @@
 # Stage-4 Bias=0 Pilot — Resolution / Volume / Estimator Gates
 
-**Date:**2026-12-19 · **Commit at generation:** `16a5c07` (dirty=true) · python 3.11.2, numpy 2.4.6
+**Date:**2026-12-19 · **Commit at generation:** `223352a` (dirty=true) · python 3.11.2, numpy 2.4.6
 **Nature:** new bias=0 control runs (experiment_stage=4) — the first Stage-4 *physical* data, control arm only. Not a cosmological-bias result, no annihilation test, **no `xi_eff`**. Stored separately from the Adım-2 retrospective; the two are never combined.
 
 ##0. Matrix and provenance
@@ -8,6 +8,7 @@
 - Design: `PTUM_STAGE4_GEOMETRIC_CALIBRATION_DESIGN_2026-12-19.md` §4/§5 (frozen) + user revision2026-12-19: resolution ladder starts at N ≥ 24 (Stage-1's N=16 rung already shown insufficient — the design's own extend-to-48 trigger had fired).
 -18 runs: resolution {24,32,48}@L=8 (dx0.333/0.25/0.167) × seeds {11,12,13}; volume (8,16),(12,24),(16,32)@dx=0.5 × seeds; bias=0 hardcoded in `run_kz_stage1`; tau∈(0,20),81 outputs, float32 psi_history (design §2.2).
 - Measurement: archives read back through the same `measure_run`/`geometry_snapshot` as Adım-2 (single source). Archives are local (`pilot_npz/`, gitignored); SHA-256 below.
+- Records regenerated 2026-12-20 after a transient-tier loss: all 18 archives re-created by the frozen protocol and verified **SHA-256-identical to the originals (18/18)**; gates, verdicts and the Stage-1 cross-check are unchanged. Per directive, every window now stores its pre-rule classification (`validity_first` / `*_first` aggregates) next to the post-rule state, so the effect of the later-added phase-validity rules can be examined independently.
 
 | rung | arm | L | N | dx |
 |---|---|---|---|---|
