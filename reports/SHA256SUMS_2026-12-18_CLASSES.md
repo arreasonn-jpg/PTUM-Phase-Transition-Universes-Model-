@@ -35,7 +35,7 @@ her dosyanın sınıfını belgeler. Manifest fazı7 adım (kullanıcı onayı) 
 | **N** | Yeni | Envanter sonrası eklenen kurtarma araçları (rebuild script'leri + matris dokümanı) |
 | **LOST** | Kayıp özgün | Orijinal dosyalar hiçbir koşulda geri gelmez — hash'leri yalnız tarihi kayıt |
 
-Toplam yeni manifest girdisi: **179** (O=86, A=3, R=76, N=14); eksik yol: 0.
+Toplam yeni manifest girdisi: **182** (O=86, A=3, R=76, N=17); eksik yol: 0.
 
 ## A sınıfı (tashih edilmiş) — PRE_LOSS hash → güncel hash
 
@@ -149,6 +149,9 @@ Kaynak sütunu: Stage-2/3 = PRE_LOSS (157); Stage-1 = `git show 6ef9632:reports/
 | `ptum_stage4_stage1_feasibility.py` | `211ad372989820d5…` | Stage-1 geriye dönük fizibilite koşucusu (salt-okunur, aynı frozen estimator) |
 | `reports/kz_stage4/stage1_retrospective_records.json` | `868986d54a183dfd…` | Stage-1 geriye dönük fizibilite ham kayıt JSON (kaynak SHA-256'ları + pencere agregeleri + kapılar) |
 | `reports/kz_stage4/STAGE1_RETROSPECTIVE_FEASIBILITY_2026-12-19.md` | `85ca0574888b2022…` | Stage-1 geriye dönük fizibilite raporu (MD; hüküm: non_convergence, pilot merdiveni için bağlayıcı) |
+| `ptum_stage4_pilot.py` | `ffce5912988bf96d…` | Stage-4 bias=0 pilot koşucusu (18 koşuluk matris + G-A1/A2/X1/D1 saf kapı fonksiyonları) |
+| `reports/kz_stage4/pilot_records.json` | `b1b109c2d5d863f7…` | Stage-4 pilot ham kayıt JSON (kaynak SHA-256'ları + pencere agregeleri + kapılar + hükümler) |
+| `reports/kz_stage4/PILOT_BIAS0_REPORT_2026-12-19.md` | `75f357877823e3e7…` | Stage-4 bias=0 pilot raporu (MD; Q1/Q2/Q3 + rung-davranış notu + Stage-1 bit-for-bit cross-check) |
 
 ## LOST özgün hash'ler (8 Stage-1 özeti) — orijinal dosyalar kayıp, yeniden inşa edildi
 
@@ -168,8 +171,8 @@ Dosyaların kendisi hiçbir koşulda geri gelmez; yerlerini R sınıfı yeniden 
 
 ## Kapsam notu
 
-- Yeni manifest = PRE_LOSS kapsamı (157 yol) + kullanıcı kapsam uzantısı (14 varlık)
-  + kurtarılan8 Stage-1 özeti = 179 girdi.
+- Yeni manifest = PRE_LOSS kapsamı (157 yol) + kullanıcı kapsam uzantısı (17 varlık)
+  + kurtarılan8 Stage-1 özeti = 182 girdi.
 - Stage-1/2/3 NPZ'ler (7+21+51) O sınıfı olarak manifestte; hepsi git'te track'li.
 - Eski29-satır manifestin daha geniş kök kapsamı (main.tex, requirements-ci.txt, gate5 audit
   kodu, stage-1 test'leri) bu manifestte taşınmadı; bu dosyalar git'te track'li olduğundan
@@ -183,24 +186,27 @@ Bu manifestteki hash'ler dosyaların **şu anki bütünlüğünü** kanıtlar. R
 Gelecekte yeniden üretim: `rebuild_stage1_summaries.py` / `rebuild_stage2_summaries.py` /
 `rebuild_stage3_summaries.py` (sınıf kuralları: `reports/PTUM_JSON_RECOVERY_MATRIX_2026-12-18.md`).
 
-## Doğrulama (adım5) — GEÇTİ (v2,179 girdi)
+## Doğrulama (adım5) — GEÇTİ (v6,182 girdi)
 
-1. `sha256sum -c reports/SHA256SUMS_2026-12-18.txt` → **179/179 OK, exit 0**.
-2. Ayrı python doğrulayıcısı → `SECOND-READ-v2-PASS entries=179 O=86 A=3 R=76 N=14 pre=157`: 
+1. `sha256sum -c reports/SHA256SUMS_2026-12-18.txt` → **182/182 OK, exit 0**.
+2. Ayrı python doğrulayıcısı → `SECOND-READ-v2-PASS entries=182 O=86 A=3 R=76 N=17 pre=157`: 
    küme denklemi (yeni = PRE_LOSS ∪ N ∪ Stage-1-8), PRE_LOSS byte-identical
    (`8c4c6266…`), Stage-2/3 R orijinal zinciri PRE_LOSS'ta, Stage-1 R zinciri
    `git show 6ef9632:…`, defter her R yolunu içeriyor.
 
-## Test sonucu (adım6) — GEÇTİ (v2)
+## Test sonucu (adım6) — GEÇTİ (v6)
 
-- Tarih: 2026-12-19 · Komut: `pytest tests/ -q` · Sonuç: **564 passed,3 skipped**
-  (241.05s) — Stage-4 T1–T7 sentetik geometri testleri (+12) dahil;
+- Tarih: 2026-12-19 · Komut: `pytest tests/ -q` · Sonuç: **575 passed,3 skipped**
+  (247.11s) — sentetik T1–T7 (+12) ve pilot kapı/faz-kural testleri (+11) dahil;
   PRE_LOSS değişmedi (`8c4c6266…`).
-- Adım2 sonrası tekrar (aynı komut): **564 passed,3 skipped** (233.56s)
-  — sonuç değişmedi; koşucu `ptum_stage4_stage1_feasibility.py` testleri
-  değiştirmez (ayrı betik, salt-okunur girdi).
-- Kanıt paketi: `reports/kz_stage4/SHA256SUMS` **7/7 OK** (4 sentetik JSON +
-  sentetik rapor + geriye dönük kayıt JSON + geriye dönük rapor);
+- Adım3 (bias=0 pilot):18 koşu bitti — G-A1 not_converged (Formation %51 /
+  Final %85 en-ince adım), G-A2 not_stable (Final uç %21), G-X1 not_converged
+  (Final %82), G-D1 band2.07 (dx→0 ile kapanmıyor); resolution kolunda
+  N48 üç seed'de de + N24/s11 + N32/s13 oluşum-kuralı misfire (homojen
+  tek-faz sonlanış, raporun rung-davranış notunda ifşa edildi); cross-check
+  Stage-1'e bit-for-bit (0.0).
+- Kanıt paketi: `reports/kz_stage4/SHA256SUMS` **9/9 OK** (4 sentetik JSON +
+  sentetik rapor + geriye dönük kayıt/rapor + pilot kayıt/rapor);
   üretici `ptum_stage4_synthetic_evidence.py` kapıları yeniden doğrular.
 - Adım2 (Stage-1 NPZ geriye dönük fizibilite):7 NPZ salt-okunur (SHA-256
   kayıtta), aynı estimator,4 pencere ayrı; hüküm **non_convergence**
