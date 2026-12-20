@@ -58,6 +58,9 @@ dense_eom_*.txt
 # completes — archive policy §6.2: anything unique must be promoted into
 # reports/ before the stage closes)
 ptum_gate5*_runs/
+# Stage-4 pilot raw archives: local only, SHA-256 recorded in the
+# committed pilot_records.json (too large for git; runs regenerate bit-for-bit)
+reports/kz_stage4/pilot_npz/
 
 # Backup directories
 backup_per_field_ulp_*/
