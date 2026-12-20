@@ -1,8 +1,8 @@
-# PTUM verified-archive manifest - regenerated 2026-12-20 12:15 UTC
+# PTUM verified-archive manifest - regenerated 2026-12-20 23:14 UTC
 # Supersedes the pre-loss inventory; the pre-loss file is preserved UNCHANGED as:
 #   reports/SHA256SUMS_2026-12-18_PRE_LOSS.txt  (sha256 8c4c62667029d547fa214fd4aa9ee575d142a331562945048d3d809b4f5ae318)
 # Classes (per reports/SHA256SUMS_2026-12-18_CLASSES.md): O=86 original-identical, A=3 amended,
-#   R=76 REBUILT from NPZ after loss (NOT original output - see provenance in each JSON), N=17 new recovery artifacts.
+#   R=76 REBUILT from NPZ after loss (NOT original output - see provenance in each JSON), N=20 new recovery artifacts.
 # These hashes prove CURRENT-FILE INTEGRITY ONLY. For class R/A files they do NOT prove originality.
 # Verify: sha256sum -c reports/SHA256SUMS_2026-12-18.txt   (from repo root)
 05431001e89fd17641583320a3c830d95b9059e87e0f7a45982b304d4d5a004f  reports/PTUM_EPSILON_TO_DELTA_V_CONVERSION_CHECK_2026-12-18.md
@@ -172,18 +172,21 @@ f6b8d099520901c2885c53cd4d844c1e510c35ed6d4cd58d66ba444622de0c37  reports/kz_sta
 4c421b5e31a6f0be62672fdf6a0245e399d1e446505590a80b3a6b80687eba52  reports/kz_stage1/seed_12.summary.json
 9477f19080fa8c76c3f2647a369d7a0ff10dccd7c0b0e6556db3ef7cb0121301  reports/kz_stage1/seed_13.summary.json
 59666657ab77516ef181cc6c2e61c6051efc5b2cb350a20e8a23fb50f8e25652  reports/kz_stage1/stage1_pilot_summary.json
-75f357877823e3e74b633292c5f0e91492f19c09507fd1243935153942dec37d  reports/kz_stage4/PILOT_BIAS0_REPORT_2026-12-19.md
-0f914d336a2d1cd313dddae303c22b744a4fb0e6e6f44f99966864e1ef6f3286  reports/kz_stage4/SHA256SUMS
+12470e16fa8352c9183cb55ce7dee93f952e1495a4d489c7372ebdd982b10064  reports/kz_stage4/ESTIMATOR_RECONCILIATION_2026-12-19.md
+69823cadb98fbce78b731532b0f229219ff4a587c2e24d2aa1d4d814f7102b09  reports/kz_stage4/PILOT_BIAS0_REPORT_2026-12-19.md
+5d32262e7c3dedf21fcbdbadbe83d4cad11cdb95dd654d0a5bfe188c16cf0701  reports/kz_stage4/SHA256SUMS
 85ca0574888b2022e86f79ae5a78519bfacd5f20be6c1d610682bfbce4480642  reports/kz_stage4/STAGE1_RETROSPECTIVE_FEASIBILITY_2026-12-19.md
 d8f68513019e72d5143ca72eb189a7013b0d5d27fa24a32e9cf6314140c0794d  reports/kz_stage4/SYNTHETIC_VALIDATION_REPORT_2026-12-19.md
-b1b109c2d5d863f7769e0daff30190602348584a1188588e5f8858c9b1b03f1e  reports/kz_stage4/pilot_records.json
+220597728b02922bfce63a7ecdf34595d59e3d5bf269228a00c5d98d7f23c241  reports/kz_stage4/estimator_diag_evidence.json
+ad2e8e2c2b0847fa4b23f953b642c088d371ff623e208f8174678ae14675d445  reports/kz_stage4/pilot_records.json
 868986d54a183dfd2b4e7443a47154923395e428a15e111a9b9bc1a4512c777a  reports/kz_stage4/stage1_retrospective_records.json
 be97b4152980846bc2afde89f2494968d3cd517b8d569f91527d282e99537fea  reports/kz_stage4/synthetic_cylinder_evidence.json
 4675df1abebce64209cfb2c4019b3553308132a75324f35b28d786defb160ef5  reports/kz_stage4/synthetic_invariance_evidence.json
 dcc55b9c1db87caded874f913cd4a64efadfc0a0c1cdf8b183f7c7e99eef3475  reports/kz_stage4/synthetic_plane_evidence.json
 954af9e1934339643fff3725b56836c8371f0299bd88cd52c7b151ba75849d58  reports/kz_stage4/synthetic_sphere_evidence.json
 989eed77e065fd8479a706273458aa3de809fe0ab0615d052934a278695ce48b  fixup_stage2_summary.py
-ffce5912988bf96dd2b96634000574d136c768f271d4d3e03a263be4608d8990  ptum_stage4_pilot.py
+62dfeb8fe1cd8f82f5eb4645f5cfcf7a7ad491eca6cc5db5f0cf138c0fd84803  ptum_stage4_estimator_diag.py
+488a5721ae6769d810f37527a25a4affe79c2c83392b9060b27138432b049245  ptum_stage4_pilot.py
 211ad372989820d5f8cff9621e8c547a762aec3878461822d76a0a72f19199f0  ptum_stage4_stage1_feasibility.py
 5bd98a07c5ad8e7c5806b005e6b8a6766196253e6beede13f98bb683527c15f3  rebuild_stage2_summaries.py
 2e2c1696e88e42006df468b4f83a677c3372fed0854dcf4e7650029dd3901cf1  rebuild_stage3_summaries.py
