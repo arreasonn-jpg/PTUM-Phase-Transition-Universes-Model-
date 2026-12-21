@@ -164,8 +164,8 @@ Kaynak sütunu: Stage-2/3 = PRE_LOSS (157); Stage-1 = `git show 6ef9632:reports/
 | `reports/kz_stage4/largevol_records.json` | `700c49f0dc0dd5e3…` | Adım-5 ham kayıt JSON (15 koşu + kapılar + cross-check + doku profilleri) |
 | `reports/kz_stage4/LARGE_VOLUME_PILOT_REPORT_2026-12-20.md` | `fc0c04840e779df5…` | Adım-5 raporu (MD; G-A2 stable, G-X1 converged, cross-check 0) |
 | `reports/PTUM_STAGE4_FINAL_WINDOW_VERIFICATION_DESIGN_2026-12-20.md` | `d6218898e767af08…` | Adım-6 Final-penceresi doğrulama tasarımı (veriden önce dondu; V1–V6 + sınıf kuralları) |
-| `ptum_stage4_final_verify.py` | `ed93911cccf608e2…` | Adım-6 salt-okunur doğrulayıcı (simülasyon yok; kapı matematiği import) |
-| `tests/test_ptum_final_verify.py` | `ca15da771f108ad3…` | Adım-6 testleri (14; saf fonksiyon + kayıt-entegrasyonu) |
+| `ptum_stage4_final_verify.py` | `d0bda4791014699b…` | Adım-6 salt-okunur doğrulayıcı (simülasyon yok; kapı matematiği import) |
+| `tests/test_ptum_final_verify.py` | `a5138d90d45ca43f…` | Adım-6 testleri (14; saf fonksiyon + kayıt-entegrasyonu) |
 | `reports/kz_stage4/final_verify_evidence.json` | `cfc98fe3ab6d8d00…` | Adım-6 ham kanıt JSON (V1–V6 + tutarlılık + non-claims) |
 | `reports/kz_stage4/FINAL_WINDOW_VERIFICATION_2026-12-20.md` | `8314373dc42c5a79…` | Adım-6 raporu (MD; Final aday sınıfı, box-lock ayrımı, Gate 5 NOT MET) |
 
