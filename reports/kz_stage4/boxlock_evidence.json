@@ -1,0 +1,427 @@
+{
+ "axis_A1_kpeak_vs_kmin": {
+  "k_min_definition": "k_min = 2\u03c0/L (fundamental mode)",
+  "l8_excluded": true,
+  "ladder": [
+   "vol_L12N24",
+   "vol_L16N32",
+   "vol_L24N48"
+  ],
+  "per_window": {
+   "Early coarsening": {
+    "branch_attribution": {
+     "vol_L12N24": "xi_branch",
+     "vol_L16N32": "xi_branch",
+     "vol_L24N48": "xi_branch"
+    },
+    "classification": "tracks_fundamental",
+    "k_peak_by_volume": {
+     "vol_L12N24": 0.6681865849948069,
+     "vol_L16N32": 0.5011399387461052,
+     "vol_L24N48": 0.33409329249740344
+    },
+    "k_peak_dx_invariance": {
+     "classification": "dx_invariant",
+     "max_rel_dev": 0.0,
+     "values_res_ladder": [
+      0.5011399387461052,
+      0.5011399387461052,
+      0.5011399387461052
+     ]
+    },
+    "k_peak_over_kmin_by_volume": {
+     "vol_L12N24": 1.2761423749153966,
+     "vol_L16N32": 1.2761423749153966,
+     "vol_L24N48": 1.2761423749153966
+    },
+    "lock_frac_by_volume": {
+     "vol_L12N24": 1.0,
+     "vol_L16N32": 1.0,
+     "vol_L24N48": 1.0
+    },
+    "locked_all_volumes": true
+   },
+   "Final": {
+    "branch_attribution": {
+     "vol_L12N24": "xi_branch",
+     "vol_L16N32": "xi_branch",
+     "vol_L24N48": "xi_branch"
+    },
+    "classification": "tracks_fundamental",
+    "k_peak_by_volume": {
+     "vol_L12N24": 0.6681865849948069,
+     "vol_L16N32": 0.5011399387461052,
+     "vol_L24N48": 0.33409329249740344
+    },
+    "k_peak_dx_invariance": {
+     "classification": "dx_invariant",
+     "max_rel_dev": 0.0,
+     "values_res_ladder": [
+      0.5011399387461052,
+      0.5011399387461052,
+      0.5011399387461052
+     ]
+    },
+    "k_peak_over_kmin_by_volume": {
+     "vol_L12N24": 1.2761423749153966,
+     "vol_L16N32": 1.2761423749153966,
+     "vol_L24N48": 1.2761423749153966
+    },
+    "lock_frac_by_volume": {
+     "vol_L12N24": 1.0,
+     "vol_L16N32": 1.0,
+     "vol_L24N48": 1.0
+    },
+    "locked_all_volumes": true
+   },
+   "Formation": {
+    "branch_attribution": {
+     "vol_L12N24": "xi_branch",
+     "vol_L16N32": "xi_branch",
+     "vol_L24N48": "xi_branch"
+    },
+    "classification": "inconclusive",
+    "k_peak_by_volume": {
+     "vol_L12N24": 0.6866998880667818,
+     "vol_L16N32": 0.7232995756098046,
+     "vol_L24N48": 0.370124970694087
+    },
+    "k_peak_dx_invariance": {
+     "classification": "dx_sensitive",
+     "max_rel_dev": 0.35482823340654523,
+     "values_res_ladder": [
+      0.7232995756098046,
+      0.5011399387461052,
+      0.6538746890898985
+     ]
+    },
+    "k_peak_over_kmin_by_volume": {
+     "vol_L12N24": 1.311500179277755,
+     "vol_L16N32": 1.8418672447131281,
+     "vol_L24N48": 1.4137732475449645
+    },
+    "lock_frac_by_volume": {
+     "vol_L12N24": 1.0,
+     "vol_L16N32": 1.0,
+     "vol_L24N48": 0.9259259259259259
+    },
+    "locked_all_volumes": true
+   },
+   "Late coarsening": {
+    "branch_attribution": {
+     "vol_L12N24": "not_evaluable",
+     "vol_L16N32": "not_evaluable",
+     "vol_L24N48": "not_evaluable"
+    },
+    "classification": "no_data",
+    "k_peak_by_volume": {
+     "vol_L12N24": null,
+     "vol_L16N32": null,
+     "vol_L24N48": null
+    },
+    "k_peak_dx_invariance": {
+     "classification": "not_evaluable",
+     "max_rel_dev": null,
+     "values_res_ladder": [
+      null,
+      null,
+      null
+     ]
+    },
+    "k_peak_over_kmin_by_volume": {
+     "vol_L12N24": null,
+     "vol_L16N32": null,
+     "vol_L24N48": null
+    },
+    "lock_frac_by_volume": {
+     "vol_L12N24": null,
+     "vol_L16N32": null,
+     "vol_L24N48": null
+    },
+    "locked_all_volumes": false
+   }
+  }
+ },
+ "axis_A2_xi_over_L": {
+  "frozen_flag_second_branch": "\u03be_spec > 0.4\u00b7L \u21d2 box-locked (never scaling)",
+  "per_window": {
+   "Early coarsening": {
+    "classification": "box_scaled",
+    "xi_over_L_by_volume": {
+     "vol_L12N24": 0.7836116248912245,
+     "vol_L16N32": 0.7836116248912243,
+     "vol_L24N48": 0.7836116248912245
+    },
+    "xi_spec_by_volume": {
+     "vol_L12N24": 9.403339498694693,
+     "vol_L16N32": 12.537785998259588,
+     "vol_L24N48": 18.806678997389387
+    }
+   },
+   "Final": {
+    "classification": "box_scaled",
+    "xi_over_L_by_volume": {
+     "vol_L12N24": 0.7836116248912245,
+     "vol_L16N32": 0.7836116248912243,
+     "vol_L24N48": 0.7836116248912245
+    },
+    "xi_spec_by_volume": {
+     "vol_L12N24": 9.403339498694693,
+     "vol_L16N32": 12.537785998259588,
+     "vol_L24N48": 18.806678997389387
+    }
+   },
+   "Formation": {
+    "classification": "inconclusive",
+    "xi_over_L_by_volume": {
+     "vol_L12N24": 0.7711915298054449,
+     "vol_L16N32": 0.5848901035187515,
+     "vol_L24N48": 0.7492007521854996
+    },
+    "xi_spec_by_volume": {
+     "vol_L12N24": 9.25429835766534,
+     "vol_L16N32": 9.358241656300024,
+     "vol_L24N48": 17.98081805245199
+    }
+   },
+   "Late coarsening": {
+    "classification": "no_data",
+    "xi_over_L_by_volume": {
+     "vol_L12N24": null,
+     "vol_L16N32": null,
+     "vol_L24N48": null
+    },
+    "xi_spec_by_volume": {
+     "vol_L12N24": null,
+     "vol_L16N32": null,
+     "vol_L24N48": null
+    }
+   }
+  }
+ },
+ "axis_A3_geometric_side": {
+  "continuity_vs_adim6": {
+   "available": true,
+   "max_abs_delta": 0.0,
+   "rows": [
+    {
+     "abs_delta": 0.0,
+     "adim6": 0.6281555881507083,
+     "adim8": 0.6281555881507083,
+     "rung": "vol_L12N24",
+     "window": "Formation"
+    },
+    {
+     "abs_delta": 0.0,
+     "adim6": 0.6311606662401156,
+     "adim8": 0.6311606662401156,
+     "rung": "vol_L16N32",
+     "window": "Formation"
+    },
+    {
+     "abs_delta": 0.0,
+     "adim6": 0.6300346078755252,
+     "adim8": 0.6300346078755252,
+     "rung": "vol_L24N48",
+     "window": "Formation"
+    },
+    {
+     "abs_delta": 0.0,
+     "adim6": 1.1302131350058786,
+     "adim8": 1.1302131350058786,
+     "rung": "vol_L12N24",
+     "window": "Early coarsening"
+    },
+    {
+     "abs_delta": 0.0,
+     "adim6": 1.0819137606145004,
+     "adim8": 1.0819137606145004,
+     "rung": "vol_L16N32",
+     "window": "Early coarsening"
+    },
+    {
+     "abs_delta": 0.0,
+     "adim6": 1.0857882126259977,
+     "adim8": 1.0857882126259977,
+     "rung": "vol_L24N48",
+     "window": "Early coarsening"
+    },
+    {
+     "abs_delta": 0.0,
+     "adim6": 0.9820845122312809,
+     "adim8": 0.9820845122312809,
+     "rung": "vol_L12N24",
+     "window": "Final"
+    },
+    {
+     "abs_delta": 0.0,
+     "adim6": 0.9435196313253743,
+     "adim8": 0.9435196313253743,
+     "rung": "vol_L16N32",
+     "window": "Final"
+    },
+    {
+     "abs_delta": 0.0,
+     "adim6": 0.9510405653679891,
+     "adim8": 0.9510405653679891,
+     "rung": "vol_L24N48",
+     "window": "Final"
+    }
+   ]
+  },
+  "per_window": {
+   "Early coarsening": {
+    "box_locked_curvature_frac": {
+     "vol_L12N24": 0.0,
+     "vol_L16N32": 0.0,
+     "vol_L24N48": 0.0
+    },
+    "curvature_below_resolution_frac": {
+     "vol_L12N24": 0.0,
+     "vol_L16N32": 0.0,
+     "vol_L24N48": 0.0
+    },
+    "curvature_unlocked": true,
+    "r_curv_ladder": {
+     "vol_L12N24": 1.1302131350058786,
+     "vol_L16N32": 1.0819137606145004,
+     "vol_L24N48": 1.0857882126259977
+    },
+    "volume_class": "volume_converged",
+    "volume_endpoint_rel_L12_L24": 0.03930667677088169
+   },
+   "Final": {
+    "box_locked_curvature_frac": {
+     "vol_L12N24": 0.0,
+     "vol_L16N32": 0.0,
+     "vol_L24N48": 0.0
+    },
+    "curvature_below_resolution_frac": {
+     "vol_L12N24": 0.0,
+     "vol_L16N32": 0.0,
+     "vol_L24N48": 0.0
+    },
+    "curvature_unlocked": true,
+    "r_curv_ladder": {
+     "vol_L12N24": 0.9820845122312809,
+     "vol_L16N32": 0.9435196313253743,
+     "vol_L24N48": 0.9510405653679891
+    },
+    "volume_class": "volume_converged",
+    "volume_endpoint_rel_L12_L24": 0.031610260091323956
+   },
+   "Formation": {
+    "box_locked_curvature_frac": {
+     "vol_L12N24": 0.0,
+     "vol_L16N32": 0.0,
+     "vol_L24N48": 0.0
+    },
+    "curvature_below_resolution_frac": {
+     "vol_L12N24": 0.0,
+     "vol_L16N32": 0.0,
+     "vol_L24N48": 0.0
+    },
+    "curvature_unlocked": true,
+    "r_curv_ladder": {
+     "vol_L12N24": 0.6281555881507083,
+     "vol_L16N32": 0.6311606662401156,
+     "vol_L24N48": 0.6300346078755252
+    },
+    "volume_class": "volume_converged",
+    "volume_endpoint_rel_L12_L24": 0.0029913285183831686
+   },
+   "Late coarsening": {
+    "box_locked_curvature_frac": {
+     "vol_L12N24": null,
+     "vol_L16N32": null,
+     "vol_L24N48": null
+    },
+    "curvature_below_resolution_frac": {
+     "vol_L12N24": null,
+     "vol_L16N32": null,
+     "vol_L24N48": null
+    },
+    "curvature_unlocked": false,
+    "r_curv_ladder": {
+     "vol_L12N24": null,
+     "vol_L16N32": null,
+     "vol_L24N48": null
+    },
+    "volume_class": "no_data",
+    "volume_endpoint_rel_L12_L24": null
+   }
+  }
+ },
+ "axis_A4_verdict": {
+  "geometric_final": {
+   "curvature_unlocked": true,
+   "established": true,
+   "volume_class": "volume_converged"
+  },
+  "research_question_answer": "geometric lengths: established at fixed physical scale (volume-converged, curvature not box-locked); spectral correlation length: NOT established \u2014 explicit finite-volume limitation (k_peak tracks k_min, \u03be_spec/L flat across L=12\u219224).",
+  "spectral_by_window": {
+   "Early coarsening": "finite_volume_limited",
+   "Final": "finite_volume_limited",
+   "Formation": "mixed",
+   "Late coarsening": "no_data"
+  },
+  "template": "A3 geometric verdict + A4 spectral verdict (frozen design \u00a72/A4)"
+ },
+ "cwall_calibrated_for_cosmology": false,
+ "evidence_tiers": {
+  "tier1_committed_integrity": {
+   "kz_sha256sums": {
+    "ok": 18,
+    "total": 18
+   },
+   "manifest": {
+    "ok": 203,
+    "total": 203
+   },
+   "pre_loss_sha256": "8c4c62667029d547fa214fd4aa9ee575d142a331562945048d3d809b4f5ae318",
+   "pre_loss_unchanged": true
+  },
+  "tier2_local_raw_npz": {
+   "adim6_recorded_note": "time-of-verification record committed with Ad\u0131m-6 (reports/kz_stage4/final_verify_evidence.json) \u2014 the 15/15 local SHA claim lives HERE as its own evidence status, independent of CI",
+   "adim6_recorded_sha256_ok": 15,
+   "adim6_recorded_total": 15,
+   "archives_expected": 15,
+   "archives_present_local": 0,
+   "note": "pilot_npz is gitignored LOCAL ONLY; this tier is verified only on a machine that has the archives \u2014 CI green does NOT re-verify raw npz (Tier 3)",
+   "sha256_ok_local": 0,
+   "status": "absent_local_only"
+  },
+  "tier3_ci": {
+   "statement": "CI success = code/tests in an archive-less checkout; run id recorded in the CLASSES ledger after ship"
+  }
+ },
+ "gate5": "NOT_MET",
+ "new_physical_coefficient_produced": false,
+ "non_claims": [
+  "k_peak = k_min / on-fundamental results are NEVER scaling evidence; non-separation from the fundamental mode is an EXPLICIT FINITE-VOLUME LIMITATION, never a failure.",
+  "No new physical claim; no coefficient; C_wall stays uncalibrated for cosmological use until this finite-volume gate closes.",
+  "Estimators/gates/thresholds/verdicts unchanged; no winner between estimators; sensitivity blocks stay labeled.",
+  "CI success does NOT re-verify raw npz (Tier-2 semantics from Ad\u0131m-7 unchanged).",
+  "R_curv is not an annihilation radius; H1 diagnostic-only; Formation/Early texture arm; four-thing separation holds; Gate 5 = NOT MET."
+ ],
+ "protocol": {
+  "date": "2026-12-21",
+  "design": "reports/PTUM_STAGE4_BOXLOCK_SPLIT_DESIGN_2026-12-21.md",
+  "frozen_constants_quoted_from": "ptum_stage4_geometry.py",
+  "input": "reports/kz_stage4/largevol_records.json",
+  "input_sha256": "700c49f0dc0dd5e367f981834cb05348d79bb099e1ff3322ce6796cc427e023b",
+  "l8_excluded": true,
+  "new_simulations": false,
+  "seeds": [
+   11,
+   12,
+   13
+  ],
+  "step": "Adim-8 box-lock / finite-volume split",
+  "volume_ladder": [
+   "vol_L12N24",
+   "vol_L16N32",
+   "vol_L24N48"
+  ]
+ }
+}
