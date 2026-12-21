@@ -1,0 +1,1406 @@
+{
+ "protocol": {
+  "step": "Stage-5 closure sprint (Adim-9 9A-9E)",
+  "date": "2026-12-21",
+  "design": "reports/PTUM_STAGE5_CLOSURE_SPRINT_DESIGN_2026-12-21.md",
+  "new_simulation": false,
+  "new_research_title_opened": false,
+  "three_families_separate": true,
+  "gates_estimators_thresholds_unchanged": true
+ },
+ "T1_scale_families": {
+  "Formation": {
+   "xi_geom_mean": 0.01512853492948739,
+   "R_curv_mean": 0.6297836207554498,
+   "xi_spec_mean": 12.197786022139118,
+   "pairwise_ratios": {
+    "R_curv_over_xi_geom": 41.62885723507327,
+    "xi_spec_over_R_curv": 19.368217305345926,
+    "xi_spec_over_xi_geom": 806.276753102121
+   },
+   "pair_classes": {
+    "R_curv_over_xi_geom": "disjoint",
+    "xi_spec_over_R_curv": "disjoint",
+    "xi_spec_over_xi_geom": "disjoint"
+   },
+   "class": "disjoint_scales",
+   "n_runs": 9
+  },
+  "Early coarsening": {
+   "xi_geom_mean": 0.024409508715241963,
+   "R_curv_mean": 1.0993050360821255,
+   "xi_spec_mean": 13.582601498114556,
+   "pairwise_ratios": {
+    "R_curv_over_xi_geom": 45.03593451660456,
+    "xi_spec_over_R_curv": 12.355625647383865,
+    "xi_spec_over_xi_geom": 556.4471475672597
+   },
+   "pair_classes": {
+    "R_curv_over_xi_geom": "disjoint",
+    "xi_spec_over_R_curv": "disjoint",
+    "xi_spec_over_xi_geom": "disjoint"
+   },
+   "class": "disjoint_scales",
+   "n_runs": 9
+  },
+  "Late coarsening": {
+   "class": "no_data"
+  },
+  "Final": {
+   "xi_geom_mean": 0.019532396988286398,
+   "R_curv_mean": 0.9588815696415482,
+   "xi_spec_mean": 13.582601498114556,
+   "pairwise_ratios": {
+    "R_curv_over_xi_geom": 49.091853407269504,
+    "xi_spec_over_R_curv": 14.16504595368544,
+    "xi_spec_over_xi_geom": 695.3883594655617
+   },
+   "pair_classes": {
+    "R_curv_over_xi_geom": "disjoint",
+    "xi_spec_over_R_curv": "disjoint",
+    "xi_spec_over_xi_geom": "disjoint"
+   },
+   "class": "disjoint_scales",
+   "n_runs": 9
+  },
+  "rule": "consistent_single_scale = all pairs within +25%; ordered_separate = any pair ratio in [1.25,10]; disjoint_scales = any pair >10x. No unified length is produced (design rule 1).",
+  "adim6_cross_note": "Adim-6 V2 (same records): Final Pearson -0.165 / Spearman -0.317 across the three families -> weak correlation, families separate."
+ },
+ "T2_estimator": {
+  "per_window": {
+   "Formation": {
+    "link_over_coarea_mean": 2.953600411846684,
+    "link_over_coarea_min": 2.8916552041232966,
+    "link_over_coarea_max": 3.0434563125529137,
+    "dual_area_rel_diff_mean": 1.9536004118466836,
+    "regime_class": "unreliable",
+    "n_runs": 15
+   },
+   "Early coarsening": {
+    "link_over_coarea_mean": 1.7434103195531636,
+    "link_over_coarea_min": 1.4050029006853177,
+    "link_over_coarea_max": 1.9202945295189644,
+    "dual_area_rel_diff_mean": 0.7434103195531636,
+    "regime_class": "unreliable",
+    "n_runs": 15
+   },
+   "Late coarsening": {
+    "class": "no_data"
+   },
+   "Final": {
+    "link_over_coarea_mean": 1.9285278328813484,
+    "link_over_coarea_min": 1.6882961043409213,
+    "link_over_coarea_max": 2.0348161934694753,
+    "dual_area_rel_diff_mean": 0.9285278328813485,
+    "regime_class": "unreliable",
+    "n_runs": 15
+   }
+  },
+  "span_across_windows": 1.694151043343424,
+  "class": "bounded_systematic",
+  "fixture_regimes": {
+   "clean_profile": {
+    "link_over_coarea_rows": [
+     1.0112296669441827,
+     1.0273241812662355,
+     0.9877659661530922,
+     0.9989130810812371,
+     1.0063107652039125,
+     1.015654194572454,
+     1.0087718783637607,
+     1.000300093699432
+    ],
+    "max_abs_dev": 0.02732418126623548,
+    "class": "reliable"
+   },
+   "pure_noise": {
+    "link_over_coarea": 3.320857495581803,
+    "class": "unreliable"
+   },
+   "bimodal_slab": [
+    {
+     "fixture": "slab_clean",
+     "link_over_coarea": 1.5525166154937255,
+     "class": "unreliable"
+    },
+    {
+     "fixture": "slab_noise",
+     "link_over_coarea": 1.0438715990116358,
+     "class": "reliable"
+    },
+    {
+     "fixture": "slab_clean",
+     "link_over_coarea": 1.3434190344241819,
+     "class": "biased_ordered"
+    },
+    {
+     "fixture": "slab_noise",
+     "link_over_coarea": 1.0007134672702542,
+     "class": "reliable"
+    }
+   ],
+   "noise_ladder": [
+    {
+     "link_over_coarea": 1.0112296669441827,
+     "noise_s": 0.0
+    },
+    {
+     "link_over_coarea": 1.6839994750078704,
+     "noise_s": 0.25
+    },
+    {
+     "link_over_coarea": 1.478828712954603,
+     "noise_s": 0.5
+    },
+    {
+     "link_over_coarea": 1.5815461061571747,
+     "noise_s": 1.0
+    },
+    {
+     "link_over_coarea": 1.9558808395763567,
+     "noise_s": 2.0
+    },
+    {
+     "link_over_coarea": 1.996835517114164,
+     "noise_s": 3.0
+    },
+    {
+     "link_over_coarea": 2.0557058239286987,
+     "noise_s": 4.0
+    }
+   ]
+  },
+  "gates_unchanged": true,
+  "note": "G-D1 dual_area_rel_diff reported as-is; estimator sensitivity stays sensitivity_not_a_gate (Adim-7 axis D)."
+ },
+ "T3_topology": {
+  "definitions": [
+   "tau_ann_av50",
+   "tau_ann_av10",
+   "tau_ann_av01",
+   "tau_ann_f10",
+   "tau_ann_neg0"
+  ],
+  "inventory": [
+   "neg0: absolute topological extinction on the sigma=2mu coarse grain (f_neg<0.005) \u2014 the ONLY topological test; operational in all 45 runs",
+   "f10: sign-fraction ratio to baseline (phase-cut, dx-robust)",
+   "av50/av10/av01: area/volume ratios to baseline \u2014 dx-dependent, fixed-dx comparisons only",
+   "f_neg(tau), av(tau) series exist for all 45 stage-3 npz (git-tracked)",
+   "NOT measurable in stage-4 largevol records: no f_neg series (annihilation_tested=false, bias=0 pilot)"
+  ],
+  "per_level": {
+   "B0": {
+    "role": "cosmological_bias_regime",
+    "n_runs": 9,
+    "classes": {
+     "no_annihilation_signal": 9
+    },
+    "f10_fired": 0,
+    "neg0_fired": 0,
+    "av50_fired": 0
+   },
+   "B1": {
+    "role": "cosmological_bias_regime",
+    "n_runs": 3,
+    "classes": {
+     "no_annihilation_signal": 3
+    },
+    "f10_fired": 0,
+    "neg0_fired": 0,
+    "av50_fired": 0
+   },
+   "B2": {
+    "role": "cosmological_bias_regime",
+    "n_runs": 9,
+    "classes": {
+     "no_annihilation_signal": 9
+    },
+    "f10_fired": 0,
+    "neg0_fired": 0,
+    "av50_fired": 0
+   },
+   "B3": {
+    "role": "cosmological_bias_regime",
+    "n_runs": 3,
+    "classes": {
+     "no_annihilation_signal": 3
+    },
+    "f10_fired": 0,
+    "neg0_fired": 0,
+    "av50_fired": 0
+   },
+   "B4": {
+    "role": "cosmological_bias_regime",
+    "n_runs": 6,
+    "classes": {
+     "no_annihilation_signal": 6
+    },
+    "f10_fired": 0,
+    "neg0_fired": 0,
+    "av50_fired": 0
+   },
+   "PC17": {
+    "role": "spinodal_threshold_control",
+    "n_runs": 6,
+    "classes": {
+     "no_annihilation_signal": 4,
+     "volume_ratio_only": 2
+    },
+    "f10_fired": 0,
+    "neg0_fired": 0,
+    "av50_fired": 2
+   },
+   "PC100": {
+    "role": "mechanism_positive_control",
+    "n_runs": 9,
+    "classes": {
+     "phase_cut_suppression": 9
+    },
+    "f10_fired": 9,
+    "neg0_fired": 0,
+    "av50_fired": 9
+   }
+  },
+  "n_runs": 45,
+  "note": "Stored tau_ann_* values are used as-is (thresholds unchanged)."
+ },
+ "T4_boxlock": {
+  "rule": "locked = (k_peak/k_min <= 1.05) OR (xi_spec/L > 0.4); usable = locked-frame fraction < 0.5 (Stage-4 constants)",
+  "conditions": {
+   "s11_vol_L12N24": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s11_vol_L16N32": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s11_vol_L24N48": {
+    "Formation": {
+     "box_locked_spectral_frac": 0.7777777777777778,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s11_res_L16N48": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s11_res_L16N64": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s12_vol_L12N24": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s12_vol_L16N32": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s12_vol_L24N48": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s12_res_L16N48": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s12_res_L16N64": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s13_vol_L12N24": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s13_vol_L16N32": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s13_vol_L24N48": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s13_res_L16N48": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   },
+   "s13_res_L16N64": {
+    "Formation": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Early coarsening": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    },
+    "Late coarsening": {
+     "spectral_usable": null,
+     "reason": "no_data"
+    },
+    "Final": {
+     "box_locked_spectral_frac": 1.0,
+     "spectral_usable": false,
+     "reason": "box_locked(k_or_xi_branch)"
+    }
+   }
+  },
+  "adim8_synthesis": {
+   "Formation": {
+    "k_class": null,
+    "xi_class": null
+   },
+   "Early coarsening": {
+    "k_class": null,
+    "xi_class": null
+   },
+   "Late coarsening": {
+    "k_class": null,
+    "xi_class": null
+   },
+   "Final": {
+    "k_class": null,
+    "xi_class": null
+   }
+  },
+  "L8_in_matrix": false,
+  "verdict": "spectral scale unusable for scaling wherever box_locked_spectral_frac >= 0.5; k_peak dx-invariance (Adim-8) shows the lock is finite-volume, not discretization"
+ },
+ "T5_joint": {
+  "verdict": "not_evaluable",
+  "reason": "no_joint_record",
+  "geometry_only_sources": [
+   "largevol_records",
+   "pilot_records"
+  ],
+  "topology_only_sources": [
+   "stage3 npz (tau,av,f_neg)"
+  ],
+  "stage3_geometry_recoverable": false,
+  "documentary_note": "Stage-3 B0 report quotes xi = 18.81 and k_peak = 0.334 (PTUM_GATE5_STAGE3_2026-12-18.md section 2, human-readable record; summary fields unrecoverable) \u2014 same magnitude class as largevol Final xi_spec_mean; documentary only, NOT a computed cross-dataset correlation.",
+  "rule": "evaluable iff ONE record carries both a geometric series (xi_geom/R_curv) and a topological series (f_neg/neg0)"
+ },
+ "texture_closure": {
+  "B1_resolution_classes": {
+   "Formation": {
+    "resolution_class": "dx_flat"
+   },
+   "Early coarsening": {
+    "resolution_class": "dx_flat"
+   },
+   "Late coarsening": {
+    "resolution_class": "no_data"
+   },
+   "Final": {
+    "resolution_class": "dx_flat"
+   }
+  },
+  "B1_av_dx_note": {
+   "A_B0_s11_av_final_n48": 0.07266721874475479,
+   "A_B0_s11_av_final_n36": 0.09643372148275375,
+   "relative_diff": 0.32705947948110314,
+   "class": "dx_dependent",
+   "rule": "A/V absolute values are dx-dependent -> fixed-dx or paired-ratio comparisons only (Stage-3 limitation, stands)"
+  },
+  "B2_regimes": {
+   "clean_fixtures": {
+    "link_over_coarea_rows": [
+     1.0112296669441827,
+     1.0273241812662355,
+     0.9877659661530922,
+     0.9989130810812371,
+     1.0063107652039125,
+     1.015654194572454,
+     1.0087718783637607,
+     1.000300093699432
+    ],
+    "max_abs_dev": 0.02732418126623548,
+    "class": "reliable"
+   },
+   "pure_noise": {
+    "link_over_coarea": 3.320857495581803,
+    "class": "unreliable"
+   },
+   "bimodal_slab": [
+    {
+     "fixture": "slab_clean",
+     "link_over_coarea": 1.5525166154937255,
+     "class": "unreliable"
+    },
+    {
+     "fixture": "slab_noise",
+     "link_over_coarea": 1.0438715990116358,
+     "class": "reliable"
+    },
+    {
+     "fixture": "slab_clean",
+     "link_over_coarea": 1.3434190344241819,
+     "class": "biased_ordered"
+    },
+    {
+     "fixture": "slab_noise",
+     "link_over_coarea": 1.0007134672702542,
+     "class": "reliable"
+    }
+   ],
+   "smooth_max_rel_err": {
+    "coarea_n_ge_32": 0.05544716634554573,
+    "link_n_ge_32": 0.03594138001395996
+   },
+   "noise_ladder": [
+    {
+     "link_over_coarea": 1.0112296669441827,
+     "noise_s": 0.0
+    },
+    {
+     "link_over_coarea": 1.6839994750078704,
+     "noise_s": 0.25
+    },
+    {
+     "link_over_coarea": 1.478828712954603,
+     "noise_s": 0.5
+    },
+    {
+     "link_over_coarea": 1.5815461061571747,
+     "noise_s": 1.0
+    },
+    {
+     "link_over_coarea": 1.9558808395763567,
+     "noise_s": 2.0
+    },
+    {
+     "link_over_coarea": 1.996835517114164,
+     "noise_s": 3.0
+    },
+    {
+     "link_over_coarea": 2.0557058239286987,
+     "noise_s": 4.0
+    }
+   ]
+  },
+  "B3_reliable_regimes_rule": "estimator trustworthy where |link/coarea - 1| <= 0.10 (clean fixtures); Formation/Early textured windows fall outside and are excluded",
+  "B4_calibration_exclusions": {
+   "texture_arm_windows": [
+    "Formation",
+    "Early coarsening"
+   ],
+   "unreliable_estimator_regimes": [
+    "pure_noise"
+   ],
+   "no_data_windows": [
+    "Late coarsening"
+   ],
+   "rule": "excluded windows/registers never feed a physical coefficient; Final stays candidate-only (Adim-6 V5)"
+  },
+  "B5_H1": {
+   "status": "diagnostic_only",
+   "verdict_recorded": "kismi_destek_0_of_18",
+   "source": "Adim-5 texture diagnostic (unchanged)",
+   "adim7_note": "H_tex=supported (Adim-7) is a DIFFERENT hypothesis (estimator-definition sensitivity); H1 is not promoted or demoted by it.",
+   "new_evidence_this_sprint": false
+  },
+  "closure_statement": "Formation/Early texture arm is CLOSED into this Stage-5 report: resolution class = dx_flat (band does not close with dx), texture-dominated, estimator unreliable there, excluded from coefficient calibration. No separate research line remains open."
+ },
+ "cwall_audit": {
+  "C1_dimensional_analysis": {
+   "relation": "rho_wall = C_wall * sigma * H",
+   "dimension": "[C_wall] = E^4 / (E^3 * E) = 1 (dimensionless)",
+   "source": "ptum_domain_wall_bias docstring + test-pinned"
+  },
+  "C2_conversion_chain": {
+   "units": "lattice: box L/mu, tau = mu*t, mu = 1.4107e12 GeV; H_ann = DeltaV/sigma (C_wall-independent)",
+   "cwall_stationarity_per_window": {
+    "Formation": {
+     "max_cv": 0.05078632892933498,
+     "class": "stationary"
+    },
+    "Early coarsening": {
+     "max_cv": 0.17698851811446162,
+     "class": "drifting"
+    },
+    "Final": {
+     "max_cv": 0.11413691491707506,
+     "class": "stationary"
+    }
+   },
+   "class": "drifting"
+  },
+  "C3_estimator_range": {
+   "c_wall_coarea_per_window": {
+    "Formation": 29.356132754258127,
+    "Early coarsening": 5.038374168312847,
+    "Final": 3.94754140148831
+   },
+   "c_wall_link_per_window": {
+    "Formation": 86.70628579320274,
+    "Early coarsening": 8.783953518806706,
+    "Final": 7.612943464221651
+   },
+   "span_min_coarea_to_max_link": 1.9285278328813484,
+   "span_scope": "calibration_eligible_windows: Final only (B4 exclusions)",
+   "span_all_windows_diagnostic": 21.964629873295962,
+   "eligible_window": [
+    "Final"
+   ],
+   "label": "sensitivity_not_a_gate"
+  },
+  "C4_rcurv_bound": {
+   "R_curv_Final_mean": 0.9588815696415482,
+   "H_ann_B2_GeV": 528.8316011299863,
+   "R_curv_times_H_ann": 3.5945762796312074e-10,
+   "class": "scale_separated",
+   "statement": "R_curv is NOT a dynamical annihilation radius; the scale separation above is the quantitative bound"
+  },
+  "C5_disentanglement": {
+   "xi_geom": "mean-curvature length (1/<|kappa|>_A) \u2014 scale only",
+   "C_wall": "wall-density coefficient in rho = C_wall*sigma*H",
+   "xi_eff": "NOT computed in Stage-4 (protocol xi_eff_computed=false)",
+   "rule": "three separate fields; never substituted for one another"
+  },
+  "C6_decision": {
+   "rule": "justified <= spectral gate closed AND span<=1.2 AND normalization established AND volume_converged",
+   "spectral_gate_closed": false,
+   "cwall_calibrated_flag_in_boxlock_evidence": false,
+   "V4_normalization_status": "cosmological_normalization: OPEN \u2014 H is the simulation Hubble parameter read from the archive; mapping C_wall to a cosmological normalization is NOT established by volume stability (user warning: volume stability alone never validates a coefficient)",
+   "span_ok": false,
+   "volume_converged": true,
+   "decision": "frozen_uncalibrated",
+   "reactivation_conditions": [
+    "spectral correlation length established (finite-volume gate closes: k separation or xi/L physical across larger L)",
+    "estimator span <= 1.2 (coarea/link systematic brought under 20% by a texture-robust estimator \u2014 without changing gates)",
+    "V4 cosmological normalization closed (H/area identity tied to a physical reference)"
+   ]
+  }
+ },
+ "D9_annihilation": {
+  "D1_relations": {
+   "all_cross_checks_agree": true,
+   "H_ann_convention": "xi * DeltaV / sigma with xi = 1 assumed: a reference analytic estimate from P_bias ~ DeltaV vs P_tension ~ sigma/R at R = xi/H, not an identity; xi is the network curvature parameter and is NOT C_wall",
+   "deltaV_identity_rel_err": 0.0,
+   "sigma_GeV3": 9.395999999999952e+39,
+   "delta_v_min_GeV4": 4.963257761343127e+42,
+   "required_tilt_GeV3": 7.856523459032295e+28,
+   "h_dom_measured_row": 528.2309239403099,
+   "h_ann_primary": 295.16097302997224,
+   "which_bound": "wall_domination",
+   "eps_min_recomputed_ok": true
+  },
+  "mu_GeV": 1410673597966.5793,
+  "forces": {
+   "B0": {
+    "s_force_stored": 0.0,
+    "F_recomputed": 0.0,
+    "rel_diff": 0.0,
+    "eps_GeV3": 0.0,
+    "eps_over_mu3": 0.0,
+    "h_ann_xi1_GeV": 0.0
+   },
+   "B1": {
+    "s_force_stored": 6.242338849519316e-10,
+    "F_recomputed": 6.242338849519334e-10,
+    "rel_diff": 2.9815048864058838e-15,
+    "eps_GeV3": 3.9282617295161477e+28,
+    "eps_over_mu3": 1.399332114777677e-08,
+    "h_ann_xi1_GeV": 264.41580056499316
+   },
+   "B2": {
+    "s_force_stored": 1.2484677699038631e-09,
+    "F_recomputed": 1.2484677699038669e-09,
+    "rel_diff": 2.9815048864058838e-15,
+    "eps_GeV3": 7.856523459032295e+28,
+    "eps_over_mu3": 2.798664229555354e-08,
+    "h_ann_xi1_GeV": 528.8316011299863
+   },
+   "B3": {
+    "s_force_stored": 2.4969355398077263e-09,
+    "F_recomputed": 2.4969355398077337e-09,
+    "rel_diff": 2.9815048864058838e-15,
+    "eps_GeV3": 1.571304691806459e+29,
+    "eps_over_mu3": 5.597328459110708e-08,
+    "h_ann_xi1_GeV": 1057.6632022599726
+   },
+   "B4": {
+    "s_force_stored": 1.248467769903863e-08,
+    "F_recomputed": 1.2484677699038668e-08,
+    "rel_diff": 3.0477605505482374e-15,
+    "eps_GeV3": 7.856523459032295e+29,
+    "eps_over_mu3": 2.798664229555354e-07,
+    "h_ann_xi1_GeV": 5288.316011299863
+   },
+   "PC100": {
+    "s_force_stored": 4.46094160463907,
+    "F_recomputed": 4.460941604639084,
+    "rel_diff": 2.9865166317459114e-15,
+    "eps_GeV3": 2.8072404599534695e+38,
+    "eps_over_mu3": 100.0,
+    "h_ann_xi1_GeV": 1889585737171.5002
+   },
+   "PC17": {
+    "s_force_stored": 0.758360072788642,
+    "F_recomputed": 0.7583600727886443,
+    "rel_diff": 2.9279574821038345e-15,
+    "eps_GeV3": 4.772308781920898e+37,
+    "eps_over_mu3": 17.0,
+    "h_ann_xi1_GeV": 321229575319.155
+   }
+  },
+  "D2_force_deficit_vs_Fc": 616756009.6960218,
+  "D2_Fc": 0.77,
+  "D3_C_wall_propagation": {
+   "linear_in_C_wall_because": "which_bound = wall_domination (H_dom controls the max)",
+   "multiples": {
+    "C=1_audit_convention": {
+     "C_wall": 1.0,
+     "epsilon_min_GeV3": 7.856523459032295e+28,
+     "B2_over_requirement": 1.0,
+     "B4_over_requirement": 9.999999999999998
+    },
+    "C_lo_measured_minus15": {
+     "C_wall": 3.3554101912650633,
+     "epsilon_min_GeV3": 2.6361858882350013e+29,
+     "B2_over_requirement": 0.2980261556703975,
+     "B4_over_requirement": 2.9802615567039745
+    },
+    "C_hi_measured_plus15": {
+     "C_wall": 8.754884983854899,
+     "epsilon_min_GeV3": 6.878295925678559e+29,
+     "B2_over_requirement": 0.1142219460157529,
+     "B4_over_requirement": 1.142219460157529
+    }
+   },
+   "B4_covers_C_hi": true,
+   "span_used": 1.9285278328813484
+  },
+  "D4_response_curve": {
+   "null_B0_B4": "max|R_A-1| = 4.0e-5 (1212 points)",
+   "threshold_PC17": "F=0.758 on F_c; partial av halving only",
+   "complete_PC100": "F=4.46; tau_ann_f10 mean = 16.208333333333332",
+   "tau_ann_extrapolation": {
+    "law": "tau_ann ~ 1/F (pressure-driven)",
+    "tau_B2": 57914533519.83019,
+    "tau_B4": 5791453351.98302,
+    "window_tau": 25.0,
+    "ratio_B2_over_window": 2316581340.7932076,
+    "class": "beyond_window"
+   }
+  },
+  "D5_phase_vs_topology": {
+   "B0": {
+    "group_A": {
+     "n": 6,
+     "f10_fired": 0,
+     "neg0_fired": 0,
+     "av50_fired": 0,
+     "annihilated_in_window": 0
+    },
+    "group_B": {
+     "n": 3,
+     "f10_fired": 0,
+     "neg0_fired": 0,
+     "av50_fired": 0,
+     "annihilated_in_window": 0
+    },
+    "n": 9,
+    "f10_fired": 0,
+    "neg0_fired": 0,
+    "av50_fired": 0,
+    "annihilated_in_window": 0
+   },
+   "B1": {
+    "group_A": {
+     "n": 3,
+     "f10_fired": 0,
+     "neg0_fired": 0,
+     "av50_fired": 0,
+     "annihilated_in_window": 0
+    },
+    "group_B": {
+     "n": 0,
+     "f10_fired": 0,
+     "neg0_fired": 0,
+     "av50_fired": 0,
+     "annihilated_in_window": 0
+    },
+    "n": 3,
+    "f10_fired": 0,
+    "neg0_fired": 0,
+    "av50_fired": 0,
+    "annihilated_in_window": 0
+   },
+   "B2": {
+    "group_A": {
+     "n": 6,
+     "f10_fired": 0,
+     "neg0_fired": 0,
+     "av50_fired": 0,
+     "annihilated_in_window": 0
+    },
+    "group_B": {
+     "n": 3,
+     "f10_fired": 0,
+     "neg0_fired": 0,
+     "av50_fired": 0,
+     "annihilated_in_window": 0
+    },
+    "n": 9,
+    "f10_fired": 0,
+    "neg0_fired": 0,
+    "av50_fired": 0,
+    "annihilated_in_window": 0
+   },
+   "B3": {
+    "group_A": {
+     "n": 3,
+     "f10_fired": 0,
+     "neg0_fired": 0,
+     "av50_fired": 0,
+     "annihilated_in_window": 0
+    },
+    "group_B": {
+     "n": 0,
+     "f10_fired": 0,
+     "neg0_fired": 0,
+     "av50_fired": 0,
+     "annihilated_in_window": 0
+    },
+    "n": 3,
+    "f10_fired": 0,
+    "neg0_fired": 0,
+    "av50_fired": 0,
+    "annihilated_in_window": 0
+   },
+   "B4": {
+    "group_A": {
+     "n": 3,
+     "f10_fired": 0,
+     "neg0_fired": 0,
+     "av50_fired": 0,
+     "annihilated_in_window": 0
+    },
+    "group_B": {
+     "n": 3,
+     "f10_fired": 0,
+     "neg0_fired": 0,
+     "av50_fired": 0,
+     "annihilated_in_window": 0
+    },
+    "n": 6,
+    "f10_fired": 0,
+    "neg0_fired": 0,
+    "av50_fired": 0,
+    "annihilated_in_window": 0
+   },
+   "PC17": {
+    "group_A": {
+     "n": 6,
+     "f10_fired": 0,
+     "neg0_fired": 0,
+     "av50_fired": 2,
+     "annihilated_in_window": 0
+    },
+    "group_B": {
+     "n": 0,
+     "f10_fired": 0,
+     "neg0_fired": 0,
+     "av50_fired": 0,
+     "annihilated_in_window": 0
+    },
+    "n": 6,
+    "f10_fired": 0,
+    "neg0_fired": 0,
+    "av50_fired": 2,
+    "annihilated_in_window": 0
+   },
+   "PC100": {
+    "group_A": {
+     "n": 6,
+     "f10_fired": 6,
+     "neg0_fired": 0,
+     "av50_fired": 6,
+     "annihilated_in_window": 0
+    },
+    "group_B": {
+     "n": 3,
+     "f10_fired": 3,
+     "neg0_fired": 0,
+     "av50_fired": 3,
+     "annihilated_in_window": 0
+    },
+    "n": 9,
+    "f10_fired": 9,
+    "neg0_fired": 0,
+    "av50_fired": 9,
+    "annihilated_in_window": 0
+   }
+  },
+  "D6_bbn_comparison": {
+   "H_ann_B4_GeV": 5288.316011299863,
+   "H_BBN_GeV": 1.11474e-23,
+   "H_ann_over_H_BBN": 4.7439905370757873e+26,
+   "analytic_reading": "thin-wall pressure estimate H_ann=DeltaV/sigma gives annihilation far before BBN (xi=1 label)",
+   "lattice_reading": "measured response: force below spinodal by 6.17e+08 -> no wall motion at cosmological levels (B0-B4 null)",
+   "conflict": "structural: analytic assumes pressure-responsive scaling walls; lattice measures sub-spinodal response. The two are reported side by side, never reconciled by fiat (design rule: birbirine uydurulmaz)."
+  },
+  "D7_new_simulation": {
+   "rule": "new matrix IFF existing data leaves PASS/NOT_MET undecided AND a minimal accessible-cost matrix can flip the verdict",
+   "existing_verdict_determined": true,
+   "accessible_tau_cannot_flip": "null at all cosmological levels + 1/F extrapolation puts tau_ann ~1e10-1e11 tau (>= 1e9 x the 25-tau window); no accessible-tau run at cosmological F can fire neg0",
+   "decision": "not_required",
+   "no_discovery_matrix": true
+  },
+  "verdict": "NOT_MET",
+  "verdict_reason": "no cosmological-level run annihilates (neg0 never fires; max|R_A-1| = 4.0e-5 over 1212 points, two resolutions, three seeds) and the 1/F extrapolation exceeds the accessible window by ~9 orders \u2014 the network does not die in a physically acceptable, resolved time under the cosmological reference bias",
+  "gate5_status_unchanged": "NOT_MET"
+ },
+ "gate5_status": "NOT_MET",
+ "new_physical_coefficient_produced": false,
+ "closure_table": [
+  [
+   "\u03be_geom/R_curv/\u03be_spec ayr\u0131m\u0131",
+   "validated",
+   "pairwise ratios (T1)",
+   "Ad\u0131m-6 dx-flat",
+   "\u2264%3.2 endpoint",
+   "3 seed ort.",
+   "aileler ayr\u0131",
+   "\u2014",
+   "computed here"
+  ],
+  [
+   "coarea/link sistematik",
+   "provisional",
+   "span=1.69",
+   "dx_flat band",
+   "volume_conv.",
+   "3 seed",
+   "unreliable regimes (all windows)",
+   "\u2014",
+   "Ad\u0131m-7 axis C/D"
+  ],
+  [
+   "topolojik g\u00f6stergeler",
+   "validated",
+   "neg0 operasyonel 45/45",
+   "2 res (B0/B2)",
+   "\u2014",
+   "3 seed",
+   "5 tan\u0131m de\u011fi\u015fmez",
+   "\u2014",
+   "stage3 npz+summaries"
+  ],
+  [
+   "spektral kullan\u0131labilirlik",
+   "validated",
+   "k/kmin=1.276, \u03be/L=0.784",
+   "dx_invariant",
+   "L12-24 flat",
+   "3 seed",
+   "\u2014",
+   "finite_volume_limited",
+   "Ad\u0131m-8 (frozen)"
+  ],
+  [
+   "geometri\u2194topoloji",
+   "not_evaluable",
+   "\u2014",
+   "\u2014",
+   "\u2014",
+   "\u2014",
+   "\u2014",
+   "\u2014",
+   "no_joint_record"
+  ],
+  [
+   "C_wall karar\u0131",
+   "validated",
+   "span=1.93",
+   "stationary",
+   "volume_conv.",
+   "3 seed",
+   "sensitivity_not_a_gate",
+   "gate open",
+   "frozen_uncalibrated"
+  ],
+  [
+   "kozmolojik bias testi",
+   "validated",
+   "force deficit 6.2e+08",
+   "2 res",
+   "\u2014",
+   "3 seed",
+   "\u2014",
+   "\u2014",
+   "recomputed D1-D4"
+  ],
+  [
+   "annihilation",
+   "unsupported",
+   "max|R_A-1|=4e-5; \u03c4_extrap/\u03c4_win=2e+09",
+   "2 res",
+   "\u2014",
+   "3 seed",
+   "neg0 only",
+   "\u2014",
+   "NOT MET (D9)"
+  ]
+ ],
+ "evidence_ledger": [
+  [
+   "T1",
+   "disjoint_scales",
+   "3 pairs",
+   "largevol"
+  ],
+  [
+   "T2",
+   "bounded_systematic",
+   "span=1.69",
+   "largevol+gd1"
+  ],
+  [
+   "T3",
+   "inventory_complete",
+   "45 runs",
+   "stage3"
+  ],
+  [
+   "T4",
+   "spectral_unusable_where_locked",
+   "rule frozen",
+   "largevol+boxlock"
+  ],
+  [
+   "T5",
+   "not_evaluable",
+   "no_joint_record",
+   "cross-record scan"
+  ],
+  [
+   "B1",
+   "dx_flat_texture_arm",
+   "gd1 axis A",
+   "gd1"
+  ],
+  [
+   "B2",
+   "regime_classes",
+   "anchors",
+   "gd1 axis C+texture"
+  ],
+  [
+   "B3",
+   "reliable_rule",
+   "abs(r-1)<=0.10",
+   "frozen"
+  ],
+  [
+   "B4",
+   "exclusions_list",
+   "Formation/Early+Late",
+   "frozen"
+  ],
+  [
+   "B5",
+   "H1_diagnostic_preserved",
+   "0/18",
+   "Ad\u0131m-5"
+  ],
+  [
+   "C1",
+   "dimensionless",
+   "E^4/(E^3 E)=1",
+   "code"
+  ],
+  [
+   "C2",
+   "drifting",
+   "max cv",
+   "largevol"
+  ],
+  [
+   "C3",
+   "sensitivity_not_a_gate",
+   "span=1.93",
+   "largevol+gd1"
+  ],
+  [
+   "C4",
+   "scale_separated",
+   "3.6e-10",
+   "largevol+levels"
+  ],
+  [
+   "C5",
+   "three_fields_separate",
+   "xi_eff absent",
+   "protocol"
+  ],
+  [
+   "C6",
+   "frozen_uncalibrated",
+   "rule frozen",
+   "boxlock+finalv"
+  ],
+  [
+   "D1",
+   "relations_recomputed",
+   "all_agree",
+   "audit"
+  ],
+  [
+   "D2",
+   "force_deficit",
+   "6.2e+08",
+   "levels"
+  ],
+  [
+   "D3",
+   "propagated",
+   "B4_covers_hi=True",
+   "C span"
+  ],
+  [
+   "D4",
+   "beyond_window",
+   "5.8e+10",
+   "matrix"
+  ],
+  [
+   "D5",
+   "phase_ne_topology",
+   "PC100 6/6 f10, 0/6 neg0",
+   "stage3"
+  ],
+  [
+   "D6",
+   "structural_conflict_documented",
+   "4.7e+26",
+   "audit+matrix"
+  ],
+  [
+   "D7",
+   "new_simulation_not_required",
+   "frozen rule",
+   "design \u00a76"
+  ],
+  [
+   "9D",
+   "NOT_MET",
+   "cosmological null",
+   "all above"
+  ]
+ ],
+ "inventory": {
+  "as_of": "manifest v11 (208 entries) at analysis time; packaging v12 adds this sprint's 5 files -> 213",
+  "RAW": {
+   "tracked_npz": 79,
+   "breakdown": "stage-1 7 + stage-2 21 + stage-3 51 (git-tracked); stage-4 pilot_npz local-only ABSENT (0 files) \u2014 no CI verification claim for absent npz"
+  },
+  "DERIVED": {
+   "manifest_json_md_entries": 112,
+   "manifest_total_entries": 208
+  },
+  "TRANSIENT": {
+   "pilot_npz_local": 0,
+   "status": "absent_local_only (documented loss, Tier-2 record from Adim-6 kept as its own evidence)"
+  }
+ },
+ "gate_table": [
+  {
+   "area": "Geometrik \u00f6l\u00e7\u00fcm",
+   "closure": "Sonu\u00e7land\u0131r",
+   "verdict": "PASS",
+   "basis": "volume_converged + curvature_unlocked (Adim-6 V1-V6, Adim-8 A3); validated with stated limits"
+  },
+  {
+   "area": "Spektral box-lock",
+   "closure": "Sonu\u00e7land\u0131r",
+   "verdict": "NOT MET",
+   "basis": "A4 = finite_volume_limited: k tracks k_min, xi/L flat 0.784 across L=12->24 \u2014 spectral length NOT established (explicit finite-volume limitation, not a failure)"
+  },
+  {
+   "area": "Doku/estimator sistemati\u011fi",
+   "closure": "Sonu\u00e7land\u0131r",
+   "verdict": "PASS",
+   "basis": "H_tex supported / H_res, H_def unsupported (Adim-7); regime classes bounded; Formation/Early arm closed"
+  },
+  {
+   "area": "Topolojik a\u011f yap\u0131s\u0131",
+   "closure": "Sonu\u00e7land\u0131r",
+   "verdict": "PASS",
+   "basis": "indicator inventory complete (5 definitions, neg0 = only topological test, operational in all 45 runs); geometry-topology joint = not_evaluable (no_joint_record)"
+  },
+  {
+   "area": "C_wall normalizasyonu",
+   "closure": "Kullan\u0131m karar\u0131n\u0131 ver",
+   "verdict": "PASS",
+   "basis": "DECISION = frozen_uncalibrated (C6 rule: spectral gate open, span>1.2, V4 OPEN); reactivation conditions written; third option (continuously open) not used"
+  },
+  {
+   "area": "Kozmolojik bias",
+   "closure": "Fiziksel testi tamamla",
+   "verdict": "PASS",
+   "basis": "relations recomputed (D1 all agree), reference magnitude and 6e8 force deficit recomputed (D2), C_wall propagation applied (D3), response curve quantified (D4)"
+  },
+  {
+   "area": "Annihilation",
+   "closure": "PASS veya NOT MET",
+   "verdict": "NOT MET",
+   "basis": "no cosmological-level run annihilates (neg0 never fires; max|R_A-1| = 4.0e-5 over 1212 points, two resolutions, three seeds) and the 1/F extrapolation exceeds the accessible window by ~9 orders \u2014 the network does not die in a physically acceptable, resolved time under the cosmological reference bias"
+  },
+  {
+   "area": "Kan\u0131t paketi",
+   "closure": "CI ve manifest ile kapat",
+   "verdict": "PASS",
+   "basis": "manifest v12 + kz SHA + full suite + CI verified via gh run list (Tier-2 npz claim kept separate)"
+  }
+ ],
+ "non_claims": [
+  "no unified length",
+  "no new physical coefficient",
+  "C_wall frozen, not calibrated",
+  "CI does not re-verify raw npz",
+  "R_curv is not an annihilation radius",
+  "H1 diagnostic-only",
+  "four-thing separation holds",
+  "groups A and B never pooled"
+ ]
+}
