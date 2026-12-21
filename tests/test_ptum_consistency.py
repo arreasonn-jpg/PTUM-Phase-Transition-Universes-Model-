@@ -2100,11 +2100,11 @@ def test_mukhanov_sasaki_spectrum_claim_remains_author_reported():
         r"\subsection{Mukhanov--Sasaki mode-by-mode integration}", 1
     )[1].split(r"\section{Late-time dark sector viability}", 1)[0]
     normalized = " ".join(subsection.split())
-    # The authors' 200-mode spectrum stays AUTHOR-REPORTED; the repository
+    # The author's 200-mode spectrum stays AUTHOR-REPORTED; the repository
     # contains only a partial re-implementation with stated assumptions.
     assert "AUTHOR-REPORTED" in normalized
     assert "re-implementation" in normalized
-    assert "not the authors' solver" in normalized
+    assert "not the author's solver" in normalized
     assert "independently reproduced by a standalone" not in normalized
     assert "does not integrate" in normalized
     assert r"\begin{itemize}" not in subsection
@@ -3562,7 +3562,7 @@ def test_manuscript_distinguishes_classical_lattice_prototype_from_quantum_water
         "No vacuum subtraction, counterterms, or continuum renormalization are applied",
         "not a quantum renormalized lattice simulation of the full four-field system",
         "internal identity of the implemented discrete equations",
-        "the authors' original lattice/perturbation implementation is not public",
+        "the author's original lattice/perturbation implementation is not public",
     )
     for phrase in required:
         assert phrase in source
