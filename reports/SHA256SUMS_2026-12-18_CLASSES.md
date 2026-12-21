@@ -35,7 +35,7 @@ her dosyanın sınıfını belgeler. Manifest fazı7 adım (kullanıcı onayı) 
 | **N** | Yeni | Envanter sonrası eklenen kurtarma araçları (rebuild script'leri + matris dokümanı) |
 | **LOST** | Kayıp özgün | Orijinal dosyalar hiçbir koşulda geri gelmez — hash'leri yalnız tarihi kayıt |
 
-Toplam yeni manifest girdisi: **198** (O=86, A=3, R=76, N=33); eksik yol: 0.
+Toplam yeni manifest girdisi: **203** (O=86, A=3, R=76, N=38); eksik yol: 0.
 
 ## A sınıfı (tashih edilmiş) — PRE_LOSS hash → güncel hash
 
@@ -168,6 +168,11 @@ Kaynak sütunu: Stage-2/3 = PRE_LOSS (157); Stage-1 = `git show 6ef9632:reports/
 | `tests/test_ptum_final_verify.py` | `a5138d90d45ca43f…` | Adım-6 testleri (14; saf fonksiyon + kayıt-entegrasyonu) |
 | `reports/kz_stage4/final_verify_evidence.json` | `cfc98fe3ab6d8d00…` | Adım-6 ham kanıt JSON (V1–V6 + tutarlılık + non-claims) |
 | `reports/kz_stage4/FINAL_WINDOW_VERIFICATION_2026-12-20.md` | `8314373dc42c5a79…` | Adım-6 raporu (MD; Final aday sınıfı, box-lock ayrımı, Gate 5 NOT MET) |
+| `reports/PTUM_STAGE4_GD1_INTERPRETATION_DESIGN_2026-12-21.md` | `05c1df5c50a1578e…` | Adım-7 G-D1 yorumlama tasarımı (araştırma sorusu + A–E eksen dondurma, kanıt-katmanları) |
+| `ptum_stage4_gd1_interpret.py` | `31a27505e96a5667…` | Adım-7 ayrıştırıcı (salt-okunur; yeni simülasyon matrisi YOK; E1–E5 yeniden-kullanım) |
+| `tests/test_ptum_gd1_interpret.py` | `36f0f98645e41178…` | Adım-7 testleri (13; donmuş sınıf kuralları + npz-içi olmayan entegrasyon) |
+| `reports/kz_stage4/gd1_interpret_evidence.json` | `b1286bda7fa32b87…` | Adım-7 ham kanıt JSON (A–E eksenleri + kanıt-katmanları + non-claims) |
+| `reports/kz_stage4/GD1_INTERPRETATION_2026-12-21.md` | `5eaa596829f52950…` | Adım-7 raporu (MD; H_res unsupported / H_tex supported / H_def unsupported) |
 
 ## LOST özgün hash'ler (8 Stage-1 özeti) — orijinal dosyalar kayıp, yeniden inşa edildi
 
@@ -187,8 +192,8 @@ Dosyaların kendisi hiçbir koşulda geri gelmez; yerlerini R sınıfı yeniden 
 
 ## Kapsam notu
 
-- Yeni manifest = PRE_LOSS kapsamı (157 yol) + kullanıcı kapsam uzantısı (33 varlık)
-  + kurtarılan8 Stage-1 özeti = 198 girdi.
+- Yeni manifest = PRE_LOSS kapsamı (157 yol) + kullanıcı kapsam uzantısı (38 varlık)
+  + kurtarılan8 Stage-1 özeti = 203 girdi.
 - Stage-1/2/3 NPZ'ler (7+21+51) O sınıfı olarak manifestte; hepsi git'te track'li.
 - Eski29-satır manifestin daha geniş kök kapsamı (main.tex, requirements-ci.txt, gate5 audit
   kodu, stage-1 test'leri) bu manifestte taşınmadı; bu dosyalar git'te track'li olduğundan
@@ -244,10 +249,11 @@ Gelecekte yeniden üretim: `rebuild_stage1_summaries.py` / `rebuild_stage2_summa
   birebir** orijinallerle doğrulandı; kapı/hüküm/cross-check değişmedi;
   çift-sınıflandırma (`validity_first` + `*_first` agregeler) kayıtlara
   eklendi (kullanıcı talimatı).
-- Kanıt paketi: `reports/kz_stage4/SHA256SUMS` **16/16 OK** (4 sentetik
+- Kanıt paketi: `reports/kz_stage4/SHA256SUMS` **18/18 OK** (4 sentetik
   JSON + sentetik rapor + geriye dönük kayıt/rapor + pilot kayıt/rapor +
   estimator teşhis kanıt/rapor + doku tanısal JSON + büyük-hacimli
-  kayıt/rapor + Adım-6 doğrulama kanıt/rapor); üretici
+  kayıt/rapor + Adım-6 doğrulama kanıt/rapor + Adım-7 G-D1
+  kanıt/rapor); üretici
   `ptum_stage4_synthetic_evidence.py` kapıları yeniden doğrular.
 - Adım2 (Stage-1 NPZ geriye dönük fizibilite):7 NPZ salt-okunur (SHA-256
   kayıtta), aynı estimator,4 pencere ayrı; hüküm **non_convergence**
@@ -285,3 +291,44 @@ Gelecekte yeniden üretim: `rebuild_stage1_summaries.py` / `rebuild_stage2_summa
   desteklenen tanısal hipotez"; Formation/Early = ayrı doku araştırma kolu
   (silinmedi); Final = aday, "nihai fiziksel kalibrasyon" DENMEDİ (G-D1 +
   box-lock açık); fiziksel katsayı kalibrasyonuna aceleyle geçilmedi.
+
+## Doğrulama + test (adım8) — GEÇTİ (v10, 203 girdi)
+
+1. `sha256sum -c reports/SHA256SUMS_2026-12-18.txt` → **203/203 OK, exit 0**.
+2. Ayrı python doğrulayıcısı → `SECOND-READ-v2-PASS entries=203 O=86 A=3 R=76 N=38 pre=157`:
+   küme denklemi (yeni = PRE_LOSS ∪ N ∪ Stage-1-8), PRE_LOSS byte-identical
+   (`8c4c6266…`), Stage-2/3 R orijinal zinciri PRE_LOSS'ta, Stage-1 R zinciri
+   `git show 6ef9632:…`, defter her R yolunu içeriyor.
+3. `reports/kz_stage4/SHA256SUMS` → **18/18 OK** (Adım-7 G-D1 kanıt/rapor eklendi).
+
+- Tarih: 2026-12-21 · Komut: `pytest tests/ -q` · Sonuç: **621 passed, 3 skipped**
+  (189.28s) — Adım-7 G-D1 yorumlama testleri (+13: donmuş sınıf kuralları,
+  C_wall ikiz-identitesi, npz-içi olmayan entegrasyon, kanıt-katmanları)
+  dahil; PRE_LOSS değişmedi (`8c4c6266…`).
+- Adım7 (G-D1 fiziksel yorumlama, YENİ SİMÜLASYON MATRİSİ YOK): araştırma
+  sorusu (doku mu, çözünürlük+definition mı?) A–E eksenleriyle ayrıştırıldı.
+  **Eksen A** (L=16 dx merdiveni): band dx→0 ile KAPANMIYOR — tüm
+  pencereler `dx_flat` (Final r=0.68, Formation r=1.06); saklı
+  `band_by_rung` ile bağımsız ayna **max|Δ|=0**. **Eksen B** (dx=0.5,
+  27 hücre): dual_diff–f_high **Spearman ρ=+0.910** → `texture_coupled`;
+  contrast ρ=−0.441; sıralama testi 0/15 (sistemik ters-küpleme, donmuş
+  kural korunarak raporlandı). **Eksen C** (E1–E5 yeniden-kullanım):
+  temiz profiller n≥48'de |link/coarea−1| ≤ %3 → `clean_profile_bias`
+  YOK; gürültü merdiveni s=0→4: oran 1.01→2.06; saf-gürültü limiti 3.32;
+  bimodal-slab temiz1.34–1.55 / gürültülü ~1.00. **Eksen D**: C_wall
+  estimator-seçimi sistematik — Final link/coarea=2.03 (görev-kapısı
+  coarea-tabanlı KALDI; karşı-olgusal bloklar `sensitivity_not_a_gate`).
+  **Eksen B matrixi (dondurulmuş imzalar):** **H_res=unsupported,
+  H_tex=supported, H_def=unsupported** — fark doku-aktivasyonlu
+  estimator-definition hassasiyeti; kalibrasyon DEĞİL, kazanan ilanı YOK.
+- Kanıt-katmanları (kullanıcı 2026-12-21, binding): Tier-1 taşınan
+  bütünlük (18/18 + 203/203 + PRE); Tier-2 YEREL npz — Adım-6 zaman
+  doğrulama kaydı **15/15** (`final_verify_evidence.json`) kendi kanıt
+  statüsünde KORUNDU, CI yeşili ham npz'yi yeniden doğrulamaz; Tier-3 CI
+  = arşivsiz checkout'ta kod/test.
+- Re-provision (2026-12-21): sandbox `55668f0`-a sıfırlandı → `git fetch`
+  + `reset --hard origin/…` ile `eb3e939` kurtarıldı; /tmp+venv yeniden
+  kuruldu; tüm bütünlük kontrolleri (18/18, 198/198→v10 203/203, PRE)
+  kurtarma sonrası yeniden geçti. `pilot_npz/` local-only yitti (Tier-2
+  absent; Adım-6 15/15 kaydı commit'li kanıt olarak duruyor) — Adım-7
+  arşivsiz çalışır (tasarım gereği).
