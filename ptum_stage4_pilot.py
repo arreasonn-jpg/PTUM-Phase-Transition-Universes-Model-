@@ -383,7 +383,15 @@ def window_value(measurements: dict[str, dict], seed: int, rung_key: str,
     return record["windows"][window_name].get(f"{metric}_mean")
 
 
-def build_gate_block(measurements: dict[str, dict]) -> dict:
+def build_gate_block(
+    measurements: dict[str, dict],
+    *,
+    resolution_rungs: tuple[str, ...] = RESOLUTION_RUNGS,
+    volume_rungs: tuple[str, ...] = VOLUME_RUNGS,
+    all_rungs: list[dict] | None = None,
+) -> dict:
+    if all_rungs is None:
+        all_rungs = RUNGS
     window_names = [name for name, _ in WINDOWS]
 
     def ladder(metric: str, rungs: tuple[str, ...]) -> dict[str, list]:
@@ -392,9 +400,9 @@ def build_gate_block(measurements: dict[str, dict]) -> dict:
             for w in window_names
         }
 
-    res_c_wall = ladder("C_wall", RESOLUTION_RUNGS)
-    vol_c_wall = ladder("C_wall", VOLUME_RUNGS)
-    res_xi = ladder("xi_geom", RESOLUTION_RUNGS)
+    res_c_wall = ladder("C_wall", resolution_rungs)
+    vol_c_wall = ladder("C_wall", volume_rungs)
+    res_xi = ladder("xi_geom", resolution_rungs)
 
     g_a1 = {w: finest_two_rung_gate(res_c_wall[w]) for w in window_names}
     g_a2 = {
@@ -411,7 +419,7 @@ def build_gate_block(measurements: dict[str, dict]) -> dict:
     bands: dict[str, dict] = {}
     for w in window_names:
         values = []
-        for rung in RUNGS:
+        for rung in all_rungs:
             for seed in SEEDS:
                 record = measurements.get(run_label(seed, rung["key"]))
                 if record is None:
@@ -426,7 +434,7 @@ def build_gate_block(measurements: dict[str, dict]) -> dict:
     # Band per rung (dx trend): does the coarea/link disagreement close as
     # the interface gets finer? Reported, never gated differently.
     band_by_rung: dict[str, dict] = {}
-    for rung in RUNGS:
+    for rung in all_rungs:
         key = rung["key"]
         rung_values: list[float] = []
         for seed in SEEDS:
@@ -450,7 +458,7 @@ def build_gate_block(measurements: dict[str, dict]) -> dict:
     # G-T1 window vs seed spread, per rung (resolution arm reported; all
     # rungs computed)
     g_t1: dict[str, dict] = {}
-    for rung in RUNGS:
+    for rung in all_rungs:
         key = rung["key"]
         if not any(run_label(s, key) in measurements for s in SEEDS):
             continue
@@ -488,7 +496,7 @@ def build_gate_block(measurements: dict[str, dict]) -> dict:
 
     # G-S1 stats: rung × window × metric
     stats_block: dict[str, dict] = {}
-    for rung in RUNGS:
+    for rung in all_rungs:
         key = rung["key"]
         if not any(run_label(s, key) in measurements for s in SEEDS):
             continue

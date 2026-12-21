@@ -1,6 +1,6 @@
 # Stage-4 Bias=0 Pilot — Resolution / Volume / Estimator Gates
 
-**Date:**2026-12-19 · **Commit at generation:** `223352a` (dirty=true) · python 3.11.2, numpy 2.4.6
+**Date:**2026-12-19 · **Commit at generation:** `820b7fa` (dirty=true) · python 3.11.2, numpy 2.4.6
 **Nature:** new bias=0 control runs (experiment_stage=4) — the first Stage-4 *physical* data, control arm only. Not a cosmological-bias result, no annihilation test, **no `xi_eff`**. Stored separately from the Adım-2 retrospective; the two are never combined.
 
 ##0. Matrix and provenance
