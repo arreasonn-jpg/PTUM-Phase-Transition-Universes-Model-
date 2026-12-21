@@ -35,7 +35,7 @@ her dosyanın sınıfını belgeler. Manifest fazı7 adım (kullanıcı onayı) 
 | **N** | Yeni | Envanter sonrası eklenen kurtarma araçları (rebuild script'leri + matris dokümanı) |
 | **LOST** | Kayıp özgün | Orijinal dosyalar hiçbir koşulda geri gelmez — hash'leri yalnız tarihi kayıt |
 
-Toplam yeni manifest girdisi: **208** (O=86, A=3, R=76, N=43); eksik yol: 0.
+Toplam yeni manifest girdisi: **213** (O=86, A=3, R=76, N=48); eksik yol: 0.
 
 ## A sınıfı (tashih edilmiş) — PRE_LOSS hash → güncel hash
 
@@ -178,6 +178,11 @@ Kaynak sütunu: Stage-2/3 = PRE_LOSS (157); Stage-1 = `git show 6ef9632:reports/
 | `tests/test_ptum_boxlock_split.py` | `5d7d3ca01afc4455…` | Adım-8 testleri (11; donmuş sınıf kuralları + L=8 dışlama + kanıt-katmanları) |
 | `reports/kz_stage4/boxlock_evidence.json` | `2d97a52ed86f4957…` | Adım-8 ham kanıt JSON (A1–A4 + kanıt-katmanları + non-claims) |
 | `reports/kz_stage4/BOXLOCK_SPLIT_2026-12-21.md` | `e5a771271b40caea…` | Adım-8 raporu (MD; A1 tracks/A2 box_scaled/A3 volume_converged/A4 finite_volume_limited) |
+| `reports/PTUM_STAGE5_CLOSURE_SPRINT_DESIGN_2026-12-21.md` | `b711861dc32da528…` | Adım-9 Stage-5 kapanış sprinti tasarımı (analiz-öncesi dondu; 9A–9E kuralları + kapı hükümleri) |
+| `ptum_stage5_closure.py` | `eeecfdf0d2dd7bc5…` | Adım-9 ayrıştırıcı (salt-okunur; yeni simülasyon YOK; T1–T5/B1–B5/C1–C6/D1–D7) |
+| `tests/test_ptum_stage5_closure.py` | `d46d68d5094edb8a…` | Adım-9 testleri (25; donmuş sınıf kuralları + kanıt-katmanları + kapı tablosu) |
+| `reports/kz_stage4/stage5_closure_evidence.json` | `f228ef7e841b41ad…` | Adım-9 ham kanıt JSON (envanter + kanıt defteri + 8-kapı tablosu) |
+| `reports/kz_stage4/STAGE5_CLOSURE_2026-12-21.md` | `fc1cdc4e6f4ddd63…` | Adım-9 nihai bilimsel rapor (Stage-5 kapanışı; annihilation NOT MET) |
 
 ## LOST özgün hash'ler (8 Stage-1 özeti) — orijinal dosyalar kayıp, yeniden inşa edildi
 
@@ -197,8 +202,8 @@ Dosyaların kendisi hiçbir koşulda geri gelmez; yerlerini R sınıfı yeniden 
 
 ## Kapsam notu
 
-- Yeni manifest = PRE_LOSS kapsamı (157 yol) + kullanıcı kapsam uzantısı (43 varlık)
-  + kurtarılan8 Stage-1 özeti = 208 girdi.
+- Yeni manifest = PRE_LOSS kapsamı (157 yol) + kullanıcı kapsam uzantısı (48 varlık)
+  + kurtarılan8 Stage-1 özeti = 213 girdi.
 - Stage-1/2/3 NPZ'ler (7+21+51) O sınıfı olarak manifestte; hepsi git'te track'li.
 - Eski29-satır manifestin daha geniş kök kapsamı (main.tex, requirements-ci.txt, gate5 audit
   kodu, stage-1 test'leri) bu manifestte taşınmadı; bu dosyalar git'te track'li olduğundan
@@ -254,11 +259,12 @@ Gelecekte yeniden üretim: `rebuild_stage1_summaries.py` / `rebuild_stage2_summa
   birebir** orijinallerle doğrulandı; kapı/hüküm/cross-check değişmedi;
   çift-sınıflandırma (`validity_first` + `*_first` agregeler) kayıtlara
   eklendi (kullanıcı talimatı).
-- Kanıt paketi: `reports/kz_stage4/SHA256SUMS` **23/23 OK** (4 sentetik
+- Kanıt paketi: `reports/kz_stage4/SHA256SUMS` **28/28 OK** (4 sentetik
   JSON + sentetik rapor + geriye dönük kayıt/rapor + pilot kayıt/rapor +
   estimator teşhis kanıt/rapor + doku tanısal JSON + büyük-hacimli
   kayıt/rapor + Adım-6 doğrulama kanıt/rapor + Adım-7 G-D1
-  kanıt/rapor + Adım-8 box-lock kanıt/rapor); üretici
+  kanıt/rapor + Adım-8 box-lock kanıt/rapor + Adım-9 Stage-5
+  kapanış kanıt/rapor); üretici
   `ptum_stage4_synthetic_evidence.py` kapıları yeniden doğrular.
 - Adım2 (Stage-1 NPZ geriye dönük fizibilite):7 NPZ salt-okunur (SHA-256
   kayıtta), aynı estimator,4 pencere ayrı; hüküm **non_convergence**
@@ -389,3 +395,53 @@ Gelecekte yeniden üretim: `rebuild_stage1_summaries.py` / `rebuild_stage2_summa
 - CI (Adım-8, tier-3 kayıt): `50775963355` **completed success**
   (`gh run list` ile doğrulandı) — arşivsiz checkout'ta kod/test; ham npz
   yeniden-doğrulaması DEĞİL (Tier-2 ayrı, yukarıda).
+
+## Doğrulama + test (adım10) — GEÇTİ (v12, 213 girdi)
+
+1. `sha256sum -c reports/SHA256SUMS_2026-12-18.txt` → **213/213 OK, exit 0**.
+2. Ayrı python doğrulayıcısı → `SECOND-READ-v2-PASS entries=213 O=86 A=3 R=76 N=48 pre=157`:
+   küme denklemi (yeni = PRE_LOSS ∪ N ∪ Stage-1-8), PRE_LOSS byte-identical
+   (`8c4c6266…`), Stage-2/3 R orijinal zinciri PRE_LOSS'ta, Stage-1 R zinciri
+   `git show 6ef9632:…` manifesti, defter her R yolunu içeriyor.
+3. `reports/kz_stage4/SHA256SUMS` → **28/28 OK** (Adım-9 Stage-5 kapanış
+   kanıt/rapor eklendi).
+
+- Tarih: 2026-12-21 · Komut: `pytest tests/ -q` · Sonuç: **657 passed, 3 skipped**
+  (169.43s) — Adım-9 Stage-5 kapanış testleri (+25: donmuş sınıf kuralları,
+  T1–T5/B1–B5/C1–C6/D1–D7, kapı tablosu, canlı kanıt-katmanları) dahil;
+  PRE_LOSS değişmedi (`8c4c6266…`).
+
+## Adım-9 — Stage-5 Final Closure Sprint (2026-12-21)
+
+- Tek kapanış sprinti (9A→9E); yeni araştırma başlığı AÇILMADI, Adım-10/11
+  AÇILMADI; yeni simülasyon YOK (D7 kuralı: `not_required`); tasarım
+  analiz-öncesi dondu (`PTUM_STAGE5_CLOSURE_SPRINT_DESIGN_2026-12-21.md`).
+- **9A (T1–T5):** T1 üçlü → `disjoint_scales` (ξ_geom~0.02, R_curv~0.96,
+  ξ_spec~13.6 — üç aile ayrı, birleşik uzunluk YOK); T2 link/coarea
+  rejimleri pencere başına `unreliable`, span 1.69 → `bounded_systematic`
+  (kapılar değişmedi); T3 topolojik gösterge envanteri 45 koşuluk npz'den
+  (neg0 = tek topolojik test, operasyonel; av*/f10 hacim-kesir oranı);
+  T4 box-lock koşul×pencere: **0/45 kullanılabilir** (L=8 matrixte yok);
+  T5 geometri↔topoloji = `not_evaluable` (`no_joint_record`).
+- **9B:** Formation/Early kolu KAPATILDI (dx_flat + A/V %32.7 dx-dependent
+  notu; temiz=reliable, saf-gürültü=unreliable; kalibrasyon dışı liste;
+  H1 `diagnostic_only`/0-of-18 korundu; H_tex ≠ H1).
+- **9C:** C_wall boyutsuz ✓, a(t) istasyonelliği pencere-bazında
+  (Final stationary, Early drifting, genel kural `drifting`), eligible-span
+  1.93 (>1.2), R_curv·H_ann=3.6e-10 `scale_separated`, V4 OPEN →
+  **KARAR: `frozen_uncalibrated`** + 3 yeniden-açma koşulu (üçüncü seçenek
+  kullanılmadı).
+- **9D:** D1 tüm çapaz-kontroller anlaşır (ΔV=2εv, ε_min=7.856e28,
+  bound=wall_domination); D2 F(B2)=1.25e-9 → F_c açığı **6.17e8**; D3 C_wall
+  yayılımı (Final eligible ±%15): B2 asla karşılamaz (0.10–0.30×), B4
+  C_hi'de 1.14× ile zor karşılar — yayılım hükmü çevirmez; D4 tepki eğrisi
+  null→eşik→tam, τ(B2)=5.8e10 ≫ 25τ (`beyond_window`); D5 PC100 A/APC
+  **6/6 f10, 0/6 neg0** (grup B ayrı); D6 analitik-lattice yapısal çatışma
+  yan yana; D7 yeni simülasyon `not_required`. **9D HÜKMÜ: NOT_MET.**
+- **Kapı tablosu (8):** Geometrik ölçüm PASS · Spektral box-lock NOT MET ·
+  Doku/estimator PASS · Topolojik yapı PASS · C_wall kararı PASS
+  (frozen_uncalibrated) · Kozmolojik bias testi PASS · **Annihilation NOT
+  MET** · Kanıt paketi PASS. **Genel Gate 5: NOT MET** (değişmedi).
+- Kanıt-katmanları: Tier-1 = kz **28/28** + manifest **v12 213/213** + PRE;
+  Tier-2 = Adım-6 **15/15** kendi statüsünde (mevcut makine 0/15,
+  `absent_local_only`); Tier-3 = CI success (arşivsiz; aşağıdaki).
