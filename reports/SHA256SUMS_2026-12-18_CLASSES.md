@@ -35,7 +35,7 @@ her dosyanın sınıfını belgeler. Manifest fazı7 adım (kullanıcı onayı) 
 | **N** | Yeni | Envanter sonrası eklenen kurtarma araçları (rebuild script'leri + matris dokümanı) |
 | **LOST** | Kayıp özgün | Orijinal dosyalar hiçbir koşulda geri gelmez — hash'leri yalnız tarihi kayıt |
 
-Toplam yeni manifest girdisi: **203** (O=86, A=3, R=76, N=38); eksik yol: 0.
+Toplam yeni manifest girdisi: **208** (O=86, A=3, R=76, N=43); eksik yol: 0.
 
 ## A sınıfı (tashih edilmiş) — PRE_LOSS hash → güncel hash
 
@@ -173,6 +173,11 @@ Kaynak sütunu: Stage-2/3 = PRE_LOSS (157); Stage-1 = `git show 6ef9632:reports/
 | `tests/test_ptum_gd1_interpret.py` | `36f0f98645e41178…` | Adım-7 testleri (13; donmuş sınıf kuralları + npz-içi olmayan entegrasyon) |
 | `reports/kz_stage4/gd1_interpret_evidence.json` | `b1286bda7fa32b87…` | Adım-7 ham kanıt JSON (A–E eksenleri + kanıt-katmanları + non-claims) |
 | `reports/kz_stage4/GD1_INTERPRETATION_2026-12-21.md` | `5eaa596829f52950…` | Adım-7 raporu (MD; H_res unsupported / H_tex supported / H_def unsupported) |
+| `reports/PTUM_STAGE4_BOXLOCK_SPLIT_DESIGN_2026-12-21.md` | `a197275eda467c5e…` | Adım-8 box-lock/sonlu-hacim tasarımı (analiz-öncesi dondu; A1–A4 sınıf eşikleri) |
+| `ptum_stage4_boxlock_split.py` | `5748c8178c8dd202…` | Adım-8 ayrıştırıcı (salt-okunur; yeni simülasyon YOK; L=8 merdiven dışı) |
+| `tests/test_ptum_boxlock_split.py` | `5d7d3ca01afc4455…` | Adım-8 testleri (11; donmuş sınıf kuralları + L=8 dışlama + kanıt-katmanları) |
+| `reports/kz_stage4/boxlock_evidence.json` | `2d97a52ed86f4957…` | Adım-8 ham kanıt JSON (A1–A4 + kanıt-katmanları + non-claims) |
+| `reports/kz_stage4/BOXLOCK_SPLIT_2026-12-21.md` | `e5a771271b40caea…` | Adım-8 raporu (MD; A1 tracks/A2 box_scaled/A3 volume_converged/A4 finite_volume_limited) |
 
 ## LOST özgün hash'ler (8 Stage-1 özeti) — orijinal dosyalar kayıp, yeniden inşa edildi
 
@@ -192,8 +197,8 @@ Dosyaların kendisi hiçbir koşulda geri gelmez; yerlerini R sınıfı yeniden 
 
 ## Kapsam notu
 
-- Yeni manifest = PRE_LOSS kapsamı (157 yol) + kullanıcı kapsam uzantısı (38 varlık)
-  + kurtarılan8 Stage-1 özeti = 203 girdi.
+- Yeni manifest = PRE_LOSS kapsamı (157 yol) + kullanıcı kapsam uzantısı (43 varlık)
+  + kurtarılan8 Stage-1 özeti = 208 girdi.
 - Stage-1/2/3 NPZ'ler (7+21+51) O sınıfı olarak manifestte; hepsi git'te track'li.
 - Eski29-satır manifestin daha geniş kök kapsamı (main.tex, requirements-ci.txt, gate5 audit
   kodu, stage-1 test'leri) bu manifestte taşınmadı; bu dosyalar git'te track'li olduğundan
@@ -249,11 +254,11 @@ Gelecekte yeniden üretim: `rebuild_stage1_summaries.py` / `rebuild_stage2_summa
   birebir** orijinallerle doğrulandı; kapı/hüküm/cross-check değişmedi;
   çift-sınıflandırma (`validity_first` + `*_first` agregeler) kayıtlara
   eklendi (kullanıcı talimatı).
-- Kanıt paketi: `reports/kz_stage4/SHA256SUMS` **18/18 OK** (4 sentetik
+- Kanıt paketi: `reports/kz_stage4/SHA256SUMS` **23/23 OK** (4 sentetik
   JSON + sentetik rapor + geriye dönük kayıt/rapor + pilot kayıt/rapor +
   estimator teşhis kanıt/rapor + doku tanısal JSON + büyük-hacimli
   kayıt/rapor + Adım-6 doğrulama kanıt/rapor + Adım-7 G-D1
-  kanıt/rapor); üretici
+  kanıt/rapor + Adım-8 box-lock kanıt/rapor); üretici
   `ptum_stage4_synthetic_evidence.py` kapıları yeniden doğrular.
 - Adım2 (Stage-1 NPZ geriye dönük fizibilite):7 NPZ salt-okunur (SHA-256
   kayıtta), aynı estimator,4 pencere ayrı; hüküm **non_convergence**
@@ -335,3 +340,49 @@ Gelecekte yeniden üretim: `rebuild_stage1_summaries.py` / `rebuild_stage2_summa
 - CI (Adım-7, tier-3 kayıt): `50755031510` **completed success** (11m10s,
   `gh run list` ile doğrulandı) — arşivsiz checkout'ta kod/test; ham npz
   yeniden-doğrulaması DEĞİL (Tier-2 ayrı, yukarıda).
+
+## Doğrulama + test (adım9) — GEÇTİ (v11, 208 girdi)
+
+1. `sha256sum -c reports/SHA256SUMS_2026-12-18.txt` → **208/208 OK, exit 0**.
+2. Ayrı python doğrulayıcısı → `SECOND-READ-v2-PASS entries=208 O=86 A=3 R=76 N=43 pre=157`:
+   küme denklemi (yeni = PRE_LOSS ∪ N ∪ Stage-1-8), PRE_LOSS byte-identical
+   (`8c4c6266…`), Stage-2/3 R orijinal zinciri PRE_LOSS'ta, Stage-1 R zinciri
+   `git show 6ef9632:…`, defter her R yolunu içeriyor.
+3. `reports/kz_stage4/SHA256SUMS` → **23/23 OK** (Adım-8 box-lock kanıt/rapor eklendi).
+
+- Tarih: 2026-12-21 · Komut: `pytest tests/ -q` · Sonuç: **632 passed, 3 skipped**
+  (167.87s) — Adım-8 box-lock/sonlu-hacim testleri (+11: donmuş sınıf
+  kuralları, L=8 dışlama, kanıt-katmanları) dahil; PRE_LOSS değişmedi
+  (`8c4c6266…`).
+
+## Adım-8 — Box-lock ve sonlu-hacim etkisinin ayrıştırılması (2026-12-21)
+
+- Donuk araştırma sorusu: Final penceresindeki geometrik kararlılık, spektral
+  box-lock'tan bağımsız olarak gerçek bir fiziksel ağ ölçeğine karşılık
+  geliyor mu? (Tasarım analiz-öncesi dondu: `PTUM_STAGE4_BOXLOCK_SPLIT_DESIGN_2026-12-21.md`.)
+- Binding: `k_peak = k_min` / on-fundamental asla ölçek kanıtı DEĞİL;
+  ayrışma olmaması açık bir sonlu-hacim sınırlamasıdır, başarısızlık DEĞİL;
+  L=8 merdivenden tamamen çıkarıldı; yeni fiziksel iddia YOK; C_wall bu kapı
+  kapanmadan kozmolojik kesin-kalibre katsayı sayılmaz; yeni simülasyon YOK.
+- **A1** (L12→16→24, dx=0.5): Early/Final `k_peak/k_min` = 1.276/1.276/1.276
+  → `tracks_fundamental` (k branch'i kilitli değil; ξ branch'i kilitli);
+  k_peak `dx_invariant` (L16 N32/48/64 = 0.5011 sabit) → box-lock
+  discretization artefaktı değil; Formation non-monotone + dx_sensitive →
+  `inconclusive` (doku kolu, raporlandı, asla yükseltilmedi).
+- **A2**: ξ_spec/L = 0.784/0.784/0.784 (Early/Final) → `box_scaled`
+  (kural: max/min ≤ 1.25); L24'te bile fiziksel pencereye (≤0.75) düşmüyor.
+- **A3** (yan-yana): R_curv L12/16/24 = 0.9821/0.9435/0.9510 (Final),
+  endpoint %3.2 → `volume_converged`; tüm pencerelerde curvature
+  box-lock fracs 0/0/0 → `curvature_unlocked`; Adım-6 R_curv merdiven
+  sürekliliği **max|Δ| = 0** (kod/veri sürekliliği, ayrı ölçüm).
+- **A4** (birleşik hüküm, donmuş şablon): Final = **`finite_volume_limited`**
+  (tracks_fundamental ∧ box_scaled) — geometrik uzunlular sabit fiziksel
+  ölçekte kurulu (volume-converged + curvature unlocked); spektral korelasyon
+  uzunluğu KURULMADI → açık sonlu-hacim sınırlaması.
+- **Cevap:** geometric lengths: established at fixed physical scale;
+  spectral correlation length: NOT established — explicit finite-volume
+  limitation. Yeni katsayı yok; C_wall kozmolojik kalibrasyona kapalı;
+  **Gate 5 = NOT MET**.
+- Kanıt-katmanları: Tier-1 = kz **23/23** + manifest **v11 208/208** + PRE;
+  Tier-2 = Adım-6 **15/15** kendi statüsünde (mevcut makine 0/15,
+  `absent_local_only`); Tier-3 = CI success (arşivsiz; aşağıdaki).
