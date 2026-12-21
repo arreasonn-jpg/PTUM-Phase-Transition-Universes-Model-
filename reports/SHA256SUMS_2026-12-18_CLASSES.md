@@ -445,3 +445,6 @@ Gelecekte yeniden üretim: `rebuild_stage1_summaries.py` / `rebuild_stage2_summa
 - Kanıt-katmanları: Tier-1 = kz **28/28** + manifest **v12 213/213** + PRE;
   Tier-2 = Adım-6 **15/15** kendi statüsünde (mevcut makine 0/15,
   `absent_local_only`); Tier-3 = CI success (arşivsiz; aşağıdaki).
+- CI (Adım-9, tier-3 kayıt): `50787651508` **completed success**
+  (`gh run list` ile doğrulandı) — arşivsiz checkout'ta kod/test; ham npz
+  yeniden-doğrulaması DEĞİL (Tier-2 ayrı, yukarıda).
