@@ -35,7 +35,7 @@ her dosyanın sınıfını belgeler. Manifest fazı7 adım (kullanıcı onayı) 
 | **N** | Yeni | Envanter sonrası eklenen kurtarma araçları (rebuild script'leri + matris dokümanı) |
 | **LOST** | Kayıp özgün | Orijinal dosyalar hiçbir koşulda geri gelmez — hash'leri yalnız tarihi kayıt |
 
-Toplam yeni manifest girdisi: **193** (O=86, A=3, R=76, N=28); eksik yol: 0.
+Toplam yeni manifest girdisi: **198** (O=86, A=3, R=76, N=33); eksik yol: 0.
 
 ## A sınıfı (tashih edilmiş) — PRE_LOSS hash → güncel hash
 
@@ -163,6 +163,11 @@ Kaynak sütunu: Stage-2/3 = PRE_LOSS (157); Stage-1 = `git show 6ef9632:reports/
 | `reports/kz_stage4/texture_diagnostics.json` | `f22f11891b9805a1…` | Doku tanısal kanıt JSON (sentetik çapalar + H1 testi + metrik sınırlaması) |
 | `reports/kz_stage4/largevol_records.json` | `700c49f0dc0dd5e3…` | Adım-5 ham kayıt JSON (15 koşu + kapılar + cross-check + doku profilleri) |
 | `reports/kz_stage4/LARGE_VOLUME_PILOT_REPORT_2026-12-20.md` | `fc0c04840e779df5…` | Adım-5 raporu (MD; G-A2 stable, G-X1 converged, cross-check 0) |
+| `reports/PTUM_STAGE4_FINAL_WINDOW_VERIFICATION_DESIGN_2026-12-20.md` | `d6218898e767af08…` | Adım-6 Final-penceresi doğrulama tasarımı (veriden önce dondu; V1–V6 + sınıf kuralları) |
+| `ptum_stage4_final_verify.py` | `ed93911cccf608e2…` | Adım-6 salt-okunur doğrulayıcı (simülasyon yok; kapı matematiği import) |
+| `tests/test_ptum_final_verify.py` | `ca15da771f108ad3…` | Adım-6 testleri (14; saf fonksiyon + kayıt-entegrasyonu) |
+| `reports/kz_stage4/final_verify_evidence.json` | `cfc98fe3ab6d8d00…` | Adım-6 ham kanıt JSON (V1–V6 + tutarlılık + non-claims) |
+| `reports/kz_stage4/FINAL_WINDOW_VERIFICATION_2026-12-20.md` | `8314373dc42c5a79…` | Adım-6 raporu (MD; Final aday sınıfı, box-lock ayrımı, Gate 5 NOT MET) |
 
 ## LOST özgün hash'ler (8 Stage-1 özeti) — orijinal dosyalar kayıp, yeniden inşa edildi
 
@@ -182,8 +187,8 @@ Dosyaların kendisi hiçbir koşulda geri gelmez; yerlerini R sınıfı yeniden 
 
 ## Kapsam notu
 
-- Yeni manifest = PRE_LOSS kapsamı (157 yol) + kullanıcı kapsam uzantısı (28 varlık)
-  + kurtarılan8 Stage-1 özeti = 193 girdi.
+- Yeni manifest = PRE_LOSS kapsamı (157 yol) + kullanıcı kapsam uzantısı (33 varlık)
+  + kurtarılan8 Stage-1 özeti = 198 girdi.
 - Stage-1/2/3 NPZ'ler (7+21+51) O sınıfı olarak manifestte; hepsi git'te track'li.
 - Eski29-satır manifestin daha geniş kök kapsamı (main.tex, requirements-ci.txt, gate5 audit
   kodu, stage-1 test'leri) bu manifestte taşınmadı; bu dosyalar git'te track'li olduğundan
@@ -239,14 +244,44 @@ Gelecekte yeniden üretim: `rebuild_stage1_summaries.py` / `rebuild_stage2_summa
   birebir** orijinallerle doğrulandı; kapı/hüküm/cross-check değişmedi;
   çift-sınıflandırma (`validity_first` + `*_first` agregeler) kayıtlara
   eklendi (kullanıcı talimatı).
-- Kanıt paketi: `reports/kz_stage4/SHA256SUMS` **14/14 OK** (4 sentetik
+- Kanıt paketi: `reports/kz_stage4/SHA256SUMS` **16/16 OK** (4 sentetik
   JSON + sentetik rapor + geriye dönük kayıt/rapor + pilot kayıt/rapor +
   estimator teşhis kanıt/rapor + doku tanısal JSON + büyük-hacimli
-  kayıt/rapor); üretici `ptum_stage4_synthetic_evidence.py` kapıları
-  yeniden doğrular.
+  kayıt/rapor + Adım-6 doğrulama kanıt/rapor); üretici
+  `ptum_stage4_synthetic_evidence.py` kapıları yeniden doğrular.
 - Adım2 (Stage-1 NPZ geriye dönük fizibilite):7 NPZ salt-okunur (SHA-256
   kayıtta), aynı estimator,4 pencere ayrı; hüküm **non_convergence**
   (G1 en ince adım2/3 pencerede fail, G3 dual-area0/15 fail, G2 tek kutu
   n/a, Late-coarsening donmuş koruyucuyla6/7 null) — ayrı dosyalarda,
   pilot sonuçlarıyla asla birleştirilmez; `xi_eff` hesaplanmadı.
 
+
+## Doğrulama + test (adım7) — GEÇTİ (v9, 198 girdi)
+
+1. `sha256sum -c reports/SHA256SUMS_2026-12-18.txt` → **198/198 OK, exit 0**.
+2. Ayrı python doğrulayıcısı → `SECOND-READ-v2-PASS entries=198 O=86 A=3 R=76 N=33 pre=157`:
+   küme denklemi (yeni = PRE_LOSS ∪ N ∪ Stage-1-8), PRE_LOSS byte-identical
+   (`8c4c6266…`), Stage-2/3 R orijinal zinciri PRE_LOSS'ta, Stage-1 R zinciri
+   `git show 6ef9632:…`, defter her R yolunu içeriyor.
+3. `reports/kz_stage4/SHA256SUMS` → **16/16 OK** (Adım-6 kanıt/rapor eklendi).
+
+- Tarih: 2026-12-20 · Komut: `pytest tests/ -q` · Sonuç: **608 passed, 3 skipped**
+  (192.89s) — Adım-6 doğrulama testleri (+14: merdiven/korelasyon/sınıf-önceliği/
+  durum etiketleri/non-claims + kayıt-entegrasyonu) dahil; PRE_LOSS değişmedi
+  (`8c4c6266…`).
+- Adım6 (Final-penceresi geometrik doğrulama, salt-okunur — YENİ SİMÜLASYON YOK):
+  V1 coarea/link AYRI merdivenleri bağımsız yeniden-hesap = saklı kapılarla
+  **max|Δ|=0** (global band 2.043 birebir); V2 R_curv↔ξ_spec zayıf monotone
+  ilişki (Final |Spearman ρ|<0.35 — iki ölçek ayrı alan olarak korunur);
+  V3 sınıf tablosu: **Final → C_wall/xi_geom/R_curv/coarea/link
+  `volume_converged`, xi_spec `box_locked`**; Formation/Early `texture_arm`,
+  Late `no_data`; V4 C_wall normalizasyon denetimi iç-tutarlılık
+  **1.79e-16 ≤ 1e-12 PASS**, npz SHA 15/15, merdivenler saklı hükümle
+  max|Δ|=0, **kozmolojik normalizasyon OPEN**; V5 katsayı dağılımı her
+  satırda `candidate_not_calibrated` (Final) / texture-arm etiketi —
+  dağılım ≠ kalibre katsayı; V6 non-claims (R_curv annihilation yarıçapı
+  DEĞİL, H1 yalnız tanısal, Gate 5 = NOT MET).
+- Bağlayıcı kararlar (kullanıcı 2026-12-18) uygulandı: H1 = "güçlü biçimde
+  desteklenen tanısal hipotez"; Formation/Early = ayrı doku araştırma kolu
+  (silinmedi); Final = aday, "nihai fiziksel kalibrasyon" DENMEDİ (G-D1 +
+  box-lock açık); fiziksel katsayı kalibrasyonuna aceleyle geçilmedi.
