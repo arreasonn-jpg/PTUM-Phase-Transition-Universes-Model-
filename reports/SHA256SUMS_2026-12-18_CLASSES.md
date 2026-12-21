@@ -332,3 +332,6 @@ Gelecekte yeniden üretim: `rebuild_stage1_summaries.py` / `rebuild_stage2_summa
   kurtarma sonrası yeniden geçti. `pilot_npz/` local-only yitti (Tier-2
   absent; Adım-6 15/15 kaydı commit'li kanıt olarak duruyor) — Adım-7
   arşivsiz çalışır (tasarım gereği).
+- CI (Adım-7, tier-3 kayıt): `50755031510` **completed success** (11m10s,
+  `gh run list` ile doğrulandı) — arşivsiz checkout'ta kod/test; ham npz
+  yeniden-doğrulaması DEĞİL (Tier-2 ayrı, yukarıda).
