@@ -532,6 +532,12 @@ def v4_cwall_normalization(runs: dict, sources: list[dict], gates: dict,
                                "reason": "no_source_entry"})
             continue
         npz_path = repo_root / source["npz_path"]
+        if not npz_path.is_file():
+            # Archives are LOCAL ONLY (gitignored; design §INPUT) — a
+            # CI checkout legitimately has none. Recorded, never crashed.
+            npz_checks.append({"label": label, "ok": False,
+                               "reason": "npz_missing_local_only"})
+            continue
         digest = sha256_file(npz_path)
         sha_ok = digest == source["npz_sha256"]
         record = runs[label]

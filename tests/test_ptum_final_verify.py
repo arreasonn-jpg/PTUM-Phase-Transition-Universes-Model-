@@ -199,10 +199,22 @@ def test_v1_mirror_exact_vs_stored_gates(real_evidence: dict) -> None:
 
 
 def test_v4_internal_consistency(real_evidence: dict) -> None:
-    assert real_evidence["consistency"]["V4_ok"] is True
     v4 = real_evidence["V4_cwall_normalization"]
     assert len(v4["npz_checks"]) == 15
-    assert all(c.get("ok") for c in v4["npz_checks"])
+    ok = [c for c in v4["npz_checks"] if c.get("ok")]
+    missing = [c for c in v4["npz_checks"]
+               if c.get("reason") == "npz_missing_local_only"]
+    if missing:
+        # CI-like checkout: archives are LOCAL ONLY (gitignored) — recorded
+        # as missing, never crashed; full internal checks need the archives.
+        assert not ok, "partial npz presence must not mix with missing"
+        assert all(c.get("reason") == "npz_missing_local_only"
+                   for c in missing)
+        assert v4["internal_consistency"]["n_cwall"] == 0
+    else:
+        assert real_evidence["consistency"]["V4_ok"] is True
+        assert len(ok) == 15
+        assert v4["internal_consistency"]["max_rel_cwall_recompute"] <= 1e-12
     assert "OPEN" in v4["cosmological_normalization"]
 
 
