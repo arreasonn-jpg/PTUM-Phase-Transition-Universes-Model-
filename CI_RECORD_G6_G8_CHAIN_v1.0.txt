@@ -1,0 +1,22 @@
+PTUM G6/G8 INDEPENDENT PHYSICAL CHAIN VALIDATION v1.0 — CI RECORD
+================================================================
+Date: 2026-12-18 (UTC)
+Repo: arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-
+Branch (PR #36 head): arena/1663d800-ptum-phase-transition-universe
+
+Push 1 (evidence): 8fffd03..7f69a9e (fast-forward, no force)
+  files: 5 scripts + 6 validation JSONs (incl. MATURITY_REASSESSMENT_v1.1 md/json)
+         + 3 raw runs JSONs (validation/g6_g8_chain/) = 15 files
+  regression (pre-push, local): pytest -q tests/ -> 687 passed, 3 skipped,
+         0 failed, 209.47s
+  CI run: 51437567290  head=7f69a9e5b369df3c57939e9e3478f79de6ce72d2
+  result: completed / success
+
+Push 2 (report+manifest+this record): 7f69a9e..525268b (fast-forward)
+  files: PTUM_G6_G8_INDEPENDENT_PHYSICAL_CHAIN_AUDIT_v1.0.md,
+         SHA256_MANIFEST_G6_G8_CHAIN_v1.0.txt, CI_RECORD_G6_G8_CHAIN_v1.0.txt
+  CI run: 51441022814  head=525268b7
+  result: completed / success
+
+PR status: OPEN, merged=false (no merge/close performed this phase)
+Boundaries: Gate5 NOT MET; Stage5 CLOSED; no gate elevation

@@ -1,0 +1,311 @@
+{
+ "schema": "ptum.stage1_solver_convergence/v1",
+ "generated_utc": "2026-12-23T18:50:11Z",
+ "new_simulation_run": true,
+ "new_outputs_directory": "validation/solver_convergence_runs",
+ "fixed_parameters": {
+  "V0_GeV4": 1e+60,
+  "n_cells": 12,
+  "box_size_over_mu": 8.0,
+  "seed": 11,
+  "phi_over_phi_c": 1.1,
+  "phi_dot_over_mu_phi_c": 0.0,
+  "tau_span": [
+   0.0,
+   20.0
+  ],
+  "max_rhs_evaluations": 400000,
+  "method": "DOP853",
+  "bias_over_mu3": 0.0,
+  "regeneration_key": "seed=11|n=12|L=8.0|phi_i=1.1|phidot_i=0.0",
+  "M_PL_GeV_reduced": 2.435e+18,
+  "metric_signature": "(-+++)"
+ },
+ "mu_GeV": 1410673597966.5815,
+ "runs": {
+  "ref81": {
+   "config": {
+    "rtol": 1e-07,
+    "atol": 1e-09,
+    "n_output_points": 81
+   },
+   "npz": "validation/solver_convergence_runs/ref81.npz",
+   "npz_sha256": "f519ef710018d1f872d15cff5399b4a55f50fde0edff6152d8394bfaf8d251ad",
+   "wall_seconds": 2.5,
+   "rhs_evaluations": 2021,
+   "success": true,
+   "metrics": {
+    "friedmann_max_rel": 4.62549966004522e-16,
+    "continuity_trap_max_rel": 1.4181704353814642e-05,
+    "expansion_max_rel": 1.7948831864579694e-05,
+    "raychaudhuri_integral_max_rel": 7.434785930600809e-06,
+    "min_rho": 1.4579991676406318e+58,
+    "min_a": 1.0,
+    "min_H": 0.020295161281108764,
+    "tau_c": 8.258389368804828,
+    "tau_Q": 0.45538374663118497,
+    "formation_tau": 13.75,
+    "settled_vev_sq_GeV2": 4.225332840290773e+26
+   }
+  },
+  "tight81": {
+   "config": {
+    "rtol": 1e-09,
+    "atol": 1e-11,
+    "n_output_points": 81
+   },
+   "npz": "validation/solver_convergence_runs/tight81.npz",
+   "npz_sha256": "5affb2e71ac8bad7b8183c8e2021f8684b95fc097094d62feaa18dea7b17da99",
+   "wall_seconds": 3.5,
+   "rhs_evaluations": 3449,
+   "success": true,
+   "metrics": {
+    "friedmann_max_rel": 3.486356148545256e-16,
+    "continuity_trap_max_rel": 1.4181704353945703e-05,
+    "expansion_max_rel": 1.7948831865430962e-05,
+    "raychaudhuri_integral_max_rel": 7.434785930610698e-06,
+    "min_rho": 1.4579991676406564e+58,
+    "min_a": 1.0,
+    "min_H": 0.020295161281108937,
+    "tau_c": 8.258389368804828,
+    "tau_Q": 0.45538374663118497,
+    "formation_tau": 13.75,
+    "settled_vev_sq_GeV2": 4.225332760007616e+26
+   }
+  },
+  "loose81": {
+   "config": {
+    "rtol": 1e-05,
+    "atol": 1e-07,
+    "n_output_points": 81
+   },
+   "npz": "validation/solver_convergence_runs/loose81.npz",
+   "npz_sha256": "c9b7b16f4b9fd7208d76db0835f18da135e8574e3c2d61d9ad0108694fb0697d",
+   "wall_seconds": 1.5,
+   "rhs_evaluations": 1241,
+   "success": true,
+   "metrics": {
+    "friedmann_max_rel": 4.251509390300912e-16,
+    "continuity_trap_max_rel": 1.4181704339584995e-05,
+    "expansion_max_rel": 1.794883197801637e-05,
+    "raychaudhuri_integral_max_rel": 7.4347859246343884e-06,
+    "min_rho": 1.4579991676360563e+58,
+    "min_a": 1.0,
+    "min_H": 0.020295161281076925,
+    "tau_c": 8.258389368804874,
+    "tau_Q": 0.4553837466311781,
+    "formation_tau": 13.75,
+    "settled_vev_sq_GeV2": 4.2253472643172096e+26
+   }
+  },
+  "ref161": {
+   "config": {
+    "rtol": 1e-07,
+    "atol": 1e-09,
+    "n_output_points": 161
+   },
+   "npz": "validation/solver_convergence_runs/ref161.npz",
+   "npz_sha256": "116a795b864517e6ab574c33601e3cbe09b0f9a8c035ebc1d6d487ffa612fb89",
+   "wall_seconds": 2.8,
+   "rhs_evaluations": 2183,
+   "success": true,
+   "metrics": {
+    "friedmann_max_rel": 4.62549966004522e-16,
+    "continuity_trap_max_rel": 3.5455659670874e-06,
+    "expansion_max_rel": 4.487233604464485e-06,
+    "raychaudhuri_integral_max_rel": 1.8587792603974616e-06,
+    "min_rho": 1.4579991676406318e+58,
+    "min_a": 1.0,
+    "min_H": 0.020295161281108764,
+    "tau_c": 8.258418851282364,
+    "tau_Q": 0.458478433223824,
+    "formation_tau": 13.625,
+    "settled_vev_sq_GeV2": 4.2255140010643294e+26
+   }
+  },
+  "tight161": {
+   "config": {
+    "rtol": 1e-09,
+    "atol": 1e-11,
+    "n_output_points": 161
+   },
+   "npz": "validation/solver_convergence_runs/tight161.npz",
+   "npz_sha256": "e508749f2ce267ff70d6bc5ab563f3d8d064ecc846adf15ab892b6c4c661e370",
+   "wall_seconds": 4.2,
+   "rhs_evaluations": 3686,
+   "success": true,
+   "metrics": {
+    "friedmann_max_rel": 4.449036305309877e-16,
+    "continuity_trap_max_rel": 3.5455659672296966e-06,
+    "expansion_max_rel": 4.487233605315741e-06,
+    "raychaudhuri_integral_max_rel": 1.8587792604073507e-06,
+    "min_rho": 1.4579991676406564e+58,
+    "min_a": 1.0,
+    "min_H": 0.020295161281108937,
+    "tau_c": 8.258418851282364,
+    "tau_Q": 0.458478433223824,
+    "formation_tau": 13.625,
+    "settled_vev_sq_GeV2": 4.2255139264881046e+26
+   }
+  }
+ },
+ "archived_reference": {
+  "path": "reports/kz_stage1/quench_start_1p10.npz",
+  "sha256": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+  "metrics": {
+   "friedmann_max_rel": 4.62549966004522e-16,
+   "continuity_trap_max_rel": 1.4181704353814642e-05,
+   "expansion_max_rel": 1.7948831864579694e-05,
+   "raychaudhuri_integral_max_rel": 7.434785930600809e-06
+  }
+ },
+ "pairwise_trajectory_max_rel_diffs": {
+  "T4_ref81_vs_archived": {
+   "rho_total": 0.0,
+   "H_over_mu": 0.0,
+   "scale_factor": 0.0,
+   "Phi_mean": 0.0,
+   "psi_variance": 0.0
+  },
+  "T1_tight81_vs_ref81": {
+   "rho_total": 1.7752657064397166e-14,
+   "H_over_mu": 9.004825742269524e-15,
+   "scale_factor": 9.781589747486615e-16,
+   "Phi_mean": 1.4175669374728265e-15,
+   "psi_variance": 1.4409170116844263e-07
+  },
+  "T1_loose81_vs_ref81": {
+   "rho_total": 3.1382428040153073e-12,
+   "H_over_mu": 1.5688032352674601e-12,
+   "scale_factor": 1.1765381137315502e-13,
+   "Phi_mean": 2.2682038246613978e-13,
+   "psi_variance": 2.2118711327375597e-05
+  },
+  "T3_ref161_vs_ref81": {
+   "rho_total": 0.0,
+   "H_over_mu": 0.0,
+   "scale_factor": 0.0,
+   "Phi_mean": 0.0,
+   "psi_variance": 0.0
+  },
+  "tight161_vs_ref161": {
+   "rho_total": 1.7752657064397166e-14,
+   "H_over_mu": 9.004825742269524e-15,
+   "scale_factor": 9.806931625663477e-16,
+   "Phi_mean": 1.4260094301572752e-15,
+   "psi_variance": 1.829022123904767e-07
+  },
+  "tight161_vs_tight81": {
+   "rho_total": 0.0,
+   "H_over_mu": 0.0,
+   "scale_factor": 0.0,
+   "Phi_mean": 0.0,
+   "psi_variance": 0.0
+  }
+ },
+ "thresholds_predefined": {
+  "T1_monotonic": "d(tight81,ref81) <= d(loose81,ref81) per series",
+  "T2_tight_stability_max_rel": 0.0001,
+  "T3_grid_effect_max_rel": 0.0001,
+  "T4_archived_repro_max_rel": 1e-08,
+  "T5_residual_tight_over_ref_max": 2.0,
+  "T5_friedmann_max": 1e-09,
+  "T6_positivity": "min rho,a,H > 0",
+  "T7_settled_vev_sq_rel": 0.0001,
+  "T7_tau_abs": 0.25
+ },
+ "checks": {
+  "T1_tolerance_monotonicity": {
+   "pass": true,
+   "detail": {
+    "rho_total": true,
+    "H_over_mu": true,
+    "scale_factor": true
+   }
+  },
+  "T2_tight_stability": {
+   "pass": true,
+   "detail": {
+    "rho_total": true,
+    "H_over_mu": true,
+    "scale_factor": true,
+    "Phi_mean": true
+   }
+  },
+  "T3_grid_effect_separated": {
+   "pass": true,
+   "detail": {
+    "rho_total": 0.0,
+    "H_over_mu": 0.0,
+    "scale_factor": 0.0
+   }
+  },
+  "T4_archived_reproduction": {
+   "pass": true,
+   "detail": {
+    "rho_total": 0.0,
+    "H_over_mu": 0.0,
+    "scale_factor": 0.0,
+    "Phi_mean": 0.0,
+    "psi_variance": 0.0
+   }
+  },
+  "T5_residual_stability": {
+   "pass": true,
+   "detail": {
+    "continuity_trap_max_rel": true,
+    "raychaudhuri_integral_max_rel": true,
+    "expansion_max_rel": true,
+    "friedmann_all_runs": true
+   }
+  },
+  "T6_positivity": {
+   "pass": true,
+   "detail": {
+    "ref81": true,
+    "tight81": true,
+    "loose81": true,
+    "ref161": true,
+    "tight161": true
+   }
+  },
+  "T7_formation_observables": {
+   "pass": true,
+   "detail": {
+    "settled_vev_sq_rel": 1.9000433739963328e-08,
+    "tau_c_abs": 0.0,
+    "formation_tau_abs": 0.0
+   }
+  }
+ },
+ "all_checks_pass": true,
+ "status": "VALIDATED (numerical layer)",
+ "not_tested": [
+  {
+   "item": "solver family (Radau/implicit)",
+   "reason": "run_twofield_lattice_waterfall hardwires DOP853 (no method kwarg)",
+   "recipe": "add method parameter + cross-solver Stage-1 test; compare same-IC orbits",
+   "status": "NOT_SUPPORTED_BY_SOLVER -> NOT_TESTED"
+  },
+  {
+   "item": "field-equation residuals / energy-transfer closure / moving-minimum balance",
+   "reason": "require RHS re-evaluation or internal steps; stored output arrays insufficient",
+   "recipe": "rerun with record_internal_steps/dense output and re-evaluate RHS",
+   "status": "NOT_TESTED"
+  },
+  {
+   "item": "looser-than-1e-5 / tighter-than-1e-9 tolerance trend",
+   "reason": "bounds fixed by predefined design",
+   "recipe": "extend RUNS table",
+   "status": "NOT_TESTED"
+  }
+ ],
+ "interpretation": "PROVISIONAL/VALIDATED numerical-engineering evidence only; Gate 5 unchanged (NOT MET); no archived file touched.",
+ "timings_seconds": {
+  "ref81": 2.5,
+  "tight81": 3.5,
+  "loose81": 1.5,
+  "ref161": 2.8,
+  "tight161": 4.2
+ }
+}

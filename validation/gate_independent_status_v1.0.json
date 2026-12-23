@@ -1,0 +1,206 @@
+{
+ "schema": "ptum.gate_independent_status/v1",
+ "generated_utc": "2026-12-23T15:28:41Z",
+ "based_on_commit": "358bf93dfe5f9a2d606d3cb0fcf6feee226d2e67",
+ "rule": "a gate advances ONLY with new independent evidence; test PASS alone never advances a gate",
+ "gates": [
+  {
+   "gate": 1,
+   "v1_0_status": "MET (classical tree-level EFT)",
+   "independent_evidence_this_phase": [
+    "(-+++) signature re-checked in this worktree; main.tex sha256 09ff87cc... recorded",
+    "M_PL=2.435e18 pinned by test"
+   ],
+   "independent_status_now": "MET (unchanged; conventions re-pinned)",
+   "still_not_met": [],
+   "next_independent_test": []
+  },
+  {
+   "gate": 2,
+   "v1_0_status": "PARTIAL",
+   "independent_evidence_this_phase": [
+    "INDEPENDENT_ANALYTIC calibration: checker vs closed-form radiation solution (~1e-16)",
+    "method-sensitivity study: trap/simpson/subsample/boundary/resolution/seed on 7 archived NPZ",
+    "FD causal correction: startup transient, not oscillation undersampling"
+   ],
+   "independent_status_now": "PARTIAL — numerical closure now method-robustness-supported (PROVISIONAL); physics layer unchanged",
+   "still_not_met": [
+    "quantum/Hadamard seed",
+    "metric perturbations",
+    "independent H measurement (H is algebraic from rho)"
+   ],
+   "next_independent_test": [
+    "independent Friedmann check from a non-algebraic H source (would require new data or external code)"
+   ]
+  },
+  {
+   "gate": 3,
+   "v1_0_status": "PARTIAL",
+   "independent_evidence_this_phase": [
+    "sector-current cancellation re-classified: algebraic-by-construction + negative control (INDEPENDENT_ALGEBRAIC, construction caveat)",
+    "dt/tolerance convergence order>1.3 retained as INDEPENDENT_NUMERICAL"
+   ],
+   "independent_status_now": "PARTIAL (unchanged)",
+   "still_not_met": [
+    "independent derivation-vs-derivation of full SM Hilbert tensor",
+    "SM dynamical evolution"
+   ],
+   "next_independent_test": [
+    "second, independently written current derivation compared term-by-term (sympy available only locally, CI-skipped)"
+   ]
+  },
+  {
+   "gate": 4,
+   "v1_0_status": "MET (homogeneous background)",
+   "independent_evidence_this_phase": [
+    "cross-solver Radau<->DOP853 evidence located in test_ptum_consistency (pre-existing, re-classified)"
+   ],
+   "independent_status_now": "MET (unchanged)",
+   "still_not_met": [],
+   "next_independent_test": []
+  },
+  {
+   "gate": 5,
+   "v1_0_status": "NOT MET",
+   "independent_evidence_this_phase": [
+    "measurement-independence audit: xi family registry (xi_geom=H*R_curv, xi_eff=1/sqrt|m_eff^2|, xi_spec=2pi/k_peak, C_wall=A/H) — separation enforced by tests",
+    "coarea vs analytic planes: INDEPENDENT_ANALYTIC (pre-existing, re-classified)",
+    "GAP: coarea vs dual-area same-field cross-check ABSENT",
+    "A and R_curv share coarea weights (declared design) — not mutually independent"
+   ],
+   "independent_status_now": "NOT MET (unchanged; no new physical evidence)",
+   "still_not_met": [
+    "spontaneous KZ network at cosmological bias",
+    "continuum C_wall (A/V no plateau)",
+    "annihilation before BBN"
+   ],
+   "next_independent_test": [
+    "Stage-5 3D network experiment (CLOSED; needs explicit approval)",
+    "same-field coarea vs dual-area cross-check (code-level, safe, backlog)"
+   ]
+  },
+  {
+   "gate": 6,
+   "v1_0_status": "NOT MET",
+   "independent_evidence_this_phase": [
+    "relic budget dilution linearity: INDEPENDENT_ANALYTIC (exact x2)",
+    "k-grid convergence 16/32/64: INDEPENDENT_NUMERICAL",
+    "3D-lattice vs Hartree cross-implementation comparison: INDEPENDENT_NUMERICAL (inside producer)",
+    "Wronskian/energy diagnostics re-classified SAME_IMPL (producer-internal)"
+   ],
+   "independent_status_now": "NOT MET (unchanged)",
+   "still_not_met": [
+    "thermalization/entropy dilution",
+    "rescattering",
+    "independent absolute Omega"
+   ],
+   "next_independent_test": [
+    "independent Boltzmann evolution with thermalization (backlog; new computation)"
+   ]
+  },
+  {
+   "gate": 7,
+   "v1_0_status": "NOT MET",
+   "independent_evidence_this_phase": [
+    "attractor definition/basin/stability review (Audit report G7 section): no analytic proof exists in repo; nogo w_exc in [-2/3,0] bounds retained",
+    "proxy-fluid analytic targets (w=1/3, c_s^2=1/3) are INDEPENDENT_ANALYTIC but only for controlled classical oscillators"
+   ],
+   "independent_status_now": "NOT MET (unchanged)",
+   "still_not_met": [
+    "quantum seed",
+    "UV/backreaction",
+    "perturbative stability of a realized attractor",
+    "basin of attraction under IC variation"
+   ],
+   "next_independent_test": [
+    "IC-ensemble attractor basin scan + linear perturbation analysis (new simulation; backlog)"
+   ]
+  },
+  {
+   "gate": 8,
+   "v1_0_status": "PARTIAL",
+   "independent_evidence_this_phase": [
+    "g* asymptotes external constants: INDEPENDENT_ANALYTIC",
+    "entropy conservation re-classified SAME_IMPL (circular: same s(T))",
+    "wilson_coefficients_derived=False pinned; T_var ABSENT from repo (brief concern N/A)"
+   ],
+   "independent_status_now": "PARTIAL (unchanged)",
+   "still_not_met": [
+    "thermal blocking/enhance",
+    "inverse processes",
+    "lattice-QCD EOS",
+    "Wilson widths not RG-integrated"
+   ],
+   "next_independent_test": [
+    "independent thermal chain (Boltzmann) with blocking (backlog)"
+   ]
+  },
+  {
+   "gate": 9,
+   "v1_0_status": "NOT MET",
+   "independent_evidence_this_phase": [
+    "fresh inventory run: 5/9 present (missing configs/likelihoods/chains/rerun)",
+    "production R-1=0.39-0.78 re-confirmed from repro notes line 41 — UNCONVERGED, no physics extracted",
+    "MCMC verifier re-classified SYNTHETIC tool-validation only"
+   ],
+   "independent_status_now": "NOT MET (unchanged)",
+   "still_not_met": [
+    "published YAML+likelihoods+chains",
+    "converged production chains",
+    "independent posterior rerun"
+   ],
+   "next_independent_test": [
+    "third-party Cobaya/CLASS rerun once configs/chains are published (needs external data)"
+   ]
+  },
+  {
+   "gate": 10,
+   "v1_0_status": "PARTIAL",
+   "independent_evidence_this_phase": [
+    "clean worktree+venv+pinned deps fresh full run (baseline 668/3; final re-run at commit)",
+    "archive SHA256SUMS 66/66 re-verified at audit start",
+    "previous deliverable hashes ALL_OK (manifest recheck)",
+    "fresh NPZ consumption by independent convergence script",
+    "latex-build: CI job evidence (not re-run locally)"
+   ],
+   "independent_status_now": "PARTIAL (unchanged) — test-suite clean-room reproduced; full chain NOT",
+   "still_not_met": [
+    "raw->figure regeneration (NO figure scripts in repo — gap)",
+    "full scientific pipeline clean-room (CLASS build, Cobaya)",
+    "solver-tolerance reproduction of archived runs (NOT_TESTED)"
+   ],
+   "next_independent_test": [
+    "figure provenance scripts or figure-by-figure regeneration records (backlog)"
+   ]
+  }
+ ],
+ "gates_advanced_this_phase": [],
+ "gates_not_met_unchanged": [
+  5,
+  6,
+  7,
+  9
+ ],
+ "gates_partial_unchanged": [
+  2,
+  3,
+  8,
+  10
+ ],
+ "new_independent_evidence_summary": {
+  "INDEPENDENT_ANALYTIC_added": [
+   "checker vs closed-form radiation solution",
+   "relic dilution linearity (re-classified)",
+   "g* external anchors (re-classified)",
+   "coarea closed-form (re-classified)"
+  ],
+  "INDEPENDENT_NUMERICAL_added": [
+   "method-sensitivity convergence study (trap/simpson/subsample/boundary/resolution/seed)",
+   "k-grid convergence (re-classified)",
+   "Radau-DOP853 cross-solver (re-classified located)"
+  ],
+  "corrections": [
+   "v1.0 FD undersampling attribution -> startup transient (C9)"
+  ]
+ }
+}

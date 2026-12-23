@@ -1,0 +1,191 @@
+{
+ "schema": "ptum.g6_g8_transfer_audit/v1",
+ "generated_utc": "2026-12-23T19:50:38Z",
+ "static_import_graph": {
+  "ptum_thermal_history.py": {
+   "imports_g6_modules": [],
+   "mentions_g6_output_ids": [],
+   "sha256": "f0d960fcfad9d91a5bf4b8de98c2e40b9349ce279f6d8637727addd75d54e4db"
+  },
+  "ptum_reheating.py": {
+   "imports_g6_modules": [],
+   "mentions_g6_output_ids": [],
+   "sha256": "667f76a31b28c4b7f6886d62813768cf9ba9c3d634251064a15d111b5cd1ba6b"
+  },
+  "ptum_reheating_history.py": {
+   "imports_g6_modules": [],
+   "mentions_g6_output_ids": [],
+   "sha256": "ad922137af86377c66ad7fab3a514069eb668d0bee579adcb542bdbf1426824a"
+  },
+  "ptum_resonance_relic.py": {
+   "imports_g8_modules": [],
+   "sha256": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7"
+  },
+  "ptum_gate6_preheating_3d.py": {
+   "imports_g8_modules": [],
+   "sha256": "9e96b34a58fd246885532716ac912004e980bcc172b66001860076f1cfc847b0"
+  },
+  "ptum_floquet.py": {
+   "imports_g8_modules": [],
+   "sha256": "6784c05c9f6b76c8cfd98346f3cfe4e0f4890722c7cabdbb2307f0316c7a2a5f"
+  },
+  "ptum_adiabatic_band_audit.py": {
+   "imports_g8_modules": [],
+   "sha256": "b92a26043702edbbf76736035970d8f60de4cd1478ba55434b48c0b18b4d86c0"
+  }
+ },
+ "transfer_links": [
+  {
+   "quantity": "n_chi_comoving_final",
+   "g8_consumers": [],
+   "status": "MISSING",
+   "note": "no code path carries this G6 output into any Gate 8 input"
+  },
+  {
+   "quantity": "omega_chi_h2",
+   "g8_consumers": [],
+   "status": "MISSING",
+   "note": "no code path carries this G6 output into any Gate 8 input"
+  },
+  {
+   "quantity": "chi_energy_fraction_final",
+   "g8_consumers": [],
+   "status": "MISSING",
+   "note": "no code path carries this G6 output into any Gate 8 input"
+  },
+  {
+   "quantity": "relic_contours",
+   "g8_consumers": [],
+   "status": "MISSING",
+   "note": "no code path carries this G6 output into any Gate 8 input"
+  },
+  {
+   "quantity": "dilution_factor_after_end",
+   "g8_consumers": [],
+   "status": "MISSING",
+   "note": "no code path carries this G6 output into any Gate 8 input"
+  },
+  {
+   "quantity": "n_k_final",
+   "g8_consumers": [],
+   "status": "MISSING",
+   "note": "no code path carries this G6 output into any Gate 8 input"
+  },
+  {
+   "quantity": "temperature_reh_gev (G8-computed) -> G6 relic budget",
+   "g8_consumers": [],
+   "status": "MISSING (G6 takes it as EXTERNAL caller argument)",
+   "note": "compute_relic_abundance_budget(temperature_reh_gev=...) has no caller inside the repo wiring it to integrate_thermal_reheating_history output; any shared number would be a MANUAL copy",
+   "source_line": 382
+  }
+ ],
+ "headline": "G6->G8 automatic data transfer: MISSING (0 links); any shared number would be a MANUAL copy and is classified MANUAL/MISSING",
+ "stale_doc_reference": {
+  "claimed_file": "ptum_gate6_reheating.py",
+  "claimed_in": "PTUM_NUMERICAL_TECHNICAL_VALIDATION_CONSOLIDATED_v1.0.md",
+  "exists_in_worktree": false,
+  "status": "STALE_DOC_REFERENCE",
+  "note": "file never existed in this tree or origin/main history; the older consolidated report's evidence list is wrong on this entry"
+ },
+ "intra_g8_recomputations": {
+  "t_at_h_eq_gamma_vs_analytic": {
+   "class": "IN (own bisection inversion + f_r=1-e^(-1/2) identity)",
+   "rows": [
+    {
+     "log10_gamma": -22.0,
+     "t_at_h_eq_gamma_producer": 0.011598411173155314,
+     "t_analytic_this_phase": 0.01186071256753312,
+     "rel_diff": 0.02211514636108928,
+     "g_star_at_t": 10.750000057946869
+    },
+    {
+     "log10_gamma": -16.0,
+     "t_at_h_eq_gamma_producer": 6.892402667996824,
+     "t_analytic_this_phase": 6.889466163748362,
+     "rel_diff": 0.0004262310284522878,
+     "g_star_at_t": 94.43220152496083
+    },
+    {
+     "log10_gamma": -8.0,
+     "t_at_h_eq_gamma_producer": 63955.59309342502,
+     "t_analytic_this_phase": 66814.53144606232,
+     "rel_diff": 0.042789170121551284,
+     "g_star_at_t": 106.74999999583123
+    }
+   ]
+  },
+  "scan_implied_abs_C": {
+   "log10_gamma": -22.0,
+   "implied_abs_C_producer": 2.182329970030667e-12,
+   "implied_abs_C_independent": 2.182329970030667e-12,
+   "rel_diff": 0.0,
+   "unit_width_recomputed": 20.99709272994759,
+   "class": "IN (independent re-implementation of the documented width formula)"
+  }
+ },
+ "g8_input_provenance": [
+  {
+   "quantity": "initial_condensate_density_gev4 (rho_c0)",
+   "classification": "EXTERNAL",
+   "value": "caller (audit benchmark rho0=1e48)",
+   "source": "ptum_thermal_history.py",
+   "line": 103,
+   "note": "not produced by any Gate 6 output"
+  },
+  {
+   "quantity": "decay_width_gev (Gamma)",
+   "classification": "EXTERNAL",
+   "value": "caller / BBN scan grid (10^log10Gamma); optionally traced to chiral_dimension_five_three_body_width(|C|,M,Lambda) with EXTERNAL Wilson coefficient",
+   "source": "ptum_thermal_history.py",
+   "line": 104,
+   "note": "wilson_coefficients_derived=False policy in scan"
+  },
+  {
+   "quantity": "condensate_equation_of_state (w_c)",
+   "classification": "EXTERNAL",
+   "value": "caller (audit: 1/3)",
+   "source": "ptum_thermal_history.py",
+   "line": 107,
+   "note": "chosen, not derived"
+  },
+  {
+   "quantity": "g_*(T), g_*s(T)",
+   "classification": "CALIBRATED",
+   "value": "smooth tanh step parameterization hitting standard asymptotes 106.75 -> 3.363 / 3.909 (module docstring)",
+   "source": "ptum_thermal_history.py",
+   "line": 44,
+   "note": "calibrated to standard limits, NOT a lattice-QCD EOS table"
+  },
+  {
+   "quantity": "reduced_planck_mass_gev",
+   "classification": "EXTERNAL",
+   "value": "2.435e18 (reduced)",
+   "source": "ptum_reheating.py",
+   "line": 24,
+   "note": "standard constant"
+  },
+  {
+   "quantity": "minimum_bbn_temperature_gev",
+   "classification": "EXTERNAL",
+   "value": "5.0e-3",
+   "source": "ptum_reheating.py",
+   "line": 25,
+   "note": "standard bound"
+  },
+  {
+   "quantity": "thermal blocking / inverse processes / quasiparticle masses",
+   "classification": "MISSING",
+   "value": "not implemented",
+   "source": "ptum_thermal_history.py",
+   "line": 21,
+   "note": "recorded open in module docstring; not faked"
+  }
+ ],
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "pr36": "OPEN",
+  "gate6": "NOT MET (unchanged)",
+  "gate8": "PARTIAL (unchanged)"
+ }
+}

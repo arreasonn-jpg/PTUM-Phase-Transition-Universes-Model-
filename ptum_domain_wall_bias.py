@@ -24,7 +24,10 @@ def quartic_wall_bias_audit(
     The planar kink tension at J=0 is σ = 2 sqrt(2 λ) v³ / 3.
     A scaling estimate rho_wall = C_wall σ H gives
     H_dom = C_wall σ/(3 Mbar_Pl²), while pressure/tension balance gives
-    H_ann ≈ ΔV/σ. Requiring annihilation before both domination and the
+    H_ann ≈ ΔV/σ — a reference estimate at the characteristic curvature
+    R ~ H^-1 (ξ = 1); the general form is H_ann ~ ξ ΔV/σ with the network
+    curvature parameter ξ, which is not C_wall and is not measured here.
+    Requiring annihilation before both domination and the
     supplied BBN epoch yields ΔV_min = σ max(H_BBN, H_dom).
 
     The returned validity flag checks both the supplied bias and the

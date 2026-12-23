@@ -1,0 +1,100 @@
+{
+ "schema": "ptum.maturity_reassessment/v1.1",
+ "generated_utc": "2026-12-18T00:00:00Z",
+ "base_documents": {
+  "gate_matrix": {
+   "path": "validation/PTUM_VALIDATION_GATE_MATRIX_v1.0.json",
+   "sha256": "c7d1ba357ff4c032c8fc8576d8b56f9a358728f46b31d42cbbe6ef4320aca966"
+  },
+  "prior_reassessment": "validation/MATURITY_REASSESSMENT_v1.0.md",
+  "companion_md": "validation/MATURITY_REASSESSMENT_v1.1.md"
+ },
+ "framework": {
+  "formula": "E1 tests exist and pass; E2 evidence archived+hashed; E3 reproduced locally with source record; E4 independent check present; score = points/(10*4)*100",
+  "strict_rules": [
+   "E4 counts only claim-level independent checks (IA / independent-implementation class)",
+   "SAME_IMPL reruns, tooling, structural audits, algebraic-by-construction identities even with negative controls are not E4",
+   "test-count increase never raises maturity by itself",
+   "gate acceptance statuses untouched by maturity scoring"
+  ]
+ },
+ "g6_e4_re_adjudication": {
+  "old_basis_red": {
+   "evidence": "dilution linearity + k-grid convergence",
+   "nodeid": "tests/test_ptum_resonance_relic.py::test_expanding_resonance_grid_convergence_and_relic_budget",
+   "source_lines": "74 (dilution 74-77, k-grid 79-84)",
+   "reason": "SAME_IMPL: both controls run through the producer run_backreacting_resonance (ptum_resonance_relic.py imports math/typing/numpy/scipy only); no external reference; self-convergence is numerical hygiene, not independence",
+   "verdict": "RED (recorded, not counted)"
+  },
+  "substitute_evidence": [
+   {
+    "id": "G6-E4-A",
+    "nodeid": "tests/test_ptum_consistency.py::test_finite_band_momentum_convergence_matches_minkowski_squeezed_state_reference",
+    "source_line": 5697,
+    "controlled_quantity": "finite-band momentum-grid convergence of band-audit energy/momentum integrals: finest_relative_errors < 2e-7, finest Wronskian < 1e-12, vacuum piece removed while particle spectrum preserved, IR/UV band extensions compared, all rows finite_band_only, free_field_control_only=True, physical_PTUM_prediction=False",
+    "independence_class": "INDEPENDENT_ANALYTIC",
+    "producer_independence_degree": "reference is closed-form Minkowski squeezed-state family + adaptive scipy.quad reference inside oracle ptum_adiabatic_band_audit.py; G6 producers ptum_resonance_relic.py / ptum_gate6_preheating_3d.py are never imported by the oracle or by tests/test_ptum_consistency.py module level",
+    "common_dependencies": ["numpy", "scipy.quad", "physical constants inside oracle"],
+    "not_shared_with_producer": ["all resonance/Hartree/preheating code paths", "producer normalizations (vacuum subtraction defined by analytic 1/2*omega reference)"],
+    "reference_source": "analytic squeezed-vacuum Bogoliubov identities (omega=sqrt(k^2+m^2), beta^2=0.25^2*exp(-2k/0.8))",
+    "scope_caveat": "free_field_only; not a PTUM physical prediction",
+    "verdict": "ACCEPT"
+   },
+   {
+    "id": "G6-E4-B",
+    "nodeid": "tests/test_ptum_consistency.py::test_finite_band_minkowski_audit_keeps_the_exact_particle_spectrum",
+    "source_line": 5716,
+    "controlled_quantity": "exact analytic identities at 3 explicit momenta: Wronskian=1j (abs 2e-15), rho_bare-omega/2=omega*beta^2 (rel 2e-14), pressure=k^2*beta^2/(3omega) (rel 2e-14)",
+    "independence_class": "INDEPENDENT_ANALYTIC",
+    "producer_independence_degree": "closed-form identities only; no producer data",
+    "common_dependencies": ["numpy", "oracle formulas"],
+    "reference_source": "textbook squeezed-state identities",
+    "verdict": "ACCEPT (paired with A; guards the subtraction logic)"
+   }
+  ],
+  "note": "the substitute establishes independence of the momentum-integration/cutoff/vacuum chain as a METHOD; production-run provenance gaps (k_min sweep, raw logs, thermalization, G6->G8 link) remain MISSING in G6_INPUT_PROVENANCE_v1.0.json"
+ },
+ "gates": [
+  {"gate": 1, "points": 4, "e4_decision": "at max (unchanged)"},
+  {"gate": 2, "points": 4, "e4_decision": "AYAKTA", "nodeids": [
+    "tests/test_ptum_independent_convergence.py::test_checker_matches_closed_form_radiation_solution (line 31)",
+    "tests/test_ptum_independent_convergence.py::test_checker_detects_broken_data_negative_control (line 41)"],
+   "controlled_quantity": "Friedmann/continuity/expansion-law residuals of the Stage-1 checker against the closed-form radiation solution (all <1e-12) plus detection of a +100% unphysical jump with >= half the analytically expected excess",
+   "independence_class": "INDEPENDENT_ANALYTIC (analytic truth, not producer archived numbers); negative control rules out vacuous PASS",
+   "common_dependencies": ["ptum_independent_convergence.py", "numpy"],
+   "verdict": "KEEP"},
+  {"gate": 3, "points": 3, "e4_decision": "REJECTED (algebraic-by-construction / same-implementation; unchanged from v1.0)"},
+  {"gate": 4, "points": 4, "e4_decision": "at max (unchanged)"},
+  {"gate": 5, "points": 4, "e4_decision": "AYAKTA",
+   "nodeids": [
+    "tests/test_ptum_convergence_geometry_figure_v1.py::TestDualCoareaCrossValidation::test_surface_of_revolution_both_estimators_converge (line 98)",
+    "tests/test_ptum_convergence_geometry_figure_v1.py::TestDualCoareaCrossValidation::test_amplitude_scale_invariance (line 105)",
+    "tests/test_ptum_convergence_geometry_figure_v1.py::TestDualCoareaCrossValidation::test_archived_series_is_coarea_and_reproduces (line 111)",
+    "tests/test_ptum_convergence_geometry_figure_v1.py::TestDualCoareaCrossValidation::test_method_dependence_is_quantified_not_assumed (line 115)",
+    "tests/test_ptum_convergence_geometry_figure_v1.py::TestDualCoareaCrossValidation::test_independence_classes_declared (line 123)"],
+   "controlled_quantity": "dual/coarea estimator agreement on closed-form geometry (plane/sphere/cylinder/surface-of-revolution), scale invariance, archived-series reproduction, declared method dependence",
+   "independence_class": "analytic_truth independent (closed-form geometry); estimator_pair INDEPENDENT measurement paths (different formulas), SAME_IMPL field source (disclosed)",
+   "evidence": {"path": "validation/dual_coarea_cross_validation_v1.0.json",
+    "sha256": "dec08e5454e5ebc536a05da888873f560651a38f18b08b924e5eefcd83e2459e"},
+   "verdict": "KEEP"},
+  {"gate": 6, "points": 4, "e4_decision": "OLD BASIS RED -> SUBSTITUTE ACCEPT (see g6_e4_re_adjudication)"},
+  {"gate": 7, "points": 3, "e4_decision": "none (unchanged)"},
+  {"gate": 8, "points": 3, "e4_decision": "none (unchanged)"},
+  {"gate": 9, "points": 2.5, "e4_decision": "none (unchanged)"},
+  {"gate": 10, "points": 3.5, "e4_decision": "none (unchanged; figure reproducibility 0/18 still open)"}
+ ],
+ "score": {
+  "v1_0_base": {"points": 32.0, "percent": 80.0},
+  "v1_1_strict": {"points": 35.0, "percent": 87.5,
+   "composition": "G2+G5+G6 E4 (G3 rejected; G6 basis corrected from dilution+k-grid SAME_IMPL to finite-band oracle INDEPENDENT_ANALYTIC)"},
+  "headline_unchanged_from_v1_0": true,
+  "g6_basis_corrected": true
+ },
+ "boundaries": {
+  "gate5": "NOT MET", "stage5": "CLOSED", "pr36": "OPEN",
+  "gate6": "NOT MET", "gate7": "NOT MET", "gate9": "NOT MET",
+  "gate8": "PARTIAL (no status change)",
+  "gate_advancement": [],
+  "note": "engineering/numerical evidence maturity only; no gate status changes; production-run provenance gaps remain MISSING in G6_INPUT_PROVENANCE_v1.0.json"
+ }
+}

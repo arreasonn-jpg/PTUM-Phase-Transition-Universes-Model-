@@ -1,0 +1,42 @@
+{
+  "schema": "ptum.new_tests_independence_classes/v1",
+  "note": "Independence classes for the tests added by the numerical-convergence/geometry/figure task. Additive record: the audit-phase independence_matrix_v1.0.json is NOT modified (previous evidence immutable). Class taxonomy: IA=independent analysis, IN=independent implementation, SIMC=SAME_IMPL consistency, SF=same formula, RO=regression-only, DOC=document/structural.",
+  "test_file": "tests/test_ptum_convergence_geometry_figure_v1.py",
+  "total_new_tests": 15,
+  "classes": [
+    {
+      "class": "SIMC-with-independent-reference",
+      "tests": [
+        "TestStage1SolverConvergence::test_all_predefined_checks_pass",
+        "TestStage1SolverConvergence::test_tolerances_are_monotone_and_tight_is_stable",
+        "TestStage1SolverConvergence::test_grid_effect_isolated_from_tolerance_effect",
+        "TestStage1SolverConvergence::test_archived_configuration_reproduces_bitwise",
+        "TestStage1SolverConvergence::test_positivity_and_friedmann_on_every_run",
+        "TestStage1SolverConvergence::test_solver_family_is_recorded_as_not_tested"
+      ],
+      "rationale": "Reruns the producer's own DOP853 solver (SAME_IMPL trajectory source) under predefined tolerance/output-grid bounds; the engine additionally evaluates an INDEPENDENT analytic Friedmann residual and independent integral closures (continuity/Raychaudhuri/expansion). Reported as SIMC-with-independent-reference, never as pure IA. Gate 5 unaffected."
+    },
+    {
+      "class": "IA (calibration rows) / SIMC (archived-field rows)",
+      "tests": [
+        "TestDualCoareaCrossValidation::test_surface_of_revolution_both_estimators_converge",
+        "TestDualCoareaCrossValidation::test_amplitude_scale_invariance",
+        "TestDualCoareaCrossValidation::test_archived_series_is_coarea_and_reproduces",
+        "TestDualCoareaCrossValidation::test_method_dependence_is_quantified_not_assumed",
+        "TestDualCoareaCrossValidation::test_independence_classes_declared"
+      ],
+      "rationale": "Closed-form analytic geometry (plane/sphere/cylinder/surface-of-revolution) gives an independent truth for the estimator pair (IA). The archived-field spread rows reuse a SAME_IMPL producer field (SIMC) and measure method dependence, not absolute truth (absolute archived area = UNRESOLVED)."
+    },
+    {
+      "class": "DOC-structural",
+      "tests": [
+        "TestFigureProvenance::test_inventory_counts",
+        "TestFigureProvenance::test_all_pdfs_parse_intact_and_unchanged",
+        "TestFigureProvenance::test_pdf_presence_alone_never_counts",
+        "TestFigureProvenance::test_manuscript_coverage_gap_is_recorded"
+      ],
+      "rationale": "Structural/document audit of repository artifacts (PDF hashes, parse integrity, producer-script absence, tex citation coverage). Guards the provenance finding (0/18 reproducible); carries no physics evidence weight."
+    }
+  ],
+  "maturity_rule": "Test-count increase (+15) does NOT by itself raise maturity; E1-E4 of each affected gate are re-evaluated source-first in MATURITY_REASSESSMENT_v1.0.md."
+}

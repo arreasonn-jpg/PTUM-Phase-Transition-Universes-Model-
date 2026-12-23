@@ -1,0 +1,667 @@
+{
+ "schema": "ptum.figure_provenance/v1",
+ "generated_utc": "2026-12-23T19:06:22Z",
+ "repo_head": "aadfd2058dbb11e0308d06f96ecea702f2100da6",
+ "figures_total": 18,
+ "referenced_in_main_tex": 9,
+ "reproducible_count": 0,
+ "producer_missing_count": 18,
+ "figures": [
+  {
+   "file": "figures/PTUM_F3_proxy_fluid_vs_free_streaming_dark_radiation.pdf",
+   "bytes": 1629951,
+   "sha256": "28317ca25d1e3bcdace1f32b8b2439e79720da8be4886c763e35db5df7e14be4",
+   "creator": null,
+   "producer": "MuPDF 1.28.0",
+   "creation_date": null,
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": false,
+   "claim_caption": "",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": null,
+     "producer": "MuPDF 1.28.0"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/PTUM_F4_CMB_phase_shift_diagnostic.pdf",
+   "bytes": 42970,
+   "sha256": "5fac6104036887f43717c6bb514633cb2967a2ede58e81c680ffdba2c1cd6087",
+   "creator": "Matplotlib v3.10.8, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.8",
+   "creation_date": "D:20260614102139Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": false,
+   "claim_caption": "",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.8, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.8"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_BBN_consistency.pdf",
+   "bytes": 26961,
+   "sha256": "86236ad6aaa266390df0708b5478532e0af1c1ca6fa69cd04a05da417f750824",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260516101655Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": false,
+   "claim_caption": "",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_DE_viable_region.pdf",
+   "bytes": 494465,
+   "sha256": "5e631f3d6a9d98670c20e1e95e0f1a6b8872191c939bf7f2793871586137bae3",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260515152013Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": true,
+   "claim_caption": "Viable-region scan of the PTUM dark-energy sector. Left: best achievable \\(\\log_{10}(1+w_{\\rm DE})\\) in the \\((\\kappa,\\lambda_{\\rm res})\\) plane. Right: corresponding optimal field value \\(\\Phi_{\\rm res}\\). The wide viable region shows that near-\\(\\Lambda\\) behavior is not confined to a fine-tuned point. \\emph{(Analytic scan, author-reported; script pending release.)}",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "ptum_de_scan_reconstruction.py",
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_PTUM_creation_scale.pdf",
+   "bytes": 22063,
+   "sha256": "e733c08e756e48fd52354bae7deea5209f40b45fcba349d8bce5fa719ffecca1",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260515154133Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": true,
+   "claim_caption": "Characteristic PTUM creation scales inferred from the observed scalar amplitude. The PTUM creation event lies in a GUT-adjacent energy band, well below the Planck scale.",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_eft_validity.pdf",
+   "bytes": 24405,
+   "sha256": "1202c4c5d9032aaeb32e221aa69ca745d6dd5951a5b572752c5c5aa4cc2a0af1",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260516205751Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": false,
+   "claim_caption": "",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_exact_vs_SR_all_lambda.pdf",
+   "bytes": 22958,
+   "sha256": "e746d140f565167a3e9651038e693626ea2b68c8be43c4088e136926ed81be1d",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260516081012Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": true,
+   "claim_caption": "Comparison of exact-background and slow-roll primordial predictions across the full \\(\\lambda\\) scan. The slow-roll approximation underestimates \\(n_s\\) by \\(\\sim5\\times10^{-4}\\) and overestimates \\(r\\) by \\(\\sim1.4\\%\\), confirming its quantitative reliability for the PTUM creation sector.",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_fluid_vs_freestream.pdf",
+   "bytes": 52815,
+   "sha256": "7bbbf9f06522f3917e40fea43271b190dda0125358ec8986b9dfbf3ddd1b8459",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260516204705Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": false,
+   "claim_caption": "",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_forecast_PTUM.pdf",
+   "bytes": 34804,
+   "sha256": "d9cdfb670abc247ffce3de53a521fb1abfa8d54bbcb20efc22dda306932e04ed",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260516210229Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": true,
+   "claim_caption": "Detection capability matrix for PTUM observables with current and future experiments. Top left: tensor ratio \\(r\\) vs \\(\\lambda\\) with detector reach bands; top right: projected \\(\\Delta N_{\\rm fluid}\\) upper-limit improvement; bottom left: fluid--free-streaming phase-shift detectability; bottom right: summary detection matrix. The Current (PTUM) bar (0.330) and the matrix fiducial (\\(dN=0.33\\)) quote the earlier single-chain estimate; the pooled four-chain 95\\% limit used in the text is \\(\\Delta N_{\\rm fluid}<0.31\\). \\emph{(phenomenological forecast; the author's Fisher code is not public; ou",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_gamma_z_numerical_vs_analytic.pdf",
+   "bytes": 23783,
+   "sha256": "0cbbe34a22f1da911245e9193b47ee20c99a1ee545a6b0818a2df7b5181f9077",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260516095014Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": false,
+   "claim_caption": "",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_lensing_potential_PTUM.pdf",
+   "bytes": 42096,
+   "sha256": "887f7742bf129a74757735158270fe6847afd93e72b31459c643fa4fc844a0c2",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260516204259Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": true,
+   "claim_caption": "Fractional residuals of the CMB lensing potential power spectrum \\(C_L^{\\phi\\phi}\\) for PTUM relative to \\(\\Lambda\\)CDM. The suppression grows with \\(\\Delta N_{\\rm fluid}\\) and reaches \\(\\sim5\\%\\) at \\(L\\sim1000\\) for \\(\\Delta N=0.31\\). \\emph{(Author-reported figure; generated with the patch in \\texttt{class\\_patch/}; not regenerated here.)}",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_model_flowchart.pdf",
+   "bytes": 20197,
+   "sha256": "2fc7aa289eaa9fff26fec51061a9874d24964cbbc91f28d16f0658d0fcfde84f",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260512202207Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": false,
+   "claim_caption": "",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_multi_dN_residuals_raw.pdf",
+   "bytes": 40408,
+   "sha256": "8d9af92fc544467307077ad1d41d1c9c78d490a342c9b3358210c7ba38431c4d",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260507163137Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": true,
+   "claim_caption": "Raw CMB TT residuals (left) and matter-power residuals (right) for PTUM proxy-fluid dark radiation over \\(\\Delta N_{\\rm fluid}=0.01\\)--\\(0.20\\). The response scales approximately linearly with \\(\\Delta N_{\\rm fluid}\\). \\emph{(Author-reported figure; generated with the modified CLASS code, whose patch is in \\texttt{class\\_patch/}; the figure was not regenerated here.)}",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_ns_r_plane_exact.pdf",
+   "bytes": 26031,
+   "sha256": "66de3b1c61003877fdbbe5b258e473f9eacd27c282b6bfe1db610fb1a6828001",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260516081014Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": true,
+   "claim_caption": "PTUM predictions in the \\(n_s\\)--\\(r\\) plane using the exact-background calculation. Blue bands indicate the Planck-preferred region; the green shading marks the BICEP/Keck upper bound on \\(r\\). For \\(\\lambda\\gtrsim0.02\\), PTUM lies in or very near the observationally allowed region.",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_perturbation_stability.pdf",
+   "bytes": 20416,
+   "sha256": "9a5bc6b67330d63db5844726276974e28e8dba6563144ab3374d67a7860c8074",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260516101902Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": false,
+   "claim_caption": "",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/fig_profile_likelihood_dN.pdf",
+   "bytes": 25793,
+   "sha256": "e7b5f7cf62575083737937ea9c66ad6075630c7db9ee4e0a3b60213b53042f8f",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260517211915Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": true,
+   "claim_caption": "Left: binned maximum-posterior (MAP) envelope of \\(\\Delta N_{\\rm fluid}\\) constructed from the PTUM chains; this is a descriptive diagnostic, not a frequentist profile likelihood (see text). Right: marginal posterior PDF with 68\\% and 95\\% credible regions shaded. \\emph{(Author-reported; chains not yet public.)}",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/lcdm_vs_ptum_triangle.pdf",
+   "bytes": 192489,
+   "sha256": "53af529f25c8739889768b86f6d5d16ab1ca695e10291b14cbbfd28a69f0b1e4",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260512194552Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": false,
+   "claim_caption": "",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  },
+  {
+   "file": "figures/ptum_final_triangle.pdf",
+   "bytes": 84774,
+   "sha256": "5ff548ed85839ef44ad7a1e4231e8e56741c367a5d7c81704ad2cf233db46ed8",
+   "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+   "producer": "Matplotlib pdf backend v3.10.9",
+   "creation_date": "D:20260511111527Z",
+   "pages": 1,
+   "parses_intact": true,
+   "parse_error": null,
+   "parse_mode": "pypdf",
+   "referenced_in_main_tex": true,
+   "claim_caption": "Posterior distributions from the full PTUM likelihood analysis. The pfd amplitude peaks near zero and has a broad upper tail, consistent with an upper-limit result. \\emph{(Author-reported; chains not yet public.)}",
+   "producer_scripts": [],
+   "status": "FIGURE_PRODUCER_MISSING",
+   "source_data_status": "SOURCE_DATA_UNTRACEABLE",
+   "trace_mentions": [
+    "validation/FIGURE_PROVENANCE_MATRIX_v1.0.md"
+   ],
+   "reproduction": {
+    "attempted": false,
+    "result": "not_attemptable",
+    "reason": "no producer script exists in the repository or its git history (see notes)",
+    "comparison": "not applicable"
+   },
+   "producer_commit": null,
+   "producer_parameters": null,
+   "command": null,
+   "package_versions": {
+    "from_pdf_metadata": {
+     "creator": "Matplotlib v3.10.9, https://matplotlib.org",
+     "producer": "Matplotlib pdf backend v3.10.9"
+    },
+    "runtime_env": null
+   }
+  }
+ ],
+ "notes": [
+  "No *.ipynb, gnuplot, R, Makefile, or savefig-producing .py exists in the worktree; git history (--all, diff-filter=A) adds no figure producer either.",
+  "PDF-only presence does not count as reproducibility (brief §4).",
+  "Figures were NOT modified; no reproduction directory was needed because no producer exists (attempt would be impossible, not merely untried).",
+  "git log probe for producer-like additions returned: b19b9d9 Numerical convergence, geometry cross-validation & figure provenance v1.0"
+ ],
+ "interpretation": "Gate 10 (figure reproducibility) evidence:18/18 PDFs parse intact but0/18 are reproducible from the repository; status FIGURE_PRODUCER_MISSING x18. Manuscript claims relying on these figures are not independently re-derivable from the repo."
+}

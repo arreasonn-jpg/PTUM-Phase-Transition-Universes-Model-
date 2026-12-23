@@ -1,0 +1,1821 @@
+{
+ "adim": "5_texture_diagnostics",
+ "date": "2026-12-20",
+ "definitions": {
+  "contrast": "p90(|grad psi|) / median(|grad psi|)",
+  "f_high": "share of FFT gradient energy k^2*|psi_k|^2 in shells k >= k_Nyq/2",
+  "wall_support": "R_wall(ell,kappa) = sum(|grad psi_ell|^2 * [|psi_ell|/(ell*dx*|grad psi_ell|) <= kappa]) / sum(|grad psi_ell|^2); psi_ell = periodic Gaussian blur sigma=ell cells (ell=1 raw); primary ell=2 kappa=2"
+ },
+ "experiment_stage": 4,
+ "git_commit": "820b7fa",
+ "h1_test": {
+  "hypothesis": "H1: Formation windows are texture-dominated (low R_wall(ell=2,kappa=2), high f_high, low p90/p50 contrast relative to Final) \u2014 ordering-based, no numeric thresholds invented (design \u00a73.4)",
+  "metric_limitations": {
+   "R_wall": "The R_wall(ell=2,kappa=2) ordering FAILED (see per_check_support) because the synthetic anchors show the metric as defined does NOT separate texture from walls: pure_noise R_wall=0.968 vs slab_clean=0.937 (both high) \u2014 the scaled-neighbourhood volume fraction of a blurred field dominates, not energy concentration. DISCLOSED as a definition flaw found by the mandated synthetic tests; R_wall is reported but carries no evidential weight for H1 until a revised definition is frozen in a dated addendum with its own synthetic validation. f_high and contrast are the working diagnostics."
+  },
+  "per_check_support": {
+   "R_wall_form_lt_final": 0,
+   "contrast_form_lt_final": 18,
+   "f_high_form_gt_final": 18
+  },
+  "per_run": [
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.009645030509800357,
+     "contrast_p90_p50": 2.4882201436415583,
+     "f_high": 0.9496011925761181,
+     "wall_support.ell1_kappa1": 0.18063460286173486,
+     "wall_support.ell1_kappa2": 0.3690555748064366,
+     "wall_support.ell1_kappa3": 0.4834907457838263,
+     "wall_support.ell2_kappa1": 0.0,
+     "wall_support.ell2_kappa2": 0.0,
+     "wall_support.ell2_kappa3": 0.0,
+     "wall_support.ell3_kappa1": 0.0,
+     "wall_support.ell3_kappa2": 0.0,
+     "wall_support.ell3_kappa3": 0.0,
+     "wall_support_primary": 0.0
+    },
+    "formation": {
+     "area_coarea": 0.9728453977152814,
+     "contrast_p90_p50": 1.6181718248578225,
+     "f_high": 0.9776011742757126,
+     "wall_support.ell1_kappa1": 0.8111328372693454,
+     "wall_support.ell1_kappa2": 0.9713356517519455,
+     "wall_support.ell1_kappa3": 0.9941815867235131,
+     "wall_support.ell2_kappa1": 0.6908387840076748,
+     "wall_support.ell2_kappa2": 0.9292797815926631,
+     "wall_support.ell2_kappa3": 0.9821375786453496,
+     "wall_support.ell3_kappa1": 0.7418775216804002,
+     "wall_support.ell3_kappa2": 0.9470120461415517,
+     "wall_support.ell3_kappa3": 0.9874754385124328,
+     "wall_support_primary": 0.9292797815926631
+    },
+    "label": "s11_res_N24"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.15738864658401897,
+     "contrast_p90_p50": 8.154121721354096,
+     "f_high": 0.5154772301604614,
+     "wall_support.ell1_kappa1": 0.7299526043937228,
+     "wall_support.ell1_kappa2": 0.8908364845271224,
+     "wall_support.ell1_kappa3": 0.9144941998199674,
+     "wall_support.ell2_kappa1": 0.7168569352351436,
+     "wall_support.ell2_kappa2": 0.8933048792362012,
+     "wall_support.ell2_kappa3": 0.9509423045283524,
+     "wall_support.ell3_kappa1": 0.7348079985080246,
+     "wall_support.ell3_kappa2": 0.9140376389266441,
+     "wall_support.ell3_kappa3": 0.9598187946676398,
+     "wall_support_primary": 0.8933048792362012
+    },
+    "formation": {
+     "area_coarea": 1.3041069405840218,
+     "contrast_p90_p50": 1.6238923982061289,
+     "f_high": 0.9789767333783929,
+     "wall_support.ell1_kappa1": 0.8154341328439424,
+     "wall_support.ell1_kappa2": 0.9723250419514632,
+     "wall_support.ell1_kappa3": 0.9941764667132905,
+     "wall_support.ell2_kappa1": 0.7071783798345337,
+     "wall_support.ell2_kappa2": 0.9339143591104304,
+     "wall_support.ell2_kappa3": 0.9827035515082196,
+     "wall_support.ell3_kappa1": 0.7551249825131271,
+     "wall_support.ell3_kappa2": 0.9515741207449833,
+     "wall_support.ell3_kappa3": 0.9881222749223801,
+     "wall_support_primary": 0.9339143591104304
+    },
+    "label": "s11_res_N32"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.014439646610816335,
+     "contrast_p90_p50": 1.7015058656964621,
+     "f_high": 0.944919972816943,
+     "wall_support.ell1_kappa1": 0.09369083507133572,
+     "wall_support.ell1_kappa2": 0.1554775525419756,
+     "wall_support.ell1_kappa3": 0.21501333866494587,
+     "wall_support.ell2_kappa1": 0.0005488867345522392,
+     "wall_support.ell2_kappa2": 0.014702777900264643,
+     "wall_support.ell2_kappa3": 0.05058572909393183,
+     "wall_support.ell3_kappa1": 0.0,
+     "wall_support.ell3_kappa2": 0.0,
+     "wall_support.ell3_kappa3": 1.2238513687375604e-05,
+     "wall_support_primary": 0.014702777900264643
+    },
+    "formation": {
+     "area_coarea": 1.964459304698975,
+     "contrast_p90_p50": 1.6246039220386175,
+     "f_high": 0.980177166940168,
+     "wall_support.ell1_kappa1": 0.8186526389649575,
+     "wall_support.ell1_kappa2": 0.9731504826845385,
+     "wall_support.ell1_kappa3": 0.9944129938303852,
+     "wall_support.ell2_kappa1": 0.7299041458928147,
+     "wall_support.ell2_kappa2": 0.9428780524014826,
+     "wall_support.ell2_kappa3": 0.9858240341977216,
+     "wall_support.ell3_kappa1": 0.7533154297019059,
+     "wall_support.ell3_kappa2": 0.9522159897653195,
+     "wall_support.ell3_kappa3": 0.9884507754745621,
+     "wall_support_primary": 0.9428780524014826
+    },
+    "label": "s11_res_N48"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.12367506969188649,
+     "contrast_p90_p50": 18.978939526203256,
+     "f_high": 0.6784869710611704,
+     "wall_support.ell1_kappa1": 0.8567418028311711,
+     "wall_support.ell1_kappa2": 0.9780599860044386,
+     "wall_support.ell1_kappa3": 0.9800935868433006,
+     "wall_support.ell2_kappa1": 0.73670776493179,
+     "wall_support.ell2_kappa2": 0.9150629980524546,
+     "wall_support.ell2_kappa3": 0.9631900185459178,
+     "wall_support.ell3_kappa1": 0.7493120238973883,
+     "wall_support.ell3_kappa2": 0.9275550138973743,
+     "wall_support.ell3_kappa3": 0.9705531605337837,
+     "wall_support_primary": 0.9150629980524546
+    },
+    "formation": {
+     "area_coarea": 0.6350176858590856,
+     "contrast_p90_p50": 1.6170956049135325,
+     "f_high": 0.9696852614864666,
+     "wall_support.ell1_kappa1": 0.7984708477233168,
+     "wall_support.ell1_kappa2": 0.9677450846263529,
+     "wall_support.ell1_kappa3": 0.9930689734231747,
+     "wall_support.ell2_kappa1": 0.7018970982320194,
+     "wall_support.ell2_kappa2": 0.9261637860347105,
+     "wall_support.ell2_kappa3": 0.9795966934298824,
+     "wall_support.ell3_kappa1": 0.7547285745450286,
+     "wall_support.ell3_kappa2": 0.949462351936245,
+     "wall_support.ell3_kappa3": 0.9862409582881114,
+     "wall_support_primary": 0.9261637860347105
+    },
+    "label": "s11_vol_L12N24"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.13722385688572578,
+     "contrast_p90_p50": 17.101583818166308,
+     "f_high": 0.679224520094488,
+     "wall_support.ell1_kappa1": 0.8421015048623689,
+     "wall_support.ell1_kappa2": 0.9793685837564388,
+     "wall_support.ell1_kappa3": 0.9812832090833875,
+     "wall_support.ell2_kappa1": 0.7307378868845807,
+     "wall_support.ell2_kappa2": 0.9138049288888065,
+     "wall_support.ell2_kappa3": 0.9631836669251679,
+     "wall_support.ell3_kappa1": 0.7577963548048691,
+     "wall_support.ell3_kappa2": 0.9324921523958567,
+     "wall_support.ell3_kappa3": 0.9744017645910821,
+     "wall_support_primary": 0.9138049288888065
+    },
+    "formation": {
+     "area_coarea": 0.6378630685092098,
+     "contrast_p90_p50": 1.6250123546577215,
+     "f_high": 0.9693133518510297,
+     "wall_support.ell1_kappa1": 0.8019279722091107,
+     "wall_support.ell1_kappa2": 0.9678782248351835,
+     "wall_support.ell1_kappa3": 0.9931846259240574,
+     "wall_support.ell2_kappa1": 0.7255237264848282,
+     "wall_support.ell2_kappa2": 0.9439225625100595,
+     "wall_support.ell2_kappa3": 0.9860240968799927,
+     "wall_support.ell3_kappa1": 0.7763923058248131,
+     "wall_support.ell3_kappa2": 0.9649052189779653,
+     "wall_support.ell3_kappa3": 0.992580613444349,
+     "wall_support_primary": 0.9439225625100595
+    },
+    "label": "s11_vol_L16N32"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.08788585945916763,
+     "contrast_p90_p50": 16.001515217911678,
+     "f_high": 0.6921659037415976,
+     "wall_support.ell1_kappa1": 0.8386788697929277,
+     "wall_support.ell1_kappa2": 0.9664951140628505,
+     "wall_support.ell1_kappa3": 0.9700174349303147,
+     "wall_support.ell2_kappa1": 0.6086976217271534,
+     "wall_support.ell2_kappa2": 0.8409279550775393,
+     "wall_support.ell2_kappa3": 0.9204266488173902,
+     "wall_support.ell3_kappa1": 0.25460071976721077,
+     "wall_support.ell3_kappa2": 0.6893006597202486,
+     "wall_support.ell3_kappa3": 0.8480485089157609,
+     "wall_support_primary": 0.8409279550775393
+    },
+    "formation": {
+     "area_coarea": 0.6343017255448699,
+     "contrast_p90_p50": 1.6252014446150467,
+     "f_high": 0.9726409338922939,
+     "wall_support.ell1_kappa1": 0.7984865666007601,
+     "wall_support.ell1_kappa2": 0.9672847224830957,
+     "wall_support.ell1_kappa3": 0.9930508530181776,
+     "wall_support.ell2_kappa1": 0.6359403502625068,
+     "wall_support.ell2_kappa2": 0.9078872721667407,
+     "wall_support.ell2_kappa3": 0.9706848618184654,
+     "wall_support.ell3_kappa1": 0.6287114176189793,
+     "wall_support.ell3_kappa2": 0.9204639377830911,
+     "wall_support.ell3_kappa3": 0.9790114627992319,
+     "wall_support_primary": 0.9078872721667407
+    },
+    "label": "s11_vol_L8N16"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.134110151584788,
+     "contrast_p90_p50": 11.533716685514944,
+     "f_high": 0.5822808465844974,
+     "wall_support.ell1_kappa1": 0.7860516433039649,
+     "wall_support.ell1_kappa2": 0.9379433698126464,
+     "wall_support.ell1_kappa3": 0.9517050766689479,
+     "wall_support.ell2_kappa1": 0.7181761705860437,
+     "wall_support.ell2_kappa2": 0.9027510805090204,
+     "wall_support.ell2_kappa3": 0.9560317424798761,
+     "wall_support.ell3_kappa1": 0.7380809964180246,
+     "wall_support.ell3_kappa2": 0.9126330177132059,
+     "wall_support.ell3_kappa3": 0.9616071312154153,
+     "wall_support_primary": 0.9027510805090204
+    },
+    "formation": {
+     "area_coarea": 0.9781075549090319,
+     "contrast_p90_p50": 1.6187971926969829,
+     "f_high": 0.9766495011973222,
+     "wall_support.ell1_kappa1": 0.816751595637859,
+     "wall_support.ell1_kappa2": 0.972683812769962,
+     "wall_support.ell1_kappa3": 0.9941416323320927,
+     "wall_support.ell2_kappa1": 0.7674039659475971,
+     "wall_support.ell2_kappa2": 0.9564335324599426,
+     "wall_support.ell2_kappa3": 0.9893467977155497,
+     "wall_support.ell3_kappa1": 0.8155205037087967,
+     "wall_support.ell3_kappa2": 0.9718121644808703,
+     "wall_support.ell3_kappa3": 0.9940203988936049,
+     "wall_support_primary": 0.9564335324599426
+    },
+    "label": "s12_res_N24"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.1757090840857927,
+     "contrast_p90_p50": 8.140982982887907,
+     "f_high": 0.4737144241716688,
+     "wall_support.ell1_kappa1": 0.7664511374511498,
+     "wall_support.ell1_kappa2": 0.8984719044234641,
+     "wall_support.ell1_kappa3": 0.9262286864065237,
+     "wall_support.ell2_kappa1": 0.7153600193461935,
+     "wall_support.ell2_kappa2": 0.9010397692276343,
+     "wall_support.ell2_kappa3": 0.9534750231886181,
+     "wall_support.ell3_kappa1": 0.7420840695646158,
+     "wall_support.ell3_kappa2": 0.9168812819030746,
+     "wall_support.ell3_kappa3": 0.9633590959524151,
+     "wall_support_primary": 0.9010397692276343
+    },
+    "formation": {
+     "area_coarea": 1.3029747424248912,
+     "contrast_p90_p50": 1.6239763421813072,
+     "f_high": 0.978866840374522,
+     "wall_support.ell1_kappa1": 0.8146617336794361,
+     "wall_support.ell1_kappa2": 0.9727069213565621,
+     "wall_support.ell1_kappa3": 0.9943100632082454,
+     "wall_support.ell2_kappa1": 0.7146653075858332,
+     "wall_support.ell2_kappa2": 0.9338997218459976,
+     "wall_support.ell2_kappa3": 0.9821611260996441,
+     "wall_support.ell3_kappa1": 0.7443446360007275,
+     "wall_support.ell3_kappa2": 0.9483351763050746,
+     "wall_support.ell3_kappa3": 0.9871833809131785,
+     "wall_support_primary": 0.9338997218459976
+    },
+    "label": "s12_res_N32"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.02063333886109695,
+     "contrast_p90_p50": 1.732613862143091,
+     "f_high": 0.9373174233690457,
+     "wall_support.ell1_kappa1": 0.14257189463821615,
+     "wall_support.ell1_kappa2": 0.22420676288530317,
+     "wall_support.ell1_kappa3": 0.29004685289533777,
+     "wall_support.ell2_kappa1": 0.03701819800687053,
+     "wall_support.ell2_kappa2": 0.08157758210059972,
+     "wall_support.ell2_kappa3": 0.14139671789703645,
+     "wall_support.ell3_kappa1": 0.01059409878089216,
+     "wall_support.ell3_kappa2": 0.03697247962940718,
+     "wall_support.ell3_kappa3": 0.05496438916254686,
+     "wall_support_primary": 0.08157758210059972
+    },
+    "formation": {
+     "area_coarea": 1.9627249662881014,
+     "contrast_p90_p50": 1.6234881140011455,
+     "f_high": 0.9795947887307376,
+     "wall_support.ell1_kappa1": 0.8176492641677785,
+     "wall_support.ell1_kappa2": 0.9731492834421118,
+     "wall_support.ell1_kappa3": 0.9944034815245022,
+     "wall_support.ell2_kappa1": 0.7325517541176679,
+     "wall_support.ell2_kappa2": 0.9440909765577532,
+     "wall_support.ell2_kappa3": 0.9861408633147057,
+     "wall_support.ell3_kappa1": 0.7541492589250757,
+     "wall_support.ell3_kappa2": 0.9535641803127304,
+     "wall_support.ell3_kappa3": 0.9890880961561499,
+     "wall_support_primary": 0.9440909765577532
+    },
+    "label": "s12_res_N48"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.14961460722980327,
+     "contrast_p90_p50": 17.712793603751372,
+     "f_high": 0.6728503376390286,
+     "wall_support.ell1_kappa1": 0.8441104422780389,
+     "wall_support.ell1_kappa2": 0.9826498682458414,
+     "wall_support.ell1_kappa3": 0.9841041224291376,
+     "wall_support.ell2_kappa1": 0.7503769059168118,
+     "wall_support.ell2_kappa2": 0.9245985011581164,
+     "wall_support.ell2_kappa3": 0.9701414128015635,
+     "wall_support.ell3_kappa1": 0.8100432879693273,
+     "wall_support.ell3_kappa2": 0.959453931315007,
+     "wall_support.ell3_kappa3": 0.986741479618293,
+     "wall_support_primary": 0.9245985011581164
+    },
+    "formation": {
+     "area_coarea": 0.6371575841488063,
+     "contrast_p90_p50": 1.630324840782071,
+     "f_high": 0.9673259573404275,
+     "wall_support.ell1_kappa1": 0.8019109858211766,
+     "wall_support.ell1_kappa2": 0.9677118126104455,
+     "wall_support.ell1_kappa3": 0.9931574878889879,
+     "wall_support.ell2_kappa1": 0.7463154050241402,
+     "wall_support.ell2_kappa2": 0.9492251549292783,
+     "wall_support.ell2_kappa3": 0.9873839906700458,
+     "wall_support.ell3_kappa1": 0.8234102023300731,
+     "wall_support.ell3_kappa2": 0.9729726753903258,
+     "wall_support.ell3_kappa3": 0.9943074726368043,
+     "wall_support_primary": 0.9492251549292783
+    },
+    "label": "s12_vol_L12N24"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.14088770835590061,
+     "contrast_p90_p50": 16.793611845297203,
+     "f_high": 0.677691463268352,
+     "wall_support.ell1_kappa1": 0.8435717927380875,
+     "wall_support.ell1_kappa2": 0.979531493659464,
+     "wall_support.ell1_kappa3": 0.9815225412635605,
+     "wall_support.ell2_kappa1": 0.7341817787951603,
+     "wall_support.ell2_kappa2": 0.913661802459754,
+     "wall_support.ell2_kappa3": 0.9630111575432525,
+     "wall_support.ell3_kappa1": 0.7497159907115356,
+     "wall_support.ell3_kappa2": 0.92793797894803,
+     "wall_support.ell3_kappa3": 0.971870194213811,
+     "wall_support_primary": 0.913661802459754
+    },
+    "formation": {
+     "area_coarea": 0.6365131173370949,
+     "contrast_p90_p50": 1.6208023679246744,
+     "f_high": 0.9684204344684149,
+     "wall_support.ell1_kappa1": 0.7999101049230571,
+     "wall_support.ell1_kappa2": 0.9680192631150065,
+     "wall_support.ell1_kappa3": 0.9930465646638719,
+     "wall_support.ell2_kappa1": 0.7479060872709449,
+     "wall_support.ell2_kappa2": 0.950547459407121,
+     "wall_support.ell2_kappa3": 0.9878807631157667,
+     "wall_support.ell3_kappa1": 0.8127646804823567,
+     "wall_support.ell3_kappa2": 0.9712127387653049,
+     "wall_support.ell3_kappa3": 0.9938511054101803,
+     "wall_support_primary": 0.950547459407121
+    },
+    "label": "s12_vol_L16N32"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.10664491354551553,
+     "contrast_p90_p50": 16.805683642231266,
+     "f_high": 0.6896130473271688,
+     "wall_support.ell1_kappa1": 0.8122443921671277,
+     "wall_support.ell1_kappa2": 0.9749922985986882,
+     "wall_support.ell1_kappa3": 0.977713967371028,
+     "wall_support.ell2_kappa1": 0.6340971944760199,
+     "wall_support.ell2_kappa2": 0.8620524988529115,
+     "wall_support.ell2_kappa3": 0.9325127407461816,
+     "wall_support.ell3_kappa1": 0.3369994210457414,
+     "wall_support.ell3_kappa2": 0.7385576350689698,
+     "wall_support.ell3_kappa3": 0.8897546007537366,
+     "wall_support_primary": 0.8620524988529115
+    },
+    "formation": {
+     "area_coarea": 0.6200178757612943,
+     "contrast_p90_p50": 1.6133687831382562,
+     "f_high": 0.9676353422992301,
+     "wall_support.ell1_kappa1": 0.7840222539860927,
+     "wall_support.ell1_kappa2": 0.9618982276213204,
+     "wall_support.ell1_kappa3": 0.9915349961619356,
+     "wall_support.ell2_kappa1": 0.6921444840852897,
+     "wall_support.ell2_kappa2": 0.9262124742664225,
+     "wall_support.ell2_kappa3": 0.9815312465170114,
+     "wall_support.ell3_kappa1": 0.7023810624753585,
+     "wall_support.ell3_kappa2": 0.9357213223904947,
+     "wall_support.ell3_kappa3": 0.9860303241019578,
+     "wall_support_primary": 0.9262124742664225
+    },
+    "label": "s12_vol_L8N16"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.09454032740540676,
+     "contrast_p90_p50": 7.16381587186317,
+     "f_high": 0.6237460791946036,
+     "wall_support.ell1_kappa1": 0.7682755915722987,
+     "wall_support.ell1_kappa2": 0.9129339497419301,
+     "wall_support.ell1_kappa3": 0.9291723141001554,
+     "wall_support.ell2_kappa1": 0.6985929695913361,
+     "wall_support.ell2_kappa2": 0.8901765989212789,
+     "wall_support.ell2_kappa3": 0.9451189758392922,
+     "wall_support.ell3_kappa1": 0.6537331161487597,
+     "wall_support.ell3_kappa2": 0.8646031362750811,
+     "wall_support.ell3_kappa3": 0.9312386898482311,
+     "wall_support_primary": 0.8901765989212789
+    },
+    "formation": {
+     "area_coarea": 0.9717646276886356,
+     "contrast_p90_p50": 1.6301500551723787,
+     "f_high": 0.9775773385235027,
+     "wall_support.ell1_kappa1": 0.812493889150842,
+     "wall_support.ell1_kappa2": 0.9716900927739996,
+     "wall_support.ell1_kappa3": 0.9938469169495209,
+     "wall_support.ell2_kappa1": 0.7194402752473974,
+     "wall_support.ell2_kappa2": 0.9340502635397878,
+     "wall_support.ell2_kappa3": 0.9815404960299242,
+     "wall_support.ell3_kappa1": 0.7797117897167626,
+     "wall_support.ell3_kappa2": 0.9580269089906908,
+     "wall_support.ell3_kappa3": 0.9899184478138812,
+     "wall_support_primary": 0.9340502635397878
+    },
+    "label": "s13_res_N24"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.009930341825220682,
+     "contrast_p90_p50": 1.8090489728260004,
+     "f_high": 0.9310890743014144,
+     "wall_support.ell1_kappa1": 0.2076161733612973,
+     "wall_support.ell1_kappa2": 0.3249349873906434,
+     "wall_support.ell1_kappa3": 0.39146599961249984,
+     "wall_support.ell2_kappa1": 0.0029085713663272762,
+     "wall_support.ell2_kappa2": 0.039999797278245645,
+     "wall_support.ell2_kappa3": 0.0809084890245534,
+     "wall_support.ell3_kappa1": 0.0,
+     "wall_support.ell3_kappa2": 0.0,
+     "wall_support.ell3_kappa3": 0.0,
+     "wall_support_primary": 0.039999797278245645
+    },
+    "formation": {
+     "area_coarea": 1.3002131372799448,
+     "contrast_p90_p50": 1.6211628397897526,
+     "f_high": 0.9784495083230696,
+     "wall_support.ell1_kappa1": 0.8141777702295786,
+     "wall_support.ell1_kappa2": 0.9724281036061974,
+     "wall_support.ell1_kappa3": 0.9942035133466747,
+     "wall_support.ell2_kappa1": 0.6657274607344372,
+     "wall_support.ell2_kappa2": 0.9117019233031713,
+     "wall_support.ell2_kappa3": 0.9745405025443107,
+     "wall_support.ell3_kappa1": 0.6576103127872304,
+     "wall_support.ell3_kappa2": 0.9123069874058248,
+     "wall_support.ell3_kappa3": 0.97453694474676,
+     "wall_support_primary": 0.9117019233031713
+    },
+    "label": "s13_res_N32"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.01683211664453187,
+     "contrast_p90_p50": 1.7010225077070598,
+     "f_high": 0.9485567665660123,
+     "wall_support.ell1_kappa1": 0.11674978975837025,
+     "wall_support.ell1_kappa2": 0.18514571759317003,
+     "wall_support.ell1_kappa3": 0.24261115881831857,
+     "wall_support.ell2_kappa1": 0.03442682602783423,
+     "wall_support.ell2_kappa2": 0.08066631247055676,
+     "wall_support.ell2_kappa3": 0.14879965218492916,
+     "wall_support.ell3_kappa1": 0.007385546298798361,
+     "wall_support.ell3_kappa2": 0.028832834955925896,
+     "wall_support.ell3_kappa3": 0.05126563940022624,
+     "wall_support_primary": 0.08066631247055676
+    },
+    "formation": {
+     "area_coarea": 1.9628457978735112,
+     "contrast_p90_p50": 1.6239250641129552,
+     "f_high": 0.9799141729265014,
+     "wall_support.ell1_kappa1": 0.8172558590299472,
+     "wall_support.ell1_kappa2": 0.9729555155323885,
+     "wall_support.ell1_kappa3": 0.9944890940113551,
+     "wall_support.ell2_kappa1": 0.6962906904167722,
+     "wall_support.ell2_kappa2": 0.9275643710819987,
+     "wall_support.ell2_kappa3": 0.98016893843014,
+     "wall_support.ell3_kappa1": 0.706877174898081,
+     "wall_support.ell3_kappa2": 0.931258568757743,
+     "wall_support.ell3_kappa3": 0.9811786549398094,
+     "wall_support_primary": 0.9275643710819987
+    },
+    "label": "s13_res_N48"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.14437841494442127,
+     "contrast_p90_p50": 17.16505579488142,
+     "f_high": 0.6768511108031812,
+     "wall_support.ell1_kappa1": 0.850020738055523,
+     "wall_support.ell1_kappa2": 0.9804081994160837,
+     "wall_support.ell1_kappa3": 0.9821613333409749,
+     "wall_support.ell2_kappa1": 0.7399461249466527,
+     "wall_support.ell2_kappa2": 0.920025551022615,
+     "wall_support.ell2_kappa3": 0.9669669805860828,
+     "wall_support.ell3_kappa1": 0.7713277517912775,
+     "wall_support.ell3_kappa2": 0.9401746723960519,
+     "wall_support.ell3_kappa3": 0.9775789844802214,
+     "wall_support_primary": 0.920025551022615
+    },
+    "formation": {
+     "area_coarea": 0.6400083724441026,
+     "contrast_p90_p50": 1.6235302762670323,
+     "f_high": 0.968908354829019,
+     "wall_support.ell1_kappa1": 0.8037678310148375,
+     "wall_support.ell1_kappa2": 0.9689208152041208,
+     "wall_support.ell1_kappa3": 0.9935162219343621,
+     "wall_support.ell2_kappa1": 0.7311565067827527,
+     "wall_support.ell2_kappa2": 0.9456850322232664,
+     "wall_support.ell2_kappa3": 0.9878074034394779,
+     "wall_support.ell3_kappa1": 0.7773408616009481,
+     "wall_support.ell3_kappa2": 0.9641373702194296,
+     "wall_support.ell3_kappa3": 0.9924654761961462,
+     "wall_support_primary": 0.9456850322232664
+    },
+    "label": "s13_vol_L12N24"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.11961630014755116,
+     "contrast_p90_p50": 16.34465604495215,
+     "f_high": 0.6841447643690175,
+     "wall_support.ell1_kappa1": 0.8468723677000793,
+     "wall_support.ell1_kappa2": 0.9736052786423112,
+     "wall_support.ell1_kappa3": 0.9766319456501061,
+     "wall_support.ell2_kappa1": 0.7182902778018715,
+     "wall_support.ell2_kappa2": 0.9031016921097804,
+     "wall_support.ell2_kappa3": 0.9567285044149152,
+     "wall_support.ell3_kappa1": 0.7395566236643736,
+     "wall_support.ell3_kappa2": 0.920422638896615,
+     "wall_support.ell3_kappa3": 0.9664603755887998,
+     "wall_support_primary": 0.9031016921097804
+    },
+    "formation": {
+     "area_coarea": 0.6382191865825853,
+     "contrast_p90_p50": 1.6246110999438044,
+     "f_high": 0.9690698348603787,
+     "wall_support.ell1_kappa1": 0.803647331628833,
+     "wall_support.ell1_kappa2": 0.9689675322183786,
+     "wall_support.ell1_kappa3": 0.9932517442055373,
+     "wall_support.ell2_kappa1": 0.728467929946371,
+     "wall_support.ell2_kappa2": 0.9406598712922478,
+     "wall_support.ell2_kappa3": 0.9842629128425742,
+     "wall_support.ell3_kappa1": 0.7565219404290209,
+     "wall_support.ell3_kappa2": 0.9525479386070906,
+     "wall_support.ell3_kappa3": 0.9883004306501889,
+     "wall_support_primary": 0.9406598712922478
+    },
+    "label": "s13_vol_L16N32"
+   },
+   {
+    "all_orderings_hold": false,
+    "checks": {
+     "R_wall_form_lt_final": false,
+     "contrast_form_lt_final": true,
+     "f_high_form_gt_final": true
+    },
+    "final": {
+     "area_coarea": 0.13408136598966872,
+     "contrast_p90_p50": 17.185488176408768,
+     "f_high": 0.6876178060438743,
+     "wall_support.ell1_kappa1": 0.8434525284147381,
+     "wall_support.ell1_kappa2": 0.9791900203200621,
+     "wall_support.ell1_kappa3": 0.9808724824867769,
+     "wall_support.ell2_kappa1": 0.717456105960702,
+     "wall_support.ell2_kappa2": 0.9004337115308534,
+     "wall_support.ell2_kappa3": 0.9589376949025713,
+     "wall_support.ell3_kappa1": 0.6515126932513918,
+     "wall_support.ell3_kappa2": 0.8846067894855553,
+     "wall_support.ell3_kappa3": 0.9528708500087032,
+     "wall_support_primary": 0.9004337115308534
+    },
+    "formation": {
+     "area_coarea": 0.6354157519597042,
+     "contrast_p90_p50": 1.629044267244495,
+     "f_high": 0.9678041615547746,
+     "wall_support.ell1_kappa1": 0.8034489575273301,
+     "wall_support.ell1_kappa2": 0.9678107804839241,
+     "wall_support.ell1_kappa3": 0.9925496425828351,
+     "wall_support.ell2_kappa1": 0.7143775843511005,
+     "wall_support.ell2_kappa2": 0.9385447754390539,
+     "wall_support.ell2_kappa3": 0.9841824038864383,
+     "wall_support.ell3_kappa1": 0.7305098319082084,
+     "wall_support.ell3_kappa2": 0.954626315877435,
+     "wall_support.ell3_kappa3": 0.9904560098387267,
+     "wall_support_primary": 0.9385447754390539
+    },
+    "label": "s13_vol_L8N16"
+   }
+  ],
+  "support_count": 0,
+  "total_compared": 18,
+  "verdict": "kismi_destek_0_of_18"
+ },
+ "parameters": {
+  "ell_sweep": [
+   1,
+   2,
+   3
+  ],
+  "kappa_sweep": [
+   1.0,
+   2.0,
+   3.0
+  ],
+  "primary": {
+   "ell": 2,
+   "kappa": 2.0
+  }
+ },
+ "status": "DIAGNOSTIC ONLY \u2014 not an acceptance gate (user directive 2026-12-20; definitions frozen in design 2026-12-20 \u00a73)",
+ "synthetic_anchors": {
+  "cylinder_R1p5": {
+   "area_coarea": 0.14702763119762496,
+   "contrast": {
+    "contrast_p90_p50": 1.0003589815293326,
+    "median": 0.9995918633245522,
+    "p90": 0.9999506983403568
+   },
+   "spectrum": {
+    "f_high": 0.007523480480898023,
+    "k_min_over_mu": 0.7853981633974483,
+    "k_peak_over_mu": 0.7853981633974483
+   },
+   "wall_support": {
+    "ell1_kappa1": 0.04930019640941843,
+    "ell1_kappa2": 0.10405672975887835,
+    "ell1_kappa3": 0.15334200864766623,
+    "ell2_kappa1": 0.1105047649517338,
+    "ell2_kappa2": 0.22250238953681797,
+    "ell2_kappa3": 0.32220538829034845,
+    "ell3_kappa1": 0.16018905791572297,
+    "ell3_kappa2": 0.31876121489461917,
+    "ell3_kappa3": 0.49377294021315093
+   },
+   "wall_support_primary": 0.22250238953681797
+  },
+  "plane_axis": {
+   "area_coarea": 0.24722375951990277,
+   "contrast": {
+    "contrast_p90_p50": 1.4021147692999565,
+    "median": 0.5537757338475432,
+    "p90": 0.7764571353075621
+   },
+   "spectrum": {
+    "f_high": 1.1287439880282185e-29,
+    "k_min_over_mu": 0.7853981633974483,
+    "k_peak_over_mu": 0.7853981633974483
+   },
+   "wall_support": {
+    "ell1_kappa1": 0.0833333333333334,
+    "ell1_kappa2": 0.24716048552408904,
+    "ell1_kappa3": 0.40266260250612573,
+    "ell2_kappa1": 0.24716048552408912,
+    "ell2_kappa2": 0.5449215009383379,
+    "ell2_kappa3": 0.7748230880302147,
+    "ell3_kappa1": 0.4026626025061257,
+    "ell3_kappa2": 0.7748230880302146,
+    "ell3_kappa3": 0.8581564213635481
+   },
+   "wall_support_primary": 0.5449215009383379
+  },
+  "pure_noise": {
+   "area_coarea": 1.9902501260449725,
+   "contrast": {
+    "contrast_p90_p50": 1.6218225284395402,
+    "median": 6.519755211938433,
+    "p90": 10.57388588263286
+   },
+   "spectrum": {
+    "f_high": 0.990454047765865,
+    "k_min_over_mu": 0.7853981633974483,
+    "k_peak_over_mu": 32.20132469929538
+   },
+   "wall_support": {
+    "ell1_kappa1": 0.8237397565262266,
+    "ell1_kappa2": 0.9750221661860129,
+    "ell1_kappa3": 0.9949240193062168,
+    "ell2_kappa1": 0.8013452549669094,
+    "ell2_kappa2": 0.9677040665878897,
+    "ell2_kappa3": 0.9932744995442078,
+    "ell3_kappa1": 0.8028808955899321,
+    "ell3_kappa2": 0.9677055977400304,
+    "ell3_kappa3": 0.9929502500668993
+   },
+   "wall_support_primary": 0.9677040665878897
+  },
+  "slab_clean": {
+   "area_coarea": 0.18609234616595657,
+   "contrast": {
+    "contrast_p90_p50": 805.11827993478,
+    "median": 0.002096000114232832,
+    "p90": 1.6875280067142404
+   },
+   "spectrum": {
+    "f_high": 0.05115104892824851,
+    "k_min_over_mu": 0.7853981633974483,
+    "k_peak_over_mu": 0.7853981633974483
+   },
+   "wall_support": {
+    "ell1_kappa1": 0.8286387907087563,
+    "ell1_kappa2": 0.8286387907087563,
+    "ell1_kappa3": 0.8286387907087563,
+    "ell2_kappa1": 0.7852985110969971,
+    "ell2_kappa2": 0.9368303950861239,
+    "ell2_kappa3": 0.9368303950861239,
+    "ell3_kappa1": 0.6235519788103383,
+    "ell3_kappa2": 0.9229061842690093,
+    "ell3_kappa3": 0.9229061842690093
+   },
+   "wall_support_primary": 0.9368303950861239
+  },
+  "slab_noise": {
+   "area_coarea": 0.37552395891153884,
+   "contrast": {
+    "contrast_p90_p50": 1.7208828843357848,
+    "median": 2.2965685603637587,
+    "p90": 3.952125528233666
+   },
+   "spectrum": {
+    "f_high": 0.9494692095837565,
+    "k_min_over_mu": 0.7853981633974483,
+    "k_peak_over_mu": 0.7853981633974483
+   },
+   "wall_support": {
+    "ell1_kappa1": 0.2843446741353193,
+    "ell1_kappa2": 0.6313065214489807,
+    "ell1_kappa3": 0.8582822533640518,
+    "ell2_kappa1": 0.7819260024518907,
+    "ell2_kappa2": 0.9150459592584116,
+    "ell2_kappa3": 0.9336863481139128,
+    "ell3_kappa1": 0.6295392387679207,
+    "ell3_kappa2": 0.9222820459684397,
+    "ell3_kappa3": 0.946935339641909
+   },
+   "wall_support_primary": 0.9150459592584116
+  },
+  "sphere_R2": {
+   "area_coarea": 0.09837922707938515,
+   "contrast": {
+    "contrast_p90_p50": 1.0001906450383489,
+    "median": 0.9995484691476929,
+    "p90": 0.9997390281039252
+   },
+   "spectrum": {
+    "f_high": 0.008998606508816743,
+    "k_min_over_mu": 0.7853981633974483,
+    "k_peak_over_mu": 0.7853981633974483
+   },
+   "wall_support": {
+    "ell1_kappa1": 0.0356391945024694,
+    "ell1_kappa2": 0.07020181589592218,
+    "ell1_kappa3": 0.10768888494007804,
+    "ell2_kappa1": 0.07167291651563089,
+    "ell2_kappa2": 0.1527400798912357,
+    "ell2_kappa3": 0.23995816099426118,
+    "ell3_kappa1": 0.1072886080322738,
+    "ell3_kappa2": 0.2370832347104742,
+    "ell3_kappa3": 0.38988085909175585
+   },
+   "wall_support_primary": 0.1527400798912357
+  }
+ },
+ "window_profiles": {
+  "s11_res_N24": {
+   "Early coarsening": {
+    "area_coarea": 0.9880024807899501,
+    "contrast_p90_p50": 1.6283090394157735,
+    "f_high": 0.9831802635859148,
+    "wall_support.ell1_kappa1": 0.8222276293775443,
+    "wall_support.ell1_kappa2": 0.9745085254208641,
+    "wall_support.ell1_kappa3": 0.9945395383926948,
+    "wall_support.ell2_kappa1": 0.7778372734996734,
+    "wall_support.ell2_kappa2": 0.9638205112911071,
+    "wall_support.ell2_kappa3": 0.9924469938638484,
+    "wall_support.ell3_kappa1": 0.8124568180525993,
+    "wall_support.ell3_kappa2": 0.9709592286244724,
+    "wall_support.ell3_kappa3": 0.9941788001197188,
+    "wall_support_primary": 0.9638205112911071
+   },
+   "Final": {
+    "area_coarea": 0.009645030509800357,
+    "contrast_p90_p50": 2.4882201436415583,
+    "f_high": 0.9496011925761181,
+    "wall_support.ell1_kappa1": 0.18063460286173486,
+    "wall_support.ell1_kappa2": 0.3690555748064366,
+    "wall_support.ell1_kappa3": 0.4834907457838263,
+    "wall_support.ell2_kappa1": 0.0,
+    "wall_support.ell2_kappa2": 0.0,
+    "wall_support.ell2_kappa3": 0.0,
+    "wall_support.ell3_kappa1": 0.0,
+    "wall_support.ell3_kappa2": 0.0,
+    "wall_support.ell3_kappa3": 0.0,
+    "wall_support_primary": 0.0
+   },
+   "Formation": {
+    "area_coarea": 0.9728453977152814,
+    "contrast_p90_p50": 1.6181718248578225,
+    "f_high": 0.9776011742757126,
+    "wall_support.ell1_kappa1": 0.8111328372693454,
+    "wall_support.ell1_kappa2": 0.9713356517519455,
+    "wall_support.ell1_kappa3": 0.9941815867235131,
+    "wall_support.ell2_kappa1": 0.6908387840076748,
+    "wall_support.ell2_kappa2": 0.9292797815926631,
+    "wall_support.ell2_kappa3": 0.9821375786453496,
+    "wall_support.ell3_kappa1": 0.7418775216804002,
+    "wall_support.ell3_kappa2": 0.9470120461415517,
+    "wall_support.ell3_kappa3": 0.9874754385124328,
+    "wall_support_primary": 0.9292797815926631
+   },
+   "Late coarsening": {
+    "area_coarea": 0.9740549601123587,
+    "contrast_p90_p50": 1.618313815505812,
+    "f_high": 0.9785205191239958,
+    "wall_support.ell1_kappa1": 0.8119245622621187,
+    "wall_support.ell1_kappa2": 0.971443843761778,
+    "wall_support.ell1_kappa3": 0.9940697168742311,
+    "wall_support.ell2_kappa1": 0.7168153355748285,
+    "wall_support.ell2_kappa2": 0.9377866089612364,
+    "wall_support.ell2_kappa3": 0.9841403723473275,
+    "wall_support.ell3_kappa1": 0.7654638411250125,
+    "wall_support.ell3_kappa2": 0.9543980414023113,
+    "wall_support.ell3_kappa3": 0.9892223556927044,
+    "wall_support_primary": 0.9377866089612364
+   }
+  },
+  "s11_res_N32": {
+   "Early coarsening": {
+    "area_coarea": 0.19455992870852765,
+    "contrast_p90_p50": 4.580691950498424,
+    "f_high": 0.5706067581618831,
+    "wall_support.ell1_kappa1": 0.6224090684024179,
+    "wall_support.ell1_kappa2": 0.7983232389877019,
+    "wall_support.ell1_kappa3": 0.851206494330056,
+    "wall_support.ell2_kappa1": 0.6912245218687553,
+    "wall_support.ell2_kappa2": 0.8840269349797244,
+    "wall_support.ell2_kappa3": 0.9423476190376108,
+    "wall_support.ell3_kappa1": 0.7261416052642888,
+    "wall_support.ell3_kappa2": 0.9072605072354966,
+    "wall_support.ell3_kappa3": 0.9574751827776572,
+    "wall_support_primary": 0.8840269349797244
+   },
+   "Final": {
+    "area_coarea": 0.15738864658401897,
+    "contrast_p90_p50": 8.154121721354096,
+    "f_high": 0.5154772301604614,
+    "wall_support.ell1_kappa1": 0.7299526043937228,
+    "wall_support.ell1_kappa2": 0.8908364845271224,
+    "wall_support.ell1_kappa3": 0.9144941998199674,
+    "wall_support.ell2_kappa1": 0.7168569352351436,
+    "wall_support.ell2_kappa2": 0.8933048792362012,
+    "wall_support.ell2_kappa3": 0.9509423045283524,
+    "wall_support.ell3_kappa1": 0.7348079985080246,
+    "wall_support.ell3_kappa2": 0.9140376389266441,
+    "wall_support.ell3_kappa3": 0.9598187946676398,
+    "wall_support_primary": 0.8933048792362012
+   },
+   "Formation": {
+    "area_coarea": 1.3041069405840218,
+    "contrast_p90_p50": 1.6238923982061289,
+    "f_high": 0.9789767333783929,
+    "wall_support.ell1_kappa1": 0.8154341328439424,
+    "wall_support.ell1_kappa2": 0.9723250419514632,
+    "wall_support.ell1_kappa3": 0.9941764667132905,
+    "wall_support.ell2_kappa1": 0.7071783798345337,
+    "wall_support.ell2_kappa2": 0.9339143591104304,
+    "wall_support.ell2_kappa3": 0.9827035515082196,
+    "wall_support.ell3_kappa1": 0.7551249825131271,
+    "wall_support.ell3_kappa2": 0.9515741207449833,
+    "wall_support.ell3_kappa3": 0.9881222749223801,
+    "wall_support_primary": 0.9339143591104304
+   }
+  },
+  "s11_res_N48": {
+   "Early coarsening": {
+    "area_coarea": 1.974022249463663,
+    "contrast_p90_p50": 1.625381950566869,
+    "f_high": 0.980854007895993,
+    "wall_support.ell1_kappa1": 0.8212651654587684,
+    "wall_support.ell1_kappa2": 0.9738960016591233,
+    "wall_support.ell1_kappa3": 0.9945983050293253,
+    "wall_support.ell2_kappa1": 0.7724834728454404,
+    "wall_support.ell2_kappa2": 0.9599069810491793,
+    "wall_support.ell2_kappa3": 0.99096376428473,
+    "wall_support.ell3_kappa1": 0.8000039134242753,
+    "wall_support.ell3_kappa2": 0.9679922673084005,
+    "wall_support.ell3_kappa3": 0.9930553824158967,
+    "wall_support_primary": 0.9599069810491793
+   },
+   "Final": {
+    "area_coarea": 0.014439646610816335,
+    "contrast_p90_p50": 1.7015058656964621,
+    "f_high": 0.944919972816943,
+    "wall_support.ell1_kappa1": 0.09369083507133572,
+    "wall_support.ell1_kappa2": 0.1554775525419756,
+    "wall_support.ell1_kappa3": 0.21501333866494587,
+    "wall_support.ell2_kappa1": 0.0005488867345522392,
+    "wall_support.ell2_kappa2": 0.014702777900264643,
+    "wall_support.ell2_kappa3": 0.05058572909393183,
+    "wall_support.ell3_kappa1": 0.0,
+    "wall_support.ell3_kappa2": 0.0,
+    "wall_support.ell3_kappa3": 1.2238513687375604e-05,
+    "wall_support_primary": 0.014702777900264643
+   },
+   "Formation": {
+    "area_coarea": 1.964459304698975,
+    "contrast_p90_p50": 1.6246039220386175,
+    "f_high": 0.980177166940168,
+    "wall_support.ell1_kappa1": 0.8186526389649575,
+    "wall_support.ell1_kappa2": 0.9731504826845385,
+    "wall_support.ell1_kappa3": 0.9944129938303852,
+    "wall_support.ell2_kappa1": 0.7299041458928147,
+    "wall_support.ell2_kappa2": 0.9428780524014826,
+    "wall_support.ell2_kappa3": 0.9858240341977216,
+    "wall_support.ell3_kappa1": 0.7533154297019059,
+    "wall_support.ell3_kappa2": 0.9522159897653195,
+    "wall_support.ell3_kappa3": 0.9884507754745621,
+    "wall_support_primary": 0.9428780524014826
+   },
+   "Late coarsening": {
+    "area_coarea": 1.9666740200145332,
+    "contrast_p90_p50": 1.624719065545147,
+    "f_high": 0.9805433343427138,
+    "wall_support.ell1_kappa1": 0.8191361581810891,
+    "wall_support.ell1_kappa2": 0.9733759542448368,
+    "wall_support.ell1_kappa3": 0.9944758447215731,
+    "wall_support.ell2_kappa1": 0.7462327529302187,
+    "wall_support.ell2_kappa2": 0.9494751575354018,
+    "wall_support.ell2_kappa3": 0.9878892328591727,
+    "wall_support.ell3_kappa1": 0.7705717994438769,
+    "wall_support.ell3_kappa2": 0.9589709989495264,
+    "wall_support.ell3_kappa3": 0.9905611261362767,
+    "wall_support_primary": 0.9494751575354018
+   }
+  },
+  "s11_vol_L12N24": {
+   "Early coarsening": {
+    "area_coarea": 0.13593790399035377,
+    "contrast_p90_p50": 10.282096642127403,
+    "f_high": 0.5928345335565395,
+    "wall_support.ell1_kappa1": 0.8058649905236047,
+    "wall_support.ell1_kappa2": 0.9376684252475559,
+    "wall_support.ell1_kappa3": 0.9596810951332044,
+    "wall_support.ell2_kappa1": 0.7333271158503555,
+    "wall_support.ell2_kappa2": 0.9133023878190537,
+    "wall_support.ell2_kappa3": 0.9616711220194153,
+    "wall_support.ell3_kappa1": 0.749239770863505,
+    "wall_support.ell3_kappa2": 0.9275533583626232,
+    "wall_support.ell3_kappa3": 0.9707457118114294,
+    "wall_support_primary": 0.9133023878190537
+   },
+   "Final": {
+    "area_coarea": 0.12367506969188649,
+    "contrast_p90_p50": 18.978939526203256,
+    "f_high": 0.6784869710611704,
+    "wall_support.ell1_kappa1": 0.8567418028311711,
+    "wall_support.ell1_kappa2": 0.9780599860044386,
+    "wall_support.ell1_kappa3": 0.9800935868433006,
+    "wall_support.ell2_kappa1": 0.73670776493179,
+    "wall_support.ell2_kappa2": 0.9150629980524546,
+    "wall_support.ell2_kappa3": 0.9631900185459178,
+    "wall_support.ell3_kappa1": 0.7493120238973883,
+    "wall_support.ell3_kappa2": 0.9275550138973743,
+    "wall_support.ell3_kappa3": 0.9705531605337837,
+    "wall_support_primary": 0.9150629980524546
+   },
+   "Formation": {
+    "area_coarea": 0.6350176858590856,
+    "contrast_p90_p50": 1.6170956049135325,
+    "f_high": 0.9696852614864666,
+    "wall_support.ell1_kappa1": 0.7984708477233168,
+    "wall_support.ell1_kappa2": 0.9677450846263529,
+    "wall_support.ell1_kappa3": 0.9930689734231747,
+    "wall_support.ell2_kappa1": 0.7018970982320194,
+    "wall_support.ell2_kappa2": 0.9261637860347105,
+    "wall_support.ell2_kappa3": 0.9795966934298824,
+    "wall_support.ell3_kappa1": 0.7547285745450286,
+    "wall_support.ell3_kappa2": 0.949462351936245,
+    "wall_support.ell3_kappa3": 0.9862409582881114,
+    "wall_support_primary": 0.9261637860347105
+   }
+  },
+  "s11_vol_L16N32": {
+   "Early coarsening": {
+    "area_coarea": 0.1531051002541487,
+    "contrast_p90_p50": 9.287198839834318,
+    "f_high": 0.5966600493915114,
+    "wall_support.ell1_kappa1": 0.7981153893633766,
+    "wall_support.ell1_kappa2": 0.9418579610451824,
+    "wall_support.ell1_kappa3": 0.9628964634290299,
+    "wall_support.ell2_kappa1": 0.7280572650844384,
+    "wall_support.ell2_kappa2": 0.9125692197679499,
+    "wall_support.ell2_kappa3": 0.9629950808713951,
+    "wall_support.ell3_kappa1": 0.7584556253150283,
+    "wall_support.ell3_kappa2": 0.9336217522565453,
+    "wall_support.ell3_kappa3": 0.9752724701186593,
+    "wall_support_primary": 0.9125692197679499
+   },
+   "Final": {
+    "area_coarea": 0.13722385688572578,
+    "contrast_p90_p50": 17.101583818166308,
+    "f_high": 0.679224520094488,
+    "wall_support.ell1_kappa1": 0.8421015048623689,
+    "wall_support.ell1_kappa2": 0.9793685837564388,
+    "wall_support.ell1_kappa3": 0.9812832090833875,
+    "wall_support.ell2_kappa1": 0.7307378868845807,
+    "wall_support.ell2_kappa2": 0.9138049288888065,
+    "wall_support.ell2_kappa3": 0.9631836669251679,
+    "wall_support.ell3_kappa1": 0.7577963548048691,
+    "wall_support.ell3_kappa2": 0.9324921523958567,
+    "wall_support.ell3_kappa3": 0.9744017645910821,
+    "wall_support_primary": 0.9138049288888065
+   },
+   "Formation": {
+    "area_coarea": 0.6378630685092098,
+    "contrast_p90_p50": 1.6250123546577215,
+    "f_high": 0.9693133518510297,
+    "wall_support.ell1_kappa1": 0.8019279722091107,
+    "wall_support.ell1_kappa2": 0.9678782248351835,
+    "wall_support.ell1_kappa3": 0.9931846259240574,
+    "wall_support.ell2_kappa1": 0.7255237264848282,
+    "wall_support.ell2_kappa2": 0.9439225625100595,
+    "wall_support.ell2_kappa3": 0.9860240968799927,
+    "wall_support.ell3_kappa1": 0.7763923058248131,
+    "wall_support.ell3_kappa2": 0.9649052189779653,
+    "wall_support.ell3_kappa3": 0.992580613444349,
+    "wall_support_primary": 0.9439225625100595
+   }
+  },
+  "s11_vol_L8N16": {
+   "Early coarsening": {
+    "area_coarea": 0.1447979428185263,
+    "contrast_p90_p50": 6.661530939132571,
+    "f_high": 0.510102500802898,
+    "wall_support.ell1_kappa1": 0.7422285336037522,
+    "wall_support.ell1_kappa2": 0.8978815224144413,
+    "wall_support.ell1_kappa3": 0.9372844368868777,
+    "wall_support.ell2_kappa1": 0.6767130626206094,
+    "wall_support.ell2_kappa2": 0.8818590356836092,
+    "wall_support.ell2_kappa3": 0.9426488785867763,
+    "wall_support.ell3_kappa1": 0.5497496654386376,
+    "wall_support.ell3_kappa2": 0.8332870579257242,
+    "wall_support.ell3_kappa3": 0.9254758394667958,
+    "wall_support_primary": 0.8818590356836092
+   },
+   "Final": {
+    "area_coarea": 0.08788585945916763,
+    "contrast_p90_p50": 16.001515217911678,
+    "f_high": 0.6921659037415976,
+    "wall_support.ell1_kappa1": 0.8386788697929277,
+    "wall_support.ell1_kappa2": 0.9664951140628505,
+    "wall_support.ell1_kappa3": 0.9700174349303147,
+    "wall_support.ell2_kappa1": 0.6086976217271534,
+    "wall_support.ell2_kappa2": 0.8409279550775393,
+    "wall_support.ell2_kappa3": 0.9204266488173902,
+    "wall_support.ell3_kappa1": 0.25460071976721077,
+    "wall_support.ell3_kappa2": 0.6893006597202486,
+    "wall_support.ell3_kappa3": 0.8480485089157609,
+    "wall_support_primary": 0.8409279550775393
+   },
+   "Formation": {
+    "area_coarea": 0.6343017255448699,
+    "contrast_p90_p50": 1.6252014446150467,
+    "f_high": 0.9726409338922939,
+    "wall_support.ell1_kappa1": 0.7984865666007601,
+    "wall_support.ell1_kappa2": 0.9672847224830957,
+    "wall_support.ell1_kappa3": 0.9930508530181776,
+    "wall_support.ell2_kappa1": 0.6359403502625068,
+    "wall_support.ell2_kappa2": 0.9078872721667407,
+    "wall_support.ell2_kappa3": 0.9706848618184654,
+    "wall_support.ell3_kappa1": 0.6287114176189793,
+    "wall_support.ell3_kappa2": 0.9204639377830911,
+    "wall_support.ell3_kappa3": 0.9790114627992319,
+    "wall_support_primary": 0.9078872721667407
+   }
+  },
+  "s12_res_N24": {
+   "Early coarsening": {
+    "area_coarea": 0.18885583617874946,
+    "contrast_p90_p50": 5.802380194645352,
+    "f_high": 0.4918009931445508,
+    "wall_support.ell1_kappa1": 0.7026737782305328,
+    "wall_support.ell1_kappa2": 0.8686343820688089,
+    "wall_support.ell1_kappa3": 0.9122193370307526,
+    "wall_support.ell2_kappa1": 0.7075123340346349,
+    "wall_support.ell2_kappa2": 0.897183350265972,
+    "wall_support.ell2_kappa3": 0.9513382923229534,
+    "wall_support.ell3_kappa1": 0.750601397223151,
+    "wall_support.ell3_kappa2": 0.9235510319221538,
+    "wall_support.ell3_kappa3": 0.9680343814679652,
+    "wall_support_primary": 0.897183350265972
+   },
+   "Final": {
+    "area_coarea": 0.134110151584788,
+    "contrast_p90_p50": 11.533716685514944,
+    "f_high": 0.5822808465844974,
+    "wall_support.ell1_kappa1": 0.7860516433039649,
+    "wall_support.ell1_kappa2": 0.9379433698126464,
+    "wall_support.ell1_kappa3": 0.9517050766689479,
+    "wall_support.ell2_kappa1": 0.7181761705860437,
+    "wall_support.ell2_kappa2": 0.9027510805090204,
+    "wall_support.ell2_kappa3": 0.9560317424798761,
+    "wall_support.ell3_kappa1": 0.7380809964180246,
+    "wall_support.ell3_kappa2": 0.9126330177132059,
+    "wall_support.ell3_kappa3": 0.9616071312154153,
+    "wall_support_primary": 0.9027510805090204
+   },
+   "Formation": {
+    "area_coarea": 0.9781075549090319,
+    "contrast_p90_p50": 1.6187971926969829,
+    "f_high": 0.9766495011973222,
+    "wall_support.ell1_kappa1": 0.816751595637859,
+    "wall_support.ell1_kappa2": 0.972683812769962,
+    "wall_support.ell1_kappa3": 0.9941416323320927,
+    "wall_support.ell2_kappa1": 0.7674039659475971,
+    "wall_support.ell2_kappa2": 0.9564335324599426,
+    "wall_support.ell2_kappa3": 0.9893467977155497,
+    "wall_support.ell3_kappa1": 0.8155205037087967,
+    "wall_support.ell3_kappa2": 0.9718121644808703,
+    "wall_support.ell3_kappa3": 0.9940203988936049,
+    "wall_support_primary": 0.9564335324599426
+   }
+  },
+  "s12_res_N32": {
+   "Early coarsening": {
+    "area_coarea": 0.21151545293044774,
+    "contrast_p90_p50": 4.726867301116446,
+    "f_high": 0.5424194872806866,
+    "wall_support.ell1_kappa1": 0.6547712758831802,
+    "wall_support.ell1_kappa2": 0.8172082100682291,
+    "wall_support.ell1_kappa3": 0.8656010362595578,
+    "wall_support.ell2_kappa1": 0.698603766452142,
+    "wall_support.ell2_kappa2": 0.8907531020571474,
+    "wall_support.ell2_kappa3": 0.947377946783491,
+    "wall_support.ell3_kappa1": 0.7342517123113446,
+    "wall_support.ell3_kappa2": 0.9137947116070637,
+    "wall_support.ell3_kappa3": 0.9619939756855573,
+    "wall_support_primary": 0.8907531020571474
+   },
+   "Final": {
+    "area_coarea": 0.1757090840857927,
+    "contrast_p90_p50": 8.140982982887907,
+    "f_high": 0.4737144241716688,
+    "wall_support.ell1_kappa1": 0.7664511374511498,
+    "wall_support.ell1_kappa2": 0.8984719044234641,
+    "wall_support.ell1_kappa3": 0.9262286864065237,
+    "wall_support.ell2_kappa1": 0.7153600193461935,
+    "wall_support.ell2_kappa2": 0.9010397692276343,
+    "wall_support.ell2_kappa3": 0.9534750231886181,
+    "wall_support.ell3_kappa1": 0.7420840695646158,
+    "wall_support.ell3_kappa2": 0.9168812819030746,
+    "wall_support.ell3_kappa3": 0.9633590959524151,
+    "wall_support_primary": 0.9010397692276343
+   },
+   "Formation": {
+    "area_coarea": 1.3029747424248912,
+    "contrast_p90_p50": 1.6239763421813072,
+    "f_high": 0.978866840374522,
+    "wall_support.ell1_kappa1": 0.8146617336794361,
+    "wall_support.ell1_kappa2": 0.9727069213565621,
+    "wall_support.ell1_kappa3": 0.9943100632082454,
+    "wall_support.ell2_kappa1": 0.7146653075858332,
+    "wall_support.ell2_kappa2": 0.9338997218459976,
+    "wall_support.ell2_kappa3": 0.9821611260996441,
+    "wall_support.ell3_kappa1": 0.7443446360007275,
+    "wall_support.ell3_kappa2": 0.9483351763050746,
+    "wall_support.ell3_kappa3": 0.9871833809131785,
+    "wall_support_primary": 0.9338997218459976
+   }
+  },
+  "s12_res_N48": {
+   "Early coarsening": {
+    "area_coarea": 1.9736283655500653,
+    "contrast_p90_p50": 1.6240996970661425,
+    "f_high": 0.9803524460086331,
+    "wall_support.ell1_kappa1": 0.8204841136940698,
+    "wall_support.ell1_kappa2": 0.974059747285855,
+    "wall_support.ell1_kappa3": 0.9946274229029771,
+    "wall_support.ell2_kappa1": 0.7733405309678834,
+    "wall_support.ell2_kappa2": 0.960473324488637,
+    "wall_support.ell2_kappa3": 0.9909972188822239,
+    "wall_support.ell3_kappa1": 0.8010249034692731,
+    "wall_support.ell3_kappa2": 0.9684931629781554,
+    "wall_support.ell3_kappa3": 0.9932440775188012,
+    "wall_support_primary": 0.960473324488637
+   },
+   "Final": {
+    "area_coarea": 0.02063333886109695,
+    "contrast_p90_p50": 1.732613862143091,
+    "f_high": 0.9373174233690457,
+    "wall_support.ell1_kappa1": 0.14257189463821615,
+    "wall_support.ell1_kappa2": 0.22420676288530317,
+    "wall_support.ell1_kappa3": 0.29004685289533777,
+    "wall_support.ell2_kappa1": 0.03701819800687053,
+    "wall_support.ell2_kappa2": 0.08157758210059972,
+    "wall_support.ell2_kappa3": 0.14139671789703645,
+    "wall_support.ell3_kappa1": 0.01059409878089216,
+    "wall_support.ell3_kappa2": 0.03697247962940718,
+    "wall_support.ell3_kappa3": 0.05496438916254686,
+    "wall_support_primary": 0.08157758210059972
+   },
+   "Formation": {
+    "area_coarea": 1.9627249662881014,
+    "contrast_p90_p50": 1.6234881140011455,
+    "f_high": 0.9795947887307376,
+    "wall_support.ell1_kappa1": 0.8176492641677785,
+    "wall_support.ell1_kappa2": 0.9731492834421118,
+    "wall_support.ell1_kappa3": 0.9944034815245022,
+    "wall_support.ell2_kappa1": 0.7325517541176679,
+    "wall_support.ell2_kappa2": 0.9440909765577532,
+    "wall_support.ell2_kappa3": 0.9861408633147057,
+    "wall_support.ell3_kappa1": 0.7541492589250757,
+    "wall_support.ell3_kappa2": 0.9535641803127304,
+    "wall_support.ell3_kappa3": 0.9890880961561499,
+    "wall_support_primary": 0.9440909765577532
+   },
+   "Late coarsening": {
+    "area_coarea": 1.9654911597713256,
+    "contrast_p90_p50": 1.62422203188001,
+    "f_high": 0.9800050392834943,
+    "wall_support.ell1_kappa1": 0.8184579742382566,
+    "wall_support.ell1_kappa2": 0.9733441411474243,
+    "wall_support.ell1_kappa3": 0.9944689085928884,
+    "wall_support.ell2_kappa1": 0.7491421912537586,
+    "wall_support.ell2_kappa2": 0.9506020624150298,
+    "wall_support.ell2_kappa3": 0.9880774306656803,
+    "wall_support.ell3_kappa1": 0.7728406069601855,
+    "wall_support.ell3_kappa2": 0.9598875098427077,
+    "wall_support.ell3_kappa3": 0.9908957569181751,
+    "wall_support_primary": 0.9506020624150298
+   }
+  },
+  "s12_vol_L12N24": {
+   "Early coarsening": {
+    "area_coarea": 0.15727900092185576,
+    "contrast_p90_p50": 10.733135921657333,
+    "f_high": 0.6151119743532436,
+    "wall_support.ell1_kappa1": 0.8168698717618064,
+    "wall_support.ell1_kappa2": 0.9578261233277083,
+    "wall_support.ell1_kappa3": 0.970253108881788,
+    "wall_support.ell2_kappa1": 0.7481513342546608,
+    "wall_support.ell2_kappa2": 0.9239135009143706,
+    "wall_support.ell2_kappa3": 0.9695160893205688,
+    "wall_support.ell3_kappa1": 0.8094426257614723,
+    "wall_support.ell3_kappa2": 0.9594936713579129,
+    "wall_support.ell3_kappa3": 0.9867345167810578,
+    "wall_support_primary": 0.9239135009143706
+   },
+   "Final": {
+    "area_coarea": 0.14961460722980327,
+    "contrast_p90_p50": 17.712793603751372,
+    "f_high": 0.6728503376390286,
+    "wall_support.ell1_kappa1": 0.8441104422780389,
+    "wall_support.ell1_kappa2": 0.9826498682458414,
+    "wall_support.ell1_kappa3": 0.9841041224291376,
+    "wall_support.ell2_kappa1": 0.7503769059168118,
+    "wall_support.ell2_kappa2": 0.9245985011581164,
+    "wall_support.ell2_kappa3": 0.9701414128015635,
+    "wall_support.ell3_kappa1": 0.8100432879693273,
+    "wall_support.ell3_kappa2": 0.959453931315007,
+    "wall_support.ell3_kappa3": 0.986741479618293,
+    "wall_support_primary": 0.9245985011581164
+   },
+   "Formation": {
+    "area_coarea": 0.6371575841488063,
+    "contrast_p90_p50": 1.630324840782071,
+    "f_high": 0.9673259573404275,
+    "wall_support.ell1_kappa1": 0.8019109858211766,
+    "wall_support.ell1_kappa2": 0.9677118126104455,
+    "wall_support.ell1_kappa3": 0.9931574878889879,
+    "wall_support.ell2_kappa1": 0.7463154050241402,
+    "wall_support.ell2_kappa2": 0.9492251549292783,
+    "wall_support.ell2_kappa3": 0.9873839906700458,
+    "wall_support.ell3_kappa1": 0.8234102023300731,
+    "wall_support.ell3_kappa2": 0.9729726753903258,
+    "wall_support.ell3_kappa3": 0.9943074726368043,
+    "wall_support_primary": 0.9492251549292783
+   }
+  },
+  "s12_vol_L16N32": {
+   "Early coarsening": {
+    "area_coarea": 0.15826592831588646,
+    "contrast_p90_p50": 8.998582836783177,
+    "f_high": 0.5946380665563692,
+    "wall_support.ell1_kappa1": 0.80002049211978,
+    "wall_support.ell1_kappa2": 0.9436902499614772,
+    "wall_support.ell1_kappa3": 0.9637339567405784,
+    "wall_support.ell2_kappa1": 0.7300334036976723,
+    "wall_support.ell2_kappa2": 0.9124716987571588,
+    "wall_support.ell2_kappa3": 0.9630447929540493,
+    "wall_support.ell3_kappa1": 0.7525708515583255,
+    "wall_support.ell3_kappa2": 0.9287622373888976,
+    "wall_support.ell3_kappa3": 0.9725781492342366,
+    "wall_support_primary": 0.9124716987571588
+   },
+   "Final": {
+    "area_coarea": 0.14088770835590061,
+    "contrast_p90_p50": 16.793611845297203,
+    "f_high": 0.677691463268352,
+    "wall_support.ell1_kappa1": 0.8435717927380875,
+    "wall_support.ell1_kappa2": 0.979531493659464,
+    "wall_support.ell1_kappa3": 0.9815225412635605,
+    "wall_support.ell2_kappa1": 0.7341817787951603,
+    "wall_support.ell2_kappa2": 0.913661802459754,
+    "wall_support.ell2_kappa3": 0.9630111575432525,
+    "wall_support.ell3_kappa1": 0.7497159907115356,
+    "wall_support.ell3_kappa2": 0.92793797894803,
+    "wall_support.ell3_kappa3": 0.971870194213811,
+    "wall_support_primary": 0.913661802459754
+   },
+   "Formation": {
+    "area_coarea": 0.6365131173370949,
+    "contrast_p90_p50": 1.6208023679246744,
+    "f_high": 0.9684204344684149,
+    "wall_support.ell1_kappa1": 0.7999101049230571,
+    "wall_support.ell1_kappa2": 0.9680192631150065,
+    "wall_support.ell1_kappa3": 0.9930465646638719,
+    "wall_support.ell2_kappa1": 0.7479060872709449,
+    "wall_support.ell2_kappa2": 0.950547459407121,
+    "wall_support.ell2_kappa3": 0.9878807631157667,
+    "wall_support.ell3_kappa1": 0.8127646804823567,
+    "wall_support.ell3_kappa2": 0.9712127387653049,
+    "wall_support.ell3_kappa3": 0.9938511054101803,
+    "wall_support_primary": 0.950547459407121
+   }
+  },
+  "s12_vol_L8N16": {
+   "Early coarsening": {
+    "area_coarea": 0.121688403562561,
+    "contrast_p90_p50": 9.680397643973196,
+    "f_high": 0.6155060740626349,
+    "wall_support.ell1_kappa1": 0.773870833569519,
+    "wall_support.ell1_kappa2": 0.9277678802989935,
+    "wall_support.ell1_kappa3": 0.9519286789275405,
+    "wall_support.ell2_kappa1": 0.6383356316168807,
+    "wall_support.ell2_kappa2": 0.8632834817801011,
+    "wall_support.ell2_kappa3": 0.9327190452285097,
+    "wall_support.ell3_kappa1": 0.3751140226436511,
+    "wall_support.ell3_kappa2": 0.7609773849265387,
+    "wall_support.ell3_kappa3": 0.8991545323275475,
+    "wall_support_primary": 0.8632834817801011
+   },
+   "Final": {
+    "area_coarea": 0.10664491354551553,
+    "contrast_p90_p50": 16.805683642231266,
+    "f_high": 0.6896130473271688,
+    "wall_support.ell1_kappa1": 0.8122443921671277,
+    "wall_support.ell1_kappa2": 0.9749922985986882,
+    "wall_support.ell1_kappa3": 0.977713967371028,
+    "wall_support.ell2_kappa1": 0.6340971944760199,
+    "wall_support.ell2_kappa2": 0.8620524988529115,
+    "wall_support.ell2_kappa3": 0.9325127407461816,
+    "wall_support.ell3_kappa1": 0.3369994210457414,
+    "wall_support.ell3_kappa2": 0.7385576350689698,
+    "wall_support.ell3_kappa3": 0.8897546007537366,
+    "wall_support_primary": 0.8620524988529115
+   },
+   "Formation": {
+    "area_coarea": 0.6200178757612943,
+    "contrast_p90_p50": 1.6133687831382562,
+    "f_high": 0.9676353422992301,
+    "wall_support.ell1_kappa1": 0.7840222539860927,
+    "wall_support.ell1_kappa2": 0.9618982276213204,
+    "wall_support.ell1_kappa3": 0.9915349961619356,
+    "wall_support.ell2_kappa1": 0.6921444840852897,
+    "wall_support.ell2_kappa2": 0.9262124742664225,
+    "wall_support.ell2_kappa3": 0.9815312465170114,
+    "wall_support.ell3_kappa1": 0.7023810624753585,
+    "wall_support.ell3_kappa2": 0.9357213223904947,
+    "wall_support.ell3_kappa3": 0.9860303241019578,
+    "wall_support_primary": 0.9262124742664225
+   }
+  },
+  "s13_res_N24": {
+   "Early coarsening": {
+    "area_coarea": 0.22537939463897555,
+    "contrast_p90_p50": 4.236046387694181,
+    "f_high": 0.49754802373882256,
+    "wall_support.ell1_kappa1": 0.6546828096354538,
+    "wall_support.ell1_kappa2": 0.8332625125752817,
+    "wall_support.ell1_kappa3": 0.8905780728303585,
+    "wall_support.ell2_kappa1": 0.6958119010430368,
+    "wall_support.ell2_kappa2": 0.8924149916950331,
+    "wall_support.ell2_kappa3": 0.9499505436887665,
+    "wall_support.ell3_kappa1": 0.7369111945368456,
+    "wall_support.ell3_kappa2": 0.9190582589800164,
+    "wall_support.ell3_kappa3": 0.9665250819317929,
+    "wall_support_primary": 0.8924149916950331
+   },
+   "Final": {
+    "area_coarea": 0.09454032740540676,
+    "contrast_p90_p50": 7.16381587186317,
+    "f_high": 0.6237460791946036,
+    "wall_support.ell1_kappa1": 0.7682755915722987,
+    "wall_support.ell1_kappa2": 0.9129339497419301,
+    "wall_support.ell1_kappa3": 0.9291723141001554,
+    "wall_support.ell2_kappa1": 0.6985929695913361,
+    "wall_support.ell2_kappa2": 0.8901765989212789,
+    "wall_support.ell2_kappa3": 0.9451189758392922,
+    "wall_support.ell3_kappa1": 0.6537331161487597,
+    "wall_support.ell3_kappa2": 0.8646031362750811,
+    "wall_support.ell3_kappa3": 0.9312386898482311,
+    "wall_support_primary": 0.8901765989212789
+   },
+   "Formation": {
+    "area_coarea": 0.9717646276886356,
+    "contrast_p90_p50": 1.6301500551723787,
+    "f_high": 0.9775773385235027,
+    "wall_support.ell1_kappa1": 0.812493889150842,
+    "wall_support.ell1_kappa2": 0.9716900927739996,
+    "wall_support.ell1_kappa3": 0.9938469169495209,
+    "wall_support.ell2_kappa1": 0.7194402752473974,
+    "wall_support.ell2_kappa2": 0.9340502635397878,
+    "wall_support.ell2_kappa3": 0.9815404960299242,
+    "wall_support.ell3_kappa1": 0.7797117897167626,
+    "wall_support.ell3_kappa2": 0.9580269089906908,
+    "wall_support.ell3_kappa3": 0.9899184478138812,
+    "wall_support_primary": 0.9340502635397878
+   }
+  },
+  "s13_res_N32": {
+   "Early coarsening": {
+    "area_coarea": 1.3165302431990493,
+    "contrast_p90_p50": 1.6254251294003985,
+    "f_high": 0.9806780357363858,
+    "wall_support.ell1_kappa1": 0.8208458940398222,
+    "wall_support.ell1_kappa2": 0.9739200476758738,
+    "wall_support.ell1_kappa3": 0.9945810011167731,
+    "wall_support.ell2_kappa1": 0.7811396307760119,
+    "wall_support.ell2_kappa2": 0.9623744742381002,
+    "wall_support.ell2_kappa3": 0.9916009141453641,
+    "wall_support.ell3_kappa1": 0.7811209235158549,
+    "wall_support.ell3_kappa2": 0.9625510560697756,
+    "wall_support.ell3_kappa3": 0.9917307060082656,
+    "wall_support_primary": 0.9623744742381002
+   },
+   "Final": {
+    "area_coarea": 0.009930341825220682,
+    "contrast_p90_p50": 1.8090489728260004,
+    "f_high": 0.9310890743014144,
+    "wall_support.ell1_kappa1": 0.2076161733612973,
+    "wall_support.ell1_kappa2": 0.3249349873906434,
+    "wall_support.ell1_kappa3": 0.39146599961249984,
+    "wall_support.ell2_kappa1": 0.0029085713663272762,
+    "wall_support.ell2_kappa2": 0.039999797278245645,
+    "wall_support.ell2_kappa3": 0.0809084890245534,
+    "wall_support.ell3_kappa1": 0.0,
+    "wall_support.ell3_kappa2": 0.0,
+    "wall_support.ell3_kappa3": 0.0,
+    "wall_support_primary": 0.039999797278245645
+   },
+   "Formation": {
+    "area_coarea": 1.3002131372799448,
+    "contrast_p90_p50": 1.6211628397897526,
+    "f_high": 0.9784495083230696,
+    "wall_support.ell1_kappa1": 0.8141777702295786,
+    "wall_support.ell1_kappa2": 0.9724281036061974,
+    "wall_support.ell1_kappa3": 0.9942035133466747,
+    "wall_support.ell2_kappa1": 0.6657274607344372,
+    "wall_support.ell2_kappa2": 0.9117019233031713,
+    "wall_support.ell2_kappa3": 0.9745405025443107,
+    "wall_support.ell3_kappa1": 0.6576103127872304,
+    "wall_support.ell3_kappa2": 0.9123069874058248,
+    "wall_support.ell3_kappa3": 0.97453694474676,
+    "wall_support_primary": 0.9117019233031713
+   },
+   "Late coarsening": {
+    "area_coarea": 1.306415818707273,
+    "contrast_p90_p50": 1.6226314478643853,
+    "f_high": 0.9794553353496451,
+    "wall_support.ell1_kappa1": 0.8168900811992063,
+    "wall_support.ell1_kappa2": 0.9729469623300763,
+    "wall_support.ell1_kappa3": 0.9943767151159922,
+    "wall_support.ell2_kappa1": 0.7139185979260448,
+    "wall_support.ell2_kappa2": 0.9330792117429386,
+    "wall_support.ell2_kappa3": 0.9819003375618536,
+    "wall_support.ell3_kappa1": 0.7093241498197621,
+    "wall_support.ell3_kappa2": 0.9348195724458088,
+    "wall_support.ell3_kappa3": 0.9824324601664666,
+    "wall_support_primary": 0.9330792117429386
+   }
+  },
+  "s13_res_N48": {
+   "Early coarsening": {
+    "area_coarea": 1.9734193928485781,
+    "contrast_p90_p50": 1.6237680373226426,
+    "f_high": 0.9806356091136903,
+    "wall_support.ell1_kappa1": 0.8205730272374598,
+    "wall_support.ell1_kappa2": 0.9741127838651583,
+    "wall_support.ell1_kappa3": 0.994642841146034,
+    "wall_support.ell2_kappa1": 0.7568164544025727,
+    "wall_support.ell2_kappa2": 0.9539386234654909,
+    "wall_support.ell2_kappa3": 0.9891201190108182,
+    "wall_support.ell3_kappa1": 0.7673301762545486,
+    "wall_support.ell3_kappa2": 0.9579049796601965,
+    "wall_support.ell3_kappa3": 0.9902044064825246,
+    "wall_support_primary": 0.9539386234654909
+   },
+   "Final": {
+    "area_coarea": 0.01683211664453187,
+    "contrast_p90_p50": 1.7010225077070598,
+    "f_high": 0.9485567665660123,
+    "wall_support.ell1_kappa1": 0.11674978975837025,
+    "wall_support.ell1_kappa2": 0.18514571759317003,
+    "wall_support.ell1_kappa3": 0.24261115881831857,
+    "wall_support.ell2_kappa1": 0.03442682602783423,
+    "wall_support.ell2_kappa2": 0.08066631247055676,
+    "wall_support.ell2_kappa3": 0.14879965218492916,
+    "wall_support.ell3_kappa1": 0.007385546298798361,
+    "wall_support.ell3_kappa2": 0.028832834955925896,
+    "wall_support.ell3_kappa3": 0.05126563940022624,
+    "wall_support_primary": 0.08066631247055676
+   },
+   "Formation": {
+    "area_coarea": 1.9628457978735112,
+    "contrast_p90_p50": 1.6239250641129552,
+    "f_high": 0.9799141729265014,
+    "wall_support.ell1_kappa1": 0.8172558590299472,
+    "wall_support.ell1_kappa2": 0.9729555155323885,
+    "wall_support.ell1_kappa3": 0.9944890940113551,
+    "wall_support.ell2_kappa1": 0.6962906904167722,
+    "wall_support.ell2_kappa2": 0.9275643710819987,
+    "wall_support.ell2_kappa3": 0.98016893843014,
+    "wall_support.ell3_kappa1": 0.706877174898081,
+    "wall_support.ell3_kappa2": 0.931258568757743,
+    "wall_support.ell3_kappa3": 0.9811786549398094,
+    "wall_support_primary": 0.9275643710819987
+   },
+   "Late coarsening": {
+    "area_coarea": 1.9647616411893751,
+    "contrast_p90_p50": 1.6242612389085676,
+    "f_high": 0.9803158688948985,
+    "wall_support.ell1_kappa1": 0.818177954857662,
+    "wall_support.ell1_kappa2": 0.9732609474137267,
+    "wall_support.ell1_kappa3": 0.994539653981036,
+    "wall_support.ell2_kappa1": 0.7199955761088872,
+    "wall_support.ell2_kappa2": 0.9384760449787336,
+    "wall_support.ell2_kappa3": 0.9840038200262643,
+    "wall_support.ell3_kappa1": 0.7326204744859761,
+    "wall_support.ell3_kappa2": 0.9423486188303717,
+    "wall_support.ell3_kappa3": 0.9849944375401146,
+    "wall_support_primary": 0.9384760449787336
+   }
+  },
+  "s13_vol_L12N24": {
+   "Early coarsening": {
+    "area_coarea": 0.15606470755114835,
+    "contrast_p90_p50": 9.704097801688913,
+    "f_high": 0.5985606190476733,
+    "wall_support.ell1_kappa1": 0.810956773871593,
+    "wall_support.ell1_kappa2": 0.9476786295594715,
+    "wall_support.ell1_kappa3": 0.965550459196263,
+    "wall_support.ell2_kappa1": 0.7378895877632047,
+    "wall_support.ell2_kappa2": 0.9192845194344602,
+    "wall_support.ell2_kappa3": 0.9663272757925471,
+    "wall_support.ell3_kappa1": 0.7713024152029113,
+    "wall_support.ell3_kappa2": 0.9402503515678633,
+    "wall_support.ell3_kappa3": 0.9777450879555055,
+    "wall_support_primary": 0.9192845194344602
+   },
+   "Final": {
+    "area_coarea": 0.14437841494442127,
+    "contrast_p90_p50": 17.16505579488142,
+    "f_high": 0.6768511108031812,
+    "wall_support.ell1_kappa1": 0.850020738055523,
+    "wall_support.ell1_kappa2": 0.9804081994160837,
+    "wall_support.ell1_kappa3": 0.9821613333409749,
+    "wall_support.ell2_kappa1": 0.7399461249466527,
+    "wall_support.ell2_kappa2": 0.920025551022615,
+    "wall_support.ell2_kappa3": 0.9669669805860828,
+    "wall_support.ell3_kappa1": 0.7713277517912775,
+    "wall_support.ell3_kappa2": 0.9401746723960519,
+    "wall_support.ell3_kappa3": 0.9775789844802214,
+    "wall_support_primary": 0.920025551022615
+   },
+   "Formation": {
+    "area_coarea": 0.6400083724441026,
+    "contrast_p90_p50": 1.6235302762670323,
+    "f_high": 0.968908354829019,
+    "wall_support.ell1_kappa1": 0.8037678310148375,
+    "wall_support.ell1_kappa2": 0.9689208152041208,
+    "wall_support.ell1_kappa3": 0.9935162219343621,
+    "wall_support.ell2_kappa1": 0.7311565067827527,
+    "wall_support.ell2_kappa2": 0.9456850322232664,
+    "wall_support.ell2_kappa3": 0.9878074034394779,
+    "wall_support.ell3_kappa1": 0.7773408616009481,
+    "wall_support.ell3_kappa2": 0.9641373702194296,
+    "wall_support.ell3_kappa3": 0.9924654761961462,
+    "wall_support_primary": 0.9456850322232664
+   }
+  },
+  "s13_vol_L16N32": {
+   "Early coarsening": {
+    "area_coarea": 0.1363279355396631,
+    "contrast_p90_p50": 9.29043169472883,
+    "f_high": 0.6020434835289852,
+    "wall_support.ell1_kappa1": 0.7942109482609795,
+    "wall_support.ell1_kappa2": 0.9333640349142951,
+    "wall_support.ell1_kappa3": 0.9566118538383712,
+    "wall_support.ell2_kappa1": 0.7108414427381811,
+    "wall_support.ell2_kappa2": 0.9005407552672349,
+    "wall_support.ell2_kappa3": 0.9552525046979494,
+    "wall_support.ell3_kappa1": 0.7403669672382389,
+    "wall_support.ell3_kappa2": 0.9210300773088501,
+    "wall_support.ell3_kappa3": 0.9672563881776234,
+    "wall_support_primary": 0.9005407552672349
+   },
+   "Final": {
+    "area_coarea": 0.11961630014755116,
+    "contrast_p90_p50": 16.34465604495215,
+    "f_high": 0.6841447643690175,
+    "wall_support.ell1_kappa1": 0.8468723677000793,
+    "wall_support.ell1_kappa2": 0.9736052786423112,
+    "wall_support.ell1_kappa3": 0.9766319456501061,
+    "wall_support.ell2_kappa1": 0.7182902778018715,
+    "wall_support.ell2_kappa2": 0.9031016921097804,
+    "wall_support.ell2_kappa3": 0.9567285044149152,
+    "wall_support.ell3_kappa1": 0.7395566236643736,
+    "wall_support.ell3_kappa2": 0.920422638896615,
+    "wall_support.ell3_kappa3": 0.9664603755887998,
+    "wall_support_primary": 0.9031016921097804
+   },
+   "Formation": {
+    "area_coarea": 0.6382191865825853,
+    "contrast_p90_p50": 1.6246110999438044,
+    "f_high": 0.9690698348603787,
+    "wall_support.ell1_kappa1": 0.803647331628833,
+    "wall_support.ell1_kappa2": 0.9689675322183786,
+    "wall_support.ell1_kappa3": 0.9932517442055373,
+    "wall_support.ell2_kappa1": 0.728467929946371,
+    "wall_support.ell2_kappa2": 0.9406598712922478,
+    "wall_support.ell2_kappa3": 0.9842629128425742,
+    "wall_support.ell3_kappa1": 0.7565219404290209,
+    "wall_support.ell3_kappa2": 0.9525479386070906,
+    "wall_support.ell3_kappa3": 0.9883004306501889,
+    "wall_support_primary": 0.9406598712922478
+   }
+  },
+  "s13_vol_L8N16": {
+   "Early coarsening": {
+    "area_coarea": 0.14851666617083858,
+    "contrast_p90_p50": 9.557740285506664,
+    "f_high": 0.6027451278415432,
+    "wall_support.ell1_kappa1": 0.8012910429676157,
+    "wall_support.ell1_kappa2": 0.941122365177568,
+    "wall_support.ell1_kappa3": 0.9614638207850132,
+    "wall_support.ell2_kappa1": 0.7143068179507553,
+    "wall_support.ell2_kappa2": 0.90084056444448,
+    "wall_support.ell2_kappa3": 0.9582314858964553,
+    "wall_support.ell3_kappa1": 0.6554540077386347,
+    "wall_support.ell3_kappa2": 0.8894221556524763,
+    "wall_support.ell3_kappa3": 0.9544518642654164,
+    "wall_support_primary": 0.90084056444448
+   },
+   "Final": {
+    "area_coarea": 0.13408136598966872,
+    "contrast_p90_p50": 17.185488176408768,
+    "f_high": 0.6876178060438743,
+    "wall_support.ell1_kappa1": 0.8434525284147381,
+    "wall_support.ell1_kappa2": 0.9791900203200621,
+    "wall_support.ell1_kappa3": 0.9808724824867769,
+    "wall_support.ell2_kappa1": 0.717456105960702,
+    "wall_support.ell2_kappa2": 0.9004337115308534,
+    "wall_support.ell2_kappa3": 0.9589376949025713,
+    "wall_support.ell3_kappa1": 0.6515126932513918,
+    "wall_support.ell3_kappa2": 0.8846067894855553,
+    "wall_support.ell3_kappa3": 0.9528708500087032,
+    "wall_support_primary": 0.9004337115308534
+   },
+   "Formation": {
+    "area_coarea": 0.6354157519597042,
+    "contrast_p90_p50": 1.629044267244495,
+    "f_high": 0.9678041615547746,
+    "wall_support.ell1_kappa1": 0.8034489575273301,
+    "wall_support.ell1_kappa2": 0.9678107804839241,
+    "wall_support.ell1_kappa3": 0.9925496425828351,
+    "wall_support.ell2_kappa1": 0.7143775843511005,
+    "wall_support.ell2_kappa2": 0.9385447754390539,
+    "wall_support.ell2_kappa3": 0.9841824038864383,
+    "wall_support.ell3_kappa1": 0.7305098319082084,
+    "wall_support.ell3_kappa2": 0.954626315877435,
+    "wall_support.ell3_kappa3": 0.9904560098387267,
+    "wall_support_primary": 0.9385447754390539
+   }
+  }
+ }
+}

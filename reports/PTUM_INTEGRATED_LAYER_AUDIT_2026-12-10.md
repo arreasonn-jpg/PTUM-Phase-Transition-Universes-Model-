@@ -952,6 +952,13 @@ On the expanding PTUM lattice (`V0 = 1e60, Phi = 0.75 Phi_c, tau_on = 1.5, ramp_
 - **Gate 6 UV-cutoff `k_max` (`q=-2.0`):** `k_max=1.5->4.0` converges `n_chi: 0.040805 -> 0.041422 -> 0.041699 -> 0.041737` (`0.09%` `3->4`, `W_err <= 1.67e-7`). Gate 6 stays `NOT MET`.
 - **Gate 7 quantum-seeded 3D lattice (`L=12, N=16, tau=0..20, seed=11`):** `V0=1e60` (`w=1.14292, c_a^2=-1.0726, sigma_mean=0.04867, sigma_max=0.66764, R_vir=0.0181, Q=0.37389` -> `False`); `V0=1e56` (`w=0.22053, c_a^2=0.18144, sigma_mean=0.00815, R_vir=161.62, Q=0.00915, grad=0.32838` -> `False`). Gate 7 stays `NOT MET`.
 - **Gate 8 variable-`g_*` vs constant-`g_*=100` (`rho0=1e48, w_c=1/3`):** at `log10(Gamma)=-22`, `T_var=1.1598e-2 GeV` (`g_*=10.75`) is `+70.8%` hotter than analytic constant-`g_*=100` (`T_var/T_var_analytic=0.9779`); `-16,-8,-2` agree to `<=5.8%`; `+2` captures early ramp-up (`0.2130`). Thermal mass shutoff: `m_f/M_psi = 0..0.50` -> `1.1937e7..0.0 GeV`. Gate 8 stays `PARTIAL`.
+  - **Correction / Erratum (2026-12-22):** The clause above pairs two different
+    comparisons. Recorded, source-formula-verified separation: (i)
+    `T_var/T_const(100)=1.7078`, i.e. about `+70.8%` above the constant-`g_*=100`
+    reference; (ii) `T_var/T_var_analytic=0.9779` is a separate recorded ratio
+    whose denominator has no reference defined in the source code or tests. No
+    new physical definition or reference for `0.9779` is derived here. All other
+    numbers and interpretations in this entry are unchanged.
 - **Gate 9 Table 3 asymptotic check (`ptum_table3_asymptotic_check.py`):** `diff <= 0.0264 deg` (`dN=0.05..0.31`); `5/9` inventory artifacts present; Gate 9 stays `NOT MET`.
 
 ### 11.12 Attempt to close `NOT MET` Gates 5, 6, 7, 9 (2026-12-16)

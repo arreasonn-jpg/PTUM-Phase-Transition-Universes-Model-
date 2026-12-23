@@ -1,0 +1,412 @@
+{
+ "schema": "ptum.independent_convergence/v1",
+ "generated_utc": "2026-12-23T15:18:31Z",
+ "new_simulation_run": false,
+ "parameters": {
+  "mu_GeV": 1410673597966.5815,
+  "M_PL_GeV": 2.435e+18,
+  "V0_GeV4": 1e+60,
+  "tau_span": [
+   0.0,
+   20.0
+  ],
+  "n_output_points": 81
+ },
+ "fd_grad2_pointwise_diagnostic_note": "pointwise FD normalization peaks in the startup transient (argmax tau <= 1.5), NOT from periodic undersampling; see rows",
+ "method_notes": {
+  "continuity": "integral form (cumulative trapezoid); Simpson = full-window endpoint balance",
+  "expansion": "da/dτ = h a; grad2/grad1/spectral derivative variants; interior max (drop2)",
+  "subsampling": "keep every k-th archived output point (NOT a solver rerun)"
+ },
+ "rows": [
+  {
+   "label": "quench_start_1p10",
+   "npz_sha256": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+   "friedmann_rel": 4.62549966004522e-16,
+   "continuity": {
+    "trap_full": 1.4181704353814642e-05,
+    "n_full": 81,
+    "trap_sub2": 5.668522858079175e-05,
+    "trap_sub4": 0.0002263706101028678,
+    "simpson_endpoint": 5.4833792524045755e-09,
+    "trap_drop1": 1.2908401014688198e-05,
+    "trap_drop4": 9.52122661984207e-06,
+    "fd_grad2_global_norm_diagnostic": 0.0002996998463947192
+   },
+   "expansion": {
+    "grad2": 1.7948831864579694e-05,
+    "grad1": 1.7948831864579694e-05,
+    "spectral": 0.015590757212546736,
+    "sub2_grad2": 7.178278909514994e-05
+   },
+   "oscillation": {
+    "rho_relative_resid_std": 4.12088323196891e-06,
+    "rho_relative_resid_max": 1.1103637322273183e-05,
+    "rho_high_freq_energy_fraction_gt1rad": 1.7212016969048653e-07,
+    "dominant_residual_peak_rad_per_tau": 0.15584415584415584,
+    "dominant_residual_peak_rel_amp": 3.5045286947415015e-63,
+    "p_over_rho_range": [
+     -0.9999999981489399,
+     -0.18834360079103382
+    ],
+    "p_sign_changes": 0,
+    "samples_per_period": "NOT_APPLICABLE",
+    "oscillation_resolved": false,
+    "window_tau": [
+     1.0,
+     20.0
+    ],
+    "output_dt_tau": 0.25,
+    "note": "log-polynomial detrend on tau>=1; if relative residual max < 1e-3 the grid resolves no periodic component and samples_per_period is NOT_APPLICABLE"
+   },
+   "fd_pointwise": {
+    "pointwise_max_rel": 0.0714330607007502,
+    "argmax_tau": 0.5,
+    "note": "v1.0 metric; peaks in the startup transient (argmax tau<=1.5)"
+   }
+  },
+  {
+   "label": "quench_velocity_-0p1",
+   "npz_sha256": "7d2e10b4402bb91ab8483a1669cb1b234aed5633cb3a20c3a6aa4c84db8e1527",
+   "friedmann_rel": 4.217979769394599e-16,
+   "continuity": {
+    "trap_full": 0.00033506496844317715,
+    "n_full": 81,
+    "trap_sub2": 0.00133917020200347,
+    "trap_sub4": 0.005339459363484158,
+    "simpson_endpoint": 3.6322392185006234e-07,
+    "trap_drop1": 0.0003150972495336241,
+    "trap_drop4": 0.0002647508070122659,
+    "fd_grad2_global_norm_diagnostic": 0.0011197215056641362
+   },
+   "expansion": {
+    "grad2": 8.65802710223998e-05,
+    "grad1": 8.65802710223998e-05,
+    "spectral": 0.020981091610943324,
+    "sub2_grad2": 0.0003015428385161171
+   },
+   "oscillation": {
+    "rho_relative_resid_std": 4.242176105368828e-05,
+    "rho_relative_resid_max": 0.0001419840039684081,
+    "rho_high_freq_energy_fraction_gt1rad": 2.1764194753906482e-07,
+    "dominant_residual_peak_rad_per_tau": 0.15584415584415584,
+    "dominant_residual_peak_rel_amp": 1.2094401188703619e-62,
+    "p_over_rho_range": [
+     0.45572189116825346,
+     0.9999928723683823
+    ],
+    "p_sign_changes": 0,
+    "samples_per_period": "NOT_APPLICABLE",
+    "oscillation_resolved": false,
+    "window_tau": [
+     1.0,
+     20.0
+    ],
+    "output_dt_tau": 0.25,
+    "note": "log-polynomial detrend on tau>=1; if relative residual max < 1e-3 the grid resolves no periodic component and samples_per_period is NOT_APPLICABLE"
+   },
+   "fd_pointwise": {
+    "pointwise_max_rel": 0.0012998628045060583,
+    "argmax_tau": 0.5,
+    "note": "v1.0 metric; peaks in the startup transient (argmax tau<=1.5)"
+   }
+  },
+  {
+   "label": "resolution_N12",
+   "npz_sha256": "ca9e26d79295c6e8487875868caf5a43172927a89ff38db8b6bf97edd26edf97",
+   "friedmann_rel": 4.397353709331968e-16,
+   "continuity": {
+    "trap_full": 1.4040484734835915e-05,
+    "n_full": 81,
+    "trap_sub2": 5.6153910456547125e-05,
+    "trap_sub4": 0.00022369026213035377,
+    "simpson_endpoint": 5.035801450104729e-09,
+    "trap_drop1": 1.2819015276101577e-05,
+    "trap_drop4": 9.55241253541374e-06,
+    "fd_grad2_global_norm_diagnostic": 0.0002884233329785949
+   },
+   "expansion": {
+    "grad2": 1.7953402972831213e-05,
+    "grad1": 1.7953402972831213e-05,
+    "spectral": 0.015118169691027724,
+    "sub2_grad2": 7.181163897780968e-05
+   },
+   "oscillation": {
+    "rho_relative_resid_std": 3.441579035426926e-06,
+    "rho_relative_resid_max": 9.070119450669047e-06,
+    "rho_high_freq_energy_fraction_gt1rad": 1.6964718898735666e-07,
+    "dominant_residual_peak_rad_per_tau": 0.15584415584415584,
+    "dominant_residual_peak_rel_amp": 3.222323198979423e-63,
+    "p_over_rho_range": [
+     -0.9999999981132636,
+     -0.15490018108289594
+    ],
+    "p_sign_changes": 0,
+    "samples_per_period": "NOT_APPLICABLE",
+    "oscillation_resolved": false,
+    "window_tau": [
+     1.0,
+     20.0
+    ],
+    "output_dt_tau": 0.25,
+    "note": "log-polynomial detrend on tau>=1; if relative residual max < 1e-3 the grid resolves no periodic component and samples_per_period is NOT_APPLICABLE"
+   },
+   "fd_pointwise": {
+    "pointwise_max_rel": 0.07167178630164414,
+    "argmax_tau": 0.5,
+    "note": "v1.0 metric; peaks in the startup transient (argmax tau<=1.5)"
+   }
+  },
+  {
+   "label": "resolution_N16",
+   "npz_sha256": "3c9ebd5ca721375f969405adfef63f2db637f216ddb10f32d0a4c84bd35f602c",
+   "friedmann_rel": 4.562889973223227e-16,
+   "continuity": {
+    "trap_full": 1.4040484838795298e-05,
+    "n_full": 81,
+    "trap_sub2": 5.61539407576155e-05,
+    "trap_sub4": 0.0002236902969210549,
+    "simpson_endpoint": 5.064916381135837e-09,
+    "trap_drop1": 1.2819015439386107e-05,
+    "trap_drop4": 9.552412050878274e-06,
+    "fd_grad2_global_norm_diagnostic": 0.0002884225659102522
+   },
+   "expansion": {
+    "grad2": 1.7953401726318947e-05,
+    "grad1": 1.7953401726318947e-05,
+    "spectral": 0.015118169821197756,
+    "sub2_grad2": 7.181163830675173e-05
+   },
+   "oscillation": {
+    "rho_relative_resid_std": 3.4415742846498675e-06,
+    "rho_relative_resid_max": 9.070092876449666e-06,
+    "rho_high_freq_energy_fraction_gt1rad": 1.6959422793492128e-07,
+    "dominant_residual_peak_rad_per_tau": 0.15584415584415584,
+    "dominant_residual_peak_rel_amp": 3.222315031451935e-63,
+    "p_over_rho_range": [
+     -0.99999999416387,
+     -0.15490016042384908
+    ],
+    "p_sign_changes": 0,
+    "samples_per_period": "NOT_APPLICABLE",
+    "oscillation_resolved": false,
+    "window_tau": [
+     1.0,
+     20.0
+    ],
+    "output_dt_tau": 0.25,
+    "note": "log-polynomial detrend on tau>=1; if relative residual max < 1e-3 the grid resolves no periodic component and samples_per_period is NOT_APPLICABLE"
+   },
+   "fd_pointwise": {
+    "pointwise_max_rel": 0.07167145233585906,
+    "argmax_tau": 0.5,
+    "note": "v1.0 metric; peaks in the startup transient (argmax tau<=1.5)"
+   }
+  },
+  {
+   "label": "resolution_N8",
+   "npz_sha256": "1ac3947b1bc9e7dc5081216a5552873633f80c78b0cd7eef70edcafa78d69170",
+   "friedmann_rel": 4.466893970464816e-16,
+   "continuity": {
+    "trap_full": 1.4040484655455506e-05,
+    "n_full": 81,
+    "trap_sub2": 5.615390989644833e-05,
+    "trap_sub4": 0.00022369026950840701,
+    "simpson_endpoint": 5.066428599875222e-09,
+    "trap_drop1": 1.2819014857899876e-05,
+    "trap_drop4": 9.55241249846045e-06,
+    "fd_grad2_global_norm_diagnostic": 0.0002884233512245815
+   },
+   "expansion": {
+    "grad2": 1.795340885340558e-05,
+    "grad1": 1.795340885340558e-05,
+    "spectral": 0.015118169988039052,
+    "sub2_grad2": 7.181165062010874e-05
+   },
+   "oscillation": {
+    "rho_relative_resid_std": 3.441580775399062e-06,
+    "rho_relative_resid_max": 9.070098489309495e-06,
+    "rho_high_freq_energy_fraction_gt1rad": 1.6947900272344246e-07,
+    "dominant_residual_peak_rad_per_tau": 0.15584415584415584,
+    "dominant_residual_peak_rel_amp": 3.222323027384381e-63,
+    "p_over_rho_range": [
+     -0.9999999995833074,
+     -0.1549001505653952
+    ],
+    "p_sign_changes": 0,
+    "samples_per_period": "NOT_APPLICABLE",
+    "oscillation_resolved": false,
+    "window_tau": [
+     1.0,
+     20.0
+    ],
+    "output_dt_tau": 0.25,
+    "note": "log-polynomial detrend on tau>=1; if relative residual max < 1e-3 the grid resolves no periodic component and samples_per_period is NOT_APPLICABLE"
+   },
+   "fd_pointwise": {
+    "pointwise_max_rel": 0.07167184596133545,
+    "argmax_tau": 0.5,
+    "note": "v1.0 metric; peaks in the startup transient (argmax tau<=1.5)"
+   }
+  },
+  {
+   "label": "seed_12",
+   "npz_sha256": "d2778375bf4b8c2779762d72d1f86f045e58a9ae945aa874ebc6e2111766154a",
+   "friedmann_rel": 4.4382011524159335e-16,
+   "continuity": {
+    "trap_full": 1.4040484725479972e-05,
+    "n_full": 81,
+    "trap_sub2": 5.6153910598237204e-05,
+    "trap_sub4": 0.00022369026458496594,
+    "simpson_endpoint": 5.0117416430825805e-09,
+    "trap_drop1": 1.2819015174216612e-05,
+    "trap_drop4": 9.552412417569338e-06,
+    "fd_grad2_global_norm_diagnostic": 0.0002884233003021511
+   },
+   "expansion": {
+    "grad2": 1.795340628788768e-05,
+    "grad1": 1.795340628788768e-05,
+    "spectral": 0.015118170033272678,
+    "sub2_grad2": 7.181164690329187e-05
+   },
+   "oscillation": {
+    "rho_relative_resid_std": 3.4415926161163354e-06,
+    "rho_relative_resid_max": 9.07012409019805e-06,
+    "rho_high_freq_energy_fraction_gt1rad": 1.6953955521408625e-07,
+    "dominant_residual_peak_rad_per_tau": 0.15584415584415584,
+    "dominant_residual_peak_rel_amp": 3.222337390528958e-63,
+    "p_over_rho_range": [
+     -0.9999999981976144,
+     -0.15490014003138308
+    ],
+    "p_sign_changes": 0,
+    "samples_per_period": "NOT_APPLICABLE",
+    "oscillation_resolved": false,
+    "window_tau": [
+     1.0,
+     20.0
+    ],
+    "output_dt_tau": 0.25,
+    "note": "log-polynomial detrend on tau>=1; if relative residual max < 1e-3 the grid resolves no periodic component and samples_per_period is NOT_APPLICABLE"
+   },
+   "fd_pointwise": {
+    "pointwise_max_rel": 0.07167178308163764,
+    "argmax_tau": 0.5,
+    "note": "v1.0 metric; peaks in the startup transient (argmax tau<=1.5)"
+   }
+  },
+  {
+   "label": "seed_13",
+   "npz_sha256": "5fff52f5993ef28168bf9437debca1d81dfa23eaf40bfd5030c60cf430ee58f7",
+   "friedmann_rel": 4.3958273940542965e-16,
+   "continuity": {
+    "trap_full": 1.4040484876171552e-05,
+    "n_full": 81,
+    "trap_sub2": 5.615391174130263e-05,
+    "trap_sub4": 0.00022369026770078805,
+    "simpson_endpoint": 5.104714347965657e-09,
+    "trap_drop1": 1.2819015053707201e-05,
+    "trap_drop4": 9.552412286950352e-06,
+    "fd_grad2_global_norm_diagnostic": 0.00028842323317063086
+   },
+   "expansion": {
+    "grad2": 1.79534033677873e-05,
+    "grad1": 1.79534033677873e-05,
+    "spectral": 0.01511816994234823,
+    "sub2_grad2": 7.181164148659296e-05
+   },
+   "oscillation": {
+    "rho_relative_resid_std": 3.4415703017262756e-06,
+    "rho_relative_resid_max": 9.07008726033162e-06,
+    "rho_high_freq_energy_fraction_gt1rad": 1.6960611045172277e-07,
+    "dominant_residual_peak_rad_per_tau": 0.15584415584415584,
+    "dominant_residual_peak_rel_amp": 3.222306066904728e-63,
+    "p_over_rho_range": [
+     -0.9999999981516354,
+     -0.15490015194375475
+    ],
+    "p_sign_changes": 0,
+    "samples_per_period": "NOT_APPLICABLE",
+    "oscillation_resolved": false,
+    "window_tau": [
+     1.0,
+     20.0
+    ],
+    "output_dt_tau": 0.25,
+    "note": "log-polynomial detrend on tau>=1; if relative residual max < 1e-3 the grid resolves no periodic component and samples_per_period is NOT_APPLICABLE"
+   },
+   "fd_pointwise": {
+    "pointwise_max_rel": 0.07167176280787652,
+    "argmax_tau": 0.5,
+    "note": "v1.0 metric; peaks in the startup transient (argmax tau<=1.5)"
+   }
+  }
+ ],
+ "resolution_ladder_continuity_trap": {
+  "resolution_N8": 1.4040484655455506e-05,
+  "resolution_N12": 1.4040484734835915e-05,
+  "resolution_N16": 1.4040484838795298e-05
+ },
+ "seed_spread_continuity_trap": {
+  "quench_start_1p10": 1.4181704353814642e-05,
+  "seed_12": 1.4040484725479972e-05,
+  "seed_13": 1.4040484876171552e-05
+ },
+ "worst": {
+  "friedmann": 4.62549966004522e-16,
+  "continuity_trap_full": 0.00033506496844317715,
+  "continuity_trap_sub4": 0.005339459363484158,
+  "continuity_simpson": 3.6322392185006234e-07,
+  "continuity_drop4": 0.0002647508070122659,
+  "expansion_grad2": 8.65802710223998e-05,
+  "expansion_spectral": 0.020981091610943324
+ },
+ "analytic_radiation_calibration": {
+  "units": "M_PL = mu = 1",
+  "closed_form": {
+   "friedmann_rel": 3.7869121900790947e-16,
+   "continuity_rel_exact_derivative": 7.401486830834377e-17,
+   "expansion_rel_exact_derivative": 1.1102230246251565e-16
+  },
+  "numerical_on_exact_samples": {
+   "continuity_integral_trap_rel": 0.027699938463274194,
+   "continuity_integral_simpson_endpoint_rel": 0.001686960430788531,
+   "expansion_fd_rel": 0.0032674277397076604
+  },
+  "negative_control_broken_rho_detected": true,
+  "negative_control_broken_rel": 0.036921960698765854,
+  "negative_control_excess_rel": 0.00922202223549166,
+  "negative_control_expected_jump_rel": 0.009070294784580499,
+  "negative_control_threshold": 0.0045351473922902496,
+  "negative_control_clean_trap_rel": 0.027699938463274194,
+  "interpretation": "INDEPENDENT_ANALYTIC: the checker is validated against a closed-form solution; (ii) values bound the method truncation on smooth data."
+ },
+ "producer_H_is_algebraic_from_rho": true,
+ "not_tested": [
+  {
+   "item": "stage1 solver-tolerance dependence (rtol/atol)",
+   "reason": "requires re-running the archived runs at new tolerances",
+   "recipe": "run_kz_stage1(params, rtol=1e-9/1e-11, ...) on the7 labels; compare residuals",
+   "status": "NOT_TESTED"
+  },
+  {
+   "item": "stage1 solver-algorithm dependence (DOP853 vs Radau)",
+   "reason": "requires re-running the archived runs",
+   "recipe": "same runs with method='Radau' (cross-solver evidence exists ONLY for the homogeneous task1 case, test_ptum_consistency::test_radau_and_dop853_agree...)",
+   "status": "NOT_TESTED"
+  },
+  {
+   "item": "continuum/UV limit of the lattice",
+   "reason": "no continuum extrapolation data archived for stage1",
+   "recipe": "N-ladder at fixed dx (box growth) — Stage-5-adjacent, needs approval",
+   "status": "NOT_TESTED"
+  },
+  {
+   "item": "quantum/seed-ensemble dependence beyond seeds 11/12/13",
+   "reason": "only3 seeds archived",
+   "recipe": "extend seed ensemble in a new (approved) campaign",
+   "status": "NOT_TESTED"
+  }
+ ],
+ "interpretation": "DIAGNOSTIC/PROVISIONAL: output-grid method-sensitivity of archived arrays. Subsampling/resampling is NOT a solver run and provides NO solver-tolerance evidence."
+}

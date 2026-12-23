@@ -1,0 +1,116 @@
+{
+  "box_lock_fixture": {
+    "radius_over_mu": 2.5,
+    "snapshot": {
+      "C_wall": 12.25604771425242,
+      "R_curv_over_mu": 2.4969193787582435,
+      "area_density_link_over_mu": 0.24504750699513178,
+      "area_density_over_mu": 0.2451209542850484,
+      "box_locked_curvature": true,
+      "box_locked_spectral": false,
+      "curvature_below_resolution": false,
+      "kappa_abs_area_mean": 0.40049350752258384,
+      "kappa_rms_area": 0.4015244526572391,
+      "kappa_signed_area_mean": 0.40049350752258384,
+      "no_hubble": false,
+      "single_phase": false,
+      "xi_geom": 0.049938387575164875
+    }
+  },
+  "environment": {
+    "generated_at": "2026-12-19T23:09:23+00:00",
+    "git_commit": "ab07aaceee476f7308e331dfb61fa75bfe822721",
+    "git_dirty_at_generation": true,
+    "numpy": "2.4.6",
+    "platform": "Linux-6.1.158+-x86_64-with-glibc2.36",
+    "python": "3.11.2",
+    "source_sha256": {
+      "ptum_stage4_geometry.py": "4ba0e7c1de2c19d3f7a302ca92acdd8bd5fe2d08640f2195f691e12bb1f7204b",
+      "reports/PTUM_STAGE4_GEOMETRIC_CALIBRATION_DESIGN_2026-12-19.md": "d0d1f965e5d97c3e4c8a98d3c756059eb496dc8b06ad23d94c450a5a7270c362",
+      "tests/test_ptum_stage4_geometry.py": "408d1aef668d4e18a09312806cb3739ca8c3f1daa49cd38c8ab14b5e555f9207"
+    }
+  },
+  "estimator": {
+    "aggregation": "R_curv = 1 / sum(w*|kappa|)/sum(w)  (area-weighted L1 mean)",
+    "area": "Gaussian coarea weights, same w as the curvature average",
+    "kappa": "div(n), n = grad(psi)/|grad(psi)|, periodic central differences (Laplace/sum convention: sphere -> 2/R, cylinder -> 1/R)",
+    "snapshot_parameters": {
+      "H_over_mu": 0.02,
+      "box_over_mu": 8.0,
+      "scale_factor": 1.0
+    },
+    "thresholds": {
+      "CURVATURE_R_OVER_L_MAX": 0.25,
+      "KAPPA_NULL_IF_KAPPA_TIMES_DX_LE": 1e-06,
+      "SPECTRAL_KPEAK_KMIN_TOL": 1.05,
+      "SPECTRAL_XI_OVER_L_MAX": 0.4
+    },
+    "width_in_cells": 1.0
+  },
+  "expected": {
+    "R_curv_over_mu": 1.0,
+    "reasoning": "one principal curvature: div n = 1/R"
+  },
+  "gates": {
+    "box_lock_flag_fires": true,
+    "box_lock_keeps_value": true,
+    "within_5pct": true
+  },
+  "geometry": {
+    "definition": "psi = sqrt(y^2+z^2) - R, axis along x, cell-centred, R = 1.0 (box-lock fixture R = 2.5 > L/4)",
+    "name": "cylinder",
+    "radius_over_mu": 1.0,
+    "resolutions_N": [
+      32,
+      64
+    ]
+  },
+  "measurements": [
+    {
+      "N": 32,
+      "dx": 0.25,
+      "expected_R_curv_over_mu": 1.0,
+      "measured_R_curv_over_mu": 0.9936927810580871,
+      "relative_error": 0.006307218941912884,
+      "snapshot": {
+        "C_wall": 4.865994984083613,
+        "R_curv_over_mu": 0.9936927810580871,
+        "area_density_link_over_mu": 0.09744804552322671,
+        "area_density_over_mu": 0.09731989968167226,
+        "box_locked_curvature": false,
+        "box_locked_spectral": false,
+        "curvature_below_resolution": false,
+        "kappa_abs_area_mean": 1.0063472524528123,
+        "kappa_rms_area": 1.0250738785411069,
+        "kappa_signed_area_mean": 1.0063472524528123,
+        "no_hubble": false,
+        "single_phase": false,
+        "xi_geom": 0.019873855621161743
+      }
+    },
+    {
+      "N": 64,
+      "dx": 0.125,
+      "expected_R_curv_over_mu": 1.0,
+      "measured_R_curv_over_mu": 0.9980989352295537,
+      "relative_error": 0.0019010647704462702,
+      "snapshot": {
+        "C_wall": 4.8988084776969325,
+        "R_curv_over_mu": 0.9980989352295537,
+        "area_density_link_over_mu": 0.09779069589046108,
+        "area_density_over_mu": 0.09797616955393865,
+        "box_locked_curvature": false,
+        "box_locked_spectral": false,
+        "curvature_below_resolution": false,
+        "kappa_abs_area_mean": 1.0019046857013318,
+        "kappa_rms_area": 1.0060015588913556,
+        "kappa_signed_area_mean": 1.0019046857013318,
+        "no_hubble": false,
+        "single_phase": false,
+        "xi_geom": 0.019961978704591075
+      }
+    }
+  ],
+  "schema": "ptum.stage4.synthetic_evidence",
+  "schema_version": 1
+}

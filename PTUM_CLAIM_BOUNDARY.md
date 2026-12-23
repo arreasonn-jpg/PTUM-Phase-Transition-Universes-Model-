@@ -2448,7 +2448,7 @@ With `mu = 1.41e12 GeV`, `m_psi = 1e13 GeV`, `lambda_psi = 0.1`, `v = 3.16e13 Ge
 
 | quantity | value |
 |---|---|
-| required tilt | `epsilon = 4.4e28 GeV^3 = 1.57e-8 mu^3` |
+| declared tilt | `epsilon = 4.4e28 GeV^3 = 1.57e-8 mu^3` — beats BBN by 58.5 e-folds; **below** the `C_wall = 1.0` domination bound `J_min = 7.856e28 GeV^3 = 2.8e-8 mu^3` (see the 2026-12-18 evidence-level section) |
 | dimensionless ratios | `epsilon/(lambda v^3) = 1.39e-11`, `epsilon/epsilon_max = 3.61e-11`, `epsilon/m^3 = 4.40e-11` |
 | vacuum splitting | `Delta V = 2.78e42 GeV^4`, `1.11e-10` of the barrier |
 | barrier limit | `epsilon_max = 1.217e39 GeV^3`, so the barrier survives by 11 orders |
@@ -2474,3 +2474,51 @@ stability: the one-loop invariance is established, the two-loop coefficient is n
 cosmological domain-wall disappearance is impossible — only that this box cannot demonstrate it. Do not
 claim that the simulated network coarsens, and do not quote `C_wall = 0.72` as a measurement of the
 scaling coefficient.
+
+## Evidence-level terminology (2026-12-18)
+
+Every number quoted anywhere in this repository must be labelled with exactly one of the levels below.
+These pairs are **not** interchangeable, and using A where B was measured is a claim error even when
+both numbers are individually correct.
+
+| Level A (what exists) | Level B (what does not) |
+|---|---|
+| 2D `C_wall = 1.900 ± 0.070` from the 2D KZ/bias runs | 3D cosmological-network `C_wall` — unmeasured; `1.0` is a conservative benchmark, and the frozen-network `A/H = 0.72` is retracted as a scaling coefficient |
+| controlled 3D minimal-surface annihilation (controllable bias `O(1–20) μ³`, ~10⁸–10⁹× the cosmological value) | spontaneous Kibble–Zurek network annihilation at the cosmological bias (`1.57e-8 μ³` declared / `2.8e-8 μ³` at the `C_wall = 1.0` domination bound) |
+| Hartree relic estimate (e.g. `f_χ = 0.6656` at `q = -10`, ~4.6× above the 3D classical lattice's `0.1441`) | full PTUM relic abundance (momentum-integrated, thermalized, entropy-diluted — not computed) |
+| normal-ordering / tadpole cancellation (`PROVISIONAL_PASS`, `δλ/λ = -1.7351` at 32³) | full interacting, time-dependent renormalization (two-loop matching, continuum limit — open) |
+
+Adjacent pairs that also require labels: 1D planar-kink thin-wall validation (ratio 1.00166) ↔ 3D
+network dynamics; CLASS v3.2.0 clean build + patch validation ↔ independent posterior reproduction;
+the conditional analytic BBN disappearance (`H_ann = 295.2 GeV` at the declared tilt, 58.5 e-folds
+above `H_BBN`) ↔ simulated network disappearance; the declared `ε = 4.4e28 GeV³` (beats BBN) ↔ the
+`C_wall = 1.0` domination bound `J_min = 7.856e28 GeV³` (not met by the declared value).
+
+**Single-convention rule (2026-12-18).** All `H_ann`/`H_dom` comparisons use one VEV, one `ΔV` and
+one `σ` per row, with `H_ann = ΔV/σ` as the only annihilation-rate definition (the former
+`ΔV/(C_wall σ)` convention in `ptum_explicit_breaking.bbn_condition` agreed only at
+`C_wall = 1.0`). `ptum_gate5_consistency_audit.py` is the executable form of this rule: it reconciles
+the quoted `H_ann = 295.2 GeV` (analytic row) and `H_dom = 528.2 GeV` (measured row) without mixing
+references. Metric-signature standard: `(-+++)` (as in `main.tex`); `(+---)` is obsolete.
+
+**Estimate labels (2026-12-18).** `H_ann = ΔV/σ` is a *reference analytic estimate* at the assumed
+characteristic curvature `R = ξ/H` with `ξ = 1` (general form `H_ann ~ ξ·ΔV/σ`; `ξ` is the network
+curvature parameter, **not** `C_wall`, and is unmeasured until the 3D experiment). Quote it as an
+estimate at `ξ = 1`, never as an equality. The bounds use the small-bias conversion
+`ΔV = 2 ε_ψ v`, so `ΔV_min` [GeV⁴] and the required tilt `ε_ψ,min = ΔV_min/(2v)` [GeV³] are
+different quantities (`4.963e42 GeV⁴ ↔ 7.856e28 GeV³` at the measured row); never interchange their
+units. Condition hierarchy: annihilation before BBN is necessary, annihilation before wall
+domination is stronger and binds at the benchmark inputs — `H_ann < H_dom` at the declared tilt, so
+the domination problem persists. Agreement of the three call paths certifies software/accounting
+consistency only, not physics.
+
+**Stage-3 control terminology (2026-12-18, binding).** PC100 is a mechanism positive control, never
+a Gate-5 result: the standard wording is **"6/6 f10 threshold crossing with strong network
+suppression; 0/6 topological extinction"** — never "6/6 annihilations". The code field
+`annihilated_in_window` means `neg0` only: no negative components on the σ = 2/μ coarse grain AND
+f < 0.005 at the same epoch (first such epoch, post-baseline). `neg0` is operational on the coarse
+grain — it does not prove that all microscopic components vanish mathematically; f → 0 is reported
+as the measurement floor, never as exact zero; volume-ratio collapse ≠ topological extinction; and
+f10/av50/av10/av01/neg0 are never used interchangeably. PC17 is the spinodal threshold probe:
+measured, never assumed. τ_ann values are only searched post-baseline (pre-switch coarsening is
+not annihilation). Gate 5 remains NOT MET.

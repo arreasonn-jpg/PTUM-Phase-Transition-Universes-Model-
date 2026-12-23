@@ -1,0 +1,149 @@
+{
+  "conventions": {
+    "H_ann": "xi * DeltaV / sigma with xi = 1 assumed: a reference analytic estimate from P_bias ~ DeltaV vs P_tension ~ sigma/R at R = xi/H, not an identity; xi is the network curvature parameter and is NOT C_wall",
+    "H_dom": "C_wall sigma / (3 M_Pl^2)",
+    "condition_hierarchy": "annihilation before BBN is necessary; annihilation before wall domination is stronger and is the binding condition at the benchmark inputs (H_ann < H_dom at the declared tilt, so the domination problem persists there)",
+    "delta_v": "2 epsilon v (small bias); inverse epsilon = DeltaV/(2 v)",
+    "delta_v_min": "sigma max(H_BBN, H_dom)",
+    "epsilon_to_delta_v_identity": "DeltaV_min [GeV^4] and the required tilt epsilon_psi,min [GeV^3] are different quantities related only by epsilon_psi,min = DeltaV_min / (2 v)",
+    "required_tilt": "delta_v_min / (2 v)",
+    "sigma": "(2 sqrt(2 lambda)/3) v^3",
+    "single_vev_per_row": true,
+    "xi_curvature_parameter_assumed": 1.0
+  },
+  "cross_checks": {
+    "all_agree": true,
+    "domain_wall_bias": {
+      "agrees": true,
+      "delta_v_min_GeV4": 4.9972179550665785e+42,
+      "h_ann_GeV": 295.1609730299722,
+      "h_dom_GeV": 530.0350054642124,
+      "required_tilt_GeV3": 7.901295351149676e+28
+    },
+    "explicit_breaking": {
+      "agrees": true,
+      "h_ann_GeV": 295.16097302997224
+    },
+    "wall_network_requirement": {
+      "agrees": true,
+      "delta_v_min_GeV4": 4.9972179550665785e+42,
+      "h_dom_GeV": 530.0350054642124,
+      "required_tilt_GeV3": 7.901295351149676e+28,
+      "sigma_GeV3": 9.428090415820635e+39
+    }
+  },
+  "historical_reconciliation": {
+    "note": "295.2 GeV and 528.2 GeV are different quantities (H_ann vs H_dom) evaluated at different VEV references (3.1623e13 analytic vs 3.1587e13 measured). Within either single reference both recompute together: H_ann < H_dom, so the domination bound controls. Comparisons must stay inside one reference row.",
+    "quoted_h_ann_GeV": 295.2,
+    "quoted_h_ann_recomputed_at_analytic_vev_GeV": 295.16097302997224,
+    "quoted_h_ann_relative_error": 0.0001322051830208285,
+    "quoted_h_dom_GeV": 528.2,
+    "quoted_h_dom_recomputed_at_measured_vev_GeV": 528.2309239403099,
+    "quoted_h_dom_relative_error": 5.8545892294377095e-05,
+    "single_reference_pairs": {
+      "analytic_vev": {
+        "h_ann_GeV": 295.16097302997224,
+        "h_dom_GeV": 530.0350054642124
+      },
+      "measured_vev": {
+        "h_ann_GeV": 295.83263862915294,
+        "h_dom_GeV": 528.2309239403099
+      }
+    }
+  },
+  "inputs": {
+    "c_wall": 1.0,
+    "c_wall_is_a_measured_scaling_coefficient": false,
+    "hubble_bbn_GeV": 1.11474e-23,
+    "primary_vev_GeV": 31622776601683.793,
+    "primary_vev_reference": "analytic broken-phase m_psi/sqrt(lambda)",
+    "quartic_coupling": 0.1,
+    "tilt_GeV3": 4.4e+28
+  },
+  "interpretation": "At the declared tilt the walls annihilate far above H_BBN but below H_dom, so the necessary BBN condition is met while the stronger domination condition is not: the domination problem persists until a larger tilt or a validated network dynamics changes the estimate. The three-path agreement certifies the bookkeeping (one VEV, one DeltaV, one sigma, one conversion), not the physics of the R = xi/H assumption.",
+  "legacy_convention_divergence": {
+    "agrees_only_at_c_wall_1": true,
+    "canonical_formula": "H_ann = DeltaV/sigma",
+    "checked_c_wall": [
+      0.72,
+      1.0,
+      2.0
+    ],
+    "current_bbn_condition_is_canonical": true,
+    "legacy_formula": "H_ann = DeltaV/(C_wall sigma) (ptum_explicit_breaking.bbn_condition, pre-2026-12-18)",
+    "rows": [
+      {
+        "c_wall": 0.72,
+        "canonical_h_ann_GeV": 295.16097302997224,
+        "formulas_agree": false,
+        "legacy_h_ann_GeV": 409.94579587496145,
+        "legacy_over_canonical": 1.3888888888888888
+      },
+      {
+        "c_wall": 1.0,
+        "canonical_h_ann_GeV": 295.16097302997224,
+        "formulas_agree": true,
+        "legacy_h_ann_GeV": 295.16097302997224,
+        "legacy_over_canonical": 1.0
+      },
+      {
+        "c_wall": 2.0,
+        "canonical_h_ann_GeV": 295.16097302997224,
+        "formulas_agree": false,
+        "legacy_h_ann_GeV": 147.58048651498612,
+        "legacy_over_canonical": 0.5
+      }
+    ]
+  },
+  "policy": {
+    "c_wall_measured_as_scaling_coefficient": false,
+    "network_dynamics_simulated": false,
+    "physical_bias_derived_from_ptum": false,
+    "single_vev_delta_v_sigma_used_per_row": true,
+    "three_path_agreement_is_software_accounting_consistency_only": true,
+    "xi_measured_from_network_dynamics": false
+  },
+  "primary": {
+    "declared_tilt_beats_bbn": true,
+    "declared_tilt_beats_domination": false,
+    "delta_v_GeV4": 2.7828043409481736e+42,
+    "delta_v_min_GeV4": 4.997217955066578e+42,
+    "efolds_above_bbn_at_declared_tilt": 58.538356823802474,
+    "h_ann_GeV": 295.16097302997224,
+    "h_dom_GeV": 530.0350054642124,
+    "name": "single_reference",
+    "required_tilt_GeV3": 7.9012953511496755e+28,
+    "sigma_GeV3": 9.428090415820633e+39,
+    "tilt_over_required_tilt": 0.5568707160604722,
+    "vev_GeV": 31622776601683.793,
+    "which_bound_controls": "wall_domination"
+  },
+  "reference_rows": [
+    {
+      "delta_v_GeV4": 2.7828043409481736e+42,
+      "delta_v_min_GeV4": 4.997217955066578e+42,
+      "efolds_above_bbn_at_declared_tilt": 58.538356823802474,
+      "h_ann_GeV": 295.16097302997224,
+      "h_dom_GeV": 530.0350054642124,
+      "name": "analytic_broken_phase_vev",
+      "required_tilt_GeV3": 7.9012953511496755e+28,
+      "sigma_GeV3": 9.428090415820633e+39,
+      "vev_GeV": 31622776601683.793,
+      "which_bound_controls": "wall_domination"
+    },
+    {
+      "delta_v_GeV4": 2.7796434725595065e+42,
+      "delta_v_min_GeV4": 4.963257761343127e+42,
+      "efolds_above_bbn_at_declared_tilt": 58.540629829381935,
+      "h_ann_GeV": 295.83263862915294,
+      "h_dom_GeV": 528.2309239403099,
+      "name": "measured_16cube_recorded_sigma",
+      "required_tilt_GeV3": 7.856523459032295e+28,
+      "sigma_GeV3": 9.395999999999952e+39,
+      "vev_GeV": 31586857642721.668,
+      "which_bound_controls": "wall_domination"
+    }
+  ],
+  "schema": "ptum.gate5_consistency_audit",
+  "schema_version": 1
+}

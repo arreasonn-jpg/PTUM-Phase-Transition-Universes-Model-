@@ -1,0 +1,907 @@
+{
+ "archive": "evidence/ptum_evidence_archive",
+ "manifest_version": "1.0",
+ "generated_utc": "2026-12-23T12:05:27Z",
+ "phase": "0G.4 + 0H.2 + 0I",
+ "repo_base_commit_local": "55668f07e88dc146673e8d9e011117c0bd94ac4b",
+ "canonical_ref": "13eb089f2946a9405150947c343149a053447550",
+ "pr": {
+  "number": 36,
+  "state_at_generation": "open",
+  "merge": "forbidden"
+ },
+ "gates": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED"
+ },
+ "category_enum_note": "historical_status uses: PRESERVED/RECOVERED/RECONSTRUCTED/VERIFIED/PARTIAL/UNRESOLVED/NOT RECORDED/NOT_FOUND_IN_SEARCHED_SOURCES/HASH_ONLY/REGENERATED_CANONICAL for evidence results; NEW_AUDIT_RECORD marks audit products created by this phase (not evidence claims).",
+ "self_exclusion": "This manifest and PTUM_EVIDENCE_ARCHIVE_SHA256SUMS.txt are excluded from files[]; SHA256SUMS covers this manifest.",
+ "file_count": 65,
+ "total_size_bytes": 18209424,
+ "duplicates": [
+  {
+   "sha256": "1ac3947b1bc9e7dc5081216a5552873633f80c78b0cd7eef70edcafa78d69170",
+   "paths": [
+    "legacy_evidence/reports/kz_stage1/resolution_N8.npz",
+    "npz/resolution_N8.npz"
+   ]
+  },
+  {
+   "sha256": "3c9ebd5ca721375f969405adfef63f2db637f216ddb10f32d0a4c84bd35f602c",
+   "paths": [
+    "legacy_evidence/reports/kz_stage1/resolution_N16.npz",
+    "npz/resolution_N16.npz"
+   ]
+  },
+  {
+   "sha256": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+   "paths": [
+    "legacy_evidence/reports/kz_stage1/quench_start_1p10.npz",
+    "npz/quench_start_1p10.npz"
+   ]
+  },
+  {
+   "sha256": "56be3754839d75b93eeaab5c8b69aafc80f2af9fadc046d63ec35cba84010a8b",
+   "paths": [
+    "legacy_evidence/PTUM_10_OF_10_ACCEPTANCE.md",
+    "legacy_git_blobs/acceptance_legacy_5f5de8b4a48b68b1dc87e4f53f8a5065daf2e6c7.md"
+   ]
+  },
+  {
+   "sha256": "5fff52f5993ef28168bf9437debca1d81dfa23eaf40bfd5030c60cf430ee58f7",
+   "paths": [
+    "legacy_evidence/reports/kz_stage1/seed_13.npz",
+    "npz/seed_13.npz"
+   ]
+  },
+  {
+   "sha256": "7d2e10b4402bb91ab8483a1669cb1b234aed5633cb3a20c3a6aa4c84db8e1527",
+   "paths": [
+    "legacy_evidence/reports/kz_stage1/quench_velocity_-0p1.npz",
+    "npz/quench_velocity_-0p1.npz"
+   ]
+  },
+  {
+   "sha256": "b6b57572343732e987983e0ac55b37ce994c88de2dc76b16bcdd48603c65f019",
+   "paths": [
+    "legacy_evidence/ptum_gate5_kz_stage1.py",
+    "legacy_git_blobs/kz_legacy_04a1ec22bc36a362f835bbd943ba7ca03a1ddd13.py"
+   ]
+  },
+  {
+   "sha256": "ca9e26d79295c6e8487875868caf5a43172927a89ff38db8b6bf97edd26edf97",
+   "paths": [
+    "legacy_evidence/reports/kz_stage1/resolution_N12.npz",
+    "npz/resolution_N12.npz"
+   ]
+  },
+  {
+   "sha256": "d22e82f77f8f1edaa75e54e8a61792b274272f5eb7faae7b9f405ad90c19de3c",
+   "paths": [
+    "legacy_evidence/PTUM_GATE5_3D_NETWORK_EXPERIMENT_PLAN_2026-12-18.md",
+    "legacy_git_blobs/plan_legacy_e19fa0ea1b84623dc0d9ed395ec68fd41958350c.md"
+   ]
+  },
+  {
+   "sha256": "d2778375bf4b8c2779762d72d1f86f045e58a9ae945aa874ebc6e2111766154a",
+   "paths": [
+    "legacy_evidence/reports/kz_stage1/seed_12.npz",
+    "npz/seed_12.npz"
+   ]
+  },
+  {
+   "sha256": "f1132881623e18cdaa3f5921a77e0bed61823c988c6b4bd41343bb4b873e3885",
+   "paths": [
+    "legacy_evidence/reports/SHA256SUMS_2026-12-18.txt",
+    "manifests/local_WORKTREE_SHA256SUMS_2026-12-18.txt"
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "PTUM_EVIDENCE_ARCHIVE_README.md",
+   "sha256": "9342a6d2af33142232bb6ad4312c5d3a3b2a132ad0bc219f4da147cba189a924",
+   "size_bytes": 3054,
+   "source_path": "Faz0I",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "n/a"
+  },
+  {
+   "path": "PTUM_EVIDENCE_LINEAGE_MATRIX_v1.0.csv",
+   "sha256": "a1f35073139cbc018fa78bcd634584dfe3a3b4ad3b2a25d6fe56dbe9cc49ec73",
+   "size_bytes": 4414,
+   "source_path": "Faz0I",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "n/a"
+  },
+  {
+   "path": "PTUM_EVIDENCE_MISSING_ITEMS_v1.0.md",
+   "sha256": "53680d12eb7f97e721b4ce8b51bf74808f76596244024e95bb888a45cd997f05",
+   "size_bytes": 2542,
+   "source_path": "Faz0I",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "n/a"
+  },
+  {
+   "path": "audit_reports/PTUM_CONSOLIDATED_EVIDENCE_INTEGRITY_AND_LINEAGE_REPORT_v1.0.md",
+   "sha256": "7be9df4f598f149d0400844775827b6b20b4477ae54f19fd0f15157e971be9dd",
+   "size_bytes": 12523,
+   "source_path": "Faz0G.3/0I oturum ürünü",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "report chain §audit_reports"
+  },
+  {
+   "path": "audit_reports/PTUM_FAZ0G_CLASSIFICATION_CHANGELOG_v1.0.2.md",
+   "sha256": "f71bebacf64a93b780b031ab042196c6ffac882a378b552454227c466e687f7c",
+   "size_bytes": 8300,
+   "source_path": "oturum bağlamından yeniden yazım; işaret-öncesi hash 2606eaf94bc7b1608151e37072264e9ee07699c9114f17c9bfe797ba439e2182",
+   "historical_status": "RECONSTRUCTED_FROM_PRIOR_AUDIT_CONTEXT",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "report chain §audit_reports"
+  },
+  {
+   "path": "audit_reports/PTUM_FAZ0G_CLASSIFICATION_CHANGELOG_v1.0.3.md",
+   "sha256": "aef997f861d437e19d0e0755ec746580d905fddfe454dd3b8b87a8ef85c261ab",
+   "size_bytes": 6186,
+   "source_path": "Faz0G.3/0I oturum ürünü",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "report chain §audit_reports"
+  },
+  {
+   "path": "audit_reports/PTUM_FAZ0G_LEGACY_EVIDENCE_CLASSIFICATION_v1.0.2.md",
+   "sha256": "b7c71e16bb7804df49fefd180f957f72119e40aacf275d43f1bea4256f6dfd9e",
+   "size_bytes": 16569,
+   "source_path": "oturum bağlamından yeniden yazım; işaret-öncesi hash 2d152f8f747096db300e15028b4980d6fc33b3a37019415ed2f76a1655e9ff82",
+   "historical_status": "RECONSTRUCTED_FROM_PRIOR_AUDIT_CONTEXT",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "report chain §audit_reports"
+  },
+  {
+   "path": "audit_reports/PTUM_FAZ0G_LEGACY_EVIDENCE_CLASSIFICATION_v1.0.3.md",
+   "sha256": "403c1d41b8b75d9905d0c5073d2b90867af04eecb2748d3e26d3198ce9714b92",
+   "size_bytes": 15101,
+   "source_path": "Faz0G.3/0I oturum ürünü",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "report chain §audit_reports"
+  },
+  {
+   "path": "audit_reports/PTUM_FAZ0H_VERSION_LINEAGE_INVESTIGATION_v1.0.1.md",
+   "sha256": "1e32a6b378b3af2161fad89b97af91ea5e5e62e81222a3d436e754097033340c",
+   "size_bytes": 22275,
+   "source_path": "Faz0G.3/0I oturum ürünü",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "report chain §audit_reports"
+  },
+  {
+   "path": "audit_reports/PTUM_FAZ0H_VERSION_LINEAGE_INVESTIGATION_v1.0.md",
+   "sha256": "8e9bc01aa7d90621b9bd4cbeb566b4407b26e1cd5e603d0b21e49496cd1a913b",
+   "size_bytes": 27071,
+   "source_path": "oturum bağlamından yeniden yazım; işaret-öncesi hash a2d879adc6ad2fa9db1e4c86b1ea563df760c702789e6430283a4c1dbfd9aa9e",
+   "historical_status": "RECONSTRUCTED_FROM_PRIOR_AUDIT_CONTEXT",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "report chain §audit_reports"
+  },
+  {
+   "path": "json/canonical_regenerated_9ada298d/quench_start_1p10.summary.json",
+   "sha256": "db7a57c16e3fef13930d3ccc0a93f66f45da383ccef7a39945d46167aa8393b2",
+   "size_bytes": 22804,
+   "source_path": "github:contents@13eb089",
+   "historical_status": "REGENERATED_CANONICAL",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E15 VERIFIED / E16 UNRESOLVED"
+  },
+  {
+   "path": "json/canonical_regenerated_9ada298d/quench_velocity_-0p1.summary.json",
+   "sha256": "e86074f039d13fe60cbc687ed65c49305f6227b53eab7cb9343fef8aa81f6194",
+   "size_bytes": 24566,
+   "source_path": "github:contents@13eb089",
+   "historical_status": "REGENERATED_CANONICAL",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E15 VERIFIED / E16 UNRESOLVED"
+  },
+  {
+   "path": "json/canonical_regenerated_9ada298d/resolution_N12.summary.json",
+   "sha256": "f6b8d099520901c2885c53cd4d844c1e510c35ed6d4cd58d66ba444622de0c37",
+   "size_bytes": 23484,
+   "source_path": "github:contents@13eb089",
+   "historical_status": "REGENERATED_CANONICAL",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E15 VERIFIED / E16 UNRESOLVED"
+  },
+  {
+   "path": "json/canonical_regenerated_9ada298d/resolution_N16.summary.json",
+   "sha256": "040463d16f16409ada03b2e94be0a62c352c567c39c77ea8b0a2e9789cdc293e",
+   "size_bytes": 24701,
+   "source_path": "github:contents@13eb089",
+   "historical_status": "REGENERATED_CANONICAL",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E15 VERIFIED / E16 UNRESOLVED"
+  },
+  {
+   "path": "json/canonical_regenerated_9ada298d/resolution_N8.summary.json",
+   "sha256": "96a16d2bb964db399c02893055a1d6bc9e41f3109ad43634501a4653ee5981a8",
+   "size_bytes": 21647,
+   "source_path": "github:contents@13eb089",
+   "historical_status": "REGENERATED_CANONICAL",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E15 VERIFIED / E16 UNRESOLVED"
+  },
+  {
+   "path": "json/canonical_regenerated_9ada298d/seed_12.summary.json",
+   "sha256": "4c421b5e31a6f0be62672fdf6a0245e399d1e446505590a80b3a6b80687eba52",
+   "size_bytes": 23796,
+   "source_path": "github:contents@13eb089",
+   "historical_status": "REGENERATED_CANONICAL",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E15 VERIFIED / E16 UNRESOLVED"
+  },
+  {
+   "path": "json/canonical_regenerated_9ada298d/seed_13.summary.json",
+   "sha256": "9477f19080fa8c76c3f2647a369d7a0ff10dccd7c0b0e6556db3ef7cb0121301",
+   "size_bytes": 23191,
+   "source_path": "github:contents@13eb089",
+   "historical_status": "REGENERATED_CANONICAL",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E15 VERIFIED / E16 UNRESOLVED"
+  },
+  {
+   "path": "json/canonical_regenerated_9ada298d/stage1_pilot_summary.json",
+   "sha256": "59666657ab77516ef181cc6c2e61c6051efc5b2cb350a20e8a23fb50f8e25652",
+   "size_bytes": 11192,
+   "source_path": "github:contents@13eb089",
+   "historical_status": "REGENERATED_CANONICAL",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E15 VERIFIED / E16 UNRESOLVED"
+  },
+  {
+   "path": "json/original_preloss/PRELOSS_JSON_STATUS.md",
+   "sha256": "c7e06637ff58df076f606b51b96222b117da9232c111324c4b33e357d6bc44e8",
+   "size_bytes": 2882,
+   "source_path": "LOCAL manifest hash kayıtları",
+   "historical_status": "HASH_ONLY (özgün içerik NOT_FOUND_IN_SEARCHED_SOURCES)",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E14 HASH_ONLY / LINEAGE_UNRESOLVED"
+  },
+  {
+   "path": "legacy_evidence/FINAL_SUMMARY.md",
+   "sha256": "b4d2468aa2830f69da05248f30f6bad97e6a9485db9e3a69399913f09b804f6c",
+   "size_bytes": 10648,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/FINAL_SUMMARY.md",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "b4d2468aa2830f69da05248f30f6bad97e6a9485db9e3a69399913f09b804f6c",
+    "canonical_sha256": "b4d2468aa2830f69da05248f30f6bad97e6a9485db9e3a69399913f09b804f6c",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/PTUM_10_OF_10_ACCEPTANCE.md",
+   "sha256": "56be3754839d75b93eeaab5c8b69aafc80f2af9fadc046d63ec35cba84010a8b",
+   "size_bytes": 263386,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/PTUM_10_OF_10_ACCEPTANCE.md",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "56be3754839d75b93eeaab5c8b69aafc80f2af9fadc046d63ec35cba84010a8b",
+    "canonical_sha256": "290a5afe94d3af7e22abc6e621ae924f895aaaba00bbd413458b93644236d1b0",
+    "relationship": "BYTE_DIFFERENT"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/PTUM_CLAIM_BOUNDARY.md",
+   "sha256": "187f5557776cbd38e73e5884110f832cad214a994a0e6e0a77d67cb061e3c723",
+   "size_bytes": 158516,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/PTUM_CLAIM_BOUNDARY.md",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "187f5557776cbd38e73e5884110f832cad214a994a0e6e0a77d67cb061e3c723",
+    "canonical_sha256": "76bb27c8d4e48ed07c450eada1396c1a8ec5679bce3b64f0dc9d2166e02a7fdb",
+    "relationship": "BYTE_DIFFERENT"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/PTUM_GATE5_3D_NETWORK_EXPERIMENT_PLAN_2026-12-18.md",
+   "sha256": "d22e82f77f8f1edaa75e54e8a61792b274272f5eb7faae7b9f405ad90c19de3c",
+   "size_bytes": 11979,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/PTUM_GATE5_3D_NETWORK_EXPERIMENT_PLAN_2026-12-18.md",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "d22e82f77f8f1edaa75e54e8a61792b274272f5eb7faae7b9f405ad90c19de3c",
+    "canonical_sha256": "2b734ee073bfbd9e489d6672868b9ae154f38a43851edb8b0a71fd0b8833a0d1",
+    "relationship": "BYTE_DIFFERENT"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/ptum_bias_scan.py",
+   "sha256": "4a74b7e2647c733c1153c6241dab6d5fdc34dbc587e8ec28518b6a3e676cdfb6",
+   "size_bytes": 10535,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/ptum_bias_scan.py",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "4a74b7e2647c733c1153c6241dab6d5fdc34dbc587e8ec28518b6a3e676cdfb6",
+    "canonical_sha256": "4a74b7e2647c733c1153c6241dab6d5fdc34dbc587e8ec28518b6a3e676cdfb6",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/ptum_domain_wall_bias.py",
+   "sha256": "130a6911482a7dbd5a8c656dbb0b2e3e362a663fe8efc77898e4ca2b19e1dc6e",
+   "size_bytes": 4264,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/ptum_domain_wall_bias.py",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "130a6911482a7dbd5a8c656dbb0b2e3e362a663fe8efc77898e4ca2b19e1dc6e",
+    "canonical_sha256": "130a6911482a7dbd5a8c656dbb0b2e3e362a663fe8efc77898e4ca2b19e1dc6e",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/ptum_explicit_breaking.py",
+   "sha256": "c0019f7c857ee6b89b7c2606f116c958da14ec343c2c879043dc9c27c2518ccd",
+   "size_bytes": 17485,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/ptum_explicit_breaking.py",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "c0019f7c857ee6b89b7c2606f116c958da14ec343c2c879043dc9c27c2518ccd",
+    "canonical_sha256": "c0019f7c857ee6b89b7c2606f116c958da14ec343c2c879043dc9c27c2518ccd",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/ptum_gate5_closure.py",
+   "sha256": "e18143005c84accb54a3fa12926e276a3f344ba9b568efe7525a9a3e57f5d640",
+   "size_bytes": 21025,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/ptum_gate5_closure.py",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "e18143005c84accb54a3fa12926e276a3f344ba9b568efe7525a9a3e57f5d640",
+    "canonical_sha256": "e18143005c84accb54a3fa12926e276a3f344ba9b568efe7525a9a3e57f5d640",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/ptum_gate5_consistency_audit.py",
+   "sha256": "f7b5f8620b823e24f7409e78cd7529e4772a0d65738bc25e18921c4d47b20e94",
+   "size_bytes": 18039,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/ptum_gate5_consistency_audit.py",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "f7b5f8620b823e24f7409e78cd7529e4772a0d65738bc25e18921c4d47b20e94",
+    "canonical_sha256": "f7b5f8620b823e24f7409e78cd7529e4772a0d65738bc25e18921c4d47b20e94",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/ptum_gate5_kz_stage1.py",
+   "sha256": "b6b57572343732e987983e0ac55b37ce994c88de2dc76b16bcdd48603c65f019",
+   "size_bytes": 40488,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/ptum_gate5_kz_stage1.py",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "b6b57572343732e987983e0ac55b37ce994c88de2dc76b16bcdd48603c65f019",
+    "canonical_sha256": "67cc59bb13a23dde4ce233e9e25c84f79ea39a664afe627747f7a079dfc6cea3",
+    "relationship": "BYTE_DIFFERENT"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/reports/PTUM_EPSILON_TO_DELTA_V_CONVERSION_CHECK_2026-12-18.md",
+   "sha256": "05431001e89fd17641583320a3c830d95b9059e87e0f7a45982b304d4d5a004f",
+   "size_bytes": 5320,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/PTUM_EPSILON_TO_DELTA_V_CONVERSION_CHECK_2026-12-18.md",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "05431001e89fd17641583320a3c830d95b9059e87e0f7a45982b304d4d5a004f",
+    "canonical_sha256": "05431001e89fd17641583320a3c830d95b9059e87e0f7a45982b304d4d5a004f",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/reports/PTUM_GATE5_KZ_STAGE1_2026-12-18.md",
+   "sha256": "358c899ddf13bd324e7a6e41722c68e5a3adc613d0d71e56d70e0556f6c55f59",
+   "size_bytes": 9077,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/PTUM_GATE5_KZ_STAGE1_2026-12-18.md",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "358c899ddf13bd324e7a6e41722c68e5a3adc613d0d71e56d70e0556f6c55f59",
+    "canonical_sha256": "358c899ddf13bd324e7a6e41722c68e5a3adc613d0d71e56d70e0556f6c55f59",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/reports/SHA256SUMS_2026-12-18.txt",
+   "sha256": "f1132881623e18cdaa3f5921a77e0bed61823c988c6b4bd41343bb4b873e3885",
+   "size_bytes": 3100,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/SHA256SUMS_2026-12-18.txt",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "f1132881623e18cdaa3f5921a77e0bed61823c988c6b4bd41343bb4b873e3885",
+    "canonical_sha256": "138567ea215fa5ef3a5335dfdc460233c0d609589b520983bc0c57f45d942159",
+    "relationship": "BYTE_DIFFERENT (farklı belge:29 vs213 hash satırı)"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/reports/ptum_gate5_consistency_audit.json",
+   "sha256": "3faca1f4cd50a9d90478522abc462c14687318f548df6240113f0e7c4ff6fb58",
+   "size_bytes": 6243,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/ptum_gate5_consistency_audit.json",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "3faca1f4cd50a9d90478522abc462c14687318f548df6240113f0e7c4ff6fb58",
+    "canonical_sha256": "3faca1f4cd50a9d90478522abc462c14687318f548df6240113f0e7c4ff6fb58",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/reports/kz_stage1/quench_start_1p10.npz",
+   "sha256": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+   "size_bytes": 1107923,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/quench_start_1p10.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+    "canonical_sha256": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11/E19 VERIFIED"
+  },
+  {
+   "path": "legacy_evidence/reports/kz_stage1/quench_velocity_-0p1.npz",
+   "sha256": "7d2e10b4402bb91ab8483a1669cb1b234aed5633cb3a20c3a6aa4c84db8e1527",
+   "size_bytes": 1099873,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/quench_velocity_-0p1.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "7d2e10b4402bb91ab8483a1669cb1b234aed5633cb3a20c3a6aa4c84db8e1527",
+    "canonical_sha256": "7d2e10b4402bb91ab8483a1669cb1b234aed5633cb3a20c3a6aa4c84db8e1527",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11/E19 VERIFIED"
+  },
+  {
+   "path": "legacy_evidence/reports/kz_stage1/resolution_N12.npz",
+   "sha256": "ca9e26d79295c6e8487875868caf5a43172927a89ff38db8b6bf97edd26edf97",
+   "size_bytes": 1104434,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/resolution_N12.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "ca9e26d79295c6e8487875868caf5a43172927a89ff38db8b6bf97edd26edf97",
+    "canonical_sha256": "ca9e26d79295c6e8487875868caf5a43172927a89ff38db8b6bf97edd26edf97",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11/E19 VERIFIED"
+  },
+  {
+   "path": "legacy_evidence/reports/kz_stage1/resolution_N16.npz",
+   "sha256": "3c9ebd5ca721375f969405adfef63f2db637f216ddb10f32d0a4c84bd35f602c",
+   "size_bytes": 2596026,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/resolution_N16.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "3c9ebd5ca721375f969405adfef63f2db637f216ddb10f32d0a4c84bd35f602c",
+    "canonical_sha256": "3c9ebd5ca721375f969405adfef63f2db637f216ddb10f32d0a4c84bd35f602c",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11/E19 VERIFIED"
+  },
+  {
+   "path": "legacy_evidence/reports/kz_stage1/resolution_N8.npz",
+   "sha256": "1ac3947b1bc9e7dc5081216a5552873633f80c78b0cd7eef70edcafa78d69170",
+   "size_bytes": 333314,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/resolution_N8.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "1ac3947b1bc9e7dc5081216a5552873633f80c78b0cd7eef70edcafa78d69170",
+    "canonical_sha256": "1ac3947b1bc9e7dc5081216a5552873633f80c78b0cd7eef70edcafa78d69170",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11/E19 VERIFIED"
+  },
+  {
+   "path": "legacy_evidence/reports/kz_stage1/seed_12.npz",
+   "sha256": "d2778375bf4b8c2779762d72d1f86f045e58a9ae945aa874ebc6e2111766154a",
+   "size_bytes": 1099406,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/seed_12.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "d2778375bf4b8c2779762d72d1f86f045e58a9ae945aa874ebc6e2111766154a",
+    "canonical_sha256": "d2778375bf4b8c2779762d72d1f86f045e58a9ae945aa874ebc6e2111766154a",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11/E19 VERIFIED"
+  },
+  {
+   "path": "legacy_evidence/reports/kz_stage1/seed_13.npz",
+   "sha256": "5fff52f5993ef28168bf9437debca1d81dfa23eaf40bfd5030c60cf430ee58f7",
+   "size_bytes": 1101080,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/seed_13.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "5fff52f5993ef28168bf9437debca1d81dfa23eaf40bfd5030c60cf430ee58f7",
+    "canonical_sha256": "5fff52f5993ef28168bf9437debca1d81dfa23eaf40bfd5030c60cf430ee58f7",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11/E19 VERIFIED"
+  },
+  {
+   "path": "legacy_evidence/tests/test_ptum_gate5_consistency_audit.py",
+   "sha256": "349f350448fc59399eec2438f258a1726e5415487727b083dfb93f4c56e595b5",
+   "size_bytes": 13078,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/tests/test_ptum_gate5_consistency_audit.py",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "349f350448fc59399eec2438f258a1726e5415487727b083dfb93f4c56e595b5",
+    "canonical_sha256": "349f350448fc59399eec2438f258a1726e5415487727b083dfb93f4c56e595b5",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_evidence/tests/test_ptum_gate5_kz_stage1.py",
+   "sha256": "5883cb65d66cf0e6c3a56f3f8ca77720e603dc244f370f714440bbfbc44ffc0c",
+   "size_bytes": 11356,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/tests/test_ptum_gate5_kz_stage1.py",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "5883cb65d66cf0e6c3a56f3f8ca77720e603dc244f370f714440bbfbc44ffc0c",
+    "canonical_sha256": "29053782bbe9f47406d2106ff6a2467f4b543bebc708358c7cc03542c7bf83e5",
+    "relationship": "BYTE_DIFFERENT"
+   },
+   "lineage_status": "inventory §EVIDENCE_INVENTORY_23"
+  },
+  {
+   "path": "legacy_git_blobs/BLOB_STATUS.md",
+   "sha256": "b5d4a9a7195f01f5e6ad7ab2af3347b8073b6c0365b0e4695bba4de621893847",
+   "size_bytes": 1527,
+   "source_path": "git object DB (cat-file blob)",
+   "historical_status": "RECOVERED",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E25/E01/E04 VERIFIED"
+  },
+  {
+   "path": "legacy_git_blobs/acceptance_legacy_5f5de8b4a48b68b1dc87e4f53f8a5065daf2e6c7.md",
+   "sha256": "56be3754839d75b93eeaab5c8b69aafc80f2af9fadc046d63ec35cba84010a8b",
+   "size_bytes": 263386,
+   "source_path": "git object DB (cat-file blob)",
+   "historical_status": "RECOVERED",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E25/E01/E04 VERIFIED"
+  },
+  {
+   "path": "legacy_git_blobs/kz_legacy_04a1ec22bc36a362f835bbd943ba7ca03a1ddd13.py",
+   "sha256": "b6b57572343732e987983e0ac55b37ce994c88de2dc76b16bcdd48603c65f019",
+   "size_bytes": 40488,
+   "source_path": "git object DB (cat-file blob)",
+   "historical_status": "RECOVERED",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E25/E01/E04 VERIFIED"
+  },
+  {
+   "path": "legacy_git_blobs/plan_legacy_e19fa0ea1b84623dc0d9ed395ec68fd41958350c.md",
+   "sha256": "d22e82f77f8f1edaa75e54e8a61792b274272f5eb7faae7b9f405ad90c19de3c",
+   "size_bytes": 11979,
+   "source_path": "git object DB (cat-file blob)",
+   "historical_status": "RECOVERED",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E25/E01/E04 VERIFIED"
+  },
+  {
+   "path": "lineage/EVIDENCE_GRAPH.md",
+   "sha256": "69673cf679b1d7702ad40193ceb07df197861ef153651175ad856fdabba7ed93",
+   "size_bytes": 3763,
+   "source_path": "Faz0I",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "matrix/graph"
+  },
+  {
+   "path": "manifests/ALL17_STATUS.md",
+   "sha256": "e3d213dcb8eab866e6140c3bbe8c8ce866bbbadfc0c6e83c60332610edcff6ec",
+   "size_bytes": 934,
+   "source_path": "arama sonucu",
+   "historical_status": "NOT_FOUND_IN_SEARCHED_SOURCES (kayıt)",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E24 NOT_FOUND"
+  },
+  {
+   "path": "manifests/CLASSES_2026-12-18.md",
+   "sha256": "ae4ee4b92ddcaed919a5dc7d6e9f0e606c5b416d3c41ba2115b4394d9edb88f0",
+   "size_bytes": 36745,
+   "source_path": "github:contents@13eb089",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E17/E18 VERIFIED"
+  },
+  {
+   "path": "manifests/PRE_LOSS_SHA256SUMS_2026-12-18.txt",
+   "sha256": "8c4c62667029d547fa214fd4aa9ee575d142a331562945048d3d809b4f5ae318",
+   "size_bytes": 16661,
+   "source_path": "github:contents@13eb089",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E17/E18 VERIFIED"
+  },
+  {
+   "path": "manifests/canonical_SHA256SUMS_2026-12-18.txt",
+   "sha256": "138567ea215fa5ef3a5335dfdc460233c0d609589b520983bc0c57f45d942159",
+   "size_bytes": 23441,
+   "source_path": "github:contents@13eb089",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E17/E18 VERIFIED"
+  },
+  {
+   "path": "manifests/local_WORKTREE_SHA256SUMS_2026-12-18.txt",
+   "sha256": "f1132881623e18cdaa3f5921a77e0bed61823c988c6b4bd41343bb4b873e3885",
+   "size_bytes": 3100,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/SHA256SUMS_2026-12-18.txt",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "E17 VERIFIED"
+  },
+  {
+   "path": "metadata/ENVIRONMENT_AND_PROVISION_HISTORY.md",
+   "sha256": "57a8b1f97651dc2074f495981e00a1e00b17edd1acd63a724f96a235f6d9e289",
+   "size_bytes": 4488,
+   "source_path": "Faz0I",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "n/a"
+  },
+  {
+   "path": "metadata/EVIDENCE_INVENTORY_23.md",
+   "sha256": "b55bd7be6cedcbfcda2a7b6f97407ab5abcc694e38aa21421e7c2c80dbd5367f",
+   "size_bytes": 6132,
+   "source_path": "Faz0I",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "n/a"
+  },
+  {
+   "path": "metadata/GIT_IGNORE_NOTE.md",
+   "sha256": "b0a5766936aec39729c678e717bc145129dbeb5ba1866f0eb5dd1eccc96e0aa1",
+   "size_bytes": 1127,
+   "source_path": "Faz0I",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "n/a"
+  },
+  {
+   "path": "metadata/PTUM_NEXT_PHASE_TECHNICAL_BACKLOG_v1.0.md",
+   "sha256": "bd9e87bcdfbacb9308c61132efa767f95e06d2d281baab80d2eb215f9276e69a",
+   "size_bytes": 4017,
+   "source_path": "Faz0I",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "n/a"
+  },
+  {
+   "path": "metadata/RECONSTRUCTED_FILES.md",
+   "sha256": "8443708b5929208b771422dc7440e84f47d4b3fea4b86ff630705f28023c9fa3",
+   "size_bytes": 1933,
+   "source_path": "Faz0I",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "n/a"
+  },
+  {
+   "path": "metadata/RECOVERY_SEARCH_LOG.md",
+   "sha256": "bd457a08a3550c61b66b1533d91258fd29db83150c2d3d3680303016574fbe8b",
+   "size_bytes": 4754,
+   "source_path": "Faz0I",
+   "historical_status": "NEW_AUDIT_RECORD",
+   "canonical": {
+    "present": "NOT_APPLICABLE (arşiv ürünü)"
+   },
+   "lineage_status": "n/a"
+  },
+  {
+   "path": "npz/quench_start_1p10.npz",
+   "sha256": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+   "size_bytes": 1107923,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/quench_start_1p10.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+    "canonical_sha256": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11 VERIFIED / E12 UNRESOLVED (producer)"
+  },
+  {
+   "path": "npz/quench_velocity_-0p1.npz",
+   "sha256": "7d2e10b4402bb91ab8483a1669cb1b234aed5633cb3a20c3a6aa4c84db8e1527",
+   "size_bytes": 1099873,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/quench_velocity_-0p1.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "7d2e10b4402bb91ab8483a1669cb1b234aed5633cb3a20c3a6aa4c84db8e1527",
+    "canonical_sha256": "7d2e10b4402bb91ab8483a1669cb1b234aed5633cb3a20c3a6aa4c84db8e1527",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11 VERIFIED / E12 UNRESOLVED (producer)"
+  },
+  {
+   "path": "npz/resolution_N12.npz",
+   "sha256": "ca9e26d79295c6e8487875868caf5a43172927a89ff38db8b6bf97edd26edf97",
+   "size_bytes": 1104434,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/resolution_N12.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "ca9e26d79295c6e8487875868caf5a43172927a89ff38db8b6bf97edd26edf97",
+    "canonical_sha256": "ca9e26d79295c6e8487875868caf5a43172927a89ff38db8b6bf97edd26edf97",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11 VERIFIED / E12 UNRESOLVED (producer)"
+  },
+  {
+   "path": "npz/resolution_N16.npz",
+   "sha256": "3c9ebd5ca721375f969405adfef63f2db637f216ddb10f32d0a4c84bd35f602c",
+   "size_bytes": 2596026,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/resolution_N16.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "3c9ebd5ca721375f969405adfef63f2db637f216ddb10f32d0a4c84bd35f602c",
+    "canonical_sha256": "3c9ebd5ca721375f969405adfef63f2db637f216ddb10f32d0a4c84bd35f602c",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11 VERIFIED / E12 UNRESOLVED (producer)"
+  },
+  {
+   "path": "npz/resolution_N8.npz",
+   "sha256": "1ac3947b1bc9e7dc5081216a5552873633f80c78b0cd7eef70edcafa78d69170",
+   "size_bytes": 333314,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/resolution_N8.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "1ac3947b1bc9e7dc5081216a5552873633f80c78b0cd7eef70edcafa78d69170",
+    "canonical_sha256": "1ac3947b1bc9e7dc5081216a5552873633f80c78b0cd7eef70edcafa78d69170",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11 VERIFIED / E12 UNRESOLVED (producer)"
+  },
+  {
+   "path": "npz/seed_12.npz",
+   "sha256": "d2778375bf4b8c2779762d72d1f86f045e58a9ae945aa874ebc6e2111766154a",
+   "size_bytes": 1099406,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/seed_12.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "d2778375bf4b8c2779762d72d1f86f045e58a9ae945aa874ebc6e2111766154a",
+    "canonical_sha256": "d2778375bf4b8c2779762d72d1f86f045e58a9ae945aa874ebc6e2111766154a",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11 VERIFIED / E12 UNRESOLVED (producer)"
+  },
+  {
+   "path": "npz/seed_13.npz",
+   "sha256": "5fff52f5993ef28168bf9437debca1d81dfa23eaf40bfd5030c60cf430ee58f7",
+   "size_bytes": 1101080,
+   "source_path": "/home/user/PTUM-Phase-Transition-Universes-Model-/reports/kz_stage1/seed_13.npz",
+   "historical_status": "PRESERVED",
+   "canonical": {
+    "present": true,
+    "wt_sha256": "5fff52f5993ef28168bf9437debca1d81dfa23eaf40bfd5030c60cf430ee58f7",
+    "canonical_sha256": "5fff52f5993ef28168bf9437debca1d81dfa23eaf40bfd5030c60cf430ee58f7",
+    "relationship": "BYTE_EQUAL"
+   },
+   "lineage_status": "E11 VERIFIED / E12 UNRESOLVED (producer)"
+  }
+ ]
+}

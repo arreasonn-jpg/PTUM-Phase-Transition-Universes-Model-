@@ -1,0 +1,213 @@
+{
+ "schema": "ptum.validation_gate_matrix/v1",
+ "generated_utc": "2026-12-23T14:14:11Z",
+ "session_date": "2026-12-18",
+ "sandbox_clock_note": "sandbox wall clock reads 2026-12-23",
+ "canonical_commit": "e7baa95170db8a162f5b590f401aeff250d46d1e",
+ "pr": 36,
+ "pr_status": "open",
+ "merge": "forbidden",
+ "status_vocabulary": [
+  "DIAGNOSTIC",
+  "PROVISIONAL",
+  "VALIDATED",
+  "NOT MET",
+  "UNRESOLVED"
+ ],
+ "rule": "test PASS != physical claim VALIDATED",
+ "gates": [
+  {
+   "gate": 1,
+   "claim": "Explicit covariant action; fixed metric/sign conventions",
+   "acceptance_status": "MET (classical tree-level EFT)",
+   "validated_this_phase": [
+    "metric signature (-+++) pinned (main.tex evidence), obsolete (+---) absent",
+    "M_PL=2.435e18 GeV reduced pinned by test"
+   ],
+   "not_validated": [
+    "field-component level sign audit across all tensors"
+   ],
+   "independent_required": [],
+   "status": "MET (conventions pinned)",
+   "maturity_points": 4
+  },
+  {
+   "gate": 2,
+   "claim": "Inflation-to-waterfall connection; quantum seed; pre-threshold stability",
+   "acceptance_status": "PARTIAL",
+   "validated_this_phase": [
+    "Stage-1 archived background: Friedmann max rel 4.63e-16 (<1e-9)",
+    "continuity integral max rel 3.35e-4 (<1e-3)",
+    "expansion-law max rel 8.66e-5 (<1e-3)"
+   ],
+   "not_validated": [
+    "quantum/Hadamard vacuum seed",
+    "metric perturbations",
+    "UV regime beyond finite band",
+    "inflation endpoint wrapper (not rerun this phase)"
+   ],
+   "independent_required": [
+    "independent quantum-metric layer"
+   ],
+   "status": "PARTIAL (numerical closure layer VALIDATED only)",
+   "maturity_points": 3
+  },
+  {
+   "gate": 3,
+   "claim": "All sector Hilbert tensors from one action; currents sum to zero; converging conservation",
+   "acceptance_status": "PARTIAL",
+   "validated_this_phase": [
+    "5-sector current cancellation test passes (existing suite)",
+    "C_FRW dt/tolerance convergence test passes (existing suite)",
+    "archived continuity recheck 3.35e-4"
+   ],
+   "not_validated": [
+    "SM dynamistic evolution absent (gate3_met=False preserved by test)",
+    "independent derivation of every Q_i^nu"
+   ],
+   "independent_required": [
+    "independent tensor derivation check"
+   ],
+   "status": "PARTIAL (conservation-numerics layer VALIDATED)",
+   "maturity_points": 3
+  },
+  {
+   "gate": 4,
+   "claim": "Stable expanding-FRW background integration with diagnostics",
+   "acceptance_status": "MET for homogeneous two-field post-threshold background",
+   "validated_this_phase": [
+    "covered indirectly: task1 background regression tests pass in668-suite"
+   ],
+   "not_validated": [],
+   "independent_required": [],
+   "status": "MET (acceptance unchanged)",
+   "maturity_points": 4
+  },
+  {
+   "gate": 5,
+   "claim": "Waterfall/tachyonic dynamics, defect topology, annihilation before BBN",
+   "acceptance_status": "NOT MET",
+   "validated_this_phase": [
+    "NPZ->JSON scalar reproduction exact (0.0,7/7 runs)",
+    "archive SHA256SUMS66/66 VERIFIED",
+    "analytic bookkeeping H_ann/deltaV single-convention (existing audit)",
+    "Stage-1 rig acceptance (existing report)"
+   ],
+   "not_validated": [
+    "spontaneous KZ network annihilation at cosmological bias (controlled bias ~1e8-1e9x larger)",
+    "continuum C_wall (no A/V plateau through dx=0.25)",
+    "xi-tau_Q scaling (box-saturated at L=8/mu)",
+    "C_wall=0.72 retracted; C_wall=1.0 benchmark only"
+   ],
+   "independent_required": [
+    "Stage-5 3D network experiment (CLOSED; needs explicit approval)"
+   ],
+   "status": "NOT MET (unchanged)",
+   "maturity_points": 3
+  },
+  {
+   "gate": 6,
+   "claim": "Converged resonance growth and independently reproduced relic abundance",
+   "acceptance_status": "NOT MET",
+   "validated_this_phase": [
+    "grid/Wronskian/IR-UV scope tests pass (code level)",
+    "recorded constants s0, rho_crit/h2, Omega_CDM reference"
+   ],
+   "not_validated": [
+    "thermalization and entropy dilution",
+    "independent Omega_chi h^2 (conditional bookkeeping only)",
+    "rescattering/many-body"
+   ],
+   "independent_required": [
+    "independent Boltzmann evolution"
+   ],
+   "status": "NOT MET (unchanged)",
+   "maturity_points": 3
+  },
+  {
+   "gate": 7,
+   "claim": "Stable proxy-fluid region with w=1/3, c_s^2=1/3, sigma=0 from dynamics",
+   "acceptance_status": "NOT MET",
+   "validated_this_phase": [
+    "document audit: no quantum-vacuum-seeded attractor evidence exists (ACCEPTANCE/CLAIM_BOUNDARY)",
+    "nogo audit w_exc in [-2/3,0], quartic +1/3 unreachable"
+   ],
+   "not_validated": [
+    "microscopic w=1/3 realization",
+    "perturbative stability, sound speed, anisotropic stress",
+    "quantum seed"
+   ],
+   "independent_required": [
+    "independent attractor/stability proof"
+   ],
+   "status": "NOT MET (unchanged)",
+   "maturity_points": 3
+  },
+  {
+   "gate": 8,
+   "claim": "BBN-compatible thermal history with decay/thermalization rates and entropy",
+   "acceptance_status": "PARTIAL",
+   "validated_this_phase": [
+    "g* step-parameterization, entropy conservation, BBN Gamma scan tests pass (code level)"
+   ],
+   "not_validated": [
+    "thermal blocking/enhance",
+    "inverse processes",
+    "portal channels",
+    "lattice-QCD EOS (analytic steps only)",
+    "Wilson widths not RG-integrated; T_var undefined (absent in repo)"
+   ],
+   "independent_required": [
+    "independent thermal chain (Boltzmann)"
+   ],
+   "status": "PARTIAL (unchanged)",
+   "maturity_points": 3
+  },
+  {
+   "gate": 9,
+   "claim": "Public exact CLASS patch, complete configs/likelihoods/chains, independent posterior rerun",
+   "acceptance_status": "NOT MET",
+   "validated_this_phase": [
+    "fresh gate9 inventory run:5/9 present (missing: cobaya_configs, likelihood/dataset versions, mcmc_chains, independent_posterior_rerun)",
+    "patch sha256 370310fe... pinned"
+   ],
+   "not_validated": [
+    "posterior reproduction (author-reported only)",
+    "production chain convergence (R-1=0.39-0.78, not converged)"
+   ],
+   "independent_required": [
+    "third-party Cobaya/CLASS rerun with published YAML+chains"
+   ],
+   "status": "NOT MET (unchanged)",
+   "maturity_points": 2.5
+  },
+  {
+   "gate": 10,
+   "claim": "Pinned environment, deterministic seeds, full CI, clean-room reproduction, artifact hashes",
+   "acceptance_status": "PARTIAL",
+   "validated_this_phase": [
+    "clean detached worktree + fresh venv + pinned deps:668 passed,3 skipped, exit0 (252.21s)",
+    "archive SHA256SUMS66/66",
+    "NPZ->JSON traceability0.0"
+   ],
+   "not_validated": [
+    "full scientific pipeline clean-room (latex/CLASS/Cobaya conditional jobs)",
+    "regenerated JSONs lack solver-internal residual fields (recovery-path gap)"
+   ],
+   "independent_required": [
+    "full scientific clean-room by third party"
+   ],
+   "status": "PARTIAL (test-suite clean-room VALIDATED)",
+   "maturity_points": 3.5
+  }
+ ],
+ "maturity": {
+  "formula": "per gate: E1 tests exist+pass, E2 evidence archived+hashed, E3 reproduced locally this phase, E4 independent check present; score=points/(10*4)*100",
+  "points_total": 32.0,
+  "points_possible": 40,
+  "engineering_numerical_maturity_percent": 80.0,
+  "disclaimer": "engineering/numerical maturity only; NOT a physics-validity or theory-correctness probability"
+ },
+ "new_simulation_run": false,
+ "existing_code_changes": false
+}

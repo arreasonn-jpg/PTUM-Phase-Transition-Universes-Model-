@@ -1,0 +1,135 @@
+{
+ "schema": "ptum.independent_test_evidence_manifest/v1",
+ "generated_utc": "2026-12-23T15:55:58Z",
+ "session_date": "2026-12-18",
+ "sandbox_clock_note": "sandbox wall clock reads 2026-12-23",
+ "start_commit": "358bf93dfe5f9a2d606d3cb0fcf6feee226d2e67",
+ "branch": "arena/1663d800-ptum-phase-transition-universe",
+ "pr": 36,
+ "pr_status": "open",
+ "merge": "forbidden",
+ "environment": {
+  "worktree": ".audit_wt detached at start commit",
+  "venv": "fresh python3.11.2; numpy==2.4.6 scipy==1.17.1 pytest==9.2.0 == requirements-ci.txt"
+ },
+ "runs_this_phase": [
+  {
+   "id": "start_baseline",
+   "cmd": "pytest -q tests",
+   "result": "668 passed,3 skipped,0 failed,247.36s,exit0",
+   "note": "fresh baseline at start commit; separate from v1.0 numbers"
+  },
+  {
+   "id": "target_pack",
+   "cmd": "pytest -q tests/test_ptum_independent_convergence.py",
+   "result": "4 passed,exit0"
+  },
+  {
+   "id": "final_regression",
+   "cmd": "pytest -q tests",
+   "result": "672 passed,3 skipped,0 failed,269.80s,exit0"
+  },
+  {
+   "id": "convergence_runner",
+   "cmd": "python ptum_independent_convergence.py",
+   "result": "exit0; neg-control detected; calibration <=1.1e-16"
+  },
+  {
+   "id": "gate9_inventory_recheck",
+   "cmd": "(v1.0 run at start commit, recorded)",
+   "result": "5/9 present, gate9 NOT MET"
+  },
+  {
+   "id": "archive_recheck",
+   "cmd": "sha256sum -c SHA256SUMS",
+   "result": "66/66 OK at audit start"
+  },
+  {
+   "id": "prev_package_recheck",
+   "cmd": "manifest sha256 recompute",
+   "result": "ALL_OK (7/7 deliverables)"
+  }
+ ],
+ "previous_phase_results_NOT_revalidated": [
+  "v1.0 657/3 baseline",
+  "v1.0 668/3 final",
+  "v1.0 NPZ->JSON 0.0 reproduction (hash-verified only, values not re-executed this phase)"
+ ],
+ "historical_ci_separate": [
+  {
+   "run": "51353833498",
+   "head": "358bf93",
+   "conclusion": "success (v1.0 push)"
+  },
+  {
+   "run": "51327902944",
+   "head": "e7baa95",
+   "conclusion": "success"
+  },
+  {
+   "run": "51327160806",
+   "head": "4040329",
+   "conclusion": "cancelled (superseded)"
+  },
+  {
+   "run": "51324218254",
+   "head": "f5640ff",
+   "conclusion": "success"
+  }
+ ],
+ "deliverables_sha256": {
+  "PTUM_INDEPENDENT_VALIDATION_AND_CONVERGENCE_AUDIT_v1.0.md": "c7ef5b84c15aabdc6bf3905cf8420945fca92cd43249aa5141dd314117c4eca4",
+  "ptum_independent_convergence.py": "1d0113ff1029a47fa94aead0b108fe9415e66db0952572769485b5741729fe9e",
+  "tests/test_ptum_independent_convergence.py": "616086238c828b414e49cdbdc1e4cc0c2cdacfdaea045e681aab5165b456348a",
+  "validation/INDEPENDENCE_AUDIT_v1.0.md": "4445c2605ad9767a0d8f585e5cdfb6980f0a9df583a948b0800173cc1f40d31d",
+  "validation/independence_matrix_v1.0.json": "f9d17ea55e48095210ac2beb842961f22e96f18c20c9f2ddaf59ca50126dd8ce",
+  "validation/convergence_results_v1.0.json": "4b00a759ec9b3697573d362d4d9ef94e0f8493363ae6342d6ab699c6f4fa29a5",
+  "validation/gate_independent_status_v1.0.json": "acb5a2640bb676fe1f139f212c2d013e1af4a852a2d9d9b622ce14e741b942ba",
+  "validation/raychaudhuri_check_v1.0.json": "ed86bb812c9858cb8914201d24182e5b79a25fe43537dc176ec3145767fc9a01",
+  "validation/AUDIT_START_RECORD.txt": "0bb3e36367a0410356a62fa336f6f35402b0a630b2228e952cab17f60aff207c"
+ },
+ "input_evidence_sha256": {
+  "stage1_npz": {
+   "quench_start_1p10": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+   "quench_velocity_-0p1": "7d2e10b4402bb91ab8483a1669cb1b234aed5633cb3a20c3a6aa4c84db8e1527",
+   "resolution_N12": "ca9e26d79295c6e8487875868caf5a43172927a89ff38db8b6bf97edd26edf97",
+   "resolution_N16": "3c9ebd5ca721375f969405adfef63f2db637f216ddb10f32d0a4c84bd35f602c",
+   "resolution_N8": "1ac3947b1bc9e7dc5081216a5552873633f80c78b0cd7eef70edcafa78d69170",
+   "seed_12": "d2778375bf4b8c2779762d72d1f86f045e58a9ae945aa874ebc6e2111766154a",
+   "seed_13": "5fff52f5993ef28168bf9437debca1d81dfa23eaf40bfd5030c60cf430ee58f7"
+  },
+  "evidence_manifest": "98ef13a8b873a8383c407641fc9b390a2b24052b39938dd1adff9f422421a390",
+  "class_patch": "370310fee44e4f84da2579960f5fa86549345d9fb6351b355aaae0276f6b71de",
+  "main_tex": "09ff87cc4697df95e9914add7d3c03b53303518960efe312066a8a733b79810f"
+ },
+ "new_simulation_run": false,
+ "existing_scientific_code_changes": false,
+ "caveats": [
+  "v1.0 FD undersampling attribution corrected (C9)",
+  "raychaudhuri draft sign bug fixed pre-commit",
+  "figure provenance scripts absent (G10 gap)",
+  "clock skew session 12-18 vs clock 12-23"
+ ],
+ "ci_record": {
+  "run": "51373166782",
+  "head": "3383606b27dc5faa914f96b08cb46190366b3c0a",
+  "conclusion": "success",
+  "jobs_success": [
+   "python-regression",
+   "latex-build",
+   "twofield-lattice-classical-convergence",
+   "twofield-lattice-classical-smoke",
+   "prethreshold-mode-grid-audit",
+   "adiabatic-band-convergence-audit",
+   "lattice-uv-cutoff-audit",
+   "detect-bundled-archive"
+  ],
+  "jobs_skipped_conditional": [
+   "scan-full-grid-convergence",
+   "full-waterfall-scan",
+   "scan-convergence",
+   "class-cobaya-archive-audit"
+  ],
+  "note": "skipped conditional jobs are opt-in / absent-archive skip; never reported as pass"
+ }
+}

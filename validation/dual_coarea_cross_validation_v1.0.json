@@ -1,0 +1,681 @@
+{
+ "schema": "ptum.dual_coarea_cross_validation/v1",
+ "generated_utc": "2026-12-23T18:50:11Z",
+ "paths": {
+  "dual_link": "ptum_lattice_waterfall._wall_area_density_over_mu",
+  "coarea": "ptum_lattice_waterfall._wall_area_density_coarea_over_mu",
+  "coarea_width_in_cells": 1.0
+ },
+ "part_a_analytic_calibration": {
+  "existing_sweeps": {
+   "sweep_clean_resolution": [
+    {
+     "fixture": "plane_axis",
+     "n": 16,
+     "dx": 0.5,
+     "truth": 0.25,
+     "link": 0.25,
+     "coarea": 0.22876807641361083,
+     "link_rel_err": 0.0,
+     "coarea_rel_err": 0.08492769434555669,
+     "link_over_coarea": 1.0928098182195756
+    },
+    {
+     "fixture": "plane_oblique_111",
+     "n": 16,
+     "dx": 0.5,
+     "truth": 0.4330127018922193,
+     "link": 0.4330860667024552,
+     "coarea": 0.36090735627862736,
+     "link_rel_err": 0.00016942877175496745,
+     "coarea_rel_err": 0.16652016280007326,
+     "link_over_coarea": 1.1999923503030636
+    },
+    {
+     "fixture": "sphere_R2",
+     "n": 16,
+     "dx": 0.5,
+     "truth": 0.09817477042468103,
+     "link": 0.10110695595485182,
+     "coarea": 0.10002449797818179,
+     "link_rel_err": 0.029866996556109467,
+     "coarea_rel_err": 0.018841170144827096,
+     "link_over_coarea": 1.0108219286129898
+    },
+    {
+     "fixture": "cylinder_R1p5",
+     "n": 16,
+     "dx": 0.5,
+     "truth": 0.14726215563702155,
+     "link": 0.1456407281913982,
+     "coarea": 0.1448297240928145,
+     "link_rel_err": 0.0110104828943284,
+     "coarea_rel_err": 0.016517696170376732,
+     "link_over_coarea": 1.0055997075439014
+    },
+    {
+     "fixture": "plane_axis",
+     "n": 24,
+     "dx": 0.3333333333333333,
+     "truth": 0.25,
+     "link": 0.25,
+     "coarea": 0.2395814813566053,
+     "link_rel_err": 0.0,
+     "coarea_rel_err": 0.041674074573578745,
+     "link_over_coarea": 1.0434863270082517
+    },
+    {
+     "fixture": "plane_oblique_111",
+     "n": 24,
+     "dx": 0.3333333333333333,
+     "truth": 0.4330127018922193,
+     "link": 0.43302698963340225,
+     "coarea": 0.3940515892142583,
+     "link_rel_err": 3.299612487235169e-05,
+     "coarea_rel_err": 0.08997683557019247,
+     "link_over_coarea": 1.098909385181928
+    },
+    {
+     "fixture": "sphere_R2",
+     "n": 24,
+     "dx": 0.3333333333333333,
+     "truth": 0.09817477042468103,
+     "link": 0.09688812117226109,
+     "coarea": 0.0989934343132954,
+     "link_rel_err": 0.013105701667080085,
+     "coarea_rel_err": 0.008338841894643725,
+     "link_over_coarea": 0.9787328002544957
+    },
+    {
+     "fixture": "cylinder_R1p5",
+     "n": 24,
+     "dx": 0.3333333333333333,
+     "truth": 0.14726215563702155,
+     "link": 0.1296151584602785,
+     "coarea": 0.14628016493973914,
+     "link_rel_err": 0.11983389147338154,
+     "coarea_rel_err": 0.00666831673782414,
+     "link_over_coarea": 0.8860747355164258
+    },
+    {
+     "fixture": "plane_axis",
+     "n": 32,
+     "dx": 0.25,
+     "truth": 0.25,
+     "link": 0.25,
+     "coarea": 0.24390969683105826,
+     "link_rel_err": 0.0,
+     "coarea_rel_err": 0.024361212675766963,
+     "link_over_coarea": 1.0249694999750671
+    },
+    {
+     "fixture": "plane_oblique_111",
+     "n": 32,
+     "dx": 0.25,
+     "truth": 0.4330127018922193,
+     "link": 0.43301720015792833,
+     "coarea": 0.4090033745806672,
+     "link_rel_err": 1.0388299671979227e-05,
+     "coarea_rel_err": 0.05544716634554573,
+     "link_over_coarea": 1.0587130255389248
+    },
+    {
+     "fixture": "sphere_R2",
+     "n": 32,
+     "dx": 0.25,
+     "truth": 0.09817477042468103,
+     "link": 0.10170330715629777,
+     "coarea": 0.09863494195235104,
+     "link_rel_err": 0.03594138001395996,
+     "coarea_rel_err": 0.004687268691125084,
+     "link_over_coarea": 1.0311082983698516
+    },
+    {
+     "fixture": "cylinder_R1p5",
+     "n": 32,
+     "dx": 0.25,
+     "truth": 0.14726215563702155,
+     "link": 0.14702752773315325,
+     "coarea": 0.1467235213176207,
+     "link_rel_err": 0.0015932668026850177,
+     "coarea_rel_err": 0.0036576560832675808,
+     "link_over_coarea": 1.0020719678263068
+    },
+    {
+     "fixture": "plane_axis",
+     "n": 48,
+     "dx": 0.16666666666666666,
+     "truth": 0.25,
+     "link": 0.25,
+     "coarea": 0.24722375951990277,
+     "link_rel_err": 0.0,
+     "coarea_rel_err": 0.0111049619203889,
+     "link_over_coarea": 1.0112296669441827
+    },
+    {
+     "fixture": "plane_oblique_111",
+     "n": 48,
+     "dx": 0.16666666666666666,
+     "truth": 0.4330127018922193,
+     "link": 0.4330135872775016,
+     "coarea": 0.421496539430998,
+     "link_rel_err": 2.0447097243176465e-06,
+     "coarea_rel_err": 0.026595437988070278,
+     "link_over_coarea": 1.0273241812662355
+    },
+    {
+     "fixture": "sphere_R2",
+     "n": 48,
+     "dx": 0.16666666666666666,
+     "truth": 0.09817477042468103,
+     "link": 0.09717565228546332,
+     "coarea": 0.09837922707938515,
+     "link_rel_err": 0.01017693379771364,
+     "coarea_rel_err": 0.0020825783836283442,
+     "link_over_coarea": 0.9877659661530922
+    },
+    {
+     "fixture": "cylinder_R1p5",
+     "n": 48,
+     "dx": 0.16666666666666666,
+     "truth": 0.14726215563702155,
+     "link": 0.14686782408369536,
+     "coarea": 0.14702763119762496,
+     "link_rel_err": 0.002677752146302642,
+     "coarea_rel_err": 0.0015925642157151013,
+     "link_over_coarea": 0.9989130810812371
+    },
+    {
+     "fixture": "plane_axis",
+     "n": 64,
+     "dx": 0.125,
+     "truth": 0.25,
+     "link": 0.25,
+     "coarea": 0.2484322026996716,
+     "link_rel_err": 0.0,
+     "coarea_rel_err": 0.006271189201313643,
+     "link_over_coarea": 1.0063107652039125
+    },
+    {
+     "fixture": "plane_oblique_111",
+     "n": 64,
+     "dx": 0.125,
+     "truth": 0.4330127018922193,
+     "link": 0.4330129816841385,
+     "coarea": 0.4263389882088933,
+     "link_rel_err": 6.461517594429656e-07,
+     "coarea_rel_err": 0.015412281566250968,
+     "link_over_coarea": 1.015654194572454
+    },
+    {
+     "fixture": "sphere_R2",
+     "n": 64,
+     "dx": 0.125,
+     "truth": 0.09817477042468103,
+     "link": 0.09915195426805795,
+     "coarea": 0.09828976837546614,
+     "link_rel_err": 0.009953512894910253,
+     "coarea_rel_err": 0.0011713595080248705,
+     "link_over_coarea": 1.0087718783637607
+    },
+    {
+     "fixture": "cylinder_R1p5",
+     "n": 64,
+     "dx": 0.125,
+     "truth": 0.14726215563702155,
+     "link": 0.14717479921283394,
+     "coarea": 0.1471306462329061,
+     "link_rel_err": 0.0005932034867324123,
+     "coarea_rel_err": 0.0008930291937299596,
+     "link_over_coarea": 1.000300093699432
+    }
+   ],
+   "sweep_orientation": [
+    {
+     "m": [
+      1,
+      0,
+      0
+     ],
+     "m_norm": 1.0,
+     "n": 32,
+     "dx": 0.25,
+     "truth": 0.25,
+     "link": 0.25,
+     "coarea": 0.24390969683105826,
+     "link_rel_err": 0.0,
+     "coarea_rel_err": 0.024361212675766963,
+     "link_over_coarea": 1.0249694999750671
+    },
+    {
+     "m": [
+      1,
+      1,
+      0
+     ],
+     "m_norm": 1.4142135623730951,
+     "n": 32,
+     "dx": 0.25,
+     "truth": 0.3535533905932738,
+     "link": 0.35355750922611234,
+     "coarea": 0.3392105418679353,
+     "link_rel_err": 1.1649252837444264e-05,
+     "coarea_rel_err": 0.04056770238087866,
+     "link_over_coarea": 1.0422951694813858
+    },
+    {
+     "m": [
+      1,
+      1,
+      1
+     ],
+     "m_norm": 1.7320508075688772,
+     "n": 32,
+     "dx": 0.25,
+     "truth": 0.4330127018922193,
+     "link": 0.43301720015792833,
+     "coarea": 0.4090033745806672,
+     "link_rel_err": 1.0388299671979227e-05,
+     "coarea_rel_err": 0.05544716634554573,
+     "link_over_coarea": 1.0587130255389248
+    },
+    {
+     "m": [
+      2,
+      1,
+      0
+     ],
+     "m_norm": 2.23606797749979,
+     "n": 32,
+     "dx": 0.25,
+     "truth": 0.5590169943749475,
+     "link": 0.5592764604672312,
+     "coarea": 0.5063489440960087,
+     "link_rel_err": 0.00046414705616220844,
+     "coarea_rel_err": 0.094215472532867,
+     "link_over_coarea": 1.104527751046691
+    },
+    {
+     "m": [
+      2,
+      1,
+      1
+     ],
+     "m_norm": 2.449489742783178,
+     "n": 32,
+     "dx": 0.25,
+     "truth": 0.6123724356957945,
+     "link": 0.6121596042759623,
+     "coarea": 0.5488147747616486,
+     "link_rel_err": 0.00034755225321395875,
+     "coarea_rel_err": 0.10378922568898756,
+     "link_over_coarea": 1.115421144669118
+    },
+    {
+     "m": [
+      3,
+      2,
+      1
+     ],
+     "m_norm": 3.7416573867739413,
+     "n": 32,
+     "dx": 0.25,
+     "truth": 0.9354143466934853,
+     "link": 0.9348321690423487,
+     "coarea": 0.7548268349956126,
+     "link_rel_err": 0.0006223740882257693,
+     "coarea_rel_err": 0.19305617060099167,
+     "link_over_coarea": 1.2384723564415703
+    },
+    {
+     "m": [
+      3,
+      0,
+      0
+     ],
+     "m_norm": 3.0,
+     "n": 32,
+     "dx": 0.25,
+     "truth": 0.75,
+     "link": 0.75,
+     "coarea": 0.6286597829249018,
+     "link_rel_err": 0.0,
+     "coarea_rel_err": 0.16178695610013097,
+     "link_over_coarea": 1.19301412364976
+    },
+    {
+     "m": [
+      2,
+      2,
+      1
+     ],
+     "m_norm": 3.0,
+     "n": 32,
+     "dx": 0.25,
+     "truth": 0.75,
+     "link": 0.7497259843124033,
+     "coarea": 0.6466029762108466,
+     "link_rel_err": 0.0003653542501288835,
+     "coarea_rel_err": 0.13786269838553786,
+     "link_over_coarea": 1.1594842768987348
+    },
+    {
+     "m": [
+      1,
+      0,
+      0
+     ],
+     "m_norm": 1.0,
+     "n": 48,
+     "dx": 0.16666666666666666,
+     "truth": 0.25,
+     "link": 0.25,
+     "coarea": 0.24722375951990314,
+     "link_rel_err": 0.0,
+     "coarea_rel_err": 0.011104961920387457,
+     "link_over_coarea": 1.0112296669441811
+    },
+    {
+     "m": [
+      1,
+      1,
+      0
+     ],
+     "m_norm": 1.4142135623730951,
+     "n": 48,
+     "dx": 0.16666666666666666,
+     "truth": 0.3535533905932738,
+     "link": 0.35355420270979565,
+     "coarea": 0.34682180137629914,
+     "link_rel_err": 2.297012398895842e-06,
+     "coarea_rel_err": 0.019039809533940046,
+     "link_over_coarea": 1.0194117016484552
+    },
+    {
+     "m": [
+      1,
+      1,
+      1
+     ],
+     "m_norm": 1.7320508075688772,
+     "n": 48,
+     "dx": 0.16666666666666666,
+     "truth": 0.4330127018922193,
+     "link": 0.4330135872775016,
+     "coarea": 0.42149653943099824,
+     "link_rel_err": 2.0447097243176465e-06,
+     "coarea_rel_err": 0.026595437988069764,
+     "link_over_coarea": 1.027324181266235
+    },
+    {
+     "m": [
+      2,
+      1,
+      0
+     ],
+     "m_norm": 2.23606797749979,
+     "n": 48,
+     "dx": 0.16666666666666666,
+     "truth": 0.5590169943749475,
+     "link": 0.5591273404102514,
+     "coarea": 0.5328008702248755,
+     "link_rel_err": 0.00019739298878970727,
+     "coarea_rel_err": 0.04689682856490774,
+     "link_over_coarea": 1.0494114624367343
+    },
+    {
+     "m": [
+      2,
+      1,
+      1
+     ],
+     "m_norm": 2.449489742783178,
+     "n": 48,
+     "dx": 0.16666666666666666,
+     "truth": 0.6123724356957945,
+     "link": 0.6122696171444741,
+     "coarea": 0.5802350882737944,
+     "link_rel_err": 0.00016790199121797828,
+     "coarea_rel_err": 0.052480068580298994,
+     "link_over_coarea": 1.0552095685319252
+    },
+    {
+     "m": [
+      3,
+      2,
+      1
+     ],
+     "m_norm": 3.7416573867739413,
+     "n": 48,
+     "dx": 0.16666666666666666,
+     "truth": 0.9354143466934853,
+     "link": 0.9350685771543925,
+     "coarea": 0.8354848227683986,
+     "link_rel_err": 0.0003696431857337364,
+     "coarea_rel_err": 0.10682915467174399,
+     "link_over_coarea": 1.1191927748681547
+    },
+    {
+     "m": [
+      3,
+      0,
+      0
+     ],
+     "m_norm": 3.0,
+     "n": 48,
+     "dx": 0.16666666666666666,
+     "truth": 0.75,
+     "link": 0.75,
+     "coarea": 0.6863042292408331,
+     "link_rel_err": 0.0,
+     "coarea_rel_err": 0.08492769434555585,
+     "link_over_coarea": 1.0928098182195745
+    },
+    {
+     "m": [
+      2,
+      2,
+      1
+     ],
+     "m_norm": 3.0,
+     "n": 48,
+     "dx": 0.16666666666666666,
+     "truth": 0.75,
+     "link": 0.7498505133001344,
+     "coarea": 0.6955976989433844,
+     "link_rel_err": 0.00019931559982078184,
+     "coarea_rel_err": 0.07253640140882078,
+     "link_over_coarea": 1.0779945282153178
+    }
+   ],
+   "sweep_pure_noise_limit": [
+    {
+     "n": 32,
+     "seed": 1,
+     "link": 4.399870179271232,
+     "coarea": 1.3242653312928865,
+     "link_over_coarea": 3.3224989549304427
+    },
+    {
+     "n": 32,
+     "seed": 2,
+     "link": 4.40581718771266,
+     "coarea": 1.322149075157553,
+     "link_over_coarea": 3.3323149941980965
+    },
+    {
+     "n": 32,
+     "seed": 3,
+     "link": 4.39154147136917,
+     "coarea": 1.3245987440177016,
+     "link_over_coarea": 3.3153749323730914
+    },
+    {
+     "n": 48,
+     "seed": 1,
+     "link": 6.594499455365659,
+     "coarea": 1.9848846801208364,
+     "link_over_coarea": 3.3223589871045793
+    },
+    {
+     "n": 48,
+     "seed": 2,
+     "link": 6.590654760062328,
+     "coarea": 1.9881416625929145,
+     "link_over_coarea": 3.3149824703471396
+    },
+    {
+     "n": 48,
+     "seed": 3,
+     "link": 6.60062877942805,
+     "coarea": 1.9826269331540376,
+     "link_over_coarea": 3.3292338911827053
+    },
+    {
+     "n": 64,
+     "seed": 1,
+     "link": 8.78107747068324,
+     "coarea": 2.6478654762959146,
+     "link_over_coarea": 3.3162853435315163
+    },
+    {
+     "n": 64,
+     "seed": 2,
+     "link": 8.791180851422252,
+     "coarea": 2.6528171813242944,
+     "link_over_coarea": 3.3139037674031
+    },
+    {
+     "n": 64,
+     "seed": 3,
+     "link": 8.794927534600014,
+     "coarea": 2.6484649975108803,
+     "link_over_coarea": 3.3207641191655517
+    }
+   ]
+  },
+  "new_surface_of_revolution": {
+   "definition": "psi = rho_yz - (1.5 + 0.5 sin(2 pi x/8)), periodic tube, no caps",
+   "exact_A_over_V": 0.15278514956341582,
+   "rows": [
+    {
+     "n": 24,
+     "link": 0.15118010655921993,
+     "coarea": 0.15161520361345454,
+     "exact": 0.15278514956341582,
+     "link_rel": 0.010505229132427536,
+     "coarea_rel": 0.007657458550810776,
+     "link_vs_coarea_rel": 0.002847770581616759
+    },
+    {
+     "n": 32,
+     "link": 0.15340327074988336,
+     "coarea": 0.15215636633746837,
+     "exact": 0.15278514956341582,
+     "link_rel": 0.004045688918287012,
+     "coarea_rel": 0.004115473445843393,
+     "link_vs_coarea_rel": 0.008161162364130404
+    },
+    {
+     "n": 48,
+     "link": 0.1517762571802495,
+     "coarea": 0.1525146703867636,
+     "exact": 0.15278514956341582,
+     "link_rel": 0.006603340612940652,
+     "coarea_rel": 0.0017703237351608197,
+     "link_vs_coarea_rel": 0.004833016877779832
+    },
+    {
+     "n": 64,
+     "link": 0.15277894761987065,
+     "coarea": 0.1526346489776764,
+     "exact": 0.15278514956341582,
+     "link_rel": 4.0592580907843306e-05,
+     "coarea_rel": 0.00098504721283111,
+     "link_vs_coarea_rel": 0.0009444546319232667
+    }
+   ]
+  },
+  "amplitude_invariance": [
+   {
+    "amplitude": 1.0,
+    "link_rel": 2.0447097243176465e-06,
+    "coarea_rel": 0.026595437988070278
+   },
+   {
+    "amplitude": 0.001,
+    "link_rel": 2.0447097243176465e-06,
+    "coarea_rel": 0.026595437988070278
+   },
+   {
+    "amplitude": 1000.0,
+    "link_rel": 2.0447097243176465e-06,
+    "coarea_rel": 0.02659543798807002
+   }
+  ]
+ },
+ "part_b_archived_application": {
+  "archive": "reports/kz_stage1/quench_start_1p10.npz",
+  "sha256": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+  "n": 12,
+  "dx": 0.6666666666666666,
+  "estimator_of_archived_series": "coarea (ptum_twofield_lattice.py line ~405; wall_area_method declared line ~460 as gaussian_delta_sequence_coarea_local_gradient_width)",
+  "estimator_of_geometry_snapshot_C_wall": "coarea (geometry_snapshot)",
+  "alternative_path": "link (_wall_area_density_over_mu / area_density_link_over_mu)",
+  "rows": {
+   "at_tau_c": {
+    "tau": 8.25,
+    "archived_series_value": 0.4028150406770834,
+    "coarea_recomputed": 0.40281504067708346,
+    "coarea_vs_archived_rel": 1.3780803998269352e-16,
+    "link_alternative": 1.2168419848618601,
+    "link_vs_coarea_rel": 2.020845455066662,
+    "C_wall_coarea": 16.181501915787237,
+    "C_wall_link": 48.88181651845837,
+    "C_wall_ratio_link_over_coarea": 3.0208454550666626,
+    "curvature_below_resolution": false,
+    "single_phase": false
+   },
+   "tau_16": {
+    "tau": 16.0,
+    "archived_series_value": 0.15128855681229525,
+    "coarea_recomputed": 0.15128855681229525,
+    "coarea_vs_archived_rel": 0.0,
+    "link_alternative": 0.3224706615108741,
+    "link_vs_coarea_rel": 1.1314940687217057,
+    "C_wall_coarea": 6.813958819371884,
+    "C_wall_link": 14.523912808005129,
+    "C_wall_ratio_link_over_coarea": 2.131494068721706,
+    "curvature_below_resolution": false,
+    "single_phase": false
+   },
+   "tau_20": {
+    "tau": 20.0,
+    "archived_series_value": 0.1411669911377522,
+    "coarea_recomputed": 0.14116699113775216,
+    "coarea_vs_archived_rel": 1.9661519588913487e-16,
+    "link_alternative": 0.29845794390099195,
+    "link_vs_coarea_rel": 1.1142190642127783,
+    "C_wall_coarea": 6.955696935956545,
+    "C_wall_link": 14.70586706688574,
+    "C_wall_ratio_link_over_coarea": 2.114219064212779,
+    "curvature_below_resolution": false,
+    "single_phase": false
+   }
+  }
+ },
+ "common_error_sources": [
+  "same voxel grid (dx) and same sign convention (exact zeros -> non-negative phase)",
+  "same scale_factor division (physical A/V normalization)",
+  "both are one-snapshot estimators: no temporal information",
+  "coarea width tied to dx (width_in_cells=1): its smoothing floor moves with resolution",
+  "link correction uses vertex gradients (central differences): shares discretization with coarea's grad"
+ ],
+ "method_dependence_statement": "A/V and C_wall are method-dependent: the archived Stage-1 wall-area series and geometry_snapshot C_wall both use the COAREA estimator; the LINK estimator is the independent alternative path. On the archived Stage-1 field the two methods differ by the link/coarea factor measured in part_b (a few-fold on the rough post-quench field, ~1e-3-level agreement on smooth analytic fixtures). Any C_wall or A/V quoted from one method does NOT carry over to the other without that factor; H_dom = C_wall sigma/(3 M_PL^2) inherits it linearly. The 2D C_wall^(2D)=1.900+/-0.070 remains a 2D quantity and Gate 5 stays NOT MET.",
+ "independence": {
+  "analytic_truth": "independent (closed-form geometry)",
+  "estimator_pair": "INDEPENDENT measurement paths (different formulas), SAME_IMPL field source",
+  "archived_field": "SAME_IMPL producer output (read-only)"
+ },
+ "interpretation": "measurement-algorithm validation only; synthetic fixtures are never cosmological evidence; previous results unchanged; Gate 5 NOT MET."
+}
