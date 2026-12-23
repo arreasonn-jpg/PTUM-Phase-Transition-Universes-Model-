@@ -1,0 +1,274 @@
+{
+ "schema": "ptum.g6_input_provenance/v1",
+ "generated_utc": "2026-12-23T19:45:50Z",
+ "gate": 6,
+ "sources": {
+  "ptum_resonance_relic.py": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7",
+  "ptum_floquet.py": "6784c05c9f6b76c8cfd98346f3cfe4e0f4890722c7cabdbb2307f0316c7a2a5f",
+  "ptum_gate6_preheating_3d.py": "9e96b34a58fd246885532716ac912004e980bcc172b66001860076f1cfc847b0",
+  "ptum_adiabatic_band_audit.py": "b92a26043702edbbf76736035970d8f60de4cd1478ba55434b48c0b18b4d86c0",
+  "ptum_adiabatic_stress.py": "1f5abcfae83d1467b93f788b072108da648f50f69b6d7d23da7daf4cdc67170e",
+  "tests/test_ptum_resonance_relic.py": "49511fc067fdcb4036301babe0633d4c86595e224f26d283fbbaad11df4b20ed",
+  "tests/test_ptum_gate6_preheating_3d.py": "1e69ef484df753b728f6ab5e5780a807063ad46671f6a05bd0d35e0f4d9f7595",
+  "PTUM_10_OF_10_ACCEPTANCE.md": "290a5afe94d3af7e22abc6e621ae924f895aaaba00bbd413458b93644236d1b0"
+ },
+ "acceptance_g6_line": 14,
+ "inputs": [
+  {
+   "quantity": "g_dm (dimensionless DM门户 coupling)",
+   "classification": "EXTERNAL",
+   "value_or_choice": "caller kwarg of run_backreacting_resonance (tests use 0.0, 0.2, 4.0)",
+   "source_file": "ptum_resonance_relic.py",
+   "source_line": 78,
+   "source_sha256": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7",
+   "derivation": "NOT derived from the PTUM fundamental action anywhere in the repo; acceptance states 'g_dm and m_chi are declared parameters, not derived from the fundamental action'.",
+   "shared_dependencies": [
+    "caller-selected",
+    "floquet q = -g_dm phi_amp^2/2"
+   ],
+   "missing": null
+  },
+  {
+   "quantity": "m_chi (DM mass / omega_res)",
+   "classification": "EXTERNAL",
+   "value_or_choice": "caller kwarg m_chi_over_omega (tests use 0.0, 0.1, 0.5)",
+   "source_file": "ptum_resonance_relic.py",
+   "source_line": 79,
+   "source_sha256": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7",
+   "derivation": "Declared parameter; no derivation from the action; no calibration record in-repo.",
+   "shared_dependencies": [
+    "caller-selected"
+   ],
+   "missing": null
+  },
+  {
+   "quantity": "N_k (momentum-grid size)",
+   "classification": "EXTERNAL",
+   "value_or_choice": "len(k_over_omega); tests/convergence use 16, 24, 32, 64",
+   "source_file": "ptum_resonance_relic.py",
+   "source_line": 82,
+   "source_sha256": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7",
+   "derivation": "Numerical-resolution choice by the caller. Convergence vs N_k IS test-pinned (resonance_grid_convergence, finest-pair diff < 1e-3).",
+   "shared_dependencies": [
+    "k window [k_min,k_max]",
+    "trapz weights"
+   ],
+   "missing": null
+  },
+  {
+   "quantity": "k_min (IR edge of the backreacting resonance grid)",
+   "classification": "EXTERNAL",
+   "value_or_choice": "caller grid start; tests fix k_min/omega = 0.05",
+   "source_file": "tests/test_ptum_resonance_relic.py",
+   "source_line": 34,
+   "source_sha256": "49511fc067fdcb4036301babe0633d4c86595e224f26d283fbbaad11df4b20ed",
+   "derivation": "Fixed choice; NO IR sweep of the backreacting resonance grid is recorded (acceptance G6 row). The free squeezed-state oracle compares IR/UV band extensions, but only for the free-field control, not the backreacting grid.",
+   "shared_dependencies": [
+    "k window",
+    "n_chi = sum w_k k^2 n_k over the window"
+   ],
+   "missing": "k_min sweep of the BACKREACTING grid (this phase adds one; see G6_INDEPENDENT_VALIDATION_v1.0.json)"
+  },
+  {
+   "quantity": "k_max (UV edge / cutoff)",
+   "classification": "EXTERNAL",
+   "value_or_choice": "caller grid end; tests fix k_max/omega = 2.0",
+   "source_file": "tests/test_ptum_resonance_relic.py",
+   "source_line": 34,
+   "source_sha256": "49511fc067fdcb4036301babe0633d4c86595e224f26d283fbbaad11df4b20ed",
+   "derivation": "Fixed choice. UV k_max sweep is audit-recorded but NOT test-pinned (acceptance G6 row); policy uv_cutoff_continuum_claimed=False.",
+   "shared_dependencies": [
+    "k window",
+    "trapz weights"
+   ],
+   "missing": "test-pinned k_max sweep (this phase adds one; see G6_INDEPENDENT_VALIDATION_v1.0.json)"
+  },
+  {
+   "quantity": "chi initial state (vacuum/adiabatic choice)",
+   "classification": "DERIVED",
+   "value_or_choice": "_initial_adiabatic_chi(k, a=1, H0, m_eff^2, dm_eff^2/dt)",
+   "source_file": "ptum_resonance_relic.py",
+   "source_line": 56,
+   "source_sha256": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7",
+   "derivation": "First-order adiabatic mode initialization from the documented formula (given k, H0, m_eff^2 and its time derivative); deterministic, no RNG seed in this path.",
+   "shared_dependencies": [
+    "m_eff^2 = m_chi^2 + 2 g_dm Phi_res^2",
+    "H0 from rho_phi0 with reduced Planck scale"
+   ],
+   "missing": null
+  },
+  {
+   "quantity": "Phi_res initial conditions (phi0, phidot0)",
+   "classification": "EXTERNAL",
+   "value_or_choice": "caller kwargs phi_amp_over_omega, phi_dot0_over_omega2 (default 0)",
+   "source_file": "ptum_resonance_relic.py",
+   "source_line": 85,
+   "source_sha256": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7",
+   "derivation": "Chosen initial condensate amplitude; not computed from a preceding inflationary stage inside this module.",
+   "shared_dependencies": [
+    "caller-selected"
+   ],
+   "missing": null
+  },
+  {
+   "quantity": "Wronskian diagnostic",
+   "classification": "DERIVED",
+   "value_or_choice": "max_wronskian_error (in-run, x x*' - x' x per mode, line ~196)",
+   "source_file": "ptum_resonance_relic.py",
+   "source_line": 196,
+   "source_sha256": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7",
+   "derivation": "Computed inside the producer ODE RHS from the integrated modes; SAME_IMPL diagnostic (not an external reference).",
+   "shared_dependencies": [
+    "producer ODE states",
+    "solve_ivp trajectory"
+   ],
+   "missing": null
+  },
+  {
+   "quantity": "Hartree mean-field backreaction + energy transfer",
+   "classification": "DERIVED",
+   "value_or_choice": "include_backreaction flag; coupled Phi_res RHS; policy hartree_mean_field_only=True, rescattering_included=False",
+   "source_file": "ptum_resonance_relic.py",
+   "source_line": 83,
+   "source_sha256": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7",
+   "derivation": "Implementation choice: mean-field Hartree coupling of chi variances into the Phi_res equation; no quantum nonlinear scattering beyond Hartree (acceptance).",
+   "shared_dependencies": [
+    "chi_variance_ren feeds back on m_eff^2",
+    "energy exchange between rho_phi and rho_chi_ren"
+   ],
+   "missing": null
+  },
+  {
+   "quantity": "n_chi (comoving number density) and momentum integral",
+   "classification": "DERIVED",
+   "value_or_choice": "phase_pref = coupling_mode_norm/(2 pi^2); n_chi = phase_pref * sum_k w_k k^2 n_k (line ~260)",
+   "source_file": "ptum_resonance_relic.py",
+   "source_line": 132,
+   "source_sha256": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7",
+   "derivation": "Trapezoidal momentum sum over the finite band with the canonical phase-space factor (coupling_mode_norm=1.0 is exact canonical QFT; any other value is an EXTERNAL rescaling).",
+   "shared_dependencies": [
+    "_trapz_weights(k)",
+    "finite band [k_min,k_max]",
+    "occupation n_k from adiabatic-subtracted modes"
+   ],
+   "missing": null
+  },
+  {
+   "quantity": "coupling_mode_norm (phase-space factor scale)",
+   "classification": "EXTERNAL",
+   "value_or_choice": "default 1.0 (= exact canonical QFT); tests use 0.1 in places",
+   "source_file": "ptum_resonance_relic.py",
+   "source_line": 86,
+   "source_sha256": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7",
+   "derivation": "Explicit rescaling knob; not derived. Any run with !=1.0 changes the normalization of n_chi and rho_chi by construction.",
+   "shared_dependencies": [
+    "phase_pref"
+   ],
+   "missing": null
+  },
+  {
+   "quantity": "relic bookkeeping Omega_chi h^2",
+   "classification": "DERIVED",
+   "value_or_choice": "compute_relic_abundance_budget: a^3 n_chi -> Omega_chi h^2 via entropy budget; dilution_factor_after_end <= 1 enforced",
+   "source_file": "ptum_resonance_relic.py",
+   "source_line": 386,
+   "source_sha256": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7",
+   "derivation": "Bookkeeping formula (policy: parameterized_bookkeeping_only=True, ptum_relic_abundance_claimed=False) driven by EXTERNAL inputs: m_chi_gev, temperature_reh_gev, dilution_factor_after_end, plus observational constants RHO_CRIT_OVER_H2_TODAY_GEV4=8.098e-47 and OMEGA_CDM_H2_REFERENCE=0.120 (EXTERNAL).",
+   "shared_dependencies": [
+    "entropy_density_at_t_reh (standard s(T) formula)",
+    "observational rho_crit/h^2",
+    "EXTERNAL T_reh and dilution"
+   ],
+   "missing": null
+  },
+  {
+   "quantity": "thermalization / entropy dilution after resonance",
+   "classification": "EXTERNAL",
+   "value_or_choice": "dilution_factor_after_end (caller, must be <= 1)",
+   "source_file": "ptum_resonance_relic.py",
+   "source_line": 384,
+   "source_sha256": "f2c2efc9cd839a0a00c0c00bcec3fc50208f4875be272fca3acae21ce52bdee7",
+   "derivation": "ASSUMED input: thermalization_derived=False in policy; no thermalization calculation exists in-repo.",
+   "shared_dependencies": [
+    "relic budget"
+   ],
+   "missing": "thermalization/entropy-dilution derivation (recorded open, not faked)"
+  },
+  {
+   "quantity": "raw run logs / regeneration parameters for G6 audit numbers",
+   "classification": "MISSING",
+   "value_or_choice": "none bound in-repo",
+   "source_file": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "source_line": 14,
+   "source_sha256": "290a5afe94d3af7e22abc6e621ae924f895aaaba00bbd413458b93644236d1b0",
+   "derivation": "Acceptance itself records: audit numbers are SHA-bound to module bytes but NOT connected to raw run logs or regeneration parameters.",
+   "shared_dependencies": [],
+   "missing": "G6 raw logs + regeneration binding (this phase writes raw outputs for its own runs under validation/g6_g8_chain/, but does not retro-bind the 2026-12-10 audit numbers)"
+  },
+  {
+   "quantity": "k_max UV sweep (test-pinned)",
+   "classification": "MISSING",
+   "value_or_choice": "audit-recorded only",
+   "source_file": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "source_line": 14,
+   "source_sha256": "290a5afe94d3af7e22abc6e621ae924f895aaaba00bbd413458b93644236d1b0",
+   "derivation": "Not test-pinned at task start.",
+   "shared_dependencies": [
+    "k window"
+   ],
+   "missing": "test pinning (addressed this phase for the baseline config)"
+  },
+  {
+   "quantity": "k_min IR sweep of backreacting grid",
+   "classification": "MISSING",
+   "value_or_choice": "none recorded",
+   "source_file": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "source_line": 14,
+   "source_sha256": "290a5afe94d3af7e22abc6e621ae924f895aaaba00bbd413458b93644236d1b0",
+   "derivation": "Not recorded at task start.",
+   "shared_dependencies": [
+    "k window"
+   ],
+   "missing": "IR sweep (addressed this phase for the baseline config)"
+  },
+  {
+   "quantity": "Gate6 -> Gate8 output connection",
+   "classification": "MISSING",
+   "value_or_choice": "none: ptum_thermal_history/ptum_reheating import no G6 module",
+   "source_file": "ptum_thermal_history.py",
+   "source_line": 32,
+   "source_sha256": "f0d960fcfad9d91a5bf4b8de98c2e40b9349ce279f6d8637727addd75d54e4db",
+   "derivation": "Static import walk (also recorded in G6_G8_TRANSFER_AUDIT_v1.0.json).",
+   "shared_dependencies": [],
+   "missing": "automated transfer of any G6 quantity into Gate 8 initial conditions"
+  }
+ ],
+ "constants": {
+  "RHO_CRIT_OVER_H2_TODAY_GEV4": {
+   "value": 8.098e-47,
+   "classification": "EXTERNAL",
+   "source": "ptum_resonance_relic.py",
+   "line": 43,
+   "note": "modern cosmology observational input"
+  },
+  "OMEGA_CDM_H2_REFERENCE": {
+   "value": 0.12,
+   "classification": "EXTERNAL",
+   "source": "ptum_resonance_relic.py",
+   "line": 44,
+   "note": "observational reference only (code comment)"
+  }
+ },
+ "classification_counts": {
+  "EXTERNAL": 8,
+  "DERIVED": 5,
+  "MISSING": 4
+ },
+ "raw_gap_statement": "k_min: no IR sweep existed for the backreacting grid; k_max sweep not test-pinned; no raw run logs/regeneration binding for the 2026-12-10 audit numbers; thermalization dilution is an assumed external factor. All recorded as MISSING/EXTERNAL above — none hidden, none invented.",
+ "boundaries": {
+  "gate5": "NOT MET (unchanged)",
+  "stage5": "CLOSED (unchanged)",
+  "pr36": "OPEN, no merge",
+  "gate6_status_at_start": "NOT MET (acceptance row 6)"
+ }
+}
