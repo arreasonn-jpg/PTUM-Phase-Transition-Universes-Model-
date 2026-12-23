@@ -246,7 +246,7 @@
 
 - Başlangıç PR HEAD kaydı: `358bf93…` (§1). Değişiklikler mevcut PR #36 dalına **temp-index FF** ile eklenecek (reset/force/checkout YOK; arşiv dosyalarına dokunuş YOK; commit öncesi staged-diff + SHA256 kontrolü).
 - **Tam regresyon (bu görev, yeni üretim):** `.audit_wt` `.venv` → **672 passed, 3 skipped, 0 failed, 269.80s, exit 0** (başlangıç-taze baseline:668/3/247.36s ayrı kayıtlı; hedef-paket:4/4).
-- **CI:** push sonrası run kaydı final chat raporunda + takip-commit’inde güncellenecek (başlangıçta tarihsel CI listesi §1’de ayrıdır).
+- **CI (bu görev):** run **`51373166782`** (head `3383606…`) → **completed/success** — `python-regression` ✓, `latex-build` ✓, `twofield-lattice-classical-convergence` ✓, `twofield-lattice-classical-smoke` ✓, `prethreshold-mode-grid-audit` ✓, `adiabatic-band-convergence-audit` ✓, `lattice-uv-cutoff-audit` ✓, `detect-bundled-archive` ✓; conditional işler `skipped` (opt-in; class-cobaya absent-archive = skip, pass değil). Başarısız iş **YOK**.
 
 ---
 
