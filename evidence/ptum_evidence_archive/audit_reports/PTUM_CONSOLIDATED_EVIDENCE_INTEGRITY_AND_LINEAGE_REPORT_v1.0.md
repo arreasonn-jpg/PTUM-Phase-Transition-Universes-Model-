@@ -87,7 +87,7 @@ M1–M4 + U1–U5: `PTUM_EVIDENCE_MISSING_ITEMS_v1.0.md`. Özet:8 özgün JSON i
 
 ## 15. Kanonik arşiv içeriği
 
-`evidence/ptum_evidence_archive/` — kök teslimler5 ana dosya +8 alt dizin (README §yapı). **Toplam:66 dosya (64 içerik + manifest + SHA256SUMS),18.290.436 byte.** Kırılım:23 legacy +3 blob-dışa aktarım +7×2 NPZ +8 kanonik JSON +1 preloss-kayıt +5 manifest-dosyası +7 rapor (6 zincir +1 birleşik) +1 backlog +4 metadata +2 lineage +5 kök kayıt. `PTUM_EVIDENCE_ARCHIVE_SHA256SUMS.txt`65 satır (kendisi hariç) — `sha256sum -c` **TÜMÜ OK**.
+`evidence/ptum_evidence_archive/` — kök teslimler5 ana dosya +8 alt dizin (README §yapı). **Toplam:67 dosya (65 içerik + manifest + SHA256SUMS), ≈18.3 MB** (byte toplamı bu raporun kendisi de içerdiğinden sabitlenmez; kesin değer `du` + `PTUM_EVIDENCE_ARCHIVE_SHA256SUMS.txt`). Kırılım:23 legacy +3 blob-dışa aktarım +7×2 NPZ +8 kanonik JSON +1 preloss-kayıt +5 manifest-dosyası +7 rapor (6 zincir +1 birleşik) +1 backlog +5 metadata (GIT_IGNORE_NOTE dahil) +2 lineage +5 kök kayıt. `PTUM_EVIDENCE_ARCHIVE_SHA256SUMS.txt` **66 satır** (kendisi hariç) — `sha256sum -c` **TÜMÜ OK**. JSON dosyalarının `.gitignore:40 (*.json)` nedeniyle `git add -f` ile eklendiği `metadata/GIT_IGNORE_NOTE.md` altında kayıtlıdır.
 
 ## 16. Hash ve byte eşleşme sonuçları
 

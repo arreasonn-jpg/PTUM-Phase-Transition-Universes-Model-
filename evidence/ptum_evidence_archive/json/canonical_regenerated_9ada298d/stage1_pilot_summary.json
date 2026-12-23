@@ -1,0 +1,341 @@
+{
+  "parameters": {
+    "V0_GeV4": 1e+60,
+    "bias_over_mu3": 0.0,
+    "box_size_over_mu": 8.0,
+    "lambda_psi": 0.1,
+    "m_psi_GeV": 10000000000000.0,
+    "n_output_points": 81,
+    "tau_span": [
+      0.0,
+      20.0
+    ]
+  },
+  "per_run_summary_pattern": "<label>.summary.json (full machine record per run)",
+  "policy": {
+    "annihilation_tested": false,
+    "bias_free": true,
+    "controlled_kz_experiment": true,
+    "gate5_met": false,
+    "kz_scaling_law_established": false,
+    "stage": 1
+  },
+  "purpose": "establish the bias-free 3D KZ seeding rig; Gate 5 untouched",
+  "reconstruction": {
+    "provenance": {
+      "builder": "rebuild_stage1_summaries.py",
+      "classes": {
+        "L": [
+          "rows[].rhs_balance_residual",
+          "rows[].rhs_evaluations"
+        ],
+        "O_report": [
+          "policy flags",
+          "grouping/note strings"
+        ],
+        "R1": [
+          "rows(measured scalars via rebuilt run summaries)"
+        ],
+        "R2": [
+          "schema",
+          "purpose",
+          "parameters",
+          "rows(config)",
+          "reports(labels/notes)"
+        ]
+      },
+      "deviations": [
+        "L: rhs diagnostics omitted from rows (never in NPZ), recorded null in unrecoverable_fields"
+      ],
+      "evidence": "reports/PTUM_GATE5_KZ_STAGE1_2026-12-18.md \u00a7table + \u00a7checks; original hash: git show 6ef9632:reports/SHA256SUMS_2026-12-18.txt",
+      "method": "offline_reconstruction",
+      "original_json_available": false,
+      "rebuilt_at": "2026-12-19T22:08:29+00:00",
+      "source": [
+        "the seven rebuilt <label>.summary.json files (same script)",
+        "config constants (PILOT_LADDER, PTUMParameters(V0=1e60))"
+      ]
+    },
+    "reconstructed_fields": [
+      "schema",
+      "schema_version",
+      "stage",
+      "purpose",
+      "per_run_summary_pattern",
+      "parameters",
+      "rows",
+      "reports",
+      "policy"
+    ],
+    "reconstruction_status": "R-partial",
+    "unrecoverable_fields": {
+      "rows[].rhs_balance_residual": null,
+      "rows[].rhs_evaluations": null
+    }
+  },
+  "reports": {
+    "quench_trend": {
+      "labels": [
+        "resolution_N12",
+        "quench_start_1p10",
+        "quench_velocity_-0p1"
+      ],
+      "note": "trend check only: two-to-three quench rates cannot establish a KZ scaling law; they can only show whether the measured xi moves with tau_Q in the expected direction (faster quench -> smaller xi)",
+      "points": [
+        {
+          "correlation_length_over_mu": null,
+          "formation_tau": 12.75,
+          "k_peak_over_mu_post_formation_mean": 1.0022798774922104,
+          "label": "resolution_N12",
+          "tau_Q_dimensionless": 0.6017168461641494,
+          "xi_over_mu": 6.268892999129795
+        },
+        {
+          "correlation_length_over_mu": null,
+          "formation_tau": 13.75,
+          "k_peak_over_mu_post_formation_mean": 1.0022798774922104,
+          "label": "quench_start_1p10",
+          "tau_Q_dimensionless": 0.45538374663118497,
+          "xi_over_mu": 6.268892999129795
+        },
+        {
+          "correlation_length_over_mu": null,
+          "formation_tau": 5.0,
+          "k_peak_over_mu_post_formation_mean": 1.0022798774922106,
+          "label": "quench_velocity_-0p1",
+          "tau_Q_dimensionless": 0.1097223203652248,
+          "xi_over_mu": 6.268892999129793
+        }
+      ]
+    },
+    "resolution_dependence": {
+      "correlation_length_ratio_spread": {
+        "n": 0
+      },
+      "formation_tau_spread": {
+        "max": 12.75,
+        "mean": 11.666666666666666,
+        "min": 9.75,
+        "n": 3,
+        "relative_spread": 0.2571428571428572
+      },
+      "labels": [
+        "resolution_N8",
+        "resolution_N12",
+        "resolution_N16"
+      ],
+      "note": "same physical box L = 8.0/mu at every N; only dx = L/N changes, so this isolates resolution from volume",
+      "variance_jump_spread": {
+        "max": 431.4487884274132,
+        "mean": 288.7487460817444,
+        "min": 84.33112057469451,
+        "n": 3,
+        "relative_spread": 1.2021443298474104
+      },
+      "xi_over_mu_spread": {
+        "max": 6.268892999129795,
+        "mean": 6.268892999129794,
+        "min": 6.268892999129793,
+        "n": 3,
+        "relative_spread": 2.8336052946618047e-16
+      }
+    },
+    "seed_spread": {
+      "correlation_length_ratio_spread": {
+        "n": 0
+      },
+      "formation_tau_spread": {
+        "max": 12.75,
+        "mean": 11.583333333333334,
+        "min": 9.5,
+        "n": 3,
+        "relative_spread": 0.2805755395683453
+      },
+      "labels": [
+        "resolution_N12",
+        "seed_12",
+        "seed_13"
+      ],
+      "variance_jump_spread": {
+        "max": 350.46632924312553,
+        "mean": 206.3699555652205,
+        "min": 84.04820245565176,
+        "n": 3,
+        "relative_spread": 1.2909734174133494
+      },
+      "xi_over_mu_spread": {
+        "max": 6.268892999129795,
+        "mean": 6.233160738302369,
+        "min": 6.161696216647515,
+        "n": 3,
+        "relative_spread": 0.017197820974447626
+      }
+    }
+  },
+  "rows": [
+    {
+      "correlation_length_over_mu": null,
+      "correlation_length_ratio": null,
+      "domain_count_first": 16,
+      "domain_count_last": 2,
+      "formation_tau": 12.5,
+      "k_peak_over_mu_last": null,
+      "k_peak_over_mu_post_formation_mean": 1.0022798774922104,
+      "label": "resolution_N8",
+      "n_cells": 8,
+      "network_formed": true,
+      "network_regime": "coarsening",
+      "phi_dot_over_mu_phi_c": 0.0,
+      "phi_over_phi_c": 1.05,
+      "raw_output_path": "reports/kz_stage1/resolution_N8.npz",
+      "seed": 11,
+      "summary_json_path": "reports/kz_stage1/resolution_N8.summary.json",
+      "tau_Q_dimensionless": 0.6017168467759288,
+      "tau_c": 5.758241492906516,
+      "variance_jump": 431.4487884274132,
+      "wall_area_density_final_over_mu": 0.07103332779342288,
+      "xi_over_mu": 6.268892999129795
+    },
+    {
+      "correlation_length_over_mu": null,
+      "correlation_length_ratio": null,
+      "domain_count_first": 22,
+      "domain_count_last": 2,
+      "formation_tau": 12.75,
+      "k_peak_over_mu_last": null,
+      "k_peak_over_mu_post_formation_mean": 1.0022798774922104,
+      "label": "resolution_N12",
+      "n_cells": 12,
+      "network_formed": true,
+      "network_regime": "coarsening",
+      "phi_dot_over_mu_phi_c": 0.0,
+      "phi_over_phi_c": 1.05,
+      "raw_output_path": "reports/kz_stage1/resolution_N12.npz",
+      "seed": 11,
+      "summary_json_path": "reports/kz_stage1/resolution_N12.summary.json",
+      "tau_Q_dimensionless": 0.6017168461641494,
+      "tau_c": 5.75824148935907,
+      "variance_jump": 350.46632924312553,
+      "wall_area_density_final_over_mu": 0.10520493970463046,
+      "xi_over_mu": 6.268892999129795
+    },
+    {
+      "correlation_length_over_mu": null,
+      "correlation_length_ratio": null,
+      "domain_count_first": 57,
+      "domain_count_last": 12,
+      "formation_tau": 9.75,
+      "k_peak_over_mu_last": null,
+      "k_peak_over_mu_post_formation_mean": 1.0022798774922106,
+      "label": "resolution_N16",
+      "n_cells": 16,
+      "network_formed": true,
+      "network_regime": "coarsening",
+      "phi_dot_over_mu_phi_c": 0.0,
+      "phi_over_phi_c": 1.05,
+      "raw_output_path": "reports/kz_stage1/resolution_N16.npz",
+      "seed": 11,
+      "summary_json_path": "reports/kz_stage1/resolution_N16.summary.json",
+      "tau_Q_dimensionless": 0.6017168452701096,
+      "tau_c": 5.758241484032555,
+      "variance_jump": 84.33112057469451,
+      "wall_area_density_final_over_mu": 0.054697201766871435,
+      "xi_over_mu": 6.268892999129793
+    },
+    {
+      "correlation_length_over_mu": null,
+      "correlation_length_ratio": null,
+      "domain_count_first": 26,
+      "domain_count_last": 28,
+      "formation_tau": 9.5,
+      "k_peak_over_mu_last": null,
+      "k_peak_over_mu_post_formation_mean": 1.0197168257344196,
+      "label": "seed_12",
+      "n_cells": 12,
+      "network_formed": true,
+      "network_regime": "coarsening",
+      "phi_dot_over_mu_phi_c": 0.0,
+      "phi_over_phi_c": 1.05,
+      "raw_output_path": "reports/kz_stage1/seed_12.npz",
+      "seed": 12,
+      "summary_json_path": "reports/kz_stage1/seed_12.summary.json",
+      "tau_Q_dimensionless": 0.6017168462059059,
+      "tau_c": 5.758241489597917,
+      "variance_jump": 84.04820245565176,
+      "wall_area_density_final_over_mu": 0.030074955990628736,
+      "xi_over_mu": 6.161696216647515
+    },
+    {
+      "correlation_length_over_mu": null,
+      "correlation_length_ratio": null,
+      "domain_count_first": 23,
+      "domain_count_last": 5,
+      "formation_tau": 12.5,
+      "k_peak_over_mu_last": null,
+      "k_peak_over_mu_post_formation_mean": 1.0022798774922104,
+      "label": "seed_13",
+      "n_cells": 12,
+      "network_formed": true,
+      "network_regime": "coarsening",
+      "phi_dot_over_mu_phi_c": 0.0,
+      "phi_over_phi_c": 1.05,
+      "raw_output_path": "reports/kz_stage1/seed_13.npz",
+      "seed": 13,
+      "summary_json_path": "reports/kz_stage1/seed_13.summary.json",
+      "tau_Q_dimensionless": 0.6017168461454729,
+      "tau_c": 5.75824148926697,
+      "variance_jump": 184.5953349968842,
+      "wall_area_density_final_over_mu": 0.061667842290132446,
+      "xi_over_mu": 6.268892999129795
+    },
+    {
+      "correlation_length_over_mu": null,
+      "correlation_length_ratio": null,
+      "domain_count_first": 26,
+      "domain_count_last": 2,
+      "formation_tau": 13.75,
+      "k_peak_over_mu_last": null,
+      "k_peak_over_mu_post_formation_mean": 1.0022798774922104,
+      "label": "quench_start_1p10",
+      "n_cells": 12,
+      "network_formed": true,
+      "network_regime": "coarsening",
+      "phi_dot_over_mu_phi_c": 0.0,
+      "phi_over_phi_c": 1.1,
+      "raw_output_path": "reports/kz_stage1/quench_start_1p10.npz",
+      "seed": 11,
+      "summary_json_path": "reports/kz_stage1/quench_start_1p10.summary.json",
+      "tau_Q_dimensionless": 0.45538374663118497,
+      "tau_c": 8.258389368804828,
+      "variance_jump": 349.18658349968956,
+      "wall_area_density_final_over_mu": 0.1411669911377522,
+      "xi_over_mu": 6.268892999129795
+    },
+    {
+      "correlation_length_over_mu": null,
+      "correlation_length_ratio": null,
+      "domain_count_first": 2,
+      "domain_count_last": 2,
+      "formation_tau": 5.0,
+      "k_peak_over_mu_last": null,
+      "k_peak_over_mu_post_formation_mean": 1.0022798774922106,
+      "label": "quench_velocity_-0p1",
+      "n_cells": 12,
+      "network_formed": true,
+      "network_regime": "frozen_superhorizon",
+      "phi_dot_over_mu_phi_c": -0.1,
+      "phi_over_phi_c": 1.05,
+      "raw_output_path": "reports/kz_stage1/quench_velocity_-0p1.npz",
+      "seed": 11,
+      "summary_json_path": "reports/kz_stage1/quench_velocity_-0p1.summary.json",
+      "tau_Q_dimensionless": 0.1097223203652248,
+      "tau_c": 0.513782248108611,
+      "variance_jump": 698.7194459692444,
+      "wall_area_density_final_over_mu": 0.15678949498059078,
+      "xi_over_mu": 6.268892999129793
+    }
+  ],
+  "schema": "ptum.gate5_kz_stage1",
+  "schema_version": 1,
+  "stage": 1
+}
