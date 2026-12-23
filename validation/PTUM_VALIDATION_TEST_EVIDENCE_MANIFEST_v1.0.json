@@ -1,0 +1,122 @@
+{
+ "schema": "ptum.validation_test_evidence_manifest/v1",
+ "generated_utc": "2026-12-23T14:14:11Z",
+ "session_date": "2026-12-18",
+ "sandbox_clock_note": "sandbox wall clock reads 2026-12-23",
+ "canonical_commit": "e7baa95170db8a162f5b590f401aeff250d46d1e",
+ "branch": "arena/1663d800-ptum-phase-transition-universe",
+ "pr": 36,
+ "pr_status": "open",
+ "merge": "forbidden",
+ "environment": {
+  "worktree": ".validation_wt (detached at canonical commit)",
+  "venv": "fresh python3.11.2 venv, requirements-ci.txt pinned: numpy==2.4.6, scipy==1.17.1, pytest==9.2.0"
+ },
+ "new_runs_this_phase": [
+  {
+   "id": "baseline_pre_change",
+   "cmd": ".venv/bin/python -m pytest -q tests",
+   "result": "657 passed, 3 skipped, 0 failed, 252.08s, exit 0",
+   "note": "new local run; NOT historical CI"
+  },
+  {
+   "id": "validation_pack",
+   "cmd": ".venv/bin/python -m pytest -q tests/test_ptum_validation_checks.py",
+   "result": "11 passed, exit 0"
+  },
+  {
+   "id": "full_regression_post_change",
+   "cmd": ".venv/bin/python -m pytest -q tests",
+   "result": "668 passed, 3 skipped, 0 failed, 252.21s, exit 0"
+  },
+  {
+   "id": "validation_runner",
+   "cmd": ".venv/bin/python ptum_validation_checks.py --repo-root . --output validation/validation_results_v1.0.json",
+   "result": "exit 0; archive VERIFIED66/66; policies VERIFIED; conventions VALIDATED"
+  },
+  {
+   "id": "gate9_inventory",
+   "cmd": ".venv/bin/python ptum_gate9_evidence_inventory.py --search-root .",
+   "result": "gate9_status NOT MET; present5/9; independent_rerun_demonstrated false"
+  }
+ ],
+ "historical_ci_separate": [
+  {
+   "run": "51327902944",
+   "head": "e7baa95",
+   "conclusion": "success"
+  },
+  {
+   "run": "51327160806",
+   "head": "4040329",
+   "conclusion": "cancelled (superseded)"
+  },
+  {
+   "run": "51324218254",
+   "head": "f5640ff",
+   "conclusion": "success"
+  },
+  {
+   "run": "51133787352",
+   "head": "13eb089",
+   "conclusion": "success"
+  },
+  {
+   "run": "50915447909",
+   "head": "5cb5856",
+   "conclusion": "success"
+  }
+ ],
+ "deliverables_sha256": {
+  "PTUM_NUMERICAL_TECHNICAL_VALIDATION_CONSOLIDATED_v1.0.md": "947cae53cd3488033bedce44998c94914ef7fb33737107e3505efbd8e38ce537",
+  "validation/validation_results_v1.0.json": "7f5de0be66cf7516345a1d52ff1559f01c0ee2c92b309a20cdad838cd7ccdb6e",
+  "validation/PTUM_VALIDATION_GATE_MATRIX_v1.0.json": "c7d1ba357ff4c032c8fc8576d8b56f9a358728f46b31d42cbbe6ef4320aca966",
+  "ptum_validation_checks.py": "0b61f5e9d8bc4384cf04ae522462dcdf791785ba4eaf85b075404cf486d8eda5",
+  "tests/test_ptum_validation_checks.py": "3c01bacbc01a39d009806afc36e45ff21719d3b681d76730b6b877bc02e66bb6",
+  "evidence/ptum_evidence_archive/PTUM_EVIDENCE_ARCHIVE_MANIFEST_v1.0.json": "98ef13a8b873a8383c407641fc9b390a2b24052b39938dd1adff9f422421a390",
+  "class_patch/ptum_pfd_class_v3.2.0.patch": "370310fee44e4f84da2579960f5fa86549345d9fb6351b355aaae0276f6b71de"
+ },
+ "stage1_npz_sha256": {
+  "quench_start_1p10": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+  "quench_velocity_-0p1": "7d2e10b4402bb91ab8483a1669cb1b234aed5633cb3a20c3a6aa4c84db8e1527",
+  "resolution_N12": "ca9e26d79295c6e8487875868caf5a43172927a89ff38db8b6bf97edd26edf97",
+  "resolution_N16": "3c9ebd5ca721375f969405adfef63f2db637f216ddb10f32d0a4c84bd35f602c",
+  "resolution_N8": "1ac3947b1bc9e7dc5081216a5552873633f80c78b0cd7eef70edcafa78d69170",
+  "seed_12": "d2778375bf4b8c2779762d72d1f86f045e58a9ae945aa874ebc6e2111766154a",
+  "seed_13": "5fff52f5993ef28168bf9437debca1d81dfa23eaf40bfd5030c60cf430ee58f7"
+ },
+ "stage1_json_sha256": {
+  "quench_start_1p10": "db7a57c16e3fef13930d3ccc0a93f66f45da383ccef7a39945d46167aa8393b2",
+  "quench_velocity_-0p1": "e86074f039d13fe60cbc687ed65c49305f6227b53eab7cb9343fef8aa81f6194",
+  "resolution_N12": "f6b8d099520901c2885c53cd4d844c1e510c35ed6d4cd58d66ba444622de0c37",
+  "resolution_N16": "040463d16f16409ada03b2e94be0a62c352c567c39c77ea8b0a2e9789cdc293e",
+  "resolution_N8": "96a16d2bb964db399c02893055a1d6bc9e41f3109ad43634501a4653ee5981a8",
+  "seed_12": "4c421b5e31a6f0be62672fdf6a0245e399d1e446505590a80b3a6b80687eba52",
+  "seed_13": "9477f19080fa8c76c3f2647a369d7a0ff10dccd7c0b0e6556db3ef7cb0121301"
+ },
+ "archive_integrity": {
+  "sha256sums_entries_ok": 66,
+  "mismatched": 0,
+  "missing": 0
+ },
+ "thresholds": {
+  "friedmann_max_rel": 1e-09,
+  "continuity_integral_max_rel": 0.001,
+  "expansion_max_rel": 0.001,
+  "json_scalar_repro_max_rel": 1e-12,
+  "formation_tau_max_abs": 1e-12
+ },
+ "measured": {
+  "worst_friedmann": 4.62549966004522e-16,
+  "worst_continuity_integral": 0.00033506496844317715,
+  "worst_continuity_fd_diagnostic": 0.07167184596133545,
+  "worst_expansion": 8.65802710223998e-05,
+  "worst_json_scalar_rel_diff": 0.0
+ },
+ "caveats": [
+  "pre-loss original summary JSONs remain unrecoverable; regenerated JSONs are NOT byte-equal and lack solver-internal residual fields",
+  "sandbox clock skew (session 2026-12-18 vs clock 2026-12-23)",
+  "environment incident #4:10 archive *.json deleted by provisioning, restored from origin,67/67 blob-verified",
+  "no new simulation was run in this phase"
+ ]
+}

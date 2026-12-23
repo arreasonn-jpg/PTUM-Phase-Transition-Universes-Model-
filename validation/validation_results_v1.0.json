@@ -1,0 +1,330 @@
+{
+ "schema": "ptum.validation_checks/v1",
+ "generated_utc": "2026-12-23T13:56:58Z",
+ "repo_root": "/home/user/PTUM-Phase-Transition-Universes-Model-/.validation_wt",
+ "new_simulation_run": false,
+ "checks": {
+  "conventions": {
+   "check": "conventions",
+   "M_PL_GeV_reduced": 2.435e+18,
+   "M_PL_is_reduced_planck": true,
+   "metric_signature_standard": "(-+++)",
+   "main_tex_declares_minus_plus_plus_plus": true,
+   "main_tex_obsolete_plus_minus_minus_minus_occurrences": 0,
+   "friedmann_form_H2_equals_rho_over_3Mpl2": true,
+   "units": "natural units c=hbar=kB=1; fields in GeV; tau = mu * t",
+   "source": {
+    "main.tex": "09ff87cc4697df95e9914add7d3c03b53303518960efe312066a8a733b79810f",
+    "ptum_task1_simulation.py": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9"
+   },
+   "status": "VALIDATED (conventions pinned by repository evidence)"
+  },
+  "stage1_energy_residuals": {
+   "check": "stage1_energy_residuals",
+   "parameters": {
+    "M_PL_GeV_reduced": 2.435e+18,
+    "mu_GeV": 1410673597966.5815,
+    "V0_GeV4": 1e+60,
+    "tau_span": [
+     0.0,
+     20.0
+    ],
+    "n_output_points": 81
+   },
+   "solver_of_evidence": {
+    "method": "DOP853",
+    "rtol": 1e-07,
+    "atol": 1e-09,
+    "note": "recorded from producer defaults; residuals are recomputed from stored output arrays (output-grid finite differences), not re-integrated"
+   },
+   "rows": [
+    {
+     "label": "quench_start_1p10",
+     "npz_path": "./reports/kz_stage1/quench_start_1p10.npz",
+     "npz_sha256": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+     "n_points": 81,
+     "tau_range": [
+      0.0,
+      20.0
+     ],
+     "friedmann_max_relative_residual": 4.62549966004522e-16,
+     "continuity_integral_max_relative_residual": 1.4181704353814642e-05,
+     "continuity_fd_max_relative_residual_interior": 0.0714330607007502,
+     "expansion_max_relative_residual_interior": 1.7948831864579694e-05,
+     "rho_final_GeV4": 1.4579991676406318e+58,
+     "H_over_mu_final": 0.020295161281108764
+    },
+    {
+     "label": "quench_velocity_-0p1",
+     "npz_path": "./reports/kz_stage1/quench_velocity_-0p1.npz",
+     "npz_sha256": "7d2e10b4402bb91ab8483a1669cb1b234aed5633cb3a20c3a6aa4c84db8e1527",
+     "n_points": 81,
+     "tau_range": [
+      0.0,
+      20.0
+     ],
+     "friedmann_max_relative_residual": 4.217979769394599e-16,
+     "continuity_integral_max_relative_residual": 0.00033506496844317715,
+     "continuity_fd_max_relative_residual_interior": 0.0012998628045060583,
+     "expansion_max_relative_residual_interior": 8.65802710223998e-05,
+     "rho_final_GeV4": 6.605852233411734e+57,
+     "H_over_mu_final": 0.013660868041349078
+    },
+    {
+     "label": "resolution_N12",
+     "npz_path": "./reports/kz_stage1/resolution_N12.npz",
+     "npz_sha256": "ca9e26d79295c6e8487875868caf5a43172927a89ff38db8b6bf97edd26edf97",
+     "n_points": 81,
+     "tau_range": [
+      0.0,
+      20.0
+     ],
+     "friedmann_max_relative_residual": 4.397353709331968e-16,
+     "continuity_integral_max_relative_residual": 1.4040484734835915e-05,
+     "continuity_fd_max_relative_residual_interior": 0.07167178630164414,
+     "expansion_max_relative_residual_interior": 1.7953402972831213e-05,
+     "rho_final_GeV4": 1.3361959450364215e+58,
+     "H_over_mu_final": 0.01942893268627863
+    },
+    {
+     "label": "resolution_N16",
+     "npz_path": "./reports/kz_stage1/resolution_N16.npz",
+     "npz_sha256": "3c9ebd5ca721375f969405adfef63f2db637f216ddb10f32d0a4c84bd35f602c",
+     "n_points": 81,
+     "tau_range": [
+      0.0,
+      20.0
+     ],
+     "friedmann_max_relative_residual": 4.562889973223227e-16,
+     "continuity_integral_max_relative_residual": 1.4040484838795298e-05,
+     "continuity_fd_max_relative_residual_interior": 0.07167145233585906,
+     "expansion_max_relative_residual_interior": 1.7953401726318947e-05,
+     "rho_final_GeV4": 1.3361959360931478e+58,
+     "H_over_mu_final": 0.019428932621258877
+    },
+    {
+     "label": "resolution_N8",
+     "npz_path": "./reports/kz_stage1/resolution_N8.npz",
+     "npz_sha256": "1ac3947b1bc9e7dc5081216a5552873633f80c78b0cd7eef70edcafa78d69170",
+     "n_points": 81,
+     "tau_range": [
+      0.0,
+      20.0
+     ],
+     "friedmann_max_relative_residual": 4.466893970464816e-16,
+     "continuity_integral_max_relative_residual": 1.4040484655455506e-05,
+     "continuity_fd_max_relative_residual_interior": 0.07167184596133545,
+     "expansion_max_relative_residual_interior": 1.795340885340558e-05,
+     "rho_final_GeV4": 1.336195931037369e+58,
+     "H_over_mu_final": 0.019428932584502144
+    },
+    {
+     "label": "seed_12",
+     "npz_path": "./reports/kz_stage1/seed_12.npz",
+     "npz_sha256": "d2778375bf4b8c2779762d72d1f86f045e58a9ae945aa874ebc6e2111766154a",
+     "n_points": 81,
+     "tau_range": [
+      0.0,
+      20.0
+     ],
+     "friedmann_max_relative_residual": 4.4382011524159335e-16,
+     "continuity_integral_max_relative_residual": 1.4040484725479972e-05,
+     "continuity_fd_max_relative_residual_interior": 0.07167178308163764,
+     "expansion_max_relative_residual_interior": 1.795340628788768e-05,
+     "rho_final_GeV4": 1.3361959285640527e+58,
+     "H_over_mu_final": 0.019428932566520542
+    },
+    {
+     "label": "seed_13",
+     "npz_path": "./reports/kz_stage1/seed_13.npz",
+     "npz_sha256": "5fff52f5993ef28168bf9437debca1d81dfa23eaf40bfd5030c60cf430ee58f7",
+     "n_points": 81,
+     "tau_range": [
+      0.0,
+      20.0
+     ],
+     "friedmann_max_relative_residual": 4.3958273940542965e-16,
+     "continuity_integral_max_relative_residual": 1.4040484876171552e-05,
+     "continuity_fd_max_relative_residual_interior": 0.07167176280787652,
+     "expansion_max_relative_residual_interior": 1.79534033677873e-05,
+     "rho_final_GeV4": 1.3361959319784797e+58,
+     "H_over_mu_final": 0.019428932591344247
+    }
+   ],
+   "worst_friedmann": 4.62549966004522e-16,
+   "worst_continuity_integral": 0.00033506496844317715,
+   "worst_continuity_fd_diagnostic": 0.07167184596133545,
+   "worst_expansion": 8.65802710223998e-05,
+   "interpretation": "DIAGNOSTIC: output-grid consistency of the archived Stage-1 arrays with Friedmann/continuity/expansion. Not a physical validation of the model."
+  },
+  "stage1_json_reproduction": {
+   "check": "stage1_json_reproduction",
+   "rows": [
+    {
+     "label": "quench_start_1p10",
+     "npz_sha256": "4680c0d3601ca0a0a5f7e11805ffccbd1938b8a36a48dd3657e2a0ba9138e780",
+     "json_sha256": "db7a57c16e3fef13930d3ccc0a93f66f45da383ccef7a39945d46167aa8393b2",
+     "rho_final_rel_diff": 0.0,
+     "pressure_final_rel_diff": 0.0,
+     "scale_factor_final_rel_diff": 0.0,
+     "settled_vev_sq_rel_diff": 0.0,
+     "formation_tau_abs_diff": 0.0,
+     "variance_jump_rel_diff": 0.0,
+     "wall_area_final_abs_diff": 0.0,
+     "tau_grid_ok": true,
+     "psi_history_dtype": "float64",
+     "regeneration_key": "seed=11|n=12|L=8.0|phi_i=1.1|phidot_i=0.0"
+    },
+    {
+     "label": "quench_velocity_-0p1",
+     "npz_sha256": "7d2e10b4402bb91ab8483a1669cb1b234aed5633cb3a20c3a6aa4c84db8e1527",
+     "json_sha256": "e86074f039d13fe60cbc687ed65c49305f6227b53eab7cb9343fef8aa81f6194",
+     "rho_final_rel_diff": 0.0,
+     "pressure_final_rel_diff": 0.0,
+     "scale_factor_final_rel_diff": 0.0,
+     "settled_vev_sq_rel_diff": 0.0,
+     "formation_tau_abs_diff": 0.0,
+     "variance_jump_rel_diff": 0.0,
+     "wall_area_final_abs_diff": 0.0,
+     "tau_grid_ok": true,
+     "psi_history_dtype": "float64",
+     "regeneration_key": "seed=11|n=12|L=8.0|phi_i=1.05|phidot_i=-0.1"
+    },
+    {
+     "label": "resolution_N12",
+     "npz_sha256": "ca9e26d79295c6e8487875868caf5a43172927a89ff38db8b6bf97edd26edf97",
+     "json_sha256": "f6b8d099520901c2885c53cd4d844c1e510c35ed6d4cd58d66ba444622de0c37",
+     "rho_final_rel_diff": 0.0,
+     "pressure_final_rel_diff": 0.0,
+     "scale_factor_final_rel_diff": 0.0,
+     "settled_vev_sq_rel_diff": 0.0,
+     "formation_tau_abs_diff": 0.0,
+     "variance_jump_rel_diff": 0.0,
+     "wall_area_final_abs_diff": 0.0,
+     "tau_grid_ok": true,
+     "psi_history_dtype": "float64",
+     "regeneration_key": "seed=11|n=12|L=8.0|phi_i=1.05|phidot_i=0.0"
+    },
+    {
+     "label": "resolution_N16",
+     "npz_sha256": "3c9ebd5ca721375f969405adfef63f2db637f216ddb10f32d0a4c84bd35f602c",
+     "json_sha256": "040463d16f16409ada03b2e94be0a62c352c567c39c77ea8b0a2e9789cdc293e",
+     "rho_final_rel_diff": 0.0,
+     "pressure_final_rel_diff": 0.0,
+     "scale_factor_final_rel_diff": 0.0,
+     "settled_vev_sq_rel_diff": 0.0,
+     "formation_tau_abs_diff": 0.0,
+     "variance_jump_rel_diff": 0.0,
+     "wall_area_final_abs_diff": 0.0,
+     "tau_grid_ok": true,
+     "psi_history_dtype": "float64",
+     "regeneration_key": "seed=11|n=16|L=8.0|phi_i=1.05|phidot_i=0.0"
+    },
+    {
+     "label": "resolution_N8",
+     "npz_sha256": "1ac3947b1bc9e7dc5081216a5552873633f80c78b0cd7eef70edcafa78d69170",
+     "json_sha256": "96a16d2bb964db399c02893055a1d6bc9e41f3109ad43634501a4653ee5981a8",
+     "rho_final_rel_diff": 0.0,
+     "pressure_final_rel_diff": 0.0,
+     "scale_factor_final_rel_diff": 0.0,
+     "settled_vev_sq_rel_diff": 0.0,
+     "formation_tau_abs_diff": 0.0,
+     "variance_jump_rel_diff": 0.0,
+     "wall_area_final_abs_diff": 0.0,
+     "tau_grid_ok": true,
+     "psi_history_dtype": "float64",
+     "regeneration_key": "seed=11|n=8|L=8.0|phi_i=1.05|phidot_i=0.0"
+    },
+    {
+     "label": "seed_12",
+     "npz_sha256": "d2778375bf4b8c2779762d72d1f86f045e58a9ae945aa874ebc6e2111766154a",
+     "json_sha256": "4c421b5e31a6f0be62672fdf6a0245e399d1e446505590a80b3a6b80687eba52",
+     "rho_final_rel_diff": 0.0,
+     "pressure_final_rel_diff": 0.0,
+     "scale_factor_final_rel_diff": 0.0,
+     "settled_vev_sq_rel_diff": 0.0,
+     "formation_tau_abs_diff": 0.0,
+     "variance_jump_rel_diff": 0.0,
+     "wall_area_final_abs_diff": 0.0,
+     "tau_grid_ok": true,
+     "psi_history_dtype": "float64",
+     "regeneration_key": "seed=12|n=12|L=8.0|phi_i=1.05|phidot_i=0.0"
+    },
+    {
+     "label": "seed_13",
+     "npz_sha256": "5fff52f5993ef28168bf9437debca1d81dfa23eaf40bfd5030c60cf430ee58f7",
+     "json_sha256": "9477f19080fa8c76c3f2647a369d7a0ff10dccd7c0b0e6556db3ef7cb0121301",
+     "rho_final_rel_diff": 0.0,
+     "pressure_final_rel_diff": 0.0,
+     "scale_factor_final_rel_diff": 0.0,
+     "settled_vev_sq_rel_diff": 0.0,
+     "formation_tau_abs_diff": 0.0,
+     "variance_jump_rel_diff": 0.0,
+     "wall_area_final_abs_diff": 0.0,
+     "tau_grid_ok": true,
+     "psi_history_dtype": "float64",
+     "regeneration_key": "seed=13|n=12|L=8.0|phi_i=1.05|phidot_i=0.0"
+    }
+   ],
+   "worst_scalar_rel_diff": 0.0,
+   "worst_formation_tau_abs_diff": 0.0,
+   "worst_wall_area_abs_diff": 0.0,
+   "all_tau_grids_ok": true,
+   "psi_history_dtypes": [
+    "float64"
+   ],
+   "interpretation": "TRACEABILITY: NPZ -> regenerated summary JSON field agreement. Regenerated JSONs are NOT byte-equal to the lost pre-loss originals (Faz0I finding stands)."
+  },
+  "archive_integrity": {
+   "check": "archive_integrity",
+   "sha256sums_path": "./evidence/ptum_evidence_archive/PTUM_EVIDENCE_ARCHIVE_SHA256SUMS.txt",
+   "sha256sums_sha256": "44cdcb0a26114a4cb85f529965d1fa22cba93f680a09c3d708ce060b735efc0a",
+   "entries_ok": 66,
+   "entries_mismatched": [],
+   "entries_missing": [],
+   "status": "VERIFIED"
+  },
+  "gate_policy_flags": {
+   "check": "gate_policy_flags",
+   "rows": [
+    {
+     "file": "ptum_gate2_prethreshold_audit.py",
+     "expected_marker": "\"gate2_met\": False",
+     "present": true
+    },
+    {
+     "file": "ptum_gate3_conservation_audit.py",
+     "expected_marker": "\"gate3_met\": False",
+     "present": true
+    },
+    {
+     "file": "ptum_gate7_nogo_audit.py",
+     "expected_marker": "Gate 7 therefore remains NOT MET",
+     "present": true
+    },
+    {
+     "file": "ptum_thermal_history.py",
+     "expected_marker": "Gate 8 remains PARTIAL",
+     "present": true
+    },
+    {
+     "file": "ptum_mcmc_convergence.py",
+     "expected_marker": "Gate 9 remains NOT MET",
+     "present": true
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "expected_marker": "Gate 6 remains NOT MET",
+     "present": true
+    },
+    {
+     "file": "ptum_gate5_closure.py",
+     "expected_marker": "NOT MET",
+     "present": true
+    }
+   ],
+   "all_unelevated": true,
+   "status": "VERIFIED"
+  }
+ }
+}
