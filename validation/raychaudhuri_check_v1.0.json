@@ -1,0 +1,38 @@
+{
+ "schema": "ptum.raychaudhuri_check/v1",
+ "formula": "H(tau)-H(0) - int_0^tau (rho+p)/(2 Mpl^2 mu) dtau' = 0; [GeV]; tau=mu t; (-+++) convention",
+ "note": "integral identity sign corrected in this audit (initial buggy draft added the already-negative integrand); pointwise FD excludes first/6 points (startup transient)",
+ "raychaudhuri": {
+  "quench_start_1p10.npz": {
+   "integral_rel": 7.434785930600809e-06,
+   "fd_drop6_rel": 0.00708080262682922
+  },
+  "quench_velocity_-0p1.npz": {
+   "integral_rel": 0.00010862031099618331,
+   "fd_drop6_rel": 0.0005422149784377263
+  },
+  "resolution_N12.npz": {
+   "integral_rel": 7.373625980097106e-06,
+   "fd_drop6_rel": 0.007164894799870309
+  },
+  "resolution_N16.npz": {
+   "integral_rel": 7.373626035139868e-06,
+   "fd_drop6_rel": 0.007164891361928405
+  },
+  "resolution_N8.npz": {
+   "integral_rel": 7.3736259414270825e-06,
+   "fd_drop6_rel": 0.007164896908393893
+  },
+  "seed_12.npz": {
+   "integral_rel": 7.37362596433245e-06,
+   "fd_drop6_rel": 0.007164896932274699
+  },
+  "seed_13.npz": {
+   "integral_rel": 7.373626040424137e-06,
+   "fd_drop6_rel": 0.007164897055171257
+  }
+ },
+ "worst_integral": 0.00010862031099618331,
+ "worst_fd_drop6": 0.007164897055171257,
+ "new_simulation_run": false
+}
