@@ -1,7 +1,7 @@
 # PTUM — Figure Provenance Matrix (v1.0)
 
 Date: 2026-12-18 · Worktree `.conv_wt` @ `aadfd20` · Engine: `ptum_figure_provenance_audit.py` ·
-Machine results: `figure_provenance_v1.0.json` (sha256 `bca8aef84a11197a…`).
+Machine results: `figure_provenance_v1.0.json` (sha256 `446cf867ab7bba60…`).
 
 **Rules applied (brief §4): PDF presence alone never counts as reproducibility; missing
 producer → `FIGURE_PRODUCER_MISSING`; missing data → `SOURCE_DATA_MISSING` (or

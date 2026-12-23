@@ -36,7 +36,7 @@ The audit matrix's `total_tests_classified = 673` equals pytest collection exact
 ## §2 Stage-1 solver-tolerance & output-grid convergence (brief §2)
 
 Full report: `STAGE1_SOLVER_CONVERGENCE_v1.0.md` · engine `ptum_stage1_solver_convergence.py` ·
-results `solver_convergence_results_v1.0.json` (sha256 `17250260504cc820…`) · raw runs
+results `solver_convergence_results_v1.0.json` (sha256 `274c62593b00e0bc…`) · raw runs
 `validation/solver_convergence_runs/{ref81,tight81,loose81,ref161,tight161}.npz` (individual
 sha256 inside the JSON).
 
@@ -72,7 +72,7 @@ moving-minimum balance (need RHS re-evaluation); tolerance trend beyond [1e-5, 1
 ## §3 Dual ↔ coarea cross-validation (brief §3)
 
 Full report: `DUAL_COAREA_CROSS_VALIDATION_v1.0.md` · engine `ptum_dual_coarea_cross_validation.py`
-· results `dual_coarea_cross_validation_v1.0.json` (sha256 `f36bb610863bbac2…`).
+· results `dual_coarea_cross_validation_v1.0.json` (sha256 `dec08e5454e5ebc5…`).
 
 **Two independent formulas, same geometric object:** link/dual (sign-crossing count with isotropic
 |∇|₂/|∇|₁ midpoint correction) vs Gaussian δ-sequence coarea (A/V = ⟨δ_ε(ψ)|∇ψ|⟩/a, width = 1 cell).
@@ -108,7 +108,7 @@ Full report: `DUAL_COAREA_CROSS_VALIDATION_v1.0.md` · engine `ptum_dual_coarea_
 ## §4 Figure provenance (brief §4)
 
 Full report: `FIGURE_PROVENANCE_MATRIX_v1.0.md` · engine `ptum_figure_provenance_audit.py` ·
-results `figure_provenance_v1.0.json` (sha256 `bca8aef84a11197a…`).
+results `figure_provenance_v1.0.json` (sha256 `446cf867ab7bba60…`).
 
 **Result: 0/18 figures are reproducible from the repository.**
 
@@ -157,6 +157,10 @@ test-count increase is explicitly not a maturity increase.
 - No critical inconsistency found that would block a commit (the audit-composition correction in
   maturity is documented, not a data contradiction).
 - CI runs on the pushed head are tracked to completion (record appended after green).
+- **CI failure on b19b9d9 diagnosed:** `python-regression` died at collection because
+  `ptum_figure_provenance_audit.py` imported `pypdf` (not in the pinned CI env). Fix: optional
+  import + structural PDF fallback (header/EOF/startxref + /Type /Page count), `parse_mode`
+  recorded per PDF; tests verified green in BOTH modes locally (15/15 each). No requirements change.
 
 ## §8 Final assessment
 

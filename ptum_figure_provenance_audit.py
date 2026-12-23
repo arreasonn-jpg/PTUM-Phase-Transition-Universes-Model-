@@ -25,7 +25,13 @@ import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
-import pypdf
+try:  # pypdf is a local convenience; CI pins only numpy/scipy/pytest
+    import pypdf
+
+    _HAVE_PYPDF = True
+except ImportError:  # pragma: no cover - exercised in CI
+    pypdf = None
+    _HAVE_PYPDF = False
 
 SCHEMA = "ptum.figure_provenance/v1"
 FIG_DIR = Path("figures")
@@ -112,18 +118,30 @@ def pdf_meta(path: Path) -> dict:
         m = re.search(pat.encode(), raw)
         return m.group(1).decode("latin-1", "replace") if m else None
 
-    try:
-        reader = pypdf.PdfReader(str(path))
-        pages = len(reader.pages)
-        intact = True
-        # force-parse every page to detect structural corruption
-        for pg in reader.pages:
-            _ = pg.mediabox
-    except Exception as exc:  # noqa: BLE001 - record any parse failure
-        pages, intact = None, False
-        err = f"{type(exc).__name__}: {exc}"
+    if _HAVE_PYPDF:
+        try:
+            reader = pypdf.PdfReader(str(path))
+            pages = len(reader.pages)
+            intact = True
+            # force-parse every page to detect structural corruption
+            for pg in reader.pages:
+                _ = pg.mediabox
+        except Exception as exc:  # noqa: BLE001 - record any parse failure
+            pages, intact = None, False
+            err = f"{type(exc).__name__}: {exc}"
+        else:
+            err = None
+        parse_mode = "pypdf"
     else:
+        # Structural fallback for pinned CI envs without pypdf: header/trailer
+        # sanity plus an uncompressed /Type /Page object count.
         err = None
+        intact = (raw.startswith(b"%PDF-") and b"%%EOF" in raw[-2048:]
+                  and b"startxref" in raw[-2048:])
+        if not intact:
+            err = "structural fallback: missing PDF header/EOF/startxref"
+        pages = len(re.findall(rb"/Type\s*/Page[^s]", raw)) if intact else None
+        parse_mode = "structural_fallback"
     return {
         "bytes": len(raw),
         "sha256": hashlib.sha256(raw).hexdigest(),
@@ -133,6 +151,7 @@ def pdf_meta(path: Path) -> dict:
         "pages": pages,
         "parses_intact": intact,
         "parse_error": err,
+        "parse_mode": parse_mode,
     }
 
 

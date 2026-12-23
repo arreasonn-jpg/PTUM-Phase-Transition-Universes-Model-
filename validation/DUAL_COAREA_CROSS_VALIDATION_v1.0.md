@@ -1,7 +1,7 @@
 # PTUM — Dual ↔ Coarea Wall-Area Cross-Validation (v1.0)
 
 Date: 2026-12-18 · Worktree `.conv_wt` @ `aadfd20` · Engine: `ptum_dual_coarea_cross_validation.py` ·
-Machine results: `dual_coarea_cross_validation_v1.0.json` (sha256 `f36bb610863bbac2…`).
+Machine results: `dual_coarea_cross_validation_v1.0.json` (sha256 `dec08e5454e5ebc5…`).
 **Measurement-algorithm validation; synthetic fixtures are NEVER cosmological evidence.
 Previous results unchanged; Gate 5 stays NOT MET (2D C_wall ≠ 3D, frozen network).**
 

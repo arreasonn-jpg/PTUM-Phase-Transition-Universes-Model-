@@ -2,7 +2,7 @@
 
 Date: 2026-12-18 · Worktree `.conv_wt` @ `aadfd20` · **Numerical-engineering evidence only — Gate 5 status unchanged (NOT MET)**.
 Experiment script: `ptum_stage1_solver_convergence.py` · Machine results:
-`solver_convergence_results_v1.0.json` (sha256 `17250260504cc820…`) · Raw runs (NEW, separate directory):
+`solver_convergence_results_v1.0.json` (sha256 `274c62593b00e0bc…`) · Raw runs (NEW, separate directory):
 `solver_convergence_runs/{ref81,tight81,loose81,ref161,tight161}.npz` (own hashes in the JSON).
 No archived file was read-modified; archived NPZ used read-only as the reproduction reference.
 
