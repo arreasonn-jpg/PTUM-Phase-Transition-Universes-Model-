@@ -12,8 +12,11 @@ Push 1 (evidence): 8fffd03..7f69a9e (fast-forward, no force)
   CI run: 51437567290  head=7f69a9e5b369df3c57939e9e3478f79de6ce72d2
   result: completed / success
 
-Push 2 (report+manifest+this record): see git log after this file's commit.
-  CI run: (recorded below after completion)
+Push 2 (report+manifest+this record): 7f69a9e..525268b (fast-forward)
+  files: PTUM_G6_G8_INDEPENDENT_PHYSICAL_CHAIN_AUDIT_v1.0.md,
+         SHA256_MANIFEST_G6_G8_CHAIN_v1.0.txt, CI_RECORD_G6_G8_CHAIN_v1.0.txt
+  CI run: 51441022814  head=525268b7
+  result: completed / success
 
 PR status: OPEN, merged=false (no merge/close performed this phase)
 Boundaries: Gate5 NOT MET; Stage5 CLOSED; no gate elevation
