@@ -1,0 +1,11 @@
+{
+  "schema": "ptum.ci_record_convergence/v1",
+  "branch": "arena/1663d800-ptum-phase-transition-universe",
+  "runs": [
+    {"head": "aadfd2058dbb11e0308d06f96ecea702f2100da6", "run_id": 51374961765, "conclusion": "success", "role": "pre-task baseline (PR head at start)"},
+    {"head": "b19b9d9e2b085788f4282fd3c13ee49e104a608d", "run_id": 51412533304, "conclusion": "failure", "job_failed": "python-regression", "diagnosis": "ptum_figure_provenance_audit.py imported pypdf (absent from pinned CI env) -> collection error", "fix": "optional pypdf + structural PDF fallback; no requirements change", "other_jobs": "all science jobs success; 3 conditional skipped"},
+    {"head": "7db3de2ffea402f2d8cdd6bbfd36853b42769e6c", "run_id": 51414811386, "conclusion": "success", "role": "fix head; full CI green"}
+  ],
+  "final_head": "7db3de2ffea402f2d8cdd6bbfd36853b42769e6c",
+  "final_status": "success"
+}
