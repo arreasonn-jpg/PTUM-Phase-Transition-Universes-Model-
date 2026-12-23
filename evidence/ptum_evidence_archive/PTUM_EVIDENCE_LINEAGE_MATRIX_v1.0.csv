@@ -1,0 +1,29 @@
+edge_id,from_node,to_node,relationship,evidence,classification,notes
+E01,plan_worktree(d22e82f7),git_blob_e19fa0ea,content_identity,git hash-object + cat-file + sha256 çift-doğrulama,VERIFIED,worktree içeriği blob ile birebir; blob unreachable ama DB'de mevcut
+E02,plan_worktree(d22e82f7),plan_canonical_2b734ee0@13eb089,version_diff,gh contents + diff=141 satır,VERIFIED(diff)/PARTIAL(lineage),içerik farkı doğrulandı; WT→git halkası çözülmedi
+E03,plan_git_chain_6ef96322..13eb089,plan_content_sequence,content_lineage,gh git/trees ölçümleri (03277244/6784a586/2b734ee0),VERIFIED(uçlar),uçlar pinli; ara-halka eksikleri PARTIAL
+E04,kz_worktree(b6b57572),git_blob_04a1ec22,content_identity,git hash-object + cat-file + sha256,VERIFIED,aynı durum
+E05,kz_worktree(b6b57572),kz_canonical_67cc59bb@13eb089,version_diff,diff=15 satır /2 hunk,VERIFIED(diff)/PARTIAL(lineage),C3 ölçütleri Faz0H.1'de; WT hiçbir commit'te yok
+E06,kz_script,kz_stage1_npz_producer,producer_lineage,doğrudan üretim commit/hash YOK; dolaylı: schema=ptum.gate5_kz_stage1 + rapor deliverable + test,PARTIAL,dolaylı kanıt; kesin sürüm UNRESOLVED
+E07,test_worktree(5883cb65),git_chain_6ef96322..9723bb9f,content_lineage,gh blob sha1 ölçümleri4 uç birebir,VERIFIED,test/source lineage yalnız
+E08,test_git_chain,transitions_a14464e4_9ada298d,content_lineage,blob e47fc4da@a14464e4 → a37895fa@9ada298d,VERIFIED,geçişler pinli
+E09,test_git_chain,tail_5d18f265..13eb089,content_lineage,a37895fa@13eb089 sha256=29053782,VERIFIED,kuyruk sabit
+E10,test_lineage,npz_producer_lineage,disproves_not_applicable,kural: test commit geçmişi NPZ producer kanıtı DEĞİLDİR,NOT APPLICABLE,çapraz-rapor kuralı
+E11,npz_worktree(7),npz_canonical_13eb089(7),content_identity,manifest+ağaç+worktree üçlü hash,VERIFIED,byte-equal14/14 uç
+E12,npz_content,npz_producer_version,producer_lineage,üretim-alanı yok; f8 vs kanonik f32 koşullu,UNRESOLVED,doğrudan ve dönüşümsüz üretim iddiasıyla uyumsuzluk; kesin dışlama yok
+E13,json_npz_path_link,json_raw_output_path,yol_referansı,JSON raw_output_path alanları,PARTIAL,yol göstergesi sürüm kanıtı değil
+E14,preloss_json_hashes(8),original_content,hash_only,LOCAL manifest satırları,HASH_ONLY,içerik NOT_FOUND_IN_SEARCHED_SOURCES
+E15,regenerated_json(8),commit_9ada298d,production_event,commit mesajı + o commit'te kanonik hash'ler + c52c686d'de dosya yok,VERIFIED, yeniden-üretim olayı kanıtlı
+E16,regenerated_json(8),original_json(8),byte_equality,özgün içerik bilinmiyor → test edilemez,UNRESOLVED,byte-equal KABUL EDİLMEZ
+E17,local_manifest_29(sha256 f1132881),canonical_manifest_213(138567ea),comparison,satır-bağımlılaştırma:13 byte-equal +10 farklı +6 kanonikte yok,VERIFIED,farklı belgeler;29=13+10+6
+E18,preloss_manifest(8c4c6266),binding_hash,binding_doğrulama,gh contents indirme sha256 birebir,VERIFIED,157 satır;8 JSON satırı içermez
+E19,faz0e_backup_23,worktree_23,inventory_match,batch-1 (05:34)23/23 + Faz0I yeniden doğrulama23/23,VERIFIED,dizin silindi ama içerik-worktree'de PRESERVED
+E20,kz_report_358c899d,kz_report_canonical,content_identity,gh + manifest + worktree üçlü,VERIFIED,içerik sabit → geçiş yok; üretim-commiti NOT RECORDED
+E21,final_b4d2468a,final_canonical,content_identity,diff=0,VERIFIED,17/23 MATCH üyesi
+E22,acceptance_worktree_56be3754,acceptance_canonical_290a5afe,content_diff,diff=21 satır,PARTIAL,önceki-faz hash kaydı düzeltilmiş (290a5afe)
+E23,cb_worktree_187f5557,cb_canonical_76bb27c8,content_diff,diff=11 satır,PARTIAL,
+E24,all17_manifest,any_searched_source,content_recovery,tüm DB blob taraması +35 dal ad taraması,NOT_FOUND_IN_SEARCHED_SOURCES,kısmi hash1f9c4364 korunuyor
+E25,legacy_blob_5f5de8b4,acceptance_worktree_56be3754,content_identity,hash-object + sha256,VERIFIED,RECOVERED
+E26,settled_window_change,stage1_grid_values,effect_scope,int(0.8*81)=64 ↔ tau∈[16,20] indeks eşitliği64..80,VERIFIED(kapsam-içi),yalnız karşılaştırılan değer+Stage-1 grid; genelleme YASAK
+E27,stage2_3_results_in_plan,claim_scope,scope_boundary,hunk'lar Stage-2/3 metni taşır,NOT APPLICABLE,bu paket doğrulamaz/sınıflandırır
+E28,ci_artifacts_1153,preloss_json,content_recovery,ad-düzeyi tüm sayfa taraması: stage1/kz/summary adı YOK,NOT_FOUND_IN_SEARCHED_SOURCES,içerik-düzeyi tarama yapılmadı (1153 indirilemez); kayıt düzeyi sonuç
