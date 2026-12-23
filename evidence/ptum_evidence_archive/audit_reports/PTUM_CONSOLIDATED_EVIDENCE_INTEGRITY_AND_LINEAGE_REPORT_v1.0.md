@@ -87,7 +87,7 @@ M1–M4 + U1–U5: `PTUM_EVIDENCE_MISSING_ITEMS_v1.0.md`. Özet:8 özgün JSON i
 
 ## 15. Kanonik arşiv içeriği
 
-`evidence/ptum_evidence_archive/` — kök teslimler5 ana dosya +8 alt dizin (README §yapı). İçerik dosyaları:23 legacy +3 blob +7×2 NPZ +8 JSON +4 manifest +6 rapor +1 birleşik rapor +1 backlog +4 metadata +2 lineage +5 kök kayıt = arşiv `du` ve dosya sayısı `PTUM_EVIDENCE_ARCHIVE_SHA256SUMS.txt` ile (üretim sırası gereği bu rapor statik sayı içermez; nihai toplamlar teslim raporunda).
+`evidence/ptum_evidence_archive/` — kök teslimler5 ana dosya +8 alt dizin (README §yapı). **Toplam:66 dosya (64 içerik + manifest + SHA256SUMS),18.290.436 byte.** Kırılım:23 legacy +3 blob-dışa aktarım +7×2 NPZ +8 kanonik JSON +1 preloss-kayıt +5 manifest-dosyası +7 rapor (6 zincir +1 birleşik) +1 backlog +4 metadata +2 lineage +5 kök kayıt. `PTUM_EVIDENCE_ARCHIVE_SHA256SUMS.txt`65 satır (kendisi hariç) — `sha256sum -c` **TÜMÜ OK**.
 
 ## 16. Hash ve byte eşleşme sonuçları
 
@@ -105,10 +105,17 @@ M1–M4 + U1–U5: `PTUM_EVIDENCE_MISSING_ITEMS_v1.0.md`. Özet:8 özgün JSON i
 - **[POST-COMMIT]** CI sonucu: §17.2.
 
 ### §17.1 Commit kaydı
-`[PUSH ÖNCESİ — bu sürümde henüz oluşmadı]`
+- **Commit1 (arşiv):** `f5640ff7d0733a1c87867935dab26a34524a7443` — parent `13eb089f2946a9405150947c343149a053447550`, mesaj `docs(evidence): preserve legacy evidence and consolidate lineage audit`.
+- **Diff kapsamı:** **+56 dosya** (tümü `evidence/ptum_evidence_archive/`), silinen **0**, değiştirilen **0** → mevcut kod/bilimsel/kabul dosyalarına istemsiz değişiklik **YOK** (geçici indeks `read-tree13eb089` + `commit-tree` ile; worktree/yerel-ref/index'e dokunulmadı).
+- **Push:** fast-forward `13eb089..f5640ff` → `refs/heads/arena/1663d800-ptum-phase-transition-universe`; **PR #36 head = `f5640ff7d073`**, state **OPEN**, merged=false (updated2026-12-23T11:45:40Z).
+- **Yerel durum:** HEAD `55668f07` **değişmedi**; gerçek status18 satır (önceki17 + `?? evidence/`); staged boş; bilimsel dosya hash'leri aynen (QC5–QC7).
+- **Commit2 (bu raporun §17 güncellemesi):** `[PUSH SONRASI — aşağıdaki CI kaydından sonra eklenecek; değerler teslim raporunda]`
 
 ### §17.2 CI kaydı
-`[PUSH ÖNCESİ — bu sürümde henüz oluşmadı]`
+- **Koşu `51324218254`** — "PTUM scientific regression tests" (run #1247), head `f5640ff7d073`, **status=completed, conclusion=SUCCESS** (2026-12-23).
+- İş dağılımı: **8 success** (python-regression3m27s, latex-build1m42s, twofield-lattice-classical-convergence14m20s, twofield-lattice-classical-smoke20s, adiabatic-band-convergence-audit24s, lattice-uv-cutoff-audit18s, prethreshold-mode-grid-audit25s, detect-bundled-archive16s) + **4 skipped** (scan-convergence, scan-full-grid-convergence, full-waterfall-scan, class-cobaya-archive-audit) + **0 failure**.
+- İş-notu: `detect-bundled-archive` — "PTUM.zip is not tracked in this tree; archive inventory job SKIPPED" (arşiv bu pakette `evidence/` altındadır; atlanma başarısızlık değildir).
+- `gh pr checks36`: pass/skip, **fail yok**. Test-raporlama binding'i ile uyumlu: **0 failed**, skip'ler ayrı kayıtlı.
 
 ## 18. Çözülemeyen bilimsel ve tarihsel sınırlar
 
@@ -132,4 +139,4 @@ M1–M4 + U1–U5: `PTUM_EVIDENCE_MISSING_ITEMS_v1.0.md`. Özet:8 özgün JSON i
 |NPZ/JSON üretim-parametreleri, KZ raporu üretim-commiti | **NOT RECORDED** |
 |8 özgün JSON içeriği, ALL17 içeriği, Faz0A yakalama-anı | **NOT_RECOVERABLE_FROM_SEARCHED_SOURCES** |
 
-*— Rapor v1.0, bölüm1 (push öncesi sürüm) —*
+*— Rapor v1.0, bölüm2 (arşiv push + CI SUCCESS sonrası güncellemesi; bölüm1 içeriği korunur) —*
