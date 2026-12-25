@@ -362,8 +362,25 @@ Hartree/lattice ratio 2.362 is same-producer-family and is not independent valid
 (the entropy/thermodynamics audit) is the closest call and is held as an E4-candidate
 because the model it validates still rests on CALIBRATED `g_*(T)` and an EXTERNAL `Γ_χ`.
 
-**Git / CI.** Branch `arena/df1d29e2-ptum-phase-transition-universe`; PR #36 remains
-**OPEN** and is **not** merged; no push was made to `origin/main` or to the PR branch.
+**Git / CI.**
+
+* Branch: `arena/df1d29e2-ptum-phase-transition-universe`; code commit
+  `279792d919e52086707aa82b24cc595a1d1ce494`.
+* CI: **SUCCESS** — GitHub Actions run
+  [51815844611](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/51815844611)
+  on `279792d`: `python-regression` plus all seven scientific audit jobs green
+  (`adiabatic-band-convergence-audit`, `lattice-uv-cutoff-audit`,
+  `twofield-lattice-classical-convergence`, `twofield-lattice-classical-smoke`,
+  `prethreshold-mode-grid-audit`, `latex-build`, `detect-bundled-archive`); 4 jobs
+  skipped by workflow design (`full-waterfall-scan`, `scan-full-grid-convergence`,
+  `scan-convergence`, `class-cobaya-archive-audit`).
+  The workflow does not trigger on pushes to `arena/*`, so CI was obtained by opening a
+  PR from the branch (see below); `workflow_dispatch` was refused by the token (HTTP 403).
+* PR for this package: **#37 — draft, open, not merged** (no gate status change claimed).
+* PR #36: **OPEN**, untouched, not merged; no push was made to `origin/main` or to the
+  PR #36 branch.
+* No completion is declared on the basis of the test run: CI green means the code does
+  what this document says it does, not that the physics is validated.
 
 ---
 
