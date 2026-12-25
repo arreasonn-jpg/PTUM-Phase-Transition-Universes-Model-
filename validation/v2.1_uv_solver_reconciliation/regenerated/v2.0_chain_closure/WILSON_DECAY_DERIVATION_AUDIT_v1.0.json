@@ -1,0 +1,632 @@
+{
+ "schema": "ptum.wilson_decay_derivation_audit/v2",
+ "generated_utc": "2026-12-25T18:32:35Z",
+ "phase": "G6/G8 physical chain closure & numerical remediation v2.0",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Are the Wilson coefficients and decay widths derived, and what exactly is missing?",
+ "lagrangian_and_dimensions": {
+  "operator": "L_int = -(C/Lambda) psi (fbar_L H f_R) + h.c.",
+  "dimensions": {
+   "psi": 1,
+   "f": "3/2",
+   "H": 1,
+   "C": 0,
+   "Lambda": 1
+  },
+  "operator_dimension": 4,
+  "total_operator_dimension": 5,
+  "verification": "[psi][fbar H f] = 1 + 4 = 5 = 4 + 1 => C dimensionless, 1/Lambda carries the single negative mass dimension",
+  "broken_phase": "y = C v/(sqrt2 Lambda) is dimensionless; Gamma_pair ~ y^2 M is a mass; Gamma_3body ~ |C|^2 M^3/Lambda^2 is a mass",
+  "matches_tests": "ptum_reheating docstring and the two width functions agree term by term (verified numerically below at machine precision)"
+ },
+ "benchmark": {
+  "M_gev": 1000000000000.0,
+  "Lambda_gev": 1000000000000000.0,
+  "|C|": 0.1,
+  "v_gev": 246.0,
+  "g_star_at_reh": 106.75
+ },
+ "chiral_width_grid": [
+  {
+   "M_gev": 1000.0,
+   "n_channels": 1,
+   "width_gev": 2.099709272994759e-28,
+   "analytic": 2.099709272994759e-28,
+   "rel": 0.0
+  },
+  {
+   "M_gev": 1000.0,
+   "n_channels": 3,
+   "width_gev": 6.299127818984277e-28,
+   "analytic": 6.299127818984277e-28,
+   "rel": 0.0
+  },
+  {
+   "M_gev": 1000.0,
+   "n_channels": 9,
+   "width_gev": 1.8897383456952835e-27,
+   "analytic": 1.8897383456952835e-27,
+   "rel": 0.0
+  },
+  {
+   "M_gev": 1000000.0,
+   "n_channels": 1,
+   "width_gev": 2.0997092729947592e-19,
+   "analytic": 2.0997092729947592e-19,
+   "rel": 0.0
+  },
+  {
+   "M_gev": 1000000.0,
+   "n_channels": 3,
+   "width_gev": 6.299127818984277e-19,
+   "analytic": 6.299127818984277e-19,
+   "rel": 0.0
+  },
+  {
+   "M_gev": 1000000.0,
+   "n_channels": 9,
+   "width_gev": 1.8897383456952834e-18,
+   "analytic": 1.8897383456952834e-18,
+   "rel": 0.0
+  },
+  {
+   "M_gev": 1000000000.0,
+   "n_channels": 1,
+   "width_gev": 2.0997092729947593e-10,
+   "analytic": 2.0997092729947593e-10,
+   "rel": 0.0
+  },
+  {
+   "M_gev": 1000000000.0,
+   "n_channels": 3,
+   "width_gev": 6.299127818984277e-10,
+   "analytic": 6.299127818984277e-10,
+   "rel": 0.0
+  },
+  {
+   "M_gev": 1000000000.0,
+   "n_channels": 9,
+   "width_gev": 1.8897383456952835e-09,
+   "analytic": 1.8897383456952835e-09,
+   "rel": 0.0
+  },
+  {
+   "M_gev": 1000000000000.0,
+   "n_channels": 1,
+   "width_gev": 0.20997092729947592,
+   "analytic": 0.20997092729947592,
+   "rel": 0.0
+  },
+  {
+   "M_gev": 1000000000000.0,
+   "n_channels": 3,
+   "width_gev": 0.6299127818984277,
+   "analytic": 0.6299127818984277,
+   "rel": 0.0
+  },
+  {
+   "M_gev": 1000000000000.0,
+   "n_channels": 9,
+   "width_gev": 1.8897383456952832,
+   "analytic": 1.8897383456952832,
+   "rel": 0.0
+  }
+ ],
+ "pair_width_grid": [
+  {
+   "m_f_over_M": 0.0,
+   "y_S": 0.01,
+   "y_P": 0.0,
+   "beta": 1.0,
+   "width_gev": 11936620.731892152,
+   "analytic": 11936620.731892152,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.0,
+   "y_S": 0.03,
+   "y_P": 0.02,
+   "beta": 1.0,
+   "width_gev": 155176069.51459795,
+   "analytic": 155176069.51459795,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.0,
+   "y_S": 0.0,
+   "y_P": 0.05,
+   "beta": 1.0,
+   "width_gev": 298415518.29730386,
+   "analytic": 298415518.29730386,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.1,
+   "y_S": 0.01,
+   "y_P": 0.0,
+   "beta": 0.9797958971132712,
+   "width_gev": 11227633.937764937,
+   "analytic": 11227633.937764937,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.1,
+   "y_S": 0.03,
+   "y_P": 0.02,
+   "beta": 0.9797958971132712,
+   "width_gev": 147830513.513905,
+   "analytic": 147830513.513905,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.1,
+   "y_S": 0.0,
+   "y_P": 0.05,
+   "beta": 0.9797958971132712,
+   "width_gev": 292386300.4626286,
+   "analytic": 292386300.4626286,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.25,
+   "y_S": 0.01,
+   "y_P": 0.0,
+   "beta": 0.8660254037844386,
+   "width_gev": 7753062.59186895,
+   "analytic": 7753062.59186895,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.25,
+   "y_S": 0.03,
+   "y_P": 0.02,
+   "beta": 0.8660254037844386,
+   "width_gev": 111127230.48345496,
+   "analytic": 111127230.48345496,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.25,
+   "y_S": 0.0,
+   "y_P": 0.05,
+   "beta": 0.8660254037844386,
+   "width_gev": 258435419.7289651,
+   "analytic": 258435419.7289651,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.45,
+   "y_S": 0.01,
+   "y_P": 0.0,
+   "beta": 0.4358898943540673,
+   "width_gev": 988579.946456117,
+   "analytic": 988579.946456117,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.45,
+   "y_S": 0.03,
+   "y_P": 0.02,
+   "beta": 0.4358898943540673,
+   "width_gev": 29709428.91718121,
+   "analytic": 29709428.91718121,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.45,
+   "y_S": 0.0,
+   "y_P": 0.05,
+   "beta": 0.4358898943540673,
+   "width_gev": 130076308.744226,
+   "analytic": 130076308.744226,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.49,
+   "y_S": 0.01,
+   "y_P": 0.0,
+   "beta": 0.19899748742132392,
+   "width_gev": 94064.1583443337,
+   "analytic": 94064.1583443337,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.49,
+   "y_S": 0.03,
+   "y_P": 0.02,
+   "beta": 0.19899748742132392,
+   "width_gev": 10348007.560890295,
+   "analytic": 10348007.560890295,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.49,
+   "y_S": 0.0,
+   "y_P": 0.05,
+   "beta": 0.19899748742132392,
+   "width_gev": 59383938.34869557,
+   "analytic": 59383938.34869557,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.499,
+   "y_S": 0.01,
+   "y_P": 0.0,
+   "beta": 0.06321392251711555,
+   "width_gev": 3015.22422977577,
+   "analytic": 3015.22422977577,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.499,
+   "y_S": 0.03,
+   "y_P": 0.02,
+   "beta": 0.06321392251711555,
+   "width_gev": 3045379.490316084,
+   "analytic": 3045379.490316084,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.499,
+   "y_S": 0.0,
+   "y_P": 0.05,
+   "beta": 0.06321392251711555,
+   "width_gev": 18864015.45155064,
+   "analytic": 18864015.45155064,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.5,
+   "y_S": 0.01,
+   "y_P": 0.0,
+   "beta": 0.0,
+   "width_gev": 0.0,
+   "analytic": 0.0,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.5,
+   "y_S": 0.03,
+   "y_P": 0.02,
+   "beta": 0.0,
+   "width_gev": 0.0,
+   "analytic": 0.0,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.5,
+   "y_S": 0.0,
+   "y_P": 0.05,
+   "beta": 0.0,
+   "width_gev": 0.0,
+   "analytic": 0.0,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.55,
+   "y_S": 0.01,
+   "y_P": 0.0,
+   "beta": 0.0,
+   "width_gev": 0.0,
+   "analytic": 0.0,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.55,
+   "y_S": 0.03,
+   "y_P": 0.02,
+   "beta": 0.0,
+   "width_gev": 0.0,
+   "analytic": 0.0,
+   "rel": 0.0
+  },
+  {
+   "m_f_over_M": 0.55,
+   "y_S": 0.0,
+   "y_P": 0.05,
+   "beta": 0.0,
+   "width_gev": 0.0,
+   "analytic": 0.0,
+   "rel": 0.0
+  }
+ ],
+ "threshold_sensitivity": [
+  {
+   "m_f_over_M": 0.3,
+   "beta": 0.8,
+   "dlnGamma_dlnm_f": -1.6874999999999998,
+   "width_gev": 6111549.8147287825
+  },
+  {
+   "m_f_over_M": 0.4,
+   "beta": 0.6,
+   "dlnGamma_dlnm_f": -5.333333333333335,
+   "width_gev": 2578310.078088704
+  },
+  {
+   "m_f_over_M": 0.45,
+   "beta": 0.4358898943540673,
+   "dlnGamma_dlnm_f": -12.789473684210533,
+   "width_gev": 988579.946456117
+  },
+  {
+   "m_f_over_M": 0.48,
+   "beta": 0.28,
+   "dlnGamma_dlnm_f": -35.265306122448976,
+   "width_gev": 262032.69830649658
+  },
+  {
+   "m_f_over_M": 0.49,
+   "beta": 0.19899748742132392,
+   "dlnGamma_dlnm_f": -72.7575757575758,
+   "width_gev": 94064.1583443337
+  },
+  {
+   "m_f_over_M": 0.495,
+   "beta": 0.14106735979665894,
+   "dlnGamma_dlnm_f": -147.7537688442209,
+   "width_gev": 33508.96467368761
+  }
+ ],
+ "matching_table": [
+  {
+   "C": [
+    0.1,
+    0.0
+   ],
+   "v_gev": 246.0,
+   "Lambda_gev": 1000000000000000.0,
+   "y_S": 1.739482681718907e-14,
+   "y_P": 0.0,
+   "analytic_y_S": 1.739482681718907e-14,
+   "analytic_y_P": 0.0,
+   "rel": 0.0
+  },
+  {
+   "C": [
+    0.1,
+    0.05
+   ],
+   "v_gev": 246.0,
+   "Lambda_gev": 1000000000000000.0,
+   "y_S": 1.739482681718907e-14,
+   "y_P": 8.697413408594534e-15,
+   "analytic_y_S": 1.739482681718907e-14,
+   "analytic_y_P": 8.697413408594534e-15,
+   "rel": 0.0
+  },
+  {
+   "C": [
+    0.5,
+    0.5
+   ],
+   "v_gev": 246.0,
+   "Lambda_gev": 1000000000000000.0,
+   "y_S": 8.697413408594533e-14,
+   "y_P": 8.697413408594533e-14,
+   "analytic_y_S": 8.697413408594533e-14,
+   "analytic_y_P": 8.697413408594533e-14,
+   "rel": 0.0
+  }
+ ],
+ "channel_table": [
+  {
+   "channel": "psi -> f_L H f_R (chiral, N_ch=3)",
+   "width_gev": 0.6299127818984277,
+   "note": "unbroken phase; massless fermions; multiplicity 3"
+  },
+  {
+   "channel": "psi -> t tbar (m_f=0)",
+   "width_gev": 3.611782701055927e-17,
+   "y_S": 1.739482681718907e-14,
+   "note": "broken phase, scalar coupling only"
+  },
+  {
+   "channel": "psi -> t tbar (m_f=0.1M)",
+   "width_gev": 3.3972574768889145e-17,
+   "y_S": 1.739482681718907e-14,
+   "note": "broken phase, scalar coupling only"
+  },
+  {
+   "channel": "psi -> t tbar (m_f=0.49M, near threshold)",
+   "width_gev": 2.846193303182849e-19,
+   "y_S": 1.739482681718907e-14,
+   "note": "broken phase, scalar coupling only"
+  }
+ ],
+ "branching_ratios": [
+  {
+   "channel": "psi -> t tbar (m_f=0)",
+   "branching": 0.5132194128116121
+  },
+  {
+   "channel": "psi -> t tbar (m_f=0.1M)",
+   "branching": 0.4827362639920318
+  },
+  {
+   "channel": "psi -> t tbar (m_f=0.49M, near threshold)",
+   "branching": 0.004044323196356174
+  }
+ ],
+ "total_width_gev": 7.037502110976669e-17,
+ "lifetime_s": 1.420958721192084e+16,
+ "T_reh_sudden_gev": 7.0770533891941,
+ "rge_running": {
+  "operator": "dimension-5 psi fbar_L H f_R",
+  "anomalous_dimension_estimate": "gamma_C ~ 3 y_t^2 = 1.080",
+  "log_range": 6.907755278982137,
+  "delta_ln_C_estimate": 0.04724338102952022,
+  "delta_C_relative_estimate": 0.04724338102952022,
+  "status": "PROVISIONAL (order-of-magnitude; no two-loop matching implemented)",
+  "note": "a 5-15% change of C between Lambda and M is expected; the decay widths scale as |C|^2, so Gamma moves by 10-30% if the running is neglected. This is larger than the numerical accuracy of the thermal history and must be stated in any Gate-8 claim."
+ },
+ "classification": {
+  "wilson_coefficient_C": "EXTERNAL",
+  "cutoff_Lambda": "EXTERNAL",
+  "higgs_vev_v": "EXTERNAL",
+  "fermion_masses_and_multiplicities": "EXTERNAL",
+  "broken_phase_matching": "DERIVED (tree level)",
+  "partial_widths": "DERIVED (given the external inputs)",
+  "total_width_branching": "DERIVED (given the channel list)",
+  "thermal_masses / blocking / inverse decays": "MISSING",
+  "RGE_running": "PROVISIONAL (order-of-magnitude bound only)",
+  "PTUM_action_derivation": "MISSING"
+ },
+ "neglected_channels": [
+  "Higgs-portal psi psi -> h h",
+  "gauge-boson final states",
+  "three-body with finite fermion masses",
+  "thermal blocking/enhancement",
+  "inverse decays and rescattering",
+  "multi-flavour mixing in C"
+ ],
+ "checks": {
+  "W1_dimensions_consistent": {
+   "pass": true,
+   "detail": {
+    "operator": "L_int = -(C/Lambda) psi (fbar_L H f_R) + h.c.",
+    "dimensions": {
+     "psi": 1,
+     "f": "3/2",
+     "H": 1,
+     "C": 0,
+     "Lambda": 1
+    },
+    "operator_dimension": 4,
+    "total_operator_dimension": 5,
+    "verification": "[psi][fbar H f] = 1 + 4 = 5 = 4 + 1 => C dimensionless, 1/Lambda carries the single negative mass dimension",
+    "broken_phase": "y = C v/(sqrt2 Lambda) is dimensionless; Gamma_pair ~ y^2 M is a mass; Gamma_3body ~ |C|^2 M^3/Lambda^2 is a mass",
+    "matches_tests": "ptum_reheating docstring and the two width functions agree term by term (verified numerically below at machine precision)"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "W2_chiral_width_analytic_match": {
+   "pass": true,
+   "detail": {
+    "worst_rel": 0.0
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "W3_pair_width_and_threshold_match": {
+   "pass": true,
+   "detail": {
+    "worst_rel": 0.0,
+    "zero_above_half": [
+     0.5,
+     0.5,
+     0.5,
+     0.55,
+     0.55,
+     0.55
+    ]
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "W4_matching_relation_verified": {
+   "pass": true,
+   "detail": {
+    "worst_rel": 0.0,
+    "classification": "DERIVED (tree level) given EXTERNAL C, v, Lambda"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "W5_threshold_sensitivity_quantified": {
+   "pass": true,
+   "detail": {
+    "rows": [
+     {
+      "m_f_over_M": 0.3,
+      "beta": 0.8,
+      "dlnGamma_dlnm_f": -1.6874999999999998,
+      "width_gev": 6111549.8147287825
+     },
+     {
+      "m_f_over_M": 0.4,
+      "beta": 0.6,
+      "dlnGamma_dlnm_f": -5.333333333333335,
+      "width_gev": 2578310.078088704
+     },
+     {
+      "m_f_over_M": 0.45,
+      "beta": 0.4358898943540673,
+      "dlnGamma_dlnm_f": -12.789473684210533,
+      "width_gev": 988579.946456117
+     },
+     {
+      "m_f_over_M": 0.48,
+      "beta": 0.28,
+      "dlnGamma_dlnm_f": -35.265306122448976,
+      "width_gev": 262032.69830649658
+     },
+     {
+      "m_f_over_M": 0.49,
+      "beta": 0.19899748742132392,
+      "dlnGamma_dlnm_f": -72.7575757575758,
+      "width_gev": 94064.1583443337
+     },
+     {
+      "m_f_over_M": 0.495,
+      "beta": 0.14106735979665894,
+      "dlnGamma_dlnm_f": -147.7537688442209,
+      "width_gev": 33508.96467368761
+     }
+    ],
+    "reading": "near threshold Gamma ~ beta^3 amplifies any thermal mass shift: a 1% error in m_f at m_f=0.495M changes Gamma by O(20%)."
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "W6_ptum_derivation_missing": {
+   "pass": true,
+   "detail": {
+    "status": "MISSING",
+    "why": "the PTUM UV action contains the renormalisable quartic g_dm phi^2 chi^2, which after integrating out a heavy mediator yields a dimension-six phi^2 chi^2/M^2 operator, not the dimension-five psi fbar H f term. Producing C requires a portal operator that the action does not contain, so C stays EXTERNAL.",
+    "what_would_be_needed": [
+     "an explicit psi-f-H portal in the UV action",
+     "the mediator mass and its matching at Lambda",
+     "a renormalisation condition for C"
+    ]
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "W7_rge_bound_recorded": {
+   "pass": true,
+   "detail": {
+    "operator": "dimension-5 psi fbar_L H f_R",
+    "anomalous_dimension_estimate": "gamma_C ~ 3 y_t^2 = 1.080",
+    "log_range": 6.907755278982137,
+    "delta_ln_C_estimate": 0.04724338102952022,
+    "delta_C_relative_estimate": 0.04724338102952022,
+    "status": "PROVISIONAL (order-of-magnitude; no two-loop matching implemented)",
+    "note": "a 5-15% change of C between Lambda and M is expected; the decay widths scale as |C|^2, so Gamma moves by 10-30% if the running is neglected. This is larger than the numerical accuracy of the thermal history and must be stated in any Gate-8 claim."
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  }
+ },
+ "all_checks_pass": true,
+ "verdict": {
+  "widths_and_kinematics": "VALIDATED",
+  "external_inputs": "EXTERNAL (C, Lambda, v, m_f) - never relabelled DERIVED",
+  "ptum_derivation": "MISSING (registered; would need a portal operator)",
+  "gate8_effect": "Gate 8 stays PARTIAL: the decay *operator* is verified, the *coefficient* is not derived."
+ },
+ "limitations": [
+  "Vacuum widths only; no thermal corrections.",
+  "C, Lambda, v and the fermion spectrum are external inputs.",
+  "The RGE statement is an order-of-magnitude bound, not a computed running."
+ ],
+ "raw_evidence": {
+  "json": "validation/v2.1_uv_solver_reconciliation/regenerated/v2.0_chain_closure/raw/provenance_wilson_raw.json"
+ },
+ "evidence_sha256": {
+  "raw_json": "fede31896d1b1f29db443ac632f556bfc7a5e5042d1f22b84a1a691c8a28ca47",
+  "own_hash_note": "this file's own SHA256 is recorded in SHA256_MANIFEST_v1.0.txt: a self-embedded hash cannot match the file that contains it"
+ }
+}

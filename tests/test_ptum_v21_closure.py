@@ -174,6 +174,26 @@ def test_previous_evidence_is_untouched():
     assert checked >= 3, "the three tracked v2.0 files must still verify"
 
 
+def test_every_manifest_file_is_tracked():
+    """BOOKKEEPING. The v2.0 failure mode: evidence that exists on disk but was never committed.
+    Every file in the v2.1 manifest must be tracked by git, and no v2.1 artifact may be ignored."""
+    import subprocess
+
+    manifest = (V21 / "SHA256_MANIFEST_v2.1.txt").read_text().splitlines()
+    listed = [line.split(None, 1)[1] for line in manifest
+              if line and not line.startswith("#") and len(line.split(None, 1)) == 2]
+    assert len(listed) >= 30, listed
+    out = subprocess.run(["git", "ls-files", "--full-name", str(V21.relative_to(ROOT))],
+                         cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    tracked = {Path(line) for line in out.split() if line}
+    prefix = V21.relative_to(ROOT)
+    missing = [rel for rel in listed if (prefix / rel) not in tracked]
+    assert not missing, f"listed in the manifest but not tracked: {missing[:5]}"
+    ignored = subprocess.run(["git", "status", "--porcelain", "--ignored", str(V21)],
+                             cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    assert "!! " not in ignored, [ln for ln in ignored.splitlines() if ln.startswith("!! ")][:5]
+
+
 def test_every_v2_1_json_declares_schema_and_boundaries():
     """BOOKKEEPING. No artifact may be added without the schema and boundary block."""
     files = sorted(V21.glob("*.json"))

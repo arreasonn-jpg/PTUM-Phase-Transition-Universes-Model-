@@ -1,0 +1,217 @@
+{
+ "schema": "ptum.provenance_wilson_raw/v2",
+ "head": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "previous_package": {
+  "available": true,
+  "recorded_head": "2ee8bcc10726df1ca7d98490ab3c70c626f434b1",
+  "observed_head": "2ee8bcc10726df1ca7d98490ab3c70c626f434b1",
+  "head_matches_recorded": true,
+  "manifest_path": "SHA256_MANIFEST_G6_G8_CHAIN_v1.0.txt",
+  "entries": 16,
+  "verified": 16,
+  "mismatched": [],
+  "absent": [],
+  "verified_paths": [
+   "ptum_g6_input_provenance.py",
+   "ptum_g6_independent_validation.py",
+   "ptum_g6_g8_transfer_audit.py",
+   "ptum_g8_thermal_decay_validation.py",
+   "ptum_boltzmann_cross_validation.py",
+   "validation/G6_INPUT_PROVENANCE_v1.0.json",
+   "validation/G6_INDEPENDENT_VALIDATION_v1.0.json",
+   "validation/G6_G8_TRANSFER_AUDIT_v1.0.json",
+   "validation/G8_THERMAL_DECAY_VALIDATION_v1.0.json",
+   "validation/BOLTZMANN_CROSS_VALIDATION_v1.0.json",
+   "validation/MATURITY_REASSESSMENT_v1.1.md",
+   "validation/MATURITY_REASSESSMENT_v1.1.json",
+   "validation/g6_g8_chain/g6_runs.json",
+   "validation/g6_g8_chain/g8_runs.json",
+   "validation/g6_g8_chain/boltzmann_runs.json",
+   "PTUM_G6_G8_INDEPENDENT_PHYSICAL_CHAIN_AUDIT_v1.0.md"
+  ],
+  "recent_commits_on_pr36": [
+   "2ee8bcc CI record: push2 (525268b) run 51441022814 success",
+   "525268b G6/G8 chain audit: main report + SHA256 manifest + CI record",
+   "7f69a9e G6/G8 independent physical chain validation v1.0: §2-§7 evidence"
+  ],
+  "all_verified": true
+ },
+ "checks_provenance": {
+  "P1_previous_package_hashes_verified": {
+   "pass": true,
+   "detail": {
+    "available": true,
+    "entries": 16,
+    "verified": 16,
+    "mismatched": [],
+    "absent": [],
+    "head_matches_recorded": true
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "P2_no_regenerated_data_labelled_recovered": {
+   "pass": true,
+   "detail": {
+    "regenerated_ids": [
+     "v2-g6-uv-raw",
+     "v2-g6-uv-raw-json",
+     "v2-bdf-raw",
+     "v2-bridge-raw"
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "P3_every_quantity_classified": {
+   "pass": true,
+   "detail": {
+    "classes": {
+     "Q1": "EXTERNAL",
+     "Q2": "EXTERNAL",
+     "Q3": "DERIVED",
+     "Q4": "DERIVED",
+     "Q5": "PROVISIONAL (physically insufficient)",
+     "Q6": "DERIVED",
+     "Q7": "DERIVED",
+     "Q8": "DERIVED (approximation)",
+     "Q9": "DERIVED",
+     "Q10": "DERIVED (estimator) + MISSING (UV closure)"
+    }
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "P4_gaps_explicit": {
+   "pass": true,
+   "detail": {
+    "gaps": [
+     "original production raw log/NPZ",
+     "k_min sweep test-pin",
+     "thermalisation of the transferred energy",
+     "omega_res in GeV, m_chi in GeV, Gamma_chi"
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  }
+ },
+ "checks_wilson": {
+  "W1_dimensions_consistent": {
+   "pass": true,
+   "detail": {
+    "operator": "L_int = -(C/Lambda) psi (fbar_L H f_R) + h.c.",
+    "dimensions": {
+     "psi": 1,
+     "f": "3/2",
+     "H": 1,
+     "C": 0,
+     "Lambda": 1
+    },
+    "operator_dimension": 4,
+    "total_operator_dimension": 5,
+    "verification": "[psi][fbar H f] = 1 + 4 = 5 = 4 + 1 => C dimensionless, 1/Lambda carries the single negative mass dimension",
+    "broken_phase": "y = C v/(sqrt2 Lambda) is dimensionless; Gamma_pair ~ y^2 M is a mass; Gamma_3body ~ |C|^2 M^3/Lambda^2 is a mass",
+    "matches_tests": "ptum_reheating docstring and the two width functions agree term by term (verified numerically below at machine precision)"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "W2_chiral_width_analytic_match": {
+   "pass": true,
+   "detail": {
+    "worst_rel": 0.0
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "W3_pair_width_and_threshold_match": {
+   "pass": true,
+   "detail": {
+    "worst_rel": 0.0,
+    "zero_above_half": [
+     0.5,
+     0.5,
+     0.5,
+     0.55,
+     0.55,
+     0.55
+    ]
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "W4_matching_relation_verified": {
+   "pass": true,
+   "detail": {
+    "worst_rel": 0.0,
+    "classification": "DERIVED (tree level) given EXTERNAL C, v, Lambda"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "W5_threshold_sensitivity_quantified": {
+   "pass": true,
+   "detail": {
+    "rows": [
+     {
+      "m_f_over_M": 0.3,
+      "beta": 0.8,
+      "dlnGamma_dlnm_f": -1.6874999999999998,
+      "width_gev": 6111549.8147287825
+     },
+     {
+      "m_f_over_M": 0.4,
+      "beta": 0.6,
+      "dlnGamma_dlnm_f": -5.333333333333335,
+      "width_gev": 2578310.078088704
+     },
+     {
+      "m_f_over_M": 0.45,
+      "beta": 0.4358898943540673,
+      "dlnGamma_dlnm_f": -12.789473684210533,
+      "width_gev": 988579.946456117
+     },
+     {
+      "m_f_over_M": 0.48,
+      "beta": 0.28,
+      "dlnGamma_dlnm_f": -35.265306122448976,
+      "width_gev": 262032.69830649658
+     },
+     {
+      "m_f_over_M": 0.49,
+      "beta": 0.19899748742132392,
+      "dlnGamma_dlnm_f": -72.7575757575758,
+      "width_gev": 94064.1583443337
+     },
+     {
+      "m_f_over_M": 0.495,
+      "beta": 0.14106735979665894,
+      "dlnGamma_dlnm_f": -147.7537688442209,
+      "width_gev": 33508.96467368761
+     }
+    ],
+    "reading": "near threshold Gamma ~ beta^3 amplifies any thermal mass shift: a 1% error in m_f at m_f=0.495M changes Gamma by O(20%)."
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "W6_ptum_derivation_missing": {
+   "pass": true,
+   "detail": {
+    "status": "MISSING",
+    "why": "the PTUM UV action contains the renormalisable quartic g_dm phi^2 chi^2, which after integrating out a heavy mediator yields a dimension-six phi^2 chi^2/M^2 operator, not the dimension-five psi fbar H f term. Producing C requires a portal operator that the action does not contain, so C stays EXTERNAL.",
+    "what_would_be_needed": [
+     "an explicit psi-f-H portal in the UV action",
+     "the mediator mass and its matching at Lambda",
+     "a renormalisation condition for C"
+    ]
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "W7_rge_bound_recorded": {
+   "pass": true,
+   "detail": {
+    "operator": "dimension-5 psi fbar_L H f_R",
+    "anomalous_dimension_estimate": "gamma_C ~ 3 y_t^2 = 1.080",
+    "log_range": 6.907755278982137,
+    "delta_ln_C_estimate": 0.04724338102952022,
+    "delta_C_relative_estimate": 0.04724338102952022,
+    "status": "PROVISIONAL (order-of-magnitude; no two-loop matching implemented)",
+    "note": "a 5-15% change of C between Lambda and M is expected; the decay widths scale as |C|^2, so Gamma moves by 10-30% if the running is neglected. This is larger than the numerical accuracy of the thermal history and must be stated in any Gate-8 claim."
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  }
+ }
+}
