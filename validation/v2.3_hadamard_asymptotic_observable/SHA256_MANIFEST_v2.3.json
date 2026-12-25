@@ -1,7 +1,7 @@
 {
  "schema": "ptum.hadamard_asymptotic_observable.manifest/v2.3",
- "generated_utc": "2026-12-25T22:11:04Z",
- "git_head_at_generation": "9cebf9b2a1f3d0bfb4f064592c55220554948455",
+ "generated_utc": "2026-12-25T22:19:19Z",
+ "git_head_at_generation": "b16ea03238dbf32c071ed0e24a56d8d617f33606",
  "boundaries": {
   "gate5": "NOT MET",
   "stage5": "CLOSED",
@@ -40,8 +40,8 @@
   },
   {
    "path": "REGRESSION_AND_CI_v2.3.md",
-   "bytes": 5196,
-   "sha256": "7d6edee9a55e6d0b18e871a8cf17d74ad9ad179b30e3a99df2c629fdaef0b681"
+   "bytes": 5905,
+   "sha256": "ad26167d56e07941f04c7e6709bb330e10730b60890d1fae316cc18a628ad8e6"
   },
   {
    "path": "REPRODUCTION_v2.3.json",
@@ -79,5 +79,5 @@
   "digest_prefix_ok": true,
   "untouched": true
  },
- "manifest_digest_of_hashes": "12ed81dafd8104b8f70a0ad8158fabaa53a6e13a3469a6ee222f4bf04aa66fcd"
+ "manifest_digest_of_hashes": "9231e299d48ef5febbb437c13bdd1eb118105a06cd80ba8f3c31c84022d7331b"
 }

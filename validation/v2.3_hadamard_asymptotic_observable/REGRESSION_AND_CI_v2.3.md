@@ -75,8 +75,15 @@ no push is made if a critical data contradiction appears.
 | item | value |
 |---|---|
 | branch | `arena/df1d29e2-ptum-phase-transition-universe` |
-| workflow | `python-regression` (the only job that runs the suite; other jobs in this workflow are 0-second no-ops) |
-| run | recorded in the final report update below |
+| commit carrying the package | `b16ea03` |
+| run | **51855625553** — `completed` / `success` |
+| `python-regression` job | success (full suite, 572 passed / 1 skipped) |
+| other jobs in the run | `adiabatic-band-convergence-audit`, `detect-bundled-archive`, `latex-build`, `twofield-lattice-classical-convergence`, `lattice-uv-cutoff-audit`, `prethreshold-mode-grid-audit`, `twofield-lattice-classical-smoke`: all success; the four scan/archive jobs are skipped by their own guards, not by this change |
+| earlier runs on the branch | `51847987196` (`46d11d7`) and `51849130079` (`9cebf9b`), both success |
+
+Documentation-only commits after `b16ea03` (this table, the manifest refresh) are covered by the same
+workflow; the last run on the branch is the gate and its id is quoted in the pull request #37
+conversation. Nothing in this package is sealed before that run reports.
 
 ## Data contradictions
 
