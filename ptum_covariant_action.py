@@ -571,3 +571,134 @@ def generation_universal_z2_yukawa_audit(
             "domain_wall_network_evolution_calculated": False,
         },
     }
+
+
+def generation_dependent_z2_texture_audit(
+    yukawa_supports,
+    ptum_supports,
+    generations=3,
+    psi_parity=1,
+):
+    """Enumerate generation-dependent Z2 charges for explicitly supplied textures.
+
+    A support pair (i, j) denotes a nonzero matrix entry connecting generation
+    i of the left-handed multiplet to generation j of the right-handed one.
+    The ordinary Yukawa monomial has parity q_left[i] + q_H + q_right[j].
+    Its PTUM-dressed counterpart has the additional fixed q_psi parity.
+
+    The audit does not invent Yukawa or Wilson-matrix textures. It requires
+    both support maps from the caller and returns only an algebraic charge
+    feasibility result. A shared nonzero support entry is an immediate
+    no-go for q_psi=1, independently of generation-dependent assignments.
+    """
+    operators = {
+        "down": ("Q", "d"),
+        "up": ("Q", "u"),
+        "charged_lepton": ("L", "e"),
+    }
+    if isinstance(generations, bool) or not isinstance(generations, int):
+        raise ValueError("generations must be an integer")
+    if not 1 <= generations <= 3:
+        raise ValueError("generations must be between 1 and 3")
+    if isinstance(psi_parity, bool) or psi_parity not in (0, 1):
+        raise ValueError("psi_parity must be 0 or 1")
+    if not isinstance(yukawa_supports, dict) or set(yukawa_supports) != set(operators):
+        raise ValueError("yukawa_supports must define down, up, and charged_lepton")
+    if not isinstance(ptum_supports, dict) or not set(ptum_supports) <= set(operators):
+        raise ValueError("ptum_supports may define only down, up, charged_lepton")
+
+    def normalize_support(mapping, name):
+        raw = mapping.get(name, ())
+        if isinstance(raw, (str, bytes)):
+            raise ValueError(f"{name} support must be an iterable of index pairs")
+        try:
+            pairs = tuple(tuple(pair) for pair in raw)
+        except TypeError as exc:
+            raise ValueError(f"{name} support must be an iterable of index pairs") from exc
+        normalized = set()
+        for pair in pairs:
+            if len(pair) != 2:
+                raise ValueError(f"{name} support entries must contain two indices")
+            i, j = pair
+            if (
+                isinstance(i, bool) or isinstance(j, bool)
+                or not isinstance(i, int) or not isinstance(j, int)
+                or not 0 <= i < generations or not 0 <= j < generations
+            ):
+                raise ValueError(f"{name} support index is outside the generation range")
+            if (i, j) in normalized:
+                raise ValueError(f"{name} support contains a duplicate entry")
+            normalized.add((i, j))
+        return frozenset(normalized)
+
+    y_support = {name: normalize_support(yukawa_supports, name) for name in operators}
+    c_support = {name: normalize_support(ptum_supports, name) for name in operators}
+    overlap = {
+        name: sorted(y_support[name] & c_support[name])
+        for name in operators
+    }
+
+    ordinary_count = 0
+    simultaneous_count = 0
+    variable_count = 5 * generations + 1
+    for bits in product((0, 1), repeat=variable_count):
+        q_q = bits[0:generations]
+        q_l = bits[generations:2 * generations]
+        q_h = bits[2 * generations]
+        offset = 2 * generations + 1
+        q_u = bits[offset:offset + generations]
+        q_d = bits[offset + generations:offset + 2 * generations]
+        q_e = bits[offset + 2 * generations:offset + 3 * generations]
+        left = {"Q": q_q, "L": q_l}
+        right = {"u": q_u, "d": q_d, "e": q_e}
+
+        ordinary_ok = True
+        for name, (left_name, right_name) in operators.items():
+            for i, j in y_support[name]:
+                if (left[left_name][i] + q_h + right[right_name][j]) % 2:
+                    ordinary_ok = False
+                    break
+            if not ordinary_ok:
+                break
+        if not ordinary_ok:
+            continue
+        ordinary_count += 1
+
+        dressed_ok = True
+        for name, (left_name, right_name) in operators.items():
+            for i, j in c_support[name]:
+                parity = (
+                    psi_parity + left[left_name][i] + q_h + right[right_name][j]
+                ) % 2
+                if parity:
+                    dressed_ok = False
+                    break
+            if not dressed_ok:
+                break
+        if dressed_ok:
+            simultaneous_count += 1
+
+    has_overlap_no_go = psi_parity == 1 and any(overlap.values())
+    return {
+        "scope": "generation_dependent_Z2_explicit_flavour_supports",
+        "generations": generations,
+        "assignments_examined": 2 ** variable_count,
+        "psi_parity": psi_parity,
+        "ordinary_yukawa_invariant_assignment_count": ordinary_count,
+        "simultaneous_invariant_assignment_count": simultaneous_count,
+        "generation_dependent_no_go": ordinary_count > 0 and simultaneous_count == 0,
+        "shared_support_no_go": has_overlap_no_go,
+        "support_overlap": overlap,
+        "yukawa_supports": {name: sorted(values) for name, values in y_support.items()},
+        "ptum_supports": {name: sorted(values) for name, values in c_support.items()},
+        "assumptions": {
+            "H_tilde_has_same_Z2_parity_as_H": True,
+            "all_supplied_nonzero_entries_must_be_invariant": True,
+            "generation_dependent_left_and_right_charges_allowed": True,
+            "yukawa_and_ptum_supports_are_user_supplied": True,
+            "flavour_mixing_constraints_included": False,
+            "spurion_transformations_included": False,
+            "renormalized_thermal_bias_calculated": False,
+            "domain_wall_network_evolution_calculated": False,
+        },
+    }
