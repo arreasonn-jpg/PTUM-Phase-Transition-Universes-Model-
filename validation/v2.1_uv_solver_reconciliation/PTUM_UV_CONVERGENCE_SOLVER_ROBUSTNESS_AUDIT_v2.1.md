@@ -345,7 +345,23 @@ negative result, so none of them is E4 credit. Test and file counts are reported
 
 ### 13.1 CI log
 
-_(appended after the run; the manifest is re-sealed afterwards)_
+| run | head | workflow | result |
+|---|---|---|---|
+| `51833592797` | `98f4728331726e6c4d3166eac4d627ff71d2ef83` | PTUM scientific regression tests | **success** (7 m 17 s) |
+| `51833563259` | `df57be3` | idem | cancelled by the concurrency group when the follow-up commit landed — not a failure |
+
+Run `51833592797` covers the complete evidence set of this package (all 36 manifest files, the
+code, and all 13 v2.1 tests). The commit that appends this table is documentation-only; its own
+run is recorded in the PR body rather than here, so that this document never claims a CI result
+for a commit it cannot contain.
+
+### 13.2 Clean-clone verification
+
+`git clone --depth 1` of this branch into an empty directory, then
+`sha256sum -c SHA256_MANIFEST_v2.1.txt` inside
+`validation/v2.1_uv_solver_reconciliation/`: **36/36 files OK, 0 failures**.
+The manifest is re-sealed after this section was added; it cannot contain its own hash, so the
+manifest's SHA256 is recorded in the PR body and in the commit message, not here.
 
 ---
 
