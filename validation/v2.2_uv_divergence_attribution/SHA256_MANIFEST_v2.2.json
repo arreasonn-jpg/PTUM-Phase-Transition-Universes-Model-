@@ -1,7 +1,7 @@
 {
  "schema": "ptum.uv_divergence_attribution.manifest/v2.2",
- "generated_utc": "2026-12-25T21:06:01Z",
- "git_head_at_generation": "255e35f4514fbb1c8f2d10e50299931b6e7ffae0",
+ "generated_utc": "2026-12-25T21:15:43Z",
+ "git_head_at_generation": "46d11d7d9f3a90590d0b13c9a4cc19f8f9a963a6",
  "boundaries": {
   "gate5": "NOT MET",
   "stage5": "CLOSED",
@@ -40,8 +40,8 @@
   },
   {
    "path": "REGRESSION_AND_CI_v2.2.md",
-   "bytes": 4901,
-   "sha256": "7f8f03ee45cebc00abc0de794ea322d532f9c22fb72bd370c09f276ffe88ec49"
+   "bytes": 5353,
+   "sha256": "03d76e1ea148a236b3105f2aee3f0cbb21723e2287ad50d31f5ab69fc2801ace"
   },
   {
    "path": "REPRODUCTION_v2.2.json",
@@ -102,5 +102,5 @@
   "untouched": true,
   "method": "every digest in the v2.1 text manifest is re-verified here, byte for byte"
  },
- "manifest_digest_of_hashes": "005b0ed7bddfbf5f2959b5094772fd5b5de3eb5e8e0a412d9cd370c525634337"
+ "manifest_digest_of_hashes": "8680509ecdcd1c017b7c33d0742d9d10b2267b31217fac974988cc111739f376"
 }

@@ -68,9 +68,18 @@ Per-script wall times (this machine): `ptum_v22_reproduce.py` 210 s (the `k_max 
 
 ## 5. CI
 
-Pushed on branch `arena/df1d29e2-ptum-phase-transition-universe`. CI status and the run identifier are
-recorded here after the run completes; the manifest is regenerated afterwards so that the sealed
-hashes correspond to the report that CI actually validated. Nothing is sealed before CI is green.
+Pushed on branch `arena/df1d29e2-ptum-phase-transition-universe` at commit `46d11d7`.
+
+| item | value |
+|---|---|
+| workflow run | **51847987196** |
+| job | `python-regression` — **success** |
+| overall conclusion | **success** (8.7 min) |
+| other jobs | `full-waterfall-scan`, `scan-full-grid-convergence`, `class-cobaya-archive-audit` — no failures; `PTUM.zip` archive inventory SKIPPED (not tracked in this tree, reported as SKIPPED rather than as a pass) |
+| previous run (v2.1 head) | 51835056482 — success |
+
+The manifest in this commit was regenerated **after** the CI run, so the sealed hashes correspond to
+the tree that CI validated. Nothing was sealed before CI was green.
 
 ## 6. What is *not* claimed
 
@@ -78,3 +87,4 @@ hashes correspond to the report that CI actually validated. Nothing is sealed be
 * No relic abundance, no `Ω h²` comparison, no fitted parameter.
 * No energy density is quoted: `F5` shows that `ρ_χ` does not converge in the cutoff.
 * No particle number is handed to G8 (branch B, see `G6_G8_PHYSICAL_DECISION_v2.2.json`).
+* PR #36 stays open and unmerged; PR #37 stays a **draft**.
