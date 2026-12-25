@@ -3572,3 +3572,12 @@ The paired full-grid study completed **500/500 integrations**, covered 100 uniqu
 The classical lattice artifact still has five coarse adjacent spatial pairs above the predeclared 2% threshold. The finest five pairs pass, including 128->160 and 160->192; the full coarse-to-fine ladder is therefore not converged. The eight-member phase ensemble remains explicitly classical sensitivity data, not a physical quantum ensemble. The strict-JSON lattice artifact SHA-256 is af7a61fa0c9857d502cb5d60f304f30ef9ba5562b6698bac38788dcd687bfc94.
 
 **Gate interpretation:** this exact-head run independently confirms the previously claimed homogeneous post-threshold Gate 4 grid/tolerance study and adds a fresh 100-row benchmark/control scan. It does not promote Gate 5: the scan is homogeneous and classical, no quantum vacuum seed, renormalized stress/force, quantum backreaction or inhomogeneous waterfall is included. Gate 7 remains NOT MET because the high-scale benchmark has zero quartic rows and the five positive rows are confined to the low-scale classical control. Gate 10 remains PARTIAL because the lattice's full spatial ladder and physical ensemble/continuum criteria remain unmet, and a clean-room build is not established.
+
+
+## 2026-12-25 generation-dependent flavour-texture Z2 audit
+
+The exact binary-charge audit now accepts explicit generation-dependent Yukawa and PTUM coefficient-matrix supports. For each supplied nonzero entry it checks parity using independent generation charges for Q_L, L_L, u_R, d_R and e_R, plus a common Higgs parity and fixed q_psi=1. The search is exhaustive for one to three generations (2^(5n+1) assignments); no Yukawa or Wilson texture is inferred.
+
+A shared nonzero matrix support entry is an immediate no-go: ordinary Yukawa invariance requires q_left[i]+q_H+q_right[j]=0, while the psi-dressed copy requires 1+q_left[i]+q_H+q_right[j]=0 mod 2. Disjoint supports can be charge-feasible in the algebraic audit; that result is not evidence that such textures fit observed fermion masses or CKM/PMNS mixing. Regression controls verify both cases and reject malformed support data.
+
+This closes only the algebraic generation-dependent charge-feasibility question for caller-supplied supports. Physical flavour matrices, spurion dynamics, anomaly constraints for any proposed new symmetry, renormalized finite-temperature bias, and defect-network evolution remain absent. Gate 5 remains **NOT MET**; no gate is promoted.
