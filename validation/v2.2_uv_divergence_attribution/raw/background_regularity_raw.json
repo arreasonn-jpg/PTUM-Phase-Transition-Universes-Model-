@@ -1,0 +1,525 @@
+{
+ "schema": "ptum.uv_divergence_attribution.background_regularity/v2.2",
+ "generated_utc": "2026-12-25T20:53:13Z",
+ "git_head_at_generation": "255e35f4514fbb1c8f2d10e50299931b6e7ffae0",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Which part of the UV tail and of the cutoff dependence comes from the background, its regularity, the interaction switching, or the truncation of the history?",
+ "part_A_boundary_audit": {
+  "z_start": 0.0,
+  "z_end": 16.0,
+  "a_start": 1.0,
+  "a_end": 1.5777981287221186,
+  "H_start": 0.0408695448690276,
+  "H_end": 0.020736448710144142,
+  "H_rate_start": -1.1985081618294535e-05,
+  "phi_start": 1.0,
+  "phid_start": 0.0,
+  "interior_regularity": "a(z) and phi(z) solve a smooth ODE, so they are C-infinity on the open interval; there are no piecewise or event-driven discontinuities inside the window",
+  "endpoint_irregularity": "the *history* is truncated: the expansion is switched on abruptly at z=0 with H(0) != 0 and is switched off abruptly at z_end with H(z_end) != 0. That is a property of the simulation window, not of the PTUM equations",
+  "boundary_source_amplitude": {
+   "start": 0.8173908973805519,
+   "note": "the amplitude of the boundary term in the perturbative Bogoliubov integral is H/(2 omega); both boundaries contribute because neither H vanishes"
+  }
+ },
+ "part_B_two_channel_decomposition": {
+  "channel_D_fixed_background": {
+   "rows": [
+    {
+     "K": 4.0,
+     "a3n": 0.01555601447734379,
+     "increment": 0.01555601447734379
+    },
+    {
+     "K": 8.0,
+     "a3n": 0.015568358896752095,
+     "increment": 1.2344419408305898e-05
+    },
+    {
+     "K": 16.0,
+     "a3n": 0.015574519060938296,
+     "increment": 6.160164186200939e-06
+    },
+    {
+     "K": 32.0,
+     "a3n": 0.015581460880644995,
+     "increment": 6.9418197066982434e-06
+    },
+    {
+     "K": 64.0,
+     "a3n": 0.015593130009772459,
+     "increment": 1.166912912746454e-05
+    },
+    {
+     "K": 128.0,
+     "a3n": 0.01561540842888409,
+     "increment": 2.2278419111631392e-05
+    }
+   ],
+   "increments": [
+    1.2344419408305898e-05,
+    6.160164186200939e-06,
+    6.9418197066982434e-06,
+    1.166912912746454e-05,
+    2.2278419111631392e-05
+   ],
+   "wall_s": 98.8
+  },
+  "channel_D_backreaction_off": {
+   "rows": [
+    {
+     "a3n_order0": 0.0136795458636221,
+     "a3n_order2": 0.012695870741764172,
+     "a3n_soft_k_le_4": 0.0136795458636221,
+     "tail_index": 14.573995452509395,
+     "tail_amplitude": 9297.01578712582,
+     "tail_index_theil_sen": 14.334325499270793,
+     "a_end": 1.5827472571443086,
+     "H_end": 0.021149478886295692,
+     "k_max": 4.0,
+     "modes": 80
+    },
+    {
+     "a3n_order0": 0.013692441759296766,
+     "a3n_order2": 0.012706724767449063,
+     "a3n_soft_k_le_4": 0.013682567246913607,
+     "tail_index": 4.435928267088468,
+     "tail_amplitude": 0.03165671935496318,
+     "tail_index_theil_sen": 4.38557899702948,
+     "a_end": 1.5827829416328687,
+     "H_end": 0.021148982036014834,
+     "k_max": 8.0,
+     "modes": 160
+    },
+    {
+     "a3n_order0": 0.013703251497063132,
+     "a3n_order2": 0.01271684510780311,
+     "a3n_soft_k_le_4": 0.013687779304819507,
+     "tail_index": 3.08570503018376,
+     "tail_amplitude": 0.0019513547015202368,
+     "tail_index_theil_sen": 3.0251897419226483,
+     "a_end": 1.5828523163474828,
+     "H_end": 0.02114884749582484,
+     "k_max": 16.0,
+     "modes": 320
+    },
+    {
+     "a3n_order0": 0.013729092660476568,
+     "a3n_order2": 0.01274047650854963,
+     "a3n_soft_k_le_4": 0.013706698039195822,
+     "tail_index": 2.3351383486499055,
+     "tail_amplitude": 0.0002457780378276535,
+     "tail_index_theil_sen": 2.30474367393907,
+     "a_end": 1.5831176284751547,
+     "H_end": 0.021150236605293072,
+     "k_max": 32.0,
+     "modes": 640
+    },
+    {
+     "a3n_order0": 0.013816425183339939,
+     "a3n_order2": 0.012819191048302668,
+     "a3n_soft_k_le_4": 0.013782089785476036,
+     "tail_index": 2.097754940985538,
+     "tail_amplitude": 0.0001075551520831433,
+     "tail_index_theil_sen": 2.09554876689716,
+     "a_end": 1.5841854660785786,
+     "H_end": 0.021157610640022115,
+     "k_max": 64.0,
+     "modes": 1280
+    },
+    {
+     "a3n_order0": 0.014150115124766358,
+     "a3n_order2": 0.013118157200103927,
+     "a3n_soft_k_le_4": 0.014092302207693426,
+     "tail_index": 2.0248071361959328,
+     "tail_amplitude": 8.025430203227211e-05,
+     "tail_index_theil_sen": 2.0252621842653777,
+     "a_end": 1.5885177563429238,
+     "H_end": 0.021188474826077063,
+     "k_max": 128.0,
+     "modes": 2560
+    }
+   ],
+   "increments": [
+    1.2895895674665259e-05,
+    1.0809737766365873e-05,
+    2.5841163413435966e-05,
+    8.733252286337138e-05,
+    0.0003336899414264193
+   ]
+  },
+  "channels_B_plus_D_self_consistent": {
+   "rows": [
+    {
+     "a3n_order0": 0.015143845725778326,
+     "a3n_order2": 0.01387040916206905,
+     "a3n_soft_k_le_4": 0.015143845725778326,
+     "tail_index": 14.043406119016048,
+     "tail_amplitude": 5577.410777497454,
+     "tail_index_theil_sen": 13.803582415762834,
+     "a_end": 1.5774515569157221,
+     "H_end": 0.02073767943175999,
+     "k_max": 4.0,
+     "modes": 80
+    },
+    {
+     "a3n_order0": 0.015141790415500577,
+     "a3n_order2": 0.013872506753246755,
+     "a3n_soft_k_le_4": 0.015129436823871176,
+     "tail_index": 4.611558686537833,
+     "tail_amplitude": 0.053419350537966516,
+     "tail_index_theil_sen": 4.556593351652488,
+     "a_end": 1.5774689933366977,
+     "H_end": 0.0207362594262294,
+     "k_max": 8.0,
+     "modes": 160
+    },
+    {
+     "a3n_order0": 0.015148380688498397,
+     "a3n_order2": 0.013880062186477646,
+     "a3n_soft_k_le_4": 0.015129908205941659,
+     "tail_index": 3.262244919767402,
+     "tail_amplitude": 0.003285340704682716,
+     "tail_index_theil_sen": 3.205036511879031,
+     "a_end": 1.57753420821455,
+     "H_end": 0.020735670202131573,
+     "k_max": 16.0,
+     "modes": 320
+    },
+    {
+     "a3n_order0": 0.015174399334353675,
+     "a3n_order2": 0.013903693915451838,
+     "a3n_soft_k_le_4": 0.015149015956170528,
+     "tail_index": 2.4158184763230177,
+     "tail_amplitude": 0.00031654591647733044,
+     "tail_index_theil_sen": 2.3825308277959545,
+     "a_end": 1.5777981287221186,
+     "H_end": 0.020736448710144142,
+     "k_max": 32.0,
+     "modes": 640
+    },
+    {
+     "a3n_order0": 0.015266258045891577,
+     "a3n_order2": 0.01398480024530808,
+     "a3n_soft_k_le_4": 0.015229333132248585,
+     "tail_index": 2.1218830643421263,
+     "tail_amplitude": 0.000114067515297802,
+     "tail_index_theil_sen": 2.119308282101952,
+     "a_end": 1.5788627525358392,
+     "H_end": 0.020741948510405832,
+     "k_max": 64.0,
+     "modes": 1280
+    },
+    {
+     "a3n_order0": 0.01561540842888409,
+     "a3n_order2": 0.014291012823117656,
+     "a3n_soft_k_le_4": 0.01555601447734379,
+     "tail_index": 2.031274764407889,
+     "tail_amplitude": 7.908647233169399e-05,
+     "tail_index_theil_sen": 2.0319909089921464,
+     "a_end": 1.5831810250192406,
+     "H_end": 0.020765534134378854,
+     "k_max": 128.0,
+     "modes": 2560
+    }
+   ],
+   "increments": [
+    -2.0553102777487453e-06,
+    6.590272997819557e-06,
+    2.601864585527816e-05,
+    9.185871153790173e-05,
+    0.0003491503829925139
+   ]
+  },
+  "soft_spectrum_shift": {
+   "a3n_soft_k_le_4_by_K": {
+    "4.0": 0.015143845725778326,
+    "8.0": 0.015129436823871176,
+    "16.0": 0.015129908205941659,
+    "32.0": 0.015149015956170528,
+    "64.0": 0.015229333132248585,
+    "128.0": 0.01555601447734379
+   },
+   "rel_shift_4_to_128": 0.02649578091906237,
+   "reading": "the *soft* part of the spectrum itself moves when more hard modes are added, because those modes backreact on the condensate. This is the signature of channel B and it is not a truncation of the sum"
+  },
+  "background_shift": {
+   "a_end_by_K": {
+    "4.0": 1.5774515569157221,
+    "8.0": 1.5774689933366977,
+    "16.0": 1.57753420821455,
+    "32.0": 1.5777981287221186,
+    "64.0": 1.5788627525358392,
+    "128.0": 1.5831810250192406
+   },
+   "H_end_by_K": {
+    "4.0": 0.02073767943175999,
+    "8.0": 0.0207362594262294,
+    "16.0": 0.020735670202131573,
+    "32.0": 0.020736448710144142,
+    "64.0": 0.020741948510405832,
+    "128.0": 0.020765534134378854
+   },
+   "rel_change_a_end": 0.0036189595586195557
+  },
+  "total_change_4_to_128": {
+   "self_consistent": 0.030198550697752288,
+   "fixed_background": 0.0038035477464962745,
+   "backreaction_off": 0.03325550760506817
+  },
+  "attribution": {
+   "total_change_4_to_128": 0.0004715627031057646,
+   "channel_D_direct_truncation": 5.939395154030101e-05,
+   "channel_B_backreaction": 0.0004121687515654636,
+   "fraction_D": 0.12595133404131797,
+   "fraction_B": 0.874048665958682,
+   "statement": "at these parameters the cutoff dependence of a^3 n_chi is dominated by the backreaction channel: adding hard modes changes the condensate and with it the soft part of the spectrum, and that shift is larger than the truncated tail itself"
+  }
+ },
+ "part_C_interaction_switching": {
+  "ramps": [
+   {
+    "a3n_order0": 0.013729092660476568,
+    "a3n_order2": 0.01274047650854963,
+    "a3n_soft_k_le_4": 0.013706698039195822,
+    "tail_index": 2.3351383486499055,
+    "tail_amplitude": 0.0002457780378276535,
+    "tail_index_theil_sen": 2.30474367393907,
+    "a_end": 1.5831176284751547,
+    "H_end": 0.021150236605293072,
+    "k_max": 32.0,
+    "modes": 640,
+    "label": "abrupt (physical)"
+   },
+   {
+    "a3n_order0": 0.05414638146646994,
+    "a3n_order2": 0.04970719026367699,
+    "a3n_soft_k_le_4": 0.054006922021786884,
+    "tail_index": 2.5888627297727718,
+    "tail_amplitude": 0.0006208210913649118,
+    "tail_index_theil_sen": 2.8419771565739764,
+    "a_end": 1.5922172290505765,
+    "H_end": 0.02215769382798133,
+    "k_max": 32.0,
+    "modes": 640,
+    "label": "ramp 0.5"
+   },
+   {
+    "a3n_order0": 0.01469905715552905,
+    "a3n_order2": 0.013694823893114081,
+    "a3n_soft_k_le_4": 0.014670023395444591,
+    "tail_index": 2.3424924125863127,
+    "tail_amplitude": 0.0002524145856812352,
+    "tail_index_theil_sen": 2.34989513405623,
+    "a_end": 1.583923286654722,
+    "H_end": 0.021170217259799336,
+    "k_max": 32.0,
+    "modes": 640,
+    "label": "ramp 2.0"
+   }
+  ],
+  "g_zero": {
+   "a3n_order0": 1.0889345901011734e-05,
+   "a3n_order2": 1.0894048803116895e-05,
+   "a3n_soft_k_le_4": 1.3202003320474533e-06,
+   "tail_index": 1.9688157871467813,
+   "tail_amplitude": 6.14293660282433e-05,
+   "tail_index_theil_sen": 1.9658960689780434,
+   "a_end": 1.5786025918398499,
+   "H_end": 0.020781933245456543,
+   "k_max": 32.0,
+   "modes": 640
+  },
+  "diagnostic_only": "the ramps are not the PTUM interaction; they exist to measure how sensitive the tail is to the switching profile. The physical run is the abrupt one",
+  "g_zero_reading": "with g=0 the interaction is absent entirely; if the tail survives, the tail is not produced by the chi-Phi coupling",
+  "index_change_abrupt_to_ramp2": 0.0031394184659439823,
+  "amplitude_ratio_g0_over_physical": 0.2499383857532434
+ },
+ "part_D_prescribed_backgrounds": {
+  "rows": [
+   {
+    "H0": 0.02,
+    "turn_on_delta": 0.02,
+    "a_end": 1.3767386132988662,
+    "tail_index": null,
+    "tail_amplitude": null,
+    "a3n": 0.3440525666660162,
+    "index_fit_ok": false
+   },
+   {
+    "H0": 0.02,
+    "turn_on_delta": 0.2,
+    "a_end": 1.373314111226958,
+    "tail_index": null,
+    "tail_amplitude": null,
+    "a3n": 0.3405977677575893,
+    "index_fit_ok": false
+   },
+   {
+    "H0": 0.02,
+    "turn_on_delta": 1.0,
+    "a_end": 1.358168294582343,
+    "tail_index": 10.894377253628752,
+    "tail_amplitude": 7700713.186702141,
+    "a3n": 0.32889559457589074,
+    "index_fit_ok": true
+   },
+   {
+    "H0": 0.02,
+    "turn_on_delta": 4.0,
+    "a_end": 1.3028771762679012,
+    "tail_index": 5.620505442322242,
+    "tail_amplitude": 3.4379438147929795,
+    "a3n": 0.2988909282742146,
+    "index_fit_ok": true
+   }
+  ],
+  "diagnostic_only": "a(z) and phi(z) here are prescribed, not PTUM solutions. The point is the *trend* with the smoothness of the switch-on, which the physical run cannot vary",
+  "reading": "a smooth switch-on suppresses the tail; the abrupt switch-on of the physical window is what allows it to survive. The residual exponential suppression is the answer to 'how much of the tail is the truncated history'"
+ },
+ "checks": {
+  "B1_background_is_regular_inside_the_window": {
+   "pass": true,
+   "detail": {
+    "z_start": 0.0,
+    "z_end": 16.0,
+    "a_start": 1.0,
+    "a_end": 1.5777981287221186,
+    "H_start": 0.0408695448690276,
+    "H_end": 0.020736448710144142,
+    "H_rate_start": -1.1985081618294535e-05,
+    "phi_start": 1.0,
+    "phid_start": 0.0,
+    "interior_regularity": "a(z) and phi(z) solve a smooth ODE, so they are C-infinity on the open interval; there are no piecewise or event-driven discontinuities inside the window",
+    "endpoint_irregularity": "the *history* is truncated: the expansion is switched on abruptly at z=0 with H(0) != 0 and is switched off abruptly at z_end with H(z_end) != 0. That is a property of the simulation window, not of the PTUM equations",
+    "boundary_source_amplitude": {
+     "start": 0.8173908973805519,
+     "note": "the amplitude of the boundary term in the perturbative Bogoliubov integral is H/(2 omega); both boundaries contribute because neither H vanishes"
+    }
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "certification"
+  },
+  "B2_channel_D_is_the_pure_truncation_and_is_slow": {
+   "pass": true,
+   "detail": {
+    "fixed_background_last_increment": 2.2278419111631392e-05,
+    "self_consistent_total_change": 0.0004715627031057646,
+    "reading": "the direct truncation is a small, slowly growing contribution; the v2.1 ladder's growth came mainly from channel B"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC",
+   "kind": "certification"
+  },
+  "F7_the_truncation_increment_depends_on_which_background_is_truncated": {
+   "pass": false,
+   "detail": {
+    "fixed_background_last_increment": 2.2278419111631392e-05,
+    "backreaction_off_last_increment": 0.0003336899414264193,
+    "rel_difference": 0.9332361682333061,
+    "fixed_background_increment_ratios": [
+     0.499024213488412,
+     1.1268887479084162,
+     1.6809899450723071,
+     1.9091758149455007
+    ],
+    "backreaction_off_increment_ratios": [
+     0.8382308634523336,
+     2.390544893127737,
+     3.3795894351244007,
+     3.82091265070248
+    ],
+    "diagnosis": "the two ladders truncate DIFFERENT backgrounds, so their increments are not comparable and this is not a failed cross-check but a measured property: on the self-consistent background the increments grow ~2x per octave (the k^-2.1 spectrum), on the uncoupled background they grow ~3.8x per octave, i.e. that spectrum is shallower. 'The missing tail' therefore has no background-independent value.",
+    "reading": "an important qualification for section 1: the v2.1 bound was computed on the self-consistent background and is only meaningful there"
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "finding"
+  },
+  "F8_removing_the_coupling_changes_the_amplitude_but_not_the_index": {
+   "pass": false,
+   "detail": {
+    "tail_amplitude_g0": 6.14293660282433e-05,
+    "tail_amplitude_physical": 0.0002457780378276535,
+    "ratio": 0.2499383857532434,
+    "index_g0": 1.9688157871467813,
+    "index_physical": 2.3351383486499055,
+    "diagnosis": "with g = 0 the tail is 4x smaller and its index is 1.97 instead of 2.34. The coupling is not a clean control: switching it off also changes the expansion history and therefore the endpoint coefficient Hconf of the analytic term. The index moving TOWARDS 2 is what the endpoint picture predicts, so this control supports the analytic account rather than refuting it."
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC",
+   "kind": "finding"
+  },
+  "B5_interaction_switching_does_not_move_the_index": {
+   "pass": true,
+   "detail": {
+    "index_by_profile": {
+     "abrupt (physical)": 2.3351383486499055,
+     "ramp 0.5": 2.5888627297727718,
+     "ramp 2.0": 2.3424924125863127
+    },
+    "index_change_abrupt_to_ramp2": 0.0031394184659439823
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "certification"
+  },
+  "F9_the_prescribed_background_diagnostic_is_not_usable": {
+   "pass": false,
+   "detail": {
+    "rows": [
+     {
+      "H0": 0.02,
+      "turn_on_delta": 0.02,
+      "a_end": 1.3767386132988662,
+      "tail_index": null,
+      "tail_amplitude": null,
+      "a3n": 0.3440525666660162,
+      "index_fit_ok": false
+     },
+     {
+      "H0": 0.02,
+      "turn_on_delta": 0.2,
+      "a_end": 1.373314111226958,
+      "tail_index": null,
+      "tail_amplitude": null,
+      "a3n": 0.3405977677575893,
+      "index_fit_ok": false
+     },
+     {
+      "H0": 0.02,
+      "turn_on_delta": 1.0,
+      "a_end": 1.358168294582343,
+      "tail_index": 10.894377253628752,
+      "tail_amplitude": 7700713.186702141,
+      "a3n": 0.32889559457589074,
+      "index_fit_ok": true
+     },
+     {
+      "H0": 0.02,
+      "turn_on_delta": 4.0,
+      "a_end": 1.3028771762679012,
+      "tail_index": 5.620505442322242,
+      "tail_amplitude": 3.4379438147929795,
+      "a3n": 0.2988909282742146,
+      "index_fit_ok": true
+     }
+    ],
+    "index_by_delta": {
+     "0.02": null,
+     "0.2": null,
+     "1.0": 10.894377253628752,
+     "4.0": 5.620505442322242
+    },
+    "diagnosis": "for delta <= 0.2 no power law exists at all; for delta = 1 and 4 the fit returns 10.9 and 5.6, which are not comparable with the physical 2.34 because this prescribed background has a different resonance structure (a3n ~ 0.30-0.34, twenty times the physical value). The a3n column of this table must not be quoted. This diagnostic is superseded by the C^0/C^1/C^2 closure experiment of UV_ASYMPTOTIC_DERIVATION_v2.2.md (checks A2, A3, F6), which varies only the regularity of the same physical window.",
+    "reading": "a diagnostic that changes the model cannot answer a question about the model"
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "finding"
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": false
+}

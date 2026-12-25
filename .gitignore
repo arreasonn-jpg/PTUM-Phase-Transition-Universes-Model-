@@ -65,3 +65,5 @@ ptum_lattice_uv_cutoff_audit.json
 # tests/test_ptum_v21_closure.py::test_every_manifest_file_is_tracked.
 !validation/v2.1_uv_solver_reconciliation/**/*.json
 !validation/v2.1_uv_solver_reconciliation/**/*.npz
+!validation/v2.2_uv_divergence_attribution/**/*.json
+!validation/v2.2_uv_divergence_attribution/**/*.txt

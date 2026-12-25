@@ -1,0 +1,575 @@
+{
+ "schema": "ptum.uv_divergence_attribution.reproduction/v2.2",
+ "generated_utc": "2026-12-25T20:18:04Z",
+ "git_head_at_generation": "255e35f4514fbb1c8f2d10e50299931b6e7ffae0",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Do the v2.1 UV numbers reproduce independently?",
+ "reproduces": "validation/v2.1_uv_solver_reconciliation/ (immutable; read only)",
+ "manifest": {
+  "files_listed": 36,
+  "verified_ok": 36,
+  "mismatches": [],
+  "pass": true
+ },
+ "thresholds": {
+  "artifact_sha256": "ace02092a833108e51e1870589ae3aa07011c54a7632db1b2e5b880887ca398e",
+  "recomputed_from_live_module": "ace02092a833108e51e1870589ae3aa07011c54a7632db1b2e5b880887ca398e",
+  "expected": "ace02092a833108e51e1870589ae3aa07011c54a7632db1b2e5b880887ca398e",
+  "thresholds": {
+   "uv_cutoff_rel": 0.02,
+   "grid_dk_rel": 0.02,
+   "ir_kmin_rel": 0.01,
+   "tail_fraction": 0.01,
+   "wronskian_abs": 1e-06,
+   "identity_improvement": 100.0,
+   "adiabatic_validity_rel": 0.5,
+   "tail_index_change": 0.01,
+   "a3n_tolerance_rel": 1e-05
+  },
+  "all_three_agree": true
+ },
+ "refit_from_v21_raw": {
+  "kmax16_order0": {
+   "ok": true,
+   "power_law_index_p": 3.308165671356228,
+   "power_law_index_p_theil_sen": 3.3009095920667644,
+   "amplitude": 0.0036957298390007227,
+   "window": [
+    8.0,
+    16.0
+   ],
+   "n_points": 160,
+   "max_log_residual": 0.18629764365753942,
+   "rms_log_residual": 0.07021906973995713,
+   "integrability": "integrable (p > 3)"
+  },
+  "kmax16_order2": {
+   "ok": true,
+   "power_law_index_p": 3.2872332176091033,
+   "power_law_index_p_theil_sen": 3.2866625050579668,
+   "amplitude": 0.0034923628168999406,
+   "window": [
+    8.0,
+    16.0
+   ],
+   "n_points": 160,
+   "max_log_residual": 0.19475011287457455,
+   "rms_log_residual": 0.07041051949263266,
+   "integrability": "integrable (p > 3)"
+  },
+  "kmax32_order0": {
+   "ok": true,
+   "power_law_index_p": 2.1510067355847844,
+   "power_law_index_p_theil_sen": 2.117867081147975,
+   "amplitude": 0.0001465655176690227,
+   "window": [
+    16.0,
+    32.0
+   ],
+   "n_points": 321,
+   "max_log_residual": 0.11224848944429233,
+   "rms_log_residual": 0.04037559552015074,
+   "integrability": "non-integrable (p <= 3): the mode sum diverges"
+  },
+  "kmax32_order2": {
+   "ok": true,
+   "power_law_index_p": 2.150215263729629,
+   "power_law_index_p_theil_sen": 2.117135027876334,
+   "amplitude": 0.00014617831186992502,
+   "window": [
+    16.0,
+    32.0
+   ],
+   "n_points": 321,
+   "max_log_residual": 0.11174297965696312,
+   "rms_log_residual": 0.0403074931172285,
+   "integrability": "non-integrable (p <= 3): the mode sum diverges"
+  },
+  "kmax64_order0": {
+   "ok": true,
+   "power_law_index_p": 2.1042719069603497,
+   "power_law_index_p_theil_sen": 2.1011528167417057,
+   "amplitude": 0.00010698808807783505,
+   "window": [
+    32.0,
+    64.0
+   ],
+   "n_points": 641,
+   "max_log_residual": 0.03587943220712475,
+   "rms_log_residual": 0.01609750818893377,
+   "integrability": "non-integrable (p <= 3): the mode sum diverges",
+   "c_min_k2_n": 6.875890650003712e-05
+  },
+  "kmax64_order2": {
+   "ok": true,
+   "power_law_index_p": 2.1042621169658813,
+   "power_law_index_p_theil_sen": 2.101139339302633,
+   "amplitude": 0.00010698390773243414,
+   "window": [
+    32.0,
+    64.0
+   ],
+   "n_points": 641,
+   "max_log_residual": 0.0358763464013343,
+   "rms_log_residual": 0.0160970460084898,
+   "integrability": "non-integrable (p <= 3): the mode sum diverges",
+   "c_min_k2_n": 6.875894053157028e-05
+  }
+ },
+ "fresh_runs": {
+  "4.0": {
+   "k_max": 4.0,
+   "dk": 0.05,
+   "modes": 80,
+   "a3n_order0": 0.015143845725778326,
+   "a3n_order2": 0.01387040916206905,
+   "tail_index_order0": 14.043406119016048,
+   "tail_index_order2": 15.08973022303256,
+   "tail_amplitude_order0": 5577.410777497454,
+   "wall_s": 0.2
+  },
+  "64.0": {
+   "k_max": 64.0,
+   "dk": 0.05,
+   "modes": 1280,
+   "a3n_order0": 0.015266258045891577,
+   "a3n_order2": 0.01398480024530808,
+   "tail_index_order0": 2.1218830643421263,
+   "tail_index_order2": 2.121873369159601,
+   "tail_amplitude_order0": 0.000114067515297802,
+   "wall_s": 12.0
+  },
+  "128.0": {
+   "k_max": 128.0,
+   "dk": 0.05,
+   "modes": 2560,
+   "a3n_order0": 0.01561540842888409,
+   "a3n_order2": 0.014291012823117656,
+   "tail_index_order0": 2.031274764407889,
+   "tail_index_order2": 2.0312748758663055,
+   "tail_amplitude_order0": 7.908647233169399e-05,
+   "wall_s": 93.6,
+   "c_min_k2_n_64_128": 6.257913420289031e-05,
+   "fit_64_128": {
+    "ok": true,
+    "power_law_index_p": 2.031274764407889,
+    "power_law_index_p_theil_sen": 2.0319909089921464,
+    "amplitude": 7.908647233169399e-05,
+    "window": [
+     64.0,
+     128.0
+    ],
+    "n_points": 1281,
+    "max_log_residual": 0.09077693335316539,
+    "rms_log_residual": 0.060767003401896086,
+    "integrability": "non-integrable (p <= 3): the mode sum diverges"
+   },
+   "fit_32_64": {
+    "ok": true,
+    "power_law_index_p": 2.121662125681779,
+    "power_law_index_p_theil_sen": 2.1193887144433705,
+    "amplitude": 0.00011476452611297427,
+    "window": [
+     32.0,
+     64.0
+    ],
+    "n_points": 641,
+    "max_log_residual": 0.09296050654636545,
+    "rms_log_residual": 0.06127818644702739,
+    "integrability": "non-integrable (p <= 3): the mode sum diverges"
+   },
+   "n_at_128": 4.049067969802422e-09
+  }
+ },
+ "kmax128": {
+  "predicted_bound_beyond_kmax64": 0.004401148811129445,
+  "measured_increment_64_to_128": 0.0003491503829925139,
+  "measured_over_predicted": 0.07933164679858055,
+  "a3n_64": 0.015266258045891577,
+  "a3n_128": 0.01561540842888409,
+  "rel_increase": 0.0223593500344624,
+  "reading": "v2.1 could only certify 'at least this much more'. The measured increment is the first direct test of that bound",
+  "fixed_background_truncation": {
+   "rows": [
+    {
+     "K": 4.0,
+     "a3n": 0.01555601447734379,
+     "increment": 0.01555601447734379
+    },
+    {
+     "K": 8.0,
+     "a3n": 0.015568358896752095,
+     "increment": 1.2344419408305898e-05
+    },
+    {
+     "K": 16.0,
+     "a3n": 0.015574519060938296,
+     "increment": 6.160164186200939e-06
+    },
+    {
+     "K": 32.0,
+     "a3n": 0.015581460880644995,
+     "increment": 6.9418197066982434e-06
+    },
+    {
+     "K": 64.0,
+     "a3n": 0.015593130009772459,
+     "increment": 1.166912912746454e-05
+    },
+    {
+     "K": 128.0,
+     "a3n": 0.01561540842888409,
+     "increment": 2.2278419111631392e-05
+    }
+   ],
+   "increment_ratios": [
+    0.499024213488412,
+    1.1268887479084162,
+    1.6809899450723071,
+    1.9091758149455007
+   ],
+   "p_effective_from_increments": 2.1559495443541965,
+   "reading": "with ONE background for every K, the per-octave increments grow by ~2 per octave, i.e. exactly the fitted k^-2.1 spectrum: the tail is internally consistent"
+  },
+  "self_consistent_ladder_from_v21": {
+   "a3n": [
+    0.013844048829199419,
+    0.015143845082056063,
+    0.015141782866054932,
+    0.01514843287290684,
+    0.015174972504307754,
+    0.015266319994334579
+   ],
+   "increments": [
+    0.0012997962528566442,
+    -2.0622160011307678e-06,
+    6.6500068519083355e-06,
+    2.6539631400913227e-05,
+    9.134749002682498e-05
+   ],
+   "increment_ratios": [
+    -3.2246897746220378,
+    3.9909179030841475,
+    3.441927608070763
+   ],
+   "reading": "the v2.1 ladder let each k_max re-evolve the background, so its per-octave increments grow by ~3.8, far faster than the spectrum itself. The cutoff dependence in v2.1 therefore mixed the direct truncation with a background/backreaction channel - attributed in §4"
+  }
+ },
+ "grid_reproduction": {
+  "rows": [
+   {
+    "dk": 0.19875000000000004,
+    "modes": 41,
+    "a3n_order0": 0.015089189129394168
+   },
+   {
+    "dk": 0.05,
+    "modes": 160,
+    "a3n_order0": 0.015141790415500577
+   }
+  ],
+  "v21": {
+   "0.19875000000000004": 0.015089182013220405,
+   "0.099375": 0.015131338875617208,
+   "0.05": 0.015141782866054932,
+   "0.02500000000000001": 0.015144433336191363
+  },
+  "rel_differences": {
+   "0.199": 4.7160743377787454e-07,
+   "0.050": 4.98583419652153e-07
+  }
+ },
+ "producer_crosscheck": {
+  "audit_a3n": 0.015143845725778326,
+  "producer_a3n": 0.01514384508205597,
+  "rel_difference": 4.25071919197732e-08,
+  "producer_wronskian": 1.2579652342026293e-07
+ },
+ "checks": {
+  "R1_v21_manifest_verifies": {
+   "pass": true,
+   "detail": {
+    "files_listed": 36,
+    "verified_ok": 36,
+    "mismatches": [],
+    "pass": true
+   },
+   "independence_class": "BOOKKEEPING"
+  },
+  "R2_thresholds_unchanged": {
+   "pass": true,
+   "detail": {
+    "artifact_sha256": "ace02092a833108e51e1870589ae3aa07011c54a7632db1b2e5b880887ca398e",
+    "recomputed_from_live_module": "ace02092a833108e51e1870589ae3aa07011c54a7632db1b2e5b880887ca398e",
+    "expected": "ace02092a833108e51e1870589ae3aa07011c54a7632db1b2e5b880887ca398e",
+    "thresholds": {
+     "uv_cutoff_rel": 0.02,
+     "grid_dk_rel": 0.02,
+     "ir_kmin_rel": 0.01,
+     "tail_fraction": 0.01,
+     "wronskian_abs": 1e-06,
+     "identity_improvement": 100.0,
+     "adiabatic_validity_rel": 0.5,
+     "tail_index_change": 0.01,
+     "a3n_tolerance_rel": 1e-05
+    },
+    "all_three_agree": true
+   },
+   "independence_class": "BOOKKEEPING"
+  },
+  "R3_v21_tail_index_and_bound_reproduce": {
+   "pass": true,
+   "detail": {
+    "v21_index": {
+     "order0": 2.1042719069603497,
+     "order2": 2.1042621169658813
+    },
+    "refit": {
+     "order0": 2.1042719069603497,
+     "order2": 2.1042621169658813
+    },
+    "theil_sen": {
+     "order0": 2.1011528167417057,
+     "order2": 2.101139339302633
+    },
+    "c_min_k2_n": 6.875890650003712e-05,
+    "c_note": "the two bounds differ at the 1e-4 level because v2.1 evaluated the minimum on 1281 uniform points while its ladder used 1280: the certified bound is a sampling-dependent minimum and is quoted with that caveat",
+    "rel_differences": {
+     "order0": 0.0,
+     "order2": 0.0,
+     "c_lower_bound": 0.00013151001066035256
+    }
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "R4_v21_integrals_reproduce_from_scratch": {
+   "pass": true,
+   "detail": {
+    "fresh": {
+     "4.0": {
+      "k_max": 4.0,
+      "dk": 0.05,
+      "modes": 80,
+      "a3n_order0": 0.015143845725778326,
+      "a3n_order2": 0.01387040916206905,
+      "tail_index_order0": 14.043406119016048,
+      "tail_index_order2": 15.08973022303256,
+      "tail_amplitude_order0": 5577.410777497454,
+      "wall_s": 0.2
+     },
+     "64.0": {
+      "k_max": 64.0,
+      "dk": 0.05,
+      "modes": 1280,
+      "a3n_order0": 0.015266258045891577,
+      "a3n_order2": 0.01398480024530808,
+      "tail_index_order0": 2.1218830643421263,
+      "tail_index_order2": 2.121873369159601,
+      "tail_amplitude_order0": 0.000114067515297802,
+      "wall_s": 12.0
+     },
+     "128.0": {
+      "k_max": 128.0,
+      "dk": 0.05,
+      "modes": 2560,
+      "a3n_order0": 0.01561540842888409,
+      "a3n_order2": 0.014291012823117656,
+      "tail_index_order0": 2.031274764407889,
+      "tail_index_order2": 2.0312748758663055,
+      "tail_amplitude_order0": 7.908647233169399e-05,
+      "wall_s": 93.6,
+      "c_min_k2_n_64_128": 6.257913420289031e-05,
+      "fit_32_64": {
+       "ok": true,
+       "power_law_index_p": 2.121662125681779,
+       "power_law_index_p_theil_sen": 2.1193887144433705,
+       "amplitude": 0.00011476452611297427,
+       "window": [
+        32.0,
+        64.0
+       ],
+       "n_points": 641,
+       "max_log_residual": 0.09296050654636545,
+       "rms_log_residual": 0.06127818644702739,
+       "integrability": "non-integrable (p <= 3): the mode sum diverges"
+      },
+      "n_at_128": 4.049067969802422e-09
+     }
+    },
+    "v21_quoted": {
+     "4.0": 0.015143845082056063,
+     "64.0": 0.015266319994334579
+    },
+    "rel_differences": {
+     "a3n_kmax4": 4.250718573408765e-08,
+     "a3n_kmax64": 4.057850420079045e-06,
+     "index64_order0": 0.008299777531443162
+    },
+    "tolerance_notes": {
+     "a3n": "1e-4: this audit integrates at rtol 1e-9 / atol 1e-12, the v2.1 package at 1e-8 / 1e-10",
+     "tail_index": "0.01: the v2.1 tolerance ladder (U10b) already showed the index carries a numerical uncertainty of 8.3e-3, so agreement is required within that, not to machine precision"
+    }
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "F1_v21_certified_lower_bound_is_not_confirmed": {
+   "pass": false,
+   "detail": {
+    "predicted_bound_beyond_kmax64": 0.004401148811129445,
+    "measured_increment_64_to_128": 0.0003491503829925139,
+    "measured_over_predicted": 0.07933164679858055,
+    "a3n_64": 0.015266258045891577,
+    "a3n_128": 0.01561540842888409,
+    "rel_increase": 0.0223593500344624,
+    "reading": "v2.1 could only certify 'at least this much more'. The measured increment is the first direct test of that bound",
+    "fixed_background_truncation": {
+     "rows": [
+      {
+       "K": 4.0,
+       "a3n": 0.01555601447734379,
+       "increment": 0.01555601447734379
+      },
+      {
+       "K": 8.0,
+       "a3n": 0.015568358896752095,
+       "increment": 1.2344419408305898e-05
+      },
+      {
+       "K": 16.0,
+       "a3n": 0.015574519060938296,
+       "increment": 6.160164186200939e-06
+      },
+      {
+       "K": 32.0,
+       "a3n": 0.015581460880644995,
+       "increment": 6.9418197066982434e-06
+      },
+      {
+       "K": 64.0,
+       "a3n": 0.015593130009772459,
+       "increment": 1.166912912746454e-05
+      },
+      {
+       "K": 128.0,
+       "a3n": 0.01561540842888409,
+       "increment": 2.2278419111631392e-05
+      }
+     ],
+     "increment_ratios": [
+      0.499024213488412,
+      1.1268887479084162,
+      1.6809899450723071,
+      1.9091758149455007
+     ],
+     "p_effective_from_increments": 2.1559495443541965,
+     "reading": "with ONE background for every K, the per-octave increments grow by ~2 per octave, i.e. exactly the fitted k^-2.1 spectrum: the tail is internally consistent"
+    },
+    "self_consistent_ladder_from_v21": {
+     "a3n": [
+      0.013844048829199419,
+      0.015143845082056063,
+      0.015141782866054932,
+      0.01514843287290684,
+      0.015174972504307754,
+      0.015266319994334579
+     ],
+     "increments": [
+      0.0012997962528566442,
+      -2.0622160011307678e-06,
+      6.6500068519083355e-06,
+      2.6539631400913227e-05,
+      9.134749002682498e-05
+     ],
+     "increment_ratios": [
+      -3.2246897746220378,
+      3.9909179030841475,
+      3.441927608070763
+     ],
+     "reading": "the v2.1 ladder let each k_max re-evolve the background, so its per-octave increments grow by ~3.8, far faster than the spectrum itself. The cutoff dependence in v2.1 therefore mixed the direct truncation with a background/backreaction channel - attributed in §4"
+    },
+    "verdict": "NOT CONFIRMED: the measured 64->128 increment is 0.079 of the v2.1 certified bound"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "R8_tail_is_internally_consistent_at_fixed_background": {
+   "pass": true,
+   "detail": {
+    "p_from_increments": 2.1559495443541965,
+    "p_from_window_fit": 2.1218830643421263,
+    "increment_ratios": [
+     0.499024213488412,
+     1.1268887479084162,
+     1.6809899450723071,
+     1.9091758149455007
+    ]
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "R6_grid_ladder_reproduces": {
+   "pass": true,
+   "detail": {
+    "rows": [
+     {
+      "dk": 0.19875000000000004,
+      "modes": 41,
+      "a3n_order0": 0.015089189129394168
+     },
+     {
+      "dk": 0.05,
+      "modes": 160,
+      "a3n_order0": 0.015141790415500577
+     }
+    ],
+    "v21": {
+     "0.19875000000000004": 0.015089182013220405,
+     "0.099375": 0.015131338875617208,
+     "0.05": 0.015141782866054932,
+     "0.02500000000000001": 0.015144433336191363
+    },
+    "rel_differences": {
+     "0.199": 4.7160743377787454e-07,
+     "0.050": 4.98583419652153e-07
+    }
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "R7_audit_integrator_matches_the_producer": {
+   "pass": true,
+   "detail": {
+    "audit_a3n": 0.015143845725778326,
+    "producer_a3n": 0.01514384508205597,
+    "rel_difference": 4.25071919197732e-08,
+    "producer_wronskian": 1.2579652342026293e-07
+   },
+   "independence_class": "SAME_IMPL"
+  }
+ },
+ "checks_semantics": {
+  "certification": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R6",
+   "R7",
+   "R8"
+  ],
+  "findings": {
+   "F1": "the v2.1 'certified unbounded lower bound' does not survive the k_max = 128 test. The numbers reproduce; the inference does not. Reason and replacement bound are in §2/§4 and UV_DIVERGENCE_ATTRIBUTION_v2.2.md"
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "reproduced": true,
+ "reproduction_statement": "the v2.1 numbers reproduce (index, amplitude, integrals, grid ladder, producer match). The v2.1 *inference* about the missing-range lower bound does not, and is withdrawn here in favour of the two-channel attribution.",
+ "evidence_sha256": {
+  "raw_json": "3492b9e3eed14dee0f9abdd9ec5c17bdd9d321b706a878482cdecf7362e68754"
+ }
+}
