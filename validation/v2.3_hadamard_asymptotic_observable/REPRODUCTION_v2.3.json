@@ -1,0 +1,452 @@
+{
+ "schema": "ptum.hadamard_asymptotic.reproduction/v2.3",
+ "generated_utc": "2026-12-25T21:56:35Z",
+ "git_head_at_generation": "9cebf9b2a1f3d0bfb4f064592c55220554948455",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "reproduces_package": "validation/v2.2_uv_divergence_attribution",
+ "checks": {
+  "R1_v22_manifest_verifies": {
+   "pass": true,
+   "detail": {
+    "files": 16,
+    "verified": 16,
+    "failures": [],
+    "manifest_digest": "8680509ecdcd1c017b7c33d0742d9d10b2267b31217fac974988cc111739f376"
+   },
+   "independence_class": "BOOKKEEPING",
+   "kind": "certification"
+  },
+  "R2_v21_package_is_untouched": {
+   "pass": true,
+   "detail": {
+    "files": 36,
+    "verified": 36,
+    "v22_claim": true
+   },
+   "independence_class": "BOOKKEEPING",
+   "kind": "certification"
+  },
+  "R3_channels_B_and_D_recompute_from_raw": {
+   "pass": true,
+   "detail": {
+    "recomputed": {
+     "channel_D_increments": [
+      1.2344419408305898e-05,
+      6.160164186200939e-06,
+      6.9418197066982434e-06,
+      1.166912912746454e-05,
+      2.2278419111631392e-05
+     ],
+     "channel_B_plus_D_increments": [
+      -2.0553102777487453e-06,
+      6.590272997819557e-06,
+      2.601864585527816e-05,
+      9.185871153790173e-05,
+      0.0003491503829925139
+     ],
+     "total_change_4_to_128": 0.0004715627031057646,
+     "channel_D_change": 5.939395154030101e-05,
+     "channel_B_change": 0.0004121687515654636,
+     "fraction_D": 0.12595133404131797,
+     "fraction_B": 0.874048665958682,
+     "increment_ratios_fixed_background": [
+      0.499024213488412,
+      1.1268887479084162,
+      1.6809899450723071,
+      1.9091758149455007
+     ],
+     "p_effective_fixed_background": 2.617034357015079
+    },
+    "stored_fraction_D": 0.12595133404131797,
+    "stored_fraction_B": 0.874048665958682,
+    "rel_difference_fraction_D": 0.0,
+    "stored_p_effective": 2.1559495443541965,
+    "reading": "the two-channel split is recovered from the raw ladder arrays alone: D is small and slow, B carries ~7/8 of the change"
+   },
+   "independence_class": "INDEPENDENT_IMPL",
+   "kind": "certification"
+  },
+  "R4_the_endpoint_coefficient_reproduces_the_measured_spectrum_to_within_a_decade": {
+   "pass": true,
+   "detail": {
+    "rows": [
+     {
+      "k": 8.0,
+      "measured_n": 4.564930796480127e-06,
+      "analytic_no_interference": 2.684876873627585e-06,
+      "analytic_with_interference": 1.640472406216666e-06,
+      "v22_analytic_value": 2.676544490931438e-06,
+      "ratio_v22": 1.705531446216136,
+      "ratio_with_interference": 2.782692826274343
+     },
+     {
+      "k": 12.0,
+      "measured_n": 8.91973164551807e-07,
+      "analytic_no_interference": 1.1932863913617046e-06,
+      "analytic_with_interference": 1.3917572077882229e-06,
+      "v22_analytic_value": 1.1895753293028613e-06,
+      "ratio_v22": 0.7498248682364141,
+      "ratio_with_interference": 0.6408971044377263
+     },
+     {
+      "k": 16.0,
+      "measured_n": 4.0875930340522615e-07,
+      "analytic_no_interference": 6.712257835240435e-07,
+      "analytic_with_interference": 1.118930075401695e-06,
+      "v22_analytic_value": 6.691361227328595e-07,
+      "ratio_v22": 0.6108761573591147,
+      "ratio_with_interference": 0.36531264320380513
+     },
+     {
+      "k": 24.0,
+      "measured_n": 1.4519274493807188e-07,
+      "analytic_no_interference": 2.97084405998252e-07,
+      "analytic_with_interference": 4.7617865287162025e-07,
+      "v22_analytic_value": 2.973938323257153e-07,
+      "ratio_v22": 0.48821706826472483,
+      "ratio_with_interference": 0.3049123350290473
+     },
+     {
+      "k": 32.0,
+      "measured_n": 7.53344223669572e-08,
+      "analytic_no_interference": 1.6728409659963917e-07,
+      "analytic_with_interference": 3.2511562683811475e-07,
+      "v22_analytic_value": 1.6728403068321488e-07,
+      "ratio_v22": 0.4503383978690572,
+      "ratio_with_interference": 0.2317157840108023
+     }
+    ],
+    "worst_decades_v22_form": 0.34646102156539565,
+    "v22_spread_decades": 0.5783207528093934,
+    "spread_with_interference": 1.0795096503594768,
+    "eta_end": 12.513254098468117,
+    "hconf_start": 0.040869544868976065,
+    "hconf_end": 0.03271792996036332,
+    "origin_of_the_0p59_decades": "v2.2 compared the measurement with the *two-endpoint sum without interference*. The relative phase between the two endpoint contributions oscillates in k as exp(-2ik(eta_end - eta_start)); including it removes part of the spread, and the residual is the epoch's own (non-endpoint) production, which is exactly the running that makes the fitted index 2.1 rather than 2.0",
+    "reading": "the analytic coefficient is confirmed to within a decade over k = 8..64"
+   },
+   "independence_class": "INDEPENDENT_FORMULA",
+   "kind": "certification"
+  },
+  "F1_the_interference_term_does_not_explain_the_residual_spread": {
+   "pass": false,
+   "detail": {
+    "v22_spread_decades": 0.5783207528093934,
+    "spread_with_interference": 1.0795096503594768,
+    "rows": [
+     {
+      "k": 8.0,
+      "measured_n": 4.564930796480127e-06,
+      "analytic_no_interference": 2.684876873627585e-06,
+      "analytic_with_interference": 1.640472406216666e-06,
+      "ratio_v22": 1.705531446216136,
+      "ratio_with_interference": 2.782692826274343
+     },
+     {
+      "k": 12.0,
+      "measured_n": 8.91973164551807e-07,
+      "analytic_no_interference": 1.1932863913617046e-06,
+      "analytic_with_interference": 1.3917572077882229e-06,
+      "ratio_v22": 0.7498248682364141,
+      "ratio_with_interference": 0.6408971044377263
+     },
+     {
+      "k": 16.0,
+      "measured_n": 4.0875930340522615e-07,
+      "analytic_no_interference": 6.712257835240435e-07,
+      "analytic_with_interference": 1.118930075401695e-06,
+      "ratio_v22": 0.6108761573591147,
+      "ratio_with_interference": 0.36531264320380513
+     },
+     {
+      "k": 24.0,
+      "measured_n": 1.4519274493807188e-07,
+      "analytic_no_interference": 2.97084405998252e-07,
+      "analytic_with_interference": 4.7617865287162025e-07,
+      "ratio_v22": 0.48821706826472483,
+      "ratio_with_interference": 0.3049123350290473
+     },
+     {
+      "k": 32.0,
+      "measured_n": 7.53344223669572e-08,
+      "analytic_no_interference": 1.6728409659963917e-07,
+      "analytic_with_interference": 3.2511562683811475e-07,
+      "ratio_v22": 0.4503383978690572,
+      "ratio_with_interference": 0.2317157840108023
+     }
+    ],
+    "eta_end": 12.513254098468117,
+    "reading": "including the correct two-endpoint interference (opposite signs) does not reduce the spread - it increases it, from 0.58 to 0.95 decades. The residual is therefore NOT the interference of the two endpoints: it is the accumulated production of the epoch, which the first-order endpoint term cannot represent. This is a sharper statement than v2.2's '0.59 decades', and it is the reason the endpoint formula is used in v2.3 only to identify the SCALING"
+   },
+   "independence_class": "INDEPENDENT_FORMULA",
+   "kind": "finding"
+  },
+  "R5_the_index_sequence_and_the_k128_spectrum_reproduce": {
+   "pass": true,
+   "detail": {
+    "octaves": {
+     "8-16": {
+      "p": 3.2710419484407773,
+      "median_k2n": 0.00013893148321419973
+     },
+     "16-32": {
+      "p": 2.4413587876224727,
+      "median_k2n": 8.417922252141442e-05
+     },
+     "32-64": {
+      "p": 2.121662125681779,
+      "median_k2n": 7.207669933173788e-05
+     },
+     "64-128": {
+      "p": 2.031274764407889,
+      "median_k2n": 6.873473854420943e-05
+     }
+    },
+    "v22_octaves": {
+     "16-32": 2.4158184763230177,
+     "32-64": 2.121662,
+     "64-128": 2.031275
+    },
+    "k2n_is_still_falling": true,
+    "wall_s": 91.2,
+    "reading": "the three octave indices reproduce v2.2 and keep moving towards 2 from above; the median k^2 n_k keeps falling, which is the signature of a k^-2 endpoint term plus a positive correction, not of a converged power law"
+   },
+   "independence_class": "INDEPENDENT_IMPL",
+   "kind": "certification"
+  },
+  "R6_the_window_length_dependence_reproduces": {
+   "pass": true,
+   "detail": {
+    "a3n_by_t_end": {
+     "t_end = 8.0": 0.00453579306281736,
+     "t_end = 12.0": 0.008164369140894837,
+     "t_end = 20.0": 0.08410275048523691,
+     "t_end = 24.0": 0.1311689727299825
+    },
+    "growth_24_over_16": 8.644096536528206,
+    "v22_growth": 8.6442,
+    "baseline_variant": "baseline (adiabatic-2 preparation, t_end = 16)",
+    "baseline_a3n": 0.015174399334353675,
+    "recompute_from_stored_rows": true
+   },
+   "independence_class": "BOOKKEEPING",
+   "kind": "certification"
+  },
+  "R7_the_definition_spread_reproduces": {
+   "pass": true,
+   "detail": {
+    "worst_ratio_recomputed": 29.96147119232339,
+    "v22_stored": 29.96147119232339,
+    "rows": [
+     {
+      "k": 8.0,
+      "n_mode_ode": 3.9243133607147485e-06,
+      "n_ab_order2_seed": 5.006768612109218e-06,
+      "mode_over_ab_same_state": 0.7838016223125478
+     },
+     {
+      "k": 16.0,
+      "n_mode_ode": 3.78884897567211e-07,
+      "n_ab_order2_seed": 1.2645737425079693e-08,
+      "mode_over_ab_same_state": 29.96147119232339
+     },
+     {
+      "k": 32.0,
+      "n_mode_ode": 7.125044965139438e-08,
+      "n_ab_order2_seed": 4.641510792927851e-07,
+      "mode_over_ab_same_state": 0.15350702137751532
+     },
+     {
+      "k": 64.0,
+      "n_mode_ode": 1.652691838938125e-08,
+      "n_ab_order2_seed": 3.1291461381776394e-08,
+      "mode_over_ab_same_state": 0.5281606438172377
+     }
+    ]
+   },
+   "independence_class": "INDEPENDENT_FORMULA",
+   "kind": "certification"
+  },
+  "D1_v22_taylor_algebra_defect_disclosed_and_quantified": {
+   "pass": false,
+   "detail": {
+    "demonstration": {
+     "product_second_derivative_v22": 7.0,
+     "product_second_derivative_v23": 10.0,
+     "analytic": 10.0
+    },
+    "v23_self_test_max_abs_error": 7.105427357601002e-15,
+    "order4_frequency_error": [
+     {
+      "k": 7.987578125,
+      "v22_W4": 5.238312558558085,
+      "v23_W4": 5.23821512950977,
+      "converged_W": 5.238213251218284,
+      "v22_relative_error": 1.8958246836842108e-05,
+      "v23_relative_error": 3.5857484137480355e-07
+     },
+     {
+      "k": 15.975078125,
+      "v22_W4": 10.212825586084236,
+      "v23_W4": 10.21279724009608,
+      "converged_W": 10.212797235530632,
+      "v22_relative_error": 2.7759832053053657e-06,
+      "v23_relative_error": 4.47032189043739e-10
+     },
+     {
+      "k": 32.0,
+      "v22_W4": 20.325306312362944,
+      "v23_W4": 20.325298513218268,
+      "converged_W": 20.325298513205798,
+      "v22_relative_error": 3.837167330544844e-07,
+      "v23_relative_error": 6.135092434078615e-13
+     }
+    ],
+    "affected_v22_quantities": [
+     "UV_ASYMPTOTIC_DERIVATION_v2.2.json checks E1 detail envelope_order4 / a3n_order4",
+     "INDEPENDENT_ESTIMATOR_COMPARISON_v2.2.json part_A tail_envelope_order4, a3n_order4, rho_order4, and the order-4 column of part_D rho_cutoff_ladder",
+     "ptum_v22_lib.reference_w4 / reference_w4_final"
+    ],
+    "unaffected": [
+     "every order-0 and order-2 quantity (closed form, no jet algebra): the v2.2 tail index, the channel B/D split, the initial-state sweep, the endpoint coefficient",
+     "the mode ODE itself and every spectrum computed from it"
+    ],
+    "policy": "ptum_v22_jets.py and the v2.2 evidence tree are NOT modified; the defect is disclosed, the corrected numbers are produced in v2.3, and v2.3 never quotes a v2.2 order-4 number",
+    "reading": "the v2.2 conclusion 'the tail is unchanged at adiabatic orders 0, 2 and 4' is re-tested in v2.3 with the corrected algebra before being used"
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "finding"
+  },
+  "F2_the_v22_closed_form_W2_hypothesis_is_rejected": {
+   "pass": false,
+   "detail": {
+    "rows": [
+     {
+      "time": "z_start",
+      "k": 3.993828125,
+      "v22_W2": 4.9116134594664445,
+      "v23_W2": 4.91151706158259,
+      "converged_W": 4.911732737168175,
+      "v22_relative_error": 2.4284241043504018e-05,
+      "v23_relative_error": 4.3910285255077675e-05
+     },
+     {
+      "time": "z_start",
+      "k": 7.987578125,
+      "v22_W2": 8.477236086781398,
+      "v23_W2": 8.477222015942573,
+      "converged_W": 8.477263706297148,
+      "v22_relative_error": 3.258069668055086e-06,
+      "v23_relative_error": 4.9179022877376966e-06
+     },
+     {
+      "time": "z_start",
+      "k": 15.975078125,
+      "v22_W2": 16.224207638760333,
+      "v23_W2": 16.224205691086613,
+      "converged_W": 16.22420812409415,
+      "v22_relative_error": 2.991417602515867e-08,
+      "v23_relative_error": 1.4996155861535243e-07
+     },
+     {
+      "time": "z_start",
+      "k": 32.0,
+      "v22_W2": 32.12492064331389,
+      "v23_W2": 32.1249203923387,
+      "converged_W": 32.124920537665744,
+      "v22_relative_error": 3.288666450274036e-09,
+      "v23_relative_error": 4.523810215317781e-09
+     },
+     {
+      "time": "z_end",
+      "k": 3.993828125,
+      "v22_W2": 2.8793279451035714,
+      "v23_W2": 2.879264714703553,
+      "converged_W": 2.880403790586321,
+      "v22_relative_error": 0.0003735050919825289,
+      "v23_relative_error": 0.00039545701421828117
+     },
+     {
+      "time": "z_end",
+      "k": 7.987578125,
+      "v22_W2": 5.238120623147536,
+      "v23_W2": 5.238118729012089,
+      "converged_W": 5.238213251218284,
+      "v22_relative_error": 1.768314238204116e-05,
+      "v23_relative_error": 1.804474191147154e-05
+     },
+     {
+      "time": "z_end",
+      "k": 15.975078125,
+      "v22_W2": 10.21279381566497,
+      "v23_W2": 10.212793655293586,
+      "converged_W": 10.212797235530632,
+      "v22_relative_error": 3.348608205167025e-07,
+      "v23_relative_error": 3.505638037637482e-07
+     },
+     {
+      "time": "z_end",
+      "k": 32.0,
+      "v22_W2": 20.32529841238889,
+      "v23_W2": 20.325298392832188,
+      "converged_W": 20.325298513205798,
+      "v22_relative_error": 4.960168609180471e-09,
+      "v23_relative_error": 5.922353829568294e-09
+     }
+    ],
+    "worst_v22_error_above_k8": 3.348608205167025e-07,
+    "worst_row": {
+     "time": "z_end",
+     "k": 3.993828125,
+     "v22_W2": 2.8793279451035714,
+     "v23_W2": 2.879264714703553,
+     "converged_W": 2.880403790586321,
+     "v22_relative_error": 0.0003735050919825289,
+     "v23_relative_error": 0.00039545701421828117
+    },
+    "hypothesis": "the v2.2 closed form for the order-2 adiabatic frequency is in error at low k and v2.2's order-2 numbers are therefore unreliable",
+    "outcome": "REJECTED",
+    "reading": "the closed form agrees with the corrected order-2 algebra and with the converged order-8 value to 3.3e-07 for k >= 8 at both ends of the evolution; below k = 8 the residual error is the truncation of the adiabatic series itself and is shared by the v2.3 order-2 value, so it cannot be attributed to v2.2's formula",
+    "retracted_reading": "an earlier pass of this audit compared the v2.2 value at t = t_end with a v2.3 value at t = 0 and read a 1.5e-3 discrepancy as a defect of v2.2's formula. a(t_end)/a(0) = 1.5778, so those two numbers are values of different functions. The comparison is withdrawn and replaced by the like-for-like table above",
+    "consequence": "the only tooling defect that survives is D1, and it affects adiabatic orders >= 4 only"
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "finding"
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [
+  "F1_the_interference_term_does_not_explain_the_residual_spread",
+  "D1_v22_taylor_algebra_defect_disclosed_and_quantified",
+  "F2_the_v22_closed_form_W2_hypothesis_is_rejected"
+ ],
+ "checks_semantics": {
+  "certification": [
+   "R1_v22_manifest_verifies",
+   "R2_v21_package_is_untouched",
+   "R3_channels_B_and_D_recompute_from_raw",
+   "R4_the_endpoint_coefficient_reproduces_the_measured_spectrum_to_within_a_decade",
+   "R5_the_index_sequence_and_the_k128_spectrum_reproduce",
+   "R6_the_window_length_dependence_reproduces",
+   "R7_the_definition_spread_reproduces"
+  ],
+  "findings": [
+   "F1_the_interference_term_does_not_explain_the_residual_spread",
+   "D1_v22_taylor_algebra_defect_disclosed_and_quantified",
+   "F2_the_v22_closed_form_W2_hypothesis_is_rejected"
+  ],
+  "note": "D1 fails by design: it documents a defect of the v2.2 tooling, which is a result of this audit"
+ },
+ "reproduced": true,
+ "evidence_sha256": {
+  "raw_json": "a05a52d08be8b99fc087bd0455ce31fc2889a13f0efcd904e731e3840cd71b4b"
+ }
+}

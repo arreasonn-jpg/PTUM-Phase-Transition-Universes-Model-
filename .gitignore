@@ -67,3 +67,5 @@ ptum_lattice_uv_cutoff_audit.json
 !validation/v2.1_uv_solver_reconciliation/**/*.npz
 !validation/v2.2_uv_divergence_attribution/**/*.json
 !validation/v2.2_uv_divergence_attribution/**/*.txt
+!validation/v2.3_hadamard_asymptotic_observable/**/*.json
+!validation/v2.3_hadamard_asymptotic_observable/**/*.md

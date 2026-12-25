@@ -1,0 +1,83 @@
+{
+ "schema": "ptum.hadamard_asymptotic_observable.manifest/v2.3",
+ "generated_utc": "2026-12-25T22:11:04Z",
+ "git_head_at_generation": "9cebf9b2a1f3d0bfb4f064592c55220554948455",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "package_root": "validation/v2.3_hadamard_asymptotic_observable",
+ "algorithm": "sha256 over raw bytes",
+ "files": [
+  {
+   "path": "ASYMPTOTIC_OBSERVABLE_AUDIT_v2.3.md",
+   "bytes": 10503,
+   "sha256": "94e8ebfc8a110c3cd23189fb72a7eb583dc8fd42eac95a61d318db914a966b89"
+  },
+  {
+   "path": "ASYMPTOTIC_OBSERVABLE_v2.3.json",
+   "bytes": 27716,
+   "sha256": "f86f66c78e20a127f948dde0d6729e4ac4d2f9d5a3233bda3ea5d4d3913269f6"
+  },
+  {
+   "path": "G6_G8_PHYSICAL_DECISION_v2.3.json",
+   "bytes": 6829,
+   "sha256": "60201fb9a462884b936e7f7c2b05fb5b24c7bc5b50674b2f732741799c70507b"
+  },
+  {
+   "path": "HADAMARD_STATE_AUDIT_v2.3.md",
+   "bytes": 9446,
+   "sha256": "97cbefa2433c55d00f720ce891e36226d4401516961aa472abaf3dd020952456"
+  },
+  {
+   "path": "INITIAL_STATE_CONSTRUCTION_v2.3.json",
+   "bytes": 33249,
+   "sha256": "f543cb65eadcd1405af57b541f51d73027d1af440c5ab0c0ae0ac31334646f26"
+  },
+  {
+   "path": "REGRESSION_AND_CI_v2.3.md",
+   "bytes": 5196,
+   "sha256": "7d6edee9a55e6d0b18e871a8cf17d74ad9ad179b30e3a99df2c629fdaef0b681"
+  },
+  {
+   "path": "REPRODUCTION_v2.3.json",
+   "bytes": 16465,
+   "sha256": "757b5aea064d0222f4af23a235b8be5cee4c1ba59279777e30b4eb3f427ac00c"
+  },
+  {
+   "path": "raw/hadamard_raw.json",
+   "bytes": 33142,
+   "sha256": "184c9538d460ab5d53ce5248db57e7bb99a01b9509cce7300038ad8c14a52aa5"
+  },
+  {
+   "path": "raw/observable_raw.json",
+   "bytes": 27609,
+   "sha256": "8f076701d6f5f276765b8d730a829e8c0f39a248a2cfe8fd13c8bb1c1ad780ca"
+  },
+  {
+   "path": "raw/reproduction_raw.json",
+   "bytes": 16358,
+   "sha256": "a05a52d08be8b99fc087bd0455ce31fc2889a13f0efcd904e731e3840cd71b4b"
+  }
+ ],
+ "file_count": 10,
+ "v21_package_integrity": {
+  "manifest_present": true,
+  "files_checked": 36,
+  "mismatches": [],
+  "untouched": true
+ },
+ "v22_package_integrity": {
+  "manifest_present": true,
+  "files_checked": 16,
+  "mismatches": [],
+  "manifest_digest_of_hashes": "8680509ecdcd1c017b7c33d0742d9d10b2267b31217fac974988cc111739f376",
+  "digest_prefix_ok": true,
+  "untouched": true
+ },
+ "manifest_digest_of_hashes": "12ed81dafd8104b8f70a0ad8158fabaa53a6e13a3469a6ee222f4bf04aa66fcd"
+}
