@@ -1,0 +1,183 @@
+{
+ "schema": "ptum.g6_g8_dimensional_and_physical_audit/v2.1",
+ "generated_utc": "2026-12-25T18:58:20Z",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Is every G6 -> G8 field dimensionally consistent, and separately, is it physically correct?",
+ "method": "each field is re-derived from its stated inputs by an independent arithmetic route; dimensional validity and physical correctness are separate columns and a dimensional pass is never reported as a physics pass",
+ "inputs": {
+  "benchmarks": {
+   "omega_res_GeV": 10000000000.0,
+   "m_chi_GeV": 1000000000.0,
+   "Gamma_chi_GeV": 7.0375e-17,
+   "T_reh_GeV": 7.0771,
+   "g_star_s": 94.49918927344109,
+   "a_end": 1.5789,
+   "omega_cdm_h2_observed": 0.12
+  },
+  "constants": {
+   "rho_c_over_h2_GeV_cm3": 1.0537e-05,
+   "s0_cm3": 2891.2
+  }
+ },
+ "rows": [
+  {
+   "field": "omega_res",
+   "value": 10000000000.0,
+   "unit": "GeV",
+   "source_equation": "not derived anywhere in the repository",
+   "target_equation": "sets the PTUM unit scale: length = 1/omega_res, momentum = omega_res",
+   "conversion_formula": "boost from dimensionless omega_res=1 to GeV",
+   "independent_recomputation": null,
+   "rel_difference": null,
+   "dimensional_validity": "PASS",
+   "physical_correctness": "UNKNOWN",
+   "status": "EXTERNAL",
+   "note": "a benchmark, not a derivation: every GeV number downstream is conditional on it"
+  },
+  {
+   "field": "m_chi",
+   "value": 1000000000.0,
+   "unit": "GeV",
+   "source_equation": "m_chi = 0.1 omega_res (G6 input ratio)",
+   "target_equation": "m_chi in the mode ODE",
+   "conversion_formula": "m_chi_GeV = 0.1 * omega_res_GeV",
+   "independent_recomputation": 1000000000.0,
+   "rel_difference": 0.0,
+   "dimensional_validity": "PASS",
+   "physical_correctness": "UNKNOWN",
+   "status": "EXTERNAL",
+   "note": "ratio is a model input; the absolute value inherits G1"
+  },
+  {
+   "field": "a3n_chi",
+   "value": 0.01514178,
+   "unit": "omega_res^0 (comoving, dimensionless)",
+   "source_equation": "G6 mode ODE, band-limited sum",
+   "target_equation": "comoving number per unit omega_res^-3",
+   "conversion_formula": "direct from the G6 quadrature",
+   "independent_recomputation": 0.01514178,
+   "rel_difference": 0.0,
+   "dimensional_validity": "PASS",
+   "physical_correctness": "NO: band-limited, tail index p ~ 2.1 (see G6 artifact)",
+   "status": "PROVISIONAL",
+   "note": "k_max 4 -> 64 changes this by 8.023e-03; quote with the cutoff"
+  },
+  {
+   "field": "n_chi_physical",
+   "value": 3.8469191390025994e+27,
+   "unit": "GeV^3",
+   "source_equation": "n = a3n_chi * omega_res^3 / a_end^3",
+   "target_equation": "physical number density at a_end",
+   "conversion_formula": "a3n * omega_res^3 / a_end^3",
+   "independent_recomputation": 3.8469191390025994e+27,
+   "rel_difference": 0.0,
+   "dimensional_validity": "PASS",
+   "physical_correctness": "NO: inherits the cutoff divergence of a3n",
+   "status": "PROVISIONAL",
+   "note": "reproduces the v2.0 bridge value within 2.89e-03 (difference is the producer's grid)"
+  },
+  {
+   "field": "rho_chi",
+   "value": null,
+   "unit": "omega_res^4",
+   "source_equation": "G6 energy sum (bare - adiabatic reference)",
+   "target_equation": "energy density at a_end",
+   "conversion_formula": "not recomputed independently here",
+   "independent_recomputation": null,
+   "rel_difference": null,
+   "dimensional_validity": "PASS",
+   "physical_correctness": "NO: cutoff spread 2.5 % (order 0) to 24 % (order 2)",
+   "status": "PROVISIONAL",
+   "note": "see G6_UV_CONVERGENCE_CLOSURE_v2.1.json part_B.rho_chi_ladder"
+  },
+  {
+   "field": "Gamma_chi",
+   "value": 7.0375e-17,
+   "unit": "GeV",
+   "source_equation": "Wilson benchmark widths (unbroken and broken phase)",
+   "target_equation": "source term of the bath equation",
+   "conversion_formula": "sum of the quoted pair widths",
+   "independent_recomputation": null,
+   "rel_difference": null,
+   "dimensional_validity": "PASS",
+   "physical_correctness": "NO: operator not derived from the PTUM action; mixing of phases",
+   "status": "MISSING",
+   "note": "the number exists, the derivation does not"
+  },
+  {
+   "field": "T_reh",
+   "value": 7.0771,
+   "unit": "GeV",
+   "source_equation": "T = (30 rho_r/(pi^2 g_*))^(1/4)",
+   "target_equation": "temperature at H = Gamma",
+   "conversion_formula": "T = (45 s /(2 pi^2 g_*s))^(1/3)",
+   "independent_recomputation": 6.978045354360097,
+   "rel_difference": 0.013996502188735934,
+   "dimensional_validity": "PASS",
+   "physical_correctness": "CONDITIONAL: needs T << omega_res and an external Gamma",
+   "status": "DERIVED",
+   "note": "s -> T reproduces the quoted value to 1.40e-02; the ratio T_reh/omega_res = 7.077e-10 requires omega_res >> 7 GeV"
+  },
+  {
+   "field": "Y_chi",
+   "value": 5.204262537412127e+22,
+   "unit": "dimensionless",
+   "source_equation": "Y = D n/s with D the dilution from a_end to T_reh",
+   "target_equation": "yield at reheating",
+   "conversion_formula": "Y = D * n_chi_physical / s(T_reh), D = 0.18999309",
+   "independent_recomputation": 5.189245137705403e+22,
+   "rel_difference": 0.0028855961048790085,
+   "dimensional_validity": "PASS",
+   "physical_correctness": "NO: 5.2e22 is not a yield any thermal history can produce",
+   "status": "PROVISIONAL",
+   "note": "the value is a direct consequence of a cutoff-divergent n_chi divided by a small entropy"
+  },
+  {
+   "field": "Omega_chi_h2",
+   "value": 1.4279910296529695e+40,
+   "unit": "dimensionless",
+   "source_equation": "Omega h^2 = Y m_chi s0 / (rho_c/h^2)",
+   "target_equation": "relic abundance",
+   "conversion_formula": "Y * m * s0 / (rho_c/h^2)",
+   "independent_recomputation": 1.4238536150834071e+40,
+   "rel_difference": 0.0028973673389025545,
+   "dimensional_validity": "PASS",
+   "physical_correctness": "NO: 1.190e+41 times the observed cold dark matter density",
+   "status": "PROVISIONAL",
+   "note": "dimensionally valid, physically excluded; the chain's own link S4 fails"
+  }
+ ],
+ "independent_route": {
+  "n_phys": 3.8469191390025994e+27,
+  "T_reh": 6.978045354360097,
+  "Y": 5.189245137705403e+22,
+  "Omega_h2": 1.4238536150834071e+40,
+  "dilution_factor": 0.18999308859787623,
+  "note": "the yield and the abundance both include the post-end dilution D; omitting it is a factor 5.3 error, which is why it is written into the formula"
+ },
+ "sensitivity_to_the_external_scale": {
+  "d_log_Omega_d_log_omega_res": 4.0,
+  "why": "Y proportional to omega_res^3 through n_chi, m_chi proportional to omega_res, so Omega h^2 proportional to omega_res^4",
+  "one_decade": "a factor 1e4 in the relic abundance",
+  "reading": "the relic abundance of this model is set by the undetermined external scale, not by the model's dynamics: no prediction exists"
+ },
+ "summary": {
+  "dimensional_validity": "PASS for every field",
+  "physical_correctness": "FAIL for the abundance chain (n_chi, Y_chi, Omega_chi h^2), CONDITIONAL for T_reh, UNKNOWN for the external scales",
+  "headline": "the arithmetic is right and the answer is wrong by 41 orders of magnitude, because the inputs are a benchmark scale and a cutoff-divergent number density"
+ },
+ "verdict": {
+  "status": "PROVISIONAL",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "statement": "dimensional consistency is necessary and was not previously demonstrated field by field; it is now demonstrated and is still not a physics result"
+ }
+}

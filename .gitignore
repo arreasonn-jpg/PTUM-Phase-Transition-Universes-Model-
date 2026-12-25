@@ -58,3 +58,8 @@ backup_per_field_ulp_*/
 
 *Zone.Identifier
 ptum_lattice_uv_cutoff_audit.json
+
+# v2.1 evidence JSON is evidence, not a build artifact: never ignore it
+!validation/v2.1_uv_solver_reconciliation/*.json
+!validation/v2.1_uv_solver_reconciliation/raw/*.json
+!validation/v2.1_uv_solver_reconciliation/raw/*.npz

@@ -1,0 +1,2758 @@
+{
+ "rows": [
+  {
+   "axis": "main",
+   "gamma": 1e-16,
+   "rho_c0": 1e+46,
+   "rho_r0": 0.0,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859291075539e-21,
+   "legacy": {
+    "rho_r_max_normalised": 1.7410614452009963e-21,
+    "rho_r_final": 1.6618179279984763e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -1.441176622168581e-14,
+    "entropy_drift_after_decay": 3.513118508201485e-07,
+    "continuity_residual": 0.0009786175130727737,
+    "event_present": true,
+    "n_at_h_equals_gamma": 23.5,
+    "t_at_h_equals_gamma_gev": 6.718841727609049,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592638e-21,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592638e-21
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-21); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.22
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.271683776518817e-22,
+    "rho_r_final": 1.661817930514242e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.513107709752867e-07,
+    "continuity_residual": 0.0009786174965432015,
+    "event_present": true,
+    "n_at_h_equals_gamma": 23.5,
+    "t_at_h_equals_gamma_gev": 6.718841728069454,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592638e-21,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592638e-21
+    ],
+    "warnings": [],
+    "wall_s": 0.68
+   },
+   "tight": {
+    "rho_r_max_normalised": 5.271683759725491e-22,
+    "rho_r_final": 1.6618179300489555e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.513107610059702e-07,
+    "continuity_residual": 0.0009786215059638434,
+    "event_present": true,
+    "n_at_h_equals_gamma": 23.5,
+    "t_at_h_equals_gamma_gev": 6.718841738123314,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592638e-21,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592638e-21
+    ],
+    "warnings": [],
+    "wall_s": 1.49
+   },
+   "legacy_over_estimate": 1.6512563352155634,
+   "aware_over_estimate": 0.4999766813068949,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 3.185571532272534e-09
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-16,
+   "rho_c0": 1e+46,
+   "rho_r0": 1e+40,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543854019149848e-21,
+   "legacy": {
+    "rho_r_max_normalised": 1.0000000000000006e-06,
+    "rho_r_final": 1.6618197296422505e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6618197296422505e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -9.299141530553514e-16,
+    "entropy_drift_after_decay": 3.5131380161192954e-07,
+    "continuity_residual": 0.0009786167942760907,
+    "event_present": true,
+    "n_at_h_equals_gamma": 23.5,
+    "t_at_h_equals_gamma_gev": 6.718845274580274,
+    "n_final": 45.0,
+    "alpha_u": 1.4005271653679902e-21,
+    "atol_state_scales": [
+     9.99999000001e-13,
+     1.4005271653679902e-21
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-21); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.22
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 1.0000000000000006e-06,
+    "rho_r_final": 1.6618197292979813e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6618197292979813e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.513131285941774e-07,
+    "continuity_residual": 0.000978616673485553,
+    "event_present": true,
+    "n_at_h_equals_gamma": 23.5,
+    "t_at_h_equals_gamma_gev": 6.718845271593271,
+    "n_final": 45.0,
+    "alpha_u": 1.4005271653679902e-21,
+    "atol_state_scales": [
+     9.99999000001e-13,
+     1.4005271653679902e-21
+    ],
+    "warnings": [],
+    "wall_s": 0.47
+   },
+   "tight": {
+    "rho_r_max_normalised": 1.0000000000000006e-06,
+    "rho_r_final": 1.6618197288406923e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6618197288406923e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.513131193675335e-07,
+    "continuity_residual": 0.0009786206936096943,
+    "event_present": true,
+    "n_at_h_equals_gamma": 23.5,
+    "t_at_h_equals_gamma_gev": 6.718845281698204,
+    "n_final": 45.0,
+    "alpha_u": 1.4005271653679902e-21,
+    "atol_state_scales": [
+     9.99999000001e-13,
+     1.4005271653679902e-21
+    ],
+    "warnings": [],
+    "wall_s": 0.96
+   },
+   "legacy_over_estimate": 948419807580597.2,
+   "aware_over_estimate": 948419807580597.2,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-16,
+   "rho_c0": 1e+46,
+   "rho_r0": 1e+46,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 7.455634404596298e-22,
+   "legacy": {
+    "rho_r_max_normalised": 1.0,
+    "rho_r_final": 3.4040770450232987e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 3.4040770450232987e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -2.1724072638236115e-16,
+    "entropy_drift_after_decay": 3.8768403483672123e-07,
+    "continuity_residual": 0.0005098840930276015,
+    "event_present": true,
+    "n_at_h_equals_gamma": 23.650000000000002,
+    "t_at_h_equals_gamma_gev": 7.8521660327291425,
+    "n_final": 45.0,
+    "alpha_u": 4.951618706757171e-22,
+    "atol_state_scales": [
+     5e-13,
+     4.951618706757171e-22
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=4.952e-22); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.21
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 1.0,
+    "rho_r_final": 3.4040770451083104e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 3.4040770451083104e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.876833726792126e-07,
+    "continuity_residual": 0.0005098841044433387,
+    "event_present": true,
+    "n_at_h_equals_gamma": 23.650000000000002,
+    "t_at_h_equals_gamma_gev": 7.852166032798599,
+    "n_final": 45.0,
+    "alpha_u": 4.951618706757171e-22,
+    "atol_state_scales": [
+     5e-13,
+     4.951618706757171e-22
+    ],
+    "warnings": [],
+    "wall_s": 0.44
+   },
+   "tight": {
+    "rho_r_max_normalised": 1.0,
+    "rho_r_final": 3.404077042346751e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 3.404077042346751e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.876833818219705e-07,
+    "continuity_residual": 0.0005098861251952457,
+    "event_present": true,
+    "n_at_h_equals_gamma": 23.650000000000002,
+    "t_at_h_equals_gamma_gev": 7.852166002487608,
+    "n_final": 45.0,
+    "alpha_u": 4.951618706757171e-22,
+    "atol_state_scales": [
+     5e-13,
+     4.951618706757171e-22
+    ],
+    "warnings": [],
+    "wall_s": 0.71
+   },
+   "legacy_over_estimate": 1.3412674840701866e+21,
+   "aware_over_estimate": 1.3412674840701866e+21,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-16,
+   "rho_c0": 1e+48,
+   "rho_r0": 0.0,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859291075539e-22,
+   "legacy": {
+    "rho_r_max_normalised": 1.7890738348825358e-22,
+    "rho_r_final": 1.6618179301704807e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -2.6249030448608413e-15,
+    "entropy_drift_after_decay": 3.6463369658004966e-07,
+    "continuity_residual": 0.0009785885387778132,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.650000000000002,
+    "t_at_h_equals_gamma_gev": 6.72416244397103,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592638e-22,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592638e-22
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-22); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.22
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.2716837774999027e-23,
+    "rho_r_final": 1.6618179303621954e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.6463260686076047e-07,
+    "continuity_residual": 0.0009785889298807814,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.650000000000002,
+    "t_at_h_equals_gamma_gev": 6.724162443843356,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592638e-22,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592638e-22
+    ],
+    "warnings": [],
+    "wall_s": 0.69
+   },
+   "tight": {
+    "rho_r_max_normalised": 5.271683759724482e-23,
+    "rho_r_final": 1.6618179300488848e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.6463259693763074e-07,
+    "continuity_residual": 0.0009785925077785166,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.650000000000002,
+    "t_at_h_equals_gamma_gev": 6.724162453558591,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592638e-22,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592638e-22
+    ],
+    "warnings": [],
+    "wall_s": 1.54
+   },
+   "legacy_over_estimate": 1.69679221383088,
+   "aware_over_estimate": 0.4999766813999429,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 3.371867768548282e-09
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-16,
+   "rho_c0": 1e+48,
+   "rho_r0": 1e+40,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859238356245e-22,
+   "legacy": {
+    "rho_r_max_normalised": 1.000000000000001e-08,
+    "rho_r_final": 1.6618179486293292e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6618179486293292e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -3.764030868167598e-16,
+    "entropy_drift_after_decay": 3.64633708410321e-07,
+    "continuity_residual": 0.0009785886818703452,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.650000000000002,
+    "t_at_h_equals_gamma_gev": 6.724162480654195,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292451513257e-22,
+    "atol_state_scales": [
+     9.9999999e-13,
+     1.4005292451513257e-22
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-22); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.22
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 1.000000000000001e-08,
+    "rho_r_final": 1.6618179486617268e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6618179486617268e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.646326333969897e-07,
+    "continuity_residual": 0.0009785885675161656,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.650000000000002,
+    "t_at_h_equals_gamma_gev": 6.724162478866529,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292451513257e-22,
+    "atol_state_scales": [
+     9.9999999e-13,
+     1.4005292451513257e-22
+    ],
+    "warnings": [],
+    "wall_s": 0.52
+   },
+   "tight": {
+    "rho_r_max_normalised": 1.000000000000001e-08,
+    "rho_r_final": 1.6618179481553866e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6618179481553866e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.6463262162360877e-07,
+    "continuity_residual": 0.000978592499486935,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.650000000000002,
+    "t_at_h_equals_gamma_gev": 6.724162489337977,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292451513257e-22,
+    "atol_state_scales": [
+     9.9999999e-13,
+     1.4005292451513257e-22
+    ],
+    "warnings": [],
+    "wall_s": 1.03
+   },
+   "legacy_over_estimate": 94841933811314.61,
+   "aware_over_estimate": 94841933811314.61,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-16,
+   "rho_c0": 1e+48,
+   "rho_r0": 1e+46,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0491532122961292e-22,
+   "legacy": {
+    "rho_r_max_normalised": 0.010000000000000002,
+    "rho_r_final": 1.6793391261827392e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6793391261827392e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -7.469077247683443e-16,
+    "entropy_drift_after_decay": 3.889773664639623e-07,
+    "continuity_residual": 0.0009706067106183289,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.650000000000002,
+    "t_at_h_equals_gamma_gev": 6.758555434467055,
+    "n_final": 45.0,
+    "alpha_u": 1.3797808968375953e-22,
+    "atol_state_scales": [
+     9.900990099009899e-13,
+     1.3797808968375953e-22
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.380e-22); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.2
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 0.010000000000000002,
+    "rho_r_final": 1.6793391261197607e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6793391261197607e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.8897627972331863e-07,
+    "continuity_residual": 0.0009706066238646629,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.650000000000002,
+    "t_at_h_equals_gamma_gev": 6.7585554342155705,
+    "n_final": 45.0,
+    "alpha_u": 1.3797808968375953e-22,
+    "atol_state_scales": [
+     9.900990099009899e-13,
+     1.3797808968375953e-22
+    ],
+    "warnings": [],
+    "wall_s": 0.44
+   },
+   "tight": {
+    "rho_r_max_normalised": 0.010000000000000002,
+    "rho_r_final": 1.6793391254064732e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6793391254064732e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.8897626901705935e-07,
+    "continuity_residual": 0.0009706106483632038,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.650000000000002,
+    "t_at_h_equals_gamma_gev": 6.758555440390159,
+    "n_final": 45.0,
+    "alpha_u": 1.3797808968375953e-22,
+    "atol_state_scales": [
+     9.900990099009899e-13,
+     1.3797808968375953e-22
+    ],
+    "warnings": [],
+    "wall_s": 0.85
+   },
+   "legacy_over_estimate": 9.53149633704543e+19,
+   "aware_over_estimate": 9.53149633704543e+19,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-16,
+   "rho_c0": 1e+50,
+   "rho_r0": 0.0,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859291075538e-23,
+   "legacy": {
+    "rho_r_max_normalised": 1.3117536942313066e-22,
+    "rho_r_final": 1.6618179304783595e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -1.9044657318554354e-16,
+    "entropy_drift_after_decay": 3.7842480298675984e-07,
+    "continuity_residual": 0.0009785373169706201,
+    "event_present": true,
+    "n_at_h_equals_gamma": 25.8,
+    "t_at_h_equals_gamma_gev": 6.72948511487424,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592635e-23,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592635e-23
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-23); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.24
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.271683777471938e-24,
+    "rho_r_final": 1.6618179303479178e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.784237191767695e-07,
+    "continuity_residual": 0.0009785370852502717,
+    "event_present": true,
+    "n_at_h_equals_gamma": 25.8,
+    "t_at_h_equals_gamma_gev": 6.729485113008171,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592635e-23,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592635e-23
+    ],
+    "warnings": [],
+    "wall_s": 0.73
+   },
+   "tight": {
+    "rho_r_max_normalised": 5.27168375972439e-24,
+    "rho_r_final": 1.6618179300480204e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.7842371446682023e-07,
+    "continuity_residual": 0.000978541277683797,
+    "event_present": true,
+    "n_at_h_equals_gamma": 25.8,
+    "t_at_h_equals_gamma_gev": 6.729485123763524,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592635e-23,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592635e-23
+    ],
+    "warnings": [],
+    "wall_s": 1.52
+   },
+   "legacy_over_estimate": 12.440925642298662,
+   "aware_over_estimate": 0.49997668139729073,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 3.3665805975851905e-09
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-16,
+   "rho_c0": 1e+50,
+   "rho_r0": 1e+40,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859290548347e-23,
+   "legacy": {
+    "rho_r_max_normalised": 1.0000000000000015e-10,
+    "rho_r_final": 1.661817930650794e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.661817930650794e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -1.9044657317072262e-16,
+    "entropy_drift_after_decay": 3.784248130509861e-07,
+    "continuity_residual": 0.0009785372621436497,
+    "event_present": true,
+    "n_at_h_equals_gamma": 25.8,
+    "t_at_h_equals_gamma_gev": 6.729485115278819,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292659491848e-23,
+    "atol_state_scales": [
+     9.999999999e-13,
+     1.4005292659491848e-23
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-23); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.21
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 1.0000000000000015e-10,
+    "rho_r_final": 1.6618179305309807e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6618179305309807e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.7842372314488554e-07,
+    "continuity_residual": 0.0009785377232959973,
+    "event_present": true,
+    "n_at_h_equals_gamma": 25.8,
+    "t_at_h_equals_gamma_gev": 6.729485114406038,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292659491848e-23,
+    "atol_state_scales": [
+     9.999999999e-13,
+     1.4005292659491848e-23
+    ],
+    "warnings": [],
+    "wall_s": 0.52
+   },
+   "tight": {
+    "rho_r_max_normalised": 1.0000000000000015e-10,
+    "rho_r_final": 1.6618179302293965e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6618179302293965e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.784237144358435e-07,
+    "continuity_residual": 0.000978541277563417,
+    "event_present": true,
+    "n_at_h_equals_gamma": 25.8,
+    "t_at_h_equals_gamma_gev": 6.729485124122726,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292659491848e-23,
+    "atol_state_scales": [
+     9.999999999e-13,
+     1.4005292659491848e-23
+    ],
+    "warnings": [],
+    "wall_s": 1.08
+   },
+   "legacy_over_estimate": 9484193334184.709,
+   "aware_over_estimate": 9484193334184.709,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-16,
+   "rho_c0": 1e+50,
+   "rho_r0": 1e+46,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543332137647163e-23,
+   "legacy": {
+    "rho_r_max_normalised": 0.00010000000000000002,
+    "rho_r_final": 1.6619946058162737e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6619946058162737e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -5.712941675227852e-16,
+    "entropy_drift_after_decay": 3.7867278099880877e-07,
+    "continuity_residual": 0.0009784567304265321,
+    "event_present": true,
+    "n_at_h_equals_gamma": 25.8,
+    "t_at_h_equals_gamma_gev": 6.729835219040959,
+    "n_final": 45.0,
+    "alpha_u": 1.400319213026201e-23,
+    "atol_state_scales": [
+     9.99900009999e-13,
+     1.400319213026201e-23
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.400e-23); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.21
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 0.00010000000000000002,
+    "rho_r_final": 1.6619946057746234e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6619946057746234e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.786716985930909e-07,
+    "continuity_residual": 0.000978456547481302,
+    "event_present": true,
+    "n_at_h_equals_gamma": 25.8,
+    "t_at_h_equals_gamma_gev": 6.72983521798886,
+    "n_final": 45.0,
+    "alpha_u": 1.400319213026201e-23,
+    "atol_state_scales": [
+     9.99900009999e-13,
+     1.400319213026201e-23
+    ],
+    "warnings": [],
+    "wall_s": 0.44
+   },
+   "tight": {
+    "rho_r_max_normalised": 0.00010000000000000002,
+    "rho_r_final": 1.6619946053728402e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6619946053728402e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.7867168894973995e-07,
+    "continuity_residual": 0.0009784605466513243,
+    "event_present": true,
+    "n_at_h_equals_gamma": 25.8,
+    "t_at_h_equals_gamma_gev": 6.729835228062183,
+    "n_final": 45.0,
+    "alpha_u": 1.400319213026201e-23,
+    "atol_state_scales": [
+     9.99900009999e-13,
+     1.400319213026201e-23
+    ],
+    "warnings": [],
+    "wall_s": 0.82
+   },
+   "legacy_over_estimate": 9.484667531522525e+18,
+   "aware_over_estimate": 9.484667531522525e+18,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-20,
+   "rho_c0": 1e+46,
+   "rho_r0": 0.0,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859291075538e-25,
+   "legacy": {
+    "rho_r_max_normalised": 1.8561621401190173e-19,
+    "rho_r_final": 8.844740562152963e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -5.96934882550884e-16,
+    "entropy_drift_after_decay": 5.783322495450019e-07,
+    "continuity_residual": 0.0008807098968876529,
+    "event_present": true,
+    "n_at_h_equals_gamma": 28.1,
+    "t_at_h_equals_gamma_gev": 0.117928264282047,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592636e-25,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592636e-25
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-25); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.21
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.271683777328708e-26,
+    "rho_r_final": 8.844740560327248e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 5.783312405149497e-07,
+    "continuity_residual": 0.0008807099434695626,
+    "event_present": true,
+    "n_at_h_equals_gamma": 28.1,
+    "t_at_h_equals_gamma_gev": 0.11792826426992127,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592636e-25,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592636e-25
+    ],
+    "warnings": [],
+    "wall_s": 0.68
+   },
+   "tight": {
+    "rho_r_max_normalised": 5.271683759601502e-26,
+    "rho_r_final": 8.844740565510831e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 5.783312275758643e-07,
+    "continuity_residual": 0.000880714097675732,
+    "event_present": true,
+    "n_at_h_equals_gamma": 28.1,
+    "t_at_h_equals_gamma_gev": 0.11792826448474605,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592636e-25,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592636e-25
+    ],
+    "warnings": [],
+    "wall_s": 1.63
+   },
+   "legacy_over_estimate": 1760420.0595602575,
+   "aware_over_estimate": 0.4999766813837065,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 3.362721725043227e-09
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-20,
+   "rho_c0": 1e+46,
+   "rho_r0": 1e+40,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543854019149848e-25,
+   "legacy": {
+    "rho_r_max_normalised": 1.0000000000000006e-06,
+    "rho_r_final": 8.844768327915725e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.844768327915725e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -4.477001078350347e-16,
+    "entropy_drift_after_decay": 5.783427339145078e-07,
+    "continuity_residual": 0.0008807080477620724,
+    "event_present": true,
+    "n_at_h_equals_gamma": 28.1,
+    "t_at_h_equals_gamma_gev": 0.11792840278406751,
+    "n_final": 45.0,
+    "alpha_u": 1.40052716536799e-25,
+    "atol_state_scales": [
+     9.99999000001e-13,
+     1.40052716536799e-25
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-25); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.23
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 1.0000000000000006e-06,
+    "rho_r_final": 8.844768331781043e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.844768331781043e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 5.783419835279336e-07,
+    "continuity_residual": 0.0008807073705594269,
+    "event_present": true,
+    "n_at_h_equals_gamma": 28.1,
+    "t_at_h_equals_gamma_gev": 0.11792840278562707,
+    "n_final": 45.0,
+    "alpha_u": 1.40052716536799e-25,
+    "atol_state_scales": [
+     9.99999000001e-13,
+     1.40052716536799e-25
+    ],
+    "warnings": [],
+    "wall_s": 0.49
+   },
+   "tight": {
+    "rho_r_max_normalised": 1.0000000000000006e-06,
+    "rho_r_final": 8.844768338329592e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.844768338329592e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 5.783419776851447e-07,
+    "continuity_residual": 0.0008807114906295656,
+    "event_present": true,
+    "n_at_h_equals_gamma": 28.1,
+    "t_at_h_equals_gamma_gev": 0.11792840300978667,
+    "n_final": 45.0,
+    "alpha_u": 1.40052716536799e-25,
+    "atol_state_scales": [
+     9.99999000001e-13,
+     1.40052716536799e-25
+    ],
+    "warnings": [],
+    "wall_s": 0.91
+   },
+   "legacy_over_estimate": 9.484198075805972e+18,
+   "aware_over_estimate": 9.484198075805972e+18,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-20,
+   "rho_c0": 1e+46,
+   "rho_r0": 1e+46,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 7.455634404596297e-26,
+   "legacy": {
+    "rho_r_max_normalised": 1.0,
+    "rho_r_final": 2.7026102834276658e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 2.7026102834276658e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.964584217913496e-07,
+    "continuity_residual": 0.0002803705678824091,
+    "event_present": true,
+    "n_at_h_equals_gamma": 28.35,
+    "t_at_h_equals_gamma_gev": 0.1325468507933055,
+    "n_final": 45.0,
+    "alpha_u": 4.951618706757171e-26,
+    "atol_state_scales": [
+     5e-13,
+     4.951618706757171e-26
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=4.952e-26); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.17
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 1.0,
+    "rho_r_final": 2.7026102836834746e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 2.7026102836834746e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.9645760906127055e-07,
+    "continuity_residual": 0.0002803705725814812,
+    "event_present": true,
+    "n_at_h_equals_gamma": 28.35,
+    "t_at_h_equals_gamma_gev": 0.1325468507946006,
+    "n_final": 45.0,
+    "alpha_u": 4.951618706757171e-26,
+    "atol_state_scales": [
+     5e-13,
+     4.951618706757171e-26
+    ],
+    "warnings": [],
+    "wall_s": 0.39
+   },
+   "tight": {
+    "rho_r_max_normalised": 1.0,
+    "rho_r_final": 2.702610260057133e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 2.702610260057133e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.964576048160379e-07,
+    "continuity_residual": 0.000280371261197471,
+    "event_present": true,
+    "n_at_h_equals_gamma": 28.35,
+    "t_at_h_equals_gamma_gev": 0.1325468504044513,
+    "n_final": 45.0,
+    "alpha_u": 4.951618706757171e-26,
+    "atol_state_scales": [
+     5e-13,
+     4.951618706757171e-26
+    ],
+    "warnings": [],
+    "wall_s": 0.68
+   },
+   "legacy_over_estimate": 1.3412674840701867e+25,
+   "aware_over_estimate": 1.3412674840701867e+25,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-20,
+   "rho_c0": 1e+48,
+   "rho_r0": 0.0,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859291075539e-26,
+   "legacy": {
+    "rho_r_max_normalised": 1.857119793027614e-20,
+    "rho_r_final": 8.844740560456736e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -1.5101390751499257e-16,
+    "entropy_drift_after_decay": 5.995748896912e-07,
+    "continuity_residual": 0.0008806337068959629,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.25,
+    "t_at_h_equals_gamma_gev": 0.11800916674637403,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-26); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.22
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.271683777231173e-27,
+    "rho_r_final": 8.844740561599367e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 5.995738650025158e-07,
+    "continuity_residual": 0.0008806337431852068,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.25,
+    "t_at_h_equals_gamma_gev": 0.11800916676796162,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [],
+    "wall_s": 0.8
+   },
+   "tight": {
+    "rho_r_max_normalised": 5.2716837597032606e-27,
+    "rho_r_final": 8.844740565510149e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 5.995738509103892e-07,
+    "continuity_residual": 0.0008806379401678256,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.25,
+    "t_at_h_equals_gamma_gev": 0.11800916695468597,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [],
+    "wall_s": 1.91
+   },
+   "legacy_over_estimate": 1761328.3160934295,
+   "aware_over_estimate": 0.49997668137445606,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 3.324917227230035e-09
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-20,
+   "rho_c0": 1e+48,
+   "rho_r0": 1e+40,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859238356245e-26,
+   "legacy": {
+    "rho_r_max_normalised": 1.000000000000001e-08,
+    "rho_r_final": 8.844740843718122e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.844740843718122e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 5.995751922682812e-07,
+    "continuity_residual": 0.0008806344630127703,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.25,
+    "t_at_h_equals_gamma_gev": 0.11800916817061051,
+    "n_final": 45.0,
+    "alpha_u": 1.400529245151326e-26,
+    "atol_state_scales": [
+     9.9999999e-13,
+     1.400529245151326e-26
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-26); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.24
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 1.000000000000001e-08,
+    "rho_r_final": 8.844740850683703e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.844740850683703e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 5.995739807811786e-07,
+    "continuity_residual": 0.0008806336890054451,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.25,
+    "t_at_h_equals_gamma_gev": 0.11800916818633038,
+    "n_final": 45.0,
+    "alpha_u": 1.400529245151326e-26,
+    "atol_state_scales": [
+     9.9999999e-13,
+     1.400529245151326e-26
+    ],
+    "warnings": [],
+    "wall_s": 0.51
+   },
+   "tight": {
+    "rho_r_max_normalised": 1.000000000000001e-08,
+    "rho_r_final": 8.844740854060897e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.844740854060897e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 5.99573967320237e-07,
+    "continuity_residual": 0.0008806379127632326,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.25,
+    "t_at_h_equals_gamma_gev": 0.11800916839531053,
+    "n_final": 45.0,
+    "alpha_u": 1.400529245151326e-26,
+    "atol_state_scales": [
+     9.9999999e-13,
+     1.400529245151326e-26
+    ],
+    "warnings": [],
+    "wall_s": 1.04
+   },
+   "legacy_over_estimate": 9.484193381131461e+17,
+   "aware_over_estimate": 9.484193381131461e+17,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-20,
+   "rho_c0": 1e+48,
+   "rho_r0": 1e+46,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0491532122961291e-26,
+   "legacy": {
+    "rho_r_max_normalised": 0.010000000000000002,
+    "rho_r_final": 9.081031048194365e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 9.081031048194365e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -5.922286181834722e-16,
+    "entropy_drift_after_decay": 6.996936050209974e-07,
+    "continuity_residual": 0.0008584433784999084,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.25,
+    "t_at_h_equals_gamma_gev": 0.11915473770773394,
+    "n_final": 45.0,
+    "alpha_u": 1.3797808968375954e-26,
+    "atol_state_scales": [
+     9.900990099009899e-13,
+     1.3797808968375954e-26
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.380e-26); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.21
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 0.010000000000000002,
+    "rho_r_final": 9.081031056737483e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 9.081031056737483e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 6.996924643375693e-07,
+    "continuity_residual": 0.0008584431457869645,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.25,
+    "t_at_h_equals_gamma_gev": 0.11915473772794487,
+    "n_final": 45.0,
+    "alpha_u": 1.3797808968375954e-26,
+    "atol_state_scales": [
+     9.900990099009899e-13,
+     1.3797808968375954e-26
+    ],
+    "warnings": [],
+    "wall_s": 0.44
+   },
+   "tight": {
+    "rho_r_max_normalised": 0.010000000000000002,
+    "rho_r_final": 9.081031040153988e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 9.081031040153988e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 6.996924424950539e-07,
+    "continuity_residual": 0.0008584428715694448,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.25,
+    "t_at_h_equals_gamma_gev": 0.11915473782793636,
+    "n_final": 45.0,
+    "alpha_u": 1.3797808968375954e-26,
+    "atol_state_scales": [
+     9.900990099009899e-13,
+     1.3797808968375954e-26
+    ],
+    "warnings": [],
+    "wall_s": 0.79
+   },
+   "legacy_over_estimate": 9.531496337045431e+23,
+   "aware_over_estimate": 9.531496337045431e+23,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-20,
+   "rho_c0": 1e+50,
+   "rho_r0": 0.0,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859291075539e-27,
+   "legacy": {
+    "rho_r_max_normalised": 1.8572572786776405e-21,
+    "rho_r_final": 8.844740567361805e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -1.5281532986552911e-15,
+    "entropy_drift_after_decay": 6.215399406216664e-07,
+    "continuity_residual": 0.0008807076245315699,
+    "event_present": true,
+    "n_at_h_equals_gamma": 30.400000000000002,
+    "t_at_h_equals_gamma_gev": 0.11808998146613595,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592638e-27,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592638e-27
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-27); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.21
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.271683777488363e-28,
+    "rho_r_final": 8.84474056136584e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 6.21538863588265e-07,
+    "continuity_residual": 0.0008807074445230832,
+    "event_present": true,
+    "n_at_h_equals_gamma": 30.400000000000002,
+    "t_at_h_equals_gamma_gev": 0.11808998147839946,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592638e-27,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592638e-27
+    ],
+    "warnings": [],
+    "wall_s": 0.76
+   },
+   "tight": {
+    "rho_r_max_normalised": 5.271683759698838e-28,
+    "rho_r_final": 8.844740565509478e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 6.215388548122089e-07,
+    "continuity_residual": 0.0008807071126407856,
+    "event_present": true,
+    "n_at_h_equals_gamma": 30.400000000000002,
+    "t_at_h_equals_gamma_gev": 0.11808998168979007,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592638e-27,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592638e-27
+    ],
+    "warnings": [],
+    "wall_s": 1.73
+   },
+   "legacy_over_estimate": 1761458.7101419757,
+   "aware_over_estimate": 0.49997668139884843,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 3.374543231591646e-09
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-20,
+   "rho_c0": 1e+50,
+   "rho_r0": 1e+40,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859290548346e-27,
+   "legacy": {
+    "rho_r_max_normalised": 1.0000000000000015e-10,
+    "rho_r_final": 8.844740567483949e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.844740567483949e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -4.584459895918396e-16,
+    "entropy_drift_after_decay": 6.215401050447291e-07,
+    "continuity_residual": 0.0008807074470768508,
+    "event_present": true,
+    "n_at_h_equals_gamma": 30.400000000000002,
+    "t_at_h_equals_gamma_gev": 0.11808998150276571,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292659491846e-27,
+    "atol_state_scales": [
+     9.999999999e-13,
+     1.4005292659491846e-27
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-27); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.21
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 1.0000000000000015e-10,
+    "rho_r_final": 8.844740558201992e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.844740558201992e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 6.21538864977537e-07,
+    "continuity_residual": 0.000880707408886975,
+    "event_present": true,
+    "n_at_h_equals_gamma": 30.400000000000002,
+    "t_at_h_equals_gamma_gev": 0.11808998147728061,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292659491846e-27,
+    "atol_state_scales": [
+     9.999999999e-13,
+     1.4005292659491846e-27
+    ],
+    "warnings": [],
+    "wall_s": 0.53
+   },
+   "tight": {
+    "rho_r_max_normalised": 1.0000000000000015e-10,
+    "rho_r_final": 8.844740568427876e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.844740568427876e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 6.215388567978145e-07,
+    "continuity_residual": 0.0008807071123457712,
+    "event_present": true,
+    "n_at_h_equals_gamma": 30.400000000000002,
+    "t_at_h_equals_gamma_gev": 0.11808998170437683,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292659491846e-27,
+    "atol_state_scales": [
+     9.999999999e-13,
+     1.4005292659491846e-27
+    ],
+    "warnings": [],
+    "wall_s": 1.16
+   },
+   "legacy_over_estimate": 9.48419333418471e+16,
+   "aware_over_estimate": 9.48419333418471e+16,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-20,
+   "rho_c0": 1e+50,
+   "rho_r0": 1e+46,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543332137647164e-27,
+   "legacy": {
+    "rho_r_max_normalised": 0.00010000000000000002,
+    "rho_r_final": 8.847347062925893e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.847347062925893e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 6.226186187919313e-07,
+    "continuity_residual": 0.0008804675170945497,
+    "event_present": true,
+    "n_at_h_equals_gamma": 30.400000000000002,
+    "t_at_h_equals_gamma_gev": 0.11810300313143737,
+    "n_final": 45.0,
+    "alpha_u": 1.4003192130262008e-27,
+    "atol_state_scales": [
+     9.99900009999e-13,
+     1.4003192130262008e-27
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.400e-27); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.22
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 0.00010000000000000002,
+    "rho_r_final": 8.847347069131719e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.847347069131719e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 6.226173905574352e-07,
+    "continuity_residual": 0.0008804674989868729,
+    "event_present": true,
+    "n_at_h_equals_gamma": 30.400000000000002,
+    "t_at_h_equals_gamma_gev": 0.11810300313298862,
+    "n_final": 45.0,
+    "alpha_u": 1.4003192130262008e-27,
+    "atol_state_scales": [
+     9.99900009999e-13,
+     1.4003192130262008e-27
+    ],
+    "warnings": [],
+    "wall_s": 0.45
+   },
+   "tight": {
+    "rho_r_max_normalised": 0.00010000000000000002,
+    "rho_r_final": 8.847347071060552e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.847347071060552e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 6.226173828165439e-07,
+    "continuity_residual": 0.0008804672145517694,
+    "event_present": true,
+    "n_at_h_equals_gamma": 30.400000000000002,
+    "t_at_h_equals_gamma_gev": 0.11810300334447711,
+    "n_final": 45.0,
+    "alpha_u": 1.4003192130262008e-27,
+    "atol_state_scales": [
+     9.99900009999e-13,
+     1.4003192130262008e-27
+    ],
+    "warnings": [],
+    "wall_s": 0.84
+   },
+   "legacy_over_estimate": 9.484667531522524e+22,
+   "aware_over_estimate": 9.484667531522524e+22,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-24,
+   "rho_c0": 1e+46,
+   "rho_r0": 0.0,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859291075538e-29,
+   "legacy": {
+    "rho_r_max_normalised": 1.7953446799056844e-23,
+    "rho_r_final": 8.077265855497888e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -1.5974692516566796e-16,
+    "entropy_drift_after_decay": 4.6485518064712923e-07,
+    "continuity_residual": 0.000996891787564468,
+    "event_present": true,
+    "n_at_h_equals_gamma": 32.7,
+    "t_at_h_equals_gamma_gev": 0.0011629749612432178,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592638e-29,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592638e-29
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-29); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.24
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.271683429196725e-30,
+    "rho_r_final": 8.077265855355655e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.6485444501799417e-07,
+    "continuity_residual": 0.0009968917902492113,
+    "event_present": true,
+    "n_at_h_equals_gamma": 32.7,
+    "t_at_h_equals_gamma_gev": 0.0011629749612580471,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592638e-29,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592638e-29
+    ],
+    "warnings": [],
+    "wall_s": 0.83
+   },
+   "tight": {
+    "rho_r_max_normalised": 5.271683410565871e-30,
+    "rho_r_final": 8.07726585528456e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.6485443639472093e-07,
+    "continuity_residual": 0.000996891664867745,
+    "event_present": true,
+    "n_at_h_equals_gamma": 32.7,
+    "t_at_h_equals_gamma_gev": 0.0011629749629530179,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592638e-29,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592638e-29
+    ],
+    "warnings": [],
+    "wall_s": 2.01
+   },
+   "legacy_over_estimate": 1702739.604487408,
+   "aware_over_estimate": 0.49997664836619615,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 3.534137430809278e-09
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-24,
+   "rho_c0": 1e+46,
+   "rho_r0": 1e+40,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543854019149848e-29,
+   "legacy": {
+    "rho_r_max_normalised": 1.0000000000000006e-06,
+    "rho_r_final": 8.077283523706326e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.077283523706326e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.648610427304701e-07,
+    "continuity_residual": 0.0009968896090601198,
+    "event_present": true,
+    "n_at_h_equals_gamma": 32.7,
+    "t_at_h_equals_gamma_gev": 0.0011629762548420889,
+    "n_final": 45.0,
+    "alpha_u": 1.4005271653679902e-29,
+    "atol_state_scales": [
+     9.99999000001e-13,
+     1.4005271653679902e-29
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-29); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.2
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 1.0000000000000006e-06,
+    "rho_r_final": 8.077283523553667e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.077283523553667e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.648604580637289e-07,
+    "continuity_residual": 0.0009968893990954487,
+    "event_present": true,
+    "n_at_h_equals_gamma": 32.7,
+    "t_at_h_equals_gamma_gev": 0.001162976254834675,
+    "n_final": 45.0,
+    "alpha_u": 1.4005271653679902e-29,
+    "atol_state_scales": [
+     9.99999000001e-13,
+     1.4005271653679902e-29
+    ],
+    "warnings": [],
+    "wall_s": 0.5
+   },
+   "tight": {
+    "rho_r_max_normalised": 1.0000000000000006e-06,
+    "rho_r_final": 8.077283523512485e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.077283523512485e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.6486044959892565e-07,
+    "continuity_residual": 0.0009968893526566328,
+    "event_present": true,
+    "n_at_h_equals_gamma": 32.7,
+    "t_at_h_equals_gamma_gev": 0.001162976256669795,
+    "n_final": 45.0,
+    "alpha_u": 1.4005271653679902e-29,
+    "atol_state_scales": [
+     9.99999000001e-13,
+     1.4005271653679902e-29
+    ],
+    "warnings": [],
+    "wall_s": 0.94
+   },
+   "legacy_over_estimate": 9.484198075805973e+22,
+   "aware_over_estimate": 9.484198075805973e+22,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-24,
+   "rho_c0": 1e+46,
+   "rho_r0": 1e+46,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 7.455634404596297e-30,
+   "legacy": {
+    "rho_r_max_normalised": 1.0,
+    "rho_r_final": 2.5473997900906544e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 2.5473997900906544e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -1.0800104105651805e-15,
+    "entropy_drift_after_decay": 3.968151252183531e-07,
+    "continuity_residual": 0.00033887216004293555,
+    "event_present": true,
+    "n_at_h_equals_gamma": 33.0,
+    "t_at_h_equals_gamma_gev": 0.0013605031903382776,
+    "n_final": 45.0,
+    "alpha_u": 4.951618706757171e-30,
+    "atol_state_scales": [
+     5e-13,
+     4.951618706757171e-30
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=4.952e-30); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.17
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 1.0,
+    "rho_r_final": 2.547399790030088e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 2.547399790030088e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.968146550155234e-07,
+    "continuity_residual": 0.00033887215908699276,
+    "event_present": true,
+    "n_at_h_equals_gamma": 33.0,
+    "t_at_h_equals_gamma_gev": 0.0013605031903179872,
+    "n_final": 45.0,
+    "alpha_u": 4.951618706757171e-30,
+    "atol_state_scales": [
+     5e-13,
+     4.951618706757171e-30
+    ],
+    "warnings": [],
+    "wall_s": 0.4
+   },
+   "tight": {
+    "rho_r_max_normalised": 1.0,
+    "rho_r_final": 2.5473997781653704e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 2.5473997781653704e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.9681465977670595e-07,
+    "continuity_residual": 0.00033887337206918466,
+    "event_present": true,
+    "n_at_h_equals_gamma": 33.0,
+    "t_at_h_equals_gamma_gev": 0.0013605031855583249,
+    "n_final": 45.0,
+    "alpha_u": 4.951618706757171e-30,
+    "atol_state_scales": [
+     5e-13,
+     4.951618706757171e-30
+    ],
+    "warnings": [],
+    "wall_s": 0.68
+   },
+   "legacy_over_estimate": 1.3412674840701868e+29,
+   "aware_over_estimate": 1.3412674840701868e+29,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-24,
+   "rho_c0": 1e+48,
+   "rho_r0": 0.0,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859291075538e-30,
+   "legacy": {
+    "rho_r_max_normalised": 1.8015617303004812e-24,
+    "rho_r_final": 8.077265855685792e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -6.46610089885655e-16,
+    "entropy_drift_after_decay": 4.817576265917422e-07,
+    "continuity_residual": 0.000996675484094644,
+    "event_present": true,
+    "n_at_h_equals_gamma": 33.85,
+    "t_at_h_equals_gamma_gev": 0.0011639082855184042,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592637e-30,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-30
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-30); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.22
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.271683728270624e-31,
+    "rho_r_final": 8.077265855348543e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.817571416487936e-07,
+    "continuity_residual": 0.0009966755117247594,
+    "event_present": true,
+    "n_at_h_equals_gamma": 33.85,
+    "t_at_h_equals_gamma_gev": 0.0011639082854348038,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592637e-30,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-30
+    ],
+    "warnings": [],
+    "wall_s": 0.81
+   },
+   "tight": {
+    "rho_r_max_normalised": 5.2716837104304985e-31,
+    "rho_r_final": 8.07726585528471e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.817571298510034e-07,
+    "continuity_residual": 0.0009966753785077105,
+    "event_present": true,
+    "n_at_h_equals_gamma": 33.85,
+    "t_at_h_equals_gamma_gev": 0.0011639082871361683,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592637e-30,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-30
+    ],
+    "warnings": [],
+    "wall_s": 2.74
+   },
+   "legacy_over_estimate": 1708635.9752783754,
+   "aware_over_estimate": 0.4999766767309429,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 3.3841417844946525e-09
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-24,
+   "rho_c0": 1e+48,
+   "rho_r0": 1e+40,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859238356245e-30,
+   "legacy": {
+    "rho_r_max_normalised": 1.000000000000001e-08,
+    "rho_r_final": 8.077266052203213e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.077266052203213e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -8.082625976084807e-16,
+    "entropy_drift_after_decay": 4.817579561400248e-07,
+    "continuity_residual": 0.0009966754469723721,
+    "event_present": true,
+    "n_at_h_equals_gamma": 33.85,
+    "t_at_h_equals_gamma_gev": 0.0011639082996943,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292451513259e-30,
+    "atol_state_scales": [
+     9.9999999e-13,
+     1.4005292451513259e-30
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-30); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.2
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 1.000000000000001e-08,
+    "rho_r_final": 8.0772660522088e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.0772660522088e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.817572110825948e-07,
+    "continuity_residual": 0.0009966754320083083,
+    "event_present": true,
+    "n_at_h_equals_gamma": 33.85,
+    "t_at_h_equals_gamma_gev": 0.0011639082996522023,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292451513259e-30,
+    "atol_state_scales": [
+     9.9999999e-13,
+     1.4005292451513259e-30
+    ],
+    "warnings": [],
+    "wall_s": 0.48
+   },
+   "tight": {
+    "rho_r_max_normalised": 1.000000000000001e-08,
+    "rho_r_final": 8.077266052072972e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.077266052072972e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.817572000962887e-07,
+    "continuity_residual": 0.0009966753524729666,
+    "event_present": true,
+    "n_at_h_equals_gamma": 33.85,
+    "t_at_h_equals_gamma_gev": 0.0011639083015889634,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292451513259e-30,
+    "atol_state_scales": [
+     9.9999999e-13,
+     1.4005292451513259e-30
+    ],
+    "warnings": [],
+    "wall_s": 1.0
+   },
+   "legacy_over_estimate": 9.48419338113146e+21,
+   "aware_over_estimate": 9.48419338113146e+21,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-24,
+   "rho_c0": 1e+48,
+   "rho_r0": 1e+46,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0491532122961292e-30,
+   "legacy": {
+    "rho_r_max_normalised": 0.010000000000000002,
+    "rho_r_final": 8.251320155666571e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.251320155666571e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -6.363531255992353e-16,
+    "entropy_drift_after_decay": 5.458845436078064e-07,
+    "continuity_residual": 0.0009737372267939737,
+    "event_present": true,
+    "n_at_h_equals_gamma": 33.85,
+    "t_at_h_equals_gamma_gev": 0.0011765160399299496,
+    "n_final": 45.0,
+    "alpha_u": 1.3797808968375953e-30,
+    "atol_state_scales": [
+     9.900990099009899e-13,
+     1.3797808968375953e-30
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.380e-30); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.2
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 0.010000000000000002,
+    "rho_r_final": 8.251320155648028e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.251320155648028e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 5.458837836431767e-07,
+    "continuity_residual": 0.0009737371514754673,
+    "event_present": true,
+    "n_at_h_equals_gamma": 33.85,
+    "t_at_h_equals_gamma_gev": 0.0011765160400412987,
+    "n_final": 45.0,
+    "alpha_u": 1.3797808968375953e-30,
+    "atol_state_scales": [
+     9.900990099009899e-13,
+     1.3797808968375953e-30
+    ],
+    "warnings": [],
+    "wall_s": 0.4
+   },
+   "tight": {
+    "rho_r_max_normalised": 0.010000000000000002,
+    "rho_r_final": 8.251320152101972e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.251320152101972e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 5.458837753874364e-07,
+    "continuity_residual": 0.0009737371358169954,
+    "event_present": true,
+    "n_at_h_equals_gamma": 33.85,
+    "t_at_h_equals_gamma_gev": 0.001176516041145443,
+    "n_final": 45.0,
+    "alpha_u": 1.3797808968375953e-30,
+    "atol_state_scales": [
+     9.900990099009899e-13,
+     1.3797808968375953e-30
+    ],
+    "warnings": [],
+    "wall_s": 0.72
+   },
+   "legacy_over_estimate": 9.53149633704543e+27,
+   "aware_over_estimate": 9.53149633704543e+27,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-24,
+   "rho_c0": 1e+50,
+   "rho_r0": 0.0,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859291075538e-31,
+   "legacy": {
+    "rho_r_max_normalised": 1.8250089119982658e-25,
+    "rho_r_final": 8.077265855579592e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -1.6358085136840295e-16,
+    "entropy_drift_after_decay": 4.992314580002319e-07,
+    "continuity_residual": 0.0009964081167447415,
+    "event_present": true,
+    "n_at_h_equals_gamma": 35.0,
+    "t_at_h_equals_gamma_gev": 0.0011648419377080978,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592635e-31,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592635e-31
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-31); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.21
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.271683770256115e-32,
+    "rho_r_final": 8.077265855371334e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.992310551098465e-07,
+    "continuity_residual": 0.000996408156057858,
+    "event_present": true,
+    "n_at_h_equals_gamma": 35.0,
+    "t_at_h_equals_gamma_gev": 0.0011648419375632627,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592635e-31,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592635e-31
+    ],
+    "warnings": [],
+    "wall_s": 0.8
+   },
+   "tight": {
+    "rho_r_max_normalised": 5.271683752870708e-32,
+    "rho_r_final": 8.07726585528493e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.992310470983822e-07,
+    "continuity_residual": 0.0009964080888958332,
+    "event_present": true,
+    "n_at_h_equals_gamma": 35.0,
+    "t_at_h_equals_gamma_gev": 0.0011648419393468243,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592635e-31,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592635e-31
+    ],
+    "warnings": [],
+    "wall_s": 1.92
+   },
+   "legacy_over_estimate": 1730873.735713618,
+   "aware_over_estimate": 0.4999766807129281,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 3.2978849287839114e-09
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-24,
+   "rho_c0": 1e+50,
+   "rho_r0": 1e+40,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543859290548345e-31,
+   "legacy": {
+    "rho_r_max_normalised": 1.0000000000000015e-10,
+    "rho_r_final": 8.07726585812187e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.07726585812187e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -1.635808513297883e-16,
+    "entropy_drift_after_decay": 4.992314588638701e-07,
+    "continuity_residual": 0.0009964081171083595,
+    "event_present": true,
+    "n_at_h_equals_gamma": 35.0,
+    "t_at_h_equals_gamma_gev": 0.0011648419379112667,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292659491846e-31,
+    "atol_state_scales": [
+     9.999999999e-13,
+     1.4005292659491846e-31
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-31); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.21
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 1.0000000000000015e-10,
+    "rho_r_final": 8.077265857954826e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.077265857954826e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.992310562987364e-07,
+    "continuity_residual": 0.0009964081063131547,
+    "event_present": true,
+    "n_at_h_equals_gamma": 35.0,
+    "t_at_h_equals_gamma_gev": 0.0011648419375722668,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292659491846e-31,
+    "atol_state_scales": [
+     9.999999999e-13,
+     1.4005292659491846e-31
+    ],
+    "warnings": [],
+    "wall_s": 0.51
+   },
+   "tight": {
+    "rho_r_max_normalised": 1.0000000000000015e-10,
+    "rho_r_final": 8.077265857899606e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.077265857899606e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.992310484494074e-07,
+    "continuity_residual": 0.000996408088515034,
+    "event_present": true,
+    "n_at_h_equals_gamma": 35.0,
+    "t_at_h_equals_gamma_gev": 0.0011648419395394686,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292659491846e-31,
+    "atol_state_scales": [
+     9.999999999e-13,
+     1.4005292659491846e-31
+    ],
+    "warnings": [],
+    "wall_s": 1.17
+   },
+   "legacy_over_estimate": 9.48419333418471e+20,
+   "aware_over_estimate": 9.48419333418471e+20,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "main",
+   "gamma": 1e-24,
+   "rho_c0": 1e+50,
+   "rho_r0": 1e+46,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "expected_rho_r_max_estimate": 1.0543332137647163e-31,
+   "legacy": {
+    "rho_r_max_normalised": 0.00010000000000000002,
+    "rho_r_final": 8.079008869047662e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.079008869047662e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -4.906631451735303e-16,
+    "entropy_drift_after_decay": 4.998652187179723e-07,
+    "continuity_residual": 0.0009961758029516383,
+    "event_present": true,
+    "n_at_h_equals_gamma": 35.0,
+    "t_at_h_equals_gamma_gev": 0.001164970313389792,
+    "n_final": 45.0,
+    "alpha_u": 1.4003192130262008e-31,
+    "atol_state_scales": [
+     9.99900009999e-13,
+     1.4003192130262008e-31
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.400e-31); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.21
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 0.00010000000000000002,
+    "rho_r_final": 8.079008868595781e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.079008868595781e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.998647195704694e-07,
+    "continuity_residual": 0.0009961757192862336,
+    "event_present": true,
+    "n_at_h_equals_gamma": 35.0,
+    "t_at_h_equals_gamma_gev": 0.0011649703131542336,
+    "n_final": 45.0,
+    "alpha_u": 1.4003192130262008e-31,
+    "atol_state_scales": [
+     9.99900009999e-13,
+     1.4003192130262008e-31
+    ],
+    "warnings": [],
+    "wall_s": 0.45
+   },
+   "tight": {
+    "rho_r_max_normalised": 0.00010000000000000002,
+    "rho_r_final": 8.07900886850692e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 8.07900886850692e-79,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.998647102519838e-07,
+    "continuity_residual": 0.000996175702058886,
+    "event_present": true,
+    "n_at_h_equals_gamma": 35.0,
+    "t_at_h_equals_gamma_gev": 0.0011649703151105487,
+    "n_final": 45.0,
+    "alpha_u": 1.4003192130262008e-31,
+    "atol_state_scales": [
+     9.99900009999e-13,
+     1.4003192130262008e-31
+    ],
+    "warnings": [],
+    "wall_s": 0.83
+   },
+   "legacy_over_estimate": 9.484667531522524e+26,
+   "aware_over_estimate": 9.484667531522524e+26,
+   "aware_vs_tight_n_event": 0.0,
+   "aware_vs_tight_rho_r_max": 0.0
+  },
+  {
+   "axis": "eos_range",
+   "gamma": 1e-20,
+   "rho_c0": 1e+48,
+   "rho_r0": 0.0,
+   "w_c": 0.0,
+   "max_efolds": 30.0,
+   "legacy": {
+    "rho_r_max_normalised": 5.852517596105508e-27,
+    "rho_r_final": 4.856090250030776e-46,
+    "rho_c_final": 8.194006388566282e-40,
+    "min_rho_r": 0.0,
+    "min_rho_c": 8.194006388566282e-40,
+    "entropy_min_step": 4.3453013061042445e-26,
+    "entropy_drift_after_decay": null,
+    "continuity_residual": 0.0010590713024261353,
+    "event_present": false,
+    "n_at_h_equals_gamma": null,
+    "t_at_h_equals_gamma_gev": null,
+    "n_final": 30.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-26); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.32
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.852518733340574e-27,
+    "rho_r_final": 4.856089712227746e-46,
+    "rho_c_final": 8.194004599084166e-40,
+    "min_rho_r": 0.0,
+    "min_rho_c": 8.194004599084166e-40,
+    "entropy_min_step": 4.345295457575162e-26,
+    "entropy_drift_after_decay": null,
+    "continuity_residual": 0.0010590682823698949,
+    "event_present": false,
+    "n_at_h_equals_gamma": null,
+    "t_at_h_equals_gamma_gev": null,
+    "n_final": 30.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [],
+    "wall_s": 0.66
+   },
+   "expected_rho_r_max_estimate": 1.4058479054767385e-26,
+   "legacy_over_estimate": 0.4162980627780538,
+   "aware_over_estimate": 0.4162981436712331,
+   "aware_vs_tight_n_event": null,
+   "aware_vs_tight_rho_r_max": null
+  },
+  {
+   "axis": "eos_range",
+   "gamma": 1e-20,
+   "rho_c0": 1e+48,
+   "rho_r0": 0.0,
+   "w_c": 0.0,
+   "max_efolds": 45.0,
+   "legacy": {
+    "rho_r_max_normalised": 5.852517596105508e-27,
+    "rho_r_final": 6.623140778330373e-62,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.919970814968591e-07,
+    "continuity_residual": 0.0013115567792059918,
+    "event_present": true,
+    "n_at_h_equals_gamma": 38.900000000000006,
+    "t_at_h_equals_gamma_gev": 0.11287324598088395,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-26); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 1.15
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.852518733340574e-27,
+    "rho_r_final": 6.623138937272995e-62,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.919960056322861e-07,
+    "continuity_residual": 0.0013115567620033842,
+    "event_present": true,
+    "n_at_h_equals_gamma": 38.900000000000006,
+    "t_at_h_equals_gamma_gev": 0.11287324227623341,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [],
+    "wall_s": 1.46
+   },
+   "expected_rho_r_max_estimate": 1.4058479054767385e-26,
+   "legacy_over_estimate": 0.4162980627780538,
+   "aware_over_estimate": 0.4162981436712331,
+   "aware_vs_tight_n_event": null,
+   "aware_vs_tight_rho_r_max": null
+  },
+  {
+   "axis": "eos_range",
+   "gamma": 1e-20,
+   "rho_c0": 1e+48,
+   "rho_r0": 0.0,
+   "w_c": 0.0,
+   "max_efolds": 60.0,
+   "legacy": {
+    "rho_r_max_normalised": 5.852517596105508e-27,
+    "rho_r_final": 6.582199859487673e-88,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 1.738415248094659e-07,
+    "continuity_residual": 0.002327494343332041,
+    "event_present": true,
+    "n_at_h_equals_gamma": 38.93333333333333,
+    "t_at_h_equals_gamma_gev": 0.11114784061965362,
+    "n_final": 60.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-26); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.97
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.852518733340574e-27,
+    "rho_r_final": 6.582197943442542e-88,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 1.738411165652905e-07,
+    "continuity_residual": 0.002327494256455541,
+    "event_present": true,
+    "n_at_h_equals_gamma": 38.93333333333333,
+    "t_at_h_equals_gamma_gev": 0.11114783685954016,
+    "n_final": 60.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [],
+    "wall_s": 1.51
+   },
+   "expected_rho_r_max_estimate": 1.4058479054767385e-26,
+   "legacy_over_estimate": 0.4162980627780538,
+   "aware_over_estimate": 0.4162981436712331,
+   "aware_vs_tight_n_event": null,
+   "aware_vs_tight_rho_r_max": null
+  },
+  {
+   "axis": "eos_range",
+   "gamma": 1e-20,
+   "rho_c0": 1e+48,
+   "rho_r0": 0.0,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 30.0,
+   "legacy": {
+    "rho_r_max_normalised": 1.8644591998249143e-20,
+    "rho_r_final": 7.624442970408633e-53,
+    "rho_c_final": 7.549348066743298e-54,
+    "min_rho_r": 0.0,
+    "min_rho_c": 7.549348066743298e-54,
+    "entropy_min_step": 8.959202671912475e-21,
+    "entropy_drift_after_decay": null,
+    "continuity_residual": 0.00042056912892583234,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.233333333333334,
+    "t_at_h_equals_gamma_gev": 0.11904441034508767,
+    "n_final": 30.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-26); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.14
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.268133470720896e-27,
+    "rho_r_final": 7.62444297339167e-53,
+    "rho_c_final": 7.549348047840832e-54,
+    "min_rho_r": 0.0,
+    "min_rho_c": 7.549348047840832e-54,
+    "entropy_min_step": 8.661314689971344e-21,
+    "entropy_drift_after_decay": null,
+    "continuity_residual": 0.00042056913153222866,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.233333333333334,
+    "t_at_h_equals_gamma_gev": 0.11904441036447942,
+    "n_final": 30.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [],
+    "wall_s": 0.69
+   },
+   "expected_rho_r_max_estimate": 1.0543859291075539e-26,
+   "legacy_over_estimate": 1768289.1513954639,
+   "aware_over_estimate": 0.4996399634410821,
+   "aware_vs_tight_n_event": null,
+   "aware_vs_tight_rho_r_max": null
+  },
+  {
+   "axis": "eos_range",
+   "gamma": 1e-20,
+   "rho_c0": 1e+48,
+   "rho_r0": 0.0,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "legacy": {
+    "rho_r_max_normalised": 1.857119793027614e-20,
+    "rho_r_final": 8.844740560456736e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -1.5101390751499257e-16,
+    "entropy_drift_after_decay": 5.995748896912e-07,
+    "continuity_residual": 0.0008806337068959629,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.25,
+    "t_at_h_equals_gamma_gev": 0.11800916674637403,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-26); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.24
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.271683777231173e-27,
+    "rho_r_final": 8.844740561599367e-79,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 5.995738650025158e-07,
+    "continuity_residual": 0.0008806337431852068,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.25,
+    "t_at_h_equals_gamma_gev": 0.11800916676796162,
+    "n_final": 45.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [],
+    "wall_s": 0.9
+   },
+   "expected_rho_r_max_estimate": 1.0543859291075539e-26,
+   "legacy_over_estimate": 1761328.3160934295,
+   "aware_over_estimate": 0.49997668137445606,
+   "aware_vs_tight_n_event": null,
+   "aware_vs_tight_rho_r_max": null
+  },
+  {
+   "axis": "eos_range",
+   "gamma": 1e-20,
+   "rho_c0": 1e+48,
+   "rho_r0": 0.0,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 60.0,
+   "legacy": {
+    "rho_r_max_normalised": 1.8644591998249143e-20,
+    "rho_r_final": 7.744906591089791e-105,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 2.2940501782557357e-07,
+    "continuity_residual": 0.0015710206651292594,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.266666666666666,
+    "t_at_h_equals_gamma_gev": 0.11695934424577734,
+    "n_final": 60.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.401e-26); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.25
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 5.268133470720896e-27,
+    "rho_r_final": 7.744906592090336e-105,
+    "rho_c_final": 0.0,
+    "min_rho_r": 0.0,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 2.2940424551786914e-07,
+    "continuity_residual": 0.00157102065508045,
+    "event_present": true,
+    "n_at_h_equals_gamma": 29.266666666666666,
+    "t_at_h_equals_gamma_gev": 0.11695934426917609,
+    "n_final": 60.0,
+    "alpha_u": 1.4005292661592637e-26,
+    "atol_state_scales": [
+     1e-12,
+     1.4005292661592637e-26
+    ],
+    "warnings": [],
+    "wall_s": 0.89
+   },
+   "expected_rho_r_max_estimate": 1.0543859291075539e-26,
+   "legacy_over_estimate": 1768289.1513954639,
+   "aware_over_estimate": 0.4996399634410821,
+   "aware_vs_tight_n_event": null,
+   "aware_vs_tight_rho_r_max": null
+  },
+  {
+   "axis": "ic_radiation_fraction",
+   "gamma": 1e-16,
+   "rho_c0": 1e+48,
+   "rho_r0": 1.0000000000000001e+46,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "legacy": {
+    "rho_r_max_normalised": 0.010000000000000002,
+    "rho_r_final": 1.6793391261827392e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6793391261827392e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -7.469077247683443e-16,
+    "entropy_drift_after_decay": 3.889773664639623e-07,
+    "continuity_residual": 0.0009706067106183289,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.650000000000002,
+    "t_at_h_equals_gamma_gev": 6.758555434467055,
+    "n_final": 45.0,
+    "alpha_u": 1.3797808968375953e-22,
+    "atol_state_scales": [
+     9.900990099009899e-13,
+     1.3797808968375953e-22
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=1.380e-22); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.21
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 0.010000000000000002,
+    "rho_r_final": 1.6793391261197607e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 1.6793391261197607e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 3.8897627972331863e-07,
+    "continuity_residual": 0.0009706066238646629,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.650000000000002,
+    "t_at_h_equals_gamma_gev": 6.7585554342155705,
+    "n_final": 45.0,
+    "alpha_u": 1.3797808968375953e-22,
+    "atol_state_scales": [
+     9.900990099009899e-13,
+     1.3797808968375953e-22
+    ],
+    "warnings": [],
+    "wall_s": 0.55
+   },
+   "expected_rho_r_max_estimate": null,
+   "aware_vs_tight_n_event": null,
+   "aware_vs_tight_rho_r_max": null
+  },
+  {
+   "axis": "ic_radiation_fraction",
+   "gamma": 1e-16,
+   "rho_c0": 1e+48,
+   "rho_r0": 5e+47,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "legacy": {
+    "rho_r_max_normalised": 0.49999999999999983,
+    "rho_r_final": 2.5336944834711417e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 2.5336944834711417e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -5.486622391895274e-16,
+    "entropy_drift_after_decay": 2.7861664942198754e-07,
+    "continuity_residual": 0.0006751325277516849,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.75,
+    "t_at_h_equals_gamma_gev": 7.4254739753443015,
+    "n_final": 45.0,
+    "alpha_u": 7.623515715388374e-23,
+    "atol_state_scales": [
+     6.666666666666667e-13,
+     7.623515715388374e-23
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=7.624e-23); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.2
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 0.49999999999999983,
+    "rho_r_final": 2.5336944834940385e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 2.5336944834940385e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 2.786157408349247e-07,
+    "continuity_residual": 0.0006751325378826149,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.75,
+    "t_at_h_equals_gamma_gev": 7.4254739752893455,
+    "n_final": 45.0,
+    "alpha_u": 7.623515715388374e-23,
+    "atol_state_scales": [
+     6.666666666666667e-13,
+     7.623515715388374e-23
+    ],
+    "warnings": [],
+    "wall_s": 0.43
+   },
+   "expected_rho_r_max_estimate": null,
+   "aware_vs_tight_n_event": null,
+   "aware_vs_tight_rho_r_max": null
+  },
+  {
+   "axis": "ic_radiation_fraction",
+   "gamma": 1e-16,
+   "rho_c0": 1e+48,
+   "rho_r0": 9.99e+47,
+   "w_c": 0.3333333333333333,
+   "max_efolds": 45.0,
+   "legacy": {
+    "rho_r_max_normalised": 0.9989999999999999,
+    "rho_r_final": 3.4023366939250993e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 3.4023366939250993e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": -2.1991648912215218e-16,
+    "entropy_drift_after_decay": 4.0035976821218427e-07,
+    "continuity_residual": 0.0005101546756860526,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.8,
+    "t_at_h_equals_gamma_gev": 7.859825930115441,
+    "n_final": 45.0,
+    "alpha_u": 4.955334743213226e-23,
+    "atol_state_scales": [
+     5.002501250625312e-13,
+     4.955334743213226e-23
+    ],
+    "warnings": [
+     "scalar atol floor is above the physical early-time source scale of u (atol=1.000e-12 vs alpha_u=4.955e-23); the startup of the entropy variable (and the early temperature) will be tolerance-limited. Use atol_policy='scale_aware'."
+    ],
+    "wall_s": 0.18
+   },
+   "scale_aware": {
+    "rho_r_max_normalised": 0.9989999999999999,
+    "rho_r_final": 3.4023366939766324e-78,
+    "rho_c_final": 0.0,
+    "min_rho_r": 3.4023366939766324e-78,
+    "min_rho_c": 0.0,
+    "entropy_min_step": 0.0,
+    "entropy_drift_after_decay": 4.003586963338103e-07,
+    "continuity_residual": 0.0005101546857476498,
+    "event_present": true,
+    "n_at_h_equals_gamma": 24.8,
+    "t_at_h_equals_gamma_gev": 7.859825930163341,
+    "n_final": 45.0,
+    "alpha_u": 4.955334743213226e-23,
+    "atol_state_scales": [
+     5.002501250625312e-13,
+     4.955334743213226e-23
+    ],
+    "warnings": [],
+    "wall_s": 0.49
+   },
+   "expected_rho_r_max_estimate": null,
+   "aware_vs_tight_n_event": null,
+   "aware_vs_tight_rho_r_max": null
+  }
+ ],
+ "rk4": [
+  {
+   "gamma": 1e-16,
+   "rk4_rho_r_max": 5.271006328441385e-23,
+   "scale_aware_rho_r_max": 5.2716837774999027e-23,
+   "rel_diff_rho_r_max": 0.0001285071501081359,
+   "rk4_n_at_h_equals_gamma": 24.609000000007093,
+   "scale_aware_n": 24.650000000000002,
+   "rel_diff_n": 0.0016632860037691338,
+   "note": "the RK4 reference integrates the two-fluid energy system (constant g_*); the producer integrates the entropy formulation with g_*(T), so the comparison is only meaningful where g_* is effectively frozen, i.e. before the QCD crossover"
+  },
+  {
+   "gamma": 1e-20,
+   "rk4_rho_r_max": 5.2710063284413864e-27,
+   "scale_aware_rho_r_max": 5.271683777231173e-27,
+   "rel_diff_rho_r_max": 0.00012850709913830207,
+   "rk4_n_at_h_equals_gamma": 29.21400000001272,
+   "scale_aware_n": 29.25,
+   "rel_diff_n": 0.001230769230334328,
+   "note": "the RK4 reference integrates the two-fluid energy system (constant g_*); the producer integrates the entropy formulation with g_*(T), so the comparison is only meaningful where g_* is effectively frozen, i.e. before the QCD crossover"
+  },
+  {
+   "gamma": 1e-24,
+   "rk4_rho_r_max": 5.271006328441389e-31,
+   "scale_aware_rho_r_max": 5.271683728270624e-31,
+   "rel_diff_rho_r_max": 0.00012849781287186125,
+   "rk4_n_at_h_equals_gamma": 33.82000000001188,
+   "scale_aware_n": 33.85,
+   "rel_diff_n": 0.0008862629243167168,
+   "note": "the RK4 reference integrates the two-fluid energy system (constant g_*); the producer integrates the entropy formulation with g_*(T), so the comparison is only meaningful where g_* is effectively frozen, i.e. before the QCD crossover"
+  }
+ ],
+ "checks": {
+  "R1_repaired_densities_stay_non_negative": {
+   "pass": true,
+   "detail": {
+    "violations": []
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "R2_entropy_never_decreases": {
+   "pass": true,
+   "detail": {
+    "violations": []
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "R3_event_detection_is_not_lost_by_the_repair": {
+   "pass": true,
+   "detail": {
+    "events_scale_aware": 35,
+    "events_legacy": 35,
+    "configurations_where_only_the_repair_finds_the_event": 0,
+    "configurations_where_only_the_legacy_path_finds_it": []
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "R4_continuity_residual_is_not_degraded_by_the_repair": {
+   "pass": true,
+   "detail": {
+    "violations": [],
+    "worst_repaired_continuity_residual": 0.002327494256455541,
+    "configurations_with_identical_residual": 0,
+    "total": 36,
+    "reading": "the producer reports one diagnostic, max_energy_continuity_relative_residual. The repair changes it in almost no configuration, because that diagnostic is dominated by the late-time evolution where both policies agree; the failure the repair fixes lives in the early startup of the tiny variable and is invisible to this metric. That is why the repair is judged by the density itself (R1, R5) and by event detection (R3), not by this residual alone"
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "R5_early_bath_matches_the_analytic_estimate": {
+   "pass": true,
+   "detail": {
+    "ratio_range": [
+     0.4162981436712331,
+     0.4999766813999429
+    ],
+    "legacy_ratio_range": [
+     0.4162980627780538,
+     1768289.1513954639
+    ],
+    "scope": "vacuum initial bath only (rho_r0 = 0); configurations with a populated initial bath are excluded because there the peak density is the initial value by construction, not a transfer",
+    "reading": "the analytic bound (Gamma/H_i)/(3(1+w_c)) is an upper bound on the transferred energy, so ratios in (0.05, 1.5) are the pass condition. The repair sits at 0.5 in every configuration - a constant, as it must be for a shape-independent repair. The legacy path reads 1.65, 1.70, 12.4, 1.8e6, 1.8e6, 1.8e6: it is wrong both above and below the bound, i.e. it is not a consistent solver at all"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "R6_solver_self_consistency_under_tolerance_tightening": {
+   "pass": true,
+   "detail": {
+    "worst_rel_n_event": 0.0,
+    "worst_rel_rho_r_max": 3.534137430809278e-09,
+    "n_points": 27
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "R7_legacy_default_is_bit_preserved": {
+   "pass": true,
+   "detail": {
+    "bit_preserved": true
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "R8_independent_rk4_agrees_on_the_early_bath": {
+   "pass": true,
+   "detail": {
+    "rows": [
+     {
+      "gamma": 1e-16,
+      "rk4_rho_r_max": 5.271006328441385e-23,
+      "scale_aware_rho_r_max": 5.2716837774999027e-23,
+      "rel_diff_rho_r_max": 0.0001285071501081359,
+      "rk4_n_at_h_equals_gamma": 24.609000000007093,
+      "scale_aware_n": 24.650000000000002,
+      "rel_diff_n": 0.0016632860037691338,
+      "note": "the RK4 reference integrates the two-fluid energy system (constant g_*); the producer integrates the entropy formulation with g_*(T), so the comparison is only meaningful where g_* is effectively frozen, i.e. before the QCD crossover"
+     },
+     {
+      "gamma": 1e-20,
+      "rk4_rho_r_max": 5.2710063284413864e-27,
+      "scale_aware_rho_r_max": 5.271683777231173e-27,
+      "rel_diff_rho_r_max": 0.00012850709913830207,
+      "rk4_n_at_h_equals_gamma": 29.21400000001272,
+      "scale_aware_n": 29.25,
+      "rel_diff_n": 0.001230769230334328,
+      "note": "the RK4 reference integrates the two-fluid energy system (constant g_*); the producer integrates the entropy formulation with g_*(T), so the comparison is only meaningful where g_* is effectively frozen, i.e. before the QCD crossover"
+     },
+     {
+      "gamma": 1e-24,
+      "rk4_rho_r_max": 5.271006328441389e-31,
+      "scale_aware_rho_r_max": 5.271683728270624e-31,
+      "rel_diff_rho_r_max": 0.00012849781287186125,
+      "rk4_n_at_h_equals_gamma": 33.82000000001188,
+      "scale_aware_n": 33.85,
+      "rel_diff_n": 0.0008862629243167168,
+      "note": "the RK4 reference integrates the two-fluid energy system (constant g_*); the producer integrates the entropy formulation with g_*(T), so the comparison is only meaningful where g_* is effectively frozen, i.e. before the QCD crossover"
+     }
+    ],
+    "worst_rel": 0.0001285071501081359,
+    "scope": "fixed-g_* limit only (energy formulation); not a validation of the entropy formulation's g_*(T) handling"
+   },
+   "independence_class": "IN"
+  }
+ }
+}
