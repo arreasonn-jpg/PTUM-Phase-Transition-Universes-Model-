@@ -7,3 +7,8 @@ pluggy==1.7.0
 Pygments==2.21.0
 pytest==9.2.0
 scipy==1.17.1
+# v2.4 evidence: 30-digit verification of the adiabatic remainder (mpmath) and the symbolic
+# derivative-order count (sympy). Both are pure Python; versions matched to the local environment
+# in which the v2.4 artefacts were produced.
+mpmath==1.3.0
+sympy==1.14.0

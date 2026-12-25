@@ -17,9 +17,13 @@ import json
 import math
 from pathlib import Path
 
-import mpmath as mp
 import numpy as np
 import pytest
+
+try:                                    # the 30-digit checks need mpmath; the rest of the suite does not
+    import mpmath as mp
+except ImportError:                     # pragma: no cover - CI installs it (requirements-ci.txt)
+    mp = None
 
 import ptum_v24_lib as W24
 from ptum_v23_jets import Jet
@@ -91,6 +95,7 @@ def test_jet_algebra_agrees_with_series_algebra() -> None:
 
 
 # --------------------------------------------------------------------- IN: asymptotics
+@pytest.mark.skipif(mp is None, reason="mpmath is not installed in this environment")
 def test_adiabatic_series_is_asymptotic() -> None:
     """IN — the successive differences fall and then rise: the series has no limit."""
     mp.mp.dps = 25
