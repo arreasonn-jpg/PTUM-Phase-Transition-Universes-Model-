@@ -3851,3 +3851,12 @@ The paired full-grid study completed **500/500 integrations**, covered 100 uniqu
 The classical lattice artifact still has five coarse adjacent spatial pairs above the predeclared 2% threshold. The finest five pairs pass, including 128->160 and 160->192; the full coarse-to-fine ladder is therefore not converged. The eight-member phase ensemble remains explicitly classical sensitivity data, not a physical quantum ensemble. The strict-JSON lattice artifact SHA-256 is af7a61fa0c9857d502cb5d60f304f30ef9ba5562b6698bac38788dcd687bfc94.
 
 **Gate interpretation:** this exact-head run independently confirms the previously claimed homogeneous post-threshold Gate 4 grid/tolerance study and adds a fresh 100-row benchmark/control scan. It does not promote Gate 5: the scan is homogeneous and classical, no quantum vacuum seed, renormalized stress/force, quantum backreaction or inhomogeneous waterfall is included. Gate 7 remains NOT MET because the high-scale benchmark has zero quartic rows and the five positive rows are confined to the low-scale classical control. Gate 10 remains PARTIAL because the lattice's full spatial ladder and physical ensemble/continuum criteria remain unmet, and a clean-room build is not established.
+
+
+## 2026-12-25 generation-dependent Z2 flavour-support audit
+
+Added `generation_dependent_z2_texture_audit` in `ptum_covariant_action.py`. It exhaustively enumerates the binary charges of generation-resolved Q_L, L_L, u_R, d_R and e_R, a common Higgs parity, and fixed q_psi=1 for up to three generations. The caller must provide the nonzero supports of all three ordinary Yukawa matrices and may provide the supports of the PTUM coefficient matrices. No physical texture is invented.
+
+For a shared support entry (i,j), the ordinary and psi-dressed parity equations differ by exactly one, so they cannot both be invariant. A two-generation regression fixture with disjoint supports demonstrates that algebraic feasibility is possible when the overlap condition is absent; this is only a logical counterexample, not a phenomenologically viable flavour model. Tests also reject out-of-range, boolean, duplicate and malformed indices.
+
+The audit does not impose CKM/PMNS data, derive the Wilson matrices, include spurions or prove anomaly freedom of an extended symmetry. It does not compute the renormalized thermal bias, vacuum splitting or wall-network evolution. Gate 5 remains **NOT MET**; this update narrows an algebraic uncertainty but supplies no physical defect-removal result.
