@@ -366,6 +366,9 @@ because the model it validates still rests on CALIBRATED `g_*(T)` and an EXTERNA
 
 * Branch: `arena/df1d29e2-ptum-phase-transition-universe`; code commit
   `279792d919e52086707aa82b24cc595a1d1ce494`.
+* Report/CI-record commit: `dafa2b935917648aa10472f9edd9b845e5797a32` (docs and manifest
+  only; no code, artifact, or producer change relative to `279792d`). Re-run CI on that
+  head: **SUCCESS** (run [51816771516](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/51816771516)).
 * CI: **SUCCESS** — GitHub Actions run
   [51815844611](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/51815844611)
   on `279792d`: `python-regression` plus all seven scientific audit jobs green
