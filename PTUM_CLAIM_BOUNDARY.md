@@ -2430,3 +2430,10 @@ The paired full-grid study completed **500/500 integrations**, covered 100 uniqu
 The classical lattice artifact still has five coarse adjacent spatial pairs above the predeclared 2% threshold. The finest five pairs pass, including 128->160 and 160->192; the full coarse-to-fine ladder is therefore not converged. The eight-member phase ensemble remains explicitly classical sensitivity data, not a physical quantum ensemble. The strict-JSON lattice artifact SHA-256 is af7a61fa0c9857d502cb5d60f304f30ef9ba5562b6698bac38788dcd687bfc94.
 
 **Gate interpretation:** this exact-head run independently confirms the previously claimed homogeneous post-threshold Gate 4 grid/tolerance study and adds a fresh 100-row benchmark/control scan. It does not promote Gate 5: the scan is homogeneous and classical, no quantum vacuum seed, renormalized stress/force, quantum backreaction or inhomogeneous waterfall is included. Gate 7 remains NOT MET because the high-scale benchmark has zero quartic rows and the five positive rows are confined to the low-scale classical control. Gate 10 remains PARTIAL because the lattice's full spatial ladder and physical ensemble/continuum criteria remain unmet, and a clean-room build is not established.
+
+
+## 2026-12-25 generation-dependent Z2 texture boundary
+
+The previous generation-universal Z2 no-go is now complemented by an exhaustive one-to-three-generation binary-charge feasibility audit for explicitly supplied Yukawa and PTUM coefficient supports. If any nonzero PTUM-dressed entry overlaps a nonzero ordinary Yukawa entry in the same operator matrix, invariance is impossible for q_psi=1 regardless of generation-dependent charges. Disjoint supports may admit algebraic charge assignments, but the audit does not establish compatibility with fermion masses, CKM/PMNS mixing, anomaly cancellation of a proposed new symmetry, or a technically natural UV completion.
+
+No physical Yukawa/Wilson textures are supplied by this result. It does not calculate the renormalized odd-scalar bias or evolve a domain-wall network. Gate 5 remains NOT MET.
