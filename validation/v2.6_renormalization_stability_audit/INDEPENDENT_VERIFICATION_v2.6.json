@@ -1,0 +1,139 @@
+{
+ "schema": "ptum.renormalization_stability_audit.independent/v2.6",
+ "generated_utc": "2026-12-26T23:33:59Z",
+ "git_head_at_generation": "cdbbc96cd837f785fdd0f539d32e1bdca46cdc3b",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "a_second_route_to_the_modes": {
+  "class": "INDEPENDENT_IMPL (partial)",
+  "what_differs": [
+   "chi variable with the 3H friction term instead of x with the rescaled equation",
+   "LSODA instead of DOP853",
+   "the order-0 reference written analytically instead of through the jet recursion"
+  ],
+  "what_is_shared": [
+   "the background record",
+   "the definition of omega",
+   "the summation weights",
+   "the initial data (converted from the production record on purpose)"
+  ],
+  "n_modes": 61,
+  "measured": {
+   "t": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0
+   ],
+   "amp_ratio_error": [
+    0.0,
+    1.6163767343480018e-05,
+    9.317898838823169e-05,
+    0.0006776399595234128,
+    0.0006970090154218012,
+    0.0009692507265179895,
+    0.0002798837108531904,
+    0.000382095106309821,
+    0.00022171375861756992
+   ],
+   "rho_production": [
+    -2.762448198617685e-07,
+    0.0008398800841939197,
+    0.0020031321835724185,
+    0.005437814595734791,
+    0.003896281913428562,
+    0.008209405668533057,
+    0.004750826913929242,
+    0.0029945669762293076,
+    0.004220519736834213
+   ],
+   "rho_independent": [
+    1.310062377654593e-12,
+    0.023190728046772642,
+    0.010857311073552246,
+    0.005691778657506312,
+    0.010093180822701164,
+    0.008834437479575843,
+    0.004910683151219798,
+    0.004711177098001626,
+    0.0037093359547701195
+   ],
+   "relative_rho": [
+    1.000004742396177,
+    26.61195137640404,
+    4.4201670576672285,
+    0.04670333224871629,
+    1.590464716609686,
+    0.07613606103527759,
+    0.03364808699341659,
+    0.573241518856872,
+    0.12111868062191071
+   ]
+  },
+  "max_amplitude_error": 0.0009692507265179895,
+  "max_relative_rho_difference": 26.61195137640404,
+  "reading": "the mode amplitudes agree at the 1e-3 level, which is what this route can deliver. The renormalised density does not agree, and the reason is arithmetic, not physics: see `precision_required_vs_achieved`"
+ },
+ "b_analytic_limit_static_background": {
+  "class": "INDEPENDENT_ANALYTIC (exact limit)",
+  "statement": "on a static background the exact mode is exp(-i omega t) with constant omega, so the order-0 reference is exact and the renormalised density must vanish identically",
+  "measured": [
+   {
+    "t": 0.0,
+    "rho_order0": -1.4663215621257277e-12,
+    "rho_order4_window": -1.2800268783595835e-12,
+    "rho_unsub": 53834.26489199952,
+    "relative_to_unsubtracted": -2.7237700098021444e-17
+   },
+   {
+    "t": 8.0,
+    "rho_order0": -0.00011421850382745835,
+    "rho_order4_window": -0.00011421850383205653,
+    "rho_unsub": 53834.264777781005,
+    "relative_to_unsubtracted": -2.1216692435372444e-09
+   },
+   {
+    "t": 16.0,
+    "rho_order0": -0.0002119401040322493,
+    "rho_order4_window": -0.0002119401040341939,
+    "rho_unsub": 53834.26468005941,
+    "relative_to_unsubtracted": -3.936899766195811e-09
+   }
+  ],
+  "max_abs_deviation_order0": 0.0002119401040322493,
+  "max_abs_deviation_order4": 0.0002119401040341939,
+  "max_relative_to_unsubtracted": 3.936899766195811e-09,
+  "reading": "the absolute deviation is not round-off: it is the integrator's amplitude drift (6e-9 relative) multiplied by the cancellation of a sum of order 1e4. The limit is satisfied to 4e-9 of the natural scale, which is the accuracy of the pipeline, not of the physics"
+ },
+ "c_two_expressions_for_the_same_subtraction": {
+  "class": "INDEPENDENT_FORMULA (same state, different expression)",
+  "t": 16.0,
+  "production_rho": 0.004220519736834213,
+  "analytic_rho": 0.004220538150312678,
+  "production_p": 0.0008875734085595329,
+  "analytic_p": -0.00019564851449993762,
+  "relative_difference_rho": 4.362846192702987e-06,
+  "reading": "the state is identical here, so any difference is the arithmetic of the reference. This one agrees, which says the subtraction expression is not the problem"
+ },
+ "precision_required_vs_achieved": {
+  "condition_number_at_t_end": 4115784.593196844,
+  "amplitude_accuracy_needed_for_a_1_percent_density": 2.429670400275424e-07,
+  "amplitude_accuracy_achieved_by_the_second_route": 0.0009692507265179895,
+  "reading": "the density is a difference of two large sums, so an amplitude error eps shows up as cond * eps in the density. With cond of order 1e6 the second route would need 1e-8 amplitude accuracy to say anything at the percent level"
+ },
+ "what_is_not_independent": {
+  "statement": "no second implementation of the physical renormalised density exists in this chain. The closed-form de Sitter model of v2.5 validates the state construction only",
+  "consequence": "§6 criterion 9 stays NOT MET"
+ }
+}

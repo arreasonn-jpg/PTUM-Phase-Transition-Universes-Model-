@@ -1,0 +1,48 @@
+{
+ "schema": "ptum.renormalization_stability_audit.immutability/v2.6",
+ "generated_utc": "2026-12-26T23:34:33Z",
+ "git_head_at_generation": "cdbbc96cd837f785fdd0f539d32e1bdca46cdc3b",
+ "packages": {
+  "v2.1": {
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.1_uv_solver_reconciliation/SHA256_MANIFEST_v2.1.txt",
+   "present": true,
+   "ok": true,
+   "files": 36,
+   "mismatches": [],
+   "files_in_directory": 13
+  },
+  "v2.2": {
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.2_uv_divergence_attribution/SHA256_MANIFEST_v2.2.json",
+   "present": true,
+   "ok": true,
+   "files": 16,
+   "mismatches": [],
+   "files_in_directory": 12
+  },
+  "v2.3": {
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.3_hadamard_asymptotic_observable/SHA256_MANIFEST_v2.3.json",
+   "present": true,
+   "ok": true,
+   "files": 10,
+   "mismatches": [],
+   "files_in_directory": 8
+  },
+  "v2.4": {
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.4_hadamard_taylor_certification/SHA256_MANIFEST_v2.4.json",
+   "present": true,
+   "ok": true,
+   "files": 14,
+   "mismatches": [],
+   "files_in_directory": 10
+  },
+  "v2.5": {
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.5_local_quantum_observables/SHA256_MANIFEST_v2.5.json",
+   "present": true,
+   "ok": true,
+   "files": 12,
+   "mismatches": [],
+   "files_in_directory": 9
+  }
+ },
+ "all_ok": true
+}
