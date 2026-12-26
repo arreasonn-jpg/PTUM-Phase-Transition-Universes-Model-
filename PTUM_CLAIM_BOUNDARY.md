@@ -2437,3 +2437,8 @@ The classical lattice artifact still has five coarse adjacent spatial pairs abov
 The previous generation-universal Z2 no-go is now complemented by an exhaustive one-to-three-generation binary-charge feasibility audit for explicitly supplied Yukawa and PTUM coefficient supports. If any nonzero PTUM-dressed entry overlaps a nonzero ordinary Yukawa entry in the same operator matrix, invariance is impossible for q_psi=1 regardless of generation-dependent charges. Disjoint supports may admit algebraic charge assignments, but the audit does not establish compatibility with fermion masses, CKM/PMNS mixing, anomaly cancellation of a proposed new symmetry, or a technically natural UV completion.
 
 No physical Yukawa/Wilson textures are supplied by this result. It does not calculate the renormalized odd-scalar bias or evolve a domain-wall network. Gate 5 remains NOT MET.
+
+
+## 2026-12-26 flavour-mixing constraint boundary
+
+The generation-dependent Z2 support audit now optionally accepts a caller-supplied graph of nonzero left-handed mixing entries. For an exact unbroken Z2, every such entry must connect equal charges. A connected three-generation quark mixing graph makes Q_L generation-universal; when combined with full-rank ordinary Yukawa support in the tested control, the previous disjoint-support charge assignment is excluded. This is a conditional algebraic theorem for the supplied graph and supports. It is not a reconstruction of measured CKM/PMNS data and does not cover spurion breaking, approximate symmetries, or dynamical flavour sectors. Do not claim the real-psi Z2 is restored or domain walls are removed.
