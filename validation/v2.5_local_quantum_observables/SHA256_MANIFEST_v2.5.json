@@ -1,7 +1,7 @@
 {
  "schema": "ptum.local_quantum_observables.manifest/v2.5",
- "generated_utc": "2026-12-26T22:06:39Z",
- "git_head_at_generation": "081fadcd3570c6c04e190236e53a8d4b2482ad96",
+ "generated_utc": "2026-12-26T22:06:45Z",
+ "git_head_at_generation": "ab1494d907f47f2809bf9222d7dd97b34b56a465",
  "boundaries": {
   "gate5": "NOT MET",
   "stage5": "CLOSED",
@@ -164,20 +164,7 @@
  },
  "git_tracking": {
   "note": "the v2.1 trap: a broad *.json ignore rule swallowed an evidence file, so it existed on disk and never reached a checkout. Guarded by the negations in .gitignore and by a test that every manifest file is tracked",
-  "untracked_files": [
-   "BACKREACTION_VALIDITY_AUDIT_v2.5.json",
-   "G6_G8_PHYSICAL_DECISION_v2.5.json",
-   "HADAMARD_STATE_CONSTRUCTION_v2.5.json",
-   "LOCAL_QUANTUM_OBSERVABLES_v2.5.json",
-   "PTUM_LOCAL_QUANTUM_FIELD_AUDIT_v2.5.md",
-   "QUANTUM_ENERGY_TRANSFER_AUDIT_v2.5.json",
-   "REGRESSION_AND_CI_v2.5.md",
-   "RENORMALIZED_STRESS_ENERGY_AUDIT_v2.5.json",
-   "raw/energy_transfer_raw.json",
-   "raw/observables_raw.json",
-   "raw/state_raw.json",
-   "raw/suite_v25.json"
-  ]
+  "untracked_files": []
  },
  "manifest_digest_of_hashes": "d0fdeb95bf15e0ac66a9784d88ba952a72a6a702b922dbf9eecfd5fa8ca65006"
 }
