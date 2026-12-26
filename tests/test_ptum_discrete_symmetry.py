@@ -121,3 +121,44 @@ def test_generation_dependent_texture_audit_rejects_invalid_inputs(yukawa, ptum,
 
     with pytest.raises(ValueError):
         generation_dependent_z2_texture_audit(yukawa, ptum, generations=generations)
+
+
+def test_connected_quark_mixing_graph_removes_disjoint_texture_loophole():
+    from ptum_covariant_action import generation_dependent_z2_texture_audit
+
+    yukawa = {
+        "down": ((0, 0), (1, 1), (2, 2)),
+        "up": ((0, 0), (1, 1), (2, 2)),
+        "charged_lepton": ((0, 0), (1, 1), (2, 2)),
+    }
+    ptum = {"down": ((0, 1),)}
+    mixing = {"Q": ((0, 1), (1, 2))}
+    unconstrained = generation_dependent_z2_texture_audit(yukawa, ptum, generations=3)
+    constrained = generation_dependent_z2_texture_audit(
+        yukawa, ptum, generations=3, left_mixing_edges=mixing
+    )
+
+    assert unconstrained["simultaneous_invariant_assignment_count"] > 0
+    assert constrained["mixing_compatible_assignment_count"] == 2 ** 14
+    assert constrained["simultaneous_invariant_assignment_count"] == 0
+    assert constrained["generation_dependent_no_go"] is True
+    assert constrained["assumptions"]["flavour_mixing_constraints_included"] is True
+
+
+@pytest.mark.parametrize(
+    "edges",
+    [
+        {"Q": ((0, 3),)},
+        {"L": ((True, 1),)},
+        {"Q": ((0, 1), (1, 0))},
+        {"u": ((0, 1),)},
+    ],
+)
+def test_generation_dependent_texture_audit_rejects_invalid_mixing_graph(edges):
+    from ptum_covariant_action import generation_dependent_z2_texture_audit
+
+    supports = {"down": (), "up": (), "charged_lepton": ()}
+    with pytest.raises(ValueError):
+        generation_dependent_z2_texture_audit(
+            supports, {}, generations=3, left_mixing_edges=edges
+        )
