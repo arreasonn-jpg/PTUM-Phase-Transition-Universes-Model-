@@ -578,6 +578,7 @@ def generation_dependent_z2_texture_audit(
     ptum_supports,
     generations=3,
     psi_parity=1,
+    left_mixing_edges=None,
 ):
     """Enumerate generation-dependent Z2 charges for explicitly supplied textures.
 
@@ -590,6 +591,12 @@ def generation_dependent_z2_texture_audit(
     both support maps from the caller and returns only an algebraic charge
     feasibility result. A shared nonzero support entry is an immediate
     no-go for q_psi=1, independently of generation-dependent assignments.
+
+    ``left_mixing_edges`` optionally maps Q and/or L to generation-index
+    pairs connected by nonzero entries of an unbroken-symmetry mixing matrix.
+    Each edge requires equal Z2 charges at its endpoints. A connected graph
+    therefore enforces a generation-universal charge on that left multiplet.
+    This is a conditional graph constraint, not a fit to measured CKM/PMNS.
     """
     operators = {
         "down": ("Q", "d"),
@@ -606,6 +613,35 @@ def generation_dependent_z2_texture_audit(
         raise ValueError("yukawa_supports must define down, up, and charged_lepton")
     if not isinstance(ptum_supports, dict) or not set(ptum_supports) <= set(operators):
         raise ValueError("ptum_supports may define only down, up, charged_lepton")
+    if left_mixing_edges is None:
+        left_mixing_edges = {}
+    if not isinstance(left_mixing_edges, dict) or not set(left_mixing_edges) <= {"Q", "L"}:
+        raise ValueError("left_mixing_edges may define only Q and L")
+
+    def normalize_edges(mapping, name):
+        raw = mapping.get(name, ())
+        if isinstance(raw, (str, bytes)):
+            raise ValueError(f"{name} mixing edges must be an iterable of index pairs")
+        try:
+            pairs = tuple(tuple(pair) for pair in raw)
+        except TypeError as exc:
+            raise ValueError(f"{name} mixing edges must be an iterable of index pairs") from exc
+        normalized = set()
+        for pair in pairs:
+            if len(pair) != 2:
+                raise ValueError(f"{name} mixing edges must contain two indices")
+            i, j = pair
+            if (isinstance(i, bool) or isinstance(j, bool)
+                    or not isinstance(i, int) or not isinstance(j, int)
+                    or not 0 <= i < generations or not 0 <= j < generations or i == j):
+                raise ValueError(f"{name} mixing edge is invalid for the generation range")
+            edge = tuple(sorted((i, j)))
+            if edge in normalized:
+                raise ValueError(f"{name} mixing edges contain a duplicate")
+            normalized.add(edge)
+        return frozenset(normalized)
+
+    mixing_edges = {name: normalize_edges(left_mixing_edges, name) for name in ("Q", "L")}
 
     def normalize_support(mapping, name):
         raw = mapping.get(name, ())
@@ -640,6 +676,7 @@ def generation_dependent_z2_texture_audit(
 
     ordinary_count = 0
     simultaneous_count = 0
+    mixing_compatible_count = 0
     variable_count = 5 * generations + 1
     for bits in product((0, 1), repeat=variable_count):
         q_q = bits[0:generations]
@@ -651,6 +688,15 @@ def generation_dependent_z2_texture_audit(
         q_e = bits[offset + 2 * generations:offset + 3 * generations]
         left = {"Q": q_q, "L": q_l}
         right = {"u": q_u, "d": q_d, "e": q_e}
+
+        mixing_ok = all(
+            left[name][i] == left[name][j]
+            for name, edges in mixing_edges.items()
+            for i, j in edges
+        )
+        if not mixing_ok:
+            continue
+        mixing_compatible_count += 1
 
         ordinary_ok = True
         for name, (left_name, right_name) in operators.items():
@@ -686,6 +732,8 @@ def generation_dependent_z2_texture_audit(
         "psi_parity": psi_parity,
         "ordinary_yukawa_invariant_assignment_count": ordinary_count,
         "simultaneous_invariant_assignment_count": simultaneous_count,
+        "mixing_compatible_assignment_count": mixing_compatible_count,
+        "left_mixing_edges": {name: sorted(edges) for name, edges in mixing_edges.items()},
         "generation_dependent_no_go": ordinary_count > 0 and simultaneous_count == 0,
         "shared_support_no_go": has_overlap_no_go,
         "support_overlap": overlap,
@@ -696,7 +744,7 @@ def generation_dependent_z2_texture_audit(
             "all_supplied_nonzero_entries_must_be_invariant": True,
             "generation_dependent_left_and_right_charges_allowed": True,
             "yukawa_and_ptum_supports_are_user_supplied": True,
-            "flavour_mixing_constraints_included": False,
+            "flavour_mixing_constraints_included": any(mixing_edges.values()),
             "spurion_transformations_included": False,
             "renormalized_thermal_bias_calculated": False,
             "domain_wall_network_evolution_calculated": False,
