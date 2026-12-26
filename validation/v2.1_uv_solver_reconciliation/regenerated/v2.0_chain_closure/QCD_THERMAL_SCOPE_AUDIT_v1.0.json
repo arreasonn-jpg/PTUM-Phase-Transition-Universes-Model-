@@ -1,0 +1,392 @@
+{
+ "schema": "ptum.qcd_thermal_scope_audit/v2",
+ "generated_utc": "2026-12-25T18:32:41Z",
+ "phase": "G6/G8 physical chain closure & numerical remediation v2.0",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "What is the physical scope of the current thermal model, and what would extending it cost?",
+ "current_model": {
+  "g_star_parameterisation": "5 tanh steps anchored to standard SM limits",
+  "classification": "CALIBRATED",
+  "qcd_crossover": "a single tanh step at log10(T/GeV) ~ -0.77, width 0.08 dex",
+  "thermal_masses": false,
+  "blocking": false,
+  "inverse_decays": false,
+  "scattering_channels": false,
+  "chemical_equilibrium": false
+ },
+ "anchor_fidelity": [
+  {
+   "T_gev": 100000.0,
+   "g_star_model": 106.74999999911782,
+   "g_star_s_model": 106.7499999991178,
+   "g_star_reference": 106.75,
+   "g_star_s_reference": 106.75,
+   "rel_error_g": 8.26399474482726e-12,
+   "rel_error_gs": 8.264127867588058e-12,
+   "reference": "SM high-temperature limit (all SM states)"
+  },
+  {
+   "T_gev": 1000.0,
+   "g_star_model": 106.74216663302101,
+   "g_star_s_model": 106.742166633021,
+   "g_star_reference": 106.75,
+   "g_star_s_reference": 106.75,
+   "rel_error_g": 7.338048692258195e-05,
+   "rel_error_gs": 7.338048692271507e-05,
+   "reference": "SM high-temperature limit (all SM states)"
+  },
+  {
+   "T_gev": 100.0,
+   "g_star_model": 99.50507644236839,
+   "g_star_s_model": 99.50507644236838,
+   "g_star_reference": null,
+   "g_star_s_reference": null,
+   "rel_error_g": null,
+   "rel_error_gs": null,
+   "reference": "EW/QCD transition region - no single reference value used"
+  },
+  {
+   "T_gev": 1.0,
+   "g_star_model": 69.60386001490541,
+   "g_star_s_model": 69.60386001490541,
+   "g_star_reference": null,
+   "g_star_s_reference": null,
+   "rel_error_g": null,
+   "rel_error_gs": null,
+   "reference": "hadron-resonance region - no single reference value used"
+  },
+  {
+   "T_gev": 0.1,
+   "g_star_model": 10.912409957521955,
+   "g_star_s_model": 10.91240995752196,
+   "g_star_reference": null,
+   "g_star_s_reference": null,
+   "rel_error_g": null,
+   "rel_error_gs": null,
+   "reference": "below the QCD crossover - no single reference value used"
+  },
+  {
+   "T_gev": 0.01,
+   "g_star_model": 10.750000008940656,
+   "g_star_s_model": 10.750000011132617,
+   "g_star_reference": 10.75,
+   "g_star_s_reference": 10.75,
+   "rel_error_g": 8.316889495755173e-10,
+   "rel_error_gs": 1.0355922413783716e-09,
+   "reference": "photons + e+- + 3 neutrinos"
+  },
+  {
+   "T_gev": 0.0001,
+   "g_star_model": 3.3678234549485033,
+   "g_star_s_model": 3.9134669358741996,
+   "g_star_reference": 3.363,
+   "g_star_s_reference": 3.909,
+   "rel_error_g": 0.0014322172801000017,
+   "rel_error_gs": 0.0011414267572448364,
+   "reference": "post-neutrino-decoupling (weak decoupling)"
+  }
+ ],
+ "crossover_sensitivity": {
+  "hot": {
+   "gamma_gev": 1e-16,
+   "t_reh_base_gev": 6.724162443843356,
+   "n_at_h_equals_gamma": 24.650000000000002,
+   "entropy_drift_base": 3.6463260686076047e-07,
+   "variants": {
+    "crossover_width_x0.5": {
+     "t_at_h_equals_gamma_gev": 6.724162443843356,
+     "n_at_h_equals_gamma": 24.650000000000002,
+     "n_at_radiation_domination": 24.8,
+     "entropy_drift": 3.6463260629615573e-07,
+     "rel_t_reh_vs_base": 0.0,
+     "rel_n_rd_vs_base": 0.0,
+     "rel_entropy_drift_vs_base": 1.5484208743944029e-09
+    },
+    "crossover_width_x2.0": {
+     "t_at_h_equals_gamma_gev": 6.7241624461349305,
+     "n_at_h_equals_gamma": 24.650000000000002,
+     "n_at_radiation_domination": 24.8,
+     "entropy_drift": 3.6463282065817585e-07,
+     "rel_t_reh_vs_base": 3.407970804052752e-10,
+     "rel_n_rd_vs_base": 0.0,
+     "rel_entropy_drift_vs_base": 5.863361805746969e-07
+    }
+   },
+   "max_rel_t_reh": 3.407970804052752e-10
+  },
+  "cold": {
+   "gamma_gev": 1e-23,
+   "t_reh_base_gev": 0.0036769142494755434,
+   "n_at_h_equals_gamma": 32.7,
+   "entropy_drift_base": 3.9519108603110326e-07,
+   "variants": {
+    "crossover_width_x0.5": {
+     "t_at_h_equals_gamma_gev": 0.003676914166377506,
+     "n_at_h_equals_gamma": 32.7,
+     "n_at_radiation_domination": 32.85,
+     "entropy_drift": 3.95190977266779e-07,
+     "rel_t_reh_vs_base": 2.2599938950832448e-08,
+     "rel_n_rd_vs_base": 0.0,
+     "rel_entropy_drift_vs_base": 2.7521957888729597e-07
+    },
+    "crossover_width_x2.0": {
+     "t_at_h_equals_gamma_gev": 0.0036769149801980073,
+     "n_at_h_equals_gamma": 32.7,
+     "n_at_radiation_domination": 32.85,
+     "entropy_drift": 3.9519204890338075e-07,
+     "rel_t_reh_vs_base": 1.9873248846101047e-07,
+     "rel_n_rd_vs_base": 0.0,
+     "rel_entropy_drift_vs_base": 2.4364667258898862e-06
+    }
+   },
+   "max_rel_t_reh": 1.9873248846101047e-07
+  }
+ },
+ "crossover_sensitivity_reading": "the QCD crossover is dynamically inert for the event scalars in this model because H at H=Gamma is condensate-dominated; this is a scope finding, not an endorsement of the tanh table.",
+ "missing_inputs": [
+  {
+   "id": "Q1",
+   "item": "tabulated lattice-QCD equation of state",
+   "importance": "sets g_*(T), g_{*s}(T) and the s(T) mapping used by the entropy formulation; the single tanh step is CALIBRATED, not lattice",
+   "expected_impact": "measured, not guessed: rescaling the crossover width by x0.5/x2 moves T_reh by at most 2.0e-07 relative, both for the hot configuration (T_reh=6.72 GeV) and for a cold one crossing the transition (T_reh=0.00368 GeV). The reason is structural: at H=Gamma the energy budget is condensate-dominated, so g_* barely enters. The QCD EOS is therefore LOW priority for T_reh and the entropy ledger, but blocking for anything that depends on T ~ 0.1-1 GeV physics (BBN, chemical decoupling), which is outside the current model",
+   "data_requirement": "HotQCD/Wuppertal-Budapest EOS tables (p, s, epsilon vs T)",
+   "difficulty": "medium (table interpolation + entropy consistency)",
+   "priority": "P3"
+  },
+  {
+   "id": "Q2",
+   "item": "thermal masses and quasiparticle dispersion",
+   "importance": "shifts decay thresholds; Gamma ~ beta^3 near threshold",
+   "expected_impact": "O(10-30%) on channel widths near threshold (see WILSON_DECAY_DERIVATION_AUDIT threshold table)",
+   "data_requirement": "one-loop thermal self-energies for the decaying field",
+   "difficulty": "high",
+   "priority": "P1"
+  },
+  {
+   "id": "Q3",
+   "item": "thermal blocking / Bose enhancement",
+   "importance": "modifies both decay and inverse rates at T ~ M",
+   "expected_impact": "O(1) at early times; currently absent by construction",
+   "data_requirement": "distribution functions coupled to the width",
+   "difficulty": "high",
+   "priority": "P1"
+  },
+  {
+   "id": "Q4",
+   "item": "inverse decays and rescattering",
+   "importance": "can re-thermalise or re-populate the condensate; sets whether the transfer is one-way",
+   "expected_impact": "unknown magnitude; a one-way transfer is an assumption, not a result",
+   "data_requirement": "coupled Boltzmann system with detailed balance",
+   "difficulty": "high",
+   "priority": "P1"
+  },
+  {
+   "id": "Q5",
+   "item": "chemical equilibrium / thermalisation condition",
+   "importance": "justifies the instantaneous-thermalisation closure used in both G8 modules",
+   "expected_impact": "if violated, the entropy ledger closes for the wrong reason",
+   "data_requirement": "kinetic equilibration rates vs H",
+   "difficulty": "medium",
+   "priority": "P1"
+  },
+  {
+   "id": "Q6",
+   "item": "Higgs-portal pair production in the bath",
+   "importance": "additional dark-sector population channel",
+   "expected_impact": "channel-dependent; not estimated",
+   "data_requirement": "portal coupling (EXTERNAL)",
+   "difficulty": "medium",
+   "priority": "P3"
+  },
+  {
+   "id": "Q7",
+   "item": "RGE running of C and of the channel couplings",
+   "importance": "Gamma scales as |C|^2",
+   "expected_impact": "~10-30% on Gamma for a 3-decade running (bounded in the Wilson audit: delta ln C ~ 0.047)",
+   "data_requirement": "two-loop anomalous dimensions",
+   "difficulty": "medium",
+   "priority": "P2"
+  }
+ ],
+ "checks": {
+  "Q1_scored_anchors_within_2pct": {
+   "pass": true,
+   "detail": {
+    "scored": [
+     {
+      "T_gev": 100000.0,
+      "g_star_model": 106.74999999911782,
+      "g_star_s_model": 106.7499999991178,
+      "g_star_reference": 106.75,
+      "g_star_s_reference": 106.75,
+      "rel_error_g": 8.26399474482726e-12,
+      "rel_error_gs": 8.264127867588058e-12,
+      "reference": "SM high-temperature limit (all SM states)"
+     },
+     {
+      "T_gev": 1000.0,
+      "g_star_model": 106.74216663302101,
+      "g_star_s_model": 106.742166633021,
+      "g_star_reference": 106.75,
+      "g_star_s_reference": 106.75,
+      "rel_error_g": 7.338048692258195e-05,
+      "rel_error_gs": 7.338048692271507e-05,
+      "reference": "SM high-temperature limit (all SM states)"
+     },
+     {
+      "T_gev": 0.01,
+      "g_star_model": 10.750000008940656,
+      "g_star_s_model": 10.750000011132617,
+      "g_star_reference": 10.75,
+      "g_star_s_reference": 10.75,
+      "rel_error_g": 8.316889495755173e-10,
+      "rel_error_gs": 1.0355922413783716e-09,
+      "reference": "photons + e+- + 3 neutrinos"
+     },
+     {
+      "T_gev": 0.0001,
+      "g_star_model": 3.3678234549485033,
+      "g_star_s_model": 3.9134669358741996,
+      "g_star_reference": 3.363,
+      "g_star_s_reference": 3.909,
+      "rel_error_g": 0.0014322172801000017,
+      "rel_error_gs": 0.0011414267572448364,
+      "reference": "post-neutrino-decoupling (weak decoupling)"
+     }
+    ],
+    "unscored": [
+     {
+      "T_gev": 100.0,
+      "g_star_model": 99.50507644236839,
+      "g_star_s_model": 99.50507644236838,
+      "g_star_reference": null,
+      "g_star_s_reference": null,
+      "rel_error_g": null,
+      "rel_error_gs": null,
+      "reference": "EW/QCD transition region - no single reference value used"
+     },
+     {
+      "T_gev": 1.0,
+      "g_star_model": 69.60386001490541,
+      "g_star_s_model": 69.60386001490541,
+      "g_star_reference": null,
+      "g_star_s_reference": null,
+      "rel_error_g": null,
+      "rel_error_gs": null,
+      "reference": "hadron-resonance region - no single reference value used"
+     },
+     {
+      "T_gev": 0.1,
+      "g_star_model": 10.912409957521955,
+      "g_star_s_model": 10.91240995752196,
+      "g_star_reference": null,
+      "g_star_s_reference": null,
+      "rel_error_g": null,
+      "rel_error_gs": null,
+      "reference": "below the QCD crossover - no single reference value used"
+     }
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "Q2_crossover_sensitivity_quantified": {
+   "pass": true,
+   "detail": {
+    "hot": {
+     "crossover_width_x0.5": {
+      "t_at_h_equals_gamma_gev": 6.724162443843356,
+      "n_at_h_equals_gamma": 24.650000000000002,
+      "n_at_radiation_domination": 24.8,
+      "entropy_drift": 3.6463260629615573e-07,
+      "rel_t_reh_vs_base": 0.0,
+      "rel_n_rd_vs_base": 0.0,
+      "rel_entropy_drift_vs_base": 1.5484208743944029e-09
+     },
+     "crossover_width_x2.0": {
+      "t_at_h_equals_gamma_gev": 6.7241624461349305,
+      "n_at_h_equals_gamma": 24.650000000000002,
+      "n_at_radiation_domination": 24.8,
+      "entropy_drift": 3.6463282065817585e-07,
+      "rel_t_reh_vs_base": 3.407970804052752e-10,
+      "rel_n_rd_vs_base": 0.0,
+      "rel_entropy_drift_vs_base": 5.863361805746969e-07
+     }
+    },
+    "cold": {
+     "crossover_width_x0.5": {
+      "t_at_h_equals_gamma_gev": 0.003676914166377506,
+      "n_at_h_equals_gamma": 32.7,
+      "n_at_radiation_domination": 32.85,
+      "entropy_drift": 3.95190977266779e-07,
+      "rel_t_reh_vs_base": 2.2599938950832448e-08,
+      "rel_n_rd_vs_base": 0.0,
+      "rel_entropy_drift_vs_base": 2.7521957888729597e-07
+     },
+     "crossover_width_x2.0": {
+      "t_at_h_equals_gamma_gev": 0.0036769149801980073,
+      "n_at_h_equals_gamma": 32.7,
+      "n_at_radiation_domination": 32.85,
+      "entropy_drift": 3.9519204890338075e-07,
+      "rel_t_reh_vs_base": 1.9873248846101047e-07,
+      "rel_n_rd_vs_base": 0.0,
+      "rel_entropy_drift_vs_base": 2.4364667258898862e-06
+     }
+    },
+    "max_rel_t_reh": 1.9873248846101047e-07
+   },
+   "independence_class": "SIMC"
+  },
+  "Q3_missing_inputs_registered": {
+   "pass": true,
+   "detail": {
+    "items": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "Q5",
+     "Q6",
+     "Q7"
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "Q4_no_invented_lattice_table": {
+   "pass": true,
+   "detail": {
+    "statement": "the model keeps its analytic tanh table; no lattice numbers were fabricated to fill the gap."
+   },
+   "independence_class": "SAME_IMPL"
+  }
+ },
+ "all_checks_pass": true,
+ "status": "PROVISIONAL",
+ "verdict": {
+  "gates_effect": "Gate 8 stays PARTIAL. None of these items can be closed inside the current repository because they require external physics input (lattice EOS, thermal self-energies) or a new coupled system.",
+  "priority_order": [
+   "Q2 thermal masses",
+   "Q3 blocking",
+   "Q4 inverse decays",
+   "Q5 thermalisation",
+   "Q7 RGE",
+   "Q1 lattice EOS",
+   "Q6 portal"
+  ],
+  "reading": "the dominant uncertainty is not the QCD EOS but the thermal corrections to the decay width, which cannot even be estimated until Gamma_chi is derived from the PTUM action (see §9 S4)."
+ },
+ "raw_evidence": {
+  "json": "validation/v2.1_uv_solver_reconciliation/regenerated/v2.0_chain_closure/raw/qcd_scope_e2e_raw.json"
+ },
+ "evidence_sha256": {
+  "raw_json": "0ad6c67bfa2740eb55baeb16a105c0db56a8ce7649a66e8c905a96c85fa4a370",
+  "own_hash_note": "this file's own SHA256 is recorded in SHA256_MANIFEST_v1.0.txt: a self-embedded hash cannot match the file that contains it"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "schema": "ptum.test_count_reconciliation/v2.1",
+ "generated_utc": "2026-12-25T18:42:39Z",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "research_question": "Why does PR #36 report 687 passed / 3 skipped while the v2.0 head reports 513 passed / 3 skipped?",
+ "answer": {
+  "short": "PR #36 ships 16 additional test modules (its own audit layer) worth 174 nodeids; the v2.0 head adds 1 module (12 nodeids) on top of main. The two suites are therefore not nested supersets of one another, and the difference is a scope difference, not a regression.",
+  "arithmetic": {
+   "pr36": 690,
+   "head": 516,
+   "delta": 174,
+   "of_which_pr36_only_files": 186,
+   "of_which_v20_new_file": 12
+  },
+  "same_pytest_binary_and_deps": true
+ },
+ "files_only_pr36": [
+  "tests/test_ptum_boxlock_split.py",
+  "tests/test_ptum_convergence_geometry_figure_v1.py",
+  "tests/test_ptum_estimator_diag.py",
+  "tests/test_ptum_final_verify.py",
+  "tests/test_ptum_gate5_consistency_audit.py",
+  "tests/test_ptum_gate5_kz_stage1.py",
+  "tests/test_ptum_gate5_kz_stage2.py",
+  "tests/test_ptum_gate5_kz_stage3.py",
+  "tests/test_ptum_gd1_interpret.py",
+  "tests/test_ptum_independent_convergence.py",
+  "tests/test_ptum_largevol_runner.py",
+  "tests/test_ptum_stage4_geometry.py",
+  "tests/test_ptum_stage4_pilot_gates.py",
+  "tests/test_ptum_stage5_closure.py",
+  "tests/test_ptum_texture_diag.py",
+  "tests/test_ptum_validation_checks.py"
+ ],
+ "files_only_head": [
+  "tests/test_ptum_g6_g8_closure_v2.py"
+ ],
+ "files_only_pr36_count": 16,
+ "nodeids_only_pr36": 186,
+ "nodeids_only_head": 12,
+ "outcome_mismatch_on_common": [],
+ "collection_vs_run_counts": {
+  "pr36": {
+   "collect": 688,
+   "run": 690,
+   "module_level_skips": 2
+  },
+  "head": {
+   "collect": 514,
+   "run": 516,
+   "module_level_skips": 2
+  },
+  "identity": "run_count = collect_count + module_level_skips (2 + 2 here)"
+ },
+ "skip_semantics": {
+  "collection_time_skip": "a module or test that pytest never yields (import skips, collect_ignore); it does not appear as 'skipped' in the summary",
+  "runtime_skip": "a collected test that reports skip at execution; PR #36 and head both have exactly 3, and they are the same 3 nodeids",
+  "skipped_nodeids_pr36": [
+   "tests/test_ptum_consistency.py::test_tracked_ptum_zip_archive_inventory_is_pinned_and_contains_no_class_cobaya_inputs",
+   "tests/test_ptum_hilbert_tensor_check.py::<module-level-skip>",
+   "tests/test_ptum_spin_connection_check.py::<module-level-skip>"
+  ],
+  "skipped_nodeids_head": [
+   "tests/test_ptum_consistency.py::test_tracked_ptum_zip_archive_inventory_is_pinned_and_contains_no_class_cobaya_inputs",
+   "tests/test_ptum_hilbert_tensor_check.py::<module-level-skip>",
+   "tests/test_ptum_spin_connection_check.py::<module-level-skip>"
+  ],
+  "identical_skip_set": true
+ },
+ "checks": {
+  "T1_both_counts_reproduced": {
+   "pass": true,
+   "detail": {
+    "pr36": {
+     "passed": 687,
+     "skipped": 3
+    },
+    "head": {
+     "passed": 513,
+     "skipped": 3
+    }
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "T2_difference_fully_attributed_to_files": {
+   "pass": true,
+   "detail": {
+    "unattributed": []
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "T3_no_common_test_changed_outcome": {
+   "pass": true,
+   "detail": [],
+   "independence_class": "SAME_IMPL"
+  },
+  "T4_new_tests_do_not_replace_old_ones": {
+   "pass": true,
+   "detail": {
+    "only_head_is_exactly_the_new_file": [
+     "tests/test_ptum_g6_g8_closure_v2.py"
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "T4b_collection_time_skips_accounted": {
+   "pass": true,
+   "detail": {
+    "module_level_skips": {
+     "pr36": [
+      "tests/test_ptum_hilbert_tensor_check.py::<module-level-skip>",
+      "tests/test_ptum_spin_connection_check.py::<module-level-skip>"
+     ],
+     "head": [
+      "tests/test_ptum_hilbert_tensor_check.py::<module-level-skip>",
+      "tests/test_ptum_spin_connection_check.py::<module-level-skip>"
+     ]
+    },
+    "runtime_generated": {
+     "pr36": [],
+     "head": []
+    }
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "T5_same_environment_and_command": {
+   "pass": true,
+   "detail": {
+    "command": "python -m pytest tests -q -p no:cacheprovider --junitxml=...",
+    "python": "3.11 (venv)",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pytest": "9.2.0",
+    "note": "PR #36's own record (687/3) was obtained in the CI environment; the local reproduction here gives the same numbers, so the comparison is not confounded by dependency drift"
+   },
+   "independence_class": "SAME_IMPL"
+  }
+ },
+ "all_checks_pass": true,
+ "not_a_regression": {
+  "statement": "no test that passes on PR #36 fails at head; every PR #36-only nodeid belongs to a module that does not exist at head",
+  "residual_risk": "the PR #36 audit layer (G6 provenance / independent validation / G6-G8 transfer / G8 thermal decay / Boltzmann cross-validation) is NOT executed at head, because it never left PR #36. This package therefore reproduces it in the worktree, but head CI cannot protect it. That is a packaging defect of PR #36, not of the v2.0 code, and it must be fixed by merging PR #36 or by porting the modules."
+ },
+ "nodeid_delta_artifact": "validation/v2.1_uv_solver_reconciliation/TEST_NODEID_DELTA_v2.1.json"
+}

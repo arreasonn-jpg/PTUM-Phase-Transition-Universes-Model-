@@ -1,0 +1,411 @@
+{
+ "schema": "ptum.g6_g8_automated_transfer/v2",
+ "generated_utc": "2026-12-25T18:32:35Z",
+ "phase": "G6/G8 physical chain closure & numerical remediation v2.0",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Can the seven v1.0 transfer links be closed without manual copies, silent defaults or invented values?",
+ "gate6_source": {
+  "config": {
+   "g_dm": 4.0,
+   "m_chi_over_omega": 0.1,
+   "phi_amp_over_omega": 1.0,
+   "t_end_omega": 16.0,
+   "k_window": [
+    0.05,
+    4.0
+   ],
+   "n_k": 80,
+   "reduced_planck_over_omega": 10.0
+  },
+  "record_sha256": "7054b546ee42efae1e0eab1750e1894601fdc1b8fd8070ca660d8639eabdf162",
+  "source_id": "v2_g6_baseline_kmax4_nk80",
+  "n_chi_comoving_final": 0.01514384508205597,
+  "scale_factor_at_end": 1.5774515536780676
+ },
+ "gate8_variants": {
+  "empty_bath": {
+   "record_sha256": "9a0e7c6c959951a15d5258596962214542d6875189cd17136bb17673d939343c",
+   "source_id": "v2_g8_thermal_empty_bath",
+   "t_at_h_equals_gamma_gev": 6.724162443843356,
+   "dilution_link": "REFUSED (BridgeError): with an empty initial bath the comoving entropy starts at zero and D = S(0)/S(reh) is undefined"
+  },
+  "seeded_from_g6": {
+   "record_sha256": "d649889e184931f0d6f7aa2c8a127ebfc1c358919d7f11f65799045f76c1428c",
+   "source_id": "v2_g8_thermal_seeded_from_g6_chi",
+   "rho_condensate0_gev4": 1.2321868985236995e+39,
+   "rho_radiation0_gev4": 5.796712795172782e+37,
+   "assumption": "the G6 chi energy is thermalised into the G8 bath instantaneously at the end of the resonance epoch -- explicitly labelled PROVISIONAL: the model has no chi -> SM operator",
+   "t_at_h_equals_gamma_gev": 6.9780453543600975
+  }
+ },
+ "gate8_source": {
+  "config": {
+   "rho_c0_gev4": 1e+48,
+   "decay_width_gev": 1e-16,
+   "w_c": 0.3333333333333333,
+   "atol_policy": "scale_aware",
+   "n_output_points": 901
+  },
+  "record_sha256": "d649889e184931f0d6f7aa2c8a127ebfc1c358919d7f11f65799045f76c1428c",
+  "source_id": "v2_g8_thermal_seeded_from_g6_chi",
+  "t_at_h_equals_gamma_gev": 6.9780453543600975
+ },
+ "bridge_payload": {
+  "schema": "ptum.g6_g8_bridge/v1",
+  "schema_version": 1,
+  "units": {
+   "omega_res_gev": 10000000000.0,
+   "m_chi_gev": 1000000000.0,
+   "g_star_s_at_reh": 94.49918927344109
+  },
+  "inputs": {
+   "g6_sha256": "7054b546ee42efae1e0eab1750e1894601fdc1b8fd8070ca660d8639eabdf162",
+   "g8_sha256": "d649889e184931f0d6f7aa2c8a127ebfc1c358919d7f11f65799045f76c1428c",
+   "g6_source_id": "v2_g6_baseline_kmax4_nk80",
+   "g8_source_id": "v2_g8_thermal_seeded_from_g6_chi"
+  },
+  "links": [
+   {
+    "id": "L1",
+    "v1_0_status": "MISSING",
+    "v2_status": "DEFINED",
+    "source": "G6 n_chi_comoving_final [omega_res^3]",
+    "source_sha256": "7054b546ee42efae1e0eab1750e1894601fdc1b8fd8070ca660d8639eabdf162",
+    "target": "G8-side relic budget yield_Y_chi [dimensionless]",
+    "conversion": "x omega_res^3 = 1.000000e+30 GeV^3, then / a_end^3",
+    "formula": "Y = (a^3 n / a^3) / s(T_reh) * D",
+    "value": 5.204262537412127e+22,
+    "independent_value": 5.204262537412127e+22,
+    "physical_meaning": "conditional dark-matter yield if chi is stable and the G8 bath temperature equals T_reh",
+    "limitations": "no chi decay, no chi-SM scattering, no freeze-out dynamics"
+   },
+   {
+    "id": "L2",
+    "v1_0_status": "MISSING",
+    "v2_status": "DEFINED",
+    "source": "G6 chain a^3 n_chi -> Y -> Omega h^2",
+    "source_sha256": "7054b546ee42efae1e0eab1750e1894601fdc1b8fd8070ca660d8639eabdf162",
+    "target": "Omega_chi h^2",
+    "conversion": "m_chi [GeV] * Y * s_0 / (rho_c/h^2)",
+    "formula": "Omega h^2 = m_chi Y s_0 / (rho_c/h^2)",
+    "value": 1.4279910296529695e+40,
+    "independent_value": 1.4279910296529695e+40,
+    "physical_meaning": "conditional relic abundance (not a PTUM prediction)",
+    "limitations": "EXTERNAL constants s_0, rho_c/h^2; m_chi EXTERNAL"
+   },
+   {
+    "id": "L3",
+    "v1_0_status": "MISSING",
+    "v2_status": "ACCOUNTING_ONLY",
+    "source": "G6 chi_energy_fraction_final / rho_chi_ren[-1]",
+    "source_sha256": "7054b546ee42efae1e0eab1750e1894601fdc1b8fd8070ca660d8639eabdf162",
+    "target": "G8 initial radiation density",
+    "conversion": "x omega_res^4",
+    "formula": "rho_chi_gev4 = rho_chi_ren[-1] * omega_res^4",
+    "value": 5.796712795172782e+37,
+    "independent_value": 5.796712795172782e+37,
+    "physical_meaning": "energy that must be thermalised before/while G8 runs",
+    "limitations": "no chi -> SM operator exists in the model; feeding it in would be an assumption, not a transfer"
+   },
+   {
+    "id": "L4",
+    "v1_0_status": "MISSING",
+    "v2_status": "NOT_APPLICABLE",
+    "source": "G6 relic_contours (scan bookkeeping, no runtime object)",
+    "source_sha256": "7054b546ee42efae1e0eab1750e1894601fdc1b8fd8070ca660d8639eabdf162",
+    "target": "none",
+    "conversion": "",
+    "formula": "",
+    "value": null,
+    "independent_value": null,
+    "physical_meaning": "scan-level presentation artefact",
+    "limitations": "no Gate-8 consumer exists; wiring it would be fake"
+   },
+   {
+    "id": "L5",
+    "v1_0_status": "MISSING",
+    "v2_status": "DEFINED",
+    "source": "G8 comoving entropy history",
+    "source_sha256": "d649889e184931f0d6f7aa2c8a127ebfc1c358919d7f11f65799045f76c1428c",
+    "target": "relic-budget dilution_factor_after_end D",
+    "conversion": "none (dimensionless ratio)",
+    "formula": "D = S_com(N=0)/S_com(N at H=Gamma) = (s a^3)_G6end/(s a^3)_T_reh",
+    "value": 0.18999308859787623,
+    "independent_value": 0.18999308859787623,
+    "physical_meaning": "dilution of the chi yield by entropy injected between the end of preheating and H = Gamma",
+    "limitations": "valid only if the G8 integration starts exactly at the end of the G6 resonance epoch, which is the assumption of this bridge"
+   },
+   {
+    "id": "L6",
+    "v1_0_status": "MISSING",
+    "v2_status": "NOT_APPLICABLE",
+    "source": "G6 n_k_final spectrum",
+    "source_sha256": "7054b546ee42efae1e0eab1750e1894601fdc1b8fd8070ca660d8639eabdf162",
+    "target": "none",
+    "conversion": "",
+    "formula": "",
+    "value": null,
+    "independent_value": null,
+    "physical_meaning": "mode spectrum, already integrated into a^3 n_chi",
+    "limitations": "G8 has no momentum-dependent sector"
+   },
+   {
+    "id": "L7",
+    "v1_0_status": "MISSING (manual copy)",
+    "v2_status": "DEFINED",
+    "source": "G8 t_at_h_equals_gamma_gev",
+    "source_sha256": "d649889e184931f0d6f7aa2c8a127ebfc1c358919d7f11f65799045f76c1428c",
+    "target": "G6 relic budget temperature_reh_gev",
+    "conversion": "none (both in GeV)",
+    "formula": "Y = ... / s(T_reh) with T_reh read from the G8 record",
+    "value": 6.9780453543600975,
+    "independent_value": 6.9780453543600975,
+    "physical_meaning": "the G8-computed reheating temperature drives the G6 relic conversion without human copy-paste",
+    "limitations": "T_reh inherits the G8 output-grid localisation bias (closure report §5)"
+   }
+  ],
+  "independent_recomputation": {
+   "n_chi_physical_gev3": 3.8580519185913077e+27,
+   "entropy_at_reh_gev3": 14084.66991652996,
+   "yield": 5.204262537412127e+22,
+   "omega_chi_h2": 1.4279910296529695e+40,
+   "rel_vs_budget": {
+    "yield": 0.0,
+    "omega": 0.0
+   },
+   "note": "second arithmetic route through the published constants; agreement at machine precision proves the ω_res^3 rescaling is applied exactly once."
+  },
+  "energy_partition": {
+   "g6_rho_phi_at_end_gev4": 1.2321868985236995e+39,
+   "g6_rho_chi_at_end_gev4": 5.796712795172782e+37,
+   "status": "ACCOUNTING_ONLY",
+   "why": "the G8 bath is the Standard Model; mapping a chi component into it requires a chi <-> SM thermalisation operator that the model does not contain. The bridge therefore reports the energy bookkeeping and does NOT feed it into the G8 ODE."
+  },
+  "relic_budget": {
+   "schema": "ptum.relic_abundance_budget",
+   "schema_version": 1,
+   "n_chi_physical_at_end_gev3": 3.8580519185913077e+27,
+   "entropy_density_at_t_reh_gev3": 14084.66991652996,
+   "dilution_factor_after_end": 0.18999308859787623,
+   "yield_Y_chi": 5.204262537412127e+22,
+   "omega_chi_h2": 1.4279910296529695e+40,
+   "ratio_to_omega_cdm_h2_ref": 1.189992524710808e+41,
+   "policy": {
+    "parameterized_bookkeeping_only": true,
+    "ptum_relic_abundance_claimed": false,
+    "freeze_out_or_thermalization_modeled": false
+   }
+  },
+  "missing_links": [
+   {
+    "id": "G1",
+    "quantity": "omega_res_gev",
+    "status": "EXTERNAL",
+    "why": "the PTUM mass scale that converts omega_res=1 units to GeV is not derived anywhere in the repository"
+   },
+   {
+    "id": "G2",
+    "quantity": "m_chi_gev",
+    "status": "EXTERNAL",
+    "why": "m_chi/omega_res is a Gate-6 input ratio; the absolute mass needs G1"
+   },
+   {
+    "id": "G3",
+    "quantity": "Gamma_chi from the PTUM operator",
+    "status": "MISSING",
+    "why": "no Wilson coefficient is derived from the PTUM action (see WILSON_DECAY_DERIVATION_AUDIT_v1.0.json); G8 therefore runs on an externally supplied Gamma"
+   }
+  ],
+  "policy": {
+   "silent_defaults": false,
+   "invented_values": false,
+   "manual_copies": false,
+   "ptum_relic_prediction_claimed": false
+  },
+  "limitations": [
+   "The bridge closes the *bookkeeping* chain; it does not derive omega_res, m_chi or Gamma_chi from PTUM.",
+   "The dilution factor assumes the G8 integration starts exactly at the end of the G6 resonance epoch.",
+   "Omega h^2 uses published late-time constants (EXTERNAL)."
+  ],
+  "payload_sha256": "b571fe30052ad6624706a266ea3f054d0cd8104c71961ba7e118fafdf7535791"
+ },
+ "link_summary": {
+  "L1": {
+   "v1_0": "MISSING",
+   "v2": "DEFINED"
+  },
+  "L2": {
+   "v1_0": "MISSING",
+   "v2": "DEFINED"
+  },
+  "L3": {
+   "v1_0": "MISSING",
+   "v2": "ACCOUNTING_ONLY"
+  },
+  "L4": {
+   "v1_0": "MISSING",
+   "v2": "NOT_APPLICABLE"
+  },
+  "L5": {
+   "v1_0": "MISSING",
+   "v2": "DEFINED"
+  },
+  "L6": {
+   "v1_0": "MISSING",
+   "v2": "NOT_APPLICABLE"
+  },
+  "L7": {
+   "v1_0": "MISSING (manual copy)",
+   "v2": "DEFINED"
+  }
+ },
+ "determinism": {
+  "identical_payload_sha256": true,
+  "payload_sha256": "b571fe30052ad6624706a266ea3f054d0cd8104c71961ba7e118fafdf7535791"
+ },
+ "protection": {
+  "missing_m_chi_raises": true,
+  "missing_m_chi_message": "units: missing required entries ['m_chi_gev']",
+  "missing_g6_quantity_raises": true,
+  "missing_g6_message": "g6: missing required entries ['n_chi_comoving_final']",
+  "missing_g8_history_raises": true,
+  "missing_g8_message": "g8: missing required entries ['history']"
+ },
+ "unit_check": {
+  "naive_no_rescaling_omega_h2": 14279910296.529694,
+  "rescaled_omega_h2": 1.4279910296529695e+40,
+  "factor": 1e+30,
+  "note": "compute_relic_abundance_budget is unit-blind; feeding mode-ODE numbers directly understates Omega h^2 by omega_res^3 (here 1e30). The bridge applies the factor exactly once (verified by the second arithmetic route in the payload)."
+ },
+ "checks": {
+  "B1_bridge_is_deterministic": {
+   "pass": true,
+   "detail": {
+    "identical_payload_sha256": true,
+    "payload_sha256": "b571fe30052ad6624706a266ea3f054d0cd8104c71961ba7e118fafdf7535791"
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "B2_no_silent_defaults": {
+   "pass": true,
+   "detail": {
+    "missing_m_chi_raises": true,
+    "missing_m_chi_message": "units: missing required entries ['m_chi_gev']",
+    "missing_g6_quantity_raises": true,
+    "missing_g6_message": "g6: missing required entries ['n_chi_comoving_final']",
+    "missing_g8_history_raises": true,
+    "missing_g8_message": "g8: missing required entries ['history']"
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "B3_unit_rescaling_applied_once": {
+   "pass": true,
+   "detail": {
+    "yield": 0.0,
+    "omega": 0.0
+   },
+   "independence_class": "IN"
+  },
+  "B4_defined_links_transfer_finite_values": {
+   "pass": true,
+   "detail": {
+    "values": {
+     "L1": 5.204262537412127e+22,
+     "L2": 1.4279910296529695e+40,
+     "L3": 5.796712795172782e+37,
+     "L4": null,
+     "L5": 0.18999308859787623,
+     "L6": null,
+     "L7": 6.9780453543600975
+    }
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "B5_missing_links_stay_missing": {
+   "pass": true,
+   "detail": {
+    "gaps": [
+     {
+      "id": "G1",
+      "quantity": "omega_res_gev",
+      "status": "EXTERNAL",
+      "why": "the PTUM mass scale that converts omega_res=1 units to GeV is not derived anywhere in the repository"
+     },
+     {
+      "id": "G2",
+      "quantity": "m_chi_gev",
+      "status": "EXTERNAL",
+      "why": "m_chi/omega_res is a Gate-6 input ratio; the absolute mass needs G1"
+     },
+     {
+      "id": "G3",
+      "quantity": "Gamma_chi from the PTUM operator",
+      "status": "MISSING",
+      "why": "no Wilson coefficient is derived from the PTUM action (see WILSON_DECAY_DERIVATION_AUDIT_v1.0.json); G8 therefore runs on an externally supplied Gamma"
+     }
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "B6_dilution_factor_below_one": {
+   "pass": true,
+   "detail": {
+    "D": 0.18999308859787623,
+    "variant": "G8 seeded with the G6 chi energy (explicit assumption)"
+   },
+   "independence_class": "IN"
+  },
+  "B7_empty_bath_refuses_dilution_link": {
+   "pass": true,
+   "detail": {
+    "raised": true,
+    "message": "G8 history starts with zero comoving entropy; the dilution factor is undefined without the chi -> SM thermalisation model"
+   },
+   "independence_class": "SAME_IMPL"
+  }
+ },
+ "all_checks_pass": true,
+ "verdict": {
+  "links_defined": [
+   "L1",
+   "L2",
+   "L5",
+   "L7"
+  ],
+  "links_accounting_only": [
+   "L3"
+  ],
+  "links_not_applicable": [
+   "L4",
+   "L6"
+  ],
+  "manual_copies_remaining": 0,
+  "remaining_physical_gaps": [
+   "omega_res_gev",
+   "m_chi_gev",
+   "Gamma_chi from the PTUM operator"
+  ],
+  "status": "VALIDATED",
+  "gate8_effect": "the automatic transfer removes the *bookkeeping* blocker recorded in v1.0; the *physics* blockers (omega_res, m_chi, Gamma_chi from PTUM) remain, so Gate 8 stays PARTIAL."
+ },
+ "limitations": [
+  "The bridge closes the *bookkeeping* chain; it does not derive omega_res, m_chi or Gamma_chi from PTUM.",
+  "The dilution factor assumes the G8 integration starts exactly at the end of the G6 resonance epoch.",
+  "Omega h^2 uses published late-time constants (EXTERNAL)."
+ ],
+ "raw_evidence": {
+  "json": "validation/v2.1_uv_solver_reconciliation/regenerated/v2.0_chain_closure/raw/g6_g8_bridge_raw.json"
+ },
+ "evidence_sha256": {
+  "raw_json": "4b26ad662eab032cd0638384c15bea3af05f05ce036986fe45d70c49682e2eb1",
+  "own_hash_note": "this file's own SHA256 is recorded in SHA256_MANIFEST_v1.0.txt: a self-embedded hash cannot match the file that contains it"
+ }
+}

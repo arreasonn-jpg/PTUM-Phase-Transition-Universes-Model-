@@ -8,11 +8,38 @@ the Wilson coefficients, time-dependent quasiparticle spectrum, w(t), Gamma(T),
 thermal thresholds, and energy partition must be supplied by a separate model.
 
 Natural units are used. Densities are GeV^4, H and Gamma are GeV, and T is GeV.
+
+Tolerance policy (v2.0, see ``PTUM_G6_G8_PHYSICAL_CHAIN_CLOSURE_v1.0.md`` §4)
+----------------------------------------------------------------------------
+The integrated state is normalised to the initial total density, so the two
+density components start at O(1) or at exactly 0 while the five-vector mixes
+them with cumulative integrals that stay O(1). With a *scalar* absolute
+tolerance the solver is allowed to discard density at the ``atol`` level, which
+is unphysical when the decay rate is tiny compared with the initial Hubble rate:
+for ``Gamma/H_i = 4.2e-28`` the total density at the ``H = Gamma`` event is
+``(Gamma/H_i)^2 = 1.8e-55``, i.e. 43 decades below the default ``atol=1e-12``.
+In that regime the radiation sector is clamped to the tolerance floor, the
+terminal condensate-completion event fires on the floor (premature stop) and the
+``H = Gamma`` event is never bracketed.
+
+``atol_policy="scale_aware"`` removes the artefact without changing the
+equations: it sets
+
+    atol_i = atol * max(|y_i(0)|, alpha_i)
+
+with ``alpha = (Gamma/H_i)^2`` for the two density components (the deepest
+density the model must resolve in order to place the ``H = Gamma`` event) and
+``alpha = 1`` for the three cumulative work/transfer integrals (they reach
+order one). The default remains ``"scalar"`` so that previously published
+numbers stay bit-reproducible; when the scalar floor is expected to bite a
+``RuntimeWarning`` is raised instead of silently degrading the result.
 """
 from __future__ import annotations
 
 import json
+import warnings
 from math import isfinite, pi, sqrt
+from typing import Sequence
 
 import numpy as np
 from scipy.integrate import solve_ivp
@@ -62,6 +89,58 @@ def _positive_integer(name: str, value: object, minimum: int = 1) -> int:
     return result
 
 
+_ATOL_POLICIES = ("scalar", "scale_aware")
+
+
+def _resolve_atol(
+    atol: float | Sequence[float],
+    atol_policy: str,
+    scales: Sequence[float],
+    *,
+    expected_length: int,
+) -> np.ndarray:
+    """Return a per-component absolute-tolerance vector.
+
+    ``scalar`` reproduces the historical behaviour exactly (a single float is
+    handed to ``solve_ivp``); ``scale_aware`` multiplies the base tolerance by
+    the per-component physical scale ``scales``. A sequence is used verbatim
+    after validation.
+    """
+    if atol_policy not in _ATOL_POLICIES:
+        raise ValueError(f"atol_policy must be one of {_ATOL_POLICIES}")
+    if isinstance(atol, (list, tuple, np.ndarray)):
+        vec = np.asarray([_positive("atol component", a) for a in atol], dtype=float)
+        if vec.size != expected_length:
+            raise ValueError(
+                f"atol sequence must have length {expected_length}, got {vec.size}")
+        return vec
+    base = _positive("atol", atol)
+    if atol_policy == "scalar":
+        return np.full(expected_length, base, dtype=float)
+    scale_vec = np.asarray([_positive("atol scale", s) for s in scales], dtype=float)
+    if scale_vec.size != expected_length:
+        raise ValueError("tolerance scales must match the state dimension")
+    return np.maximum(base * scale_vec, 1.0e-300)
+
+
+def _state_tolerance_scales(*, f_c0: float, f_r0: float,
+                            gamma_over_h_initial: float) -> tuple[float, ...]:
+    """Physical per-component scales for ``atol_policy="scale_aware"``.
+
+    Density components: the deepest density that the model must resolve is the
+    total density at the ``H = Gamma`` crossing, ``(Gamma/H_i)^2`` in normalised
+    units (derived from ``H^2 ``prop-to`` rho`` and ``H = Gamma``). Cumulative
+    work/transfer integrals reach order one, so their scale is 1.
+    """
+    alpha_density = max(gamma_over_h_initial**2, 1.0e-300)
+    # The binding scale for the density components is the *deepest* density the
+    # model must resolve, not their initial magnitude: the H = Gamma event sits at
+    # rho_tot = (Gamma/H_i)^2, and the total must stay relatively accurate there.
+    # Components dominated by an O(1) initial value are unaffected in practice
+    # because their local error target is rtol*|y| >> atol*alpha until |y| decays.
+    return (alpha_density, alpha_density, 1.0, 1.0, 1.0)
+
+
 def integrate_perturbative_reheating_history(
     initial_condensate_density: float,
     decay_width: float,
@@ -74,7 +153,8 @@ def integrate_perturbative_reheating_history(
     max_efolds: float = 30.0,
     n_output_points: int = 2049,
     rtol: float = 1.0e-9,
-    atol: float = 1.0e-12,
+    atol: float | Sequence[float] = 1.0e-12,
+    atol_policy: str = "scalar",
     completion_fraction: float = 1.0e-12,
 ) -> dict[str, object]:
     r"""Integrate the constant-w, constant-width condensate/radiation system.
@@ -106,7 +186,6 @@ def integrate_perturbative_reheating_history(
         raise ValueError("max_efolds must not exceed 100")
     n_points = _positive_integer("n_output_points", n_output_points, minimum=3)
     rel_tol = _positive("rtol", rtol)
-    abs_tol = _positive("atol", atol)
     if rel_tol < 1.0e-12:
         raise ValueError("rtol must be >= 1e-12 to avoid solver tolerance clipping")
     completion = _positive("completion_fraction", completion_fraction)
@@ -123,6 +202,22 @@ def integrate_perturbative_reheating_history(
 
     f_c0 = rho_c0 / rho_total0
     f_r0 = rho_r0 / rho_total0
+
+    tol_scales = _state_tolerance_scales(
+        f_c0=f_c0, f_r0=f_r0, gamma_over_h_initial=gamma_over_h_initial)
+    abs_tol_vec = _resolve_atol(atol, atol_policy, tol_scales, expected_length=5)
+    scalar_atol = (isinstance(atol, (int, float)) and not isinstance(atol, bool)
+                   and atol_policy == "scalar")
+    if scalar_atol and float(np.min(abs_tol_vec)) > 1.0e3 * gamma_over_h_initial**2:
+        warnings.warn(
+            "scalar atol floor is above the physical density scale at H=Gamma "
+            f"(atol={float(abs_tol_vec[0]):.3e} vs (Gamma/H_i)^2="
+            f"{gamma_over_h_initial**2:.3e}); the radiation sector will sit on the "
+            "tolerance floor and the H=Gamma event may not be detected. Use "
+            "atol_policy='scale_aware'.",
+            RuntimeWarning,
+            stacklevel=2,
+        )
 
     def rhs(_efolds: float, state: np.ndarray) -> tuple[float, ...]:
         rho_c_bar, rho_r_bar, work_c, work_r, transfer = state
@@ -170,7 +265,7 @@ def integrate_perturbative_reheating_history(
         dense_output=True,
         events=events,
         rtol=rel_tol,
-        atol=abs_tol,
+        atol=float(abs_tol_vec[0]) if scalar_atol else abs_tol_vec,
     )
     if not solution.success or solution.sol is None:
         raise RuntimeError(f"continuous reheating integration failed: {solution.message}")
@@ -184,7 +279,7 @@ def integrate_perturbative_reheating_history(
         raise RuntimeError("continuous reheating solution contains non-finite state values")
 
     rho_c_bar_raw, rho_r_bar_raw, work_c, work_r, transfer = sampled
-    negative_tolerance = max(1.0e-10, 100.0 * abs_tol)
+    negative_tolerance = max(1.0e-10, 100.0 * float(np.max(abs_tol_vec)))
     if min(float(np.min(rho_c_bar_raw)), float(np.min(rho_r_bar_raw))) < -negative_tolerance:
         raise RuntimeError("continuous reheating solution left the non-negative density domain")
 
@@ -306,7 +401,9 @@ def integrate_perturbative_reheating_history(
             "success": True,
             "solver": "BDF",
             "rtol": rel_tol,
-            "atol": abs_tol,
+            "atol": (float(abs_tol_vec[0]) if scalar_atol else abs_tol_vec.tolist()),
+            "atol_policy": atol_policy,
+            "atol_state_scales": list(tol_scales),
             "max_efolds_requested": n_max,
             "N_final": n_final,
             "n_output_points": n_points,

@@ -1,0 +1,226 @@
+{
+ "schema": "ptum.bdf_tolerance_remediation_raw/v2",
+ "head": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "producer_rows": {
+  "scalar_default_1e-12": {
+   "rho_r_max_normalised": 1.2507786463250174e-12,
+   "rho_r_final_normalised": 1.2507786463250174e-12,
+   "rho_c_final_normalised": 1.251373209395712e-24,
+   "n_final": 6.869266083007173,
+   "completion_reached": true,
+   "h_equals_gamma_event_present": false,
+   "n_at_h_equals_gamma": null,
+   "t_at_h_equals_gamma_gev": null,
+   "energy_budget_max_residual": 8.88178419700336e-16,
+   "min_rho_c": 1.251373209395712e-24,
+   "min_rho_r": 0.0,
+   "entropy_monotone": true,
+   "solver_atol": 1e-12,
+   "solver_atol_policy": "scalar",
+   "atol_state_scales": [
+    1.7787674999999998e-55,
+    1.7787674999999998e-55,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "scalar_loose_1e-9": {
+   "rho_r_max_normalised": 1.1649799605996554e-11,
+   "rho_r_final_normalised": 1.1649799605996554e-11,
+   "rho_c_final_normalised": 1.1554679181600104e-23,
+   "n_final": 6.302763169349171,
+   "completion_reached": true,
+   "h_equals_gamma_event_present": false,
+   "n_at_h_equals_gamma": null,
+   "t_at_h_equals_gamma_gev": null,
+   "energy_budget_max_residual": 1.1313661318014211e-13,
+   "min_rho_c": 1.1554679181600104e-23,
+   "min_rho_r": 0.0,
+   "entropy_monotone": true,
+   "solver_atol": 1e-09,
+   "solver_atol_policy": "scalar",
+   "atol_state_scales": [
+    1.7787674999999998e-55,
+    1.7787674999999998e-55,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "scalar_tight_1e-18": {
+   "rho_r_max_normalised": 9.951142417860107e-20,
+   "rho_r_final_normalised": 9.951142417860107e-20,
+   "rho_c_final_normalised": 9.98113193678685e-32,
+   "n_final": 11.108395809926682,
+   "completion_reached": true,
+   "h_equals_gamma_event_present": false,
+   "n_at_h_equals_gamma": null,
+   "t_at_h_equals_gamma_gev": null,
+   "energy_budget_max_residual": 5.551115123123702e-16,
+   "min_rho_c": 9.98113193678685e-32,
+   "min_rho_r": 0.0,
+   "entropy_monotone": true,
+   "solver_atol": 1e-18,
+   "solver_atol_policy": "scalar",
+   "atol_state_scales": [
+    1.7787674999999998e-55,
+    1.7787674999999998e-55,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "scale_aware": {
+   "rho_r_max_normalised": 5.263869806601288e-29,
+   "rho_r_final_normalised": 5.760895722454785e-59,
+   "rho_c_final_normalised": 5.760895722461156e-71,
+   "n_final": 33.52535737809712,
+   "completion_reached": true,
+   "h_equals_gamma_event_present": true,
+   "n_at_h_equals_gamma": 31.51656533237509,
+   "t_at_h_equals_gamma_gev": 0.006791456086648994,
+   "energy_budget_max_residual": 9.992007221628517e-16,
+   "min_rho_c": 5.760895722461156e-71,
+   "min_rho_r": 0.0,
+   "entropy_monotone": true,
+   "solver_atol": [
+    1.7787675e-67,
+    1.7787675e-67,
+    1e-12,
+    1e-12,
+    1e-12
+   ],
+   "solver_atol_policy": "scale_aware",
+   "atol_state_scales": [
+    1.7787674999999998e-55,
+    1.7787674999999998e-55,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "scale_aware_dense_output": {
+   "rho_r_max_normalised": 5.271762446875658e-29,
+   "rho_r_final_normalised": 5.760895722454785e-59,
+   "rho_c_final_normalised": 5.760895722461156e-71,
+   "n_final": 33.52535737809712,
+   "completion_reached": true,
+   "h_equals_gamma_event_present": true,
+   "n_at_h_equals_gamma": 31.51656533237509,
+   "t_at_h_equals_gamma_gev": 0.006791456086648994,
+   "energy_budget_max_residual": 1.1102230246253674e-15,
+   "min_rho_c": 5.760895722461156e-71,
+   "min_rho_r": 0.0,
+   "entropy_monotone": true,
+   "solver_atol": [
+    1.7787675e-67,
+    1.7787675e-67,
+    1e-12,
+    1e-12,
+    1e-12
+   ],
+   "solver_atol_policy": "scale_aware",
+   "atol_state_scales": [
+    1.7787674999999998e-55,
+    1.7787674999999998e-55,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "warnings": {
+  "scalar_default": [
+   "scalar atol floor is above the physical density scale at H=Gamma (atol=1.000e-12 vs (Gamma/H_i)^2=1.779e-55); the radiation sector will sit on the tolerance floor and the H=Gamma event may not be detected. Use atol_policy='scale_aware'.",
+   "overflow encountered in dot"
+  ],
+  "scale_aware": [],
+  "scalar_tight": [
+   "scalar atol floor is above the physical density scale at H=Gamma (atol=1.000e-18 vs (Gamma/H_i)^2=1.779e-55); the radiation sector will sit on the tolerance floor and the H=Gamma event may not be detected. Use atol_policy='scale_aware'.",
+   "overflow encountered in dot"
+  ],
+  "scalar_loose": [
+   "scalar atol floor is above the physical density scale at H=Gamma (atol=1.000e-09 vs (Gamma/H_i)^2=1.779e-55); the radiation sector will sit on the tolerance floor and the H=Gamma event may not be detected. Use atol_policy='scale_aware'.",
+   "overflow encountered in dot"
+  ]
+ },
+ "thermal_rows": [
+  {
+   "log10_gamma": -22.0,
+   "runs": {
+    "scalar": {
+     "t_max_gev": 1516046.8772643136,
+     "t_at_h_equals_gamma_gev": 0.011598411173155314,
+     "n_at_h_equals_gamma": 31.552734375,
+     "entropy_drift_relative": 1.94412798135189e-07,
+     "continuity_residual": 0.0030260149311621674,
+     "alpha_u": 1.4005292661592638e-28,
+     "warnings": [
+      "scalar atol floor is above the physical early-time source scale of u (atol=1.000"
+     ]
+    },
+    "scale_aware": {
+     "t_max_gev": 35002.180956955635,
+     "t_at_h_equals_gamma_gev": 0.01159841117038204,
+     "n_at_h_equals_gamma": 31.552734375,
+     "entropy_drift_relative": 1.944120958084774e-07,
+     "continuity_residual": 0.003026014755009926,
+     "alpha_u": 1.4005292661592638e-28,
+     "warnings": []
+    },
+    "t_max_ratio_scalar_over_aware": 43.31292610391024
+   }
+  },
+  {
+   "log10_gamma": -16.0,
+   "runs": {
+    "scalar": {
+     "t_max_gev": 1502498.1612609948,
+     "t_at_h_equals_gamma_gev": 6.892402667996824,
+     "n_at_h_equals_gamma": 24.609375,
+     "entropy_drift_relative": 6.534578465751344e-07,
+     "continuity_residual": 0.0030129298297637747,
+     "alpha_u": 1.4005292661592638e-22,
+     "warnings": [
+      "scalar atol floor is above the physical early-time source scale of u (atol=1.000"
+     ]
+    },
+    "scale_aware": {
+     "t_max_gev": 1106866.1489298213,
+     "t_at_h_equals_gamma_gev": 6.892402667881227,
+     "n_at_h_equals_gamma": 24.609375,
+     "entropy_drift_relative": 6.534566179373045e-07,
+     "continuity_residual": 0.0030129302732953174,
+     "alpha_u": 1.4005292661592638e-22,
+     "warnings": []
+    },
+    "t_max_ratio_scalar_over_aware": 1.3574343769693311
+   }
+  },
+  {
+   "log10_gamma": -6.0,
+   "runs": {
+    "scalar": {
+     "t_max_gev": 361491820.5898765,
+     "t_at_h_equals_gamma_gev": 632547.7399447623,
+     "n_at_h_equals_gamma": 13.18359375,
+     "entropy_drift_relative": 5.630302217656355e-07,
+     "continuity_residual": 0.0030355824704249444,
+     "alpha_u": 1.400529266159264e-12,
+     "warnings": []
+    },
+    "scale_aware": {
+     "t_max_gev": 350021809.55532473,
+     "t_at_h_equals_gamma_gev": 632547.7398357209,
+     "n_at_h_equals_gamma": 13.18359375,
+     "entropy_drift_relative": 5.630289101681442e-07,
+     "continuity_residual": 0.0030355823455840885,
+     "alpha_u": 1.400529266159264e-12,
+     "warnings": []
+    },
+    "t_max_ratio_scalar_over_aware": 1.0327694181374683
+   }
+  }
+ ]
+}

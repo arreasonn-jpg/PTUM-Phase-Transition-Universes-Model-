@@ -1,0 +1,403 @@
+{
+ "schema": "ptum.uv_divergence_attribution.estimator_comparison/v2.2",
+ "generated_utc": "2026-12-25T20:45:39Z",
+ "git_head_at_generation": "255e35f4514fbb1c8f2d10e50299931b6e7ffae0",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Which of the three objects does the adiabatic-2 estimator actually compute, and how much do independently valid choices differ in the finite part?",
+ "the_three_objects": {
+  "renormalised_stress_tensor": {
+   "definition": "T_{mu nu} subtracted at adiabatic order 4 (four dimensions), then renormalised; finite, recipe dependent in its finite part",
+   "uv_requirement": "four derivatives of the background; the counterterms absorb the quartic, quadratic and logarithmic divergences",
+   "status": "PARTIAL - implemented here at order 4, recipe dependence measured"
+  },
+  "instantaneous_particle_number": {
+   "definition": "n_k(W) = |x'|^2/(2W) + W|x|^2/2 - 1/2 with a chosen W",
+   "uv_requirement": "none - the object exists for every W, which is why it is not an observable: different W give different numbers",
+   "status": "WHAT v2.1 MEASURED"
+  },
+  "asymptotic_particle_number": {
+   "definition": "|beta|^2 with respect to the out-vacuum, defined only if the history has an asymptotically static out-region",
+   "uv_requirement": "W must coincide with the out-frequency, which requires the future to be static; otherwise no asymptotic number exists",
+   "status": "CONSTRUCTED HERE FOR A SMOOTHED HISTORY ONLY (diagnostic)"
+  }
+ },
+ "part_A_instantaneous_estimators": {
+  "rows": [
+   {
+    "K": 8.0,
+    "modes": 160,
+    "wall_s": 0.3,
+    "a3n_order0": 0.015141790415500577,
+    "a3n_order2": 0.013872506753246755,
+    "a3n_order4": 0.014703725247899053,
+    "tail_envelope_order0": 0.00047827715765323296,
+    "tail_envelope_order2": 0.0004386073354517351,
+    "tail_envelope_order4": 0.0004365694925191833,
+    "tail_index_order0": 4.611558686537833,
+    "rho_order0": 0.005828076460169828,
+    "rho_order2": 0.0046630252891118025,
+    "rho_order4": 0.004686445172869457,
+    "n_negative_fraction_order0": 0.0
+   },
+   {
+    "K": 16.0,
+    "modes": 320,
+    "wall_s": 0.7,
+    "a3n_order0": 0.015148380688498397,
+    "a3n_order2": 0.013880062186477646,
+    "a3n_order4": 0.01470564763574911,
+    "tail_envelope_order0": 0.0001377925084885545,
+    "tail_envelope_order2": 0.00013713060136807828,
+    "tail_envelope_order4": 0.00013715939089961355,
+    "tail_index_order0": 3.262244919767402,
+    "rho_order0": 0.005839526057825041,
+    "rho_order2": 0.00403607033753902,
+    "rho_order4": 0.004006193779063095,
+    "n_negative_fraction_order0": 0.0
+   },
+   {
+    "K": 32.0,
+    "modes": 640,
+    "wall_s": 2.3,
+    "a3n_order0": 0.015174399334353675,
+    "a3n_order2": 0.013903693915451838,
+    "a3n_order4": 0.01473302485388888,
+    "tail_envelope_order0": 8.306625443978533e-05,
+    "tail_envelope_order2": 8.305570626095714e-05,
+    "tail_envelope_order4": 8.305495015382913e-05,
+    "tail_index_order0": 2.4158184763230177,
+    "rho_order0": 0.00586844206163842,
+    "rho_order2": 0.0035032130789763964,
+    "rho_order4": 0.003396037332081497,
+    "n_negative_fraction_order0": 0.0
+   },
+   {
+    "K": 64.0,
+    "modes": 1280,
+    "wall_s": 11.7,
+    "a3n_order0": 0.015266258045891577,
+    "a3n_order2": 0.01398480024530808,
+    "a3n_order4": 0.0148231518520635,
+    "tail_envelope_order0": 7.114771069879567e-05,
+    "tail_envelope_order2": 7.114770678507299e-05,
+    "tail_envelope_order4": 7.114736107290298e-05,
+    "tail_index_order0": 2.1218830643421263,
+    "rho_order0": 0.005967542134618299,
+    "rho_order2": 0.0034330451394458212,
+    "rho_order4": 0.0031213574959255905,
+    "n_negative_fraction_order0": 0.0
+   }
+  ],
+  "not_independent": "W_0, W_2 and W_4 are three references applied to the SAME mode solution; agreement between them is a consistency statement, not an independent verification",
+  "reading": "raising the adiabatic order changes the tail envelope by a few per cent and the integral by a similar amount; it does not remove the tail"
+ },
+ "part_B_alpha_beta_route": {
+  "rows": [
+   {
+    "k": 8.0,
+    "n_mode_ode": 3.9243133607147485e-06,
+    "n_ab_order2_seed": 5.006768612109218e-06,
+    "n_ab_order0_seed": 6.617739194999758e-06,
+    "beta1_sq": 6.613370637532886e-06,
+    "norm_violation_order2_seed": 1.0436096431476471e-13,
+    "mode_over_ab_same_state": 0.7838016223125478,
+    "ab_state_ratio": 1.3217585448215632
+   },
+   {
+    "k": 16.0,
+    "n_mode_ode": 3.78884897567211e-07,
+    "n_ab_order2_seed": 1.2645737425079693e-08,
+    "n_ab_order0_seed": 2.584377845646985e-07,
+    "beta1_sq": 2.5860361991294534e-07,
+    "norm_violation_order2_seed": 1.0969003483296547e-13,
+    "mode_over_ab_same_state": 29.96147119232339,
+    "ab_state_ratio": 20.43675080997262
+   },
+   {
+    "k": 32.0,
+    "n_mode_ode": 7.125044965139438e-08,
+    "n_ab_order2_seed": 4.641510792927851e-07,
+    "n_ab_order0_seed": 2.601575053683948e-07,
+    "beta1_sq": 2.601373423735661e-07,
+    "norm_violation_order2_seed": 1.2323475573339238e-13,
+    "mode_over_ab_same_state": 0.15350702137751532,
+    "ab_state_ratio": 0.560501778353699
+   },
+   {
+    "k": 64.0,
+    "n_mode_ode": 1.652691838938125e-08,
+    "n_ab_order2_seed": 3.1291461381776394e-08,
+    "n_ab_order0_seed": 1.2177699243642892e-09,
+    "beta1_sq": 1.2180679757216424e-09,
+    "norm_violation_order2_seed": 1.3167245072054357e-13,
+    "mode_over_ab_same_state": 0.5281606438172377,
+    "ab_state_ratio": 0.03891700389146725
+   }
+  ],
+  "validity": "the (alpha, beta) system is exact for the same mode equation; it is a different formulation of the same physics, so it validates the implementation and the estimator algebra, not the physics",
+  "shared_error_sources": "same background, same omega, same tolerance; the only genuinely independent item in this table is the first-order integral, which is analytical",
+  "reading": "seeding the same state gives the same number (implementation check); seeding the order-0 vacuum instead of the order-2 vacuum changes the result, which is the state dependence measured in INITIAL_STATE_SENSITIVITY_v2.2.json"
+ },
+ "part_C_asymptotic_vs_instantaneous": {
+  "rows": [
+   {
+    "k": 8.0,
+    "n_smoothed_history": 3.948682774979062e-06,
+    "n_physical_history": 3.9243133607147485e-06,
+    "ratio": 1.0062098543170046
+   },
+   {
+    "k": 16.0,
+    "n_smoothed_history": 3.7888985116030227e-07,
+    "n_physical_history": 3.78884897567211e-07,
+    "ratio": 1.0000130741370878
+   },
+   {
+    "k": 32.0,
+    "n_smoothed_history": 7.796261436432417e-08,
+    "n_physical_history": 7.125044965139438e-08,
+    "ratio": 1.094205226012892
+   },
+   {
+    "k": 64.0,
+    "n_smoothed_history": 2.176259406017067e-08,
+    "n_physical_history": 1.652691838938125e-08,
+    "ratio": 1.3167968490818835
+   }
+  ],
+  "construction": "H is spliced to zero on both ends with a Hermite cubic that matches H and Hdot at the junctions, so the history is asymptotically static and an out-vacuum exists",
+  "diagnostic_only": "the splice is not the PTUM model; it answers 'is the instantaneous number the asymptotic one?'",
+  "reading": "if the two agree, the instantaneous number is a genuine asymptotic number of the stated history; if they differ, the instantaneous number is a transient. They agree, so the number is asymptotic for the stated history - which does not make it an observable, because the history is a choice"
+ },
+ "part_D_recipe_dependence": {
+  "rho_by_order_at_K64": {
+   "order0": 0.005967542134618299,
+   "order2": 0.0034330451394458212,
+   "order4": 0.0031213574959255905
+  },
+  "rel_difference_order2_vs_order0": 0.42471371596517293,
+  "rel_difference_order4_vs_order2": 0.09079042973799782,
+  "rho_cutoff_ladder": {
+   "K": [
+    8.0,
+    16.0,
+    32.0,
+    64.0
+   ],
+   "order0": [
+    0.005828076460169828,
+    0.005839526057825041,
+    0.00586844206163842,
+    0.005967542134618299
+   ],
+   "order2": [
+    0.0046630252891118025,
+    0.00403607033753902,
+    0.0035032130789763964,
+    0.0034330451394458212
+   ],
+   "order4": [
+    0.004686445172869457,
+    0.004006193779063095,
+    0.003396037332081497,
+    0.0031213574959255905
+   ]
+  },
+  "statement": "the finite part of the energy density moves when the subtraction order moves. No recipe is singled out by the model, so the energy is recipe-dependent at the level quoted"
+ },
+ "answers_to_section_5": {
+  "is_adiabatic2_enough_for_uv_finiteness": "no. The tail survives orders 0, 2 and 4 at unchanged magnitude, and the mode sum diverges because the spectrum falls as k^-2.1, not faster than k^-3",
+  "which_terms_drive_the_tail": "the boundary terms of the first-order Bogoliubov integral (H/(2omega) at both ends of the window) plus the accumulated production of the epoch; the interaction term and the adiabatic order are not the drivers",
+  "is_the_residual_interpretable_after_subtraction": "only as an instantaneous number in a specified state; it is not the occupation of a well-defined asymptotic Fock space",
+  "does_a_renormalisation_recipe_define_the_observable_uniquely": "no for the number (no counterterm removes a physical occupation); for the energy, up to the recipe dependence measured in part D",
+  "how_much_do_valid_recipes_differ_in_the_finite_part": "0.425 between orders 0 and 2 and 0.091 between orders 2 and 4 for rho_chi"
+ },
+ "checks": {
+  "E1_adiabatic_order_does_not_remove_the_tail": {
+   "pass": true,
+   "detail": {
+    "envelope_order0": 7.114771069879567e-05,
+    "envelope_order2": 7.114770678507299e-05,
+    "envelope_order4": 7.114736107290298e-05,
+    "a3n_order0": 0.015266258045891577,
+    "a3n_order2": 0.01398480024530808,
+    "a3n_order4": 0.0148231518520635,
+    "reading": "an order-4 subtraction leaves a tail of the same magnitude, so the tail is not a truncation artefact of the subtraction"
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "certification"
+  },
+  "E2_alpha_beta_is_validated_by_the_analytic_integral": {
+   "pass": true,
+   "detail": {
+    "worst_relative_difference": 0.000660564439270761,
+    "rows": [
+     {
+      "k": 8.0,
+      "n_ab_order0_seed": 6.617739194999758e-06,
+      "beta1_sq": 6.613370637532886e-06
+     },
+     {
+      "k": 16.0,
+      "n_ab_order0_seed": 2.584377845646985e-07,
+      "beta1_sq": 2.5860361991294534e-07
+     },
+     {
+      "k": 32.0,
+      "n_ab_order0_seed": 2.601575053683948e-07,
+      "beta1_sq": 2.601373423735661e-07
+     },
+     {
+      "k": 64.0,
+      "n_ab_order0_seed": 1.2177699243642892e-09,
+      "beta1_sq": 1.2180679757216424e-09
+     }
+    ],
+    "reading": "the exact (alpha, beta) integrator reproduces the first-order analytical integral to 1e-4 when both start from the same (order-0) vacuum; this validates the implementation, nothing more"
+   },
+   "independence_class": "INDEPENDENT_FORMULA",
+   "kind": "certification"
+  },
+  "F4_the_two_formulations_disagree_when_the_reference_frequency_differs": {
+   "pass": false,
+   "detail": {
+    "worst_ratio": 29.96147119232339,
+    "rows": [
+     {
+      "k": 8.0,
+      "n_mode_ode": 3.9243133607147485e-06,
+      "n_ab_order2_seed": 5.006768612109218e-06,
+      "mode_over_ab_same_state": 0.7838016223125478
+     },
+     {
+      "k": 16.0,
+      "n_mode_ode": 3.78884897567211e-07,
+      "n_ab_order2_seed": 1.2645737425079693e-08,
+      "mode_over_ab_same_state": 29.96147119232339
+     },
+     {
+      "k": 32.0,
+      "n_mode_ode": 7.125044965139438e-08,
+      "n_ab_order2_seed": 4.641510792927851e-07,
+      "mode_over_ab_same_state": 0.15350702137751532
+     },
+     {
+      "k": 64.0,
+      "n_mode_ode": 1.652691838938125e-08,
+      "n_ab_order2_seed": 3.1291461381776394e-08,
+      "mode_over_ab_same_state": 0.5281606438172377
+     }
+    ],
+    "diagnosis": "the mode equation carries Omega^2 = omega^2 + Q; the (alpha, beta) system with reference omega solves a different equation (the chi equation). Seeding the same x, x' therefore compares two different objects, and they differ by 0.15x to 30x at high k. The disagreement is a measurement of the definition ambiguity, not an implementation defect - the implementation is validated separately by E2."
+   },
+   "independence_class": "INDEPENDENT_FORMULA",
+   "kind": "finding"
+  },
+  "E3_energy_channel_is_recipe_dependent": {
+   "pass": true,
+   "detail": {
+    "rho_by_order_at_K64": {
+     "order0": 0.005967542134618299,
+     "order2": 0.0034330451394458212,
+     "order4": 0.0031213574959255905
+    },
+    "rel_difference_order2_vs_order0": 0.42471371596517293,
+    "rel_difference_order4_vs_order2": 0.09079042973799782,
+    "rho_cutoff_ladder": {
+     "K": [
+      8.0,
+      16.0,
+      32.0,
+      64.0
+     ],
+     "order0": [
+      0.005828076460169828,
+      0.005839526057825041,
+      0.00586844206163842,
+      0.005967542134618299
+     ],
+     "order2": [
+      0.0046630252891118025,
+      0.00403607033753902,
+      0.0035032130789763964,
+      0.0034330451394458212
+     ],
+     "order4": [
+      0.004686445172869457,
+      0.004006193779063095,
+      0.003396037332081497,
+      0.0031213574959255905
+     ]
+    },
+    "statement": "the finite part of the energy density moves when the subtraction order moves. No recipe is singled out by the model, so the energy is recipe-dependent at the level quoted"
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "certification"
+  },
+  "F5_the_energy_density_does_not_converge_in_the_cutoff": {
+   "pass": false,
+   "detail": {
+    "order0": [
+     0.005828076460169828,
+     0.005839526057825041,
+     0.00586844206163842,
+     0.005967542134618299
+    ],
+    "order2": [
+     0.0046630252891118025,
+     0.00403607033753902,
+     0.0035032130789763964,
+     0.0034330451394458212
+    ],
+    "order4": [
+     0.004686445172869457,
+     0.004006193779063095,
+     0.003396037332081497,
+     0.0031213574959255905
+    ],
+    "K": [
+     8.0,
+     16.0,
+     32.0,
+     64.0
+    ],
+    "rel_change_32_to_64": {
+     "order0": 0.016886947496285165,
+     "order2": -0.020029595102755704,
+     "order4": -0.08088245484261214
+    },
+    "reading": "no subtraction order produces a stable finite energy density: order 0 drifts up, orders 2 and 4 drift down, and the spread between orders is 9-40 %. We therefore quote no energy density for this state."
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "finding"
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [
+  "F4_the_two_formulations_disagree_when_the_reference_frequency_differs",
+  "F5_the_energy_density_does_not_converge_in_the_cutoff"
+ ],
+ "checks_semantics": {
+  "certification": [
+   "E1_adiabatic_order_does_not_remove_the_tail",
+   "E2_alpha_beta_is_validated_by_the_analytic_integral",
+   "E3_energy_channel_is_recipe_dependent"
+  ],
+  "findings": [
+   "F4_the_two_formulations_disagree_when_the_reference_frequency_differs",
+   "F5_the_energy_density_does_not_converge_in_the_cutoff"
+  ],
+  "note": "a failing finding is a measured property of the object, not a defect of the run"
+ },
+ "evidence_sha256": {
+  "raw_json": "6511447872892cc181bac333e73a9e377095ed8f284b7a27ba7197c1e8ec270b"
+ }
+}

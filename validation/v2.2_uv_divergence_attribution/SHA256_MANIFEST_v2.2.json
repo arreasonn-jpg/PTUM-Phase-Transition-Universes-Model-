@@ -1,0 +1,106 @@
+{
+ "schema": "ptum.uv_divergence_attribution.manifest/v2.2",
+ "generated_utc": "2026-12-25T21:15:43Z",
+ "git_head_at_generation": "46d11d7d9f3a90590d0b13c9a4cc19f8f9a963a6",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "package_root": "validation/v2.2_uv_divergence_attribution",
+ "algorithm": "sha256 over raw bytes",
+ "files": [
+  {
+   "path": "BACKGROUND_REGULARITY_AUDIT_v2.2.json",
+   "bytes": 18279,
+   "sha256": "cac10bde103dfbe9b3d0aa0848bdee45a9098fe906b6bf4a1a6ebc0edd51898c"
+  },
+  {
+   "path": "G6_G8_PHYSICAL_DECISION_v2.2.json",
+   "bytes": 3057,
+   "sha256": "f33caf4f1654c033744dcd43b1c13743be46a950cef04c8c5e5c4bf518a186e5"
+  },
+  {
+   "path": "INDEPENDENT_ESTIMATOR_COMPARISON_v2.2.json",
+   "bytes": 15170,
+   "sha256": "cd51c4d123236fa107c400971d40396d4ef906a667bd83a09f394e670fe8c2f1"
+  },
+  {
+   "path": "INITIAL_STATE_SENSITIVITY_v2.2.json",
+   "bytes": 14316,
+   "sha256": "07fa0c13bb6f4f8f66318e06bd6b9855398186b8012dbe56629dbddaebfaaeda"
+  },
+  {
+   "path": "PARTICLE_NUMBER_OBSERVABLE_AUDIT_v2.2.md",
+   "bytes": 10673,
+   "sha256": "a9e8c4bd841e2f3df7cfa120190937e141f78be0527188e8040a4ee8f4956105"
+  },
+  {
+   "path": "REGRESSION_AND_CI_v2.2.md",
+   "bytes": 5353,
+   "sha256": "03d76e1ea148a236b3105f2aee3f0cbb21723e2287ad50d31f5ab69fc2801ace"
+  },
+  {
+   "path": "REPRODUCTION_v2.2.json",
+   "bytes": 16972,
+   "sha256": "ee20ee1c8d6bd2a9f8f049aadd4989910217ca5b5a3b9e323222ffadbe8c652b"
+  },
+  {
+   "path": "UV_ASYMPTOTIC_DERIVATION_v2.2.json",
+   "bytes": 10796,
+   "sha256": "bb586eba8c84995764185a94ebd096df8334317707c3088d39512504174a6663"
+  },
+  {
+   "path": "UV_ASYMPTOTIC_DERIVATION_v2.2.md",
+   "bytes": 9623,
+   "sha256": "2e80983217d972dd048b96f70bdf02aa9ef5a9a79a88e056078c55acea7f5220"
+  },
+  {
+   "path": "UV_CLASSIFICATION_v2.2.json",
+   "bytes": 24783,
+   "sha256": "58184fc7f86f223a42c2ffeddbff7df6716119aa641ff500ef0c55c0a61910e3"
+  },
+  {
+   "path": "UV_DIVERGENCE_ATTRIBUTION_v2.2.md",
+   "bytes": 20714,
+   "sha256": "6209cac43159639969c1206261f14a3c645fd1e1a51190922e0ac25f3992311e"
+  },
+  {
+   "path": "raw/asymptotic_derivation_raw.json",
+   "bytes": 10689,
+   "sha256": "d5ec9d46e9c06342a2e45dcf095b554edde2f3e705ef365e1ce0ea4f5ed916fd"
+  },
+  {
+   "path": "raw/background_regularity_raw.json",
+   "bytes": 18172,
+   "sha256": "d5b341f783af91d41210d970c5f153f08a53742bdb8fa228e3a7ce083864dc8a"
+  },
+  {
+   "path": "raw/estimator_comparison_raw.json",
+   "bytes": 15063,
+   "sha256": "6511447872892cc181bac333e73a9e377095ed8f284b7a27ba7197c1e8ec270b"
+  },
+  {
+   "path": "raw/initial_state_raw.json",
+   "bytes": 14209,
+   "sha256": "99489bd32023f694cdc131305c14721f3c4cd8095b4fa4febb84e2f51937da8f"
+  },
+  {
+   "path": "raw/reproduction_raw.json",
+   "bytes": 16865,
+   "sha256": "3492b9e3eed14dee0f9abdd9ec5c17bdd9d321b706a878482cdecf7362e68754"
+  }
+ ],
+ "file_count": 16,
+ "v21_package_integrity": {
+  "manifest_present": true,
+  "files_checked": 36,
+  "mismatches": [],
+  "untouched": true,
+  "method": "every digest in the v2.1 text manifest is re-verified here, byte for byte"
+ },
+ "manifest_digest_of_hashes": "8680509ecdcd1c017b7c33d0742d9d10b2267b31217fac974988cc111739f376"
+}

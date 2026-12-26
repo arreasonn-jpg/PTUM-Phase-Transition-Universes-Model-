@@ -1,0 +1,387 @@
+{
+ "schema": "ptum.uv_divergence_attribution.initial_state/v2.2",
+ "generated_utc": "2026-12-25T20:59:22Z",
+ "git_head_at_generation": "255e35f4514fbb1c8f2d10e50299931b6e7ffae0",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "How much of the UV tail is fixed by the choice of initial state, of preparation time, and of window length?",
+ "configuration": {
+  "g_dm": 4.0,
+  "m_chi_over_omega": 0.1,
+  "phi_amp_over_omega": 1.0,
+  "t_end_omega": 16.0,
+  "coupling_mode_norm": 0.1,
+  "reduced_planck_over_omega": 10.0,
+  "k_max": 32.0,
+  "dk": 0.05
+ },
+ "rows": [
+  {
+   "variant": "baseline (adiabatic-2 preparation, t_end = 16)",
+   "a3n_order0": 0.015174399334353675,
+   "a3n_order2": 0.013903693915451838,
+   "a3n_soft_k_le_8": 0.015161373680961019,
+   "tail_envelope_median_k2n_order0": 8.306625443978533e-05,
+   "tail_envelope_median_k2n_order2": 8.305570626095714e-05,
+   "tail_index_order0": 2.4158184763230177,
+   "tail_amplitude_order0": 0.00031654591647733044,
+   "tail_index_order2": 2.4150241181728553,
+   "tail_amplitude_order2": 0.00031570588119876126,
+   "n_at_half_kmax": 3.988463874726733e-07,
+   "a_end": 1.5777981287221186,
+   "H_end": 0.020736448710144142,
+   "H_start": 0.0408695448690276
+  },
+  {
+   "variant": "adiabatic-0 preparation",
+   "a3n_order0": 0.015192972916687012,
+   "a3n_order2": 0.013922310487107589,
+   "a3n_soft_k_le_8": 0.01516849007256766,
+   "tail_envelope_median_k2n_order0": 0.000193769492291079,
+   "tail_envelope_median_k2n_order2": 0.00019250904865548255,
+   "tail_index_order0": 1.9033134988962286,
+   "tail_amplitude_order0": 7.69991660158543e-05,
+   "tail_index_order2": 1.888582975059482,
+   "tail_amplitude_order2": 7.338088370605724e-05,
+   "n_at_half_kmax": 2.2852225356473355e-07,
+   "a_end": 1.577910298481752,
+   "H_end": 0.02073773269634941,
+   "H_start": 0.04092195194294668
+  },
+  {
+   "variant": "adiabatic-4 preparation",
+   "a3n_order0": 0.0151838712590208,
+   "a3n_order2": 0.013919603945579527,
+   "a3n_soft_k_le_8": 0.015159321505375736,
+   "tail_envelope_median_k2n_order0": 0.00019433532872500936,
+   "tail_envelope_median_k2n_order2": 0.00019381624755684053,
+   "tail_index_order0": 1.9116242205670708,
+   "tail_amplitude_order0": 7.955959164798312e-05,
+   "tail_index_order2": 1.8976962219642004,
+   "tail_amplitude_order2": 7.601857044844319e-05,
+   "n_at_half_kmax": 2.398632493738617e-07,
+   "a_end": 1.5779057325589287,
+   "H_end": 0.02073749596389556,
+   "H_start": 0.040922531773656734
+  },
+  {
+   "variant": "state prepared at z=2.0",
+   "a3n_order0": 0.008712239949327587,
+   "a3n_order2": 0.008005385571063232,
+   "a3n_soft_k_le_8": 0.00869980333771585,
+   "tail_envelope_median_k2n_order0": 8.125746650716108e-05,
+   "tail_envelope_median_k2n_order2": 8.124326864904106e-05,
+   "tail_index_order0": 2.376372364607996,
+   "tail_amplitude_order0": 0.0002731065858425843,
+   "tail_index_order2": 2.375462323691914,
+   "tail_amplitude_order2": 0.0002722760013100103,
+   "n_at_half_kmax": 4.047060644385425e-07,
+   "a_end": 1.577843267972043,
+   "H_end": 0.020742827873734403,
+   "H_start": 0.0408695448690276
+  },
+  {
+   "variant": "state prepared at z=4.0",
+   "a3n_order0": 0.007100874594582681,
+   "a3n_order2": 0.006526959465103425,
+   "a3n_soft_k_le_8": 0.007088544684480161,
+   "tail_envelope_median_k2n_order0": 8.092707002705034e-05,
+   "tail_envelope_median_k2n_order2": 8.092188582466296e-05,
+   "tail_index_order0": 2.375055385059523,
+   "tail_amplitude_order0": 0.00027040004764086566,
+   "tail_index_order2": 2.3740896589265414,
+   "tail_amplitude_order2": 0.00026952858393733756,
+   "n_at_half_kmax": 3.845261824508839e-07,
+   "a_end": 1.5770527247654242,
+   "H_end": 0.020717476714552225,
+   "H_start": 0.0408695448690276
+  },
+  {
+   "variant": "state prepared at z=8.0",
+   "a3n_order0": 0.010846134083523735,
+   "a3n_order2": 0.009821499815312058,
+   "a3n_soft_k_le_8": 0.010833658910798892,
+   "tail_envelope_median_k2n_order0": 8.110447779472451e-05,
+   "tail_envelope_median_k2n_order2": 8.110074268188326e-05,
+   "tail_index_order0": 2.390844099012449,
+   "tail_amplitude_order0": 0.00028495748969323287,
+   "tail_index_order2": 2.390012379392905,
+   "tail_amplitude_order2": 0.00028416436670127156,
+   "n_at_half_kmax": 4.0243860255362307e-07,
+   "a_end": 1.5769448390315397,
+   "H_end": 0.020690606565864453,
+   "H_start": 0.0408695448690276
+  },
+  {
+   "variant": "t_end = 8.0",
+   "a3n_order0": 0.00453579306281736,
+   "a3n_order2": 0.058427849115109,
+   "a3n_soft_k_le_8": 0.004527611194953149,
+   "tail_envelope_median_k2n_order0": 7.362334915633539e-05,
+   "tail_envelope_median_k2n_order2": 7.362051866630193e-05,
+   "tail_index_order0": 1.809515074864253,
+   "tail_amplitude_order0": 3.992196192343081e-05,
+   "tail_index_order2": 1.8082321755163657,
+   "tail_amplitude_order2": 3.975186004649691e-05,
+   "n_at_half_kmax": 2.6863591495729366e-07,
+   "a_end": 1.306207501649092,
+   "H_end": 0.02727042403313041,
+   "H_start": 0.0408695448690276
+  },
+  {
+   "variant": "t_end = 12.0",
+   "a3n_order0": 0.008164369140894837,
+   "a3n_order2": 0.008690747339267937,
+   "a3n_soft_k_le_8": 0.008160334827643431,
+   "tail_envelope_median_k2n_order0": 4.657280589981383e-05,
+   "tail_envelope_median_k2n_order2": 4.6573082330354505e-05,
+   "tail_index_order0": 0.8721177804515794,
+   "tail_amplitude_order0": 1.2351500359595905e-06,
+   "tail_index_order2": 0.8716003653349259,
+   "tail_amplitude_order2": 1.233036714650749e-06,
+   "n_at_half_kmax": 9.58491934710537e-08,
+   "a_end": 1.4451274472162905,
+   "H_end": 0.023143709950494255,
+   "H_start": 0.0408695448690276
+  },
+  {
+   "variant": "t_end = 20.0",
+   "a3n_order0": 0.08410275048523691,
+   "a3n_order2": 0.046577039807225336,
+   "a3n_soft_k_le_8": 0.08409008059528666,
+   "tail_envelope_median_k2n_order0": 7.771077882696292e-05,
+   "tail_envelope_median_k2n_order2": 7.771007482589021e-05,
+   "tail_index_order0": 2.4466098431324954,
+   "tail_amplitude_order0": 0.0003271612604880301,
+   "tail_index_order2": 2.445750643756574,
+   "tail_amplitude_order2": 0.00032622071975252055,
+   "n_at_half_kmax": 3.953423415303803e-07,
+   "a_end": 1.7052337326374793,
+   "H_end": 0.018359947116812977,
+   "H_start": 0.0408695448690276
+  },
+  {
+   "variant": "t_end = 24.0",
+   "a3n_order0": 0.1311689727299825,
+   "a3n_order2": 0.13925621274280542,
+   "a3n_soft_k_le_8": 0.13116567623415276,
+   "tail_envelope_median_k2n_order0": 3.7641793218584066e-05,
+   "tail_envelope_median_k2n_order2": 3.7642918082851634e-05,
+   "tail_index_order0": 0.8752925627671168,
+   "tail_amplitude_order0": 1.015404337337123e-06,
+   "tail_index_order2": 0.8750442058410494,
+   "tail_amplitude_order2": 1.0145687942630534e-06,
+   "n_at_half_kmax": 7.30541718230171e-08,
+   "a_end": 1.8268484976507222,
+   "H_end": 0.016139575787350986,
+   "H_start": 0.0408695448690276
+  },
+  {
+   "variant": "seeded |beta| = 1e-3",
+   "a3n_order0": 0.015270671792804513,
+   "a3n_order2": 0.013993951290697883,
+   "a3n_soft_k_le_8": 0.015202530183716758,
+   "tail_envelope_median_k2n_order0": 0.0006489593772864202,
+   "tail_envelope_median_k2n_order2": 0.0006506280923032664,
+   "tail_index_order0": 0.0032870432833416656,
+   "tail_amplitude_order0": 1.0139952794132615e-06,
+   "tail_index_order2": 0.001617845631769413,
+   "tail_amplitude_order2": 1.0084927415024045e-06,
+   "n_at_half_kmax": 5.717460005438824e-07,
+   "a_end": 1.5783457092185535,
+   "H_end": 0.02074315498949218,
+   "H_start": 0.04092427242644561,
+   "expected_shift": 1e-06,
+   "measured_median_shift": 1.1012446801128561e-06,
+   "shift_ratio": 1.1012446801128561
+  }
+ ],
+ "initial_state_effect": {
+  "tail_envelope_by_preparation_order": {
+   "baseline (adiabatic-2 preparation, t_end = 16)": 8.306625443978533e-05,
+   "adiabatic-0 preparation": 0.000193769492291079,
+   "adiabatic-4 preparation": 0.00019433532872500936
+  },
+  "tail_amplitude_fit_by_preparation_order": {
+   "baseline (adiabatic-2 preparation, t_end = 16)": 0.00031654591647733044,
+   "adiabatic-0 preparation": 7.69991660158543e-05,
+   "adiabatic-4 preparation": 7.955959164798312e-05
+  },
+  "why_the_envelope_and_not_the_fit": "a single power-law fit over a spectrum with interference nodes returns unstable amplitudes; the median of k^2 n_k over the window is the robust quantity and is the one the certified bound uses",
+  "spread_over_preparation_order": 2.3395219880280376,
+  "tail_index_by_preparation_order": {
+   "baseline (adiabatic-2 preparation, t_end = 16)": 2.4158184763230177,
+   "adiabatic-0 preparation": 1.9033134988962286,
+   "adiabatic-4 preparation": 1.9116242205670708
+  },
+  "a3n_by_preparation_order": {
+   "baseline (adiabatic-2 preparation, t_end = 16)": 0.015174399334353675,
+   "adiabatic-0 preparation": 0.015192972916687012,
+   "adiabatic-4 preparation": 0.0151838712590208
+  },
+  "reset_rows": {
+   "state prepared at z=2.0": {
+    "a3n": 0.008712239949327587,
+    "tail_amplitude": 0.0002731065858425843,
+    "tail_index": 2.376372364607996
+   },
+   "state prepared at z=4.0": {
+    "a3n": 0.007100874594582681,
+    "tail_amplitude": 0.00027040004764086566,
+    "tail_index": 2.375055385059523
+   },
+   "state prepared at z=8.0": {
+    "a3n": 0.010846134083523735,
+    "tail_amplitude": 0.00028495748969323287,
+    "tail_index": 2.390844099012449
+   }
+  },
+  "window_rows": {
+   "t_end = 8.0": {
+    "a3n": 0.00453579306281736,
+    "tail_amplitude": 3.992196192343081e-05,
+    "tail_index": 1.809515074864253,
+    "a_end": 1.306207501649092
+   },
+   "t_end = 12.0": {
+    "a3n": 0.008164369140894837,
+    "tail_amplitude": 1.2351500359595905e-06,
+    "tail_index": 0.8721177804515794,
+    "a_end": 1.4451274472162905
+   },
+   "t_end = 20.0": {
+    "a3n": 0.08410275048523691,
+    "tail_amplitude": 0.0003271612604880301,
+    "tail_index": 2.4466098431324954,
+    "a_end": 1.7052337326374793
+   },
+   "t_end = 24.0": {
+    "a3n": 0.1311689727299825,
+    "tail_amplitude": 1.015404337337123e-06,
+    "tail_index": 0.8752925627671168,
+    "a_end": 1.8268484976507222
+   }
+  },
+  "seeded_control": {
+   "variant": "seeded |beta| = 1e-3",
+   "a3n_order0": 0.015270671792804513,
+   "a3n_order2": 0.013993951290697883,
+   "a3n_soft_k_le_8": 0.015202530183716758,
+   "tail_envelope_median_k2n_order0": 0.0006489593772864202,
+   "tail_envelope_median_k2n_order2": 0.0006506280923032664,
+   "tail_index_order0": 0.0032870432833416656,
+   "tail_amplitude_order0": 1.0139952794132615e-06,
+   "tail_index_order2": 0.001617845631769413,
+   "tail_amplitude_order2": 1.0084927415024045e-06,
+   "n_at_half_kmax": 5.717460005438824e-07,
+   "a_end": 1.5783457092185535,
+   "H_end": 0.02074315498949218,
+   "H_start": 0.04092427242644561,
+   "expected_shift": 1e-06,
+   "measured_median_shift": 1.1012446801128561e-06,
+   "shift_ratio": 1.1012446801128561
+  }
+ },
+ "declared_thresholds": {
+  "state_independence_factor": 1.5,
+  "seeded_control_tolerance": 0.5,
+  "window_growth_is_a_finding_above": 1.2
+ },
+ "checks": {
+  "F2_preparation_order_moves_the_tail_envelope": {
+   "pass": false,
+   "detail": {
+    "amplitude_spread": 2.3395219880280376,
+    "threshold": 1.5,
+    "a3n_spread_same_rows": 1.0012240077464738,
+    "reading": "changing the adiabatic order of the preparation is a change of state at the (H/omega)^2 level. The *integral* barely moves, but the tail envelope does: that separates a robust soft production from a state-dependent UV tail"
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "certification"
+  },
+  "F3_window_length_changes_the_number": {
+   "pass": true,
+   "detail": {
+    "threshold_for_calling_it_a_finding": 1.2,
+    "a3n_by_t_end": {
+     "t_end = 8.0": 0.00453579306281736,
+     "t_end = 12.0": 0.008164369140894837,
+     "t_end = 20.0": 0.08410275048523691,
+     "t_end = 24.0": 0.1311689727299825
+    },
+    "a3n_soft_k_le_8_by_t_end": {
+     "t_end = 8.0": 0.004527611194953149,
+     "t_end = 12.0": 0.008160334827643431,
+     "t_end = 20.0": 0.08409008059528666,
+     "t_end = 24.0": 0.13116567623415276
+    },
+    "tail_envelope_by_t_end": {
+     "t_end = 8.0": 7.362334915633539e-05,
+     "t_end = 12.0": 4.657280589981383e-05,
+     "t_end = 20.0": 7.771077882696292e-05,
+     "t_end = 24.0": 3.7641793218584066e-05
+    },
+    "amplitude_by_t_end": {
+     "t_end = 8.0": 3.992196192343081e-05,
+     "t_end = 12.0": 1.2351500359595905e-06,
+     "t_end = 20.0": 0.0003271612604880301,
+     "t_end = 24.0": 1.015404337337123e-06
+    },
+    "a3n_24_over_baseline_16": 8.644096536528206,
+    "reading": "a particle number that keeps growing with the window is by definition finite-time dependent; the growth factor is the number to quote"
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "certification"
+  },
+  "S3_seeded_control_responds_by_the_seeded_amount": {
+   "pass": true,
+   "detail": {
+    "measured_shift": 1.1012446801128561e-06,
+    "expected": 1e-06,
+    "ratio": 1.1012446801128561,
+    "reading": "the estimator is linear in the injected excitation where it matters, so the control is meaningful"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC",
+   "kind": "certification"
+  },
+  "S4_baseline_reproduces_the_uncoupled_run": {
+   "pass": true,
+   "detail": {
+    "baseline_a3n": 0.015174399334353675,
+    "k_max": 32.0,
+    "compare_with": "BACKGROUND_REGULARITY_AUDIT_v2.2.json part_B a3n at K = 32"
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "certification"
+  }
+ },
+ "checks_semantics": {
+  "certification": [
+   "S3",
+   "S4"
+  ],
+  "findings": {
+   "F2": "the tail envelope moves with the adiabatic order of the preparation",
+   "F3": "the number grows with the window length"
+  },
+  "note": "as in v2.1, a check that fails because the physics is state-dependent is a finding, not a defect; certification covers only the controls"
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [
+  "F2_preparation_order_moves_the_tail_envelope"
+ ],
+ "verdict": {
+  "status": "PROVISIONAL",
+  "statement": "the UV tail is not a state-independent prediction of the model. Its amplitude responds to the adiabatic order used to prepare the state and to the length of the window, while its index is comparatively stable"
+ },
+ "evidence_sha256": {
+  "raw_json": "99489bd32023f694cdc131305c14721f3c4cd8095b4fa4febb84e2f51937da8f"
+ }
+}

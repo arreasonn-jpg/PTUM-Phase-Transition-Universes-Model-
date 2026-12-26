@@ -58,3 +58,16 @@ backup_per_field_ulp_*/
 
 *Zone.Identifier
 ptum_lattice_uv_cutoff_audit.json
+
+# v2.1 evidence JSON is evidence, not a build artifact: never ignore it.
+# The pattern must cover the whole tree: '*.json' above also swallowed regenerated/,
+# which is exactly the v2.0 defect this package audits. Guarded by
+# tests/test_ptum_v21_closure.py::test_every_manifest_file_is_tracked.
+!validation/v2.1_uv_solver_reconciliation/**/*.json
+!validation/v2.1_uv_solver_reconciliation/**/*.npz
+!validation/v2.2_uv_divergence_attribution/**/*.json
+!validation/v2.2_uv_divergence_attribution/**/*.txt
+!validation/v2.3_hadamard_asymptotic_observable/**/*.json
+!validation/v2.3_hadamard_asymptotic_observable/**/*.md
+!validation/v2.4_hadamard_taylor_certification/**/*.json
+!validation/v2.4_hadamard_taylor_certification/**/*.md

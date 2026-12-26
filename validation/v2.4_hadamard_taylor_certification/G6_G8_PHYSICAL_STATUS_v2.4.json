@@ -1,0 +1,211 @@
+{
+ "schema": "ptum.hadamard_taylor_certification.g6_g8_status/v2.4",
+ "decisions_kept_separate": true,
+ "decisions": {
+  "1_initial_state_hadamard_admissibility": {
+   "decision": "NOT_ADMISSIBLE for the state used in v2.1/v2.2; NOT_CONFIRMED for every constructed finite-order state",
+   "detail": "HADAMARD_FAILED for the producer (deficit exponent 2, two-point function singularity structure wrong); HADAMARD_NOT_CONFIRMED by theorem for orders >= 2. Separately, orders >= 4 satisfy the weaker order-4 matching condition that the standard renormalisation needs",
+   "evidence": "INITIAL_STATE_HADAMARD_CLASSIFICATION_v2.4.json, HADAMARD_PARAMETRIX_CERTIFICATION_v2.4.md",
+   "weaker_statement_available": "order-4-adequate for point-splitting with local counterterms; never called Hadamard"
+  },
+  "2_asymptotic_out_state_existence": {
+   "decision": "NO",
+   "detail": "§5 decision B: no out-state in the late-time limit of this trajectory; the window is not the reason",
+   "evidence": "ASYMPTOTIC_OUT_STATE_SCOPE_v2.4.json"
+  },
+  "3_uniqueness_of_the_particle_number": {
+   "decision": "NO",
+   "detail": "the instantaneous occupation depends on the adiabatic reference order; the spread is measured, not assumed (RENORMALIZED_ENERGY_CHANNEL_AUDIT_v2.4, section 4.4, and v2.3's prescription table). No unique number exists, so no number may be quoted without its prescription",
+   "evidence": "RENORMALIZED_ENERGY_CHANNEL_AUDIT_v2.4.json"
+  },
+  "4_renormalised_energy_density": {
+   "decision": "NOT_AVAILABLE",
+   "detail": "NO_NUMBER. Finiteness is achievable at order >= 4, but the state is not Hadamard and conservation of the subtracted stress tensor is untested, so the finite numbers are finite-part estimates and not a renormalised density",
+   "evidence": "RENORMALIZED_ENERGY_CHANNEL_AUDIT_v2.4.json"
+  },
+  "5_physical_relic_prediction": {
+   "decision": "NOT_AVAILABLE",
+   "detail": "requires 1, 2, 3 and 4 to hold; none of them does. No relic density is produced in v2.4 and none is implied",
+   "evidence": "this file"
+  },
+  "G6": {
+   "state": "NOT_AVAILABLE",
+   "revisited": false,
+   "why_not_revisited": "the brief allows revisiting G6 only if all required conditions hold: a Hadamard-admissible initial state, an asymptotic out-state, a unique particle definition and a renormalised energy density. 1 fails, 2 fails, 3 fails, 4 fails, so G6 is not reopened",
+   "gate5": "NOT MET"
+  },
+  "G8": {
+   "state": "OPEN",
+   "transfer_from_G6": "NONE",
+   "detail": "no intermediate quantity of this package is promoted to a G8 input"
+  },
+  "maturity": {
+   "value_percent": 87.5,
+   "status": "HOLD",
+   "delta": 0.0,
+   "E4_credit": "not taken: E4 is reserved for a mathematical proof of the Hadamard property of a constructible state, and none is offered",
+   "test_count_effect": "none: the number of checks in this package does not move the score",
+   "reason": "the package strengthens v2.3 by turning a numerical shortfall into a theorem and by correcting two v2.3 method artefacts, but it produces no new physical quantity, so there is nothing to credit"
+  }
+ },
+ "no_transfer": "the five decisions are reported separately and no credit flows from one to another; in particular nothing in 1-4 is allowed to support a relic prediction",
+ "section_7_method_independence": {
+  "methods": {
+   "M1_adiabatic_mode_recursion": {
+    "what": "the Riccati recursion for W = Omega(1 + sum s_2n) and the resulting mode amplitude; gives the deficit exponent and the state construction",
+    "inputs_shared": [
+     "the background trajectory a(t), phi(t)",
+     "the field parameters"
+    ],
+    "error_sources_shared": [
+     "spline jets of a and phi truncated at four derivatives",
+     "double precision"
+    ],
+    "kind": "mode functions"
+   },
+   "M2_local_seeley_dewitt": {
+    "what": "the local geometric coefficients R, R^2, R_ab R^ab, box R evaluated from the background alone; they fix which adiabatic order multiplies ln sigma in the parametrix, hence the order-4 threshold independently of any mode solution",
+    "inputs_shared": [
+     "the background trajectory"
+    ],
+    "error_sources_shared": [
+     "spline derivatives of the metric"
+    ],
+    "kind": "geometry"
+   },
+   "M3_energy_channel_ladder": {
+    "what": "the cutoff ladder of the excess energy; a different observable built from the same mode data",
+    "inputs_shared": [
+     "the background",
+     "the mode recursion",
+     "the same W_n values"
+    ],
+    "error_sources_shared": [
+     "everything in M1 plus the trapezoid and cutoff choice"
+    ],
+    "kind": "energy integral"
+   },
+   "M4_exact_model_high_precision": {
+    "what": "the de Sitter model with exact derivatives and 30-digit arithmetic, where the series can be carried to high order and the optimal truncation measured",
+    "inputs_shared": [
+     "the recursion algorithm itself (same formula, different arithmetic)"
+    ],
+    "error_sources_shared": [
+     "the recursion formula"
+    ],
+    "kind": "independent arithmetic"
+   }
+  },
+  "genuinely_independent_pairs": [
+   [
+    "M1",
+    "M2"
+   ],
+   [
+    "M2",
+    "M4"
+   ],
+   [
+    "M1",
+    "M4"
+   ]
+  ],
+  "not_independent": [
+   [
+    "M1",
+    "M3"
+   ],
+   [
+    "M1",
+    "M4 (same algorithm, different arithmetic: independent for round-off and truncation, not for the formula)"
+   ]
+  ],
+  "which_methods_carry_which_statement": {
+   "no finite-order state is Hadamard": "an analytic theorem (section 2.3); the numerical work only verifies the exponent, it does not establish the statement",
+   "the exponents are -(n+2)": "M4 (exact arithmetic) with M1 as a consistency check on the physical background",
+   "the order-4 threshold is the right one": "M2 (geometry) and the standard literature result; not derived here",
+   "the prepared state fails in practice": "M1 + M3 + the ladder of §4, which agree on the sign and disagree on the details"
+  },
+  "shared_inputs_declared": [
+   "the PTUM background trajectory",
+   "the four-derivative jet content",
+   "double precision for everything except M4"
+  ],
+  "conclusion": "there are two genuinely different routes (mode-function asymptotics and local geometry) plus one independent-arithmetic check. Identical formulas on the same inputs are not counted as two methods anywhere in this package"
+ },
+ "formula_duplicates_explicitly_rejected": [
+  "the two `adiabatic_series` implementations (jets versus Taylor coefficients) are the same mathematics and are used as a cross-check of the code, never as two independent methods",
+  "the v2.2 and v2.3 W-recursions are the same formula with different algebra; the comparison is a bug hunt, not a method comparison"
+ ],
+ "checks": {
+  "P1_the_five_decisions_are_reported_separately": {
+   "pass": true,
+   "kind": "statement",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "decisions": {
+     "1_initial_state_hadamard_admissibility": "NOT_ADMISSIBLE for the state used in v2.1/v2.2; NOT_CONFIRMED for every constructed finite-order state",
+     "2_asymptotic_out_state_existence": "NO",
+     "3_uniqueness_of_the_particle_number": "NO",
+     "4_renormalised_energy_density": "NOT_AVAILABLE",
+     "5_physical_relic_prediction": "NOT_AVAILABLE"
+    }
+   }
+  },
+  "P2_G6_is_not_reopened": {
+   "pass": true,
+   "kind": "statement",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "G6": {
+     "state": "NOT_AVAILABLE",
+     "revisited": false,
+     "why_not_revisited": "the brief allows revisiting G6 only if all required conditions hold: a Hadamard-admissible initial state, an asymptotic out-state, a unique particle definition and a renormalised energy density. 1 fails, 2 fails, 3 fails, 4 fails, so G6 is not reopened",
+     "gate5": "NOT MET"
+    },
+    "G8": {
+     "state": "OPEN",
+     "transfer_from_G6": "NONE",
+     "detail": "no intermediate quantity of this package is promoted to a G8 input"
+    }
+   }
+  },
+  "P3_the_maturity_is_unchanged": {
+   "pass": true,
+   "kind": "statement",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "maturity": {
+     "value_percent": 87.5,
+     "status": "HOLD",
+     "delta": 0.0,
+     "E4_credit": "not taken: E4 is reserved for a mathematical proof of the Hadamard property of a constructible state, and none is offered",
+     "test_count_effect": "none: the number of checks in this package does not move the score",
+     "reason": "the package strengthens v2.3 by turning a numerical shortfall into a theorem and by correcting two v2.3 method artefacts, but it produces no new physical quantity, so there is nothing to credit"
+    }
+   }
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [],
+ "generated_utc": "2026-12-25T23:37:02Z",
+ "git_head_at_generation": "11c7e818f0201d441d287f29990ed64a51f6a909",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "OPEN",
+  "pr36": "OPEN",
+  "pr36_merged": false,
+  "pr37": "DRAFT",
+  "g6_relic_prediction": "NOT_AVAILABLE",
+  "g8_physical_relic_chain": "OPEN",
+  "maturity_percent": 87.5,
+  "maturity_status": "HOLD",
+  "maturity_delta": 0.0
+ },
+ "evidence_sha256": {
+  "raw_json": "6bb4477af8ce8c3c3068430c341bbe421ebec95aad264a308dcaa36eabcf2742"
+ }
+}

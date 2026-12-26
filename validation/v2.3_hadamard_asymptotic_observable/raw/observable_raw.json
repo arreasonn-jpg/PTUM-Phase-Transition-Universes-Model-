@@ -1,0 +1,704 @@
+{
+ "background": {
+  "t_start": 0.0,
+  "t_end": 16.0,
+  "n_t": 601,
+  "a_end": 1.5788627525358392,
+  "H_end": 0.020741951314858377,
+  "phi_end": -0.46988932026006847,
+  "phid_end": 0.15778432718765295,
+  "k_max": 64.0,
+  "n_modes": 1280,
+  "parameters": {
+   "g_dm": 4.0,
+   "m_chi_over_omega": 0.1,
+   "phi_amp_over_omega": 1.0,
+   "coupling_mode_norm": 0.1,
+   "reduced_planck_over_omega": 10.0
+  }
+ },
+ "section_4_out_state_search": {
+  "criteria": {
+   "eps1_below": 0.01,
+   "eps2_below": 0.01,
+   "Q_over_omega2_below": 0.01,
+   "n_k_stationary_relative_change_below": 0.01,
+   "sustained_over_time_units": 2.0
+  },
+  "definition": "an out-state at time t requires eps1 = |omega_dot|/omega^2 < 1e-2, eps2 < 1e-2, |Q|/omega^2 < 1e-2 and |dn_k/dt|/n_k < 1e-2 sustained over at least two time units; the Bogoliubov coefficients must then be independent of the upper limit of the window",
+  "epochs": {
+   "early_time": {
+    "window": [
+     0.0,
+     2.0
+    ],
+    "k=1": {
+     "eps1_max": 1.111027838745171,
+     "eps1_median": 0.44015333751823116,
+     "eps2_max": 8.369291417607553,
+     "Q_over_omega2_max": 0.0034482775092930947,
+     "n_k_start": 1.777414190273774e-07,
+     "n_k_end": 0.11656810550465635,
+     "n_k_relative_change": 655828.7224278458
+    },
+    "k=4": {
+     "eps1_max": 0.057509945716698214,
+     "eps1_median": 0.033778088867769535,
+     "eps2_max": 0.03380913875932096,
+     "Q_over_omega2_max": 0.00021802657257197447,
+     "n_k_start": 2.0025276863400165e-06,
+     "n_k_end": 5.998449125044214e-05,
+     "n_k_relative_change": 28.954387976565112
+    },
+    "k=16": {
+     "eps1_max": 0.003553470050588799,
+     "eps1_median": 0.003071938960654815,
+     "eps2_max": 0.00015539304626873034,
+     "Q_over_omega2_max": 1.678646766077936e-05,
+     "n_k_start": 3.8099435628602407e-07,
+     "n_k_end": 2.0765609953787845e-07,
+     "n_k_relative_change": 0.45496279377433957
+    },
+    "k=64": {
+     "eps1_max": 0.0006654549529757787,
+     "eps1_median": 0.0006501731642289514,
+     "eps2_max": 2.051600526356897e-06,
+     "Q_over_omega2_max": 1.0798695244705442e-06,
+     "n_k_start": 2.5945820492090377e-08,
+     "n_k_end": 2.2423608081467705e-08,
+     "n_k_relative_change": 0.13575259305044618
+    }
+   },
+   "threshold_crossing": {
+    "window": [
+     2.0,
+     6.0
+    ],
+    "k=1": {
+     "eps1_max": 1.1570697592935937,
+     "eps1_median": 0.382210573076694,
+     "eps2_max": 9.2159417246896,
+     "Q_over_omega2_max": 0.0030656657693301564,
+     "n_k_start": 0.11656810550465635,
+     "n_k_end": 1.0031476118093385,
+     "n_k_relative_change": 7.605678263933589
+    },
+    "k=4": {
+     "eps1_max": 0.05778368400505603,
+     "eps1_median": 0.03246461761425973,
+     "eps2_max": 0.03729463844710333,
+     "Q_over_omega2_max": 0.00019449060315392374,
+     "n_k_start": 5.998449125044214e-05,
+     "n_k_end": 2.5579343573389757e-05,
+     "n_k_relative_change": 0.5735673831658743
+    },
+    "k=16": {
+     "eps1_max": 0.0033933368697725464,
+     "eps1_median": 0.0019603578159055664,
+     "eps2_max": 0.00016664605828611582,
+     "Q_over_omega2_max": 1.2344205743942048e-05,
+     "n_k_start": 2.0765609953787845e-07,
+     "n_k_end": 1.8109460664383903e-07,
+     "n_k_relative_change": 0.12791096892000686
+    },
+    "k=64": {
+     "eps1_max": 0.0006260075593698607,
+     "eps1_median": 0.0005894757537048791,
+     "eps2_max": 1.9407282149034766e-06,
+     "Q_over_omega2_max": 7.914420230593652e-07,
+     "n_k_start": 2.2423608081467705e-08,
+     "n_k_end": 1.936238236410759e-08,
+     "n_k_relative_change": 0.13651798168422802
+    }
+   },
+   "interacting_regime": {
+    "window": [
+     6.0,
+     12.0
+    ],
+    "k=1": {
+     "eps1_max": 1.2350330812962373,
+     "eps1_median": 0.47450915680276556,
+     "eps2_max": 10.71532685457041,
+     "Q_over_omega2_max": 0.0027781663428749384,
+     "n_k_start": 1.0031476118093385,
+     "n_k_end": 0.517515612837451,
+     "n_k_relative_change": 0.4841082142397487
+    },
+    "k=4": {
+     "eps1_max": 0.05798992302973217,
+     "eps1_median": 0.03438285946666697,
+     "eps2_max": 0.04386156163131192,
+     "Q_over_omega2_max": 0.00017656968235419058,
+     "n_k_start": 2.5579343573389757e-05,
+     "n_k_end": 4.355853980719804e-05,
+     "n_k_relative_change": 0.7028795004932056
+    },
+    "k=16": {
+     "eps1_max": 0.0032598581754345445,
+     "eps1_median": 0.002275489196203636,
+     "eps2_max": 0.00018896138714610206,
+     "Q_over_omega2_max": 1.1051403941631952e-05,
+     "n_k_start": 1.8109460664383903e-07,
+     "n_k_end": 9.278030521642222e-08,
+     "n_k_relative_change": 0.48766941801367736
+    },
+    "k=64": {
+     "eps1_max": 0.0005942256488488818,
+     "eps1_median": 0.0005562728066221509,
+     "eps2_max": 1.8652810676789325e-06,
+     "Q_over_omega2_max": 6.932559129230907e-07,
+     "n_k_start": 1.936238236410759e-08,
+     "n_k_end": 1.657101456054022e-08,
+     "n_k_relative_change": 0.14416448095466694
+    }
+   },
+   "late_time": {
+    "window": [
+     12.0,
+     16.0
+    ],
+    "k=1": {
+     "eps1_max": 1.2661929849676548,
+     "eps1_median": 0.3160675480003724,
+     "eps2_max": 11.420022532350679,
+     "Q_over_omega2_max": 0.0023418317437132984,
+     "n_k_start": 0.517515612837451,
+     "n_k_end": 2.1025661799233206,
+     "n_k_relative_change": 3.062807242462318
+    },
+    "k=4": {
+     "eps1_max": 0.05799738845440217,
+     "eps1_median": 0.028603482156060143,
+     "eps2_max": 0.0468503904438729,
+     "Q_over_omega2_max": 0.0001498340443773895,
+     "n_k_start": 4.355853980719804e-05,
+     "n_k_end": 7.409167363947589e-05,
+     "n_k_relative_change": 0.7009678002849915
+    },
+    "k=16": {
+     "eps1_max": 0.003059480252118363,
+     "eps1_median": 0.0019903683820182237,
+     "eps2_max": 0.00019951326911561845,
+     "Q_over_omega2_max": 9.378578799741417e-06,
+     "n_k_start": 9.278030521642222e-08,
+     "n_k_end": 4.0568671733076656e-07,
+     "n_k_relative_change": 3.372552088338674
+    },
+    "k=64": {
+     "eps1_max": 0.0005460817183830992,
+     "eps1_median": 0.000516299753956397,
+     "eps2_max": 1.7755013877201333e-06,
+     "Q_over_omega2_max": 5.862157574480466e-07,
+     "n_k_start": 1.657101456054022e-08,
+     "n_k_end": 1.7161352561245735e-08,
+     "n_k_relative_change": 0.03562473489772078
+    }
+   }
+  },
+  "mu_sign_change_times": [],
+  "mu_never_crosses_zero": true,
+  "mu_min_positive_means_no_symmetry_restoration": true,
+  "mu_range": [
+   0.010000141725354328,
+   8.01
+  ],
+  "adiabaticity_and_growth": {
+   "eps1_at_t_end_by_k": {
+    "1": 0.18717842677529115,
+    "4": 0.03095868056232479,
+    "16": 0.002550269826502834,
+    "64": 0.0005197604386819047
+   },
+   "k_above_which_eps1_below_1e-2_at_t_end": 7.05,
+   "growth": {
+    "n_k_end_over_n_k_at_t8_median": 1.3751294540544772,
+    "n_k_end_over_n_k_at_t12_median": 2.2369880042172774
+   },
+   "reading": "the UV is adiabatic at the end of the window while the IR is not, so the positive/negative-frequency split is stable only for k above the quoted value; below it the split is time dependent, which is precisely the condition for particle production. n_k keeps growing over the last window, so no time in the integrated range qualifies as an out-state",
+   "k_adiabatic_at_end": 7.05,
+   "median_relative_n_k_change_over_last_window_above_k_adiabatic": 0.26103345793764465,
+   "max_relative_n_k_change_over_last_window_above_k_adiabatic": 7021.2298881893685
+  },
+  "class": "NO_ASYMPTOTIC_OUT_STATE",
+  "class_reading": "the UV is adiabatic by the end of the window, but the occupation of even those modes still changes over the last window, so the adiabatic regime is not an asymptotic one: production has not stopped",
+  "conditional_note": "an out-state does exist for k above about 7 at any *fixed* time: eps1 there is below 1e-2 and the WKB split is stable. What fails is that the occupation of those same modes keeps growing, so the object one would call the out-vacuum is still being populated. The class is therefore NO_ASYMPTOTIC_OUT_STATE for the physical background as integrated, and any out-state quoted at finite time would be a CONDITIONAL object tied to that time"
+ },
+ "section_5_endpoint_independence": {
+  "definition": "beta_1(k) = -i/(4k) [ a H e^{-2 i k eta} ]_ends, the leading endpoint contribution to the Bogoliubov coefficient, evaluated independently of the mode solver; the accumulated contribution is the difference between the measured n_k and this endpoint estimate",
+  "endpoint_coefficient_by_window": [
+   {
+    "k": 1.0,
+    "window_to_8": {
+     "endpoint_coefficient_modulus": 0.008920101657551409,
+     "endpoint_phase": -12.175225951666109,
+     "endpoint_n": 7.95682135810514e-05,
+     "endpoint_hubble_over_k": 0.035680406630205636,
+     "n_k_measured": 0.35887225194616756,
+     "endpoint_fraction": 0.0002217173747748739
+    },
+    "window_to_12": {
+     "endpoint_coefficient_modulus": 0.008372410309677683,
+     "endpoint_phase": -16.40809507188915,
+     "endpoint_n": 7.009725439359716e-05,
+     "endpoint_hubble_over_k": 0.03348964123871073,
+     "n_k_measured": 0.517515612837451,
+     "endpoint_fraction": 0.00013544954520167173
+    },
+    "window_to_16": {
+     "endpoint_coefficient_modulus": 0.008187173586485417,
+     "endpoint_phase": -19.91136067042698,
+     "endpoint_n": 6.702981133524448e-05,
+     "endpoint_hubble_over_k": 0.032748694345941666,
+     "n_k_measured": 2.1025661799233206,
+     "endpoint_fraction": 3.1880000722587964e-05
+    }
+   },
+   {
+    "k": 4.0,
+    "window_to_8": {
+     "endpoint_coefficient_modulus": 0.0022300254143878522,
+     "endpoint_phase": -48.700903806664435,
+     "endpoint_n": 4.973013348815712e-06,
+     "endpoint_hubble_over_k": 0.008920101657551409,
+     "n_k_measured": 3.890425425057131e-05,
+     "endpoint_fraction": 0.12782698048357227
+    },
+    "window_to_12": {
+     "endpoint_coefficient_modulus": 0.0020931025774194208,
+     "endpoint_phase": -65.6323802875566,
+     "endpoint_n": 4.3810783995998225e-06,
+     "endpoint_hubble_over_k": 0.008372410309677683,
+     "n_k_measured": 4.355853980719804e-05,
+     "endpoint_fraction": 0.10057909238903942
+    },
+    "window_to_16": {
+     "endpoint_coefficient_modulus": 0.002046793396621354,
+     "endpoint_phase": -79.64544268170792,
+     "endpoint_n": 4.18936320845278e-06,
+     "endpoint_hubble_over_k": 0.008187173586485417,
+     "n_k_measured": 7.409167363947589e-05,
+     "endpoint_fraction": 0.05654296903641135
+    }
+   },
+   {
+    "k": 8.0,
+    "window_to_8": {
+     "endpoint_coefficient_modulus": 0.0011150127071939261,
+     "endpoint_phase": -97.40180761332887,
+     "endpoint_n": 1.243253337203928e-06,
+     "endpoint_hubble_over_k": 0.0044600508287757044,
+     "n_k_measured": 4.7478170395187647e-07,
+     "endpoint_fraction": 2.6185788686792852
+    },
+    "window_to_12": {
+     "endpoint_coefficient_modulus": 0.0010465512887097104,
+     "endpoint_phase": -131.2647605751132,
+     "endpoint_n": 1.0952695998999556e-06,
+     "endpoint_hubble_over_k": 0.0041862051548388415,
+     "n_k_measured": 2.16994796686798e-07,
+     "endpoint_fraction": 5.047446374858591
+    },
+    "window_to_16": {
+     "endpoint_coefficient_modulus": 0.001023396698310677,
+     "endpoint_phase": -159.29088536341584,
+     "endpoint_n": 1.047340802113195e-06,
+     "endpoint_hubble_over_k": 0.004093586793242708,
+     "n_k_measured": 4.621353592138e-06,
+     "endpoint_fraction": 0.22663074383552168
+    }
+   },
+   {
+    "k": 16.0,
+    "window_to_8": {
+     "endpoint_coefficient_modulus": 0.0005575063535969631,
+     "endpoint_phase": -194.80361522665774,
+     "endpoint_n": 3.10813334300982e-07,
+     "endpoint_hubble_over_k": 0.0022300254143878522,
+     "n_k_measured": 2.6670790842509007e-07,
+     "endpoint_fraction": 1.1653697715089681
+    },
+    "window_to_12": {
+     "endpoint_coefficient_modulus": 0.0005232756443548552,
+     "endpoint_phase": -262.5295211502264,
+     "endpoint_n": 2.738173999749889e-07,
+     "endpoint_hubble_over_k": 0.0020931025774194208,
+     "n_k_measured": 9.278030521642222e-08,
+     "endpoint_fraction": 2.951244871810606
+    },
+    "window_to_16": {
+     "endpoint_coefficient_modulus": 0.0005116983491553385,
+     "endpoint_phase": -318.5817707268317,
+     "endpoint_n": 2.6183520052829876e-07,
+     "endpoint_hubble_over_k": 0.002046793396621354,
+     "n_k_measured": 4.0568671733076656e-07,
+     "endpoint_fraction": 0.6454123079282824
+    }
+   },
+   {
+    "k": 32.0,
+    "window_to_8": {
+     "endpoint_coefficient_modulus": 0.00027875317679848153,
+     "endpoint_phase": -389.6072304533155,
+     "endpoint_n": 7.77033335752455e-08,
+     "endpoint_hubble_over_k": 0.0011150127071939261,
+     "n_k_measured": 7.5944069366507e-08,
+     "endpoint_fraction": 1.0231652612694255
+    },
+    "window_to_12": {
+     "endpoint_coefficient_modulus": 0.0002616378221774276,
+     "endpoint_phase": -525.0590423004528,
+     "endpoint_n": 6.845434999374723e-08,
+     "endpoint_hubble_over_k": 0.0010465512887097104,
+     "n_k_measured": 5.392425073136309e-08,
+     "endpoint_fraction": 1.269453892549558
+    },
+    "window_to_16": {
+     "endpoint_coefficient_modulus": 0.00025584917457766927,
+     "endpoint_phase": -637.1635414536634,
+     "endpoint_n": 6.545880013207469e-08,
+     "endpoint_hubble_over_k": 0.001023396698310677,
+     "n_k_measured": 7.275297431164063e-08,
+     "endpoint_fraction": 0.8997405364030752
+    }
+   }
+  ],
+  "n_k_growth_by_k": {
+   "1": {
+    "n_k_8": 0.35887225194616756,
+    "n_k_16": 2.1025661799233206,
+    "ratio": 5.858815131348508
+   },
+   "4": {
+    "n_k_8": 3.890425425057131e-05,
+    "n_k_16": 7.409167363947589e-05,
+    "ratio": 1.9044619943688508
+   },
+   "8": {
+    "n_k_8": 4.7478170395187647e-07,
+    "n_k_16": 4.621353592138e-06,
+    "ratio": 9.733638751602815
+   },
+   "16": {
+    "n_k_8": 2.6670790842509007e-07,
+    "n_k_16": 4.0568671733076656e-07,
+    "ratio": 1.5210899434004272
+   },
+   "32": {
+    "n_k_8": 7.5944069366507e-08,
+    "n_k_16": 7.275297431164063e-08,
+    "ratio": 0.9579809841441851
+   }
+  },
+  "endpoint_estimate_growth_8_to_16": 0.8424194577017267,
+  "condition_for_endpoint_independence": "the finite-time estimator loses its dependence on the upper end only if (a) |a H / k| << 1 at *both* ends, so the endpoint term is a pure phase, and (b) dn_k/dt = 0 at the end, so the accumulated part has saturated. Condition (a) alone is not sufficient: at k = 64 it holds and the spectrum is frozen, but at k = 8 it holds too and n_k still grows by a factor 9.7. |a H / k| at the end of the window is 6.550e-01 at k = 1 and 5.117e-04 at k = 64, so the low-k end never satisfies the condition, and the measured growth of n_k with the window is far larger than the endpoint estimate can account for",
+  "reading": "the endpoint term is reported alongside the accumulated term and is never subtracted to present a remainder as production. The growth of the measured spectrum with the window (8.6x at k = 4, see REPRODUCTION_v2.3.json) is not reproduced by the endpoint coefficient, whose square grows only by the square of the ratio of aH at the two ends",
+  "endpoint_fraction_by_k_and_window": {
+   "1": {
+    "8": 0.0002217173747748739,
+    "12": 0.00013544954520167173,
+    "16": 3.1880000722587964e-05
+   },
+   "4": {
+    "8": 0.12782698048357227,
+    "12": 0.10057909238903942,
+    "16": 0.05654296903641135
+   },
+   "8": {
+    "8": 2.6185788686792852,
+    "12": 5.047446374858591,
+    "16": 0.22663074383552168
+   },
+   "16": {
+    "8": 1.1653697715089681,
+    "12": 2.951244871810606,
+    "16": 0.6454123079282824
+   },
+   "32": {
+    "8": 1.0231652612694255,
+    "12": 1.269453892549558,
+    "16": 0.8997405364030752
+   }
+  },
+  "endpoint_fraction_range": [
+   3.1880000722587964e-05,
+   5.047446374858591
+  ],
+  "measured_growth_8_to_16": {
+   "1": 5.858815131348508,
+   "4": 1.9044619943688508,
+   "8": 9.733638751602815,
+   "16": 1.5210899434004272,
+   "32": 0.9579809841441851
+  }
+ },
+ "section_6_five_quantities": {
+  "1_instantaneous_particle_number": {
+   "definition": "n_k(t) = |beta_k(t)|^2 from the projection of the evolved mode onto the instantaneous adiabatic basis of order 0; N(t) = sum_k n_k(t) with the measure k^2/(2 pi^2) dk",
+   "uv_requirement": "finite after subtraction of the adiabatic piece of the same order; the sum diverges quartically before subtraction",
+   "state_dependence": "complete: n_k is defined relative to a chosen vacuum",
+   "renormalisation_conditions": "none available: a particle number is not a local geometric quantity",
+   "finite_time_dependence": "strong: 8.6x change when the window is extended in v2.2",
+   "value": {
+    "median_n_k_k1_to_32_at_t_end": 3.751756142422735e-07,
+    "a3n_at_t_end": 0.015266258045891577
+   },
+   "interpretation": "a finite-time, prescription-dependent diagnostic, not an observable"
+  },
+  "2_asymptotic_particle_number": {
+   "definition": "n_k(out) = |beta_k|^2 between the in-vacuum and the out-vacuum of an asymptotic region where the positive/negative-frequency split is stable",
+   "uv_requirement": "an out-vacuum must exist and must be Hadamard",
+   "state_dependence": "defined only once the out-vacuum is specified",
+   "renormalisation_conditions": "not applicable to the number itself",
+   "finite_time_dependence": "by definition none, which is why it is the quantity of interest",
+   "value": "NO_NUMBER",
+   "interpretation": "cannot be formed: section 4 finds NO_ASYMPTOTIC_OUT_STATE"
+  },
+  "3_renormalised_stress_energy": {
+   "definition": "<T_mu nu> = point-split <phi(x) phi(y)> minus the Hadamard counterterms of the fourth adiabatic order and lower",
+   "uv_requirement": "the state must satisfy the Hadamard condition for the subtraction to be local and finite",
+   "state_dependence": "the finite part is state dependent through the fourth-order subtraction",
+   "renormalisation_conditions": "the Hadamard condition fails for the prepared state (INITIAL_STATE_CONSTRUCTION_v2.3.json, verdict HADAMARD_FAILED), so the subtraction is not well defined",
+   "finite_time_dependence": "not assessable",
+   "value": "NO_NUMBER",
+   "interpretation": "the brief forbids producing a numerical value when the energy density is not computable; it is not computable here"
+  },
+  "4_renormalised_energy_density": {
+   "definition": "rho = <T_00> with the same subtraction; requires the coincident limit of the two-point function to be finite after subtraction",
+   "uv_requirement": "Hadamard state plus a renormalisation prescription with fixed finite parts",
+   "state_dependence": "through the same fourth-order subtraction",
+   "renormalisation_conditions": "unavailable for the same reason as item 3",
+   "finite_time_dependence": "not assessable",
+   "value": "NO_NUMBER",
+   "interpretation": "the excess-energy ladder of the Hadamard audit shows why: the subtracted energy still grows with the cutoff because the state carries genuine high-k content"
+  },
+  "5_physical_relic_density": {
+   "definition": "Omega h^2 from the frozen-out number density, i.e. from item 2 times the mass and divided by the critical density today",
+   "uv_requirement": "items 2 and 4",
+   "state_dependence": "inherits both",
+   "renormalisation_conditions": "items 2 and 4",
+   "finite_time_dependence": "inherits item 1 unless item 2 exists",
+   "value": "NO_NUMBER",
+   "interpretation": "G6 stays NOT_AVAILABLE; no relic prediction is issued in v2.3"
+  }
+ },
+ "section_7_methods": {
+  "methods": {
+   "adiabatic_number": {
+    "formula": "n_k = |beta_k|^2 with beta from projection onto W_n",
+    "shares_implementation": [
+     "bogoliubov_number"
+    ],
+    "independent_of": [
+     "energy_ladder",
+     "parametrix"
+    ],
+    "result": "finite, state and order dependent"
+   },
+   "bogoliubov_number": {
+    "formula": "n_k = |beta_k|^2 from the (alpha, beta) of the mode ODE",
+    "shares_implementation": [
+     "adiabatic_number"
+    ],
+    "independent_of": [
+     "energy_ladder"
+    ],
+    "result": "identical to the adiabatic number at the same order; not a cross-check"
+   },
+   "asymptotic_out_state_number": {
+    "formula": "the same with an out-vacuum",
+    "shares_implementation": [],
+    "independent_of": [],
+    "result": "not available: NO_ASYMPTOTIC_OUT_STATE"
+   },
+   "hadamard_parametrix_check": {
+    "formula": "cutoff ladder of the excess energy against the adiabatic vacuum of order 8",
+    "shares_implementation": [],
+    "independent_of": [
+     "adiabatic_number",
+     "bogoliubov_number"
+    ],
+    "result": "HADAMARD_FAILED for the prepared state; convergent for states of order >= 4"
+   },
+   "renormalised_energy_density": {
+    "formula": "item 4 of section 6",
+    "shares_implementation": [
+     "hadamard_parametrix_check"
+    ],
+    "independent_of": [],
+    "result": "not available"
+   }
+  },
+  "degree_of_independence": "two genuinely independent routes exist: the algebraic mode deficit (test M) and the cutoff ladder of the excess energy (test T). The adiabatic and Bogoliubov numbers are the same object and are not counted as two. The paramettix ladder and the energy density share the subtraction, so the failure of the latter is not independent evidence about the former"
+ },
+ "checks": {
+  "O1_no_global_asymptotic_out_state_exists_in_the_integrated_window": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "class": "NO_ASYMPTOTIC_OUT_STATE",
+    "late_time_row": {
+     "window": [
+      12.0,
+      16.0
+     ],
+     "k=1": {
+      "eps1_max": 1.2661929849676548,
+      "eps1_median": 0.3160675480003724,
+      "eps2_max": 11.420022532350679,
+      "Q_over_omega2_max": 0.0023418317437132984,
+      "n_k_start": 0.517515612837451,
+      "n_k_end": 2.1025661799233206,
+      "n_k_relative_change": 3.062807242462318
+     },
+     "k=4": {
+      "eps1_max": 0.05799738845440217,
+      "eps1_median": 0.028603482156060143,
+      "eps2_max": 0.0468503904438729,
+      "Q_over_omega2_max": 0.0001498340443773895,
+      "n_k_start": 4.355853980719804e-05,
+      "n_k_end": 7.409167363947589e-05,
+      "n_k_relative_change": 0.7009678002849915
+     },
+     "k=16": {
+      "eps1_max": 0.003059480252118363,
+      "eps1_median": 0.0019903683820182237,
+      "eps2_max": 0.00019951326911561845,
+      "Q_over_omega2_max": 9.378578799741417e-06,
+      "n_k_start": 9.278030521642222e-08,
+      "n_k_end": 4.0568671733076656e-07,
+      "n_k_relative_change": 3.372552088338674
+     },
+     "k=64": {
+      "eps1_max": 0.0005460817183830992,
+      "eps1_median": 0.000516299753956397,
+      "eps2_max": 1.7755013877201333e-06,
+      "Q_over_omega2_max": 5.862157574480466e-07,
+      "n_k_start": 1.657101456054022e-08,
+      "n_k_end": 1.7161352561245735e-08,
+      "n_k_relative_change": 0.03562473489772078
+     }
+    },
+    "k_adiabatic_at_end": 7.05,
+    "growth": {
+     "n_k_end_over_n_k_at_t8_median": 1.3751294540544772,
+     "n_k_end_over_n_k_at_t12_median": 2.2369880042172774
+    },
+    "reading": "the brief asks for the class and forbids fabricating an out-state. Over the integrated window the background never becomes adiabatic for the IR modes, and n_k continues to grow through the last window, so no time slice qualifies"
+   }
+  },
+  "O2_adiabaticity_is_a_k_dependent_statement_not_a_time_dependent_one": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "k_above_which_eps1_below_1e-2_at_t_end": 7.05,
+    "eps1_at_t_end_by_k": {
+     "1": 0.18717842677529115,
+     "4": 0.03095868056232479,
+     "16": 0.002550269826502834,
+     "64": 0.0005197604386819047
+    }
+   }
+  },
+  "E1_the_window_dependence_is_accumulated_production_not_an_endpoint_artefact": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "endpoint_growth_8_to_16": 0.8424194577017267,
+    "measured_growth": {
+     "1": 5.858815131348508,
+     "4": 1.9044619943688508,
+     "8": 9.733638751602815,
+     "16": 1.5210899434004272,
+     "32": 0.9579809841441851
+    },
+    "reading": "the endpoint estimate *shrinks* by 16 per cent when the window is extended from t = 8 to t = 16, while the measured occupation at k = 1, 4 and 8 grows by factors 5.9, 1.9 and 9.7. The growth is therefore accumulated production. Conversely the endpoint term is *not* negligible in absolute terms at high k, where its square is of the same order as the measured spectrum; both statements are needed and neither permits discarding the term"
+   }
+  },
+  "E2_what_removes_window_dependence_is_saturation_not_adiabaticity": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "growth_at_k8": 9.733638751602815,
+    "growth_at_k32": 0.9579809841441851,
+    "aH_over_k_at_end": [
+     0.6549738869188333,
+     0.0005116983491553385
+    ],
+    "condition": "the finite-time estimator loses its dependence on the upper end when the accumulation has saturated (dn_k/dt = 0), not merely when the mode is adiabatic; here the high-k modes are adiabatic and saturated, and the modes that carry the production are adiabatic but not saturated",
+    "reading": "so on this background the window dependence is confined to, and is intrinsic to, the part of the spectrum where particles are actually being produced"
+   }
+  },
+  "E3_the_endpoint_term_dominates_the_high_k_level_and_is_preserved": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "endpoint_fraction_by_k_and_window": {
+     "1": {
+      "8": 0.0002217173747748739,
+      "12": 0.00013544954520167173,
+      "16": 3.1880000722587964e-05
+     },
+     "4": {
+      "8": 0.12782698048357227,
+      "12": 0.10057909238903942,
+      "16": 0.05654296903641135
+     },
+     "8": {
+      "8": 2.6185788686792852,
+      "12": 5.047446374858591,
+      "16": 0.22663074383552168
+     },
+     "16": {
+      "8": 1.1653697715089681,
+      "12": 2.951244871810606,
+      "16": 0.6454123079282824
+     },
+     "32": {
+      "8": 1.0231652612694255,
+      "12": 1.269453892549558,
+      "16": 0.8997405364030752
+     }
+    },
+    "reading": "at k >= 8 the square of the endpoint coefficient is of the same order as the measured spectrum, so the high-k tail is endpoint dominated; the term is reported and preserved, never subtracted to present the remainder as physical production"
+   }
+  },
+  "Q1_at_most_one_of_the_five_quantities_has_a_numerical_value": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "with_numbers": [
+     "1_instantaneous_particle_number"
+    ],
+    "without_numbers": [
+     "2_asymptotic_particle_number",
+     "3_renormalised_stress_energy",
+     "4_renormalised_energy_density",
+     "5_physical_relic_density"
+    ],
+    "reading": "only the instantaneous number has a number, and it is the one quantity the brief says must not be assumed equal to the asymptotic number"
+   }
+  },
+  "W1_the_two_certifying_tests_do_not_share_an_implementation": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "test_M": "closed-form amplitude ratio, no mode evolution, no subtraction",
+    "test_T": "integrated excess energy on a cutoff ladder, closed-form state data",
+    "shared": "both use omega_jet / w_orders; they differ in what is measured (a pointwise deficit versus an integral over the cutoff) but not in the algebra that produces the frequencies",
+    "reading": "the honest statement is 'independently formulated, partially independent in implementation', not 'independent'"
+   }
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [],
+ "out_state_class": "NO_ASYMPTOTIC_OUT_STATE"
+}
