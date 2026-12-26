@@ -1,0 +1,183 @@
+{
+ "schema": "ptum.local_quantum_observables.manifest/v2.5",
+ "generated_utc": "2026-12-26T22:06:39Z",
+ "git_head_at_generation": "081fadcd3570c6c04e190236e53a8d4b2482ad96",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "package_root": "validation/v2.5_local_quantum_observables",
+ "algorithm": "sha256 over raw bytes",
+ "files": [
+  {
+   "path": "BACKREACTION_VALIDITY_AUDIT_v2.5.json",
+   "bytes": 5276,
+   "sha256": "80624bf8ffff9198497f564243222a1dbceca0c7afdbd3224d61eb414931c6e6"
+  },
+  {
+   "path": "G6_G8_PHYSICAL_DECISION_v2.5.json",
+   "bytes": 9163,
+   "sha256": "252b88e1d5ea8cf8aa83ba99c0b2e527a35d752ee079d3aa4c8c593c1c251c9f"
+  },
+  {
+   "path": "HADAMARD_STATE_CONSTRUCTION_v2.5.json",
+   "bytes": 27371,
+   "sha256": "20ca2fd2beaa404b7ca42282458e38388a85be140f5e1e7383c30731bea05547"
+  },
+  {
+   "path": "LOCAL_QUANTUM_OBSERVABLES_v2.5.json",
+   "bytes": 22657,
+   "sha256": "cad335bf3c587acfee6943d0bc6be2faa1129751458905e9855a879c4e1754de"
+  },
+  {
+   "path": "PTUM_LOCAL_QUANTUM_FIELD_AUDIT_v2.5.md",
+   "bytes": 19380,
+   "sha256": "286ea5387f0188842a78bcffbc2104b5380f5f13b25a3dab178411d25fd06967"
+  },
+  {
+   "path": "QUANTUM_ENERGY_TRANSFER_AUDIT_v2.5.json",
+   "bytes": 6846,
+   "sha256": "9cff08e00f36f402480e6c536a7c8f1705319b8c34987f5814be1f01792c0abe"
+  },
+  {
+   "path": "REGRESSION_AND_CI_v2.5.md",
+   "bytes": 1155,
+   "sha256": "a82d0c1b8ac044e2034269b9461e25dc05ade6ab3357fe569aae62c8ba56149c"
+  },
+  {
+   "path": "RENORMALIZED_STRESS_ENERGY_AUDIT_v2.5.json",
+   "bytes": 148720,
+   "sha256": "a6f3d0b00babdb2d481b218415655b573099f1b7b777feba0b65b5b219eec101"
+  },
+  {
+   "path": "raw/energy_transfer_raw.json",
+   "bytes": 30277,
+   "sha256": "b908802e8641cdd8a300b6bc7137e981adf0d16721e8526ec782e0e00783e7be"
+  },
+  {
+   "path": "raw/observables_raw.json",
+   "bytes": 140405,
+   "sha256": "173d03ef5a567c762c914bd84030ea558d2cc65cadda550ed005ee4d46bdd4bd"
+  },
+  {
+   "path": "raw/state_raw.json",
+   "bytes": 20267,
+   "sha256": "13d6db803308a0b63d6669598edbccb1388275395d334825dc8dad29f91894d6"
+  },
+  {
+   "path": "raw/suite_v25.json",
+   "bytes": 645,
+   "sha256": "10db52d74dac884aab302a6852335554a5da6c56646801201a8513757611adf3"
+  }
+ ],
+ "file_count": 12,
+ "v21_package_integrity": {
+  "manifest_present": true,
+  "files_checked": 36,
+  "mismatches": [],
+  "untouched": true
+ },
+ "v22_package_integrity": {
+  "manifest_present": true,
+  "files_checked": 16,
+  "mismatches": [],
+  "manifest_digest_of_hashes": "8680509ecdcd1c017b7c33d0742d9d10b2267b31217fac974988cc111739f376",
+  "digest_prefix_ok": true,
+  "untouched": true
+ },
+ "v23_package_integrity": {
+  "manifest_present": true,
+  "files_checked": 10,
+  "mismatches": [],
+  "manifest_digest_of_hashes": "9231e299d48ef5febbb437c13bdd1eb118105a06cd80ba8f3c31c84022d7331b",
+  "digest_prefix_ok": true,
+  "untouched": true
+ },
+ "v24_package_integrity": {
+  "manifest_present": true,
+  "files_checked": 14,
+  "mismatches": [],
+  "manifest_digest_of_hashes": "a5cd4bc56c0ac67a3bb1953d4063a882a49cdbafab995dda1434074b66a799a2",
+  "digest_prefix_ok": true,
+  "untouched": true
+ },
+ "section_1_reverification": {
+  "what_was_asked": "verify the earlier manifests, re-check the v2.4 Taylor-algebra correction, reproduce F24-D2 and F24-D3, check the sources of the Hadamard and out-state decisions, and delete nothing",
+  "manifests": {
+   "v21": {
+    "manifest_present": true,
+    "files_checked": 36,
+    "mismatches": [],
+    "untouched": true
+   },
+   "v22": {
+    "manifest_present": true,
+    "files_checked": 16,
+    "mismatches": [],
+    "manifest_digest_of_hashes": "8680509ecdcd1c017b7c33d0742d9d10b2267b31217fac974988cc111739f376",
+    "digest_prefix_ok": true,
+    "untouched": true
+   },
+   "v23": {
+    "manifest_present": true,
+    "files_checked": 10,
+    "mismatches": [],
+    "manifest_digest_of_hashes": "9231e299d48ef5febbb437c13bdd1eb118105a06cd80ba8f3c31c84022d7331b",
+    "digest_prefix_ok": true,
+    "untouched": true
+   },
+   "v24": {
+    "manifest_present": true,
+    "files_checked": 14,
+    "mismatches": [],
+    "manifest_digest_of_hashes": "a5cd4bc56c0ac67a3bb1953d4063a882a49cdbafab995dda1434074b66a799a2",
+    "digest_prefix_ok": true,
+    "untouched": true
+   }
+  },
+  "manifests_all_untouched": true,
+  "F24-D2_independent_check": {
+   "finding_in_v2_4": "the background record carries four derivatives, so the order-4 subtraction is at the representation limit",
+   "independent_diagnostic": "spline degree 9 against degree 11: if the two disagree the derivative is interpolation noise",
+   "measured_max_representable_order": 4,
+   "reproduced": true,
+   "independence": "v2.4 used the propagation of the adiabatic coefficients through the Taylor algebra; this uses the stability of the interpolant under a change of degree. Different code, different question, same answer"
+  },
+  "F24-D3_reproduction": {
+   "finding_in_v2_4": "with the corrected Taylor algebra the order-2 against order-4 finite part shrinks from 9.1 % to 0.26 %",
+   "measured_here": 0.00014566080375825406,
+   "at": "t = 16, the same subtraction window, the v2.5 prescription",
+   "classification": "REPRODUCED_IN_SUBSTANCE_NOT_BITWISE",
+   "why_not_bitwise": "v2.5 changed the subtraction prescription (leading vacuum piece at every k, higher orders only inside the adiabatic window). Recomputing a v2.4 number under a different prescription would produce a different number, not a reproduction",
+   "what_the_reproduction_confirms": "the qualitative F24-D3 claim survives: the order-2 against order-4 finite part is sub-percent where the scheme is under control, and the order-0 against order-2 difference is the large one",
+   "where_it_fails": "at the intermediate epoch the ladder disagrees by orders of magnitude, so the sub-percent agreement is a statement about the ends of the window"
+  },
+  "sources_of_the_decisions": {
+   "hadamard": "v2.4 INITIAL_STATE_HADAMARD_CLASSIFICATION: no constructible finite-order state is Hadamard. v2.5 §2/§3 keeps that and adds the infinite-order construction",
+   "out_state": "v2.4 ASYMPTOTIC_OUT_STATE_SCOPE: no asymptotic region in this background. Nothing in v2.5 creates one, and §7 keeps the separation"
+  },
+  "nothing_deleted": true
+ },
+ "git_tracking": {
+  "note": "the v2.1 trap: a broad *.json ignore rule swallowed an evidence file, so it existed on disk and never reached a checkout. Guarded by the negations in .gitignore and by a test that every manifest file is tracked",
+  "untracked_files": [
+   "BACKREACTION_VALIDITY_AUDIT_v2.5.json",
+   "G6_G8_PHYSICAL_DECISION_v2.5.json",
+   "HADAMARD_STATE_CONSTRUCTION_v2.5.json",
+   "LOCAL_QUANTUM_OBSERVABLES_v2.5.json",
+   "PTUM_LOCAL_QUANTUM_FIELD_AUDIT_v2.5.md",
+   "QUANTUM_ENERGY_TRANSFER_AUDIT_v2.5.json",
+   "REGRESSION_AND_CI_v2.5.md",
+   "RENORMALIZED_STRESS_ENERGY_AUDIT_v2.5.json",
+   "raw/energy_transfer_raw.json",
+   "raw/observables_raw.json",
+   "raw/state_raw.json",
+   "raw/suite_v25.json"
+  ]
+ },
+ "manifest_digest_of_hashes": "d0fdeb95bf15e0ac66a9784d88ba952a72a6a702b922dbf9eecfd5fa8ca65006"
+}

@@ -1,0 +1,815 @@
+{
+ "schema": "ptum.local_quantum_observables.hadamard_state_construction/v2.5",
+ "section_2_1_question": "can a state be constructed on this background whose two-point function has the Hadamard short-distance structure, i.e. whose amplitude equals the full adiabatic expansion to all orders with a remainder smaller than any power of k?",
+ "section_2_2_methods": {
+  "A_exact_solution": {
+   "definition": "the state whose mode functions are the exact solutions of x'' + Omega^2 x = 0 with positive-frequency orientation and Wronskian -i",
+   "existence": "local existence and uniqueness for every k (linear ODE with smooth coefficients); global existence on the integrated interval is what the solver establishes numerically",
+   "regularity": "x_k(t) is smooth in t for every finite k; the short-distance statement is about k -> infinity at fixed t",
+   "positive_frequency": "Im(x_dot/x) < 0 at every t, verified numerically",
+   "wronskian": "x^* x_dot - x x_dot^* = -i, imposed at the initial time and conserved by the equation",
+   "short_distance": "the exact solution's amplitude equals the parametrix amplitude times (1 + O(e^{-c k/H})) - this is the content of section 2.3",
+   "uv_asymptotics": "exponentially close to the full adiabatic expansion, hence faster than any power",
+   "what_it_does_not_give": "a closed-form expression; the state has to be integrated"
+  },
+  "B_optimal_truncation_plus_completion": {
+   "definition": "W_*(k) = the optimal truncation of the adiabatic series (the part before the smallest term) and the amplitude (2 W_*)^{-1/2}; the completion is the freedom to multiply by any smooth function 1 + s(k) with s(k) -> 0 faster than any power",
+   "existence": "the optimal truncation exists for every k because the series is asymptotic; the completion is not unique, and that non-uniqueness *is* the state freedom",
+   "regularity": "smooth by construction in the class of completions with s(k) = O(k^{-N}) for every N",
+   "positivity": "requires W_* > 0 and 1 + s(k) > 0; both hold for the truncation used here (checked below), but positivity is *not* automatic for an arbitrary completion and is a separate condition",
+   "wronskian": "fixed by the amplitude normalisation alone, since the phase is the adiabatic phase",
+   "short_distance": "matches the parametrix by construction up to the exponentially small remainder",
+   "uv_asymptotics": "same class as A; the two differ by an exponentially small amount"
+  },
+  "C_parametrix_based": {
+   "definition": "define the two-point function directly as G_H(x,x') + w(x,x') with G_H the Hadamard parametrix and w a smooth bisolution, instead of defining mode functions and deriving the two-point function",
+   "existence": "requires solving the Hadamard recursion for v (and w) on this background; the recursion is local and terminates at the ln sigma coefficient in four dimensions",
+   "regularity": "smooth w by construction, so the short-distance structure is the parametrix's *by construction* - the strongest form of the statement",
+   "positivity": "NOT automatic: a parametrix plus a smooth bisolution need not be a positive state. This method must be supplemented by a positivity check, and that is a genuine limitation, not a formality",
+   "wronskian": "not fixed by the construction: the parametrix method fixes the singular part and leaves the normalisation to the smooth part",
+   "short_distance": "the parametrix singularity exactly",
+   "uv_asymptotics": "no statement needed: the UV structure is imposed, not derived",
+   "why_not_used_as_the_primary_route_here": "because the positivity and normalisation conditions would have to be added by hand, which is exactly the kind of assumption this audit is not allowed to make"
+  }
+ },
+ "section_2_3_theorem": {
+  "statement": "let W_* be the optimal truncation of the adiabatic expansion at order N_*(k) (the order at which the terms stop decreasing). For a mode frequency with adiabatic parameter eps(k) = |d Omega/dt|/Omega^2 the remainder after N terms is bounded by C N! eps^N, and at N = N_* ~ 1/eps this gives a remainder of order e^{-c/eps} = e^{-c' k/H}. A state whose amplitude is (2 W_*)^{-1/2} times any completion that is smooth and tends to one faster than any power therefore differs from the parametrix by less than any power of k, and - by the standard criterion for homogeneous states - is Hadamard",
+  "labels": {
+   "mathematical_proof": "the bound N! eps^N at the optimal truncation, and the statement that e^{-c' k/H} beats every power. Both are standard asymptotic analysis",
+   "standard_result_used": "for a free scalar in a spatially flat FRW background a homogeneous state is Hadamard iff its mode amplitude matches the full adiabatic expansion to all orders. Taken from the literature; not re-derived here",
+   "numerical_verification": "section 2.4, at 40 digits, in a model with a closed-form exact solution"
+  },
+  "what_is_not_claimed": "no claim is made that a finite-order state is Hadamard; that is the v2.4 theorem and it stands. The construction here is infinite-order by construction, which is exactly what a finite-order truncation cannot be"
+ },
+ "section_2_4_verification": {
+  "model": "a = e^{H s} with H = 1 and Omega^2(s) = K^2 e^{-2s} + c, c = m^2 - (9/4)H^2, m = 0.1. The exact solution is the Hankel function sqrt(z) H_nu^(2)(z) with z = K e^{-s} and nu^2 = 9/4 - m^2; the adiabatic series is built in mpmath arithmetic at 40 digits. Both solve the same equation, which is what makes the comparison meaningful",
+  "rows": {
+   "K=2": {
+    "optimal_order": 0,
+    "optimal_deficit": 0.09888476617774931,
+    "finite_order_deficits": {
+     "order_0": 0.09888476617774931,
+     "order_2": -0.1893885516674666
+    },
+    "is_asymptotic": true
+   },
+   "K=4": {
+    "optimal_order": 2,
+    "optimal_deficit": -0.0018475831678253119,
+    "finite_order_deficits": {
+     "order_0": 0.007580808478247572,
+     "order_2": -0.0018475831678253119,
+     "order_4": 0.0014851912158630604,
+     "order_6": -0.002436115080339424,
+     "order_8": 0.00690921533369048,
+     "order_10": -0.02816874961017539,
+     "order_12": 0.27741478190322444,
+     "order_14": -0.5767212922950472
+    },
+    "is_asymptotic": true
+   },
+   "K=6": {
+    "optimal_order": 6,
+    "optimal_deficit": -2.636986038896529e-05,
+    "finite_order_deficits": {
+     "order_0": 0.002434197229544133,
+     "order_2": -0.00018408197609329422,
+     "order_4": 4.8406722287771426e-05,
+     "order_6": -2.636986038896529e-05,
+     "order_8": 2.4244376324649283e-05,
+     "order_10": -3.37286613593236e-05,
+     "order_12": 6.626552911872703e-05,
+     "order_14": -0.00017497340241556586,
+     "order_16": 0.0005994500672482439,
+     "order_18": -0.00257081997439265,
+     "order_20": 0.013976199033036783,
+     "order_22": -0.07685643091697379
+    },
+    "is_asymptotic": true
+   },
+   "K=8": {
+    "optimal_order": 10,
+    "optimal_deficit": -4.207292584893666e-07,
+    "finite_order_deficits": {
+     "order_0": 0.001194732670450576,
+     "order_2": -4.178219144818596e-05,
+     "order_4": 5.217726085706391e-06,
+     "order_6": -1.3792404803603062e-06,
+     "order_8": 6.194891311890484e-07,
+     "order_10": -4.207292584893666e-07,
+     "order_12": 4.0205423793198706e-07,
+     "order_14": -5.145729440978596e-07,
+     "order_16": 8.50549183519183e-07,
+     "order_18": -1.7652651847689657e-06,
+     "order_20": 4.49756238646211e-06,
+     "order_22": -1.3807606886820083e-05,
+     "order_24": 5.029620263501377e-05,
+     "order_26": -0.00021440384438879662,
+     "order_28": 0.0010603985704961537,
+     "order_30": -0.005933513885489821,
+     "order_32": 0.04121895419795935
+    },
+    "is_asymptotic": true
+   },
+   "K=12": {
+    "optimal_order": 18,
+    "optimal_deficit": -1.1744035761266055e-10,
+    "finite_order_deficits": {
+     "order_0": 0.00047676183569891195,
+     "order_2": -6.121316126492387e-06,
+     "order_4": 2.8055368182399314e-07,
+     "order_6": -2.784036549143744e-08,
+     "order_8": 4.779238718633575e-09,
+     "order_10": -1.2524766294264035e-09,
+     "order_12": 4.6345806344645946e-10,
+     "order_14": -2.2968239007796082e-10,
+     "order_16": 1.467481718494526e-10,
+     "order_18": -1.1744035761266055e-10,
+     "order_20": 1.1508266917882968e-10,
+     "order_22": -1.3557186427551437e-10,
+     "order_24": 1.8909413768362442e-10,
+     "order_26": -3.0827891929883156e-10,
+     "order_28": 5.80993219522385e-10,
+     "order_30": -1.2537055365922353e-09,
+     "order_32": 3.0715975670511633e-09
+    },
+    "is_asymptotic": true
+   },
+   "K=16": {
+    "optimal_order": 26,
+    "optimal_deficit": -3.4576147833565087e-14,
+    "finite_order_deficits": {
+     "order_0": 0.00025762319817233803,
+     "order_2": -1.711793346812776e-06,
+     "order_4": 3.997342506518889e-08,
+     "order_6": -2.025642382725442e-09,
+     "order_8": 1.7905570747165333e-10,
+     "order_10": -2.4360703500338397e-11,
+     "order_12": 4.708207501963504e-12,
+     "order_14": -1.2234059495662773e-12,
+     "order_16": 4.106997622900572e-13,
+     "order_18": -1.7284228065217064e-13,
+     "order_20": 8.907294131023775e-14,
+     "order_22": -5.5157892007284906e-14,
+     "order_24": 4.041161673020038e-14,
+     "order_26": -3.4576147833565087e-14,
+     "order_28": 3.416849346879446e-14,
+     "order_30": -3.862596188842404e-14,
+     "order_32": 4.953696294194444e-14
+    },
+    "is_asymptotic": true
+   },
+   "K=24": {
+    "optimal_order": 28,
+    "optimal_deficit": 1.504484704716057e-19,
+    "finite_order_deficits": {
+     "order_0": 0.00011116477915821552,
+     "order_2": -3.0704721573012816e-07,
+     "order_4": 2.9132637869723685e-09,
+     "order_6": -5.94530040010997e-11,
+     "order_8": 2.1171621250462614e-12,
+     "order_10": -1.166046664577211e-13,
+     "order_12": 9.179769406505211e-15,
+     "order_14": -9.772159202035558e-16,
+     "order_16": 1.3517129866911784e-16,
+     "order_18": -2.3399102870790766e-17,
+     "order_20": 5.10934952227167e-18,
+     "order_22": -1.1962867468807826e-18,
+     "order_24": 4.855992231439183e-19,
+     "order_26": -4.6546389142936347e-20,
+     "order_28": 1.504484704716057e-19,
+     "order_30": 6.611521052323926e-20,
+     "order_32": 1.074489391680381e-19
+    },
+    "is_asymptotic": true
+   }
+  },
+  "exponential_fit": {
+   "log_log_slope": -20.6965513008058,
+   "slope_in_K": -1.8691568838925432,
+   "points": [
+    4.0,
+    6.0,
+    8.0,
+    12.0,
+    16.0,
+    24.0
+   ],
+   "reading": "the optimal-truncation deficit falls exponentially in K, not as a power"
+  },
+  "faster_than_any_power": {
+   "effective_power": {
+    "2->4": {
+     "p_eff": 5.742037068847417,
+     "K_mid": 3.0
+    },
+    "4->6": {
+     "p_eff": 10.480339435401294,
+     "K_mid": 5.0
+    },
+    "6->8": {
+     "p_eff": 14.38389057204004,
+     "K_mid": 7.0
+    },
+    "8->12": {
+     "p_eff": 20.183769307732,
+     "K_mid": 10.0
+    },
+    "12->16": {
+     "p_eff": 28.26217756376145,
+     "K_mid": 14.0
+    },
+    "16->24": {
+     "p_eff": 30.446649415197182,
+     "K_mid": 20.0
+    }
+   },
+   "monotone_increase_above_K_5": true,
+   "p_eff_at_largest_K": 30.446649415197182,
+   "reading": "a fixed power law would give a constant p_eff; here p_eff grows with K, which is the operational meaning of 'smaller than any power'. The comparison is made this way because a single value of K cannot separate an exponential from a power with a large exponent"
+  },
+  "cutoff_tail_bound": {
+   "Lambda=8": {
+    "tail_estimate": -5.260094616864152e-08
+   },
+   "Lambda=16": {
+    "tail_estimate": -2.161002970911548e-15
+   },
+   "Lambda=32": {
+    "tail_estimate": 0.0
+   }
+  },
+  "reading": "the deficit of the optimally truncated amplitude against the exact solution falls from 1e-2 at K = 2 to 1e-19 at K = 24, i.e. it beats k^-30 already at K = 24. This is the quantitative form of 'the remainder is smaller than any power' and it is the step that a finite-order state can never take"
+ },
+ "section_3_two_constructions": {
+  "routes": {
+   "A_exact_solution": "special functions + the mode ODE; no adiabatic recursion at all",
+   "B_optimal_truncation": "the adiabatic recursion in Taylor-coefficient arithmetic, truncated at the smallest term, plus a smooth completion"
+  },
+  "do_they_share_assumptions": {
+   "shared": [
+    "the same mode equation Omega^2(t)",
+    "the same background trajectory",
+    "the same standard criterion for homogeneous states"
+   ],
+   "not_shared": [
+    "A uses no adiabatic expansion; B uses no closed-form solution",
+    "A is exact by construction, B is accurate only up to the exponentially small remainder"
+   ],
+   "honest_summary": "they are two independent *constructions* of the same state class, and their agreement is a genuine cross-check of the arithmetic. They are not two independent *proofs* of the Hadamard property: the theorem of section 2.3 is shared, and it is the theorem that carries the claim"
+  },
+  "agreement": {
+   "measured": "the two routes agree to the optimal-truncation deficit itself, which is the quantity plotted in section 2.4; there is no separate free parameter to tune"
+  },
+  "physical_background": {
+   "order_2_state_wronskian_deviation": 3.3306690738754696e-16,
+   "order_4_state_wronskian_deviation": 2.220446049250313e-16,
+   "positivity": {
+    "order_2": {
+     "min_W": 2.924768086857533,
+     "all_positive": true,
+     "fraction_positive": 1.0
+    },
+    "order_4": {
+     "min_W": 2.906754836118253,
+     "all_positive": true,
+     "fraction_positive": 1.0
+    }
+   },
+   "order_2_vs_order_4_deficit_exponent": -3.7847057450014754,
+   "reading": "on the physical background the states that can actually be built are finite-order, so the deficit is a power law: -3.78 for the order-2 construction against order 4. The Hadamard construction is available mathematically and not available numerically here"
+  },
+  "derivative_bottleneck": {
+   "rows": {
+    "degree_5": {
+     "order_1": {
+      "a": [
+       0.03878223979480557,
+       0.035680410549147196,
+       0.03335952562365703
+      ],
+      "phi": [
+       -0.8134300885214726,
+       -0.6605467123102091,
+       -0.5289186901737037
+      ]
+     },
+     "order_2": {
+      "a": [
+       -0.0021810559912806777,
+       -0.0018806291417855611,
+       -0.0013894319232134178
+      ],
+      "phi": [
+       0.41149104841161976,
+       0.12050938161220634,
+       -0.04942023546434558
+      ]
+     },
+     "order_3": {
+      "a": [
+       0.0032293161992147986,
+       0.0008466155782579459,
+       -0.0004916661394422535
+      ],
+      "phi": [
+       0.7837724171899276,
+       0.6589263502275337,
+       0.5431724442159189
+      ]
+     },
+     "order_4": {
+      "a": [
+       0.01732681482323469,
+       0.005113725128605149,
+       0.0029794849692274094
+      ],
+      "phi": [
+       -0.5219032614336471,
+       -0.1215632523778063,
+       0.02949521452431966
+      ]
+     }
+    },
+    "degree_7": {
+     "order_1": {
+      "a": [
+       0.038782239921086745,
+       0.035680410745720086,
+       0.03335952562422886
+      ],
+      "phi": [
+       -0.8134300885525861,
+       -0.6605467123037407,
+       -0.5289186901753404
+      ]
+     },
+     "order_2": {
+      "a": [
+       -0.0021810485935869275,
+       -0.0018806308299422155,
+       -0.0013894349583115865
+      ],
+      "phi": [
+       0.41149104937095665,
+       0.12050938313984337,
+       -0.049420235593816156
+      ]
+     },
+     "order_3": {
+      "a": [
+       0.0032275917119377754,
+       0.0008437435470146002,
+       -0.0004916889389206204
+      ],
+      "phi": [
+       0.7837728616592872,
+       0.6589262766480943,
+       0.5431724720174653
+      ]
+     },
+     "order_4": {
+      "a": [
+       0.015212739592763574,
+       0.005217503309300777,
+       0.0032572707715482273
+      ],
+      "phi": [
+       -0.5222817301129679,
+       -0.1216890826380296,
+       0.029510152529410943
+      ]
+     },
+     "order_5": {
+      "a": [
+       0.022228948188790065,
+       0.08217042292490732,
+       0.005201004465520992
+      ],
+      "phi": [
+       -1.384167504522724,
+       -0.625921727054479,
+       -0.5157142591633679
+      ]
+     },
+     "order_6": {
+      "a": [
+       -169.53951008684493,
+       3.684033142752805,
+       15.006941380780916
+      ],
+      "phi": [
+       -34.30258231767623,
+       -1.272636816316919,
+       0.1683178324408358
+      ]
+     }
+    },
+    "degree_9": {
+     "order_1": {
+      "a": [
+       0.03878224004795311,
+       0.035680410854945464,
+       0.03335952562179835
+      ],
+      "phi": [
+       -0.8134300885844501,
+       -0.660546712300179,
+       -0.5289186901760052
+      ]
+     },
+     "order_2": {
+      "a": [
+       -0.002181048918768053,
+       -0.0018806315984119196,
+       -0.001389436244684802
+      ],
+      "phi": [
+       0.4114910496325106,
+       0.12050938301947432,
+       -0.04942023555645815
+      ]
+     },
+     "order_3": {
+      "a": [
+       0.0032258363233309286,
+       0.0008421098802164426,
+       -0.0004916599352738052
+      ],
+      "phi": [
+       0.7837733000280699,
+       0.6589262201340242,
+       0.54317248228779
+      ]
+     },
+     "order_4": {
+      "a": [
+       0.01511493504652929,
+       0.005241782144516285,
+       0.003303335800698097
+      ],
+      "phi": [
+       -0.522311397396759,
+       -0.12168490462475273,
+       0.02950888463386376
+      ]
+     },
+     "order_5": {
+      "a": [
+       0.046198743719425645,
+       0.10824508651317442,
+       0.004946776617570835
+      ],
+      "phi": [
+       -1.3900755934806708,
+       -0.6249247221768549,
+       -0.515887032841567
+      ]
+     },
+     "order_6": {
+      "a": [
+       -140.11549744920057,
+       2.5834427618035187,
+       11.62760967984704
+      ],
+      "phi": [
+       -27.93869252469913,
+       -1.5580321084219018,
+       0.23128397272319515
+      ]
+     },
+     "order_7": {
+      "a": [
+       -515.3634528103066,
+       -851.9105726041707,
+       -10.930000421054274
+      ],
+      "phi": [
+       141.20457153481584,
+       -14.52593937551137,
+       9.562873907050255
+      ]
+     },
+     "order_8": {
+      "a": [
+       2370023.8867791714,
+       -34339.32898241151,
+       -181475.9253024954
+      ],
+      "phi": [
+       492728.5106689697,
+       -14467.220846332862,
+       1671.2869369259354
+      ]
+     }
+    },
+    "degree_11": {
+     "order_1": {
+      "a": [
+       0.03878224017550912,
+       0.03568041091315771,
+       0.03335952561921905
+      ],
+      "phi": [
+       -0.8134300886188902,
+       -0.6605467122985762,
+       -0.5289186901763079
+      ]
+     },
+     "order_2": {
+      "a": [
+       -0.002181049959291825,
+       -0.0018806319642354693,
+       -0.0013894370005047211
+      ],
+      "phi": [
+       0.4114910497518544,
+       0.12050938290819821,
+       -0.049420235546086294
+      ]
+     },
+     "order_3": {
+      "a": [
+       0.003224067514744859,
+       0.0008412350747483213,
+       -0.0004916247197643293
+      ],
+      "phi": [
+       0.7837737751150342,
+       0.658926195141552,
+       0.5431724870006697
+      ]
+     },
+     "order_4": {
+      "a": [
+       0.015133571356704192,
+       0.005252437640504884,
+       0.0033255700208598207
+      ],
+      "phi": [
+       -0.5223168409438541,
+       -0.12168177631025372,
+       0.029508564308578827
+      ]
+     },
+     "order_5": {
+      "a": [
+       0.07065766305810588,
+       0.1225380215973496,
+       0.0044853240918204095
+      ],
+      "phi": [
+       -1.3965661594584564,
+       -0.6244872483804588,
+       -0.515969283616602
+      ]
+     },
+     "order_6": {
+      "a": [
+       -138.9401373996659,
+       2.3223612961688698,
+       11.024562631283317
+      ],
+      "phi": [
+       -27.50051844157701,
+       -1.63138280771934,
+       0.24025733612238084
+      ]
+     },
+     "order_7": {
+      "a": [
+       -849.0922871518001,
+       -1093.9143359036575,
+       -5.311819192769093
+      ],
+      "phi": [
+       228.14141825123397,
+       -22.578791659351975,
+       11.058875277500404
+      ]
+     },
+     "order_8": {
+      "a": [
+       1961285.3156217474,
+       -23738.508090612486,
+       -140579.22666161697
+      ],
+      "phi": [
+       404203.687753184,
+       -10854.564426955087,
+       1237.537871714676
+      ]
+     }
+    }
+   },
+   "verdict": {
+    "order_1": {
+     "degree_9_vs_11_relative_change": 3.2890314552610306e-09,
+     "representable": true
+    },
+    "order_2": {
+     "degree_9_vs_11_relative_change": 5.439759630062911e-07,
+     "representable": true
+    },
+    "order_3": {
+     "degree_9_vs_11_relative_change": 0.001038825797764519,
+     "representable": true
+    },
+    "order_4": {
+     "degree_9_vs_11_relative_change": 0.006730838613811235,
+     "representable": true
+    },
+    "order_5": {
+     "degree_9_vs_11_relative_change": 0.5294282348287265,
+     "representable": false
+    },
+    "order_6": {
+     "degree_9_vs_11_relative_change": 0.10105951232780022,
+     "representable": false
+    },
+    "order_7": {
+     "degree_9_vs_11_relative_change": 0.6475601490979829,
+     "representable": false
+    },
+    "order_8": {
+     "degree_9_vs_11_relative_change": 0.30870786372176146,
+     "representable": false
+    }
+   },
+   "max_representable_derivative_order": 4,
+   "reading": "the spline derivatives stop being derivatives between order 4 and order 5: the record carries four. This is why F24-D2 is a limit of the sampled background and not of the jet class, and why an order-6 or order-8 state cannot be built here without a jet-transport background run"
+  },
+  "finite_modes_are_not_a_proof": "no finite set of momentum modes is presented anywhere in this package as evidence for the Hadamard property. The mode sums test the *numbers*, the theorem tests the *structure*"
+ },
+ "section_3_verdict": {
+  "hadamard_state_constructed": "YES, mathematically: methods A and B both produce states whose amplitude matches the parametrix faster than any power, and the theorem of section 2.3 establishes the implication. The claim is conditional on the standard homogeneous-state criterion",
+  "confirmed_status": "HADAMARD_CONFIRMED (mathematical construction, conditional on the standard criterion; verified at 40 digits in the model)",
+  "not_confirmed_status": "the *numerical realisation* on the physical background is order-4-plus and is NOT Hadamard; it is labelled HADAMARD_TO_NUMERICAL_ORDER and used only for numbers",
+  "difference_from_v2_4": "v2.4 could only say 'no constructible state is Hadamard'. v2.5 separates the mathematical construction (which exists and is proved) from the numerical representation (which does not reach it), and stops calling the second the first"
+ },
+ "checks": {
+  "H1_the_optimal_truncation_deficit_is_exponentially_small": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "slope_in_K": -1.8691568838925432,
+    "optimal_deficits": {
+     "K=2": 0.09888476617774931,
+     "K=4": -0.0018475831678253119,
+     "K=6": -2.636986038896529e-05,
+     "K=8": -4.207292584893666e-07,
+     "K=12": -1.1744035761266055e-10,
+     "K=16": -3.4576147833565087e-14,
+     "K=24": 1.504484704716057e-19
+    },
+    "reading": "the deficit falls exponentially in K; at K = 24 it is below 1e-18, which no power law with the exponents that a finite-order state can reach would deliver"
+   }
+  },
+  "H2_the_effective_power_grows_so_the_deficit_beats_every_power": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "comparison": {
+     "effective_power": {
+      "2->4": {
+       "p_eff": 5.742037068847417,
+       "K_mid": 3.0
+      },
+      "4->6": {
+       "p_eff": 10.480339435401294,
+       "K_mid": 5.0
+      },
+      "6->8": {
+       "p_eff": 14.38389057204004,
+       "K_mid": 7.0
+      },
+      "8->12": {
+       "p_eff": 20.183769307732,
+       "K_mid": 10.0
+      },
+      "12->16": {
+       "p_eff": 28.26217756376145,
+       "K_mid": 14.0
+      },
+      "16->24": {
+       "p_eff": 30.446649415197182,
+       "K_mid": 20.0
+      }
+     },
+     "monotone_increase_above_K_5": true,
+     "p_eff_at_largest_K": 30.446649415197182,
+     "reading": "a fixed power law would give a constant p_eff; here p_eff grows with K, which is the operational meaning of 'smaller than any power'. The comparison is made this way because a single value of K cannot separate an exponential from a power with a large exponent"
+    }
+   }
+  },
+  "H3_the_series_stays_asymptotic": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "optimal_order": {
+     "K=2": 0,
+     "K=4": 2,
+     "K=6": 6,
+     "K=8": 10,
+     "K=12": 18,
+     "K=16": 26,
+     "K=24": 28
+    },
+    "reading": "the optimal order stays finite and the terms grow afterwards: adding orders beyond the optimal one makes the truncation worse, which is what 'asymptotic' means"
+   }
+  },
+  "H4_the_constructed_states_are_wronskian_normalised_and_positive": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "wronskian": {
+     "order_2": 3.3306690738754696e-16,
+     "order_4": 2.220446049250313e-16
+    },
+    "positivity": {
+     "order_2": {
+      "min_W": 2.924768086857533,
+      "all_positive": true,
+      "fraction_positive": 1.0
+     },
+     "order_4": {
+      "min_W": 2.906754836118253,
+      "all_positive": true,
+      "fraction_positive": 1.0
+     }
+    }
+   }
+  },
+  "H5_the_background_record_carries_four_derivatives": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "max_representable_derivative_order": 4,
+    "verdict": {
+     "order_1": {
+      "degree_9_vs_11_relative_change": 3.2890314552610306e-09,
+      "representable": true
+     },
+     "order_2": {
+      "degree_9_vs_11_relative_change": 5.439759630062911e-07,
+      "representable": true
+     },
+     "order_3": {
+      "degree_9_vs_11_relative_change": 0.001038825797764519,
+      "representable": true
+     },
+     "order_4": {
+      "degree_9_vs_11_relative_change": 0.006730838613811235,
+      "representable": true
+     },
+     "order_5": {
+      "degree_9_vs_11_relative_change": 0.5294282348287265,
+      "representable": false
+     },
+     "order_6": {
+      "degree_9_vs_11_relative_change": 0.10105951232780022,
+      "representable": false
+     },
+     "order_7": {
+      "degree_9_vs_11_relative_change": 0.6475601490979829,
+      "representable": false
+     },
+     "order_8": {
+      "degree_9_vs_11_relative_change": 0.30870786372176146,
+      "representable": false
+     }
+    },
+    "reading": "this is why the numerical state on the physical background is order-4-plus and why F24-D2 is a representation limit rather than an algebra limit"
+   }
+  },
+  "H6_no_finite_mode_test_is_presented_as_a_proof": {
+   "pass": true,
+   "kind": "statement",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "statement": "the mode sums verify numbers; the theorem verifies structure. The package keeps the two apart in every table"
+   }
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [],
+ "generated_utc": "2026-12-26T21:58:44Z",
+ "git_head_at_generation": "55668f07e88dc146673e8d9e011117c0bd94ac4b",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "evidence_sha256": {
+  "raw_json": "13d6db803308a0b63d6669598edbccb1388275395d334825dc8dad29f91894d6"
+ }
+}

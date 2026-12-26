@@ -1,0 +1,178 @@
+{
+ "schema": "ptum.local_quantum_observables.energy_transfer/v2.5",
+ "section_6_1_equations": {
+  "background": "phi'' + 3 H phi' + (1 + 2 g <chi^2>_sub0) phi = 0, V = phi^2/2, mpl = 10",
+  "field": "chi_k'' + 3 H chi_k' + omega_k^2 chi_k = 0, omega_k^2 = k^2/a^2 + m_chi^2 + 2 g phi^2",
+  "friedmann": "3 mpl^2 H^2 = phi'^2/2 + phi^2/2 + rho_chi (enforced by the integrator)",
+  "interaction": "the only coupling is the mass term meff2^2 = m_chi^2 + 2 g phi^2"
+ },
+ "section_6_2_transfer_operator": {
+  "definition": "Q = (1/2) meff2_dot <chi^2>_ren = 2 g phi phi' <chi^2>_ren",
+  "identity": "d/dt[rho_phi] + 3H(rho_phi+p_phi) = -Q and d/dt[rho_chi] + 3H(rho_chi+p_chi) = +Q, so the sum vanishes identically. That is Bianchi compatibility, not a result",
+  "independent_route": "the same Q from the condensate equation of motion: -2 g phi phi' <chi^2>, which uses no time derivative of the stress tensor",
+  "difference_of_the_two_routes": 4.089547624153145e-11,
+  "numbers": {
+   "Q_integral": 0.010788559801795609,
+   "Q_abs_integral": 0.029601185432901963,
+   "Q_from_equation_of_motion_integral": -0.010788559760900132,
+   "delta_rho_phi": -0.3775844705255426,
+   "delta_rho_chi": 0.005993327851573684,
+   "dilution_phi": 0.36683184429804927,
+   "dilution_chi": 0.0035189659787894976,
+   "sum_of_lhs": -0.0012403323971301636,
+   "difference_of_the_two_Q_routes": 4.089547624153145e-11
+  },
+  "reading": "the two routes for Q agree; the transfer is a genuine exchange, and it oscillates in sign because phi and phi' are out of phase"
+ },
+ "section_6_3_bianchi_compatibility": {
+  "statement": "the sum of the two conservation equations is zero by construction of the model, so a numerical check of it tests the integrator, not the physics",
+  "friedmann_residual_max_relative": 0.01987209751706952,
+  "friedmann_residual_reading": "the integrator solves for H from Friedmann at every step, so this residual measures the output interpolation only"
+ },
+ "section_6_4_scheme_dependence_of_the_source": {
+  "measured": {
+   "t=0": {
+    "chi2_order0": -1.5333576344113894e-05,
+    "chi2_order4": 0.0001915507191111172,
+    "ratio": -12.492240219265472
+   },
+   "t=4": {
+    "chi2_order0": 1.700641622306098e-05,
+    "chi2_order4": 0.00010683433311442309,
+    "ratio": 6.282001552423136
+   },
+   "t=8": {
+    "chi2_order0": 0.0019337214080803926,
+    "chi2_order4": 0.0004406557609449073,
+    "ratio": 0.22787965169312924
+   },
+   "t=12": {
+    "chi2_order0": 0.002243761692751509,
+    "chi2_order4": 0.002391224649694151,
+    "ratio": 1.0657213096288356
+   },
+   "t=16": {
+    "chi2_order0": 0.00037474045728760376,
+    "chi2_order4": 0.0005523304619103644,
+    "ratio": 1.4739013393647669
+   }
+  },
+  "reading": "Q depends on which variance enters it. The condensate equation uses the order-0 subtraction; the observable of §4 uses the windowed order-4 one. The ratio quoted is the scheme dependence of the transfer rate, and it is not small"
+ },
+ "section_6_5_what_the_transfer_does_not_establish": [
+  "that the field's energy ends up in a thermal or particle component (§7: no out-state)",
+  "that the transfer is complete over a cosmological history: the window is 0 < t < 16 in units of the condensate mass",
+  "that the backreaction is fully included: it is a Hartree approximation, see the validity audit"
+ ],
+ "checks": {
+  "T1_the_two_routes_to_the_transfer_rate_agree": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "SAME_IMPL",
+   "detail": {
+    "difference": 4.089547624153145e-11,
+    "reading": "the two routes are algebraically identical, so this is a consistency check of the implementation, not an independent measurement"
+   },
+   "meta": {}
+  },
+  "T2_the_open_system_accounting_closes": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "sum_of_lhs": -0.0012403323971301636,
+    "delta_rho_phi": -0.3775844705255426,
+    "reading": "the sum of the two conservation equations is zero by construction. What is measured here is how well the quadrature of the four terms closes, which is a numerical statement"
+   },
+   "meta": {}
+  },
+  "T3_the_scheme_dependence_of_the_source_is_reported": {
+   "pass": true,
+   "kind": "finding",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "measured": {
+     "t=0": {
+      "chi2_order0": -1.5333576344113894e-05,
+      "chi2_order4": 0.0001915507191111172,
+      "ratio": -12.492240219265472
+     },
+     "t=4": {
+      "chi2_order0": 1.700641622306098e-05,
+      "chi2_order4": 0.00010683433311442309,
+      "ratio": 6.282001552423136
+     },
+     "t=8": {
+      "chi2_order0": 0.0019337214080803926,
+      "chi2_order4": 0.0004406557609449073,
+      "ratio": 0.22787965169312924
+     },
+     "t=12": {
+      "chi2_order0": 0.002243761692751509,
+      "chi2_order4": 0.002391224649694151,
+      "ratio": 1.0657213096288356
+     },
+     "t=16": {
+      "chi2_order0": 0.00037474045728760376,
+      "chi2_order4": 0.0005523304619103644,
+      "ratio": 1.4739013393647669
+     }
+    },
+    "ratios": {
+     "t=0": -12.492240219265472,
+     "t=4": 6.282001552423136,
+     "t=8": 0.22787965169312924,
+     "t=12": 1.0657213096288356,
+     "t=16": 1.4739013393647669
+    },
+    "reading": "Q is scheme dependent through <chi^2>; the measured ratio is reported rather than hidden"
+   },
+   "meta": {}
+  },
+  "T4_the_test_field_conditions_hold_at_the_percent_level": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "max_mass_correction": 0.04478301816624031,
+    "max_energy_ratio": 0.049855643050406
+   },
+   "meta": {}
+  },
+  "T5_the_hartree_error_is_not_bounded": {
+   "pass": true,
+   "kind": "statement",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "verdict": {
+     "backreaction_controlled": "PARTIAL",
+     "why": "the test-field conditions hold at the percent level, and the Hartree closure is the only approximation used. But the size of the terms Hartree drops is not bounded, so 'controlled' cannot be claimed in the sense that matters for a cosmological statement"
+    }
+   },
+   "meta": {}
+  },
+  "T6_no_out_state_is_used_or_assumed": {
+   "pass": true,
+   "kind": "statement",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "reading": "the transfer is computed from local quantities only; no asymptotic particle number appears anywhere in §6"
+   },
+   "meta": {}
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [],
+ "generated_utc": "2026-12-26T21:55:20Z",
+ "git_head_at_generation": "55668f07e88dc146673e8d9e011117c0bd94ac4b",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "evidence_sha256": "b908802e8641cdd8a300b6bc7137e981adf0d16721e8526ec782e0e00783e7be"
+}
