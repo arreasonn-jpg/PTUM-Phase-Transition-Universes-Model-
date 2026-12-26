@@ -3860,3 +3860,10 @@ Added `generation_dependent_z2_texture_audit` in `ptum_covariant_action.py`. It 
 For a shared support entry (i,j), the ordinary and psi-dressed parity equations differ by exactly one, so they cannot both be invariant. A two-generation regression fixture with disjoint supports demonstrates that algebraic feasibility is possible when the overlap condition is absent; this is only a logical counterexample, not a phenomenologically viable flavour model. Tests also reject out-of-range, boolean, duplicate and malformed indices.
 
 The audit does not impose CKM/PMNS data, derive the Wilson matrices, include spurions or prove anomaly freedom of an extended symmetry. It does not compute the renormalized thermal bias, vacuum splitting or wall-network evolution. Gate 5 remains **NOT MET**; this update narrows an algebraic uncertainty but supplies no physical defect-removal result.
+
+
+## 2026-12-26 exact unbroken flavour-mixing graph audit
+
+Added optional `left_mixing_edges` to the generation-dependent binary-charge audit. Every caller-supplied nonzero left-handed mixing entry imposes equality of the two endpoint Z2 charges. A connected three-generation Q graph therefore enforces universal Q_L parity. With full-rank diagonal ordinary Yukawa support, the corresponding right-handed parities are fixed and a PTUM coefficient support entry disjoint from the Yukawa support is no longer feasible in the tested control. New regressions compare the unconstrained disjoint-support counterexample with the connected-graph result and reject malformed graphs.
+
+This is a conditional graph-theoretic selection-rule audit, not a CKM/PMNS fit. It assumes an exact unbroken Z2 and fixed non-transforming coefficients. It does not include spurions, neutrino masses, measured mixing uncertainties, Wilson matching, extended-symmetry anomalies, renormalized thermal bias or defect-network dynamics. Gate 5 remains NOT MET.
