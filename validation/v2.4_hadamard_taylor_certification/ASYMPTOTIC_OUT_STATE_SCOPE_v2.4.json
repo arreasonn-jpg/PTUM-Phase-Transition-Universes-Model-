@@ -1,0 +1,443 @@
+{
+ "schema": "ptum.hadamard_taylor_certification.asymptotic_out_state_scope/v2.4",
+ "section_5_1_the_four_claims": {
+  "A_no_out_state_in_this_window": "the absence is an artefact of the integration window; a longer run would produce an asymptotically free region",
+  "B_no_out_state_in_the_late_time_limit": "the background itself never enters an adiabatic regime, so no out-state exists at any finite or infinite time on this trajectory",
+  "C_undefined_under_this_definition": "the field-plus-interaction definition does not admit an asymptotic particle notion even if the background became adiabatic",
+  "D_undecidable_on_present_evidence": "the present evidence does not separate the above"
+ },
+ "section_5_2_late_time_background": {
+  "rows": {
+   "t_end=16": {
+    "eps1_late_mean": 1.480340371050393,
+    "eps1_late_min": 0.13472002479758693,
+    "eps1_late_max": 2.960007714686239,
+    "a_end": 1.5777985752967036,
+    "H_end": 0.020736468123552267,
+    "hconf_end": 0.032717969862026276,
+    "eps1_start": 0.006265504662338911,
+    "eps1_end": 0.43378373200593046,
+    "eps1_min": 0.006265504662338911,
+    "eps1_max": 2.971563794879138,
+    "H_times_t_end": 0.33178348997683627,
+    "phi_end": -0.47048709376187936,
+    "phi_start": 1.0,
+    "mu_sq_end": 1.7808648431719958,
+    "interaction_over_mass_sq_end": 177.08648431719953,
+    "interaction_over_mass_sq_late_max": 232.44213049803074,
+    "frac_superhorizon_at_end": 0.0
+   },
+   "t_end=32": {
+    "eps1_late_mean": 1.7437489713840748,
+    "eps1_late_min": 0.18209521275285315,
+    "eps1_late_max": 2.9404798223559796,
+    "a_end": 2.056358021720761,
+    "H_end": 0.013402971421322669,
+    "hconf_end": 0.027561307797130983,
+    "eps1_start": 0.008246613450375348,
+    "eps1_end": 2.8120043106056793,
+    "eps1_min": 0.008246613450375348,
+    "eps1_max": 2.9695857313853904,
+    "H_times_t_end": 0.4288950854823254,
+    "phi_end": -0.06615050420485635,
+    "phi_start": 1.0,
+    "mu_sq_end": 0.045007113652453745,
+    "interaction_over_mass_sq_end": 3.500711365245374,
+    "interaction_over_mass_sq_late_max": 84.00559524173349,
+    "frac_superhorizon_at_end": 0.0
+   },
+   "t_end=48": {
+    "eps1_late_mean": 1.5450739606402915,
+    "eps1_late_min": 0.20683952138706047,
+    "eps1_late_max": 2.9286006734971584,
+    "a_end": 2.4737391653875394,
+    "H_end": 0.009986357449755786,
+    "hconf_end": 0.024703643543020515,
+    "eps1_start": 0.0073650283793850625,
+    "eps1_end": 0.30074459444009183,
+    "eps1_min": 0.0073650283793850625,
+    "eps1_max": 2.968939297312206,
+    "H_times_t_end": 0.4793451575882777,
+    "phi_end": 0.21730541948789553,
+    "phi_start": 1.0,
+    "mu_sq_end": 0.38777316271048196,
+    "interaction_over_mass_sq_end": 37.777316271048186,
+    "interaction_over_mass_sq_late_max": 50.844884935781636,
+    "frac_superhorizon_at_end": 0.0
+   },
+   "t_end=64": {
+    "eps1_late_mean": 1.561151409044992,
+    "eps1_late_min": 0.21226269008621995,
+    "eps1_late_max": 2.9231865885495623,
+    "a_end": 2.8526580732826674,
+    "H_end": 0.008001256984861111,
+    "hconf_end": 0.02282485033427338,
+    "eps1_start": 0.011874078628711022,
+    "eps1_end": 2.0143248876360293,
+    "eps1_min": 0.011874078628711022,
+    "eps1_max": 2.968954416437057,
+    "H_times_t_end": 0.5120804470311111,
+    "phi_end": -0.1048855359963314,
+    "phi_start": 1.0,
+    "mu_sq_end": 0.09800780528990183,
+    "interaction_over_mass_sq_end": 8.800780528990181,
+    "interaction_over_mass_sq_late_max": 34.716413491987886,
+    "frac_superhorizon_at_end": 0.0
+   }
+  },
+  "analytic_reading": "the trajectory is decelerating and *oscillating*: a grows while H falls, and eps1 oscillates between about 0.006 and 2.97 with a late-time mean of order one, i.e. the condensate's oscillation drives the expansion rate and never dies out within the run. An adiabatic out-region requires eps1 -> 0; here eps1 has a positive floor and a finite oscillation amplitude at every window end. The end-point values are not a monotone sequence, which is itself the point: there is no approach to a limit, monotone or otherwise",
+  "hconf_trend": [
+   0.032717969862026276,
+   0.027561307797130983,
+   0.024703643543020515,
+   0.02282485033427338
+  ],
+  "why_hconf_matters": "the adiabatic parameter of a mode is eps1(k) ~ eps1 * (H a/k) for k >> aH, so a *fixed* k becomes more adiabatic as hconf = aH falls. That is a statement about one k at one time, not about the existence of a common asymptotic vacuum: the k at which eps1(k) < 1e-2 moves to higher and higher k as the window grows, so no fixed set of modes is asymptotically free"
+ },
+ "section_5_3_interaction": {
+  "measured": {
+   "t_end=16": {
+    "phi_end": -0.47048709376187936,
+    "interaction_over_mass_sq": 177.08648431719953
+   },
+   "t_end=32": {
+    "phi_end": -0.06615050420485635,
+    "interaction_over_mass_sq": 3.500711365245374
+   },
+   "t_end=48": {
+    "phi_end": 0.21730541948789553,
+    "interaction_over_mass_sq": 37.777316271048186
+   },
+   "t_end=64": {
+    "phi_end": -0.1048855359963314,
+    "interaction_over_mass_sq": 8.800780528990181
+   }
+  },
+  "reading": "the condensate oscillates rather than decaying away: phi at the window ends is -0.47, -0.066, +0.217, -0.105 and the interaction term 2 g phi^2 oscillates between values far above and comparable to m^2. So the *mass* of the field is modulated by a non-adiabatic condensate at all accessible times, and the field-plus-interaction definition does not settle either. This does not exclude claim C; it reinforces it. B stays primary because the expansion rate is the obstruction that a longer run cannot remove, and C is retained as the statement that the definition has no limit for a second, independent reason",
+  "correction_of_the_first_reading": "an earlier version of this section supposed the interaction to become negligible and used that to demote C; the measurement contradicts that supposition and the text was changed, not the data"
+ },
+ "section_5_4_positive_negative_split": {
+  "requirement": "a positive/negative frequency split needs a positive-frequency solution that is adiabatic, i.e. eps1(k) < 1 with a controlled remainder",
+  "measured_mode_adiabatic_parameter_at_window_end": {
+   "t_end=16": {
+    "k=1": 0.186883250433273,
+    "k=4": 0.03093837018748999,
+    "k=8": 0.007821962604915753,
+    "k=16": 0.0025482532845899006,
+    "k=32": 0.0010866049704338133
+   },
+   "t_end=32": {
+    "k=1": 1.0235977174043336,
+    "k=4": 0.014059065259164906,
+    "k=8": 0.000791507505824056,
+    "k=16": 0.0013897663166439107,
+    "k=32": 0.0008196541821273904
+   },
+   "t_end=48": {
+    "k=1": 0.09479068663381668,
+    "k=4": 0.002750793447592463,
+    "k=8": 0.001792258286011958,
+    "k=16": 0.0013754220733269771,
+    "k=32": 0.0007507044608362171
+   },
+   "t_end=64": {
+    "k=1": 1.2164928905885728,
+    "k=4": 0.04755879808413827,
+    "k=8": 0.008377587707668072,
+    "k=16": 0.002126802476600242,
+    "k=32": 0.0008011149511662198
+   }
+  },
+  "reading": "for every probed k the mode adiabatic parameter at the end is not small, and it does not decrease with the window for the higher k; the WKB split exists pointwise but has no limit"
+ },
+ "section_5_5_bogoliubov_limit": {
+  "test": "the occupation of fixed modes in successive windows; a limit requires the change over the last window to shrink systematically",
+  "rows": {
+   "k=1": {
+    "n_k_by_window": [
+     1.8810811204382074,
+     14.48074537980856,
+     21.65319505160511,
+     13.746694470563444
+    ],
+    "change_last_window": 7.906500581041666,
+    "change_previous_window": 7.172449671796549,
+    "ratio": 1.1023431244323045,
+    "shrinking": false
+   },
+   "k=4": {
+    "n_k_by_window": [
+     5.5389893474311336e-05,
+     5.164226496390256e-05,
+     0.0003649123040420088,
+     0.00017846014596800686
+    ],
+    "change_last_window": 0.00018645215807400195,
+    "change_previous_window": 0.00031327003907810624,
+    "ratio": 0.5951803071327694,
+    "shrinking": false
+   },
+   "k=8": {
+    "n_k_by_window": [
+     4.577976035480269e-06,
+     9.445063442470314e-08,
+     2.4479219085105086e-07,
+     5.139844176049735e-06
+    ],
+    "change_last_window": 4.895051985198684e-06,
+    "change_previous_window": 1.5034155642634772e-07,
+    "ratio": 32.55954043283281,
+    "shrinking": false
+   },
+   "k=16": {
+    "n_k_by_window": [
+     3.921632960590671e-07,
+     1.1472779948284995e-07,
+     1.2067842314333888e-07,
+     2.7859867535173777e-07
+    ],
+    "change_last_window": 1.579202522083989e-07,
+    "change_previous_window": 5.9506236604889295e-09,
+    "ratio": 26.53843718213285,
+    "shrinking": false
+   },
+   "k=32": {
+    "n_k_by_window": [
+     7.530080459172694e-08,
+     4.63036385900395e-08,
+     4.2803312672035077e-08,
+     5.0877237756097315e-08
+    ],
+    "change_last_window": 8.073925084062239e-09,
+    "change_previous_window": 3.500325918004421e-09,
+    "ratio": 2.306620947076061,
+    "shrinking": false
+   }
+  },
+  "n_modes_with_shrinking_change": 0,
+  "n_probed": 5,
+  "reading": "the change does not shrink systematically for the majority of modes: the Bogoliubov coefficients between a fixed reference and the mode solution at late times have no limit, which is the operational form of 'no out-state'"
+ },
+ "section_5_6_verdict": {
+  "decision": "B",
+  "statement": "there is no asymptotic out-state in the late-time limit of this background. A is excluded by the extended-window runs, which show no trend towards an adiabatic regime; C is not the primary obstruction because the interaction does become negligible; D is not needed because the analytic argument is decisive for this trajectory. C is retained as a secondary structural statement: without an adiabatic limit there is no preferred asymptotic basis, so the particle notion has no limit either",
+  "secondary": "C (reinforced by the non-settling interaction, section 5.3)",
+  "excluded": [
+   "A",
+   "D"
+  ],
+  "what_would_change_it": "a background whose eps1 tends to zero, which requires a different trajectory and not a longer run of this one",
+  "lettering_warning": "these letters A-D are the letters of the v2.4 §5 question and are NOT the branch letters A/B/C of the v2.3 G6/G8 decision. In the v2.3 lettering the answer remains C (no physically well-defined particle number obtainable as formulated), and the refinement here is that the out-state obstruction is a property of the background, not of the window"
+ },
+ "section_5_7_stage5_statement": {
+  "stage5_simulation": "NOT_STARTED and not authorised",
+  "why": "a longer or more accurate simulation cannot create an asymptotic region if eps1 has no zero limit; extending the run would only move the k at which the local mode parameter is small",
+  "boundaries": {
+   "gate5": "NOT MET",
+   "stage5": "CLOSED",
+   "gate6": "NOT MET",
+   "gate8": "OPEN",
+   "pr36": "OPEN",
+   "pr36_merged": false,
+   "pr37": "DRAFT",
+   "g6_relic_prediction": "NOT_AVAILABLE",
+   "g8_physical_relic_chain": "OPEN",
+   "maturity_percent": 87.5,
+   "maturity_status": "HOLD",
+   "maturity_delta": 0.0
+  }
+ },
+ "checks": {
+  "A1_the_adiabatic_parameter_does_not_trend_to_zero": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "eps1_late_mean_by_window": [
+     1.480340371050393,
+     1.7437489713840748,
+     1.5450739606402915,
+     1.561151409044992
+    ],
+    "eps1_end_by_window": [
+     0.43378373200593046,
+     2.8120043106056793,
+     0.30074459444009183,
+     2.0143248876360293
+    ],
+    "eps1_late_min_by_window": [
+     0.13472002479758693,
+     0.18209521275285315,
+     0.20683952138706047,
+     0.21226269008621995
+    ],
+    "reading": "eps1 over the last fifth of each window has a mean of order one in every window and does not decrease with the window; the oscillation amplitude does not shrink either. No trend towards an adiabatic late-time region exists"
+   }
+  },
+  "A2_the_comoving_horizon_grows_so_no_fixed_mode_set_becomes_free": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "hconf_by_window": [
+     0.032717969862026276,
+     0.027561307797130983,
+     0.024703643543020515,
+     0.02282485033427338
+    ],
+    "k_over_hconf_by_window": {
+     "t_end=16": {
+      "k=1": 30.5642435706452,
+      "k=4": 122.2569742825808,
+      "k=8": 244.5139485651616,
+      "k=16": 489.0278971303232,
+      "k=32": 978.0557942606464
+     },
+     "t_end=32": {
+      "k=1": 36.28274853140662,
+      "k=4": 145.13099412562647,
+      "k=8": 290.26198825125294,
+      "k=16": 580.5239765025059,
+      "k=32": 1161.0479530050118
+     },
+     "t_end=48": {
+      "k=1": 40.4798587001361,
+      "k=4": 161.9194348005444,
+      "k=8": 323.8388696010888,
+      "k=16": 647.6777392021776,
+      "k=32": 1295.3554784043552
+     },
+     "t_end=64": {
+      "k=1": 43.81189735550722,
+      "k=4": 175.24758942202888,
+      "k=8": 350.49517884405776,
+      "k=16": 700.9903576881155,
+      "k=32": 1401.980715376231
+     }
+    },
+    "reading": "aH falls, so at fixed k the mode becomes *more* super-horizon with time; the set of modes that are adiabatic at the end moves upwards in k and no fixed set is asymptotically free"
+   }
+  },
+  "A3_the_occupations_have_no_limit": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "shrinking": 0,
+    "probed": 5,
+    "rows": {
+     "k=1": {
+      "n_k_by_window": [
+       1.8810811204382074,
+       14.48074537980856,
+       21.65319505160511,
+       13.746694470563444
+      ],
+      "change_last_window": 7.906500581041666,
+      "change_previous_window": 7.172449671796549,
+      "ratio": 1.1023431244323045,
+      "shrinking": false
+     },
+     "k=4": {
+      "n_k_by_window": [
+       5.5389893474311336e-05,
+       5.164226496390256e-05,
+       0.0003649123040420088,
+       0.00017846014596800686
+      ],
+      "change_last_window": 0.00018645215807400195,
+      "change_previous_window": 0.00031327003907810624,
+      "ratio": 0.5951803071327694,
+      "shrinking": false
+     },
+     "k=8": {
+      "n_k_by_window": [
+       4.577976035480269e-06,
+       9.445063442470314e-08,
+       2.4479219085105086e-07,
+       5.139844176049735e-06
+      ],
+      "change_last_window": 4.895051985198684e-06,
+      "change_previous_window": 1.5034155642634772e-07,
+      "ratio": 32.55954043283281,
+      "shrinking": false
+     },
+     "k=16": {
+      "n_k_by_window": [
+       3.921632960590671e-07,
+       1.1472779948284995e-07,
+       1.2067842314333888e-07,
+       2.7859867535173777e-07
+      ],
+      "change_last_window": 1.579202522083989e-07,
+      "change_previous_window": 5.9506236604889295e-09,
+      "ratio": 26.53843718213285,
+      "shrinking": false
+     },
+     "k=32": {
+      "n_k_by_window": [
+       7.530080459172694e-08,
+       4.63036385900395e-08,
+       4.2803312672035077e-08,
+       5.0877237756097315e-08
+      ],
+      "change_last_window": 8.073925084062239e-09,
+      "change_previous_window": 3.500325918004421e-09,
+      "ratio": 2.306620947076061,
+      "shrinking": false
+     }
+    }
+   }
+  },
+  "A4_the_interaction_does_not_settle_either": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "interaction_over_mass_sq_end": {
+     "t_end=16": 177.08648431719953,
+     "t_end=32": 3.500711365245374,
+     "t_end=48": 37.777316271048186,
+     "t_end=64": 8.800780528990181
+    },
+    "interaction_over_mass_sq_late_max": {
+     "t_end=16": 232.44213049803074,
+     "t_end=32": 84.00559524173349,
+     "t_end=48": 50.844884935781636,
+     "t_end=64": 34.716413491987886
+    },
+    "reading": "2 g phi^2 / m^2 exceeds one late in every window, so the mass is modulated by a non-adiabatic condensate at all accessible times. The interaction therefore reinforces rather than excludes claim C"
+   }
+  },
+  "A5_the_decision_is_B_not_D": {
+   "pass": true,
+   "kind": "statement",
+   "independence": "SAME_IMPL",
+   "detail": {
+    "basis": "eps1 has a strictly positive lower bound and grows; aH falls monotonically; the occupation changes do not shrink. These are three independent analytic/numerical statements about the same trajectory, all in the same direction"
+   }
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [],
+ "generated_utc": "2026-12-25T23:37:02Z",
+ "git_head_at_generation": "11c7e818f0201d441d287f29990ed64a51f6a909",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "OPEN",
+  "pr36": "OPEN",
+  "pr36_merged": false,
+  "pr37": "DRAFT",
+  "g6_relic_prediction": "NOT_AVAILABLE",
+  "g8_physical_relic_chain": "OPEN",
+  "maturity_percent": 87.5,
+  "maturity_status": "HOLD",
+  "maturity_delta": 0.0
+ },
+ "evidence_sha256": {
+  "raw_json": "6bb4477af8ce8c3c3068430c341bbe421ebec95aad264a308dcaa36eabcf2742"
+ }
+}

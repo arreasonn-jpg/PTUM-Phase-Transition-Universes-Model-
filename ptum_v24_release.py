@@ -491,6 +491,14 @@ def write_report_md(art: dict, integrity: dict) -> str:
     return sha256(path)
 
 
+def tracked_files() -> set[str]:
+    import subprocess
+    out = subprocess.run(["git", "ls-files", "validation/v2.4_hadamard_taylor_certification"],
+                         cwd=PACKAGE.parent.parent, capture_output=True, text=True)
+    prefix = "validation/v2.4_hadamard_taylor_certification/"
+    return {p[len(prefix):] for p in out.stdout.split() if p.startswith(prefix)}
+
+
 def main() -> int:
     suite_path = PACKAGE / "raw" / "suite_v24.json"
     suite = json.loads(suite_path.read_text()) if suite_path.exists() else {}
@@ -527,6 +535,11 @@ def main() -> int:
         "documents": {"HADAMARD_PARAMETRIX_CERTIFICATION_v2.4.md": doc_a,
                       "PTUM_HADAMARD_CERTIFICATION_REPORT_v2.4.md": doc_c,
                       "REGRESSION_AND_CI_v2.4.md": doc_b},
+        "git_tracking": {
+            "note": "the v2.1 trap: .gitignore line 40 swallowed every *.json, so an evidence file could "
+                    "exist on disk and never reach a checkout",
+            "untracked_files": sorted({f["path"] for f in files} - tracked_files()),
+        },
         "manifest_digest_of_hashes": hashlib.sha256(
             json.dumps([{"path": f["path"], "sha256": f["sha256"]} for f in files],
                        sort_keys=True).encode()).hexdigest(),

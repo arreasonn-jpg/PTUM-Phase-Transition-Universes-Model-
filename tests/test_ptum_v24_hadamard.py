@@ -15,6 +15,7 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+import subprocess
 from pathlib import Path
 
 import numpy as np
@@ -206,6 +207,21 @@ def test_manifest_hashes_are_current() -> None:
         if not target.is_file() or sha256_file(target) != row["sha256"]:
             bad.append(row["path"])
     assert not bad, bad
+
+
+def test_every_manifest_file_is_tracked_by_git() -> None:
+    """BOOKKEEPING — the v2.1 trap: `.gitignore` line 40 swallows `*.json`, so an evidence file can
+    exist on disk, be hashed by the manifest and still never reach a checkout. Every file the
+    manifest lists must be tracked."""
+    man = load("SHA256_MANIFEST_v2.4.json")
+    listed = {row["path"] for row in man["files"]}
+    tracked = set(subprocess.run(
+        ["git", "ls-files", "validation/v2.4_hadamard_taylor_certification"],
+        cwd=ROOT, capture_output=True, text=True, check=True).stdout.split())
+    prefix = "validation/v2.4_hadamard_taylor_certification/"
+    tracked_rel = {p[len(prefix):] for p in tracked if p.startswith(prefix)}
+    missing = sorted(listed - tracked_rel)
+    assert not missing, f"manifest files not tracked by git: {missing}"
 
 
 def test_sealed_packages_untouched() -> None:

@@ -1,0 +1,120 @@
+{
+ "schema": "ptum.hadamard_taylor_certification.manifest/v2.4",
+ "generated_utc": "2026-12-26T00:14:29Z",
+ "git_head_at_generation": "5d280e835784b92436505cabaa14d5d136a11d96",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "package_root": "validation/v2.4_hadamard_taylor_certification",
+ "algorithm": "sha256 over raw bytes",
+ "files": [
+  {
+   "path": "ASYMPTOTIC_OUT_STATE_SCOPE_v2.4.json",
+   "bytes": 16824,
+   "sha256": "a8b2108d7b1fca535caa9902aba429a78639bb0a31c9fa9b5b46afad8ea896e6"
+  },
+  {
+   "path": "ENDPOINT_PRODUCTION_DECOMPOSITION_v2.4.json",
+   "bytes": 14901,
+   "sha256": "545e0f5835fd988f1e9849122e36fe81d88631166bfc459e228638c7fc3b3aec"
+  },
+  {
+   "path": "G6_G8_PHYSICAL_STATUS_v2.4.json",
+   "bytes": 9217,
+   "sha256": "e6bb4277c6a6fd093fbf6bfd1039d52c583e9b347c945e3a3d48e6348b61d30c"
+  },
+  {
+   "path": "HADAMARD_PARAMETRIX_CERTIFICATION_v2.4.md",
+   "bytes": 6863,
+   "sha256": "6742f26c45ee443bfc02405e0173594625561bdf604cf972d35d9bfa2882cd56"
+  },
+  {
+   "path": "INITIAL_STATE_HADAMARD_CLASSIFICATION_v2.4.json",
+   "bytes": 46217,
+   "sha256": "532f38d7924003541cd5cbfe93a3b9a6f0857962937e836a51136024ffc7a9ec"
+  },
+  {
+   "path": "PTUM_HADAMARD_CERTIFICATION_REPORT_v2.4.md",
+   "bytes": 8281,
+   "sha256": "a15e69bf9e4d3780d4f158a91630ffd217f9921509664c7a4dfe1002651e5ca8"
+  },
+  {
+   "path": "REGRESSION_AND_CI_v2.4.md",
+   "bytes": 1193,
+   "sha256": "52da33e730f2428643c80d072364218f317bb09b6c6eac598edca9b98dd8bb2b"
+  },
+  {
+   "path": "RENORMALIZED_ENERGY_CHANNEL_AUDIT_v2.4.json",
+   "bytes": 31035,
+   "sha256": "dbaad146caa76640ba1496c6f012c43187a847133664fa5435cfee961c6f2724"
+  },
+  {
+   "path": "TAYLOR_ALGEBRA_BLAST_RADIUS_v2.4.json",
+   "bytes": 37019,
+   "sha256": "f475475602150a60405fbfea9fceb373c2ed1f845124f2fc83f360870271fcfb"
+  },
+  {
+   "path": "raw/channels_raw.json",
+   "bytes": 28673,
+   "sha256": "0d98053683ca830d62fc73f9b790bac81cf5aec5d6a5c21d702f2917b939e172"
+  },
+  {
+   "path": "raw/parametrix_raw.json",
+   "bytes": 810332,
+   "sha256": "c03c2400c9c367e1b7f8a6066f7f92b3255863a5c139be89598b37bf29dfcd99"
+  },
+  {
+   "path": "raw/scope_raw.json",
+   "bytes": 14331,
+   "sha256": "6bb4477af8ce8c3c3068430c341bbe421ebec95aad264a308dcaa36eabcf2742"
+  },
+  {
+   "path": "raw/suite_v24.json",
+   "bytes": 564,
+   "sha256": "51459b4ab7f46c80fdb52ad3489f2bcb92d3d7ad1a9f3b3a8d49a9746e0dff9d"
+  },
+  {
+   "path": "raw/taylor_raw.json",
+   "bytes": 36912,
+   "sha256": "e4c4e0aa6487d690512e6d046abbf746678f9e68c555df9e9bdb767db9371277"
+  }
+ ],
+ "file_count": 14,
+ "v21_package_integrity": {
+  "manifest_present": true,
+  "files_checked": 36,
+  "mismatches": [],
+  "untouched": true
+ },
+ "v22_package_integrity": {
+  "manifest_present": true,
+  "files_checked": 16,
+  "mismatches": [],
+  "manifest_digest_of_hashes": "8680509ecdcd1c017b7c33d0742d9d10b2267b31217fac974988cc111739f376",
+  "digest_prefix_ok": true,
+  "untouched": true
+ },
+ "v23_package_integrity": {
+  "manifest_present": true,
+  "files_checked": 10,
+  "mismatches": [],
+  "manifest_digest_of_hashes": "9231e299d48ef5febbb437c13bdd1eb118105a06cd80ba8f3c31c84022d7331b",
+  "digest_prefix_ok": true,
+  "untouched": true
+ },
+ "documents": {
+  "HADAMARD_PARAMETRIX_CERTIFICATION_v2.4.md": "6742f26c45ee443bfc02405e0173594625561bdf604cf972d35d9bfa2882cd56",
+  "PTUM_HADAMARD_CERTIFICATION_REPORT_v2.4.md": "a15e69bf9e4d3780d4f158a91630ffd217f9921509664c7a4dfe1002651e5ca8",
+  "REGRESSION_AND_CI_v2.4.md": "52da33e730f2428643c80d072364218f317bb09b6c6eac598edca9b98dd8bb2b"
+ },
+ "git_tracking": {
+  "note": "the v2.1 trap: .gitignore line 40 swallowed every *.json, so an evidence file could exist on disk and never reach a checkout",
+  "untracked_files": []
+ },
+ "manifest_digest_of_hashes": "a5cd4bc56c0ac67a3bb1953d4063a882a49cdbafab995dda1434074b66a799a2"
+}

@@ -1,16 +1,16 @@
 # PTUM v2.4 — regression and CI
 
-Generated 2026-12-25T23:58:04Z at commit `2effed9cb66fe79d1d8f8787392e0fa21e9f1229`.
+Generated 2026-12-26T00:14:29Z at commit `5d280e835784b92436505cabaa14d5d136a11d96`.
 
 ## Local suite
 
 | item | value |
 | --- | --- |
-| tests collected | 589 |
-| passed | 588 |
+| tests collected | 590 |
+| passed | 589 |
 | skipped | 1 |
 | failed | 0 |
-| v2.4 tests | 16 |
+| v2.4 tests | 17 |
 
 The test count is bookkeeping. It is not a source of maturity credit and it is not evidence
 for any physical statement; see §10 of the report.
