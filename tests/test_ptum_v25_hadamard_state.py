@@ -234,11 +234,15 @@ def test_the_manifest_digest_is_the_digest_of_the_hashes():
 def test_every_manifest_file_is_tracked_by_git():
     """The v2.1 trap: an evidence file that exists on disk but never reaches a checkout."""
     man = load(MANIFEST)
-    out = subprocess.run(["git", "ls-files", str(V25)], cwd=ROOT, capture_output=True, text=True)
-    tracked = {p[len(str(V25)) + 1:] for p in out.stdout.split() if p.startswith(str(V25) + "/")}
     listed = {row["path"] for row in man["files"]}
-    # the manifest records its own state; after a commit the list must be empty
-    assert man["git_tracking"]["untracked_files"] == sorted(listed - tracked)
+    rel_root = "validation/v2.5_local_quantum_observables"
+    tracked = set(subprocess.run(["git", "ls-files", rel_root], cwd=ROOT,
+                                 capture_output=True, text=True, check=True).stdout.split())
+    tracked_rel = {p[len(rel_root) + 1:] for p in tracked if p.startswith(rel_root + "/")}
+    missing = sorted(listed - tracked_rel)
+    assert not missing, f"manifest files not tracked by git: {missing}"
+    # the manifest records its own state; after the commit that adds the package it must be empty
+    assert man["git_tracking"]["untracked_files"] == []
 
 
 def test_the_earlier_packages_are_untouched():
