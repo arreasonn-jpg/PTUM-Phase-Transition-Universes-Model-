@@ -1,0 +1,100 @@
+{
+ "schema": "ptum.master_program.risks_and_open_decisions/v2.7.1",
+ "generated_utc": "2026-12-27T11:30:22Z",
+ "git_head_at_generation": "2a230145c5424822f2b80e66711e983b0565cfdd",
+ "risks": [
+  {
+   "id": "R1",
+   "risk": "a null P01 grid result is read as a refutation before the analytic pump bound exists",
+   "severity": "high",
+   "mitigation": "the pre-registration names the bound as a precondition and labels a null result NOT_FOUND until it exists",
+   "status": "OPEN",
+   "owner": "P01 step 2"
+  },
+  {
+   "id": "R2",
+   "risk": "the classifier thresholds were already used on the published grid, so a reader may call the pre-registration post-hoc",
+   "severity": "medium",
+   "mitigation": "the thresholds are declared as pre-existing code conventions with their source line, and the campaign's control arm is the published grid verbatim so that any change is a visible regression",
+   "status": "DECLARED",
+   "owner": "pre-registration §10"
+  },
+  {
+   "id": "R3",
+   "risk": "the gate-7 no-go may make H1 false by construction; the scan would then be a confirmation of a known result rather than a test",
+   "severity": "medium",
+   "mitigation": "the no-go is registered as a negative control (C5) and the hypothesis is stated in the form that the no-go denies (zero seed, coupling pump). If the no-go holds, the campaign's output is the quantitative bound, which is a result",
+   "status": "ACCEPTED",
+   "owner": "P01"
+  },
+  {
+   "id": "R4",
+   "risk": "two independent integrators share the potential, the grid and the classifier, so 'independent validation' is weaker than it sounds",
+   "severity": "medium",
+   "mitigation": "stated explicitly in the pre-registration; no stronger claim is made",
+   "status": "DECLARED",
+   "owner": "pre-registration §13"
+  },
+  {
+   "id": "R5",
+   "risk": "the 0.05 w-band and the 10% virial band were fixed by an existing script; if the campaign's cycle-average resolution is worse than 1e-3 the band's justification fails",
+   "severity": "low",
+   "mitigation": "per-row cycle counts are recorded and the band is re-checked against them",
+   "status": "OPEN",
+   "owner": "campaign run"
+  },
+  {
+   "id": "R7",
+   "risk": "the v2.7 module-census test fails on any new root module, so the next piece of work will hit it again",
+   "severity": "high",
+   "mitigation": "ERRATUM E8 states the fix (snapshot-to-snapshot, plus a delta list); this audit keeps its own code out of the root census and says so",
+   "status": "OPEN",
+   "owner": "v2.8 inventory"
+  },
+  {
+   "id": "R6",
+   "risk": "the repository's gate status can still be misread from the append-only logs (demonstrated at PTUM_CLAIM_BOUNDARY.md line 2066)",
+   "severity": "high",
+   "mitigation": "the reconciliation file is now machine-readable; the documents are not corrected here (that is P20)",
+   "status": "OPEN",
+   "owner": "P20"
+  }
+ ],
+ "open_decisions": [
+  {
+   "id": "O1",
+   "decision": "whether the analytic pump bound can be derived at all, or whether the campaign must proceed with a numerical envelope instead",
+   "needed_by": "before any NOT_FOUND may be called FALSIFIED",
+   "status": "UNRESOLVED"
+  },
+  {
+   "id": "O2",
+   "decision": "whether to extend P01 to include the bias (P03) or keep it strictly bias-free",
+   "needed_by": "pre-registration 1.1",
+   "status": "DECIDED_FOR_V1.0: bias-free"
+  },
+  {
+   "id": "O3",
+   "decision": "which of the two label vocabularies is canonical",
+   "needed_by": "before any document quotes both",
+   "status": "UNRESOLVED"
+  },
+  {
+   "id": "O4",
+   "decision": "whether P17 and P19 are restated as falsifiable problems or reclassified as programme statements",
+   "needed_by": "v2.8 inventory refresh",
+   "status": "UNRESOLVED"
+  }
+ ],
+ "unchanged_constraints": {
+  "PR36": "OPEN, not merged",
+  "PR37": "DRAFT",
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Stage-5": "CLOSED",
+  "G6_relic": "NOT_AVAILABLE",
+  "G8": "OPEN",
+  "maturity_historical": "87.5 % HOLD delta 0.0"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "schema": "ptum.master_program.evidence_ledger/v2.7.1",
+ "generated_utc": "2026-12-27T11:30:22Z",
+ "git_head_at_generation": "2a230145c5424822f2b80e66711e983b0565cfdd",
+ "entries": [
+  {
+   "package": "validation/v2.0_chain_closure",
+   "manifest": "validation/v2.0_chain_closure/SHA256_MANIFEST_v1.0.txt",
+   "manifest_sha256": "f59b58ce0784c83de1ebc8de2b2bbb8364e5ef6d653cbc5cf0228381ec35e4ae",
+   "json_artifacts": 0,
+   "verdict": null,
+   "establishes": "chain closure of the v1.x evidence",
+   "does_not_establish": "any gate promotion, any relic abundance, any observational posterior"
+  },
+  {
+   "package": "validation/v2.1_uv_solver_reconciliation",
+   "manifest": "validation/v2.1_uv_solver_reconciliation/SHA256_MANIFEST_v2.1.txt",
+   "manifest_sha256": "fe2aba659d3b62a96897dd9c983161798a6c513137857db0f2e50fe03167a3f1",
+   "json_artifacts": 10,
+   "verdict": null,
+   "establishes": "not characterised",
+   "does_not_establish": "any gate promotion, any relic abundance, any observational posterior"
+  },
+  {
+   "package": "validation/v2.2_uv_divergence_attribution",
+   "manifest": "validation/v2.2_uv_divergence_attribution/SHA256_MANIFEST_v2.2.json",
+   "manifest_sha256": "29a8fb957173e08079089af1dc10e640839932028c9f6f4be02039e112e05f1f",
+   "json_artifacts": 8,
+   "verdict": null,
+   "establishes": "not characterised",
+   "does_not_establish": "any gate promotion, any relic abundance, any observational posterior"
+  },
+  {
+   "package": "validation/v2.3_hadamard_asymptotic_observable",
+   "manifest": "validation/v2.3_hadamard_asymptotic_observable/SHA256_MANIFEST_v2.3.json",
+   "manifest_sha256": "7573e12262d29ae7325f17a0a42f7f1f35ae0e552922e6bd84a4c45697a12446",
+   "json_artifacts": 5,
+   "verdict": null,
+   "establishes": "not characterised",
+   "does_not_establish": "any gate promotion, any relic abundance, any observational posterior"
+  },
+  {
+   "package": "validation/v2.4_hadamard_taylor_certification",
+   "manifest": "validation/v2.4_hadamard_taylor_certification/SHA256_MANIFEST_v2.4.json",
+   "manifest_sha256": "331f85fdc549000281aca86b29d370836f70b1c802d576f4b635ab9c6d2b3a8e",
+   "json_artifacts": 7,
+   "verdict": null,
+   "establishes": "not characterised",
+   "does_not_establish": "any gate promotion, any relic abundance, any observational posterior"
+  },
+  {
+   "package": "validation/v2.5_local_quantum_observables",
+   "manifest": "validation/v2.5_local_quantum_observables/SHA256_MANIFEST_v2.5.json",
+   "manifest_sha256": "6e59a5fd2142424480cd4802f57eefd477d6d6a9c7f0c03f928af17fb8bd545a",
+   "json_artifacts": 7,
+   "verdict": null,
+   "establishes": "not characterised",
+   "does_not_establish": "any gate promotion, any relic abundance, any observational posterior"
+  },
+  {
+   "package": "validation/v2.6_renormalization_stability_audit",
+   "manifest": "validation/v2.6_renormalization_stability_audit/SHA256_MANIFEST_v2.6.json",
+   "manifest_sha256": "306ee5a4b4b9f51e533c158cc8aae0f69a5ffcb7d22bf1cc142439a3f36855bb",
+   "json_artifacts": 9,
+   "verdict": {
+    "file": "INVARIANCE_v2.6.json",
+    "verdict": "DEFINED_NOT_CERTIFIED"
+   },
+   "establishes": "not characterised",
+   "does_not_establish": "any gate promotion, any relic abundance, any observational posterior"
+  },
+  {
+   "package": "validation/v2.7.1_inventory_audit",
+   "manifest": "validation/v2.7.1_inventory_audit/SHA256_MANIFEST_v2.7.1.json",
+   "manifest_sha256": "e37c721d329f3fa1a558307f4de79cc14c939e822187e385b47cb16ab4f26bb0",
+   "json_artifacts": 10,
+   "verdict": null,
+   "establishes": "not characterised",
+   "does_not_establish": "any gate promotion, any relic abundance, any observational posterior"
+  },
+  {
+   "package": "validation/v2.7_master_program_inventory",
+   "manifest": "validation/v2.7_master_program_inventory/SHA256_MANIFEST_v2.7.json",
+   "manifest_sha256": "ae25069c8f627a71402f221e2ed055940a0d496291dcae3f9449127cacc1678c",
+   "json_artifacts": 4,
+   "verdict": null,
+   "establishes": "not characterised",
+   "does_not_establish": "any gate promotion, any relic abundance, any observational posterior"
+  }
+ ],
+ "reading": "one line per evidence package: what it was for, what it concluded, and what it does not establish. The ledger is the thing a reader should open before quoting any number from the repository"
+}

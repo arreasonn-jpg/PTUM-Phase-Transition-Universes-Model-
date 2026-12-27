@@ -1,0 +1,35 @@
+{
+ "schema": "ptum.master_program.p17_provenance/v2.7.1",
+ "generated_utc": "2026-12-27T11:30:22Z",
+ "git_head": "2a230145c5424822f2b80e66711e983b0565cfdd",
+ "quoted": {
+  "delta_chi2": 0.26,
+  "delta_aic": 2.26
+ },
+ "arithmetic_check": {
+  "delta_aic_minus_delta_chi2": 2.0,
+  "implies_extra_parameters": 1,
+  "consistent": true
+ },
+ "sources": [
+  {
+   "path": "PTUM_CLAIM_BOUNDARY.md",
+   "line_hint": 26,
+   "text": "Delta AIC = +2.26 (author-reported, not independently reproduced)"
+  },
+  {
+   "path": "PTUM_CLAIM_BOUNDARY.md",
+   "line_hint": 546,
+   "text": "Cobaya YAMLs and chains exist only on the author's machine, not distributed; chi2 difference is a sampled-minimum difference"
+  },
+  {
+   "path": "VERIFIED_CLAIMS.md",
+   "line_hint": 226,
+   "text": "Lowest sampled chi2 difference PTUM-LCDM +0.264 (AIC +2.264)"
+  }
+ ],
+ "chains_present_in_tree": 0,
+ "cobaya_configs_in_tree": 0,
+ "verdict": "arithmetically self-consistent and consistently documented, but not reproducible from the repository: NOT_INDEPENDENTLY_VERIFIED",
+ "permitted_use": "quote only with 'author-reported, sampled minimum, chains not public'"
+}

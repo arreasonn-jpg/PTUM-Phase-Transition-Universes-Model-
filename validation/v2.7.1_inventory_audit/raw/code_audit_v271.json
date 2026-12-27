@@ -1,0 +1,700 @@
+{
+ "modules": 113,
+ "counts": {
+  "test+evidence": 69,
+  "evidence_only": 44
+ },
+ "rows": {
+  "ptum_adiabatic_band_audit": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_adiabatic_stress": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_adiabatic_subtraction": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_bdf_tolerance_remediation_v2": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_bias_rge": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_bias_scan": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_class_cobaya_archive_audit": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_covariant_action": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_covariant_connection_check": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_de_scan_reconstruction": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_defects": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_dense_output_audit": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_domain_wall_bias": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_entropy_thermo_audit_v2": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_explicit_breaking": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_fermion_cw": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_fermion_kinetic_check": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_fisher_forecast": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_floquet": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_free_field_renormalization": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_full_grid_convergence": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_full_grid_convergence_study": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_g6_g8_bridge": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_g6_g8_transfer_v2": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_g6_uv_closure_v21": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_g6_uv_convergence_v2": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_gate2_prethreshold_audit": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_gate3_conservation_audit": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_gate5_closure": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_gate5_continuum_bias": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_gate6_preheating_3d": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_gate7_nogo_audit": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_gate9_evidence_inventory": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_hilbert_tensor_check": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_inflation_background": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_lattice_ensemble": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_lattice_subtraction": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_lattice_uv_audit": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_lattice_waterfall": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_mcmc_convergence": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_mode_occupation": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_ms_modes": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_network_diagnostics": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_network_scale_audit": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_postspinodal_occupation": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_prethreshold_convergence_audit": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_provenance_wilson_v2": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_proxy_fluid": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_qcd_scope_e2e_v2": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_quartic_counterterm": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_reheating": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_reheating_history": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_renormalization": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_renormalization_scheme": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_resonance_relic": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_scan_convergence": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_sector_currents": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_sm_charge_check": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_stress_tensor_check": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_table3_asymptotic_check": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_task1_scan": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_task1_simulation": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_thermal_history": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_twofield_lattice": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_twofield_lattice_convergence": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_twofield_lattice_smoke": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_v21_audit_chain": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v21_bdf_robustness": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v21_manifest": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v21_provenance": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v21_regen_v20": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v21_test_recon": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v22_asymptotic": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v22_background": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v22_classify": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v22_estimators": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v22_jets": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v22_lib": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_v22_manifest": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v22_reproduce": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v22_state": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v23_decision": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v23_hadamard": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v23_jets": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_v23_lib": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_v23_manifest": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v23_observables": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v23_report": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v23_reproduce": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v24_channels": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v24_lib": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_v24_parametrix": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v24_release": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v24_scope": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v24_taylor": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v25_decision": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v25_lib": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_v25_observables": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v25_release": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v25_state": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v25_transfer": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v26_lib": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_v26_recipe": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v26_release": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v26_stability": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v26_verify": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v27_analysis": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_v27_inventory": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_v2_common": {
+   "test": false,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "evidence_only"
+  },
+  "ptum_vacuum_ensemble": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_wall_annihilation": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_wall_network": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  },
+  "ptum_waterfall_modes": {
+   "test": true,
+   "evidence": true,
+   "manifest_only": false,
+   "class": "test+evidence"
+  }
+ },
+ "manifest_only_modules": [],
+ "schema_mention": 65,
+ "schema_producer": 45,
+ "note": "`schema_mention` counts modules containing the string \"schema\"; `schema_producer` counts those that also serialise JSON. The v2.7 inventory reported the former as '65 modules with a schema link', which is defensible only under the weaker reading",
+ "generated_utc": "2026-12-27T11:30:22Z",
+ "git_head": "2a230145c5424822f2b80e66711e983b0565cfdd",
+ "v27_reported": {
+  "counts": {
+   "test+artifact": 69,
+   "artifact": 44
+  },
+  "with_test": 69
+ }
+}

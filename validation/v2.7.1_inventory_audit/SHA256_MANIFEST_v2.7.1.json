@@ -1,0 +1,123 @@
+{
+ "schema": "ptum.master_program.manifest/v2.7.1",
+ "generated_utc": "2026-12-27T11:30:22Z",
+ "git_head_at_generation": "2a230145c5424822f2b80e66711e983b0565cfdd",
+ "self_excluded": "SHA256_MANIFEST_v2.7.1.json",
+ "how_to_verify": "recompute sha256 of each entry; the manifest never contains its own hash",
+ "preregistration_threshold_sha256": "fd233d2befde5952ffbc1ee9731475126bb7294c1897c057a486b8b5cdde05ef",
+ "files": {
+  "validation/v2.7.1_inventory_audit/code/ptum_v271_audit.py": {
+   "sha256": "ba5c08f3641904645494619086d7405bb6721616a1f55020a622b952ff9d6814",
+   "bytes": 55166
+  },
+  "validation/v2.7.1_inventory_audit/code/ptum_p01_prereg.py": {
+   "sha256": "29f186c7aa0ca3fcebfd15d92c2c154f257b79f26ae9aaa34cdc8a31616eb8a2",
+   "bytes": 32672
+  },
+  "tests/test_ptum_v271_audit.py": {
+   "sha256": "096d5e5ffbc2fb84f6556d12944b0ab591b0bfd0509a3568f2e900c263053131",
+   "bytes": 11265
+  },
+  "validation/v2.7.1_inventory_audit/RAPOR_v2.7.1_DENETIM.md": {
+   "sha256": "d413fceda8b02c670f39b5ffb06b7993a477109ec215cde82e5e78657ac8ac70",
+   "bytes": 13315
+  },
+  "validation/v2.7.1_inventory_audit/ERRATUM_v2.7_DENETIM.md": {
+   "sha256": "6f59031bf39aedb9e4a652d3ecf00f44ac74d7e59cefec814cd5bf8579cdb469",
+   "bytes": 8691
+  },
+  "validation/v2.7.1_inventory_audit/P01_PREREGISTRATION_v1.0.md": {
+   "sha256": "ec83577e5ddec805f1449db16a8c10b9ed7f3a9fc058ed297528613cd4c46b1e",
+   "bytes": 17522
+  },
+  "validation/v2.7.1_inventory_audit/AUDIT_FINDINGS_v2.7.1.json": {
+   "sha256": "815f55bf88d5f55aeb7101ae69d033d9ac7241da901c9d669a36ef43aae5fb58",
+   "bytes": 10100
+  },
+  "validation/v2.7.1_inventory_audit/GATE_STATUS_RECONCILIATION_v2.7.1.json": {
+   "sha256": "e5e7d345cfffe84a8dc6d7807b2300cb5da961f11dc4a4a789644c8eb925a45f",
+   "bytes": 2002
+  },
+  "validation/v2.7.1_inventory_audit/MATURITY_AXES_v2.7.1.json": {
+   "sha256": "db5a651aa78abf6ac9b328caf7ed8949dc51db37039466ca01e626ba1aeca972",
+   "bytes": 3722
+  },
+  "validation/v2.7.1_inventory_audit/EVIDENCE_LEDGER_v2.7.1.json": {
+   "sha256": "14351378b2cbaf69ee734762a3335c8665948dd7998bb4b54fd1006030758ac3",
+   "bytes": 4284
+  },
+  "validation/v2.7.1_inventory_audit/P01_PREREGISTRATION_v1.0.json": {
+   "sha256": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+   "bytes": 28437
+  },
+  "validation/v2.7.1_inventory_audit/P01_PARAMETERS_AND_ACCEPTANCE_SCHEMA.json": {
+   "sha256": "06c66776a92e6acba16879eb414e8686cad507b01facf61ad7b5f71f1f0ad159",
+   "bytes": 13727
+  },
+  "validation/v2.7.1_inventory_audit/RISKS_AND_OPEN_DECISIONS_v2.7.1.json": {
+   "sha256": "a330c690a044385d76bd115a06d02b77c8e930c4ed0bc2e5f2049ed20ef97a27",
+   "bytes": 4005
+  },
+  "validation/v2.7.1_inventory_audit/IMMUTABILITY_v2.7.1.json": {
+   "sha256": "65c88e5a60a70798eb529c2b458c8496f4dc295e53aeb0f53131b0b67c0d89f0",
+   "bytes": 1855
+  },
+  "validation/v2.7.1_inventory_audit/INVARIANCE_v2.7.1.json": {
+   "sha256": "6c60411dd4c087d133de5844717a65f3c2448639d2816fc406bc5ef12cf2541d",
+   "bytes": 958
+  },
+  "validation/v2.7.1_inventory_audit/raw/claims_audit_v271.json": {
+   "sha256": "4f1ea5bd1d92f7a84b5d94de9e380249905a2ccecb351a993bf3ecf100f57736",
+   "bytes": 2416
+  },
+  "validation/v2.7.1_inventory_audit/raw/code_audit_v271.json": {
+   "sha256": "39d63ee8e902d8203ed57a57d78118222038f43f38e823059b5f3d4e33e70be1",
+   "bytes": 14955
+  },
+  "validation/v2.7.1_inventory_audit/raw/edges_audit_v271.json": {
+   "sha256": "52cae3b8420db7a7236bc42010de5d6fe32260cdc62579844095ad77c8ee8f6a",
+   "bytes": 1078
+  },
+  "validation/v2.7.1_inventory_audit/raw/falsifiability_v271.json": {
+   "sha256": "c4226a23bb60cde4de5c64165faa00a7c36ce0b488e19e36aab4a8d48e4bff95",
+   "bytes": 5168
+  },
+  "validation/v2.7.1_inventory_audit/raw/gate_reconciliation_v271.json": {
+   "sha256": "e5e7d345cfffe84a8dc6d7807b2300cb5da961f11dc4a4a789644c8eb925a45f",
+   "bytes": 2002
+  },
+  "validation/v2.7.1_inventory_audit/raw/p17_provenance_v271.json": {
+   "sha256": "c285b018e9c67a98cad32a5d93a28718402521c7453855557a4f5dfab194a1fb",
+   "bytes": 1134
+  },
+  "validation/v2.7.1_inventory_audit/raw/pointer_support_v271.json": {
+   "sha256": "123a490a932ce7ba62ab6254dd0aadf927903d42365b2024d269f9b083881336",
+   "bytes": 7427
+  }
+ },
+ "missing": [],
+ "untracked": [
+  "tests/test_ptum_v271_audit.py",
+  "validation/v2.7.1_inventory_audit/AUDIT_FINDINGS_v2.7.1.json",
+  "validation/v2.7.1_inventory_audit/ERRATUM_v2.7_DENETIM.md",
+  "validation/v2.7.1_inventory_audit/EVIDENCE_LEDGER_v2.7.1.json",
+  "validation/v2.7.1_inventory_audit/GATE_STATUS_RECONCILIATION_v2.7.1.json",
+  "validation/v2.7.1_inventory_audit/IMMUTABILITY_v2.7.1.json",
+  "validation/v2.7.1_inventory_audit/INVARIANCE_v2.7.1.json",
+  "validation/v2.7.1_inventory_audit/MATURITY_AXES_v2.7.1.json",
+  "validation/v2.7.1_inventory_audit/P01_PARAMETERS_AND_ACCEPTANCE_SCHEMA.json",
+  "validation/v2.7.1_inventory_audit/P01_PREREGISTRATION_v1.0.json",
+  "validation/v2.7.1_inventory_audit/P01_PREREGISTRATION_v1.0.md",
+  "validation/v2.7.1_inventory_audit/RAPOR_v2.7.1_DENETIM.md",
+  "validation/v2.7.1_inventory_audit/RISKS_AND_OPEN_DECISIONS_v2.7.1.json",
+  "validation/v2.7.1_inventory_audit/code/ptum_p01_prereg.py",
+  "validation/v2.7.1_inventory_audit/code/ptum_v271_audit.py",
+  "validation/v2.7.1_inventory_audit/raw/claims_audit_v271.json",
+  "validation/v2.7.1_inventory_audit/raw/code_audit_v271.json",
+  "validation/v2.7.1_inventory_audit/raw/edges_audit_v271.json",
+  "validation/v2.7.1_inventory_audit/raw/falsifiability_v271.json",
+  "validation/v2.7.1_inventory_audit/raw/gate_reconciliation_v271.json",
+  "validation/v2.7.1_inventory_audit/raw/p17_provenance_v271.json",
+  "validation/v2.7.1_inventory_audit/raw/pointer_support_v271.json"
+ ]
+}

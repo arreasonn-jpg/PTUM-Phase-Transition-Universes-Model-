@@ -1,0 +1,134 @@
+{
+ "schema": "ptum.master_program.falsifiability/v2.7.1",
+ "generated_utc": "2026-12-27T11:30:22Z",
+ "git_head": "2a230145c5424822f2b80e66711e983b0565cfdd",
+ "problems": [
+  {
+   "id": "P01",
+   "closes_if": "a pre-registered volume scan reports a non-empty quartic-dominance region at threshold-matched scales, with the three independent diagnostics (w, Q, virial) agreeing",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P02",
+   "closes_if": "the transfer measured from the trajectory equals the action-derived current within a declared tolerance, and the quartic regime is reached with psi_init = 0",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P03",
+   "closes_if": "either a derived bias within 2 decades of the required size, or a demonstrated insensitivity of the annihilation history to the declared value",
+   "class": "FALSIFIABLE_DISJUNCTIVE",
+   "note": "the disjunction is admissible: either a derived bias or a demonstrated insensitivity would settle the question, and both are measurable"
+  },
+  {
+   "id": "P04",
+   "closes_if": "the full spatial ladder is converged (not only the fine pairs) and the annihilation history is measured, with the frozen-box reading retracted or explained",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P05",
+   "closes_if": "the renormalized stress is cutoff-independent across a decade of k_max at fixed physical volume, and the residual ambiguity is quoted as a number",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P06",
+   "closes_if": "the measured residual stops scaling with k_max and lands inside the pre-declared 5% tolerance at three cutoffs",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P07",
+   "closes_if": "the combined Phi+psi system conserves to a measured budget and the constraint closes under cutoff refinement",
+   "class": "WEAK_UNDECLARED_NUMBER",
+   "note": "restate as: the combined conservation residual is below X over the declared ladder, with X declared before the run"
+  },
+  {
+   "id": "P08",
+   "closes_if": "the growth exponent converges under k-grid, time-step and box refinement, and the unstable band is non-empty for the declared benchmark",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P09",
+   "closes_if": "the abundance converges under refinement and is reported with an error budget, produced without targeting 0.12",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P10",
+   "closes_if": "entropy is conserved across the stitching, and N_eff is predicted rather than bounded",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P11",
+   "closes_if": "the three quantities are measured with error bars on a quartic region that is not the manually seeded control",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P12",
+   "closes_if": "a non-empty parameter window has c_s^2 > 0 with bounded growth of all perturbation modes",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P13",
+   "closes_if": "the widths used in the thermal history are functions of the PTUM couplings, with the matching scale stated",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P14",
+   "closes_if": "T_reh is computed from the trajectory with no tuned thermalization efficiency, and the result is stable under EoS and rate variations",
+   "class": "WEAK_PROCESS_CLAIM",
+   "note": "restate as: T_reh varies by less than X% under the declared EoS and rate variations"
+  },
+  {
+   "id": "P15",
+   "closes_if": "the predicted Delta N_eff and the light-element yields sit inside the published bounds, with the dominant uncertainty identified",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P16",
+   "closes_if": "a third party, from a clean checkout and the published inputs, reproduces Delta chi^2 and the Delta N_fluid bound",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P17",
+   "closes_if": "a pre-registered forecast identifies an observable with detectable separation, or the inventory records that none was found",
+   "class": "NOT_FALSIFIABLE",
+   "note": "the closing condition's second branch ('or the inventory records that none was found') is always available, so it cannot fail"
+  },
+  {
+   "id": "P18",
+   "closes_if": "the conservation residual of the enlarged system converges with tolerance and time step as it does in the truncated one",
+   "class": "FALSIFIABLE",
+   "note": null
+  },
+  {
+   "id": "P19",
+   "closes_if": "either a completion is exhibited, or the framework is labelled phenomenological at the background level in every document that quotes a discharge scale",
+   "class": "NOT_FALSIFIABLE",
+   "note": "the second branch ('or the framework is labelled phenomenological') is always available"
+  },
+  {
+   "id": "P20",
+   "closes_if": "every gate status in the repository is produced by a script from artifacts, and no document can contradict it without failing CI",
+   "class": "FALSIFIABLE",
+   "note": null
+  }
+ ],
+ "counts": {
+  "WEAK_PROCESS_CLAIM": 1,
+  "FALSIFIABLE_DISJUNCTIVE": 1,
+  "NOT_FALSIFIABLE": 2,
+  "FALSIFIABLE": 15,
+  "WEAK_UNDECLARED_NUMBER": 1
+ }
+}
