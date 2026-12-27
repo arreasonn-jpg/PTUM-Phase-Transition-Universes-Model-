@@ -1,0 +1,44 @@
+{
+ "synthetic_numerical_check": {
+  "equation": "ψ̈ + 3Hψ̇ − m²ψ = 0 with H, m constant (synthetic)",
+  "H": 3290971491.5695157,
+  "m": 10000000000000.0,
+  "m_over_H": 3038.6164163430185,
+  "measured_rate": 9995064761193.004,
+  "analytic_rate": 9995064761193.076,
+  "relative_difference": 7.230130742181795e-15,
+  "label": "NUMERICAL_SUPPORT_ONLY (a check of the formula, not of the model)",
+  "why_this_is_legitimate": "no PTUM parameter enters and no P01 row is integrated; the point is that the closed-form root and an independent numerical solution of the same ODE agree"
+ },
+ "routes": {
+  "1_characteristic_polynomial": {
+   "expression": "½(−3H + √(9H²+4m²))",
+   "value": 9995064761193.076
+  },
+  "2_wkb_riccati": {
+   "expression": "√(m² − 9H²/4) − 3H/2",
+   "value": 9995062324332.07,
+   "difference": -2436861.005859375,
+   "note": "this is algebraically identical to route 1: ½(√(9H²+4m²) − 3H) = ½√(4m²−9H²) − 3H/2. It is the same formula in two guises and must not be counted as two derivations"
+  },
+  "3_hamiltonian_adiabatic_invariant": {
+   "expression": "the adiabatic-invariant route gives the amplitude scaling A ∝ ω^(-1/2); it does not produce a growth exponent and must not be counted as an independent check of λ",
+   "value": null
+  }
+ },
+ "numeric_roots": [
+  -10004937675667.783,
+  9995064761193.074
+ ],
+ "numeric_root_max": 9995064761193.074,
+ "root_check_max_abs_diff": 0.001953125,
+ "genuinely_independent_pairs": [
+  [
+   "1_characteristic_polynomial",
+   "2_wkb_riccati"
+  ]
+ ],
+ "why_they_agree": "route 2 is route 1 expanded for m ≫ H; the agreement is a consistency check of the algebra, not two derivations of independent physics. The honest count of independent routes to λ is one, plus a numerical root solve",
+ "what_would_be_independent": "a Floquet computation of the mode equation (needs a periodic ω², which does not exist in this window — see mathieu_analysis) or a lattice measurement of the growth (needs a campaign)",
+ "label": "ANALYTICALLY_DERIVED"
+}

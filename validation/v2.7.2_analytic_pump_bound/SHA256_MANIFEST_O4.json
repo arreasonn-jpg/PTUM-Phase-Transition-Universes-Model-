@@ -1,0 +1,132 @@
+{
+ "schema": "ptum.o4.manifest/v1.0",
+ "git_head_at_generation": "a6397b2cb9ed400d27d0793a1cd27acb6e4006a4",
+ "self_excluded": "SHA256_MANIFEST_O4.json",
+ "preregistration_unchanged": true,
+ "threshold_block_sha256": "fd233d2befde5952ffbc1ee9731475126bb7294c1897c057a486b8b5cdde05ef",
+ "files": {
+  "validation/v2.7.2_analytic_pump_bound/code/ptum_o4_pump_bound.py": {
+   "sha256": "589905fcd638b863ff5b5ba9b69963a2594752628e89850688138fff6e3e9387",
+   "bytes": 62236
+  },
+  "tests/test_ptum_o4_pump_bound.py": {
+   "sha256": "9021f2d681b6707ab8903227dda58b480f6649d594700d50c21dde230f8b9876",
+   "bytes": 13221
+  },
+  "validation/v2.7.2_analytic_pump_bound/RAPOR_O4_ANALITIK_POMPA_SINIRI.md": {
+   "sha256": "156be6d9dfbf6a45895b85f3f7ff70dc29d71a4d2aaf10b118c65939d4ccb55a",
+   "bytes": 15218
+  },
+  "validation/v2.7.2_analytic_pump_bound/TURETIM_O4_TAM.md": {
+   "sha256": "ceced5856e454d4898e541d447a06d02e85a79bc1177cf8036883817de137bd7",
+   "bytes": 13479
+  },
+  "validation/v2.7.2_analytic_pump_bound/BOYUT_ANALIZI_TABLOSU_O4.md": {
+   "sha256": "902499d48386f2bd0527842cfcb1ab7caf718876443a1b168fa8b1dd82c9d10a",
+   "bytes": 5051
+  },
+  "validation/v2.7.2_analytic_pump_bound/KARARLILIK_REZONANS_O4.md": {
+   "sha256": "f0539a27be1b67872f75a66f85ca68a265a8c3cd834dadcc86f8e78e8d0c36e1",
+   "bytes": 6233
+  },
+  "validation/v2.7.2_analytic_pump_bound/P01_ESIK_DENETIMI_O4.md": {
+   "sha256": "70edb1a4ae1e45fc733ac7a0cfdabdee6579d1a38a79791b218264d518c6698e",
+   "bytes": 9267
+  },
+  "validation/v2.7.2_analytic_pump_bound/KONTROLLER_O4.md": {
+   "sha256": "bfb1c13c397522073a48e4385e6b283084ff2e9265118574bdf4a7eeb8cc7f1b",
+   "bytes": 6561
+  },
+  "validation/v2.7.2_analytic_pump_bound/VARSAYIMLAR_O4.md": {
+   "sha256": "c5655d5aa74454cf32aeb0b675c9266f6d9ad32eda43b2b98615e082efe8fa46",
+   "bytes": 5118
+  },
+  "validation/v2.7.2_analytic_pump_bound/BAGIMSIZ_DOGRULAMA_O4.md": {
+   "sha256": "49da0ac5e386822e006bcce8b315dc407a0cd9164549240ae07e6f726a8acd12",
+   "bytes": 5414
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_CRITERION_ALGEBRA.json": {
+   "sha256": "3e0030b3a132ee934a67ca3412cff4d826f6537e7a006639b674e4495df73229",
+   "bytes": 1664
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_EVIDENCE_LEDGER.json": {
+   "sha256": "ef91721cdb23aaeccb74de9d9063e0a33addc5ef5927949b37f886ebb255ccad",
+   "bytes": 1196
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_FIVE_THRESHOLDS.json": {
+   "sha256": "106c53ec5678eb2b59159b6b92ec81a7bb118ab6156ab7304136d813df24217f",
+   "bytes": 3054
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_IMMUTABILITY.json": {
+   "sha256": "0d8c7d29ea35d05f747b129254b56eeb4945cdd715e82c2c85b6677baf242ea9",
+   "bytes": 1633
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_INDEPENDENT_DERIVATION.json": {
+   "sha256": "26f774c02e944efbcae680a8aedb86688a3d2c308f8b863eb07a4f5338cab70d",
+   "bytes": 2050
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_INVARIANCE.json": {
+   "sha256": "0413c0869606183e68ce9e7a6a6be17518ab62601dba5163f6342cc77bede891",
+   "bytes": 1039
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_P01_THRESHOLD_AUDIT.json": {
+   "sha256": "301dc25cf3c5dd8f38e4f484b2f27c6420cc0fd5747bba5475dcacf981109e7d",
+   "bytes": 9638
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_PUBLISHED_IDENTITY_CHECK.json": {
+   "sha256": "59b37b9609b680561de6194aa094ac890cae858f8961d30840e9eb1d788f67ca",
+   "bytes": 3485
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_PUMP_BOUND_GRID.json": {
+   "sha256": "966b8ddffc4cea3344c613a5ce3ba6b938b896587f3ec30a0f165dc76cc12ca3",
+   "bytes": 35375
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_RESONANCE_ANALYSIS.json": {
+   "sha256": "019564abf8d37675ec747968ee71d58650ee862cb1e44db977766398e5245177",
+   "bytes": 13599
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_SEED_CONTROL.json": {
+   "sha256": "089171f177b383efba49abb3916529230642dee48535209e7758c2d0faf3cec6",
+   "bytes": 1794
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_THEORY_AND_DIMENSIONS.json": {
+   "sha256": "d152d9f96cabf2ba47c1f928da95b1c31b2e25ef620d80440c620e11ff4101fa",
+   "bytes": 6042
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_VERDICTS.json": {
+   "sha256": "020dbcc7d1c4923847b5089253e361fea7ec504763055dc37c95d8a8831eb35d",
+   "bytes": 3010
+  },
+  "validation/v2.7.2_analytic_pump_bound/O4_ZERO_SEED_THEOREM.json": {
+   "sha256": "7d79dd93b946522b583d7c70a3e79160491e9451b47bd0417b62a97a5ba58063",
+   "bytes": 1447
+  }
+ },
+ "missing": [],
+ "untracked": [
+  "tests/test_ptum_o4_pump_bound.py",
+  "validation/v2.7.2_analytic_pump_bound/BAGIMSIZ_DOGRULAMA_O4.md",
+  "validation/v2.7.2_analytic_pump_bound/BOYUT_ANALIZI_TABLOSU_O4.md",
+  "validation/v2.7.2_analytic_pump_bound/KARARLILIK_REZONANS_O4.md",
+  "validation/v2.7.2_analytic_pump_bound/KONTROLLER_O4.md",
+  "validation/v2.7.2_analytic_pump_bound/O4_CRITERION_ALGEBRA.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_EVIDENCE_LEDGER.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_FIVE_THRESHOLDS.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_IMMUTABILITY.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_INDEPENDENT_DERIVATION.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_INVARIANCE.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_P01_THRESHOLD_AUDIT.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_PUBLISHED_IDENTITY_CHECK.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_PUMP_BOUND_GRID.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_RESONANCE_ANALYSIS.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_SEED_CONTROL.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_THEORY_AND_DIMENSIONS.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_VERDICTS.json",
+  "validation/v2.7.2_analytic_pump_bound/O4_ZERO_SEED_THEOREM.json",
+  "validation/v2.7.2_analytic_pump_bound/P01_ESIK_DENETIMI_O4.md",
+  "validation/v2.7.2_analytic_pump_bound/RAPOR_O4_ANALITIK_POMPA_SINIRI.md",
+  "validation/v2.7.2_analytic_pump_bound/TURETIM_O4_TAM.md",
+  "validation/v2.7.2_analytic_pump_bound/VARSAYIMLAR_O4.md",
+  "validation/v2.7.2_analytic_pump_bound/code/ptum_o4_pump_bound.py"
+ ]
+}

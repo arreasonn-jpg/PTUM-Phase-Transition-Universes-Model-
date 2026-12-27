@@ -1,0 +1,36 @@
+{
+ "schema": "ptum.o4.evidence_ledger/v1.0",
+ "git_head_at_generation": "a6397b2cb9ed400d27d0793a1cd27acb6e4006a4",
+ "packages": [
+  {
+   "package": "validation/v2.7.1_inventory_audit",
+   "establishes": "audit of the v2.7 inventory; P01 pre-registration v1.0 (frozen)",
+   "used_here_for": "the frozen thresholds and grid"
+  },
+  {
+   "package": "validation/v2.7.2_analytic_pump_bound",
+   "establishes": "O4 analytic pump bound, criterion algebra, resonance analysis",
+   "used_here_for": "this task"
+  },
+  {
+   "package": "reports/ptum_work_package_verification_2026-12-10.json",
+   "establishes": "the published 100-row regime table (per-row Q, R_vir, w)",
+   "used_here_for": "independent check of R = 1 − 1/Q"
+  },
+  {
+   "package": "validation/v2.6_renormalization_stability_audit",
+   "establishes": "conservation and scheme dependence, DEFINED_NOT_CERTIFIED",
+   "used_here_for": "not used"
+  },
+  {
+   "package": "validation/v2.7_master_program_inventory",
+   "establishes": "gates, claims, code census, dependencies",
+   "used_here_for": "context only; not modified"
+  }
+ ],
+ "does_not_establish": [
+  "any quartic-dominated region",
+  "any gate promotion",
+  "any P01 result"
+ ]
+}

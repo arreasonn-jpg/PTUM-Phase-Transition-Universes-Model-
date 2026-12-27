@@ -1,0 +1,153 @@
+{
+ "schema": "ptum.o4.p01_threshold_audit/v1.0",
+ "rule": "no threshold is changed. Each is re-derived, given its validity range and its O4 finding",
+ "preregistration_threshold_block_sha256": "fd233d2befde5952ffbc1ee9731475126bb7294c1897c057a486b8b5cdde05ef",
+ "entries": [
+  {
+   "id": "T1",
+   "prereg_status": "PRE_EXISTING_CODE_CONVENTION",
+   "unchanged": true,
+   "name": "quartic energy dominance  q > 2.0",
+   "mathematical_definition": "Q ≡ λ_ψ⟨ψ⁴⟩/⟨|m_eff²|ψ²⟩ = ⟨ψ⁴⟩/(ψ_min²⟨ψ²⟩) > 2",
+   "dimension": "dimensionless",
+   "analytic_justification": "Q = 2⟨V4⟩/⟨|V2|⟩ (the code's own comment), so Q > 2 is exactly ⟨V4⟩ > ⟨|V2|⟩: quartic potential energy dominates the tachyonic quadratic piece",
+   "validity_range": "broken phase only (ψ_min > 0). As Φ → Φ_c, ψ_min → 0 and Q → ∞ for any fixed amplitude, so the criterion is satisfiable by proximity to the threshold",
+   "error_bound": "definitional; the measurement error is the half-cycle sampling error O(1/n_samples)",
+   "code_relation": "ptum_task1_simulation.compute_quartic_dominance; classify_outcome uses 0.5*Q > 1.0, which is the same statement",
+   "physical_interpretation_limit": "λ_ψ cancels from Q, so T1 cannot test the quartic coupling at all; and the quantity is an amplitude ratio, not an energy transfer",
+   "o4_finding": "the same literal threshold appears in ptum_gate7_nogo_audit with the other normalisation: q_gate7 = Q/2, so q_gate7 > 2.0 means Q > 4. Two files, same number, criteria a factor of two apart",
+   "equivalent_Q": 2.0
+  },
+  {
+   "id": "T2",
+   "prereg_status": "PRE_EXISTING_CODE_CONVENTION",
+   "unchanged": true,
+   "name": "radiation-like excitation EoS  |w_exc − 1/3| < 0.05",
+   "mathematical_definition": "w_exc = p_exc/ρ_exc, minimum-subtracted potential, tail average",
+   "dimension": "dimensionless",
+   "analytic_justification": "with the virial relation ⟨ψ̇²⟩ = 2⟨V2⟩ + 4⟨V4⟩ one gets w_exc = 1/(3 − 4/Q), which tends to 1/3 as Q → ∞ and equals 1 at Q = 2",
+   "validity_range": "the virial regime: |d ln m_eff²/dt| ≪ ω, i.e. the adiabatic tracking regime. Fails for the large-amplitude rows",
+   "error_bound": "the published quartic row gives w = 0.3736 against the identity's 0.3810, a 2% systematic from the moving minimum — inside the 0.05 band but not negligible",
+   "code_relation": "classify_outcome uses the same 0.05",
+   "physical_interpretation_limit": "near Φ_c the field is nearly massless, so w → 1/3 because the mass vanishes, not because a quartic fluid exists",
+   "o4_finding": "T2 is algebraically equivalent to Q > 10.22; it is not an independent criterion",
+   "equivalent_Q": 10.222222222222223
+  },
+  {
+   "id": "T3",
+   "prereg_status": "PRE_EXISTING_CODE_CONVENTION",
+   "unchanged": true,
+   "name": "quartic virial  |R_vir − 1| < 0.10",
+   "mathematical_definition": "R_vir = ⟨K⟩/(2⟨V4⟩) = ⟨ψ̇²⟩/(λ_ψ⟨ψ⁴⟩)",
+   "dimension": "dimensionless",
+   "analytic_justification": "R_vir = 1 − 1/Q exactly, hence T3 ⟺ Q > 1/0.10 = 10",
+   "validity_range": "the same virial (adiabatic) regime as T2",
+   "error_bound": "the identity reproduces the published per-row measurements to 9.3e-5 absolute, so the systematic is the moving-minimum term, not the algebra",
+   "code_relation": "classify_outcome uses |virial − 1| < 0.2, i.e. Q > 5. The pre-registration's 0.10 is twice as strict as the code it cites",
+   "physical_interpretation_limit": "R_vir → 1 for any Q → ∞; it does not bound the amplitude from above",
+   "o4_finding": "the only published positive rows sit at R = 0.9061–0.9096, i.e. at 1/Q = 0.0903–0.0939 against a 0.10 threshold: the tightest pre-registered criterion is within 6–10% of the property of the only known positives",
+   "equivalent_Q": 10.0,
+   "published_margins": [
+    {
+     "Q": 10.651062185683749,
+     "R": 0.9060744323949296,
+     "one_over_Q": 0.09388734969026045,
+     "margin_against_0p10": 0.006112650309739551
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "prereg_status": "NUMERICAL_RESOLUTION",
+   "unchanged": true,
+   "name": "tolerance stability (rtol 1e-10 vs 1e-11)",
+   "mathematical_definition": "classification invariant under the solver-tolerance change",
+   "dimension": "dimensionless",
+   "analytic_justification": "a classification that depends on the tolerance is a property of the solver",
+   "validity_range": "requires at least one measurable half-cycle. In the zero-seed arm there are none, so T4 is vacuous there (NaN is invariant under any tolerance)",
+   "error_bound": "n/a (a stability statement)",
+   "code_relation": "ptum_task1_simulation.run_simulation(rtol, atol)",
+   "physical_interpretation_limit": "none claimed",
+   "o4_finding": "in the zero-seed arm the test is vacuous rather than passed: with no measurable half-cycle, 'the classification does not change' is guaranteed by undefined-ness, not by robustness",
+   "equivalent_Q": null
+  },
+  {
+   "id": "T5",
+   "prereg_status": "NUMERICAL_RESOLUTION",
+   "unchanged": true,
+   "name": "output-grid stability (1001 … 16001)",
+   "mathematical_definition": "classification invariant under the output-grid refinement",
+   "dimension": "dimensionless",
+   "analytic_justification": "the half-cycle averages are quadratures over output samples",
+   "validity_range": "same as T4: vacuous in the zero-seed arm",
+   "error_bound": "the quadrature error scales as the sample spacing squared for a smooth integrand",
+   "code_relation": "n_points ladder in run_simulation",
+   "physical_interpretation_limit": "none claimed",
+   "o4_finding": "same vacuity as T4 in the zero-seed arm; and in the corner where the campaign spans 1853 Φ periods the row is an average over very different phases, so grid stability does not imply that the tail mean is a stationary quantity",
+   "equivalent_Q": null
+  },
+  {
+   "id": "T6",
+   "prereg_status": "UNRESOLVED",
+   "unchanged": true,
+   "name": "analytic pump bound versus threshold",
+   "mathematical_definition": "compare the analytically bounded growth exponent G with the exponent ln(ψ_target/ψ_seed) required to reach the criteria",
+   "dimension": "dimensionless (both sides are e-folds)",
+   "analytic_justification": "G = ∫λ dt with λ = ½(−3H + √(9H²+4m_eff²)); bound G ≤ λ_max T with λ_max = λ(m_ψ)",
+   "validity_range": "the bound is rigorous (|m_eff| ≤ m_ψ pointwise); its margin over the requirement is what fails to discriminate",
+   "error_bound": "no error: the bound is an inequality. The *estimate* of the de Sitter floor H/(2π) carries an O(1) uncertainty and is labelled an estimate",
+   "code_relation": "no code implements this threshold; the pre-registration names it as the precondition for calling a null grid FALSIFIED",
+   "physical_interpretation_limit": "the pump does not control the outcome anywhere: margins are ≥ 39 e-folds wherever the classical description holds",
+   "o4_finding": "T6 is now derived, but it is not a decision threshold: the pump is never binding, so T6 can never separate FALSIFIED from NOT_FOUND. Its content is 'the pump is not the discriminator', which is a result, not a threshold",
+   "equivalent_Q": null
+  },
+  {
+   "id": "T7",
+   "prereg_status": "DESIGN_DECISION",
+   "unchanged": true,
+   "name": "decision rule",
+   "mathematical_definition": "H1 SUPPORTED iff ≥1 zero-seed point passes T1–T5 on both integrators and both ladders; else NOT_FOUND, or FALSIFIED if T6 is below threshold everywhere",
+   "dimension": "n/a",
+   "analytic_justification": "existential hypothesis → the weakest existence test is a single clean point",
+   "validity_range": "the SUPPORTED branch is analytically excluded (zero-seed theorem) and the FALSIFIED branch is unreachable (T6 margins). Only NOT_FOUND remains",
+   "error_bound": "n/a",
+   "code_relation": "implements nothing yet; the campaign script is the future consumer",
+   "physical_interpretation_limit": "a rule with one reachable branch cannot decide anything. It is kept unchanged because the pre-registration is frozen, and reported here",
+   "o4_finding": "T7 is a tautology under the zero-seed theorem; see recommendation R-1",
+   "equivalent_Q": null
+  }
+ ],
+ "cross_cutting_findings": [
+  "the three numeric criteria (T1, T2, T3) are one criterion on Q, binding at Q ≳ 10",
+  "the zero-seed theorem removes the SUPPORTED branch of T7",
+  "the pump bound removes the FALSIFIED branch of T7"
+ ],
+ "recommendations_for_a_future_version_1_1": [
+  {
+   "id": "R-1",
+   "text": "state the decision rule on a quantity that exists: e.g. 'the seed required for Q > 10 exceeds 10× the de Sitter floor over the whole volume' — a statement that can be false",
+   "changes_nothing_now": true
+  },
+  {
+   "id": "R-2",
+   "text": "replace the zero-seed primary arm by a declared seed-floor arm (ψ_seed = H/2π at the crossing), or keep the zero-seed arm explicitly as the invariant control it already is in ptum_task1_scan",
+   "changes_nothing_now": true
+  },
+  {
+   "id": "R-3",
+   "text": "collapse T1–T3 into one Q criterion plus one genuinely independent energetic criterion (transfer ceiling vs ρ_Φ), and say which is binding",
+   "changes_nothing_now": true
+  },
+  {
+   "id": "R-4",
+   "text": "extend t_max to several 1/m_Φ so that a row can be called settled; the current window is 5.9e-6 … 1853 Φ periods depending on the corner",
+   "changes_nothing_now": true
+  },
+  {
+   "id": "R-5",
+   "text": "record which normalisation of 'q' each document means (Q versus Q/2)",
+   "changes_nothing_now": true
+  }
+ ],
+ "label": "DERIVED_WITH_APPROXIMATIONS"
+}

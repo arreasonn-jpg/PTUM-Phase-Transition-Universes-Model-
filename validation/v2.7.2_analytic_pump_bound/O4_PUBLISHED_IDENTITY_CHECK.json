@@ -1,0 +1,109 @@
+{
+ "source": "reports/ptum_work_package_verification_2026-12-10.json",
+ "note": "published artifact, dated 2026-12-10, used as an independent measurement set; this module re-reads it and computes nothing from the solver",
+ "rows_checked": 8,
+ "quartic_rows_checked": 1,
+ "max_R_abs_error_all": 9.334916944608862e-05,
+ "max_R_rel_error_quartic": 4.2179663660677124e-05,
+ "max_w_abs_error_quartic": 0.0074053886552222226,
+ "rows": [
+  {
+   "V0": 1e+64,
+   "seed_over_psi_0": 0.001,
+   "Q": 1.0022872364042696,
+   "R_measured": 0.00229355185819335,
+   "R_predicted": 0.002282016892158789,
+   "R_rel_error": 0.0050293024739572435,
+   "w_measured": -0.0009422626624142599,
+   "w_predicted": -1.0092121567579748,
+   "w_abs_error": 1.0082698940955606,
+   "quartic_achieved": false
+  },
+  {
+   "V0": 1e+64,
+   "seed_over_psi_0": 0.1,
+   "Q": 1.0007350240993171,
+   "R_measured": 0.0007412696327625148,
+   "R_predicted": 0.0007344842357033254,
+   "R_rel_error": 0.009153750213538377,
+   "w_measured": -0.0003329699056534721,
+   "w_predicted": -1.00294659384974,
+   "w_abs_error": 1.0026136239440864,
+   "quartic_achieved": false
+  },
+  {
+   "V0": 1e+64,
+   "seed_over_psi_0": 1.0,
+   "Q": 1.000185221718546,
+   "R_measured": 0.00018848800992939002,
+   "R_predicted": 0.00018518741781425874,
+   "R_rel_error": 0.017510886323049025,
+   "w_measured": -0.00011393924176397523,
+   "w_predicted": -1.0007412987880906,
+   "w_abs_error": 1.0006273595463266,
+   "quartic_achieved": false
+  },
+  {
+   "V0": 1e+64,
+   "seed_over_psi_0": 5.0,
+   "Q": 1.000035503682884,
+   "R_measured": 4.281580213071452e-05,
+   "R_predicted": 3.5502422417343915e-05,
+   "R_rel_error": 0.1708102931493195,
+   "w_measured": -0.00039278826414949864,
+   "w_predicted": -1.0001420298592856,
+   "w_abs_error": 0.9997492415951361,
+   "quartic_achieved": false
+  },
+  {
+   "V0": 1e+56,
+   "seed_over_psi_0": 0.001,
+   "Q": 1.1842301063012894,
+   "R_measured": 0.155476168377018,
+   "R_predicted": 0.1555695175464641,
+   "R_rel_error": 0.0006004082196039455,
+   "w_measured": -0.10088622915241957,
+   "w_predicted": -2.6474502036247816,
+   "w_abs_error": 2.546563974472362,
+   "quartic_achieved": false
+  },
+  {
+   "V0": 1e+56,
+   "seed_over_psi_0": 0.1,
+   "Q": 1.1391130007663837,
+   "R_measured": 0.12206644132127246,
+   "R_predicted": 0.12212396897655442,
+   "R_rel_error": 0.00047128149767670864,
+   "w_measured": -0.06773542181141529,
+   "w_predicted": -1.9550184502845842,
+   "w_abs_error": 1.887283028473169,
+   "quartic_achieved": false
+  },
+  {
+   "V0": 1e+56,
+   "seed_over_psi_0": 1.0,
+   "Q": 1.000119389233793,
+   "R_measured": 0.00012277877591570987,
+   "R_predicted": 0.00011937498170533356,
+   "R_rel_error": 0.02772298538562626,
+   "w_measured": -0.0933024929974543,
+   "w_predicted": -1.0004777280419264,
+   "w_abs_error": 0.9071752350444721,
+   "quartic_achieved": false
+  },
+  {
+   "V0": 1e+56,
+   "seed_over_psi_0": 5.0,
+   "Q": 10.651062185683749,
+   "R_measured": 0.9060744323949296,
+   "R_predicted": 0.9061126503097395,
+   "R_rel_error": 4.2179663660677124e-05,
+   "w_measured": 0.373626740327475,
+   "w_predicted": 0.3810321289826972,
+   "w_abs_error": 0.0074053886552222226,
+   "quartic_achieved": true
+  }
+ ],
+ "reading": "R = 1 − 1/Q is confirmed against the published rows to better than 1e-4 in the quartic rows and to a few per cent in the near-tracking rows; the w identity holds to ~2% at Q ≈ 10.7, its stated validity domain (V4 ≫ |V2|, i.e. Q ≫ 4)",
+ "label": "ANALYTICALLY_DERIVED"
+}

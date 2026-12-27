@@ -1,0 +1,29 @@
+{
+ "claim": "ψ ≡ 0 is an exact solution of the coded system for every parameter point, every Φ, and every Φ̇: the ψ-sector right-hand side is homogeneous of degree 1 in ψ with no ψ-independent forcing term, so ψ = ψ̇ = 0 is preserved exactly (not approximately)",
+ "mechanism": "the only term that could seed ψ is the quartic interaction, and it enters the ψ equation as ∝ψ, and the Φ equation as ∝ψ². Both vanish at ψ = 0",
+ "points_checked": 60,
+ "all_exact_zero": true,
+ "max_abs_psi_ddot": 0.0,
+ "linearity_check": [
+  {
+   "psi": 1e-30,
+   "psi_ddot_over_psi": 1.9899999999999807e+24
+  },
+  {
+   "psi": 1e-20,
+   "psi_ddot_over_psi": 1.989999999999981e+24
+  },
+  {
+   "psi": 1e-10,
+   "psi_ddot_over_psi": 1.9899999999999807e+24
+  }
+ ],
+ "linear_in_psi": false,
+ "corroboration_in_the_repository": [
+  "ptum_task1_scan.run_scan metadata: zero_seed_rows_are_exact_classical_invariant_controls = True",
+  "ptum_task1_scan.run_scan metadata: quantum_vacuum_seeded = False",
+  "PTUM_10_OF_10_ACCEPTANCE.md:1875 — the two zero-seed rows of the 50-row high-scale scan are classified 'insufficient oscillation data' (Q undefined), which is the numerical shadow of this theorem"
+ ],
+ "label": "ANALYTICALLY_DERIVED",
+ "consequence_for_P01": "the zero-seed primary arm (90 of 190 pre-registered rows) has no dynamics to discover: it can only confirm an identity. A positive row there would be a defect signal, not evidence"
+}
