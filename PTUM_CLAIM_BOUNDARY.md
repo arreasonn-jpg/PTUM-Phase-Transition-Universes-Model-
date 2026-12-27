@@ -2442,3 +2442,16 @@ No physical Yukawa/Wilson textures are supplied by this result. It does not calc
 ## 2026-12-26 flavour-mixing constraint boundary
 
 The generation-dependent Z2 support audit now optionally accepts a caller-supplied graph of nonzero left-handed mixing entries. For an exact unbroken Z2, every such entry must connect equal charges. A connected three-generation quark mixing graph makes Q_L generation-universal; when combined with full-rank ordinary Yukawa support in the tested control, the previous disjoint-support charge assignment is excluded. This is a conditional algebraic theorem for the supplied graph and supports. It is not a reconstruction of measured CKM/PMNS data and does not cover spurion breaking, approximate symmetries, or dynamical flavour sectors. Do not claim the real-psi Z2 is restored or domain walls are removed.
+
+
+## 2026-12-27 finite-temperature fermion determinant boundary
+
+A supplied-mass-matrix one-loop thermal Dirac determinant and its real-field
+derivative are now available as a numerical building block. It uses the
+finite-temperature Fermi-Dirac integral, with four degrees of freedom per
+Dirac flavour and explicit colour multiplicity. This is not the full SM
+finite-temperature effective action and does not generate a PTUM bias:
+physical Yukawa/Wilson matrices and the background-dependent mass matrix are
+not specified; bosonic, gauge, resummation, matching, and real-time terms
+are absent. Do not interpret the helper as a domain-wall annihilation
+calculation. Gate 5 remains NOT MET.

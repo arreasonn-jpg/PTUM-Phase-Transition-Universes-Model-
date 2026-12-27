@@ -3586,3 +3586,24 @@ This closes only the algebraic generation-dependent charge-feasibility question 
 ## 2026-12-26 conditional flavour-mixing graph constraint
 
 Extended `generation_dependent_z2_texture_audit` with optional left-handed mixing-graph edges. Each supplied nonzero mixing entry imposes equality of the endpoint Z2 charges if the discrete symmetry is exact and unbroken. A connected three-generation quark graph therefore forces a universal Q_L parity. In a full-rank diagonal Yukawa support control, the ordinary up/down Yukawa entries then fix all corresponding right-handed parities, so a disjoint PTUM coefficient entry is no longer charge-feasible. This closes the specific disjoint-support loophole for that declared connected-graph/full-rank control, not for arbitrary spurion-broken flavour models. The graph is caller-supplied and is not a CKM/PMNS fit; no measured mixing matrix, neutrino mass model, Wilson coefficients, anomaly conditions for a new symmetry, thermal bias or wall network is derived. Gate 5 remains **NOT MET**.
+
+
+## 2026-12-27 supplied-matrix finite-temperature fermion determinant
+
+Added `ptum_thermal_fermion.py` with the exact one-loop thermal free-energy
+integral for Dirac fermions with caller-supplied complex mass matrices,
+including colour/flavour multiplicities and the analytic derivative with
+respect to a real background when `dM/dfield` is supplied. The trace
+derivative is evaluated in the eigenbasis of `M^dagger M`, avoiding
+eigenvector differentiation and remaining well-defined at degenerate
+singular values. Regressions cover the massless Dirac limit, multiplicities,
+unitary flavour-basis invariance, a finite-difference force check, the
+zero-temperature limit, and invalid inputs.
+
+This is a thermal fermion contribution only. It does not supply the physical
+PTUM/SM mass matrix, Wilson coefficients, Higgs-background history, scalar
+or gauge thermal determinants, daisy resummation, counterterm matching,
+curved-spacetime terms, or a real-time in-in stress/force. It therefore does
+not derive the PTUM odd-scalar bias or close the domain-wall problem. Gate 5
+remains **NOT MET**; Gates 2, 3 and 6 are unchanged. Exact-head CI is required
+before the new tests are counted as passed.

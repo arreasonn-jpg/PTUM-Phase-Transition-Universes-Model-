@@ -3867,3 +3867,21 @@ The audit does not impose CKM/PMNS data, derive the Wilson matrices, include spu
 Added optional `left_mixing_edges` to the generation-dependent binary-charge audit. Every caller-supplied nonzero left-handed mixing entry imposes equality of the two endpoint Z2 charges. A connected three-generation Q graph therefore enforces universal Q_L parity. With full-rank diagonal ordinary Yukawa support, the corresponding right-handed parities are fixed and a PTUM coefficient support entry disjoint from the Yukawa support is no longer feasible in the tested control. New regressions compare the unconstrained disjoint-support counterexample with the connected-graph result and reject malformed graphs.
 
 This is a conditional graph-theoretic selection-rule audit, not a CKM/PMNS fit. It assumes an exact unbroken Z2 and fixed non-transforming coefficients. It does not include spurions, neutrino masses, measured mixing uncertainties, Wilson matching, extended-symmetry anomalies, renormalized thermal bias or defect-network dynamics. Gate 5 remains NOT MET.
+
+
+## 2026-12-27 finite-temperature Dirac determinant helper
+
+Implemented a matrix-valued finite-temperature one-loop fermion free-energy
+density,
+`V_T=-2N_cT^4\sum_i I(m_i/T)/\pi^2`,
+where `I(y)=integral_0^infinity dx x^2 log(1+exp(-sqrt(x^2+y^2)))`
+and `m_i^2` are eigenvalues of `M^dagger M`. The field derivative uses
+`Tr[f'(M^dagger M) d(M^dagger M)/dfield]`; it is evaluated in the
+Hermitian eigenbasis and does not differentiate eigenvectors. The massless
+limit gives `-7 pi^2 T^4/180` per colour-singlet Dirac flavour. The API
+requires caller-supplied `M`, `dM/dfield`, and `N_c`.
+
+This is a finite-temperature determinant building block, not a PTUM
+prediction. No physical Yukawa/Wilson texture, Higgs history, bosonic/gauge
+thermal terms, daisy resummation, finite counterterm matching, or real-time
+in-in force/stress has been supplied. Gate 5 remains NOT MET.
