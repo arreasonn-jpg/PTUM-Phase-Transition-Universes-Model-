@@ -1,0 +1,126 @@
+{
+ "equation": "L δψ = 0 with L = d²/dt² + 3H d/dt + m_eff²(Φ(t)); frozen coefficients give the eigenvalues of [[0,1],[−m_eff²,−3H]]",
+ "standard_form": "ψ̈ + 3Hψ̇ + k²/a²·ψ + ω²(t)ψ = 0 in general; with k = 0 (homogeneous) and ω² = m_eff² the operator above results",
+ "dimensionless_variables": {
+  "time": "z = m_Φ t (used in §3) or τ = μt (the code's variable)",
+  "field": "ψ/ψ₀ with ψ₀² = |m_eff²(0.99Φ_c)|/λ_ψ",
+  "equation_in_z": "x'' + (3H/m_Φ)x' + a x = 0 with a = m_eff²/m_Φ², then Mathieu in §3"
+ },
+ "local_analysis": [
+  {
+   "Phi_over_Phi_c": 1.05,
+   "m_eff_sq_GeV2": 1.024999999999996e+25,
+   "discriminant_GeV2": -4.0999902525559614e+25,
+   "regime": "oscillatory_decay",
+   "eigenvalues_GeV": [
+    -4936457237.354273,
+    -4936457237.354273
+   ],
+   "eigenvalues_imag_GeV": [
+    -3201558312976.652,
+    3201558312976.652
+   ],
+   "locally_stable": true,
+   "locally_unstable": false
+  },
+  {
+   "Phi_over_Phi_c": 1.0,
+   "m_eff_sq_GeV2": 0.0,
+   "discriminant_GeV2": 9.747444022490954e+19,
+   "regime": "marginal",
+   "eigenvalues_GeV": [
+    -9872914474.708548,
+    0.0
+   ],
+   "eigenvalues_imag_GeV": [
+    0.0,
+    0.0
+   ],
+   "locally_stable": false,
+   "locally_unstable": false
+  },
+  {
+   "Phi_over_Phi_c": 0.9,
+   "m_eff_sq_GeV2": -1.9000000000000017e+25,
+   "discriminant_GeV2": 7.60000974744403e+25,
+   "regime": "exponential_growth",
+   "eigenvalues_GeV": [
+    -4363838196048.4126,
+    4353965281573.705
+   ],
+   "eigenvalues_imag_GeV": [
+    0.0,
+    0.0
+   ],
+   "locally_stable": false,
+   "locally_unstable": true
+  },
+  {
+   "Phi_over_Phi_c": 0.5,
+   "m_eff_sq_GeV2": -7.500000000000001e+25,
+   "discriminant_GeV2": 3.0000009747444025e+26,
+   "regime": "exponential_growth",
+   "eigenvalues_GeV": [
+    -8665191902003.984,
+    8655318987529.276
+   ],
+   "eigenvalues_imag_GeV": [
+    0.0,
+    0.0
+   ],
+   "locally_stable": false,
+   "locally_unstable": true
+  },
+  {
+   "Phi_over_Phi_c": 0.0,
+   "m_eff_sq_GeV2": -1e+26,
+   "discriminant_GeV2": 4.0000009747444024e+26,
+   "regime": "exponential_growth",
+   "eigenvalues_GeV": [
+    -10004937675667.783,
+    9995064761193.074
+   ],
+   "eigenvalues_imag_GeV": [
+    0.0,
+    0.0
+   ],
+   "locally_stable": false,
+   "locally_unstable": true
+  }
+ ],
+ "growth_and_decay_conditions": {
+  "locally_stable": "m_eff²(Φ) > 0  (|Φ| > Φ_c): no positive root. Two sub-cases: 9H² ≥ 4m_eff² → both roots real and negative (monotone decay); 9H² < 4m_eff² → complex pair with Re = −3H/2 (oscillatory decay). Both are stable; the grid's Φ > Φ_c point has 2m_eff ≫ 3H, so it oscillates while it decays",
+  "marginally_stable": "m_eff² = 0: one zero and one −3H root",
+  "locally_unstable": "m_eff² < 0  (|Φ| < Φ_c): one positive root ½(−3H+√(9H²+4|m_eff²|))",
+  "analytic_limits": "m ≫ H → m − 3H/2;  m ≪ H → m²/(3H)"
+ },
+ "three_concepts": {
+  "1_local_stability": "sign of the largest eigenvalue of the frozen linearisation. A yes/no property of a parameter point, no time in it",
+  "2_finite_time_growth": "the exponent G = ∫γdt accumulated over the campaign window. Depends on the window and on Φ(t); can be large even where the local rate is modest, and can be small where the window is short",
+  "3_net_energy_transfer": "the energy actually deposited in the ψ sector, ρ_ψ − ρ_ψ(0). Requires a seed, saturation and backreaction; bounded by |V_min| = m_ψ⁴/(4λ_ψ). A growth exponent is not a transfer: an exponential amplifier with an arbitrarily large exponent moves zero energy if it starts from zero",
+  "must_not_be_conflated": true
+ },
+ "sample_rates": [
+  {
+   "Phi_over_Phi_c": 0.99,
+   "mu_GeV": 1410673597966.5815,
+   "rate_GeV": 1405745777927.6162
+  },
+  {
+   "Phi_over_Phi_c": 0.9,
+   "mu_GeV": 1410673597966.5815,
+   "rate_GeV": 4353965281573.7046
+  },
+  {
+   "Phi_over_Phi_c": 0.5,
+   "mu_GeV": 1410673597966.5815,
+   "rate_GeV": 8655318987529.275
+  },
+  {
+   "Phi_over_Phi_c": 0.0,
+   "mu_GeV": 1410673597966.5815,
+   "rate_GeV": 9995064761193.076
+  }
+ ],
+ "label": "MATHEMATICALLY_PROVEN"
+}

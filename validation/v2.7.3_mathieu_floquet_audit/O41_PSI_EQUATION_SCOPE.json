@@ -1,0 +1,251 @@
+{
+ "schema": "ptum.o41.psi_equation/v1.0",
+ "git_head_at_generation": "2a47c642f320233e59641a5a270d9e5d0bea32b9",
+ "rebuild": {
+  "equation": "δψ̈ + 3H δψ̇ + [m_eff²(Φ) + 3λ_ψψ_b²] δψ = 0, with m_eff²(Φ) = m_ψ²(Φ²/Φ_c² − 1); at ψ_b = 0 the 3λ_ψψ_b² term drops and the operator is L = d²/dt² + 3H d/dt + m_eff²(Φ(t))",
+  "sources": {
+   "state_vector": "ptum_task1_simulation.background_equations  (y = [Φ, Φ̇, ψ, ψ̇])",
+   "psi_row": "background_equations: psi_ddot = -3H psi_dot - m_eff_sq*psi - lambda_psi*psi**3",
+   "m_eff_sq": "ptum_task1_simulation.meff_sq_psi  = m_psi²(αΦ²/E_th² − 1)",
+   "H": "ptum_task1_simulation.hubble_rate  = sqrt((ρ_Φ+ρ_ψ)/3M_Pl²), ρ_ψ quadratically small at ψ=0",
+   "phi_row_coupling": "background_equations: Phi_ddot contains +(α m_ψ²/E_th²) Φ ψ²"
+  },
+  "jacobian_route": [
+   {
+    "Phi_over_Phi_c": 0.99,
+    "psi_b": 0.0,
+    "J_psi_psi": 0.0,
+    "J_psi_psidot": 1.0,
+    "J_psidot_psi": 1.98999999999998e+24,
+    "J_psidot_psidot": -9775257668.89013,
+    "J_phi_from_psi": [
+     0.0,
+     0.0
+    ],
+    "J_phidot_from_psi": [
+     0.0,
+     0.0
+    ],
+    "expected_J_psidot_psi": 1.9899999999999807e+24,
+    "expected_J_psidot_psidot": -9775257668.89013,
+    "expected_J_psi_psidot": 1.0,
+    "matches_linear_equation": true
+   },
+   {
+    "Phi_over_Phi_c": 1.05,
+    "psi_b": 0.0,
+    "J_psi_psi": 0.0,
+    "J_psi_psidot": 1.0,
+    "J_psidot_psi": -1.0249999999999963e+25,
+    "J_psidot_psidot": -10361533635.94448,
+    "J_phi_from_psi": [
+     0.0,
+     0.0
+    ],
+    "J_phidot_from_psi": [
+     0.0,
+     0.0
+    ],
+    "expected_J_psidot_psi": -1.024999999999996e+25,
+    "expected_J_psidot_psidot": -10361533635.94448,
+    "expected_J_psi_psidot": 1.0,
+    "matches_linear_equation": true
+   },
+   {
+    "Phi_over_Phi_c": 0.5,
+    "psi_b": 0.0,
+    "J_psi_psi": 0.0,
+    "J_psi_psidot": 1.0,
+    "J_psidot_psi": 7.500000000000001e+25,
+    "J_psidot_psidot": -4954461390.929714,
+    "J_phi_from_psi": [
+     0.0,
+     0.0
+    ],
+    "J_phidot_from_psi": [
+     0.0,
+     0.0
+    ],
+    "expected_J_psidot_psi": 7.500000000000001e+25,
+    "expected_J_psidot_psidot": -4954461390.929714,
+    "expected_J_psi_psidot": 1.0,
+    "matches_linear_equation": true
+   }
+  ],
+  "residual_route": [
+   {
+    "Phi_over_Phi_c": 0.99,
+    "psi_b": 0.0,
+    "psi_dot_b": 0.0,
+    "source_value": 0.0,
+    "reconstructed_value": 0.0,
+    "relative_residual": 0.0
+   },
+   {
+    "Phi_over_Phi_c": 0.99,
+    "psi_b": 1000000000000.0,
+    "psi_dot_b": 300000.0,
+    "source_value": 1.8899999999999806e+36,
+    "reconstructed_value": 1.8899999999999806e+36,
+    "relative_residual": 0.0
+   },
+   {
+    "Phi_over_Phi_c": 0.99,
+    "psi_b": -3000000000000.0,
+    "psi_dot_b": -2000000.0,
+    "source_value": -3.269999999999942e+36,
+    "reconstructed_value": -3.269999999999942e+36,
+    "relative_residual": 0.0
+   },
+   {
+    "Phi_over_Phi_c": 1.05,
+    "psi_b": 5000000000000.0,
+    "psi_dot_b": 0.0,
+    "source_value": -6.37499999999998e+37,
+    "reconstructed_value": -6.37499999999998e+37,
+    "relative_residual": 0.0
+   },
+   {
+    "Phi_over_Phi_c": 0.5,
+    "psi_b": 0.0,
+    "psi_dot_b": 70000.0,
+    "source_value": -346812297365080.0,
+    "reconstructed_value": -346812297365080.0,
+    "relative_residual": 0.0
+   }
+  ],
+  "max_relative_residual": 0.0,
+  "fd_annihilation_diagnostic": {
+   "probe": {
+    "psi_b": 1000000000000.0,
+    "step_h": 1000000.0
+   },
+   "dominant_term": 1.9899999999999806e+36,
+   "float64_resolution_of_dominant_term": 4.41868763800808e+20,
+   "signal_3Hh": 9775257643786482.0,
+   "signal_over_resolution": 2.212253602110946e-05,
+   "meaning": "signal/resolution < 1 means the derivative is not representable in float64 at this operating point: the central difference collapses to exactly 0.0, as observed (J_psidot_psidot = 0.0 for psi_b != 0). This is a limitation of differentiating a dimensionful residual whose terms span 19 orders of magnitude, not a property of the equation; route B (exact residual) covers the same content"
+  },
+  "all_match": true,
+  "block_triangular_at_zero_seed": true,
+  "scope": {
+   "applies_to": "the classical, homogeneous, two-field truncation of ptum_task1_simulation, i.e. exactly the system the P01 grid integrates",
+   "does_not_apply_to": [
+    "any quantum-vacuum-seeded initial condition: the code declares quantum_vacuum_seeded = False",
+    "inhomogeneous (k ≠ 0) modes: no such degree of freedom exists in this solver",
+    "the lattice / network codes, which add gradients and a random seed"
+   ],
+   "why_scope_matters": "the invariance is a statement about a differential equation, not about the universe. A non-zero initial fluctuation is a different problem, treated separately below"
+  },
+  "label": "MATHEMATICALLY_PROVEN"
+ },
+ "invariance": {
+  "statement": "the set S = {(Φ, Φ̇, ψ, ψ̇) : ψ = ψ̇ = 0} is invariant under the flow of background_equations, for every (Φ, Φ̇) and every parameter point, because the vector field restricted to S has ψ-components identically zero and its Φ-components do not depend on ψ there",
+  "checks": [
+   {
+    "Phi_over_Phi_c": 1.2,
+    "Phi_dot": -1e+26,
+    "psi_ddot": -0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 1.2,
+    "Phi_dot": 0.0,
+    "psi_ddot": -0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 1.2,
+    "Phi_dot": 1e+26,
+    "psi_ddot": -0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 1.0,
+    "Phi_dot": -1e+26,
+    "psi_ddot": -0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 1.0,
+    "Phi_dot": 0.0,
+    "psi_ddot": -0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 1.0,
+    "Phi_dot": 1e+26,
+    "psi_ddot": -0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 0.99,
+    "Phi_dot": -1e+26,
+    "psi_ddot": 0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 0.99,
+    "Phi_dot": 0.0,
+    "psi_ddot": 0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 0.99,
+    "Phi_dot": 1e+26,
+    "psi_ddot": 0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 0.5,
+    "Phi_dot": -1e+26,
+    "psi_ddot": 0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 0.5,
+    "Phi_dot": 0.0,
+    "psi_ddot": 0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 0.5,
+    "Phi_dot": 1e+26,
+    "psi_ddot": 0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 0.0,
+    "Phi_dot": -1e+26,
+    "psi_ddot": 0.0,
+    "exact": true
+   },
+   {
+    "Phi_over_Phi_c": 0.0,
+    "Phi_dot": 1e+26,
+    "psi_ddot": 0.0,
+    "exact": true
+   }
+  ],
+  "all_exact": true,
+  "domain_boundary_of_the_coded_model": {
+   "refused_points": [
+    {
+     "Phi_over_Phi_c": 0.0,
+     "Phi_dot": 0.0,
+     "refused": "Non-positive or non-finite total density: rho_total=0.0, rho_phi=0.0, rho_psi=0.0, Phi=0.0"
+    }
+   ],
+   "meaning": "V_eff(0) = 0, so Φ = 0 with Φ̇ = 0 gives ρ_total = 0 and hubble_rate refuses. The model's vacuum is at zero energy density: a fully settled Φ leaves an empty universe. This is a property of the potential, not of the ψ sector, and it bounds how far the 'settled' language of §3 may be pushed towards late times"
+  },
+  "non_zero_seed_is_a_different_problem": {
+   "why": "for any ε ≠ 0 the trajectory leaves S exponentially; the invariance of S says nothing about where it goes",
+   "governed_by": "the linear equation of §1 while |δψ| ≪ ψ_min, then the nonlinear double well"
+  },
+  "quantum_vacuum_absent": {
+   "evidence": "ptum_task1_scan.run_scan metadata: quantum_vacuum_seeded = False",
+   "consequence": "no trajectory in the repository can start from a vacuum fluctuation; the de Sitter floor used in §4 is an external estimate, not a code input"
+  },
+  "label": "MATHEMATICALLY_PROVEN"
+ }
+}
