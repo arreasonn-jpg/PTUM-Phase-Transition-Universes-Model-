@@ -1,0 +1,41 @@
+{
+ "schema": "ptum.o42.evidence_ledger/v1.0",
+ "git_head_at_generation": "55eecba91554cb057907bb0e4b7dc0e9b739ca21",
+ "packages": [
+  {
+   "package": "validation/v2.7.4_energy_transfer_audit",
+   "establishes": "O4.2: energy budget, growth/transfer link, parametric split, validity map",
+   "used_here_for": "this task"
+  },
+  {
+   "package": "validation/v2.7.3_mathieu_floquet_audit",
+   "establishes": "O4.1: Floquet audit, G recomputation, w convention",
+   "used_here_for": "subject"
+  },
+  {
+   "package": "validation/v2.7.2_analytic_pump_bound",
+   "establishes": "O4: pump bound, zero-seed theorem, criteria algebra",
+   "used_here_for": "subject"
+  },
+  {
+   "package": "validation/v2.7.1_inventory_audit",
+   "establishes": "inventory audit + P01 pre-registration v1.0 (frozen)",
+   "used_here_for": "grid and thresholds, read-only"
+  },
+  {
+   "package": "reports/ptum_work_package_verification_2026-12-10.json",
+   "establishes": "published per-row Q, R_vir, w",
+   "used_here_for": "reproduction"
+  },
+  {
+   "package": "ptum_task1_simulation.py",
+   "establishes": "the equations, the transfer rate and the sector potentials",
+   "used_here_for": "independent reproduction, not modification"
+  }
+ ],
+ "verdicts": {
+  "strongest": "MATHEMATICALLY_PROVEN — action, equations, Jacobian, transfer term, conservation laws, growth-to-energy relation, w algebra",
+  "weakest": "UNRESOLVED — analytic closure of the overdamped corner, quantum-seeded growth; NOT_INDEPENDENTLY_VERIFIED — any physical energy-transfer claim",
+  "overall_not_used_to_hide": true
+ }
+}

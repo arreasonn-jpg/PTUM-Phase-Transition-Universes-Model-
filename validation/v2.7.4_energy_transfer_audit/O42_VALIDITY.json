@@ -1,0 +1,84 @@
+{
+ "schema": "ptum.o42.validity/v1.0",
+ "git_head_at_generation": "55eecba91554cb057907bb0e4b7dc0e9b739ca21",
+ "instructions": "one entry per result: parameter region, time window, error bound, required initial conditions, finite-volume dependence, breakdown of linearity, interpretation limit",
+ "results": [
+  {
+   "result": "ψ = 0 invariance",
+   "region": "all (Φ, Φ̇) and all parameter points of the model",
+   "window": "all t",
+   "error": "none — exact identity",
+   "initial_conditions": "none; the statement is about the vector field",
+   "finite_volume": "none — no spatial dependence at all",
+   "linearity_breakdown": "not applicable",
+   "interpretation": "a statement about the classical homogeneous truncation, not about the universe",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "result": "linearised perturbation equation",
+   "region": "|δψ| ≪ ψ_min and |δρ_ψ| ≪ ρ_Φ",
+   "window": "until |δψ| reaches the well bottom or ρ_ψ reaches ρ_Φ",
+   "error": "O(δψ²/ψ_min²) in the potential, O(δρ/ρ) in H",
+   "initial_conditions": "any (δψ, δψ̇); the exponent does not depend on them, the amplitude does",
+   "finite_volume": "k = 0 only; a lattice would add gradients and mode coupling",
+   "linearity_breakdown": "when |δψ| ~ ψ_min, i.e. after Δρ ≈ |V_min|/2",
+   "interpretation": "an amplifier statement, not a transfer statement",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "result": "growth bracket G_lower ≤ G ≤ G_upper",
+   "region": "all rows with |Φ| ≤ A_Φ (energy conservation) and m_eff² < 0 throughout",
+   "window": "t ∈ [0, 20/μ]",
+   "error": "rigorous bounds; the gap between them is the analytic ignorance",
+   "initial_conditions": "|Φ(0)| ≤ 0.99Φ_c and Φ̇ small enough that the turning point is A_Φ",
+   "finite_volume": "none",
+   "linearity_breakdown": "the bracket is about the exponent, not the amplitude",
+   "interpretation": "a bracket on an exponent; it cannot certify a final field value",
+   "label": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "result": "exchange term Q = ½(dm_eff²/dt)ψ²",
+   "region": "all of the truncation",
+   "window": "all t",
+   "error": "exact up to the truncation",
+   "initial_conditions": "ψ ≠ 0 is required; Q ∝ ψ²",
+   "finite_volume": "none at k = 0",
+   "linearity_breakdown": "the term is already quadratic in ψ, so it is the leading transfer",
+   "interpretation": "an energy exchange between two fluids, not a particle production rate",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "result": "parametric correction μ ⊃ −q²/(4A(1+A²))",
+   "region": "q/A ≤ 0.5 (measured error < 0.3 %)",
+   "window": "one modulation period, |a| constant",
+   "error": "O(q⁴)",
+   "initial_conditions": "none; a property of the equation",
+   "finite_volume": "none",
+   "linearity_breakdown": "not applicable",
+   "interpretation": "modulation reduces the growth; it never pumps",
+   "label": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "result": "w = (Qy−1)/(3Qy−4y+1) and the thresholds",
+   "region": "m_eff² < 0, one complete half-cycle, λ_ψ-free",
+   "window": "one half-cycle (the averages are per half-cycle)",
+   "error": "exact given Q and y; y is not reported",
+   "initial_conditions": "a bounded orbit in the well",
+   "finite_volume": "none",
+   "linearity_breakdown": "the identities are non-linear statements about the orbit",
+   "interpretation": "a diagnostic of the excitation, not a cosmological equation of state",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "result": "quantum-seeded growth",
+   "region": "unknown",
+   "window": "unknown",
+   "error": "unbounded — no quantum seed exists in the code",
+   "initial_conditions": "absent",
+   "finite_volume": "would dominate the answer",
+   "linearity_breakdown": "would occur immediately",
+   "interpretation": "no statement is possible from this code",
+   "label": "UNRESOLVED"
+  }
+ ]
+}

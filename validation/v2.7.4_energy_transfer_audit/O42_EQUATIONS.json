@@ -1,0 +1,206 @@
+{
+ "schema": "ptum.o42.equations/v1.0",
+ "git_head_at_generation": "55eecba91554cb057907bb0e4b7dc0e9b739ca21",
+ "action": "S = ∫d⁴x √(−g)[ M_Pl²R/2 − ½(∂Φ)² − ½(∂ψ)² − V(Φ,ψ) ],  V = V_eff(Φ) + U_int(Φ,ψ) − ½m_ψ²ψ² + ¼λ_ψψ⁴,  V_eff = V₀(1 − e^{−λ_φΦ²/M_Pl²}),  U_int = ½α m_ψ²Φ²ψ²/E_th²",
+ "normalisations": {
+  "M_Pl": "reduced Planck mass, T1.M_PL (GeV)",
+  "alpha": "α = (E_th/Φ_c)² by construction, so m_eff²(Φ_c) = 0 exactly",
+  "m_eff_sq": "m_ψ²(αΦ²/E_th² − 1) = m_ψ²(Φ²/Φ_c² − 1)  (GeV²)",
+  "coupling": "α m_ψ²/E_th² = m_ψ²/Φ_c²  (GeV⁰) — the only Φ-ψ coupling",
+  "units": {
+   "Φ": "GeV",
+   "Φ̇": "GeV²",
+   "ψ": "GeV",
+   "ψ̇": "GeV²",
+   "V": "GeV⁴",
+   "H": "GeV",
+   "T": "GeV⁻¹",
+   "G": "dimensionless"
+  },
+  "coupling_value_GeV0": 1.7339929956594505e-11
+ },
+ "background_equations": {
+  "Phi": "Φ̈ + 3HΦ̇ + V_eff'(Φ) + (α m_ψ²/E_th²)Φψ² = 0",
+  "psi": "ψ̈ + 3Hψ̇ + m_ψ²(Φ²/Φ_c² − 1)ψ + λ_ψψ³ = 0",
+  "H": "H² = (ρ_Φ + ρ_ψ)/3M_Pl²,  ρ_Φ = ½Φ̇² + V_eff,  ρ_ψ = ½ψ̇² + ½m_eff²ψ² + ¼λ_ψψ⁴",
+  "note": "ψ = 0 makes the Φ row autonomous: the two sectors decouple exactly on the zero-seed surface, which is the dynamical content of the O4 theorem"
+ },
+ "perturbation_equation": {
+  "form": "δψ̈ + 3Hδψ̇ + [m_eff²(Φ) + 3λ_ψψ_b²]δψ = 0,  ψ_b = 0 ⇒ L = d²/dt² + 3H d/dt + m_eff²",
+  "why_delta_H_drops": "ρ_ψ is quadratic in (ψ, ψ̇), so ∂H/∂ψ = ∂H/∂ψ̇ = 0 at ψ = 0: the linearised equation is exact, not an approximation",
+  "backreaction_of_δψ": "enters only at second order in δψ; see the energy-transfer sheet"
+ },
+ "transfer_rate_derivation": {
+  "statement": "multiplying the ψ row by ψ̇ and the Φ row by Φ̇ and using d/dt[½m_eff²ψ²] = m_eff²ψψ̇ + ½(dm_eff²/dt)ψ² gives dρ_ψ/dt + 3H(ρ_ψ+p_ψ) = +Q,  dρ_Φ/dt + 3H(ρ_Φ+p_Φ) = −Q,  Q = ½(dm_eff²/dt)ψ² = (α m_ψ²/E_th²)ΦΦ̇ψ²",
+  "agreement_with_the_source": "T1.waterfall_transfer_rate returns exactly (α m_ψ²/E_th²)ΦΦ̇ψ²; the derivation above reproduces it without reading the function",
+  "shifted_variant": "T1.waterfall_excitation_transfer_rate subtracts dV_min/dΦ·Φ̇ with V_min = −|m_eff²|²/(4λ_ψ); reproduced here as Q − dV_min/dΦ·Φ̇",
+  "checks": [
+   {
+    "Phi_over_Phi_c": 0.9,
+    "psi": 1000000000000.0,
+    "Phi_dot": -1e+26,
+    "d_m_eff_sq_dt_GeV4": -7.495423474318591e+33,
+    "transfer_rate_mine_GeV4": -3.7477117371592954e+57,
+    "transfer_rate_code_GeV4": -3.7477117371592954e+57,
+    "relative_difference": 0.0,
+    "V_min_GeV4": -9.025000000000016e+50,
+    "dVmin_dPhi_GeV3": 7.120652300602667e+33,
+    "shifted_transfer_mine_GeV4": 7.083175183231074e+59,
+    "shifted_transfer_code_GeV4": 7.083175183231074e+59,
+    "shifted_relative_difference": 0.0
+   },
+   {
+    "Phi_over_Phi_c": 0.5,
+    "psi": 5000000000000.0,
+    "Phi_dot": -1e+25,
+    "d_m_eff_sq_dt_GeV4": -4.1641241523992175e+32,
+    "transfer_rate_mine_GeV4": -5.2051551904990225e+57,
+    "transfer_rate_code_GeV4": -5.2051551904990225e+57,
+    "relative_difference": 0.0,
+    "V_min_GeV4": -1.4062500000000003e+52,
+    "dVmin_dPhi_GeV3": 1.5615465571497066e+34,
+    "shifted_transfer_mine_GeV4": 1.5094950052447164e+59,
+    "shifted_transfer_code_GeV4": 1.5094950052447164e+59,
+    "shifted_relative_difference": 0.0
+   },
+   {
+    "Phi_over_Phi_c": 0.2,
+    "psi": -4000000000000.0,
+    "Phi_dot": 1e+24,
+    "d_m_eff_sq_dt_GeV4": 1.665649660959687e+31,
+    "transfer_rate_mine_GeV4": 1.3325197287677496e+56,
+    "transfer_rate_code_GeV4": 1.3325197287677496e+56,
+    "relative_difference": 0.0,
+    "V_min_GeV4": -2.304e+52,
+    "dVmin_dPhi_GeV3": 7.995118372606497e+33,
+    "shifted_transfer_mine_GeV4": -7.861866399729723e+57,
+    "shifted_transfer_code_GeV4": -7.861866399729723e+57,
+    "shifted_relative_difference": 0.0
+   }
+  ],
+  "max_relative_difference": 0.0,
+  "max_shifted_relative_difference": 0.0
+ },
+ "jacobian": [
+  {
+   "Phi_over_Phi_c": 0.99,
+   "J_psidot_psi": 1.98999999999998e+24,
+   "expected": 1.9899999999999807e+24,
+   "J_psidot_psidot": -9775257668.89013,
+   "expected_psidot": -9775257668.89013,
+   "psi_to_phi_coupling": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matches": true
+  },
+  {
+   "Phi_over_Phi_c": 0.6,
+   "J_psidot_psi": 6.400000000000002e+25,
+   "expected": 6.400000000000002e+25,
+   "J_psidot_psidot": -5942176231.782594,
+   "expected_psidot": -5942176231.782594,
+   "psi_to_phi_coupling": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matches": true
+  },
+  {
+   "Phi_over_Phi_c": 1.05,
+   "J_psidot_psi": -1.0249999999999963e+25,
+   "expected": -1.024999999999996e+25,
+   "J_psidot_psidot": -10361533635.94448,
+   "expected_psidot": -10361533635.94448,
+   "psi_to_phi_coupling": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matches": true
+  }
+ ],
+ "o41_coefficients_reproduced": [
+  {
+   "V0_GeV4": 1e+64,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 0.1,
+   "rho_A": 0.9951564226176369,
+   "a": -0.7483154023946685,
+   "q": -0.3669954238026658,
+   "q_over_a": 0.4904287986432611,
+   "h_factor": 0.9808575972865223,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "G_upper": 88.12258619488684,
+   "G_lower": 1.374226439029391,
+   "requirement": 2.142054124894328,
+   "margin_upper": 85.9805320699925,
+   "m_Phi_curvature_ratio": 0.9708649521260464
+  },
+  {
+   "V0_GeV4": 1e+58,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 0.01,
+   "rho_A": 0.9951564226176369,
+   "a": -74.83154023946685,
+   "q": -36.69954238026658,
+   "q_over_a": 0.4904287986432611,
+   "h_factor": 0.9808575972865223,
+   "amplitude_decay_per_period": 0.02290774416919235,
+   "G_upper": 134.95015687795157,
+   "G_lower": 8.597020999667285,
+   "requirement": 5.595931764385397,
+   "margin_upper": 129.35422511356617,
+   "m_Phi_curvature_ratio": 0.9708649521260464
+  },
+  {
+   "V0_GeV4": 1e+55,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 1.0,
+   "rho_A": 0.9951564226176369,
+   "a": -74831.5402394668,
+   "q": -36699.54238026657,
+   "q_over_a": 0.4904287986432613,
+   "h_factor": 0.9808575972865223,
+   "amplitude_decay_per_period": 0.02290774416919236,
+   "G_upper": 141.55509467601263,
+   "G_lower": 13.717622717919228,
+   "requirement": 6.7472243108824195,
+   "margin_upper": 134.8078703651302,
+   "m_Phi_curvature_ratio": 0.9708649521260463
+  }
+ ],
+ "approximations_and_neglected_terms": [
+  {
+   "term": "homogeneity (k = 0)",
+   "why": "the solver has no spatial degree of freedom",
+   "error": "exact within the truncation; a lattice would add gradient and mode-mixing terms"
+  },
+  {
+   "term": "Φ(t) as a prescribed background",
+   "why": "the ψ sector is treated as a probe",
+   "error": "valid while |ρ_ψ| ≪ ρ_Φ; quantified per row in the energy sheet"
+  },
+  {
+   "term": "quartically truncated ψ potential",
+   "why": "the code's potential stops at ψ⁴",
+   "error": "exact for the code; a physical ψ would need higher operators"
+  },
+  {
+   "term": "single scalar, no gauge field",
+   "why": "model definition",
+   "error": "not an approximation, a scope limit"
+  },
+  {
+   "term": "m_Φ from the plateau curvature",
+   "why": "V_eff'' evaluated in the small-x limit",
+   "error": "exact curvature at Φ_c is exp(−x)(1−2x) times the plateau value, i.e. a 2.83% shift at x = 0.0188; propagated to a and q"
+  }
+ ],
+ "label": "MATHEMATICALLY_PROVEN"
+}

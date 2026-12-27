@@ -1,0 +1,40 @@
+{
+ "schema": "ptum.o42.labels/v1.0",
+ "vocabulary": [
+  "MATHEMATICALLY_PROVEN",
+  "ANALYTICALLY_DERIVED",
+  "DERIVED_WITH_APPROXIMATIONS",
+  "NUMERICALLY_SUPPORTED_ONLY",
+  "NOT_INDEPENDENTLY_VERIFIED",
+  "UNRESOLVED"
+ ],
+ "sub_results": {
+  "action_and_equations": "MATHEMATICALLY_PROVEN",
+  "jacobian_matches_source": "MATHEMATICALLY_PROVEN",
+  "transfer_rate_reproduces_source": "MATHEMATICALLY_PROVEN",
+  "o41_coefficients_reproduced": "MATHEMATICALLY_PROVEN",
+  "solution_classes": "MATHEMATICALLY_PROVEN",
+  "local_vs_floquet_distinction": "MATHEMATICALLY_PROVEN",
+  "floquet_validity_window": "DERIVED_WITH_APPROXIMATIONS",
+  "growth_bracket": "ANALYTICALLY_DERIVED",
+  "growth_verdicts_per_row": "ANALYTICALLY_DERIVED",
+  "overdamped_analytic_closure": "UNRESOLVED",
+  "sector_energy_definitions": "MATHEMATICALLY_PROVEN",
+  "exchange_term": "MATHEMATICALLY_PROVEN",
+  "conservation_residuals": "NUMERICALLY_SUPPORTED_ONLY",
+  "growth_to_energy_relation": "MATHEMATICALLY_PROVEN",
+  "backreaction_condition": "ANALYTICALLY_DERIVED",
+  "backreaction_rows_violating": "ANALYTICALLY_DERIVED",
+  "parametric_closed_form": "ANALYTICALLY_DERIVED",
+  "parametric_sign_theorem": "ANALYTICALLY_DERIVED",
+  "comparison_bounds": "ANALYTICALLY_DERIVED",
+  "w_second_argument": "MATHEMATICALLY_PROVEN",
+  "wq_claims": "MATHEMATICALLY_PROVEN",
+  "convention_inconsistency": "ANALYTICALLY_DERIVED",
+  "published_row_reproduction": "ANALYTICALLY_DERIVED",
+  "quantum_seeded_growth": "UNRESOLVED",
+  "physical_energy_transfer": "NOT_INDEPENDENTLY_VERIFIED"
+ },
+ "overall": "ANALYTICALLY_DERIVED",
+ "rule": "the overall label is not used to hide either end: the weakest sub-results are UNRESOLVED (overdamped closure, quantum seeding) and NOT_INDEPENDENTLY_VERIFIED (any physical energy transfer claim); the strongest are MATHEMATICALLY_PROVEN (the equations, the transfer term, the conservation laws, the w algebra)"
+}
