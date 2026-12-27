@@ -1,0 +1,24 @@
+{
+ "schema": "ptum.o43.invariance/v1.0",
+ "gates": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Stage-5": "CLOSED"
+ },
+ "pr_36": "OPEN, not merged",
+ "pr_37": "DRAFT",
+ "campaign_started": false,
+ "campaign_rows_integrated": 0,
+ "parameter_sweep_performed": false,
+ "thresholds_changed": false,
+ "preregistration_v1_0_written": false,
+ "preregistration_v1_1_opened": false,
+ "previous_evidence_packages_modified": false,
+ "new_physical_result_transferred": false,
+ "maturity": {
+  "historical": "87.5 % HOLD delta 0.0"
+ },
+ "synthetic_integrations": "Mathieu monodromies, one Riccati integration per grid geometry and two symbolic derivations; no PTUM parameter set is integrated anywhere",
+ "what_this_is_not": "not a validation campaign, not an observational test, not a physical result. A negative audit result removes a claim; it never adds evidence for the theory"
+}

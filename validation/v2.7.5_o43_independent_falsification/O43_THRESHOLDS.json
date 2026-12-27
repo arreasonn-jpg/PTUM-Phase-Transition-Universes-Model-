@@ -1,0 +1,97 @@
+{
+ "schema": "ptum.o43.thresholds/v1.0",
+ "definitions": {
+  "Q": "λ⟨ψ⁴⟩/⟨|m_eff²|ψ²⟩ = ⟨ψ⁴⟩/(ψ_min²⟨ψ²⟩)",
+  "q": "¼⟨s⁴⟩/(½|η|⟨s²⟩) with s = ψ/ψ_min ⇒ q = Q/2 (stated, verified algebraically)",
+  "y": "⟨ψ²⟩/ψ_min²",
+  "R": "⟨K⟩/(2⟨V4⟩) with K = ½ψ̇², V4 = ¼λψ⁴ — the ratio the model code averages"
+ },
+ "symbolic": {
+  "T": "lam*psi_min2**2*y*(Q - 1)/2",
+  "rho_raw": "lam*psi_min2**2*y*(3*Q - 4)/4",
+  "p_raw": "Q*lam*psi_min2**2*y/4",
+  "rho_exc": "lam*psi_min2**2*(3*Q*y - 4*y + 1)/4",
+  "p_exc": "lam*psi_min2**2*(Q*y - 1)/4",
+  "w_raw": "Q/(3*Q - 4)",
+  "w_exc": "(Q*y - 1)/(3*Q*y - 4*y + 1)",
+  "R_code": "(Q - 1)/Q",
+  "w_exc_target": "(Q*y - 1)/(3*Q*y - 4*y + 1)",
+  "w_exc_matches": true,
+  "w_raw_matches": true,
+  "R_matches": true
+ },
+ "w_exc_derived_and_matches_O42": true,
+ "R_derived_exactly": true,
+ "w_raw_derived": "Q/(3*Q - 4)",
+ "w_raw_derived_and_matches": true,
+ "thresholds": {
+  "w_exc": "(Q*y - 1)/(3*Q*y - 4*y + 1)",
+  "w_raw": "Q/(3*Q - 4)",
+  "Q_star_exc": "(92*y - 83)/(9*y)",
+  "Q_star_exc_asymptote": 10.222222222222221,
+  "Q_star_raw": 10.222222222222221,
+  "Q_star_exc_at_y_6_6357": 8.832442324156617,
+  "y_where_Q_star_equals_10": 41.5,
+  "T3_condition": "|1 − 1/Q − 1| < 0.10  ⇔  1/Q < 0.10  ⇔  Q > 10  (exact, y-free)",
+  "T2_condition_exc": "|w_exc − 1/3| < 0.05  ⇔  Q > Q*(y) = 4c/(3c−1) − (c+1)/((3c−1)y), c = 23/60",
+  "T2_condition_raw": "|w_raw − 1/3| < 0.05  ⇔  Q > 10.2222…  (y-free)",
+  "nesting_exc": "T3 ⇒ T2_exc  ⇔  Q*(y) < 10  ⇔  y < y_cross",
+  "nesting_raw": "T3 ⇒ T2_raw is FALSE (10 < 10.2222)"
+ },
+ "y_range": {
+  "lower": "y ≥ 1 with equality only for a field sitting exactly at the minimum",
+  "hard_constraint": "Qy = ⟨ψ⁴⟩/ψ_min⁴ ≥ 1 by Cauchy–Schwarz, hence w_exc ≥ 0 and Q ≥ 1/y",
+  "singularity_of_w_exc": [
+   "-1/(3*Q - 4)"
+  ],
+  "rho_exc_vanishing_locus": [
+   "1/Q"
+  ],
+  "pole_of_w_exc_in_the_physical_domain": {
+   "locus": "y = 1/(4 − 3Q)  with  1 ≤ Q < 4/3",
+   "reachable": "Qy = Q/(4 − 3Q) ≥ 1 on the whole strip, so every point is compatible with Cauchy–Schwarz and with y ≥ 1; small oscillations about the bottom live here",
+   "table": [
+    {
+     "Q": 1.0,
+     "y_pole": 1.0,
+     "Q_times_y": 1.0,
+     "numerator_at_pole": 0.0
+    },
+    {
+     "Q": 1.05,
+     "y_pole": 1.1764705882352946,
+     "Q_times_y": 1.2352941176470593,
+     "numerator_at_pole": 0.23529411764705932
+    },
+    {
+     "Q": 1.1,
+     "y_pole": 1.428571428571429,
+     "Q_times_y": 1.571428571428572,
+     "numerator_at_pole": 0.5714285714285721
+    },
+    {
+     "Q": 1.2,
+     "y_pole": 2.499999999999998,
+     "Q_times_y": 2.9999999999999973,
+     "numerator_at_pole": 1.9999999999999973
+    },
+    {
+     "Q": 1.3,
+     "y_pole": 10.000000000000036,
+     "Q_times_y": 13.000000000000046,
+     "numerator_at_pole": 12.000000000000046
+    }
+   ],
+   "consequence": "w_exc is unbounded on the strip 1 ≤ Q < 4/3, so |w_exc − 1/3| < 0.05 is NOT equivalent to a single lower bound on Q there; the T2 condition has to be stated piecewise (and at Q = 1, y = 1 it is 0/0)"
+  },
+  "degenerate_point": "(Q, y) = (1, 1): both numerator and denominator of w_exc vanish; this is the static field at the bottom, where the sector has no pressure and no density to speak of"
+ },
+ "single_row_warning": {
+  "statement": "Q*(y) needs y, and y is not an output of P01. Inverting one published row gives y = 6.6357 and Q* = 8.832; that fixes the threshold for *that* orbit only. Any statement of the form 'Q* = 8.8' without a y-distribution is not a threshold of the model"
+ },
+ "convention_effect_on_thresholds": {
+  "w_shift_for_published_row": 0.0074053886552222226,
+  "Q_star_shift": 1.3897798980656049,
+  "consequence": "the same data support two different thresholds depending on the potentials convention; the nesting verdict also flips (see thresholds.nesting_raw)"
+ }
+}

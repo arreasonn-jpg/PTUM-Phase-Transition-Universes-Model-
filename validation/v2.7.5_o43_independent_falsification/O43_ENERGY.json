@@ -1,0 +1,91 @@
+{
+ "schema": "ptum.o43.energy/v1.0",
+ "lagrangian_rows": {
+  "phi_row": "3*H*Derivative(Phi(t), t) + Derivative(Phi(t), (t, 2)) + 2*V0*lam*Phi(t)*exp(-lam*Phi(t)**2/Mpl**2)/Mpl**2 + alpha*m2*Phi(t)*psi(t)**2/Eth**2",
+  "psi_row": "3*H*Derivative(psi(t), t) + lam_psi*psi(t)**3 - m2*psi(t) + Derivative(psi(t), (t, 2)) + alpha*m2*Phi(t)**2*psi(t)/Eth**2"
+ },
+ "continuity_derivation": {
+  "Q": "A2*Phi(t)*psi(t)**2*Derivative(Phi(t), t)",
+  "Q_target": "A2*Phi(t)*psi(t)**2*Derivative(Phi(t), t)",
+  "difference": "0"
+ },
+ "Q_is_exactly_the_target": true,
+ "shifted_convention": {
+  "Q_exc_direct": "(-Psi0**2*lam_psi + A2(t))*Derivative(A2(t), t)/(2*lam_psi)",
+  "Q_exc_identity": "(-Psi0**2*lam_psi + A2(t))*Derivative(A2(t), t)/(2*lam_psi)",
+  "target": "(-Psi0**2*lam_psi + A2(t))*Derivative(A2(t), t)/(2*lam_psi)",
+  "V_exc_equals_completed_square": true,
+  "direct_matches_target": true,
+  "identity_matches_target": true
+ },
+ "numeric_checks": [
+  {
+   "Phi_over_Phi_c": 0.9,
+   "psi": 1000000000000.0,
+   "Phi_dot": -1e+26,
+   "Q_from_definition": -3.747711737052298e+57,
+   "Q_from_coupling_form": -3.747711737159297e+57,
+   "relative_difference": 2.8550481725057483e-11,
+   "continuity_residual": 0.0,
+   "continuity_relative": 0.0
+  },
+  {
+   "Phi_over_Phi_c": 0.5,
+   "psi": -5000000000000.0,
+   "Phi_dot": 1e+25,
+   "Q_from_definition": 5.205155190412514e+57,
+   "Q_from_coupling_form": 5.205155190499023e+57,
+   "relative_difference": 1.6619959587567785e-11,
+   "continuity_residual": 0.0,
+   "continuity_relative": 0.0
+  },
+  {
+   "Phi_over_Phi_c": 0.2,
+   "psi": 4000000000000.0,
+   "Phi_dot": 7e+23,
+   "Q_from_definition": 9.327638101219225e+55,
+   "Q_from_coupling_form": 9.327638101374249e+55,
+   "relative_difference": 1.6619848825153987e-11,
+   "continuity_residual": 1.0889035741470031e+40,
+   "continuity_relative": 1.167394749164498e-16
+  }
+ ],
+ "max_relative_difference": 2.8550481725057483e-11,
+ "max_continuity_residual": 1.167394749164498e-16,
+ "direction_of_flow": [
+  {
+   "psi_over_psi_min": 0.25,
+   "Q_raw": -4.450407687876663e+58,
+   "Q_excitation": 6.675611531814994e+59,
+   "raw_loses_energy": true,
+   "excitation_loses_energy": false
+  },
+  {
+   "psi_over_psi_min": 1.0,
+   "Q_raw": -7.12065230060266e+59,
+   "Q_excitation": 1.2877039476747621e+44,
+   "raw_loses_energy": true,
+   "excitation_loses_energy": false
+  },
+  {
+   "psi_over_psi_min": 2.0,
+   "Q_raw": -2.848260920241064e+60,
+   "Q_excitation": -2.136195690180798e+60,
+   "raw_loses_energy": true,
+   "excitation_loses_energy": true
+  },
+  {
+   "psi_over_psi_min": 5.0,
+   "Q_raw": -1.780163075150665e+61,
+   "Q_excitation": -1.7089565521446384e+61,
+   "raw_loses_energy": true,
+   "excitation_loses_energy": true
+  }
+ ],
+ "convention_equivalence": {
+  "statement": "V_ψ → V_ψ − V_min(Φ) and V_eff → V_eff + V_min(Φ) leaves the ψ row unchanged (the shift is ψ-independent), leaves the Φ row unchanged (it is the same total potential), and leaves ρ_total, p_total invariant; it shifts ρ and p of each sector by ∓V_min and therefore changes w of the sector",
+  "rho_shift": "ρ_exc = ρ_raw − V_min,  p_exc = p_raw + V_min  ⇒  ρ_exc + p_exc = ρ_raw + p_raw",
+  "Q_shift": "Q_exc = Q_raw − dV_min/dt = ½(dm_eff²/dt)(ψ² − ψ_min²)",
+  "w_shift": "w_raw = Q/(3Q − 4)  vs  w_exc = (Qy − 1)/(3Qy − 4y + 1): different functions of Q"
+ }
+}

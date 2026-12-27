@@ -1,0 +1,86 @@
+{
+ "schema": "ptum.o43.manifest/v1.0",
+ "generated_at_utc": "2026-12-27T14:54:55+00:00",
+ "files": {
+  "validation/v2.7.5_o43_independent_falsification/code/ptum_o43_independent.py": {
+   "sha256": "3616b354fb29b3bdf47c88a6f12e670bc7754547b3e7dd08d351f6c9f271e2f9",
+   "bytes": 93807
+  },
+  "tests/test_ptum_o43_independent.py": {
+   "sha256": "9ec40205524d0ad854ff066b890d86a0078e7dd830badc61b6f6cf86170e1ab7",
+   "bytes": 18732
+  },
+  "validation/v2.7.5_o43_independent_falsification/RAPOR_O43_BAGIMSIZ_DENETIM.md": {
+   "sha256": "c0d645c7aea0f8b500e228680fa4661be6393c3ce307f1016ca0d343e8906193",
+   "bytes": 19524
+  },
+  "validation/v2.7.5_o43_independent_falsification/DENETIM_A_MATHIEU_ISARET.md": {
+   "sha256": "35c8f661b1104d2cfc7572f1077642e1968ab645adde3df2d62b665c5ebe078e",
+   "bytes": 12122
+  },
+  "validation/v2.7.5_o43_independent_falsification/DENETIM_B_ENERJI_AKTARIMI.md": {
+   "sha256": "b1cf96474bdf12abb04d7ae6059f9e0b71471bcd77bcca5ee65da2de830218c2",
+   "bytes": 6976
+  },
+  "validation/v2.7.5_o43_independent_falsification/DENETIM_C_BUYUME_SINIRLARI.md": {
+   "sha256": "4f8a73ae8e0609da2523e86e950ccd36ee1ec24236bc9f7dc59879e5ab92eefc",
+   "bytes": 8504
+  },
+  "validation/v2.7.5_o43_independent_falsification/DENETIM_D_ESIK_MANTIGI.md": {
+   "sha256": "74c2c457747fb9a7cb7a42aaf1878b3832d4cf63abab6f52e7d43245397d61a9",
+   "bytes": 7176
+  },
+  "validation/v2.7.5_o43_independent_falsification/DENETIM_E_KANIT_SINIFLANDIRMASI.md": {
+   "sha256": "9ef3ce3a37d497d1e3f278f63848526a7979b387700f83716e9004df55321b1d",
+   "bytes": 7069
+  },
+  "validation/v2.7.5_o43_independent_falsification/VARSAYIMLAR_VE_GECERLILIK.md": {
+   "sha256": "3f51b1c081841d4f59d46b08c806ce0e8fffaa64d498d3f751e0e1703dcb4be7",
+   "bytes": 4836
+  },
+  "validation/v2.7.5_o43_independent_falsification/KARSI_ORNEKLER.md": {
+   "sha256": "a1088e86bbfcb95850c1d5d4e0031ad3e15e8d6214d520af7804df6651520443",
+   "bytes": 6238
+  },
+  "validation/v2.7.5_o43_independent_falsification/O43_CLAIMS.json": {
+   "sha256": "b9aa88878aba45ff2b20938278f758594e83208c3fe491c31a7275b1e4258fbc",
+   "bytes": 19947
+  },
+  "validation/v2.7.5_o43_independent_falsification/O43_COUNTEREXAMPLES.json": {
+   "sha256": "ba45593ddc527510de6e4382ef7c2813c68a4ca0090e6dd6b2681a45b46df353",
+   "bytes": 6276
+  },
+  "validation/v2.7.5_o43_independent_falsification/O43_ENERGY.json": {
+   "sha256": "f62b9032e07a82c34954de59bfb37c798bdfe59c75cc99d9337a83daa3966b43",
+   "bytes": 3368
+  },
+  "validation/v2.7.5_o43_independent_falsification/O43_GROWTH.json": {
+   "sha256": "8a538fe253c014a4d78da1d1b94f49474bd1c0fd0d240a6f30d36de8d4d047fc",
+   "bytes": 24591
+  },
+  "validation/v2.7.5_o43_independent_falsification/O43_IMMUTABILITY.json": {
+   "sha256": "c599e703ba9b15e5518bf5b998135b8daa15e45cf168982ac9fe3a8d407a360d",
+   "bytes": 1002
+  },
+  "validation/v2.7.5_o43_independent_falsification/O43_INVARIANCE.json": {
+   "sha256": "e7a411562afbb9fe3746cf8dfde59048b519581738e296a419e538c642572ed2",
+   "bytes": 901
+  },
+  "validation/v2.7.5_o43_independent_falsification/O43_MATHIEU.json": {
+   "sha256": "7b6d82954de99c9347bc373aca37319fd55241996267a1d20b73cfe399546ee3",
+   "bytes": 58260
+  },
+  "validation/v2.7.5_o43_independent_falsification/O43_RECONCILIATION.json": {
+   "sha256": "28d1e9edc206d7dc6d67be67f4538502ff0402d714f8063a7cdd8884529b0ca3",
+   "bytes": 444
+  },
+  "validation/v2.7.5_o43_independent_falsification/O43_THRESHOLDS.json": {
+   "sha256": "dcde32c597c8d5894c6aa412b8f1e3cb50a72e523a26994303463af2f5c3a069",
+   "bytes": 3959
+  },
+  "validation/v2.7.5_o43_independent_falsification/O43_VERDICTS.json": {
+   "sha256": "d8651a514a88c49d2b5418ae658a67c63a623ae47235131f4eb4d8de404feb32",
+   "bytes": 1916
+  }
+ }
+}

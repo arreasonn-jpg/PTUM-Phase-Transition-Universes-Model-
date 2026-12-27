@@ -1,0 +1,35 @@
+{
+ "schema": "ptum.o43.verdicts/v1.0",
+ "audits": {
+  "A_mathieu_sign": {
+   "verdict": "PARTIALLY FALSIFIED",
+   "stands": "A1 (the O(q²) coefficient and its sign, three derivations) and A5 (row-by-row on the grid)",
+   "falls": "A3 (universal no-pumping), A4 (the stated validity parameter) and A6 ('a < 0 is always unstable')",
+   "label": "RETRACTED for A3; MATHEMATICALLY_PROVEN for A1"
+  },
+  "B_energy_transfer": {
+   "verdict": "STANDS WITH ONE SENTENCE RETRACTED",
+   "stands": "B1–B4: the exchange term, the sector continuity, the shifted convention, the physical equivalence",
+   "falls": "B5: 'the excitation energy rises' is not unconditional; Q_exc = ½(dm²/dt)(ψ² − ψ_min²)",
+   "label": "MATHEMATICALLY_PROVEN for B1–B4; RETRACTED for B5"
+  },
+  "C_growth_bounds": {
+   "verdict": "PARTIALLY FALSIFIED",
+   "stands": "the bracket as a conditional statement; G as an amplitude exponent; the Floquet-period caveat",
+   "falls": "the premise '|Φ| < Φ_c always' — contradicted by the pre-registered initial condition; once it is dropped the sufficiency count collapses from 29 to 0 (38 unresolved) and G_lower is identically zero",
+   "label": "CONDITIONALLY_SUPPORTED; the 29/9/7 split is NUMERICALLY_REPRODUCED under O4.2's definitions"
+  },
+  "D_thresholds": {
+   "verdict": "STANDS WITH TWO CONSTANTS CORRECTED",
+   "stands": "w_exc, R = 1 − 1/Q, non-equivalence, non-independence, q = Q/2",
+   "falls": "the nesting constant y < 18.2 (correct value 41.5), the convention-freedom of the nesting claim, and the single-inequality reading of T2 on the strip 1 ≤ Q < 4/3",
+   "label": "MATHEMATICALLY_PROVEN (with corrections)"
+  },
+  "E_independence": {
+   "verdict": "SUPPLIED",
+   "detail": "claims with seven fields each and six allowed labels; the label counts are in O43_CLAIMS.json",
+   "label": "see O43_CLAIMS.json"
+  }
+ },
+ "generated_at_utc": "2026-12-27T14:54:55+00:00"
+}
