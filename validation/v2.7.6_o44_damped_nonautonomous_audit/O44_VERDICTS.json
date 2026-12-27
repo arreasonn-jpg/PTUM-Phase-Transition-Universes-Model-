@@ -1,0 +1,52 @@
+{
+ "schema": "ptum.o44.verdicts/v1.0",
+ "generated_at_utc": "2026-12-27T16:31:43+00:00",
+ "row_verdicts": {
+  "RESOLVED_GROWTH": 8,
+  "RESOLVED_NO_GROWTH": 1,
+  "CONDITIONALLY_RESOLVED": 0,
+  "UNRESOLVED": 0,
+  "INVALID_BACKGROUND": 12
+ },
+ "growth_possible": {
+  "true": "where a verified lower bound reaches the requirement",
+  "value_rows": [
+   1e+61,
+   1e+61,
+   1e+63,
+   1e+63,
+   1e+63,
+   1e+64,
+   1e+64,
+   1e+64
+  ]
+ },
+ "growth_suppressed": [
+  1e+58
+ ],
+ "invalid_background": [
+  1e+61,
+  1e+63,
+  1e+63,
+  1e+63,
+  1e+64,
+  1e+64,
+  1e+64,
+  1e+55,
+  1e+55,
+  1e+55,
+  1e+58,
+  1e+58
+ ],
+ "net_transfer_present": "out of psi",
+ "undecidable": [],
+ "summary": "the four categories are kept separate: growth possible (proven lower bound), growth suppressed (proven upper bound below the requirement), net energy transfer (sign of int Q dt against the damping loss), undecidable (neither bound reaches the requirement)",
+ "gates": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET",
+  "Stage-5": "CLOSED",
+  "P01": "NOT STARTED"
+ }
+}

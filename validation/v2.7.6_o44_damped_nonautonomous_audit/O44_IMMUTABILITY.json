@@ -1,0 +1,34 @@
+{
+ "validation/v2.7.2_analytic_pump_bound": {
+  "manifest": "SHA256_MANIFEST_O4.json",
+  "checked": 24,
+  "mismatches": [],
+  "ok": true
+ },
+ "validation/v2.7.3_mathieu_floquet_audit": {
+  "manifest": "SHA256_MANIFEST_O41.json",
+  "checked": 20,
+  "mismatches": [],
+  "ok": true
+ },
+ "validation/v2.7.4_energy_transfer_audit": {
+  "manifest": "SHA256_MANIFEST_O42.json",
+  "checked": 24,
+  "mismatches": [],
+  "ok": true
+ },
+ "validation/v2.7.5_o43_independent_falsification": {
+  "manifest": "SHA256_MANIFEST_O43.json",
+  "checked": 20,
+  "mismatches": [],
+  "ok": true
+ },
+ "prereg": {
+  "path": "validation/v2.7.1_inventory_audit/P01_PREREGISTRATION_v1.0.json",
+  "sha256": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+  "expected": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+  "ok": true
+ },
+ "all_ok": true,
+ "note": "read-only check of the frozen packages; O4.4 writes nothing outside its own directory"
+}
