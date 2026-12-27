@@ -1,0 +1,67 @@
+{
+ "schema": "ptum.master_program.manifest/v2.7",
+ "generated_utc": "2026-12-27T10:06:12Z",
+ "git_head_at_generation": "d534766fc7b9aa1fae0ce1accd652600c1747023",
+ "self_excluded": "SHA256_MANIFEST_v2.7.json",
+ "how_to_verify": "recompute sha256 of each entry; the manifest never contains its own hash",
+ "files": {
+  "ptum_v27_analysis.py": {
+   "sha256": "5e5200cce5db3491b309e62a0411ee318d17f81485b0e1b067505e0bce9a0f12",
+   "bytes": 33659
+  },
+  "ptum_v27_inventory.py": {
+   "sha256": "a483c8d965f5efa2bb794acb5ee70a229098a42b9b2cd9863bc91447604b61eb",
+   "bytes": 32115
+  },
+  "tests/test_ptum_v27_inventory.py": {
+   "sha256": "e8d47f35a09e30c98206e5b3f61202a0eb68b4b4272b3d53f64a4c5cfaef3fc4",
+   "bytes": 7209
+  },
+  "validation/v2.7_master_program_inventory/INVENTORY_v2.7.json": {
+   "sha256": "3503158a27637aa074b0b7dceb1eb2f769b0b408c1af572c71862d6779e518ea",
+   "bytes": 83834
+  },
+  "validation/v2.7_master_program_inventory/IMMUTABILITY_v2.7.json": {
+   "sha256": "07f7d14a306f77d7a7d34766987a646bf988ce5754efb8ef54ff65f00c15753e",
+   "bytes": 2034
+  },
+  "validation/v2.7_master_program_inventory/INVARIANCE_v2.7.json": {
+   "sha256": "1d58f3809bd025a139f9662cce1a2c957adb4f32fa79874a483b2addda237c91",
+   "bytes": 978
+  },
+  "validation/v2.7_master_program_inventory/RAPOR_v2.7_ENVANTER.md": {
+   "sha256": "89928eb9d8a20be128dc6f3b12173d4d3df8a616e3ce461de8221a2ee5e5b653",
+   "bytes": 19942
+  },
+  "validation/v2.7_master_program_inventory/raw/gate_matrix_v27.json": {
+   "sha256": "786d80bf226ed4ac8238a2a52579d83657085afc25fde1327e61de66da0a2518",
+   "bytes": 3122
+  },
+  "validation/v2.7_master_program_inventory/raw/claims_v27.json": {
+   "sha256": "8ef7d23fa494a9561b9a997d83d567d94ff4a1bd508824ff092fe420f18c9f9e",
+   "bytes": 2106
+  },
+  "validation/v2.7_master_program_inventory/raw/code_evidence_v27.json": {
+   "sha256": "6cf94b0e53a2d645a3a4454dbfd5317e929dc7be5829e124293dc15bbe22cde0",
+   "bytes": 36389
+  },
+  "validation/v2.7_master_program_inventory/raw/top20_v27.json": {
+   "sha256": "71abdd6a4cd42bbc9fe8c1b8b495c15d253c1248ac839b7afa2e41acbd164500",
+   "bytes": 23961
+  }
+ },
+ "missing": [],
+ "untracked": [
+  "ptum_v27_analysis.py",
+  "ptum_v27_inventory.py",
+  "tests/test_ptum_v27_inventory.py",
+  "validation/v2.7_master_program_inventory/IMMUTABILITY_v2.7.json",
+  "validation/v2.7_master_program_inventory/INVARIANCE_v2.7.json",
+  "validation/v2.7_master_program_inventory/INVENTORY_v2.7.json",
+  "validation/v2.7_master_program_inventory/RAPOR_v2.7_ENVANTER.md",
+  "validation/v2.7_master_program_inventory/raw/claims_v27.json",
+  "validation/v2.7_master_program_inventory/raw/code_evidence_v27.json",
+  "validation/v2.7_master_program_inventory/raw/gate_matrix_v27.json",
+  "validation/v2.7_master_program_inventory/raw/top20_v27.json"
+ ]
+}

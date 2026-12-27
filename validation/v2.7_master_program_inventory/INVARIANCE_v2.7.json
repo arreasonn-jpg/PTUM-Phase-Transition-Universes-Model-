@@ -1,0 +1,40 @@
+{
+ "schema": "ptum.master_program.invariance/v2.7",
+ "generated_utc": "2026-12-27T10:06:12Z",
+ "git_head_at_generation": "d534766fc7b9aa1fae0ce1accd652600c1747023",
+ "gates_before": {
+  "Gate 1": "MET",
+  "Gate 2": "PARTIAL",
+  "Gate 3": "PARTIAL",
+  "Gate 4": "MET",
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 7": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET",
+  "Gate 10": "PARTIAL"
+ },
+ "gates_after": {
+  "Gate 1": "MET",
+  "Gate 2": "PARTIAL",
+  "Gate 3": "PARTIAL",
+  "Gate 4": "MET",
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 7": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET",
+  "Gate 10": "PARTIAL"
+ },
+ "gates_unchanged": true,
+ "stage_5": "CLOSED",
+ "G6_relic": "NOT_AVAILABLE",
+ "G8": "OPEN",
+ "maturity": {
+  "value": "87.5 %",
+  "status": "HOLD",
+  "delta": 0.0
+ },
+ "reason": "an inventory moves nothing. It records what the artifacts already say and where each statement's evidence lives",
+ "packages_untouched": true
+}

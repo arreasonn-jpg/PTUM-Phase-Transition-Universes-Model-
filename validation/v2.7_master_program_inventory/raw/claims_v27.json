@@ -1,0 +1,106 @@
+{
+ "theoretical_inventory": {
+  "source": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+  "columns": [
+   "PROVEN",
+   "PHENOMENOLOGICAL",
+   "ASSUMED",
+   "UNRESOLVED"
+  ],
+  "rows": [
+   {
+    "category": "Creation sector",
+    "PROVEN": 2,
+    "PHENOMENOLOGICAL": 0,
+    "ASSUMED": 3,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Tachyonic-to-quartic",
+    "PROVEN": 4,
+    "PHENOMENOLOGICAL": 1,
+    "ASSUMED": 5,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Sound speed",
+    "PROVEN": 3,
+    "PHENOMENOLOGICAL": 1,
+    "ASSUMED": 0,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Energy-momentum",
+    "PROVEN": 4,
+    "PHENOMENOLOGICAL": 0,
+    "ASSUMED": 2,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Dark matter",
+    "PROVEN": 3,
+    "PHENOMENOLOGICAL": 1,
+    "ASSUMED": 5,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Reheating",
+    "PROVEN": 0,
+    "PHENOMENOLOGICAL": 0,
+    "ASSUMED": 4,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "EFT hierarchy",
+    "PROVEN": 4,
+    "PHENOMENOLOGICAL": 0,
+    "ASSUMED": 0,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Observational",
+    "PROVEN": 6,
+    "PHENOMENOLOGICAL": 0,
+    "ASSUMED": 0,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Open problems",
+    "PROVEN": 0,
+    "PHENOMENOLOGICAL": 0,
+    "ASSUMED": 0,
+    "UNRESOLVED": 7
+   }
+  ],
+  "totals": {
+   "PROVEN": 26,
+   "PHENOMENOLOGICAL": 3,
+   "ASSUMED": 19,
+   "UNRESOLVED": 7
+  },
+  "items": 55,
+  "proven_fraction": 0.4727272727272727
+ },
+ "v2x_labels": {
+  "per_file": {
+   "validation/v2.6_renormalization_stability_audit/MATHEMATICAL_RECIPE_AND_LIMITS_v2.6.json": {
+    "PROVEN": 2,
+    "DERIVED": 4,
+    "NUMERICALLY_SUPPORTED": 1,
+    "UNRESOLVED": 1,
+    "FAILED": 0
+   }
+  },
+  "totals": {
+   "PROVEN": 2,
+   "DERIVED": 4,
+   "NUMERICALLY_SUPPORTED": 1,
+   "UNRESOLVED": 1,
+   "FAILED": 0
+  },
+  "files": 1,
+  "reading": "counts of the label vocabulary inside the v2.x artifacts; a label is a claim about the kind of support a statement has, not a score"
+ },
+ "generated_utc": "2026-12-27T10:06:12Z",
+ "git_head": "d534766fc7b9aa1fae0ce1accd652600c1747023"
+}
