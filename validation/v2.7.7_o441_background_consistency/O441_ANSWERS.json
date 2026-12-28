@@ -1,0 +1,57 @@
+{
+  "Q1_arka_plan_denklemleri_kanonik_PTUM_ile_tutarli_mi": {
+    "answer": "KISMEN: O4.4'un SAYISALLARI kanonik modelin psi=0 dilimiyle (B) tutarlidir, ama bu bir DILIMDIR: kanonik modelde psi dinamik bir arka plan alanidir (A). O4.4'un iddia metni A dalini, sayisallari B dalini kullanmistir; dal etiketi eksikti.",
+    "evidence": [
+      "O441_BRANCHES.json §3",
+      "O441_SOURCE_MATRIX.json Q1-Q5"
+    ],
+    "label": "CONDITIONALLY_SUPPORTED"
+  },
+  "Q2_hangi_sonuclar_etkilenir": {
+    "answer": "Sayisal sonuc ETKILENMEZ: 8 buyume satirinda dal duzeltmesi tavanda beta_rho <= 5.6e-34, r_Omega <= 5.2e-36.  Malzemeli oldugu tek yer, zaten gecersiz olan |V_min| >= rho_Phi satirlaridir.  Etkilenen sey IDDIA KAPSAMIDIR (O44-2, O44-9) ve bir metin hatasidir (O44-6).",
+    "evidence": [
+      "O441_ROWS.json branch_effect_summary"
+    ],
+    "label": "MATHEMATICALLY_PROVEN"
+  },
+  "Q3_sekiz_RESOLVED_GROWTH_satirindan_kaci_kalir": {
+    "answer": "8/8 kalir. Bagimsiz yeniden turetimde alt sinirlar 58.00, 58.00, 15.07, 15.07, 15.07, 31.06, 31.06, 31.06; gereksinimler 0.991-4.445.  Hicbir buyume hukmu degismedi.",
+    "evidence": [
+      "O441_ROWS.json rows[*].verdict_new"
+    ],
+    "label": "NUMERICALLY_REPRODUCED"
+  },
+  "Q4_yirmi_bir_satirdan_hangileri_fiziksel_olarak_yorumlanabilir": {
+    "answer": "8 buyume satiri dogrudan yorumlanabilir.  Satir 20 kriter-duyarli: O4.4'un tohum-referansli derinlik kriteriyle RESOLVED_NO_GROWTH, tam derinlik kriteriyle INVALID_BACKGROUND; her iki halde de buyume iddiasi kurulmaz.  Kalan 12 satir gecersiz (7: tohum < kuantum tabani H/2pi; 5: |V_min| >= rho_Phi).  Gecersiz != buyume yok: gecersizlik buyumenin YOKLUGUNU degil, o arka planin surdurulemezligini soyler.",
+    "evidence": [
+      "O441_ROWS.json",
+      "O441_NONLINEAR.json"
+    ],
+    "label": "NUMERICALLY_REPRODUCED"
+  },
+  "Q5_dogrusal_buyume_nonlineer_fizige_nerede_devreder": {
+    "answer": "|psi| = psi_min = sqrt(|m^2|/lam) noktasinda (katsayi orani 1, enerji orani 1/2). P01 normalizasyonunda bu tavana kadar G_nl = 1.9585 e-kat vardir; tabandan toplam = req + G_nl. 8 satirda siki alt sinir req+G_nl'i asar; yani dogrusal asama TAVANA KADAR yeter.  Tavandan sonrasi kanitlanmamis, dogrusal olmayan fiziktir.",
+    "evidence": [
+      "O441_NONLINEAR.json"
+    ],
+    "label": "MATHEMATICALLY_PROVEN"
+  },
+  "Q6_hangi_O44_iddialari_korunur_kosullu_geri_cekilir": {
+    "answer": "16 O4.4 iddiasindan 11 KORUNDU (bunlardan O44-11 zaten CONDITIONALLY_SUPPORTED), 4'u KAPSAMI DUZELTILEREK korundu (O44-2, O44-3, O44-9, O44-14), 1'i GERI CEKILDI (O44-6 metni: m^2>0 icin infimum 0'dir, -3H/2 degil).  Ayrica 1 satir (20) kriter-duyarli olarak isaretlendi ve O4.4'un geri tepki kriteri tohum-referansli derinlik kullandigi icin 2525 kat iyimser bulundu (O441-18).",
+    "evidence": [
+      "O441_DISPOSITION.json"
+    ],
+    "label": "ANALYTICALLY_DERIVED"
+  },
+  "gates_unchanged": {
+    "Gate 5": "NOT MET",
+    "Gate 6": "NOT MET",
+    "Gate 8": "PARTIAL",
+    "Gate 9": "NOT MET",
+    "P01": "NOT STARTED",
+    "Stage-5": "CLOSED"
+  },
+  "generated_utc": "2026-12-28T10:34:30.642339+00:00",
+  "no_new_physics_statement": "bu paket yeni bir fiziksel sonuc, yeni bir buyume kaniti veya yeni bir kapi basarisi ilan ETMEZ; amaci model kapsamini ve matematiksel sinirlari sabitlemektir",
+  "schema": "o441.answers/1"
+}

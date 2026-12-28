@@ -1,0 +1,68 @@
+{
+  "frozen_parameters": {
+    "E_th_GeV": 1e+16,
+    "M_Pl_GeV": 2.435e+18,
+    "Phi_c": 2.401465382399408e+18,
+    "V0_GeV4": 1e+56,
+    "alpha": 1.7339929956594507e-05,
+    "lambda_phi": 0.02,
+    "lambda_psi_grid": [
+      0.01,
+      0.1,
+      1.0
+    ],
+    "m_psi_GeV": 10000000000000.0,
+    "rho_norm_for_seed": 0.99,
+    "window_mu_inverse": 20.0
+  },
+  "generated_utc": "2026-12-28T10:33:31.507711+00:00",
+  "no_import_statement": "bu modül validation/v2.7.6_*/code/*.py ve ptum_task1_simulation.py'den hiçbir şey import etmez",
+  "preregistration_cross_check": {
+    "E_th": true,
+    "M_Pl": true,
+    "Phi_c_string": true,
+    "V0_scanned": true,
+    "alpha_defined_by_threshold": true,
+    "lambda_phi": true
+  },
+  "readonly_o44_inputs": {
+    "O44_A_DAMPING.json": {
+      "bytes": 3350,
+      "sha256": "071450ab5ac07a203839d82aadd4058aff49944a423ed9ef6c4c6012a48d0080"
+    },
+    "O44_CLAIMS.json": {
+      "bytes": 5770,
+      "sha256": "cc2d55b952b0774189c9651e5f152d43ec1ebe23c75937f05a89b49e8cc4275f"
+    },
+    "O44_ENERGY.json": {
+      "bytes": 4432,
+      "sha256": "5d17eb85100b2e2b616b6fc843f4debc865d8c1ee45976c2e8145048ecc28846"
+    },
+    "O44_METHODS.json": {
+      "bytes": 22761,
+      "sha256": "1284b3fa5e86a501ca5bd6161c6ee3137216d5e634ac68dff04457c3146874aa"
+    },
+    "O44_ROWS.json": {
+      "bytes": 41181,
+      "sha256": "d9ae17810b8ef9dd3925456e4c1b8a112066bdb66b40e1730f1ace2ec8e53205"
+    },
+    "O44_VERDICTS.json": {
+      "bytes": 1090,
+      "sha256": "388e8bb35547400ed6ebd0e20d26b3090e40e4f30b7b154898dd9bb8316c9cb1"
+    }
+  },
+  "schema": "o441.frozen_inputs/1",
+  "source_of_truth": {
+    "P01_PREREGISTRATION_v1.0.json": {
+      "matches_pinned": true,
+      "sha256": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+      "status": "DESIGNED_NOT_RUN",
+      "version": "1.0"
+    },
+    "ptum_task1_simulation.py": {
+      "matches_pinned": true,
+      "sha256": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9"
+    }
+  },
+  "why_readonly": "O4.4 paketi bu denetimde değiştirilmez; kopyalar yalnızca 'eski değer nedir' sorusunu yanıtlamak için okunur"
+}

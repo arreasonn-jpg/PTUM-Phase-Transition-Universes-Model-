@@ -1,0 +1,141 @@
+{
+  "counts": {
+    "KEPT": 11,
+    "KEPT_WITH_CORRECTED_SCOPE": 4,
+    "RETRACTED": 1
+  },
+  "generated_utc": "2026-12-28T10:34:30.642323+00:00",
+  "items": [
+    {
+      "disposition": "KEPT",
+      "new_label": "MATHEMATICALLY_PROVEN",
+      "o44_id": "O44-1",
+      "o44_label": "MATHEMATICALLY_PROVEN",
+      "reason": "chi donusumu H(t)'den bagimsiz dogru; dal yalnizca Hdot yerine konurken girer",
+      "scope_added": "her turevlenebilir H(t) icin; Hdot ikamesi dal etiketlenmeli"
+    },
+    {
+      "disposition": "KEPT_WITH_CORRECTED_SCOPE",
+      "new_label": "CONDITIONALLY_SUPPORTED",
+      "o44_id": "O44-2",
+      "o44_label": "MATHEMATICALLY_PROVEN",
+      "reason": "'-(3/2)Hdot = (3/4)(Phi_dot^2+psi_dot^2)/M^2' YALNIZCA A dalinda gecerlidir; O4.4'un sayisallari B dalindadir.  Sonuc (sonum tek isaretli duzeltme degildir) her iki dalda da dogru kalir",
+      "scope_added": "dal etiketi A/B zorunlu"
+    },
+    {
+      "disposition": "KEPT_WITH_CORRECTED_SCOPE",
+      "new_label": "MATHEMATICALLY_PROVEN",
+      "o44_id": "O44-3",
+      "o44_label": "MATHEMATICALLY_PROVEN",
+      "reason": "ana ozdeslik dogru, ama '(kuaresel tutuldugunda -lam psi^3 psidot eklenir)' parantezi YANLIS: E = (1/2)psidot^2 + (1/2)m^2 psi^2 + (1/4)lam psi^4 alinip EOM uygulanirsa psi^3 psidot terimleri tam olarak iptal olur",
+      "scope_added": "kuaresel terim ek terim uretmez"
+    },
+    {
+      "disposition": "KEPT",
+      "new_label": "NUMERICALLY_REPRODUCED",
+      "o44_id": "O44-4",
+      "o44_label": "MATHEMATICALLY_PROVEN",
+      "reason": "E_psi'nin isaretsizligi sembolik olarak dogru (m_eff^2<0 icin E<0 mumkun); '%92-99 negatif' kismi sayisaldir",
+      "scope_added": "isaretsizlik kanit, yuzde sayisal"
+    },
+    {
+      "disposition": "KEPT",
+      "new_label": "MATHEMATICALLY_PROVEN",
+      "o44_id": "O44-5",
+      "o44_label": "MATHEMATICALLY_PROVEN",
+      "reason": "%4'te kapali form ve sinir bagimsiz dogrulandi",
+      "scope_added": "norm ve sinif acikca yazildi"
+    },
+    {
+      "disposition": "RETRACTED",
+      "new_label": "RETRACTED",
+      "o44_id": "O44-6",
+      "o44_label": "MATHEMATICALLY_PROVEN",
+      "reason": "m^2>0 icin infimum 0'dir, -3H/2 degil (k0=sqrt(m^2)); metin hatasi",
+      "scope_added": "sayisal ust sinir etkilenmedi"
+    },
+    {
+      "disposition": "KEPT",
+      "new_label": "MATHEMATICALLY_PROVEN",
+      "o44_id": "O44-7",
+      "o44_label": "MATHEMATICALLY_PROVEN",
+      "reason": "Wronskian Wdot=-3HW dal-bagimsiz",
+      "scope_added": "—"
+    },
+    {
+      "disposition": "KEPT",
+      "new_label": "MATHEMATICALLY_PROVEN",
+      "o44_id": "O44-8",
+      "o44_label": "MATHEMATICALLY_PROVEN",
+      "reason": "Sturm karsilastirmasi chi cercevesinde gecerli; her iki dalda kendi Omega^2'siyle",
+      "scope_added": "Omega^2 <= -kappa^2 tum aralik boyunca gerekli"
+    },
+    {
+      "disposition": "KEPT_WITH_CORRECTED_SCOPE",
+      "new_label": "MATHEMATICALLY_PROVEN",
+      "o44_id": "O44-9",
+      "o44_label": "ANALYTICALLY_DERIVED",
+      "reason": "Hdot <= 0 her iki dalda dogru; periyodik olmama sonucu korunur",
+      "scope_added": "Hdot ifadesi dal etiketli yazilmali (B: -Phi_dot^2/2M^2)"
+    },
+    {
+      "disposition": "KEPT",
+      "new_label": "MATHEMATICALLY_PROVEN",
+      "o44_id": "O44-10",
+      "o44_label": "MATHEMATICALLY_PROVEN",
+      "reason": "Q tanimi ve isaret konvansiyonu bagimsiz turetildi",
+      "scope_added": "—"
+    },
+    {
+      "disposition": "KEPT",
+      "new_label": "CONDITIONALLY_SUPPORTED",
+      "o44_id": "O44-11",
+      "o44_label": "CONDITIONALLY_SUPPORTED",
+      "reason": "kosulluluk aynen korunur; ayrica satir 20 kriter-duyarli olarak isaretlendi",
+      "scope_added": "satir 20"
+    },
+    {
+      "disposition": "KEPT",
+      "new_label": "NUMERICALLY_REPRODUCED",
+      "o44_id": "O44-12",
+      "o44_label": "NUMERICALLY_REPRODUCED",
+      "reason": "sonum duzeltmesi buyuklugu bagimsiz uygulamada ayni mertebede",
+      "scope_added": "—"
+    },
+    {
+      "disposition": "KEPT",
+      "new_label": "NUMERICALLY_REPRODUCED",
+      "o44_id": "O44-13",
+      "o44_label": "NUMERICALLY_REPRODUCED",
+      "reason": "Q<0 iken genlik buyumesi bagimsiz olarak yeniden uretildi",
+      "scope_added": "—"
+    },
+    {
+      "disposition": "KEPT_WITH_CORRECTED_SCOPE",
+      "new_label": "MATHEMATICALLY_PROVEN",
+      "o44_id": "O44-14",
+      "o44_label": "ANALYTICALLY_DERIVED",
+      "reason": "tavan = psi_min dogru; ama katsayi karsilastirmasi (lam psi^2 vs |m^2|) ile enerji karsilastirmasi (1/2 oran) ayri yazilmali; G_nl tohum normalizasyonuna bagli",
+      "scope_added": "katsayi vs enerji ayrimi; G_nl bagimliliklari"
+    },
+    {
+      "disposition": "KEPT",
+      "new_label": "NUMERICALLY_REPRODUCED",
+      "o44_id": "O44-15",
+      "o44_label": "NUMERICALLY_REPRODUCED",
+      "reason": "sentetik kontroller bu pakette tekrarlanmadi ama sinir makinesi bagimsiz dogrulandi",
+      "scope_added": "kontrol tekrari yok (kapsam)"
+    },
+    {
+      "disposition": "KEPT",
+      "new_label": "UNRESOLVED",
+      "o44_id": "O44-16",
+      "o44_label": "UNRESOLVED",
+      "reason": "phi_c = eps_H=1 ucu ve metin/kod potansiyel farki hala acik; bu paket retro-duzeltmez",
+      "scope_added": "§2'de konvansiyon acikca yazildi"
+    }
+  ],
+  "note": "1 RETRACTED (metin), 4 KEPT_WITH_CORRECTED_SCOPE, 11 KEPT. Hicbir sayisal sonuc geri cekilmedi.",
+  "purpose": "§8 — O4.4'un 16 iddiasinin karari",
+  "schema": "o441.disposition/1"
+}

@@ -1,0 +1,93 @@
+{
+  "environment": {
+    "numpy": "2.4.6",
+    "platform": "Linux-6.1.158+-x86_64-with-glibc2.36",
+    "python": "3.11.2",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0"
+  },
+  "files_outside_package_modified": [],
+  "frozen_hashes": {
+    "P01_PREREGISTRATION_v1.0.json": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+    "matches": {
+      "P01_PREREGISTRATION_v1.0.json": {
+        "matches_pinned": true,
+        "sha256": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+        "status": "DESIGNED_NOT_RUN",
+        "version": "1.0"
+      },
+      "ptum_task1_simulation.py": {
+        "matches_pinned": true,
+        "sha256": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9"
+      }
+    },
+    "ptum_task1_simulation.py": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9"
+  },
+  "gates": {
+    "Gate 5": "NOT MET",
+    "Gate 6": "NOT MET",
+    "Gate 8": "PARTIAL",
+    "Gate 9": "NOT MET",
+    "P01": "NOT STARTED",
+    "Stage-5": "CLOSED"
+  },
+  "generated_utc": "2026-12-28T10:34:30.672017+00:00",
+  "immutability": "O4, O4.1, O4.2, O4.3, O4.4 paketleri, ptum_task1_simulation.py ve P01 on-kaydi bu calismada degistirilmedi; v1.0 hash'i korunur; v1.1 acilmadi",
+  "no_import_from_earlier_packages": {
+    "forbidden_hits": {},
+    "imports_found": [
+      "__future__",
+      "ast",
+      "datetime",
+      "hashlib",
+      "json",
+      "math",
+      "numpy",
+      "pathlib",
+      "platform",
+      "re",
+      "scipy.integrate",
+      "scipy.linalg",
+      "subprocess",
+      "sympy",
+      "sys",
+      "time"
+    ],
+    "verdict": "PASS"
+  },
+  "package_isolation": "PASS",
+  "read_only_inputs_unmodified": {
+    "O44_A_DAMPING.json": {
+      "copy_sha256": "071450ab5ac07a203839d82aadd4058aff49944a423ed9ef6c4c6012a48d0080",
+      "identical": true,
+      "origin_sha256": "071450ab5ac07a203839d82aadd4058aff49944a423ed9ef6c4c6012a48d0080"
+    },
+    "O44_CLAIMS.json": {
+      "copy_sha256": "cc2d55b952b0774189c9651e5f152d43ec1ebe23c75937f05a89b49e8cc4275f",
+      "identical": true,
+      "origin_sha256": "cc2d55b952b0774189c9651e5f152d43ec1ebe23c75937f05a89b49e8cc4275f"
+    },
+    "O44_ENERGY.json": {
+      "copy_sha256": "5d17eb85100b2e2b616b6fc843f4debc865d8c1ee45976c2e8145048ecc28846",
+      "identical": true,
+      "origin_sha256": "5d17eb85100b2e2b616b6fc843f4debc865d8c1ee45976c2e8145048ecc28846"
+    },
+    "O44_METHODS.json": {
+      "copy_sha256": "1284b3fa5e86a501ca5bd6161c6ee3137216d5e634ac68dff04457c3146874aa",
+      "identical": true,
+      "origin_sha256": "1284b3fa5e86a501ca5bd6161c6ee3137216d5e634ac68dff04457c3146874aa"
+    },
+    "O44_ROWS.json": {
+      "copy_sha256": "d9ae17810b8ef9dd3925456e4c1b8a112066bdb66b40e1730f1ace2ec8e53205",
+      "identical": true,
+      "origin_sha256": "d9ae17810b8ef9dd3925456e4c1b8a112066bdb66b40e1730f1ace2ec8e53205"
+    },
+    "O44_VERDICTS.json": {
+      "copy_sha256": "388e8bb35547400ed6ebd0e20d26b3090e40e4f30b7b154898dd9bb8316c9cb1",
+      "identical": true,
+      "origin_sha256": "388e8bb35547400ed6ebd0e20d26b3090e40e4f30b7b154898dd9bb8316c9cb1"
+    }
+  },
+  "schema": "o441.invariance/1",
+  "third_party_and_stdlib_only": true
+}

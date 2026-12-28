@@ -1,0 +1,139 @@
+{
+  "files": [
+    {
+      "bytes": 4150,
+      "path": "validation/v2.7.7_o441_background_consistency/DOGRUSAL_OLMAYAN_SINIR_O441.md",
+      "sha256": "f5abcca4d8798f9d1f1d380bd771c360ea9bc012b6a553a298d0cca734f87a68"
+    },
+    {
+      "bytes": 4921,
+      "path": "validation/v2.7.7_o441_background_consistency/ENERJI_AKTARIMI_O441.md",
+      "sha256": "2a266ef222ea27a2d41a683f50187be1f85cd61807e4cada0fc63546dbd71e59"
+    },
+    {
+      "bytes": 4682,
+      "path": "validation/v2.7.7_o441_background_consistency/GRONWALL_DENETIMI_O441.md",
+      "sha256": "d73d946b1fa89272c6e1497662f85548430b9c29922076b6166276e50d499563"
+    },
+    {
+      "bytes": 5999,
+      "path": "validation/v2.7.7_o441_background_consistency/KAYNAK_DENKLEM_MATRISI_O441.md",
+      "sha256": "deb7de2778b2f7c6064c20154e967a9113e0ff62e4d8d5579c38f548a2c4e115"
+    },
+    {
+      "bytes": 5158,
+      "path": "validation/v2.7.7_o441_background_consistency/MODEL_DALLARI_O441.md",
+      "sha256": "7b735693a41b7597699356adc3cd76b63dacb8ca039af8bd783d54d32ce8f096"
+    },
+    {
+      "bytes": 3348,
+      "path": "validation/v2.7.7_o441_background_consistency/O441_ANSWERS.json",
+      "sha256": "db19c34cbac9c44074692a1715484b7e6bad66734ee77e4636638f87ce632dff"
+    },
+    {
+      "bytes": 9089,
+      "path": "validation/v2.7.7_o441_background_consistency/O441_BRANCHES.json",
+      "sha256": "e0d8db64fc8683cb71375a16233e9a19d56d85307076d0b9ebc46c500de87cdb"
+    },
+    {
+      "bytes": 8340,
+      "path": "validation/v2.7.7_o441_background_consistency/O441_CLAIMS.json",
+      "sha256": "c8bf3d900a98fb21d405b5e30b0b3505acfd172c2d884d00b310d7e881acba84"
+    },
+    {
+      "bytes": 5490,
+      "path": "validation/v2.7.7_o441_background_consistency/O441_DISPOSITION.json",
+      "sha256": "6944b4ed8115bfc67a71be0860e3dd22f9c598392563db2d373814a26826eb93"
+    },
+    {
+      "bytes": 13268,
+      "path": "validation/v2.7.7_o441_background_consistency/O441_ENERGY.json",
+      "sha256": "2a237c4a873162754a0fb354d9fcd693dbedbf68fc9b71005a51178bd249615d"
+    },
+    {
+      "bytes": 2158,
+      "path": "validation/v2.7.7_o441_background_consistency/O441_FROZEN_INPUTS.json",
+      "sha256": "6d1c568f6a3165a0884c45e560eae143317990bbc80fe9b4917b4564950f3f01"
+    },
+    {
+      "bytes": 4520,
+      "path": "validation/v2.7.7_o441_background_consistency/O441_GRONWALL.json",
+      "sha256": "474fd1bef5b4066746eaa11af8c3aff83513d7ac982f221cc433040b1b971b50"
+    },
+    {
+      "bytes": 3197,
+      "path": "validation/v2.7.7_o441_background_consistency/O441_INVARIANCE.json",
+      "sha256": "5f7b819f90006cd6a4800bd9d49f1d528c83090e53ddc55ed35257b1e2b2c88e"
+    },
+    {
+      "bytes": 10077,
+      "path": "validation/v2.7.7_o441_background_consistency/O441_NONLINEAR.json",
+      "sha256": "40f1ea9b2b6e72ff19501e7c9a35eaf3ec8f4a05e8d48052955223b2abe09af4"
+    },
+    {
+      "bytes": 48200,
+      "path": "validation/v2.7.7_o441_background_consistency/O441_ROWS.json",
+      "sha256": "4811c2923879d2abcce4212767233c18461dd71788d47fc1bb31fd5767b12340"
+    },
+    {
+      "bytes": 15415,
+      "path": "validation/v2.7.7_o441_background_consistency/O441_SOURCE_MATRIX.json",
+      "sha256": "52374c45c68bfde6b94e78618bb84362c78bf0e540784f5095c56912d1a65da6"
+    },
+    {
+      "bytes": 23930,
+      "path": "validation/v2.7.7_o441_background_consistency/RAPOR_O441_ARKAPLAN_TUTARLILIGI.md",
+      "sha256": "a1024e84e55c6b5ace82499923a142350c08c7b98c16d4e3f10fa3c027c2dc5d"
+    },
+    {
+      "bytes": 6060,
+      "path": "validation/v2.7.7_o441_background_consistency/SATIR_KARSILASTIRMASI_O441.md",
+      "sha256": "e6d06052579334ede1a9e4c5fd1ddd285b9828c57884f4bd049df89105e7091b"
+    },
+    {
+      "bytes": 4175,
+      "path": "validation/v2.7.7_o441_background_consistency/VARSAYIMLAR_VE_GECERLILIK_O441.md",
+      "sha256": "2b2a6013454b37aca086a2f8446e44d490f086b4dea11b01dd6d03a24e8ccb71"
+    },
+    {
+      "bytes": 98045,
+      "path": "validation/v2.7.7_o441_background_consistency/code/ptum_o441_background.py",
+      "sha256": "43f752631309a5c6ed5d6df837589261d22bde9f07db1d32627e0e482f021166"
+    },
+    {
+      "bytes": 3350,
+      "path": "validation/v2.7.7_o441_background_consistency/raw/o44_readonly_input/O44_A_DAMPING.json",
+      "sha256": "071450ab5ac07a203839d82aadd4058aff49944a423ed9ef6c4c6012a48d0080"
+    },
+    {
+      "bytes": 5770,
+      "path": "validation/v2.7.7_o441_background_consistency/raw/o44_readonly_input/O44_CLAIMS.json",
+      "sha256": "cc2d55b952b0774189c9651e5f152d43ec1ebe23c75937f05a89b49e8cc4275f"
+    },
+    {
+      "bytes": 4432,
+      "path": "validation/v2.7.7_o441_background_consistency/raw/o44_readonly_input/O44_ENERGY.json",
+      "sha256": "5d17eb85100b2e2b616b6fc843f4debc865d8c1ee45976c2e8145048ecc28846"
+    },
+    {
+      "bytes": 22761,
+      "path": "validation/v2.7.7_o441_background_consistency/raw/o44_readonly_input/O44_METHODS.json",
+      "sha256": "1284b3fa5e86a501ca5bd6161c6ee3137216d5e634ac68dff04457c3146874aa"
+    },
+    {
+      "bytes": 41181,
+      "path": "validation/v2.7.7_o441_background_consistency/raw/o44_readonly_input/O44_ROWS.json",
+      "sha256": "d9ae17810b8ef9dd3925456e4c1b8a112066bdb66b40e1730f1ace2ec8e53205"
+    },
+    {
+      "bytes": 1090,
+      "path": "validation/v2.7.7_o441_background_consistency/raw/o44_readonly_input/O44_VERDICTS.json",
+      "sha256": "388e8bb35547400ed6ebd0e20d26b3090e40e4f30b7b154898dd9bb8316c9cb1"
+    }
+  ],
+  "generated_utc": "2026-12-28T10:34:30.682504+00:00",
+  "n_files": 26,
+  "package": "validation/v2.7.7_o441_background_consistency",
+  "package_digest_sha256": "810b08ea8eb61a223c503b0f4c00cfb28b67284ed7764fe98b996b4a3c7cd3e0",
+  "schema": "o441.manifest/1"
+}

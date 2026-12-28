@@ -1,0 +1,168 @@
+{
+  "claims": [
+    {
+      "claim": "psi = a^{-3/2} chi donusumu psi''+3H psi'+m_eff^2 psi = a^{-3/2}(chi''+Omega^2 chi) verir; Omega^2 = m_eff^2 - (9/4)H^2 - (3/2)Hdot",
+      "evidence": "§3 sembolik artik sifir; ileri ve geri kimlik dogrulandi",
+      "id": "O441-1",
+      "label": "MATHEMATICALLY_PROVEN",
+      "scope": "her turevlenebilir H(t); dal secimi yalnizca Hdot yerine konurken girer"
+    },
+    {
+      "claim": "rho+p = Phi_dot^2+psi_dot^2 oldugundan Hdot = -(Phi_dot^2+psi_dot^2)/(2M^2) (A dali) ve Hdot = -Phi_dot^2/(2M^2) (B dali); Omega^2_A - Omega^2_B = (3/4)psi_dot^2/M^2 >= 0",
+      "evidence": "§3 sembolik: fark tam olarak (3/4)psi_dot^2/M^2",
+      "id": "O441-2",
+      "label": "MATHEMATICALLY_PROVEN",
+      "scope": "A: psi dinamik; B: psi=0 dilimi (psi test alani)"
+    },
+    {
+      "claim": "tachyon notrlesmesi icin TAM kosul m^2 <= (9/4)H^2(1-(2/3)eps_H); |m| <= 1.5H yalnizca eps_H=0 ozel halidir; eps_H > 3/2 ise hicbir m^2 icin tachyonik Omega^2 yoktur",
+      "evidence": "§3 sembolik faktorizasyon + §3 her geometride eps_H dagilimi",
+      "id": "O441-3",
+      "label": "MATHEMATICALLY_PROVEN",
+      "scope": "PTUM'da eps_H = (3/2)Phi_dot^2/rho <= 3 ve medyan ~1.5; bu yuzden 1.5H esigi EVRENSEL DEGIL, yalnizca yeterli kosul"
+    },
+    {
+      "claim": "kanonik PTUM modeli A dalidir (psi dinamik, rho_psi H'a girer); O4.4'un sayisallari A'nin psi=0 dilimi olan B dalini kullanir; O4.4'un iddia metni ise A dalini kullanir",
+      "evidence": "§2 Q1-Q5: background_equations, rho_total, P01 model.fields/friedmann/equations + O44_A_DAMPING.json assumptions.background ile sign_table",
+      "id": "O441-4",
+      "label": "MATHEMATICALLY_PROVEN",
+      "scope": "kod + on-kayit + O4.4 JSON metinleri"
+    },
+    {
+      "claim": "dal duzeltmesi RESOLVED_GROWTH satirlarinda sayisal olarak ihmal edilebilir: tavanda beta_rho <= 5.57e-34 ve r_Omega <= 5.17e-36",
+      "evidence": "§5 satir tablosu: beta_rho_at_ceiling, r_omega_at_ceiling",
+      "id": "O441-5",
+      "label": "NUMERICALLY_REPRODUCED",
+      "scope": "8 buyume satiri; gecersiz 12 satirda (ozellikle |V_min| >= rho_Phi) malzemeli"
+    },
+    {
+      "claim": "log-norm siniri: ||(k0 psi, psi_dot)||_W <= ||.|(0)||_W exp(int mu), mu = -3H/2 + sqrt(9H^2+(k0-m^2/k0)^2)/2; her sabit k0 > 0 icin gecerli",
+      "evidence": "§4: A_w matrisi, simetrik parca, mu kapali formu sembolik dogrulandi; 40 rastgele katsayi denemesinde ihlal yok",
+      "id": "O441-6",
+      "label": "MATHEMATICALLY_PROVEN",
+      "scope": "secili W-normu, sabit k0, keyfi surekli H>0 ve m^2"
+    },
+    {
+      "claim": "noktasal infimum: m^2<0 icin gamma(H,|m^2|), m^2>0 icin 0 (k0=sqrt(m^2)). O4.4'un '-3H/2' ifadesi yanlistir",
+      "evidence": "§4: mu(sqrt(m^2)) = 0 sembolik ve sayisal olarak dogrulandi",
+      "id": "O441-7",
+      "label": "RETRACTED",
+      "scope": "yalnizca O4.4 iddia METNI; sayisal ust sinir k0 izgarasinda minimum alindigi icin etkilenmemistir"
+    },
+    {
+      "claim": "SABIT k0 uzerinde infimum int mu dt >= int gamma dt; esitlik yalnizca sabit katsayilarda saglanir. 'Nihai optimal' iddia kurulmaz",
+      "evidence": "§4: sabit katsayida olculen oran gamma ile 1e-12 mertebesinde ayni; noktasal-optimal k0 zamana bagli olacagi icin integral versiyonu daha zayif",
+      "id": "O441-8",
+      "label": "MATHEMATICALLY_PROVEN",
+      "scope": "bu norm, bu katsayi sinifi, bu optimizasyon kumesi"
+    },
+    {
+      "claim": "21 satirin bagimsiz yeniden degerlendirmesi: 8 RESOLVED_GROWTH, 12 INVALID (+1 kriter-duyarli satir 20). Hicbir buyume hukmu degismedi",
+      "evidence": "§5: G_upper bagimsiz uygulamada O4.4 ile %0.03 icinde; G_amp %0.2 icinde; Sturm alt siniri farkli aralik secimiyle daha kucuk ama hepsi gereksinimin >=10 kati",
+      "id": "O441-9",
+      "label": "NUMERICALLY_REPRODUCED",
+      "scope": "B dali arka plani; A dali entegre edilmedi (kapsam disi)"
+    },
+    {
+      "claim": "dogrusal gecerlilik tavani |psi| < sqrt(|m^2|/lam); psi_min'da katsayi orani 1, enerji orani 1/2; enerjiler sqrt(2) psi_min'da esitlenir",
+      "evidence": "§6 sembolik: psi_min = sqrt(m2/lam), katsayi orani 1, enerji orani 1/2",
+      "id": "O441-10",
+      "label": "MATHEMATICALLY_PROVEN",
+      "scope": "homojen, kuaresel potansiyel, yavas degisen |m^2|"
+    },
+    {
+      "claim": "G_nl = 1.9585 e-kat (psi_0/psi_min = 0.1411, P01 rho=0.99 normalizasyonu); satirdan bagimsizdir; tabandan psi_min'e toplam = req + G_nl",
+      "evidence": "§6 G_nl tablosu + satir bazinda requirement_plus_G_nl",
+      "id": "O441-11",
+      "label": "NUMERICALLY_REPRODUCED",
+      "scope": "psi_0/psi_min orani degisirse G_nl degisir (tablo: 0.25/0.5/1 icin 1.386/0.693/0)"
+    },
+    {
+      "claim": "8 buyume satirinda siki alt sinir hem req hem req+G_nl'i asar; bu 'dogrusal asama psi_min'e kadar yeter' demektir, 'psi_min otesinde fiziksel buyume' demek DEGILDIR",
+      "evidence": "§6 per_row: linear_stage_reaches_req_plus_ceiling",
+      "id": "O441-12",
+      "label": "ANALYTICALLY_DERIVED",
+      "scope": "yalnizca dogrusal rejim"
+    },
+    {
+      "claim": "dE_psi/dt = -3H psidot^2 + Q TAM olarak (kuaresel terim EOM ile iptal olur, ek terim YOK); Q = (1/2)(dm_eff^2/dt) psi^2; Q<0 ise psi sektoru enerji kaybeder, Phi sektoru kazanir",
+      "evidence": "§7 sembolik ozdeslik + sektor atfi turetimi",
+      "id": "O441-13",
+      "label": "MATHEMATICALLY_PROVEN",
+      "scope": "etkilesim potansiyeli rho_psi'ye atfedilmis (kod docstring'i ile ayni)"
+    },
+    {
+      "claim": "-0.394 orani BAGIMSIZ OLARAK YENIDEN URETILEMEDI (bu pakette +0.05).  Oran, isaret degistiren iki integralin neredeyse iptalidir; tohum genliginden bagimsiz (5.5e-11) ama pencere dilimine siddetle bagimli (-6.8 ... +0.05).  Saglam olan isaret yapisidir, oran degil",
+      "evidence": "§7 reproduction (reproduced=false) + window_dependence + O4.4'un kendi Q_positive_fraction degerleri (0.4498 vs 0.0)",
+      "id": "O441-14",
+      "label": "CONDITIONALLY_SUPPORTED",
+      "scope": "tek temsili satir (1e63,1e13,0.01); oran fiziksel buyukluk olarak raporlanmamali"
+    },
+    {
+      "claim": "O4.4'un 'm_psi T = 141.776 > max req = 18.26 => kapi yetersizligi uretemez' sonucu yon olarak korunur, ama taban 1.5H yerine eps_H'ye bagli tam esikle yazilmalidir",
+      "evidence": "§2/§3 + O44_ROWS.json::criterion_assessment",
+      "id": "O441-15",
+      "label": "CONDITIONALLY_SUPPORTED",
+      "scope": "gamma <= m_psi oldugu icin isabetsizlik yonu degismez; sayisal taban gecerliligi eps_H'ye baglidir"
+    },
+    {
+      "claim": "psi_min sonrasi dogrusal olmayan evrim ve A dalinin iki-alan entegrasyonu bu pakette YAPILMADI",
+      "evidence": "kapsam: salt-okunur denetim, yeni simulasyon kampanyasi yok",
+      "id": "O441-16",
+      "label": "UNRESOLVED",
+      "scope": "O4.4.1 §1 sinirlari"
+    },
+    {
+      "claim": "B dalinda eps_H = (3/2)Phi_dot^2/rho in [0,3] ve H monoton azalir; her iki dalda Hdot <= 0 oldugu icin O44-9 (Floquet uygulanamaz) korunur",
+      "evidence": "§3 per_geometry: eps_H_le_3_invariant, Hdot_always_nonpositive",
+      "id": "O441-17",
+      "label": "MATHEMATICALLY_PROVEN",
+      "scope": "homojen arka plan"
+    },
+    {
+      "claim": "O4.4'un geri tepki kriteri tohum-referansli derinligi (|mu_sq|^2/(4lam)) kullanir; tam derinlik m_psi^4/(4lam) 2525 kat buyuktur ve satir 20'yi gecersiz kilar",
+      "evidence": "§5: beta_sat_o44_seed_referenced vs beta_sat_Vmin_over_rho_phi (oran 2525.3)",
+      "id": "O441-18",
+      "label": "ANALYTICALLY_DERIVED",
+      "scope": "kriter-duyarli tek satir: 20; buyume hukümleri etkilenmez"
+    }
+  ],
+  "generated_utc": "2026-12-28T10:34:30.642368+00:00",
+  "label_counts": {
+    "ANALYTICALLY_DERIVED": 2,
+    "CONDITIONALLY_SUPPORTED": 2,
+    "MATHEMATICALLY_PROVEN": 9,
+    "NUMERICALLY_REPRODUCED": 3,
+    "RETRACTED": 1,
+    "UNRESOLVED": 1
+  },
+  "n_claims": 18,
+  "schema": "o441.claims/1",
+  "summary": {
+    "kept": [
+      "O441-1",
+      "O441-2",
+      "O441-3",
+      "O441-4",
+      "O441-5",
+      "O441-6",
+      "O441-8",
+      "O441-9",
+      "O441-10",
+      "O441-11",
+      "O441-12",
+      "O441-13",
+      "O441-14",
+      "O441-15",
+      "O441-16",
+      "O441-17",
+      "O441-18"
+    ],
+    "retracted": [
+      "O441-7"
+    ],
+    "unresolved": [
+      "O441-16"
+    ]
+  }
+}
