@@ -149,11 +149,16 @@ def read_txt_manifest(path: pathlib.Path) -> list[dict]:
 def provenance() -> dict:
     checks: dict[str, dict] = {}
 
-    head = git("log", "--oneline", "-3").split()
+    resolved = git("rev-parse", "--short", Q49_COMMIT).strip()
+    ancestor = subprocess.run(["git", "merge-base", "--is-ancestor", Q49_COMMIT, "HEAD"],
+                              cwd=str(ROOT), capture_output=True).returncode == 0
+    head = git("log", "--oneline", "-1").split()
     checks["q49_commit_present"] = {
-        "observed": head[0] if head else None,
-        "expected": Q49_COMMIT,
-        "match": bool(head) and head[0] == Q49_COMMIT,
+        "observed": resolved or None, "expected": Q49_COMMIT,
+        "is_ancestor_of_head": ancestor,
+        "match": resolved == Q49_COMMIT and ancestor,
+        "note": "sabit SHA'ya capalanir; HEAD ile karsilastirilmaz",
+        "head_at_run": head[0] if head else None,
     }
     parent = git("rev-parse", "--short", f"{Q49_COMMIT}^").strip()
     checks["q49_parent"] = {"observed": parent, "expected": Q49_PARENT,

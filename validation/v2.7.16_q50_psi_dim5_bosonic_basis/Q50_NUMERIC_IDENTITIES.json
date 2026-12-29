@@ -183,7 +183,7 @@
  ],
  "explicit_limit": "Bu kontroller operator UZAYININ ve sembolik cebirin tutarliligini dogrular; fiziksel katsayilarin degerini veya operatorlerin dogada gerceklesmesini DOGRULUGUNU kanitlamaz.",
  "failing": [],
- "generated_utc": "2026-12-29T15:31:46Z",
+ "generated_utc": "2026-12-29T15:49:04Z",
  "n_checks": 13,
  "purpose": "Sayisal/cebirsel kontroller: boyut, gauge, Lorentz, CP, EOM/IBP ozdeslikleri, mukerrerlik, psi paritesi",
  "schema": "ptum.q50/v1.0"

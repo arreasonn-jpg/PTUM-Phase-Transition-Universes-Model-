@@ -69,7 +69,10 @@
   },
   "q49_commit_present": {
    "expected": "00d3a4f",
+   "head_at_run": "329acaf",
+   "is_ancestor_of_head": true,
    "match": true,
+   "note": "sabit SHA'ya capalanir; HEAD ile karsilastirilmaz",
    "observed": "00d3a4f"
   },
   "q49_invariants_frozen": {
@@ -118,7 +121,7 @@
   }
  },
  "failing_checks": [],
- "generated_utc": "2026-12-29T15:31:46Z",
+ "generated_utc": "2026-12-29T15:49:04Z",
  "q49_commit": "00d3a4f",
  "q49_parent": "cecf650",
  "read_only_policy": "Q50 hicbir onceki paket dosyasini yazmaz; yalnizca okur.",

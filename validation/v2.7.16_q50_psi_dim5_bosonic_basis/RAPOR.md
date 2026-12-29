@@ -121,6 +121,29 @@ asgari ek girdiyle sağlanabilir? Ertelenen: `Q51X-CURVATURE-SECTOR-CONVENTION`,
 
 ---
 
+## CI durumu (commit `329acaf`, koşu `52554649429`)
+
+| İş | Nihai durum | Süre |
+|---|---|---|
+| `python-regression` | **success** | 4m30s |
+| `twofield-lattice-classical-convergence` | **success** | 7m31s |
+| `latex-build` | **success** | 1m52s |
+| `adiabatic-band-convergence-audit` | **success** | 26s |
+| `prethreshold-mode-grid-audit` | **success** | 25s |
+| `twofield-lattice-classical-smoke` | **success** | 24s |
+| `lattice-uv-cutoff-audit` | **success** | 23s |
+| `detect-bundled-archive` | **success** | 6s |
+| `class-cobaya-archive-audit` | **skipped** | — |
+| `full-waterfall-scan` | **skipped** | — |
+| `scan-convergence` | **skipped** | — |
+| `scan-full-grid-convergence` | **skipped** | — |
+
+Koşu düzeyi sonuç: **completed / success**. `in_progress` veya `queued` iş **kalmadı**;
+8 success + 4 skipped. (Skip'ler iş akışındaki koşullu tetikleyicilerden gelir, başarısızlık değildir.)
+Önceki koşu `52551028777` (Q49 `00d3a4f`) da **completed / success**.
+
+---
+
 ## Tamamlananlar
 
 - 21 çapalı kaynak haritası (hepsi tek eşleşme, token'lar doğrulandı) + 15 kalemli yokluk taraması (hepsi 0).

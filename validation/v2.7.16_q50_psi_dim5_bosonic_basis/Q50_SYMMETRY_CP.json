@@ -35,7 +35,7 @@
   "D5-B8"
  ],
  "cp_rule": "F^2 -> +1, F Ftilde -> -1, W^I B^I -> +1, W^I Btilde^I -> -1, H^dag H -> +1, psi -> +1; CP-odd operatorler CP-even sinifina ERITILMEZ.",
- "generated_utc": "2026-12-29T15:31:46Z",
+ "generated_utc": "2026-12-29T15:49:04Z",
  "n_cp_even": 7,
  "n_cp_even_raw": 11,
  "n_cp_odd": 4,
