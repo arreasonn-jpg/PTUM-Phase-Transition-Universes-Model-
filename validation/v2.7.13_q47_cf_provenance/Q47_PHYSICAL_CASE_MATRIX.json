@@ -1,0 +1,85 @@
+{
+ "cases": [
+  {
+   "classical_homogeneous_seed": "YOK",
+   "condition": "C_f = 0 (tum flavorlar) veya Lambda -> sonsuz veya operator eylemde yok",
+   "id": "F1",
+   "label_if_this_case": "SOURCE_ABSENT",
+   "missing_inputs": [
+    "C_f=0 iddiasinin kaniti (metinde yok)"
+   ],
+   "name": "C_f = 0 veya operator etkin degil",
+   "physical_predictability": "kanonik skaler kol GECERLI (O4.6 M0)",
+   "psi0_invariance": "KORUNUR",
+   "psi_source_term": "J_psi = 0 (tam olarak)",
+   "quantum_expectation_value": "ilgisiz (0 ile carpilir)"
+  },
+  {
+   "classical_homogeneous_seed": "YOK",
+   "condition": "C_f != 0 fakat <O_SM> = 0 (ornegin EW simetrik fazda <H>=0 veya tam iptal)",
+   "id": "F2",
+   "label_if_this_case": "SOURCE_ABSENT",
+   "missing_inputs": [
+    "<O_SM>=0 iddiasinin ilgili devirde kaniti",
+    "faz gecmisi"
+   ],
+   "name": "Operator etkin, beklenti degeri sifir",
+   "physical_predictability": "psi=0 o durumda gecerli; durumun gecerlilik araligi bilinmiyor",
+   "psi0_invariance": "KORUNUR (o durumda)",
+   "psi_source_term": "J_psi = 0",
+   "quantum_expectation_value": "ortalama sifir; varyans sifir degil (klasik tohum DEGILDIR)"
+  },
+  {
+   "classical_homogeneous_seed": "VAR: psi_* = -J_psi/m_eff^2 + O(psi^3) kadar kayma",
+   "condition": "C_f != 0 ve <O_SM> != 0 (kirilmis faz, yogunlasma veya termal ortam)",
+   "id": "F3",
+   "label_if_this_case": "SOURCE_PRESENT_BUT_UNQUANTIFIED",
+   "missing_inputs": [
+    "C_f",
+    "Lambda",
+    "<O_SM> renormalize degeri",
+    "termal gecmis",
+    "operator karisimi"
+   ],
+   "name": "Operator etkin ve beklenti degeri sifirdan farkli",
+   "physical_predictability": "yalnizca C_f, Lambda, <O_SM>, termal gecmis verilirse",
+   "psi0_invariance": "KAYBOLUR (psi=0 cozum degil)",
+   "psi_source_term": "J_psi = <O_SM>/Lambda != 0",
+   "quantum_expectation_value": "<O_SM> renormalize tanim gerektirir (MISSING_INPUT)"
+  },
+  {
+   "classical_homogeneous_seed": "BILINMIYOR",
+   "condition": "C_f ve <O_SM> metinde sabitlenmemis (main.tex:2827-2830 ile uyumlu)",
+   "id": "F4",
+   "label_if_this_case": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+   "missing_inputs": [
+    "C_f",
+    "Lambda",
+    "renormalize <O_SM>",
+    "termal gecmis",
+    "v_H(T)",
+    "operator karisimi"
+   ],
+   "name": "Operator etkinligi veya beklenti degeri bilinmiyor (YAZILI DURUM)",
+   "physical_predictability": "YOK: fiziksel buyukluk hesaplanamaz",
+   "psi0_invariance": "BILINMIYOR",
+   "psi_source_term": "J_psi = <O_SM>/Lambda : BILINMIYOR",
+   "quantum_expectation_value": "tanimsiz (renormalize tanim yok)"
+  }
+ ],
+ "columns": [
+  "psi_source_term",
+  "psi0_invariance",
+  "classical_homogeneous_seed",
+  "quantum_expectation_value",
+  "physical_predictability",
+  "missing_inputs"
+ ],
+ "generated_utc": "2026-12-29T14:10:52Z",
+ "n_cases": 4,
+ "note": "F1/F2/F3 birer SENARYO'dur; hangisinin gecerli oldugu metinden belirlenemez.",
+ "purpose": "dort fiziksel durumun alti kolonda degerlendirilmesi",
+ "schema": "ptum.q47/v1.0",
+ "written_state": "F4",
+ "written_state_note": "Yazili model F4'tedir: operator yazili, katsayilar ve beklenti degeri sabit degil. F1 ve F2 kaynak sifir olan durumlar, F3 kaynakli durumdur."
+}

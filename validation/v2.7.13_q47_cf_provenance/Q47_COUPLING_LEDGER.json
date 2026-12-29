@@ -1,0 +1,286 @@
+{
+ "entries": [
+  {
+   "canonical_value": null,
+   "definition": "O_SM icinde Qbar_L C_d H d_R monomialinin katsayisi (flavor matrisi)",
+   "dimension": 0,
+   "dimension_source": "main.tex:2356 ([C_f]=0)",
+   "id": "Q47-C01",
+   "independent_definitions": [
+    2149
+   ],
+   "matrix_shape": "flavour matrisi (metin boyut sayisini vermez; Y icin 3x3 denir)",
+   "relation": "C_f ailesinin d-bileseni; Y_d ile AYNI yapi, farkli sembol; esitlik iddia edilmemistir",
+   "role": "boyut-5 operatorun asagi-tip kuark Wilson matrisi",
+   "source_lines": [
+    "main.tex:2149",
+    "main.tex:2157"
+   ],
+   "status": "UNSPECIFIED",
+   "symbol": "C_d"
+  },
+  {
+   "canonical_value": null,
+   "definition": "Qbar_L C_u Htilde u_R monomialinin katsayisi",
+   "dimension": 0,
+   "dimension_source": "main.tex:2356",
+   "id": "Q47-C02",
+   "independent_definitions": [
+    2149
+   ],
+   "matrix_shape": "flavour matrisi",
+   "relation": "C_f ailesinin u-bileseni; Htilde = i sigma_2 H^* kullanilir",
+   "role": "yukari-tip kuark Wilson matrisi",
+   "source_lines": [
+    "main.tex:2149",
+    "main.tex:2157"
+   ],
+   "status": "UNSPECIFIED",
+   "symbol": "C_u"
+  },
+  {
+   "canonical_value": null,
+   "definition": "Lbar_L C_e H e_R monomialinin katsayisi",
+   "dimension": 0,
+   "dimension_source": "main.tex:2356",
+   "id": "Q47-C03",
+   "independent_definitions": [
+    2149
+   ],
+   "matrix_shape": "flavour matrisi",
+   "relation": "C_f ailesinin e-bileseni",
+   "role": "lepton Wilson matrisi",
+   "source_lines": [
+    "main.tex:2149",
+    "main.tex:2157"
+   ],
+   "status": "UNSPECIFIED",
+   "symbol": "C_e"
+  },
+  {
+   "canonical_value": null,
+   "definition": "C_{f,ii} = c^S_{fi} + i c^P_{fi}; kirilmis fazda y^S, y^P'yi belirler",
+   "dimension": 0,
+   "dimension_source": "main.tex:2356",
+   "id": "Q47-C04",
+   "independent_definitions": [
+    2166,
+    1299
+   ],
+   "matrix_shape": "karmasik sayi (tek flavor); matris halinde C_{u,d,e}",
+   "relation": "y^S = c^S v/(sqrt2 Lambda); y^eff = Re[(C_f)_ii] v_H/(sqrt2 Lambda)",
+   "role": "tek-flavor bazda diagonal Wilson katsayisi",
+   "source_lines": [
+    "main.tex:2166",
+    "main.tex:2827"
+   ],
+   "status": "UNSPECIFIED",
+   "symbol": "C_f"
+  },
+  {
+   "canonical_value": null,
+   "definition": "C_{f,ii} = c^S_{fi} + i c^P_{fi}",
+   "dimension": 0,
+   "dimension_source": "ayni satir",
+   "id": "Q47-C05",
+   "independent_definitions": [],
+   "matrix_shape": "gercek sayi",
+   "relation": "y^S, y^P bunlardan turetilir",
+   "role": "C_f'nin skaler ve pseudoskalar bilesenleri",
+   "source_lines": [
+    "main.tex:2166"
+   ],
+   "status": "UNSPECIFIED",
+   "symbol": "c^S_{fi}, c^P_{fi}"
+  },
+  {
+   "canonical_value": null,
+   "definition": "psi/Lambda carpaninin paydasi; UV kesme",
+   "dimension": 1,
+   "dimension_source": "main.tex:2356 ([Lambda]=[M_Pl]=1)",
+   "id": "Q47-C06",
+   "independent_definitions": [
+    2140,
+    2294
+   ],
+   "matrix_shape": "skaler",
+   "relation": "C_f/Lambda birlesik katsayisi boyut -1; y^S boyut 0",
+   "role": "boyut-5 operatorun kesme olcegi",
+   "source_lines": [
+    "main.tex:2140",
+    "main.tex:2827"
+   ],
+   "status": "UNSPECIFIED",
+   "symbol": "Lambda"
+  },
+  {
+   "canonical_value": null,
+   "definition": "metnin kendi ifadesiyle 'coefficient C_f/Lambda'",
+   "dimension": -1,
+   "dimension_source": "main.tex:2358",
+   "id": "Q47-C07",
+   "independent_definitions": [],
+   "matrix_shape": "flavor matris / kutle",
+   "relation": "C_f ve Lambda'nin CARPIMI; ikisi ayri buyukluklerdir (bkz. same_coefficient_check)",
+   "role": "fiziksel boyut-5 katsayisi",
+   "source_lines": [
+    "main.tex:2358"
+   ],
+   "status": "UNSPECIFIED",
+   "symbol": "C_f/Lambda"
+  },
+  {
+   "canonical_value": null,
+   "definition": "y^S = c^S_{fi} v/(sqrt2 Lambda)",
+   "dimension": 0,
+   "dimension_source": "turetilmis (C_f/Lambda x v)",
+   "id": "Q47-C08",
+   "independent_definitions": [
+    2166,
+    1311
+   ],
+   "matrix_shape": "gercek sayi",
+   "relation": "y^eff ile ayni buyuklugun iki yazimi (v <-> v_H)",
+   "role": "kirilmis fazdaki skaler psi-fermis Yukawa'si",
+   "source_lines": [
+    "main.tex:2166"
+   ],
+   "status": "UNSPECIFIED",
+   "symbol": "y^S_{psi f}"
+  },
+  {
+   "canonical_value": null,
+   "definition": "y^P = c^P_{fi} v/(sqrt2 Lambda)",
+   "dimension": 0,
+   "dimension_source": "turetilmis",
+   "id": "Q47-C09",
+   "independent_definitions": [
+    2166
+   ],
+   "matrix_shape": "gercek sayi",
+   "relation": "CP-even toplulukta bias'a katkisi yok (main.tex:2171)",
+   "role": "pseudoskalar psi-fermis Yukawa'si",
+   "source_lines": [
+    "main.tex:2166"
+   ],
+   "status": "UNSPECIFIED",
+   "symbol": "y^P_{psi f}"
+  },
+  {
+   "canonical_value": null,
+   "definition": "y^eff = Re[(C_f)_ii] v_H/(sqrt2 Lambda)",
+   "dimension": 0,
+   "dimension_source": "main.tex:1311",
+   "id": "Q47-C10",
+   "independent_definitions": [
+    1311
+   ],
+   "matrix_shape": "gercek sayi",
+   "relation": "y^S'nin Re-alinmis bicimi; eps^(T) = -sum y^eff Delta_T<fbar f>",
+   "role": "termal bias'ta kullanilan etkin eslesme",
+   "source_lines": [
+    "main.tex:1311"
+   ],
+   "status": "UNSPECIFIED",
+   "symbol": "y^eff_{psi f}"
+  },
+  {
+   "canonical_value": "SM degerleri (metinde sayisal olarak VERILMEMISTIR)",
+   "definition": "U_{SM,Y} = Qbar_L Y_d H d_R + ... + h.c.; boyutsuz karmasik 3x3",
+   "dimension": 0,
+   "dimension_source": "main.tex:2356 ([Y_f]=0)",
+   "id": "Q47-C11",
+   "independent_definitions": [
+    2255
+   ],
+   "matrix_shape": "3x3 karmasik (metin acikca soyler)",
+   "relation": "C_f ile AYNI operator yapisi; metin aralarinda esitlik KURMAZ",
+   "role": "STANDART MODEL Yukawa matrisleri (karsilastirma)",
+   "source_lines": [
+    "main.tex:2255"
+   ],
+   "status": "SM_SABIT",
+   "symbol": "Y_{u,d,e}"
+  },
+  {
+   "canonical_value": null,
+   "definition": "v_H: sabit kirilmis-faz Higgs VEV'i; v: y^S tanimindaki ayni nicelik",
+   "dimension": 1,
+   "dimension_source": "turetilmis (vev)",
+   "id": "Q47-C12",
+   "independent_definitions": [
+    2166,
+    1311
+   ],
+   "matrix_shape": "skaler",
+   "relation": "y^S ve y^eff'in payi; sicaklik/zaman bagimliligi verilmemistir",
+   "role": "kirilmis fazda Higgs beklenti degeri",
+   "source_lines": [
+    "main.tex:2166",
+    "main.tex:1311"
+   ],
+   "status": "UNSPECIFIED",
+   "symbol": "v_H (ve v)"
+  },
+  {
+   "canonical_value": null,
+   "definition": "-1/2 g_psiH psi^2 H^dagger H portal katsayisi",
+   "dimension": 0,
+   "dimension_source": "main.tex:2356 ([g_psiH]=0)",
+   "id": "Q47-C13",
+   "independent_definitions": [
+    2140
+   ],
+   "matrix_shape": "skaler",
+   "relation": "psi'de CIFT oldugu icin psi=0 kaynagi uretmez; psi kutle/terim dinamigini etkiler",
+   "role": "Higgs-portal eslesmesi (kaynak icin gerekmez)",
+   "source_lines": [
+    "main.tex:2140",
+    "main.tex:2827"
+   ],
+   "status": "UNSPECIFIED",
+   "symbol": "g_{psi H}"
+  }
+ ],
+ "generated_utc": "2026-12-29T14:10:52Z",
+ "n_entries": 13,
+ "n_unspecified": 12,
+ "n_with_numeric_value": 0,
+ "normalization": {
+  "U_Y": "U_Y = psi O_SM / Lambda",
+  "action_term": "S_matter = int sqrt(-g) [L_PTUM^(0) + L_SM^(0) - U_Y - U_psiH]",
+  "consistency": "iki bagimsiz yazim (L_rh ve S_matter) ayni katsayiyi verir",
+  "equivalent_lagrangian": "L_int = -psi O_SM / Lambda  (L_rh ile ayni)",
+  "extra_factors": "yok: 1/2, 1/Lambda^2 veya ek normalizasyon carpani YOKTUR",
+  "source": "main.tex:2294, 2140"
+ },
+ "numeric_value_statement": "Metinde bu zincirde hicbir katsayi icin SAYISAL deger yoktur; bu paket de hicbir deger varsaymaz.",
+ "purpose": "boyut-5 etkilesimin tam katsayi zinciri (tanim, boyut, deger, kaynak, iliski)",
+ "same_coefficient_check": {
+  "answer": "HAYIR",
+  "assumed_equality": false,
+  "evidence": [
+   "[C_f]=0 ve [Lambda]=1: main.tex:2356",
+   "metin birlesik katsayiyi 'C_f/Lambda' olarak yazar: main.tex:2358",
+   "C_f 'dimensionless flavour matrices' olarak tanimlanir: main.tex:2157",
+   "metinde C_f = 1/Lambda veya C_f Lambda = sabit biciminde HICBIR esitlik yoktur"
+  ],
+  "question": "C_f ile 1/Lambda ayni fiziksel katsayinin farkli gosterimleri mi?",
+  "verdict": "C_f boyutsuz Wilson matrisi, Lambda kutle boyutlu kesmedir; fiziksel katsayi bunlarin CARPIMIDIR (C_f/Lambda, boyut -1). Ikisi bagimsiz iki girdidir."
+ },
+ "schema": "ptum.q47/v1.0",
+ "unspecified_symbols": [
+  "C_d",
+  "C_u",
+  "C_e",
+  "C_f",
+  "c^S_{fi}, c^P_{fi}",
+  "Lambda",
+  "C_f/Lambda",
+  "y^S_{psi f}",
+  "y^P_{psi f}",
+  "y^eff_{psi f}",
+  "v_H (ve v)",
+  "g_{psi H}"
+ ]
+}

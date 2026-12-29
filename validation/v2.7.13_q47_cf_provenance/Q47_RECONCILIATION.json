@@ -1,0 +1,101 @@
+{
+ "answer_to_research_question": "PTUM'un boyut-5 etkilesimi, mevcut fiziksel girdilerle psi icin HESAPLANABILIR bir kaynak tanimlamaz; yalnizca KOSULLU bir kaynak mekanizmasi sunar (J_psi = <O_SM>/Lambda).",
+ "case_labels": {
+  "F1": "SOURCE_ABSENT",
+  "F2": "SOURCE_ABSENT",
+  "F3": "SOURCE_PRESENT_BUT_UNQUANTIFIED",
+  "F4": "OPERATOR_NOT_PHYSICALLY_SPECIFIED"
+ },
+ "final_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+ "final_verdict_options": [
+  "SOURCE_ABSENT",
+  "SOURCE_PRESENT_BUT_UNQUANTIFIED",
+  "SOURCE_QUANTIFIABLE",
+  "OPERATOR_NOT_PHYSICALLY_SPECIFIED"
+ ],
+ "final_verdict_reason": "Operatorun YAZILI BICIMI ve mekanizmasi tam belirlidir (gauge-invariant boyut-5 terim, eylemde -U_Y olarak var; turetme ic tutarli). Ancak fiziksel olarak TANIMLANMAMISTIR: (i) C_f ve Lambda degerleri yok, (ii) <O_SM> renormalize tanimi yok, (iii) operator karisimi tartisilmamis, (iv) termal gecmis sabit degil. Bu dort eksik olmadan J_psi hesaplanamaz.",
+ "generated_utc": "2026-12-29T14:10:52Z",
+ "invariants_unchanged": {
+  "gate_status": {
+   "Gate 5": "NOT MET",
+   "Gate 6": "NOT MET",
+   "Gate 8": "PARTIAL",
+   "Gate 9": "NOT MET"
+  },
+  "o45_claims": 45,
+  "o46_claims": 25,
+  "o47_claims": 23,
+  "p01": "NOT STARTED",
+  "pr_state": {
+   "#36": "OPEN",
+   "#37": "DRAFT"
+  },
+  "stage_5": "CLOSED"
+ },
+ "levels": [
+  {
+   "basis": "psi EOM'de derece-0 terim yok; <O_SM> ihmal edilir (main.tex:719-720)",
+   "decision": "NOT_ADMISSIBLE_IN_CURRENT_MODEL",
+   "level": "M0",
+   "status": "GECERLI"
+  },
+  {
+   "basis": "operator etkinse J_psi=<O_SM>/Lambda; katsayi sabit degil",
+   "decision": "CONDITIONAL_ON_Cf",
+   "level": "M1",
+   "status": "KOSULLU"
+  },
+  {
+   "basis": "yazili durum: katsayi ve renormalize beklenti degeri yok",
+   "decision": "REQUIRES_MODEL_SPECIFICATION",
+   "level": "M2",
+   "status": "HUKUM YOK"
+  }
+ ],
+ "no_impossibility_claim": "Bu bir 'psi uretilemez' iddiasi DEGILDIR.",
+ "o46_scope": "kanonik skaler sektor (M0)",
+ "o46_verdict": "NOT_ADMISSIBLE_IN_CURRENT_MODEL",
+ "o46_verdict_changed": false,
+ "o47_update_condition": "O4.7'nin etiketi ancak C_f ve operator bilgileri YETERLI KANITLA acikliga kavusursa guncellenir; bu pakette yeni katsayi kaniti YOKTUR, bu nedenle etiket AYNEN korunur.",
+ "o47_verdict": "CONDITIONAL_ON_Cf",
+ "o47_verdict_changed": false,
+ "purpose": "O4.6 (M0) ve O4.7 (CONDITIONAL_ON_Cf) kararlarinin Q47 ile uzlastirilmasi",
+ "rejected_options": [
+  {
+   "option": "SOURCE_ABSENT",
+   "rejected_because": "C_f = 0 oldugu KANITLANMAMISTIR; kaynagin sifir oldugu varsayilamaz."
+  },
+  {
+   "option": "SOURCE_PRESENT_BUT_UNQUANTIFIED",
+   "rejected_because": "F3 senaryosunda dogru etikettir ve 'kosullu kaynak mekanizmasi' ifadesinin karsiligidir; ancak yazili durum F4 oldugu icin (etkinlik bile bilinmiyor) nihai etiket olarak yetersizdir. C_f != 0 kanitlanir ve yalnizca <O_SM> belirsiz kalirsa etiket BU olur."
+  },
+  {
+   "option": "SOURCE_QUANTIFIABLE",
+   "rejected_because": "Hicbir katsayi ve beklenti degeri verilmedigi icin sayi uretilemez."
+  }
+ ],
+ "s1_status": "S1 hala baslatilamaz: F4'te karar verilemez, F1/F2'de kaynak sifir, F3'te hesaplanamaz. O4.6'nin SUSPENDED_PENDING_PREREQUISITE durumu DEGISMEZ.",
+ "schema": "ptum.q47/v1.0",
+ "what_would_change_the_verdict": [
+  {
+   "change": "C_f = 0'in gosterilmesi",
+   "id": "W1",
+   "result": "SOURCE_ABSENT (F1)"
+  },
+  {
+   "change": "C_f != 0 ve <O_SM> = 0'in ilgili devirde gosterilmesi",
+   "id": "W2",
+   "result": "SOURCE_ABSENT (F2)"
+  },
+  {
+   "change": "C_f, Lambda ve renormalize <O_SM> degerlerinin verilmesi",
+   "id": "W3",
+   "result": "SOURCE_PRESENT_BUT_UNQUANTIFIED (F3) - sayi hala termal gecmise bagli"
+  },
+  {
+   "change": "renormalize tanim + termal gecmis + katsayi degerleri birlikte",
+   "id": "W4",
+   "result": "SOURCE_QUANTIFIABLE"
+  }
+ ]
+}

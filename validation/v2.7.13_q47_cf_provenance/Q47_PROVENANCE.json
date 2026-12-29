@@ -1,0 +1,81 @@
+{
+ "checks": {
+  "o45_manifest": {
+   "bad": [],
+   "expected": 34,
+   "match": true,
+   "mismatches": 0,
+   "observed": 34
+  },
+  "o46_manifest": {
+   "bad": [],
+   "expected": 19,
+   "match": true,
+   "mismatches": 0,
+   "observed": 19
+  },
+  "o47_change_scope": {
+   "added": 2,
+   "deleted": 0,
+   "match": true,
+   "modified": 18
+  },
+  "o47_commit_exists": true,
+  "o47_manifest": {
+   "bad": [],
+   "expected": 26,
+   "match": true,
+   "mismatches": 0,
+   "observed": 26
+  },
+  "o47_parent": {
+   "expected": "cf8186d",
+   "match": true,
+   "observed": "cf8186d"
+  },
+  "prereg_hash": {
+   "expected": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+   "match": true,
+   "observed": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d"
+  },
+  "prior_packages_untouched": {
+   "match": true,
+   "unexpected_lines": []
+  },
+  "sim_hash": {
+   "expected": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9",
+   "match": true,
+   "observed": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9"
+  },
+  "tex_hash": {
+   "expected": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+   "match": true,
+   "observed": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+  }
+ },
+ "decisive_checks": [
+  "o47_commit_exists",
+  "o47_parent",
+  "o47_change_scope",
+  "o47_manifest",
+  "o46_manifest",
+  "o45_manifest",
+  "prior_packages_untouched",
+  "tex_hash",
+  "sim_hash",
+  "prereg_hash"
+ ],
+ "failing_checks": [],
+ "generated_utc": "2026-12-29T14:10:52Z",
+ "git_available": true,
+ "head_at_audit": "2011a296430b6e2f07eb1286a10387ae9dfc3182",
+ "head_expected": "2011a29",
+ "o45_claims": 45,
+ "o46_claims": 25,
+ "o47_claims": 23,
+ "o47_commit": "2011a29",
+ "o47_parent": "cf8186d",
+ "purpose": "O4.7 kanitinin ve donmus girdilerin depo duzeyinde dogrulanmasi (fiziksel iddia icermez)",
+ "schema": "ptum.q47/v1.0",
+ "verdict": "TAM DOGRULANDI"
+}

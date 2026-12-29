@@ -1,0 +1,70 @@
+{
+ "anchors_ok": 31,
+ "components": [
+  {
+   "basis": "10/10 kontrol",
+   "component": "provenance (onceki paketler + hash)",
+   "score": 1.0,
+   "weight": 0.14
+  },
+  {
+   "basis": "13 kalem, 12 UNSPECIFIED, 0 sayisal deger",
+   "component": "katsayi zinciri (tanim/boyut/kaynak/iliski)",
+   "score": 1.0,
+   "weight": 0.18
+  },
+  {
+   "basis": "5 kavram ayri ayri siniflandirildi",
+   "component": "O_SM beklenti-degeri haritasi (5 kavram)",
+   "score": 1.0,
+   "weight": 0.14
+  },
+  {
+   "basis": "10 adim; kimlik farki 0.0e+00",
+   "component": "kaynak turetimi ve kontrolleri",
+   "score": 1.0,
+   "weight": 0.18
+  },
+  {
+   "basis": "4 durum x 6 kolon dolu",
+   "component": "fiziksel durum matrisi (4 x 6)",
+   "score": 1.0,
+   "weight": 0.1
+  },
+  {
+   "basis": "tek etiket: OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+   "component": "karar tekilligi + uzlastirma",
+   "score": 1.0,
+   "weight": 0.1
+  },
+  {
+   "basis": "6 girdi; 3 model uzantisi + 3 kanonik tamamlama",
+   "component": "eksik girdi siralama/siniflama",
+   "score": 1.0,
+   "weight": 0.06
+  },
+  {
+   "basis": "C_f, Lambda, <O_SM>, termal gecmis yok: SAYI URETILEMEZ",
+   "component": "kaynak buyuklugunun sayisal hesaplanabilirligi",
+   "score": 0.0,
+   "weight": 0.05
+  },
+  {
+   "basis": "is duzeyi sonuc var; pytest ozet satiri indirilemez",
+   "component": "CI log kaniti (yeni testler icin)",
+   "score": 0.6,
+   "weight": 0.05
+  }
+ ],
+ "definition": "Yalnizca MUHENDISLIK ve NUMERIK DOGRULAMA olgunlugu. PTUM teorisinin dogruluguna veya fiziksel gercekligine dair bir puan DEGILDIR.",
+ "engineering_maturity_pct": 93.0,
+ "evidence_gaps": [
+  "Kaynak buyuklugu icin sayisal deger yok (6 MISSING_INPUT)",
+  "Yeni testler icin CI log satiri indirilemez (is duzeyi sonuc var)"
+ ],
+ "generated_utc": "2026-12-29T14:10:52Z",
+ "n_anchors": 31,
+ "schema": "ptum.q47/v1.0",
+ "warning": "Mekanik muhasebe tamligi yuksek olsa da fiziksel girdiler eksiktir; yuzde bilimsel icerik boslugunu gizlemez.",
+ "weight_sum": 1.0
+}

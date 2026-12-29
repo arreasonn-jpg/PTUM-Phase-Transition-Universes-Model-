@@ -1,0 +1,188 @@
+{
+ "checks": {
+  "at_psi_zero": {
+   "statement": "psi=0'da dV_eff/dpsi = <O_SM>/Lambda; <O_SM> != 0 ise SFIR DEGIL",
+   "textual_condition": "main.tex:719",
+   "written_full_eom": "main.tex:2100-2101: kaynak terimi VAR (-O_SM/Lambda)",
+   "written_scalar_eom": "main.tex:419: kaynak terimi YOK (J_psi=0 kabulu)"
+  },
+  "dimension": {
+   "consistent": true,
+   "cross_check": "metin [eps_bias]=3 der (main.tex:1190) ve eps = -J",
+   "statement": "[J_psi] = [<O_SM>] - [Lambda] = 4 - 1 = 3"
+  },
+  "normalization": {
+   "consistent": true,
+   "cross_check": "iki bagimsiz yazim (main.tex:2140 ve 2294) ayni katsayiyi verir",
+   "statement": "tek bir 1/Lambda carpani; 1/2 veya 1/Lambda^2 yok"
+  },
+  "sign": {
+   "equivalence": "eps_bias = -<O_SM>/Lambda  (V_bias = -eps_bias psi)",
+   "numeric_identity": true,
+   "probes": [
+    {
+     "C_re": 0.7,
+     "Delta_T_ffbar": 0.4,
+     "J_psi": 0.06599663291074442,
+     "Lambda": 3.0,
+     "abs_diff": 0.0,
+     "eps_from_J": -0.06599663291074442,
+     "eps_written": -0.06599663291074442,
+     "identity_holds": true,
+     "v_H": 1.0,
+     "y_eff": 0.16499158227686106
+    },
+    {
+     "C_re": -1.3,
+     "Delta_T_ffbar": 0.9,
+     "J_psi": -0.33092597359530423,
+     "Lambda": 5.0,
+     "abs_diff": 0.0,
+     "eps_from_J": 0.33092597359530423,
+     "eps_written": 0.33092597359530423,
+     "identity_holds": true,
+     "v_H": 2.0,
+     "y_eff": -0.3676955262170047
+    },
+    {
+     "C_re": 0.0,
+     "Delta_T_ffbar": 1.1,
+     "J_psi": 0.0,
+     "Lambda": 2.0,
+     "abs_diff": 0.0,
+     "eps_from_J": -0.0,
+     "eps_written": -0.0,
+     "identity_holds": true,
+     "v_H": 1.5,
+     "y_eff": 0.0
+    }
+   ],
+   "source": "main.tex:1190, 1285",
+   "statement": "J_psi = +<O_SM>/Lambda, EOM'e EKLENEN terim olarak; potansiyelde +(psi/Lambda)<O_SM>"
+  },
+  "time_dependence": {
+   "model_provides": "HAYIR: <O_SM>(t) icin denklem yok (SM alanlari evrilmez), Lambda sabittir",
+   "source": "main.tex:2449",
+   "statement": "J_psi(t) = <O_SM>(t)/Lambda; zaman bagimliligi tamamen <O_SM>(t) ve Lambda'dan gelir",
+   "status": "MISSING_INPUT"
+  },
+  "written_full_eom": {
+   "expectation_reading": "O_SM burada bir alan operatorudur; ortalama-alan/klasik kullanimda yerine <O_SM> konur. Metin bu ikameyi acikca yapmaz.",
+   "expression": "Box psi - m_psi^2(alpha Phi^2/E_th^2 - 1) psi - lambda_psi psi^3 - g_psiH psi H^dagger H - O_SM/Lambda = 0",
+   "matches_derivation": true,
+   "sign_check": "denklemi -1 ile carparsak psi-ddot + 3H psi-dot + m_eff^2 psi + lambda psi^3 + g psi H+H + O_SM/Lambda = 0 elde edilir; yani EOM'e EKLENEN terim +O_SM/Lambda'dir (turetmemizle ayni).",
+   "significance": "Kaynak terimi metinde ZATEN yazilidir; bu paketin turetimi onu BAGIMSIZ olarak dogrular ve buyuklugu icin gereken girdilerin eksik oldugunu gosterir.",
+   "source": "main.tex:2100-2101 (eq:psi_full_reheating_eom)"
+  }
+ },
+ "generated_utc": "2026-12-29T14:10:52Z",
+ "identity_with_written_formula": {
+  "max_abs_diff": 0.0,
+  "significance": "Bu, iki bagimsiz yolun (eylem turetimi ve metnin ideal-gaz formulu) ayni kaynagi verdigini gosterir: kaynak mekanizmasi IC TUTARLIDIR, eksik olan yalnizca GIRDILERDIR.",
+  "statement": "Metnin kendi termal bias formulu eps^(T) = -sum y^eff Delta_T<fbar f> (main.tex:1325-1327), J_psi = <O_SM>/Lambda tanimindan gelen -J_psi^(T) ile AYNI ifadedir.",
+  "verified": true
+ },
+ "n_steps": 10,
+ "no_number_produced": {
+  "statement": "C_f, Lambda, <O_SM>, v_H ve termal gecmis verilmedigi icin J_psi icin SAYISAL deger hesaplanmamistir; hicbir simulasyon/ODE cozumu yapilmaz.",
+  "true": true
+ },
+ "operator_mixing": {
+  "found": false,
+  "searched_terms": [
+   "mixing",
+   "operator mixing",
+   "anomalous dimension"
+  ],
+  "status": "MISSING_INPUT",
+  "why": "Metin boyut-5 operator karisimini (ornegin psi H^dagger H veya diger boyut-5 operatorlerle) hic tartismaz; karisim matrisi verilmemistir."
+ },
+ "purpose": "boyut-5 etkilesimden psi Euler-Lagrange kaynaginin bagimsiz turetimi",
+ "renormalization": {
+  "source_lines": [
+   "main.tex:1288",
+   "main.tex:1278"
+  ],
+  "status": "MISSING_INPUT",
+  "why": "<O_SM> bir bilesik operatorun beklenti degeridir; sema, subtraction ve alt-sicaklik vakuum cikarmasi tanimlanmistir ancak REORMALIZE TANIM yoktur."
+ },
+ "schema": "ptum.q47/v1.0",
+ "source_term": {
+  "dimension": 3,
+  "expression": "<O_SM>/Lambda",
+  "sign_in_eom": "+",
+  "symbol": "J_psi(t)"
+ },
+ "steps": [
+  {
+   "source": "main.tex:2294",
+   "statement": "S_matter = int sqrt(-g) [L_PTUM^(0) + L_SM^(0) - U_Y - U_psiH], U_Y = psi O_SM/Lambda",
+   "step": 1
+  },
+  {
+   "source": "main.tex:2140 ile capraz dogrulama",
+   "statement": "L_int = -U_Y = -psi O_SM / Lambda  (L_rh ile ayni)",
+   "step": 2
+  },
+  {
+   "source": "alan icerigi",
+   "statement": "dL_int/dpsi = -O_SM/Lambda  (O_SM psi icermez)",
+   "step": 3
+  },
+  {
+   "source": "ortalama-alan; <O_SM> bir beklenti degeridir",
+   "statement": "V_eff(psi) = V_psi(psi) + (psi/Lambda)<O_SM>",
+   "step": 4
+  },
+  {
+   "statement": "dV_eff/dpsi = V_psi'(psi) + <O_SM>/Lambda",
+   "step": 5
+  },
+  {
+   "source": "main.tex:452-460 (genel EL) + 419 (yazili psi EOM)",
+   "statement": "psi EOM (homojen FRW): ddot psi + 3H dot psi + dV_eff/dpsi = 0",
+   "step": 6
+  },
+  {
+   "statement": "=> ddot psi + 3H dot psi + m_eff^2 psi + lambda_psi psi^3 + <O_SM>/Lambda = 0",
+   "step": 7
+  },
+  {
+   "statement": "J_psi(t) = <O_SM>/Lambda ; psi=0'da kalan tek terim",
+   "step": 8
+  },
+  {
+   "source": "main.tex:419",
+   "statement": "yazili SKALER-SEKTOR psi EOM (main.tex:419) kaynak terimini ICERMEZ; bu denklem J_psi = 0 kabulune karsilik gelir",
+   "step": 9
+  },
+  {
+   "source": "main.tex:2100",
+   "statement": "yazili TAM psi EOM (main.tex:2100-2101, eq:psi_full_reheating_eom) kaynagi ACIKCA icerir: Box psi - m_psi^2(...)psi - lambda psi^3 - g_psiH psi H+H - O_SM/Lambda = 0; isaret turetmemizle AYNIDIR",
+   "step": 10
+  }
+ ],
+ "thermal_sign_law": {
+  "all_positive": true,
+  "math_probe_scan": [
+   {
+    "integral": 0.8222453423845985,
+    "m_f_over_T": 0.01,
+    "positive": true
+   },
+   {
+    "integral": 0.8139606122277084,
+    "m_f_over_T": 0.1,
+    "positive": true
+   },
+   {
+    "integral": 0.7115239837889479,
+    "m_f_over_T": 0.5,
+    "positive": true
+   }
+  ],
+  "note": "m_f/T degerleri KEYFI matematiksel sondalardir; hicbir PTUM parametresi veya fiziksel deger degildir. Isaret yasasi C_f isareti bilinmeden SAYIYA cevrilemez.",
+  "statement": "Delta_T<fbar f> integrali m_f>0 icin POZITIFTIR (integrand x^2/E/(e^E+1) > 0); dolayisiyla sign(eps^(T)) = -sign(sum_f Re[(C_f)_ii]) ve sign(J_psi^(T)) = +sign(sum_f Re[(C_f)_ii])"
+ },
+ "written_full_eom_present": true
+}
