@@ -1,0 +1,76 @@
+{
+ "block_diagonal": true,
+ "checks_passed": true,
+ "combined_basis_declared": false,
+ "cross_sector_mixing_possible": false,
+ "frozen_decisions": {
+  "q47": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+  "q48": "RENORMALIZATION_INCOMPLETE",
+  "q49": "SYMBOLIC_STRUCTURE_ONLY",
+  "q50": "COMPLETE_BOSONIC_DIM5_BASIS",
+  "q501": "Q50_BASIS_CORRECTED"
+ },
+ "gate_status": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "missing_input_items": 14,
+ "no_anomalous_dimension_number": true,
+ "no_invented_coefficient": true,
+ "no_invented_yukawa_number": true,
+ "no_new_operator_added_to_lagrangian": true,
+ "no_new_parameter_added": true,
+ "no_new_physics": true,
+ "no_new_source_term_added": true,
+ "no_ode_solution": true,
+ "no_parameter_scan": true,
+ "no_simulation": true,
+ "numeric_assignment_audit": {
+  "anomalous_dimensions": {
+   "assigned": false
+  },
+  "cf_values": {
+   "assigned": false
+  },
+  "coefficients": {
+   "assigned": false
+  },
+  "gauge_couplings": {
+   "assigned": false
+  },
+  "lambda": {
+   "assigned": false
+  },
+  "mu": {
+   "assigned": false
+  },
+  "yukawa_values": {
+   "assigned": false
+  },
+  "z_matrix_entries": {
+   "assigned": false
+  }
+ },
+ "numeric_assignments": 0,
+ "p01": "NOT STARTED",
+ "p01_v1_1_opened": false,
+ "pr_state_declared": {
+  "#36": "OPEN",
+  "#37": "DRAFT"
+ },
+ "prior_packages_read_only": true,
+ "purpose": "Q51'in degistirmedigi kararlar ve atamadigi sayilar.",
+ "q47_verdict_changed": false,
+ "q48_verdict_updated": false,
+ "q49_verdict_updated": false,
+ "q501_verdict_updated": false,
+ "q50_verdict_updated": false,
+ "s1_status": "SUSPENDED_PENDING_PREREQUISITE",
+ "schema": "ptum.q51/v1.0",
+ "stage_5": "CLOSED",
+ "statement": "Q51 bilimsel olarak blok-kosegen yapiyi DOGRULAR, gerekcesini DUZELTIR ve birlesmis bazin KAPALI olmadigini kaydeder. Hicbir sayi atanmadi.",
+ "verdict": "COMBINED_BASIS_PARTIAL"
+}

@@ -1,0 +1,300 @@
+{
+ "claims": [
+  {
+   "claim": "psi O_SM / Lambda operatoru main.tex:2149-2155'te acikca yazilidir",
+   "evidence": "main.tex:2154",
+   "id": "Q51-L01",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "fermiyonik envanter"
+  },
+  {
+   "claim": "C_{u,d,e} 'dimensionless flavour matrices' olarak tanimli, boyutu yazilmamis",
+   "evidence": "main.tex:2157",
+   "id": "Q51-L02",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "flavour sayimi"
+  },
+  {
+   "claim": "Y_{u,d,e} 3x3 karmasik olarak yazilidir (C_f icin degil)",
+   "evidence": "main.tex:2256-2260",
+   "id": "Q51-L03",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "flavour sayimi"
+  },
+  {
+   "claim": "3 fermiyon nesli beyan edilmistir",
+   "evidence": "main.tex:2196",
+   "id": "Q51-L04",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "flavour sayimi"
+  },
+  {
+   "claim": "flavour texture'lari ve mixing kisitlari belirtilmemistir",
+   "evidence": "main.tex:2184-2186",
+   "id": "Q51-L05",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "flavour sayimi"
+  },
+  {
+   "claim": "psi-giydirilmis fermiyon operatoru psi'de TEKtir (kanonik ifade)",
+   "evidence": "main.tex:2181-2184",
+   "id": "Q51-L06",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "Z2"
+  },
+  {
+   "claim": "c^S ve c^P ayrimi (skaler/pseudoskalar) kanonik metinde vardir",
+   "evidence": "main.tex:2159-2173",
+   "id": "Q51-L07",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "CP"
+  },
+  {
+   "claim": "EWSB sonrasi psi fbar (y^S + i y^P gamma5) f: boyut 5 -> 4",
+   "evidence": "main.tex:2160-2173",
+   "id": "Q51-L08",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "kapanis merdiveni"
+  },
+  {
+   "claim": "egrilik ciftlemesi minimal secilmistir (xi terimleri yok)",
+   "evidence": "main.tex:2212",
+   "id": "Q51-L09",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "kapsam"
+  },
+  {
+   "claim": "mod-2 fermiyon paritesi iki blokta AYNI (+1) -> Q50.1'in gerekcesi yetersiz",
+   "evidence": "N4",
+   "id": "Q51-L10",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "blok denetimi"
+  },
+  {
+   "claim": "U(1)_F de iki blokta ayni (0) -> yasaklamaz",
+   "evidence": "R1",
+   "id": "Q51-L11",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "blok denetimi"
+  },
+  {
+   "claim": "psi-paritesi iki blokta ayni (-1) -> yasaklamaz",
+   "evidence": "R3",
+   "id": "Q51-L12",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "blok denetimi"
+  },
+  {
+   "claim": "R7 (harici fermiyon bacagi 2 vs 0) tek yasaklayici kuraldir",
+   "evidence": "R7",
+   "id": "Q51-L13",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "blok denetimi"
+  },
+  {
+   "claim": "R7 bir TAM simetri degil KINEMATIK bir secim kuralidir",
+   "evidence": "R7",
+   "id": "Q51-L14",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "etiket"
+  },
+  {
+   "claim": "9 capraz blok ciftinin tamami R7 ile yasaklidir",
+   "evidence": "N5",
+   "id": "Q51-L15",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "blok denetimi"
+  },
+  {
+   "claim": "capraz blokta izinli cift YOK; blok-ici ciftler izinli",
+   "evidence": "N6",
+   "id": "Q51-L16",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "blok denetimi"
+  },
+  {
+   "claim": "capraz blok diyagrami YOK (tek/uc fermiyon bacakli vertex gerekir)",
+   "evidence": "D7",
+   "id": "Q51-L17",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "diyagram"
+  },
+  {
+   "claim": "karsiterim harici bacaklarla ayni alan icerigini tasimak zorundadir",
+   "evidence": "R7",
+   "id": "Q51-L18",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "gerekce"
+  },
+  {
+   "claim": "fermiyonik blokta IBP adimi yok (turev yok)",
+   "evidence": "N10",
+   "id": "Q51-L19",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "indirgeme"
+  },
+  {
+   "claim": "EOM capraz sektor donusumu dim-5'te yoktur (boyut 6 gerekir)",
+   "evidence": "N11",
+   "id": "Q51-L20",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "EOM"
+  },
+  {
+   "claim": "vev indirgemesi 6 dim-4 yapi uretir (3 tur x 2 bilesen)",
+   "evidence": "N12",
+   "id": "Q51-L21",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "kapanis"
+  },
+  {
+   "claim": "fermiyonik 27 KOSULLUDUR (3 tur x 9 karmasik giris)",
+   "evidence": "N9",
+   "id": "Q51-L22",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "sayim"
+  },
+  {
+   "claim": "54 gercek parametre (27 karmasik giris x 2)",
+   "evidence": "N9",
+   "id": "Q51-L23",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "sayim"
+  },
+  {
+   "claim": "birlesmis baz ILAN EDILMEDI; 9+27=36 otomatik toplami reddedildi",
+   "evidence": "N15",
+   "id": "Q51-L24",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "kapsam"
+  },
+  {
+   "claim": "genisletilmis uzay (L5) TANIMSIZ",
+   "evidence": "L5",
+   "id": "Q51-L25",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "kapanis"
+  },
+  {
+   "claim": "14 kalemlik eksik girdi matrisi; tam belirtilen 0",
+   "evidence": "N16",
+   "id": "Q51-L26",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "sema"
+  },
+  {
+   "claim": "gamma = Z^{-1} mu dZ/dmu konvansiyonu ve dC/dln mu = gamma^T C turetildi",
+   "evidence": "N13-N14",
+   "id": "Q51-L27",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "konvansiyon"
+  },
+  {
+   "claim": "iki gamma isaret konvansiyonu kendi icinde tutarli, karistirilmamali",
+   "evidence": "N14",
+   "id": "Q51-L28",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "konvansiyon"
+  },
+  {
+   "claim": "Q47/Q48/Q49/Q50/Q50.1 kararlari degistirilmedi",
+   "evidence": "S11",
+   "id": "Q51-L29",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "degismezler"
+  },
+  {
+   "claim": "birlesmis bazin tamamlanmasi renormalizasyonun tamamlanmasi DEGILDIR",
+   "evidence": "S11",
+   "id": "Q51-L30",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "kapsam"
+  },
+  {
+   "claim": "bosonik 9'lu baz Q50.1'den AYNEN devralindi (yeniden turetme yok)",
+   "evidence": "N18",
+   "id": "Q51-L31",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "provenans"
+  },
+  {
+   "claim": "C kumesi (dim-7, diger skalerler, 4-fermiyon) kapsam disi ve karar duyarli",
+   "evidence": "S5",
+   "id": "Q51-L32",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "kapsam"
+  },
+  {
+   "claim": "MS-bar ve d=4-epsilon YALNIZCA skaler CW/isi cekirdegi baglaminda gecer",
+   "evidence": "main.tex:320, 5532",
+   "id": "Q51-L33",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "sema"
+  },
+  {
+   "claim": "metin kendi EFT girdilerinin secilmedigini acikca soyler",
+   "evidence": "main.tex:5857",
+   "id": "Q51-L34",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "sema"
+  },
+  {
+   "claim": "anormal boyut, evanescent, Z_{ij}, karisim matrisi ifadeleri metinde YOK",
+   "evidence": "yokluk taramasi",
+   "id": "Q51-L35",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "sema"
+  }
+ ],
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "ids_unique": true,
+ "label_counts": {
+  "EP": 11,
+  "MP": 24
+ },
+ "legend": {
+  "AN": "analitik/sembolik",
+  "CO": "kaynak/capa dayanakli",
+  "EP": "kaynak metinde acikca yazili",
+  "MP": "Q51'in matematiksel/sembolik cikarimi"
+ },
+ "n_claims": 35,
+ "purpose": "Q51 iddia defteri; her iddia bir kanita baglanir ve etiketlenir.",
+ "relation_to_prior": "Q50.1'in blok-kosegen SONUCU korunur; GEREKCESI duzeltilir. Hicbir onceki iddia geriye donuk silinmez.",
+ "schema": "ptum.q51/v1.0"
+}

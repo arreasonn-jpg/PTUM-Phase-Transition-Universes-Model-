@@ -1,0 +1,33 @@
+{
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "next_question": "Q52-CROSS-BLOCK-DIAGRAM-PROOF",
+ "numeric_assignments": 0,
+ "read_only_prior_packages": true,
+ "schema": "ptum.q51/v1.0",
+ "sections": {
+  "absence_all_zero": true,
+  "anchors": 25,
+  "block_diagonal": true,
+  "bosonic_operators": 9,
+  "checks": 20,
+  "checks_passed": true,
+  "claims": 35,
+  "combined_declared": null,
+  "cross_block_possible": 0,
+  "cross_diagrams": 0,
+  "diagram_classes": 7,
+  "engineering_maturity_pct": 93.0,
+  "fermionic_complex_entries": 27,
+  "fermionic_conditional": true,
+  "fermionic_species": 3,
+  "missing_inputs": 14,
+  "missing_inputs_fully_specified": 0,
+  "n_pairings": 9,
+  "naive_sum": 36,
+  "physics_completion_pct": 0.0,
+  "provenance": "TAM DOGRULANDI",
+  "q501_reason_status": "INSUFFICIENT_MISATTRIBUTED",
+  "verdict": "COMBINED_BASIS_PARTIAL"
+ },
+ "title": "Q51 - birlesmis fermiyonik-bosonik dim-5 baz ve bir-ilmek on kosullari"
+}

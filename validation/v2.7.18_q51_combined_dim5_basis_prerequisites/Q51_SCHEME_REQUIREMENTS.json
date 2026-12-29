@@ -1,0 +1,121 @@
+{
+ "blocker_statement": "14 kalemin hicbiri tam olarak belirtilmemis; 4'u kismen. Bu, Q48 RENORMALIZATION_INCOMPLETE kararinin DOGRUDAN kaynagidir ve Q51 bu karari degistirmez.",
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "items": [
+  {
+   "consequence": "d=4-epsilon yalnizca skaler isi cekirdegi icin; dim-5 operatorler icin secilmemis",
+   "id": "S01",
+   "item": "duzenleyici (regulator)",
+   "source": "main.tex:5532",
+   "status": "PARTIALLY_SPECIFIED"
+  },
+  {
+   "consequence": "MS-bar yalnizca CW etkin potansiyeli ve skaler beta oracle icin; operator karisimi icin YOK",
+   "id": "S02",
+   "item": "renormalizasyon semasi (MS / MS-bar)",
+   "source": "main.tex:320, 341, 5543, 5857",
+   "status": "PARTIALLY_SPECIFIED"
+  },
+  {
+   "consequence": "mu_R ~ E_th yalnizca CW logaritmalari icin; operator karisiminda olcek yok",
+   "id": "S03",
+   "item": "olcek mu",
+   "source": "main.tex:338",
+   "status": "PARTIALLY_SPECIFIED"
+  },
+  {
+   "consequence": "gauge-fixing / R_xi / Feynman gauge main.tex'te hic gecmiyor; xi_I yalnizca egrilik ciftlemesi",
+   "id": "S04",
+   "item": "gauge sabitleri (gauge-fixing)",
+   "source": null,
+   "status": "NOT_SPECIFIED"
+  },
+  {
+   "consequence": "3x3 karmasik oldugu yaziliyor; DEGERLERI verilmemis",
+   "id": "S05",
+   "item": "Yukawa matrisleri Y_f",
+   "source": "main.tex:2256-2260",
+   "status": "PARTIALLY_SPECIFIED"
+  },
+  {
+   "consequence": "'dimensionless flavour matrices'; boyut, texture ve degerler yok",
+   "id": "S06",
+   "item": "C_f matrisleri",
+   "source": "main.tex:2157, 2184-2186",
+   "status": "NOT_SPECIFIED"
+  },
+  {
+   "consequence": "mu_H^2 > 0, lambda_H > 0 isaretleri var; sayisal deger yok",
+   "id": "S07",
+   "item": "Higgs potansiyeli parametreleri",
+   "source": "main.tex:2250-2253",
+   "status": "PARTIALLY_SPECIFIED"
+  },
+  {
+   "consequence": "m_psi, lambda_psi sembolik; sayisal deger yok",
+   "id": "S08",
+   "item": "psi potansiyeli parametreleri",
+   "source": "main.tex:356-358",
+   "status": "PARTIALLY_SPECIFIED"
+  },
+  {
+   "consequence": "Z_H, Z_psi, Z_f, Z_A tanimli degil",
+   "id": "S09",
+   "item": "alan renormalizasyon sabitleri",
+   "source": null,
+   "status": "NOT_SPECIFIED"
+  },
+  {
+   "consequence": "Q49 sembolik yapi verdi; sayisal/sembolik eleman yok",
+   "id": "S10",
+   "item": "operator karisim matrisi Z_ij",
+   "source": null,
+   "status": "NOT_SPECIFIED"
+  },
+  {
+   "consequence": "hangi EOM tabaninin kullanildigi ve redundant operatorlerin nasil islenecegi yazili degil",
+   "id": "S11",
+   "item": "EOM / redundant operator islemi",
+   "source": null,
+   "status": "NOT_SPECIFIED"
+  },
+  {
+   "consequence": "d != 4'te evanescent yapilar tanimlanmamis",
+   "id": "S12",
+   "item": "evanescent operator gereksinimi",
+   "source": null,
+   "status": "NOT_SPECIFIED"
+  },
+  {
+   "consequence": "gamma_5 metinde geciyor; NDR/HV semasi HIC gecmiyor (yokluk taramasi 0)",
+   "id": "S13",
+   "item": "gamma_5 semasi (CP-odd dual operatorler)",
+   "source": "main.tex:2160-2173",
+   "status": "NOT_SPECIFIED"
+  },
+  {
+   "consequence": "psi O_SM / Lambda yapisi var; Lambda degeri ve sinir kosulu yok",
+   "id": "S14",
+   "item": "Wilson katsayisi baslangic kosullari",
+   "source": "main.tex:2154-2155",
+   "status": "NOT_SPECIFIED"
+  }
+ ],
+ "n_fully_specified": 0,
+ "n_items": 14,
+ "n_not_specified": 8,
+ "n_partially_specified": 6,
+ "no_value_assigned": true,
+ "purpose": "Duzenleyici, sema, olcek, gauge sabiti, Yukawa/C_f matrisleri, alan Z'leri, karisim matrisi, EOM/evanescent/gamma_5 secimleri ve Wilson baslangic kosullari icin makine-okunur eksik girdi matrisi.",
+ "schema": "ptum.q51/v1.0",
+ "status_counts": {
+  "NOT_SPECIFIED": 8,
+  "PARTIALLY_SPECIFIED": 6
+ },
+ "what_would_unblock": [
+  "sema + duzenleyici + mu",
+  "C_f ve Y_f degerleri/texture'lari",
+  "evanescent + gamma_5 semasi",
+  "redundant operator tabani"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "all_cp_components_stated": true,
+ "all_z2_odd": true,
+ "canonical_statement_of_oddness": "main.tex:2181-2184 'dimension-five fermion operator is odd in psi'",
+ "eom_note": "psi-O_SM operatoru hareket denklemiyle BASKA bir dim-5 operator haline getirilemez: icerdigi alanlarin EOM'lari ancak boyut >= 6 terimler uretir (bkz. Q51_NUMERIC_IDENTITIES N11).",
+ "flavour_assumption": {
+  "C_dimension_source": "main.tex:2157 yalnizca 'dimensionless flavour matrices' der",
+  "C_dimension_stated": false,
+  "Y_dimension_stated": "3x3 complex (main.tex:2256-2260)",
+  "conditional_counting": true,
+  "count_note": "3 tur x 9 karmasik giris = 27 KOSULLU. 3x3 boyutu C_f icin metinde YAZILMAMISTIR; Y_f'nin 3x3 olmasi (2256-2260) yapisal bir benzerliktir, C_f icin kanonik ifade DEGILDIR. Dokuz girisli bir matris varsayimi fiziksel kaynakla dogrulanmadikca kosullu kalir.",
+  "real_parameters": 54,
+  "real_parameters_note": "27 karmasik giris x 2 = 54 gercek parametre; h.c. eklenerek Hermitik hale getirilir",
+  "texture_choice_stated": false,
+  "texture_source": "main.tex:2184-2186 'flavour matrices and their mixing constraints are unspecified'",
+  "three_generations_source": "main.tex:2196",
+  "three_generations_stated": true
+ },
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "ibp_note": "Fermiyonik operatorler turev icermez; bu yuzden IBP indirgemesi YOKTUR (0 adim). Bu, onlarin bagimsiz oldugu anlamina GELMEZ.",
+ "n_complex_entries_conditional": true,
+ "n_complex_flavour_entries": 27,
+ "n_real_parameters": 54,
+ "n_species": 3,
+ "no_coefficient_claimed": true,
+ "psi_power_all": [
+  1
+ ],
+ "purpose": "A kumesi: fermiyonik dim-5 operatorler; psi ile giydirilmis Yukawa monomlari. Kaynak: main.tex:2149-2155 (psi O_SM / Lambda) ve 2176-2186 (psi-paritesi).",
+ "schema": "ptum.q51/v1.0",
+ "source_set": "A_fermionic",
+ "species": [
+  {
+   "chirality": "sol-elli Q_L + sag-elli d_R (kirallik H ile korunur)",
+   "cp_even_component": "c^S_{fi}: \\psi\\bar f f",
+   "cp_odd_component": "c^P_{fi}: \\psi \\bar f i\\gamma_5 f",
+   "dim": 5,
+   "dim_no_psi": 4,
+   "dim_ok": true,
+   "fermion_fields": 2,
+   "fields": [
+    "Qbar_L",
+    "H",
+    "d_R"
+   ],
+   "flavour": "C_d: 3x3 karmasik (Y_d ile ayni indeks yapisi)",
+   "flavour_entries_conditional": true,
+   "flavour_entries_per_species": 9,
+   "flavour_stated": false,
+   "hc": "(\\psi/\\Lambda)\\,\\bar d_R H^\\dagger C_d^\\dagger Q_L",
+   "hermitian_only_with_hc": true,
+   "id": "F_d",
+   "latex": "(\\psi/\\Lambda)\\,\\bar Q_L C_d H d_R",
+   "psi_power": 1,
+   "source": "main.tex:2149-2155",
+   "su2": "2 x 2 -> 1 (epsilon_{alpha beta})",
+   "su3": "3bar x 3 -> 1 (delta_{ij})",
+   "u1_neutral": true,
+   "y_sum": 5.551115123125783e-17,
+   "y_terms": [
+    -0.16666666666666666,
+    0.5,
+    -0.3333333333333333
+   ],
+   "z2": "odd"
+  },
+  {
+   "chirality": "sol-elli Q_L + sag-elli u_R",
+   "cp_even_component": "c^S_{fi}: \\psi\\bar f f",
+   "cp_odd_component": "c^P_{fi}: \\psi \\bar f i\\gamma_5 f",
+   "dim": 5,
+   "dim_no_psi": 4,
+   "dim_ok": true,
+   "fermion_fields": 2,
+   "fields": [
+    "Qbar_L",
+    "Htilde",
+    "u_R"
+   ],
+   "flavour": "C_u: 3x3 karmasik (Y_u ile ayni indeks yapisi)",
+   "flavour_entries_conditional": true,
+   "flavour_entries_per_species": 9,
+   "flavour_stated": false,
+   "hc": "(\\psi/\\Lambda)\\,\\bar u_R \\widetilde H^\\dagger C_u^\\dagger Q_L",
+   "hermitian_only_with_hc": true,
+   "id": "F_u",
+   "latex": "(\\psi/\\Lambda)\\,\\bar Q_L C_u \\widetilde H u_R",
+   "psi_power": 1,
+   "source": "main.tex:2149-2155",
+   "su2": "2 x 2 -> 1 (epsilon, widetilde H)",
+   "su3": "3bar x 3 -> 1",
+   "u1_neutral": true,
+   "y_sum": 0.0,
+   "y_terms": [
+    -0.16666666666666666,
+    -0.5,
+    0.6666666666666666
+   ],
+   "z2": "odd"
+  },
+  {
+   "chirality": "sol-elli L_L + sag-elli e_R",
+   "cp_even_component": "c^S_{fi}: \\psi\\bar f f",
+   "cp_odd_component": "c^P_{fi}: \\psi \\bar f i\\gamma_5 f",
+   "dim": 5,
+   "dim_no_psi": 4,
+   "dim_ok": true,
+   "fermion_fields": 2,
+   "fields": [
+    "Lbar_L",
+    "H",
+    "e_R"
+   ],
+   "flavour": "C_e: 3x3 karmasik (Y_e ile ayni indeks yapisi)",
+   "flavour_entries_conditional": true,
+   "flavour_entries_per_species": 9,
+   "flavour_stated": false,
+   "hc": "(\\psi/\\Lambda)\\,\\bar e_R H^\\dagger C_e^\\dagger L_L",
+   "hermitian_only_with_hc": true,
+   "id": "F_e",
+   "latex": "(\\psi/\\Lambda)\\,\\bar L_L C_e H e_R",
+   "psi_power": 1,
+   "source": "main.tex:2149-2155",
+   "su2": "2 x 2 -> 1 (epsilon_{alpha beta})",
+   "su3": "1 x 1 -> 1 (renksiz)",
+   "u1_neutral": true,
+   "y_sum": 0.0,
+   "y_terms": [
+    0.5,
+    0.5,
+    -1.0
+   ],
+   "z2": "odd"
+  }
+ ]
+}

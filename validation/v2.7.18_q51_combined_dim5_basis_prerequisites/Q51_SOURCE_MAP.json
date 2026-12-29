@@ -1,0 +1,536 @@
+{
+ "absence_all_zero": true,
+ "absence_note": "Anormal boyut, evanescent operator, NDR, gauge-fixing, Z_{ij}, karisim matrisi, operator mixing, naive dimensional regularization ve dort-fermiyon ifadeleri main.tex'te HIC gecmiyor. 'counterterm' ve 'dimensional regularization' ISE gecer - ama yalnizca skaler etkin potansiyel / isi cekirdegi baglaminda (asagidaki scheme_vocabulary).",
+ "absence_scan": [
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "anomalous dimension"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "evanescent"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "NDR"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "Feynman gauge"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "gauge-fixing"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "gauge fixing"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "Z_{ij}"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "mixing matrix"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "operator mixing"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "naive dimensional"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "running coupling"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "four-fermion"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "flavour mixing matrix"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "C_d^\\dagger"
+  }
+ ],
+ "all_tokens_ok": true,
+ "entries": [
+  {
+   "file": "main.tex",
+   "id": "Q51-S01",
+   "kind": "gauge_group",
+   "line": 2193,
+   "required_tokens": [
+    "SU(3)_c\\times SU(2)_L\\times U(1)_Y",
+    "Q_{\\rm em}=T_3+Y"
+   ],
+   "span": [
+    2193,
+    2196
+   ],
+   "text": "We take the gauge group to be\n\\(\\mathcal G_{\\rm SM}=SU(3)_c\\times SU(2)_L\\times U(1)_Y\\),\nwith electric charge normalized as \\(Q_{\\rm em}=T_3+Y\\), three\nfermion generations, and no right-handed neutrino in the minimal",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S02",
+   "kind": "three_generations",
+   "line": 2196,
+   "required_tokens": [
+    "three",
+    "fermion generations"
+   ],
+   "span": [
+    2195,
+    2197
+   ],
+   "text": "with electric charge normalized as \\(Q_{\\rm em}=T_3+Y\\), three\nfermion generations, and no right-handed neutrino in the minimal\nfield content. The representations are",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S03",
+   "kind": "fermion_representations",
+   "line": 2201,
+   "required_tokens": [
+    "L_L & \\mathbf 1 & \\mathbf 2 & -1/2",
+    "e_R & \\mathbf 1 & \\mathbf 1 & -1"
+   ],
+   "span": [
+    2201,
+    2209
+   ],
+   "text": "Q_L & \\mathbf 3 & \\mathbf 2 & 1/6\\\\\nu_R & \\mathbf 3 & \\mathbf 1 & 2/3\\\\\nd_R & \\mathbf 3 & \\mathbf 1 & -1/3\\\\\nL_L & \\mathbf 1 & \\mathbf 2 & -1/2\\\\\ne_R & \\mathbf 1 & \\mathbf 1 & -1\\\\\nH   & \\mathbf 1 & \\mathbf 2 & 1/2\n\\end{array}\n\\label{eq:sm_representations}\n\\end{equation}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S04",
+   "kind": "four_scalars_singlet",
+   "line": 2210,
+   "required_tokens": [
+    "gauge singlets",
+    "complex doublet"
+   ],
+   "span": [
+    2210,
+    2212
+   ],
+   "text": "The four PTUM scalars \\(\\Phi,\\psi,\\chi,\\Phi_{\\rm res}\\) are real\n\\((\\mathbf 1,\\mathbf 1,0)\\) gauge singlets; the Higgs field \\(H\\) is\na complex doublet. We use minimal curvature coupling: no",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S05",
+   "kind": "curvature_scope",
+   "line": 2212,
+   "required_tokens": [
+    "\\xi_\\varphi",
+    "\\xi_H"
+   ],
+   "span": [
+    2212,
+    2213
+   ],
+   "text": "a complex doublet. We use minimal curvature coupling: no\n\\(\\xi_\\varphi\\varphi^2R\\) or \\(\\xi_H H^\\dagger H R\\) terms are included.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S06",
+   "kind": "psi_sm_operator",
+   "line": 2149,
+   "required_tokens": [
+    "\\bar Q_L C_d H d_R",
+    "\\bar Q_L C_u\\widetilde H u_R",
+    "\\bar L_L C_e H e_R",
+    "\\mathrm{h.c.}"
+   ],
+   "span": [
+    2149,
+    2154
+   ],
+   "text": "\\mathcal{O}_{\\rm SM}={}&\n\\bar Q_L C_d H d_R\n+\\bar Q_L C_u\\widetilde H u_R\n+\\bar L_L C_e H e_R+\\mathrm{h.c.},\n\\\\\n\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S07",
+   "kind": "psi_sm_lagrangian",
+   "line": 2154,
+   "required_tokens": [
+    "\\psi",
+    "\\Lambda"
+   ],
+   "span": [
+    2154,
+    2157
+   ],
+   "text": "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}\n={}&-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM},\n\\end{align}\nwhere $C_{u,d,e}$ are dimensionless flavour matrices and",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S08",
+   "kind": "flavour_matrices_C",
+   "line": 2157,
+   "required_tokens": [
+    "dimensionless",
+    "flavour matrices",
+    "\\widetilde H=i\\sigma_2H^*"
+   ],
+   "span": [
+    2157,
+    2159
+   ],
+   "text": "where $C_{u,d,e}$ are dimensionless flavour matrices and\n$\\widetilde H=i\\sigma_2H^*$. After electroweak symmetry breaking,\nin a single-flavour mass basis and for a diagonal coefficient",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S09",
+   "kind": "diagonal_coefficient",
+   "line": 2160,
+   "required_tokens": [
+    "single-flavour mass basis",
+    "diagonal"
+   ],
+   "span": [
+    2158,
+    2164
+   ],
+   "text": "$\\widetilde H=i\\sigma_2H^*$. After electroweak symmetry breaking,\nin a single-flavour mass basis and for a diagonal coefficient\n$C_{f,ii}=c^S_{fi}+i c^P_{fi}$, the interaction is\n\\begin{equation}\n\\begin{aligned}\n\\mathcal{L}_{\\psi f}\n&=-\\psi\\bar f\\left(y^S_{\\psi f}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S10",
+   "kind": "psi_ff_yukawa",
+   "line": 2166,
+   "required_tokens": [
+    "y^P_{\\psi f}",
+    "\\gamma_5"
+   ],
+   "span": [
+    2165,
+    2167
+   ],
+   "text": "+i y^P_{\\psi f}\\gamma_5\\right)f,\\\\\ny^S_{\\psi f}&=\\frac{c^S_{fi}v}{\\sqrt{2}\\Lambda},\\\\\ny^P_{\\psi f}&=\\frac{c^P_{fi}v}{\\sqrt{2}\\Lambda}.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S11",
+   "kind": "cp_even_ensemble",
+   "line": 2171,
+   "required_tokens": [
+    "\\langle\\bar f i\\gamma_5 f\\rangle_T",
+    "ideal-gas"
+   ],
+   "span": [
+    2171,
+    2173
+   ],
+   "text": "In a CP-even equilibrium ensemble the pseudoscalar one-point function\n$\\langle\\bar f i\\gamma_5 f\\rangle_T$ vanishes, so the ideal-gas\nlinear thermal bias uses only $y^S_{\\psi f}$. The shorthand",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S12",
+   "kind": "fermion_operator_odd_in_psi",
+   "line": 2181,
+   "required_tokens": [
+    "generation-universal",
+    "Yukawa",
+    "odd"
+   ],
+   "span": [
+    2181,
+    2184
+   ],
+   "text": "dimension-five fermion operator is odd in $\\psi$ and breaks that\nsymmetry for generation-universal SM charges: the ordinary Yukawa\nterms require each shared fermion-Higgs monomial to be even, whereas\nthe $\\psi$-dressed copy is odd. A generation-dependent assignment",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S13",
+   "kind": "flavour_textures_unspecified",
+   "line": 2185,
+   "required_tokens": [
+    "mixing constraints",
+    "unspecified"
+   ],
+   "span": [
+    2185,
+    2187
+   ],
+   "text": "has not been demonstrated because the flavour matrices and their\nmixing constraints are unspecified. The operator's contribution to\nthe two-vacuum bias and domain-wall evolution must therefore be",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S14",
+   "kind": "z2_explicit_breaking",
+   "line": 1086,
+   "required_tokens": [
+    "\\mathbb{Z}_2",
+    "\\psi\\to-\\psi",
+    "explicitly broken"
+   ],
+   "span": [
+    1086,
+    1090
+   ],
+   "text": "\\item The real-\\(\\psi\\) scalar truncation has a \\(\\mathbb{Z}_2\\)\n      symmetry \\(\\psi\\to-\\psi\\). In the full EFT it is explicitly broken when any\n      \\(C_f\\ne0\\) and the SM fields and fixed couplings are untransformed.\n      A generation-universal \\(\\mathbb{Z}_2\\) assignment cannot preserve\n      both the ordinary SM Yukawa monomials and their \\(\\psi\\)-dressed",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S15",
+   "kind": "z2_spontaneous",
+   "line": 1142,
+   "required_tokens": [
+    "domain-wall",
+    "Z_2"
+   ],
+   "span": [
+    1136,
+    1144
+   ],
+   "text": "\nThere is also a field-content issue that must be kept explicit.\nIn the present truncation $\\psi$ is a real scalar with an even\npotential. When $m_{\\rm eff}^2<0$, its potential has two degenerate\nminima,\n\\[\n\\psi_{\\rm min}=\\pm\\sqrt{-m_{\\rm eff}^2/\\lambda_\\psi},\n\\]\nso the scalar potential by itself has a $Z_2$ domain-wall",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S16",
+   "kind": "dimension_table",
+   "line": 2356,
+   "required_tokens": [
+    "[C_f]",
+    "dimension-five EFT interaction"
+   ],
+   "span": [
+    2348,
+    2358
+   ],
+   "text": "\\([U_Y]=[\\psi]+[\\mathcal O_{\\rm SM}]-[\\Lambda]=4\\).\nThe portal \\(U_{\\psi H}\\), the \\(\\Phi^2\\psi^2\\) interaction,\nand the \\(\\chi^2\\Phi_{\\rm res}^2\\) interaction also have dimension\nfour. The independent parameter dimensions are\n\\([m_\\psi]=[m_\\chi]=[E_{\\rm th}]=[\\Lambda]=[M_{\\rm Pl}]\n=[\\mu_H]=[\\Lambda_{\\rm NP}]=[f_{\\rm res}]=1\\),\n\\([V_0]=[W_0]=4\\),\n\\([\\alpha]=[\\lambda_\\Phi]=[\\lambda_\\psi]=[g_{\\rm DM}]\n=[g_{\\psi H}]=[\\lambda_H]=[Y_f]=[C_f]=[g_s]=[g]=[g']=0\\), and\n\\([\\kappa]=[\\lambda_{\\rm res}]=-2\\), while \\(S_E\\) is dimensionless.\nThus the chiral operator is a dimension-five EFT interaction with",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S17",
+   "kind": "sm_yukawa_potential",
+   "line": 2256,
+   "required_tokens": [
+    "\\bar Q_LY_u\\widetilde H u_R",
+    "\\bar L_LY_eHe_R",
+    "\\mathrm{h.c.}"
+   ],
+   "span": [
+    2256,
+    2261
+   ],
+   "text": "\\bar Q_LY_dHd_R+\\bar Q_LY_u\\widetilde H u_R\n+\\bar L_LY_eHe_R+\\mathrm{h.c.},\n\\label{eq:sm_yukawa_potential}\n\\end{equation}\nwhere \\(Y_{u,d,e}\\) are dimensionless complex \\(3\\times3\\)\nflavour matrices. The curved-spacetime SM matter Lagrangian is",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S18",
+   "kind": "yukawa_3x3",
+   "line": 2260,
+   "required_tokens": [
+    "3\\times3",
+    "flavour matrices"
+   ],
+   "span": [
+    2260,
+    2262
+   ],
+   "text": "where \\(Y_{u,d,e}\\) are dimensionless complex \\(3\\times3\\)\nflavour matrices. The curved-spacetime SM matter Lagrangian is\n\\begin{align}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S19",
+   "kind": "field_strengths",
+   "line": 2241,
+   "required_tokens": [
+    "W_{\\mu\\nu}^I",
+    "B_{\\mu\\nu}=2\\partial_{[\\mu}B_{\\nu]}"
+   ],
+   "span": [
+    2241,
+    2245
+   ],
+   "text": "G_{\\mu\\nu}^A&=2\\partial_{[\\mu}G_{\\nu]}^A\n+g_s f^{ABC}G_\\mu^B G_\\nu^C,\\nonumber\\\\\nW_{\\mu\\nu}^I&=2\\partial_{[\\mu}W_{\\nu]}^I\n+g\\epsilon^{IJK}W_\\mu^J W_\\nu^K,\\qquad\nB_{\\mu\\nu}=2\\partial_{[\\mu}B_{\\nu]} .",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S20",
+   "kind": "z2_fermion_operator_breaks",
+   "line": 1146,
+   "required_tokens": [
+    "\\mathbb Z_2",
+    "untransformed"
+   ],
+   "span": [
+    1146,
+    1149
+   ],
+   "text": "fermion-Higgs operator introduced below explicitly breaks the\n$\\psi$ reflection when the SM fields and fixed couplings are\nuntransformed. The generation-universal charge audit finds no\n$\\mathbb Z_2$ assignment that preserves both the ordinary SM Yukawa",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S21",
+   "kind": "scheme_vocab_cw",
+   "line": 318,
+   "required_tokens": [
+    "renormalization scale",
+    "scheme-dependent constant",
+    "\\overline{\\rm MS}"
+   ],
+   "span": [
+    318,
+    323
+   ],
+   "text": "where $n_i$ counts the degrees of freedom (with a minus sign for\nfermions), $\\mu_R$ is the renormalization scale, and $c_i$ is a\nscheme-dependent constant ($c_i = 3/2$ for $\\overline{\\rm MS}$). In\nPTUM, the field-dependent masses arise from the couplings of the fuel\nfield $\\Phi$ to the other sectors:\n",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S22",
+   "kind": "muR_choice_cw",
+   "line": 338,
+   "required_tokens": [
+    "\\mu_R",
+    "E_{\\rm th}",
+    "\\overline{\\rm MS}"
+   ],
+   "span": [
+    337,
+    341
+   ],
+   "text": "$\\Phi$ and acquire $\\Phi$-dependent masses. The renormalization scale\n$\\mu_R$ is chosen to be of order the symmetry-breaking scale\n$E_{\\rm th}$, which minimizes large logarithms in the effective\npotential. The constant $c_i = 3/2$ corresponds to the\n$\\overline{\\rm MS}$ renormalization scheme.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S23",
+   "kind": "regulator_heat_kernel",
+   "line": 5532,
+   "required_tokens": [
+    "\\epsilon=4-d",
+    "counterterm",
+    "1/\\epsilon"
+   ],
+   "span": [
+    5530,
+    5544
+   ],
+   "text": "For the Euclidean convention\n$\\Gamma_E^{(1)}=+\\tfrac12\\operatorname{Tr}\\ln\\mathcal D_E$ in\ndimensional regularization with $d=4-\\epsilon$ and $\\epsilon=4-d$,\nthe scalar-sector bulk pole and its cancelling local counterterm are\n\\begin{align}\n\\frac{\\Gamma_{E,\\mathrm{div}}^{(1)}}{\\int d^4x\\sqrt{g_E}}\n&=-\\frac{a_2^{\\rm bulk}}{16\\pi^2\\epsilon},\\\\\n\\mathcal L_{E,\\mathrm{ct}}^{(1)}\n&=+\\frac{a_2^{\\rm bulk}}{16\\pi^2\\epsilon}.\n\\label{eq:ptum_scalar_one_loop_pole}\n\\end{align}\nThis fixes the simple-pole normalization and sign for the stated\nEuclidean operator convention. The displayed coefficients multiply\n$1/\\epsilon$; no renormalization scale or $\\overline{\\mathrm{MS}}$\nfinite constant is inserted. The curvature inputs and $\\xi_I$ must use",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S24",
+   "kind": "no_msbar_finite_part",
+   "line": 5543,
+   "required_tokens": [
+    "finite constant",
+    "Euclidean operator convention"
+   ],
+   "span": [
+    5543,
+    5545
+   ],
+   "text": "$1/\\epsilon$; no renormalization scale or $\\overline{\\mathrm{MS}}$\nfinite constant is inserted. The curvature inputs and $\\xi_I$ must use\nthe same Euclidean operator convention. Total derivatives, boundary",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q51-S25",
+   "kind": "no_eft_inputs_selected",
+   "line": 5857,
+   "required_tokens": [
+    "finite matching conditions",
+    "fermion loops",
+    "selected here"
+   ],
+   "span": [
+    5856,
+    5860
+   ],
+   "text": "$R_E V_{\\rm eff}''(\\Phi)$; replacing those by a finite quartic\ntruncation is not justified by this check. No EFT cutoff, renormalized\nboundary values, finite matching conditions, SM/gauge/fermion loops,\nboundary terms or real-time CTP finite part are selected here.\n",
+   "tokens_ok": true
+  }
+ ],
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "key_lines": {
+  "cp_even_ensemble": 2171,
+  "curvature_scope": 2212,
+  "diagonal_coefficient": 2160,
+  "dimension_table": 2356,
+  "fermion_operator_odd_in_psi": 2181,
+  "fermion_representations": 2201,
+  "field_strengths": 2241,
+  "flavour_matrices_C": 2157,
+  "flavour_textures_unspecified": 2185,
+  "four_scalars_singlet": 2210,
+  "gauge_group": 2193,
+  "muR_choice_cw": 338,
+  "no_eft_inputs_selected": 5857,
+  "no_msbar_finite_part": 5543,
+  "psi_ff_yukawa": 2166,
+  "psi_sm_lagrangian": 2154,
+  "psi_sm_operator": 2149,
+  "regulator_heat_kernel": 5532,
+  "scheme_vocab_cw": 318,
+  "sm_yukawa_potential": 2256,
+  "three_generations": 2196,
+  "yukawa_3x3": 2260,
+  "z2_explicit_breaking": 1086,
+  "z2_fermion_operator_breaks": 1146,
+  "z2_spontaneous": 1142
+ },
+ "missing_tokens": [],
+ "n_entries": 25,
+ "purpose": "Q51 kaynak haritasi: fermiyon temsilleri, psi-O_SM operatoru, C_f matrisleri, c^S/c^P ayrimi, psi-paritesi, Z2 dallari, boyut tablosu, egrilik kapsami",
+ "schema": "ptum.q51/v1.0",
+ "scheme_vocabulary": {
+  "consequence": "Q51 sema maddelerini PARTIALLY_SPECIFIED olarak isaretler: sozcuk var, kapsam dim-5 operator karisimini KAPSAMAZ.",
+  "lines": {
+   "cw_msbar": 320,
+   "heat_kernel_regulator": 5532,
+   "muR_choice": 338,
+   "no_eft_inputs_selected": 5857,
+   "no_msbar_finite_part": 5543
+  },
+  "not_scope": "dim-5 operator karisim matrisi, fermiyonik operatorler ve gauge sektoru icin sema/duzenleyici SECILMEMISTIR; main.tex:5857 bunu acikca soyler ('No EFT cutoff, renormalized ... selected here').",
+  "present": true,
+  "scope": "MS-bar ve d=4-epsilon duzenleyicisi YALNIZCA skaler Coleman-Weinberg etkin potansiyeli ve isi cekirdegi tek-ilmek kutbu baglaminda gecerlidir."
+ },
+ "tex_lines": 6319,
+ "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}

@@ -1,0 +1,98 @@
+{
+ "anchors_ok": true,
+ "components": [
+  {
+   "basis": "tamamlandi",
+   "component": "provenance (Q50.1 head + 8 manifest + 3 hash)",
+   "score": 1.0,
+   "weight": 0.06
+  },
+  {
+   "basis": "tamamlandi",
+   "component": "capa haritasi + yokluk taramasi",
+   "score": 1.0,
+   "weight": 0.05
+  },
+  {
+   "basis": "tamamlandi",
+   "component": "fermiyonik envanter (A kumesi)",
+   "score": 1.0,
+   "weight": 0.12
+  },
+  {
+   "basis": "tamamlandi",
+   "component": "bosonik envanter devralma (B kumesi)",
+   "score": 1.0,
+   "weight": 0.07
+  },
+  {
+   "basis": "tamamlandi",
+   "component": "blok-kosegen denetimi (7 kural, 9 cift)",
+   "score": 1.0,
+   "weight": 0.13
+  },
+  {
+   "basis": "tamamlandi",
+   "component": "bir-ilmek diyagram fizibilitesi",
+   "score": 1.0,
+   "weight": 0.12
+  },
+  {
+   "basis": "tamamlandi",
+   "component": "kapanis merdiveni (L0-L5)",
+   "score": 1.0,
+   "weight": 0.1
+  },
+  {
+   "basis": "tamamlandi",
+   "component": "sema / eksik girdi matrisi",
+   "score": 1.0,
+   "weight": 0.09
+  },
+  {
+   "basis": "tamamlandi",
+   "component": "Z ve gamma konvansiyonlari",
+   "score": 1.0,
+   "weight": 0.08
+  },
+  {
+   "basis": "tamamlandi",
+   "component": "Q47-Q50.1 uzlastirmasi",
+   "score": 1.0,
+   "weight": 0.04
+  },
+  {
+   "basis": "tamamlandi",
+   "component": "numerik/cebirsel kontroller",
+   "score": 1.0,
+   "weight": 0.04
+  },
+  {
+   "basis": "tamamlandi",
+   "component": "iddia defteri",
+   "score": 1.0,
+   "weight": 0.03
+  },
+  {
+   "basis": "kapsam disi (Q51 yalnizca on kosul ve siniflandirma paketidir)",
+   "component": "GERCEK anormal boyut / bir-ilmek hesabi",
+   "score": 0.0,
+   "weight": 0.07
+  }
+ ],
+ "definition": "Muhendislik/numerik olgunluk = agirlikli bilesen skorlari. Fiziksel tamamlanma AYRI raporlanir ve burada %0.0'dir.",
+ "engineering_maturity_pct": 93.0,
+ "evidence_gaps": [
+  "anormal boyut matrisi",
+  "Z elemanlari",
+  "C_f/Y_f degerleri",
+  "sema ve duzenleyici",
+  "genisletilmis uzay (L5)"
+ ],
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "n_anchors": 25,
+ "physics_completion_pct": 0.0,
+ "schema": "ptum.q51/v1.0",
+ "warning": "Yuzde, katsayi ve anormal boyut hesabinin YAPILMADIGINI gizlemez: fizik tamamlanmasi 0.0'dir. Q51 bir on kosul ve siniflandirma paketidir.",
+ "weight_sum": 1.0
+}

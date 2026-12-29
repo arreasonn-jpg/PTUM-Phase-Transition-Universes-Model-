@@ -1,0 +1,48 @@
+{
+ "block_sizes": {
+  "bosonic": 9,
+  "declared_combined": null,
+  "fermionic_conditional": 27
+ },
+ "combined_completion_is_not_renormalization": true,
+ "gate_status": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "p01": "NOT STARTED",
+ "purpose": "Q47/Q48/Q49/Q50/Q50.1 kararlarinin Q51 ile uzlastirilmasi (degistirilmeden).",
+ "q47": {
+  "role": "psi O_SM / Lambda operatorunun fiziksel olarak belirtilmemis oldugu karari Q51'in 'F' blogunu KOSULLU kilar",
+  "updated": false,
+  "verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED"
+ },
+ "q48": {
+  "role": "14 kalemlik eksik girdi matrisi bu kararin dogrudan kaynagidir (S9)",
+  "updated": false,
+  "verdict": "RENORMALIZATION_INCOMPLETE"
+ },
+ "q49": {
+  "n_complex_entries": 27,
+  "n_operators_species": 3,
+  "role": "3 tur x 9 karmasik giris = 27 KOSULLU sayimi ve sembolik Z matrisi; Q51 bunu DOGRULAMAZ, kosullu olarak devralir",
+  "updated": false,
+  "verdict": "SYMBOLIC_STRUCTURE_ONLY"
+ },
+ "q50": {
+  "role": "yalnizca kendi belirtilmis kapsami icinde korunur; boyut-5 bosonik baz 11",
+  "updated": false,
+  "verdict": "COMPLETE_BOSONIC_DIM5_BASIS"
+ },
+ "q501": {
+  "n_operators": 9,
+  "role": "duzeltilmis 9'lu bosonik baz; Q51 bunun 9'unu AYNEN devralir",
+  "updated": false,
+  "verdict": "Q50_BASIS_CORRECTED"
+ },
+ "schema": "ptum.q51/v1.0",
+ "stage_5": "CLOSED",
+ "statement": "Birlesmis bazin TAMAMLANMASI renormalizasyonun tamamlanmasi anlamina GELMEZ. Q51 hicbir onceki karari degistirmez; yalnizca blok yapisinin gerekcesini duzeltir ve eksik girdileri listeler."
+}

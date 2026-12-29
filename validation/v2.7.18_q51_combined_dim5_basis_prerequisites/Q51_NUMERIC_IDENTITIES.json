@@ -1,0 +1,268 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "id": "N0",
+   "max_abs_diff": 0.0,
+   "name": "fermiyonik ve bosonik operatorlerin kutle boyutu ayni (5)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "bosonic": {
+     "A1": 5,
+     "B1": 5,
+     "B2": 5,
+     "G1": 5,
+     "G2": 5,
+     "M1": 5,
+     "M2": 5,
+     "W1": 5,
+     "W2": 5
+    },
+    "fermionic": {
+     "F_d": 5,
+     "F_e": 5,
+     "F_u": 5
+    }
+   }
+  },
+  {
+   "id": "N1",
+   "max_abs_diff": 0.0,
+   "name": "fermiyonik hiperyuk toplami sifir",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "F_d": 5.551115123125783e-17,
+    "F_e": 0.0,
+    "F_u": 0.0
+   }
+  },
+  {
+   "id": "N2",
+   "max_abs_diff": 0.0,
+   "name": "SU(3) tekli: 3bar x 3 = 1 (d,u), 1 x 1 = 1 (e)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "F_d": "3bar x 3 -> 1 (delta_{ij})",
+    "F_e": "1 x 1 -> 1 (renksiz)",
+    "F_u": "3bar x 3 -> 1"
+   }
+  },
+  {
+   "id": "N3",
+   "max_abs_diff": 0.0,
+   "name": "SU(2) tekli: 2 x 2 -> 1 (epsilon) her tur icin",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "F_d": "2 x 2 -> 1 (epsilon_{alpha beta})",
+    "F_e": "2 x 2 -> 1 (epsilon_{alpha beta})",
+    "F_u": "2 x 2 -> 1 (epsilon, widetilde H)"
+   }
+  },
+  {
+   "consequence": "parite argumani GECERSIZ; R7 gerekli",
+   "id": "N4",
+   "max_abs_diff": 0.0,
+   "name": "mod-2 fermiyon paritesi iki blokta AYNI (+1): Q50.1'in gerekcesi yasaklayamaz",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "bosonic": 1,
+    "fermionic": 1
+   }
+  },
+  {
+   "id": "N5",
+   "max_abs_diff": 0.0,
+   "name": "harici fermiyon bacagi 2 != 0: R7 tum ciftleri yasaklar",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "n_forbidden": 9,
+    "n_pairings": 9
+   }
+  },
+  {
+   "id": "N6",
+   "max_abs_diff": 0.0,
+   "name": "capraz blokta izinli cift yok",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "cross_block_possible": 0,
+    "in_block_possible": 2
+   }
+  },
+  {
+   "id": "N7",
+   "max_abs_diff": 0.0,
+   "name": "Z2: tum psi-giydirilmis operatorler tek (psi ussu tek)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "bosonic": true,
+    "fermionic": true
+   }
+  },
+  {
+   "id": "N8",
+   "max_abs_diff": 0.0,
+   "name": "CP: c^S (skaler) ve c^P (pseudoskalar) bilesenleri iki psi dalinda caprazlanir",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "A_psi_cp_even": [
+     "even",
+     "odd"
+    ],
+    "B_psi_cp_odd": [
+     "odd",
+     "even"
+    ]
+   }
+  },
+  {
+   "id": "N9",
+   "max_abs_diff": 0.0,
+   "name": "flavour sayimi KOSULLU: 3 tur x 9 = 27 karmasik giris, 54 gercek parametre",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "complex": 27,
+    "conditional": true,
+    "real": 54
+   }
+  },
+  {
+   "id": "N10",
+   "max_abs_diff": 0.0,
+   "name": "IBP: fermiyonik blokta turev yok -> 0 adim; bosonik 13 -> 12",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "bosonic_ibp": 12,
+    "fermionic_ibp_steps": 0
+   }
+  },
+  {
+   "id": "N11",
+   "max_abs_diff": 0.0,
+   "name": "EOM capraz sektor donusumu dim-5'te YOK (boyut sayimi)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "dimension": "1+1+1+3+1 = 7 (Lambda ile 6); dim-5 degil"
+   }
+  },
+  {
+   "id": "N12",
+   "max_abs_diff": 0.0,
+   "name": "vev indirgemesi: 3 tur x 2 bilesen = 6 dim-4 yapi",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "dim4_structures": 6
+   }
+  },
+  {
+   "id": "N13",
+   "max_abs_diff": 6.413780617720022e-11,
+   "name": "gamma = Z^{-1} mu dZ/dmu kimligi (fizik-disi 2x2 test)",
+   "ok": true,
+   "tolerance": 1e-06,
+   "values": {}
+  },
+  {
+   "id": "N14",
+   "max_abs_diff": 4.551248267148367e-11,
+   "name": "RG isareti: dC/dln mu = gamma^T C; alternatif isaret de tutarli",
+   "ok": true,
+   "tolerance": 1e-06,
+   "values": {
+    "alt": 4.551248267148367e-11,
+    "main": 4.551248267148367e-11
+   }
+  },
+  {
+   "id": "N15",
+   "max_abs_diff": 0.0,
+   "name": "birlesmis baz ILAN EDILMEDI (36 otomatik toplami yok)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "declared": null,
+    "naive_sum": 36
+   }
+  },
+  {
+   "id": "N16",
+   "max_abs_diff": 0.0,
+   "name": "eksik girdi matrisi: 14 kalem, tam belirtilen 0",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "NOT_SPECIFIED": 8,
+    "PARTIALLY_SPECIFIED": 6
+   }
+  },
+  {
+   "id": "N17",
+   "max_abs_diff": 0.0,
+   "name": "capraz blok diyagrami YOK; hesaplanabilir diyagram 0",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "computable_now": 0,
+    "cross_with_diagram": 0
+   }
+  },
+  {
+   "id": "N18",
+   "max_abs_diff": 0.0,
+   "name": "bosonik blok Q50.1 ile birebir ayni (9 id)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "ids": [
+     "A1",
+     "B1",
+     "B2",
+     "G1",
+     "G2",
+     "M1",
+     "M2",
+     "W1",
+     "W2"
+    ]
+   }
+  },
+  {
+   "id": "N19",
+   "max_abs_diff": 0.0,
+   "name": "sema sozcugu skaler sektorle sinirli; dim-5 karisimi icin sema YOK",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "scheme_vocabulary_lines": [
+     320,
+     5532,
+     5543,
+     5857
+    ],
+    "status_counts": {
+     "NOT_SPECIFIED": 8,
+     "PARTIALLY_SPECIFIED": 6
+    }
+   }
+  }
+ ],
+ "explicit_limit": "Bu kontroller operator UZAYININ ve konvansiyonlarin tutarliligini dogrular; katsayi, anormal boyut veya fiziksel gerceklesme KANITLAMAZ.",
+ "failing": [],
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "n_checks": 20,
+ "purpose": "Sembolik/cebirsel kontroller. Hicbiri fiziksel gerceklesme veya renormalizasyon kaniti DEGILDIR.",
+ "schema": "ptum.q51/v1.0"
+}
