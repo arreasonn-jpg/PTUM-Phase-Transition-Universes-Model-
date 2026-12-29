@@ -1,0 +1,86 @@
+{
+ "checks_passed": true,
+ "frozen_decisions": {
+  "q47": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+  "q48": "RENORMALIZATION_INCOMPLETE",
+  "q49": "SYMBOLIC_STRUCTURE_ONLY",
+  "q50": "COMPLETE_BOSONIC_DIM5_BASIS",
+  "q501": "Q50_BASIS_CORRECTED",
+  "q51": "COMBINED_BASIS_PARTIAL"
+ },
+ "gate_status": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "missing_prerequisites": 16,
+ "no_invented_coefficient": true,
+ "no_invented_z_gamma_beta": true,
+ "no_new_operator_added_to_lagrangian": true,
+ "no_new_parameter_added": true,
+ "no_new_physics": true,
+ "no_new_source_term_added": true,
+ "no_ode_solution": true,
+ "no_parameter_scan": true,
+ "no_simulation_started": true,
+ "numeric_assignment_audit": {
+  "adm_entries": {
+   "assigned": false
+  },
+  "beta_functions": {
+   "assigned": false
+  },
+  "cf_values": {
+   "assigned": false
+  },
+  "gamma_entries": {
+   "assigned": false
+  },
+  "lambda": {
+   "assigned": false
+  },
+  "mixing_coefficients": {
+   "assigned": false
+  },
+  "mu": {
+   "assigned": false
+  },
+  "wilson_coefficients": {
+   "assigned": false
+  },
+  "yukawa_values": {
+   "assigned": false
+  },
+  "z_entries": {
+   "assigned": false
+  }
+ },
+ "numeric_assignments": 0,
+ "p01": "NOT STARTED",
+ "p01_v1_1_opened": false,
+ "pairs_computed": 0,
+ "pairs_forbidden_by_established_symmetry": 0,
+ "pr_state_declared": {
+  "#36": "OPEN",
+  "#37": "DRAFT"
+ },
+ "prior_packages_read_only": true,
+ "purpose": "Q52'nin degistirmedigi kararlar ve atamadigi sayilar.",
+ "q47_verdict_changed": false,
+ "q48_verdict_updated": false,
+ "q49_verdict_updated": false,
+ "q501_verdict_updated": false,
+ "q50_verdict_updated": false,
+ "q51_package_modified": false,
+ "q51_sub_decision_corrected": true,
+ "q51_verdict_updated": false,
+ "r7_label_withdrawn": true,
+ "replacement_rule_installed": false,
+ "s1_status": "SUSPENDED_PENDING_PREREQUISITE",
+ "schema": "ptum.q52/v1.0",
+ "stage_5": "CLOSED",
+ "statement": "Q52 simetri tabanli yasaklamayi GERI CEKER, hicbir yeni kural kurmaz ve hicbir sayi atamaz. Q51 alt karari duzeltilir; Q51/Q50.1/Q50/Q49/Q48/Q47 ana kararlari degismez.",
+ "verdict": "INSUFFICIENT_CANONICAL_INPUTS"
+}

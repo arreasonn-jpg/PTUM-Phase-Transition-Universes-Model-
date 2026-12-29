@@ -1,0 +1,151 @@
+{
+ "blocker_statement": "16 kalemin hicbiri TAM belirtilmemis; 4'u kismen. Bu nedenle hicbir Z, gamma veya beta elemani hesaplanamaz.",
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "items": [
+  {
+   "consequence": "dim-4 SM + psi O_SM/Lambda yazili; dim-6+ ve diger skaler sektorler yok",
+   "id": "R01",
+   "item": "tam etkilesim Lagrangiyeni (dim-4 + dim-5)",
+   "source": "main.tex:2149-2155, 2256-2272",
+   "status": "PARTIALLY_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "boyut (3x3?) ve texture belirtilmemis",
+   "id": "R02",
+   "item": "C_f matrislerinin tanimi ve flavour yapisi",
+   "source": "main.tex:2157, 2184-2186",
+   "status": "NOT_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "'CP(psi)' metinde TANIMLI DEGIL (Q50.1/Q51 ile ayni)",
+   "id": "R03",
+   "item": "psi'nin CP donusumu",
+   "source": null,
+   "status": "NOT_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "acik kirilma (C_f != 0) ve kendiliginden kirilma dallari var; hangisinin secildigi belirtilmemis",
+   "id": "R04",
+   "item": "psi-paritesinin tam veya kirik olmasi",
+   "source": "main.tex:1086-1089, 2181-2184",
+   "status": "PARTIALLY_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "1/Lambda yapisi var; Lambda degeri ve normalizasyon kosulu yok",
+   "id": "R05",
+   "item": "EFT cutoff Lambda ve Wilson normalizasyonu",
+   "source": "main.tex:2154-2159, 2356",
+   "status": "PARTIALLY_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "hicbiri tanimli degil",
+   "id": "R06",
+   "item": "alan renormalizasyonlari (Z_H, Z_psi, Z_f, Z_A)",
+   "source": null,
+   "status": "NOT_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "d=4-epsilon yalnizca skaler isi cekirdegi icin",
+   "id": "R07",
+   "item": "dimensional regularization konvansiyonlari (dim-5 sektor)",
+   "source": "main.tex:5532",
+   "status": "NOT_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "MS-bar yalnizca skaler CW/beta oracle icin; operator karisimi icin YOK",
+   "id": "R08",
+   "item": "MS-bar operator renormalizasyon recetesi",
+   "source": "main.tex:5543, 5857",
+   "status": "NOT_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "NDR/HV main.tex'te HIC gecmiyor (yokluk taramasi 0)",
+   "id": "R09",
+   "item": "gamma_5 ve CP-tek operator recetesi",
+   "source": null,
+   "status": "NOT_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "tanim yok",
+   "id": "R10",
+   "item": "evanescent operatorlar",
+   "source": null,
+   "status": "NOT_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "psi EOM yazili ama redundant operator TABANI secilmemis",
+   "id": "R11",
+   "item": "EOM/IBP redundant operator muamelesi",
+   "source": "main.tex:2096-2102",
+   "status": "NOT_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "gauge-fixing / R_xi / Feynman gauge hic gecmiyor",
+   "id": "R12",
+   "item": "gauge fixing ve gauge bagimsizligi kontrolleri",
+   "source": null,
+   "status": "NOT_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "finite matching conditions secilmemis",
+   "id": "R13",
+   "item": "matching ve esik kosullari",
+   "source": "main.tex:5857",
+   "status": "NOT_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "3x3 karmasik yazili; degerler yok",
+   "id": "R14",
+   "item": "Yukawa matrisleri Y_f degerleri",
+   "source": "main.tex:2256-2260",
+   "status": "PARTIALLY_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "isaretler ve semboller var; sayi yok",
+   "id": "R15",
+   "item": "skaler potansiyel parametreleri",
+   "source": "main.tex:2250-2253, 2096-2102",
+   "status": "PARTIALLY_SPECIFIED",
+   "value_assigned": false
+  },
+  {
+   "consequence": "psi F Ftilde icin sema yok",
+   "id": "R16",
+   "item": "CP-tek operatorler icin sema secimi (dual sektor)",
+   "source": null,
+   "status": "NOT_SPECIFIED",
+   "value_assigned": false
+  }
+ ],
+ "n_items": 16,
+ "n_not_specified": 11,
+ "n_partially_specified": 5,
+ "n_specified": 0,
+ "new_vs_q51": [
+  "R03 (psi CP donusumu)",
+  "R04 (psi-paritesi durumu)",
+  "R13 (matching/esik)",
+  "R16 (dual sektor sema secimi)"
+ ],
+ "no_value_invented": true,
+ "purpose": "Gercek bir bir-ilmek hesabina gecis icin gereken 16 girdi ve durumlari.",
+ "schema": "ptum.q52/v1.0",
+ "status_counts": {
+  "NOT_SPECIFIED": 11,
+  "PARTIALLY_SPECIFIED": 5
+ }
+}

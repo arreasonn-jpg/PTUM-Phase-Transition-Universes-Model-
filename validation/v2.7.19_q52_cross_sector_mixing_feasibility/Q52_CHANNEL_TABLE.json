@@ -1,0 +1,80 @@
+{
+ "channels": [
+  {
+   "after": "\\psi\\bar f (y^S + i y^P\\gamma_5) f",
+   "before": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "channel_status": "OPEN_UNCOMPUTED",
+   "dim_after": 4,
+   "dim_before": 5,
+   "evidence": "main.tex:2160-2173 (kanonik ifade)",
+   "id": "CH1",
+   "is_uv_mixing": false,
+   "loop_order": 0,
+   "missing_inputs": [
+    "v",
+    "C_f",
+    "y^S/y^P",
+    "esik eslestirme semasi"
+   ],
+   "name": "vev indirgemesi: dim-5 fermiyonik -> dim-4 psi fbar f",
+   "note": "Agac duzeyinde esik eslestirmesi; UV karisim KANITI DEGILDIR. DIM-4 sektoru dim-5 operatorlerle karisabilir (ayni harici alan icerigi) ve hesaplanmamistir."
+  },
+  {
+   "after": "\\psi H^\\dagger H",
+   "before": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "channel_status": "OPEN_UNCOMPUTED",
+   "dim_after": 3,
+   "dim_before": 5,
+   "evidence": "boyut sayimi: psi(1) + 2H(2) = 3",
+   "id": "CH2",
+   "is_uv_mixing": false,
+   "loop_order": 0,
+   "missing_inputs": [
+    "C_f",
+    "Lambda",
+    "esik eslestirme"
+   ],
+   "name": "kontraksiyon: dim-5 fermiyonik -> dim-3 psi H^dag H",
+   "note": "Iki fermiyon bacagi tek bir Yukawa vertex'iyle kapatilirsa dis alan sayisi 3'e duser; dongu olmadigi icin diverjans yoktur, yalnizca esik/matching katkisi vardir."
+  },
+  {
+   "after": "\\psi \\leftrightarrow \\mathcal O_{\\rm SM}/(\\Lambda m_{\\rm eff}^2)",
+   "before": "\\Box\\psi - m_{\\rm eff}^2\\psi - \\lambda_\\psi\\psi^3 - g_{\\psi H}\\psi H^\\dagger H - \\mathcal O_{\\rm SM}/\\Lambda = 0",
+   "channel_status": "EOM_RELATION_EXISTS_NOT_ADM",
+   "dim_after": 5,
+   "dim_before": 5,
+   "evidence": "main.tex:2096-2102 (psi denklemi)",
+   "id": "CH3",
+   "is_uv_mixing": false,
+   "loop_order": null,
+   "missing_inputs": [
+    "m_eff^2 ifadesi",
+    "Lambda",
+    "redundant operator tabani"
+   ],
+   "name": "EOM iliskisi: psi denklemi O_SM/Lambda icerir",
+   "note": "Iki sektor DINAMIK OLARAK BAGIMSIZ DEGILDIR: fermiyonik operator psi'yi kaynaklar. Ancak alan yeniden tanimlamalari >= 8 alanli yapilar uretir (CH4), yani dim-5 bazinda ADM capraz girisi dogurmaz. Bu, esik/matching icin KRITIK, ADM icin degil."
+  },
+  {
+   "after": "\\mathcal O_{\\rm SM}(H^\\dagger H)^2/(\\Lambda m^2)",
+   "before": "\\delta\\psi \\propto \\mathcal O_{\\rm SM}/\\Lambda",
+   "channel_status": "EXCLUDED_BY_POWER_COUNTING",
+   "dim_after": 5,
+   "dim_before": 5,
+   "evidence": "alan sayimi: 8 alan, iki kutle bastirmasi",
+   "id": "CH4",
+   "is_uv_mixing": false,
+   "loop_order": null,
+   "missing_inputs": [],
+   "name": "EOM alan yeniden tanimi -> dim-5 baz disi yapilar",
+   "note": "Kutle boyutu 5 olsa da alan sayisi 8'dir ve iki bastirma tasir; dim-5 EFT bazina GIRMEZ. Bu yuzden psi EOM'u dim-5 capraz karisim uretmez."
+  }
+ ],
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "n_channels": 4,
+ "open_uncomputed": 2,
+ "purpose": "Cift matrisinden AYRI tutulan kanal tablosu: boyut-dusuren kontraksiyonlar, EOM iliskileri ve esik eslestirmesi. Bunlar UV karisim matrisi DEGILDIR.",
+ "schema": "ptum.q52/v1.0",
+ "statement": "Kanal tablosu, Q51'in R7 gerekcesinin ATLADIGI olguyu kaydeder: psi denklemi fermiyonik operatoru icerir, yani iki sektor esik duzeyinde baglidir. Bu UV karisim DEGILDIR ve hicbir katsayi hesaplanmamistir.",
+ "uv_mixing_channels": 0
+}

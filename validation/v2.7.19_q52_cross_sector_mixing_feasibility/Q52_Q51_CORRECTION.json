@@ -1,0 +1,101 @@
+{
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "items": [
+  {
+   "evidence_level": "ESTABLISHED_MATHEMATICS",
+   "note": "Q52 bagimsiz olarak dogruladi (N3).",
+   "q51_claim": "Q51-L10",
+   "status": "CONFIRMED",
+   "topic": "mod-2 fermiyon paritesi iki blokta ayni (+1)"
+  },
+  {
+   "evidence_level": "ESTABLISHED_MATHEMATICS",
+   "note": "dogru ve ayirt edici degil.",
+   "q51_claim": "Q51-L11",
+   "status": "CONFIRMED",
+   "topic": "U(1)_F iki blokta ayni (0)"
+  },
+  {
+   "evidence_level": "ESTABLISHED_MATHEMATICS",
+   "note": "dogru.",
+   "q51_claim": "Q51-L12",
+   "status": "CONFIRMED",
+   "topic": "psi-paritesi iki blokta ayni (-1)"
+  },
+  {
+   "evidence_level": "NOT_ESTABLISHED",
+   "note": "R7'nin onculu sonucu gerektirmiyor; bacak cifti kontrakte edilebilir (CX1). Q52 hicbir kurulmus simetri bulmadi.",
+   "q51_claim": "Q51-L13",
+   "status": "WITHDRAWN",
+   "topic": "R7 tek yasaklayici kuraldir"
+  },
+  {
+   "evidence_level": "NOT_ESTABLISHED",
+   "note": "R7 ne simetri ne de kanitlanmis kinematik kural: yalnizca bir SEZGISELLIK.",
+   "q51_claim": "Q51-L14",
+   "status": "REVISED",
+   "topic": "R7 bir tam simetri degil kinematik kural"
+  },
+  {
+   "evidence_level": "NOT_ESTABLISHED",
+   "note": "Q52'de 27 ciftin tamami NOT_ASSESSED olarak yeniden siniflandirildi.",
+   "q51_claim": "Q51-L15",
+   "status": "REVISED",
+   "topic": "9 capraz ciftin tamami R7 ile yasaklidir"
+  },
+  {
+   "evidence_level": "NOT_ESTABLISHED",
+   "note": "Izinli cift olmadigi gosterilmedi; yalnizca yasak oldugu gosterilmedi.",
+   "q51_claim": "Q51-L16",
+   "status": "REVISED",
+   "topic": "capraz blokta izinli cift yok"
+  },
+  {
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "note": "T1 alan sayimi, ayni boyutlu bosonik karisiterimin cikmadigini GOSTERIR; ancak bu sifirdan farkli diverjans hesabi degildir ve genel bir yasaklama degildir.",
+   "q51_claim": "Q51-L17",
+   "status": "REVISED",
+   "topic": "capraz blok diyagrami yok"
+  },
+  {
+   "evidence_level": "DEFINITIONAL",
+   "note": "Dogru, ama bu KARISIM MATRISININ TANIMIDIR, bir simetri degildir; Q51 bunu 'kinematik secim kurali' olarak ETIKETLEMESI yanlisti.",
+   "q51_claim": "Q51-L18",
+   "status": "CONFIRMED",
+   "topic": "karsiterim harici bacaklari tasimalidir"
+  },
+  {
+   "evidence_level": "NOT_ESTABLISHED",
+   "note": "Q52: NOT_ESTABLISHED; 27 cift NOT_ASSESSED.",
+   "q51_claim": "Q51 alt karari cross_sector_mixing=FORBIDDEN_ALL_PAIRINGS",
+   "status": "CORRECTED"
+  },
+  {
+   "evidence_level": "ESTABLISHED_MATHEMATICS",
+   "note": "Q51, psi denkleminin -O_SM/Lambda terimini (main.tex:2096-2102) hic tartismadi. Iki sektor EOM duzeyinde BAGLIDIR; bu UV karisim degildir ama esik eslestirmesi icin kritiktir (CH3).",
+   "q51_claim": "Q51 -L19",
+   "status": "MISSED",
+   "topic": "psi EOM'unu dikkate almama"
+  }
+ ],
+ "n_items": 11,
+ "purpose": "Q51 iddialarinin Q52 tarafindan yeniden degerlendirilmesi. Q51 paketi DEGISTIRILMEZ; duzeltme burada kayitlidir.",
+ "q51_label_withdrawn": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+ "q51_main_verdict": "COMBINED_BASIS_PARTIAL",
+ "q51_main_verdict_affected": false,
+ "q51_package_modified": false,
+ "q51_sub_decision_corrected": {
+  "field": "cross_sector_mixing.decision",
+  "from": "FORBIDDEN_ALL_PAIRINGS",
+  "to": "NOT_ESTABLISHED"
+ },
+ "schema": "ptum.q52/v1.0",
+ "status_counts": {
+  "CONFIRMED": 4,
+  "CORRECTED": 1,
+  "MISSED": 1,
+  "REVISED": 4,
+  "WITHDRAWN": 1
+ },
+ "why_main_verdict_unchanged": "Q51'in ana karari (COMBINED_BASIS_PARTIAL) bazin kapanisiyla ilgilidir ve capraz karisim iddiasina DAYANMAZ; yalnizca alt karar duzeltilir."
+}

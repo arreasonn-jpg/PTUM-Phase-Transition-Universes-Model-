@@ -1,0 +1,1952 @@
+{
+ "bosonic_operators": [
+  "A1",
+  "G1",
+  "G2",
+  "W1",
+  "B1",
+  "W2",
+  "B2",
+  "M1",
+  "M2"
+ ],
+ "fermionic_species": [
+  "F_d",
+  "F_u",
+  "F_e"
+ ],
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "label_counts": {
+  "NOT_ASSESSED": 27
+ },
+ "labels_requested": [
+  "FORBIDDEN_BY_ESTABLISHED_SYMMETRY",
+  "POSSIBLE_BY_SYMMETRY",
+  "DIAGRAM_TOPOLOGY_POSSIBLE",
+  "NOT_ASSESSED",
+  "COMPUTED"
+ ],
+ "n_computed": 0,
+ "n_forbidden_by_established_symmetry": 0,
+ "n_not_assessed": 27,
+ "n_pairs": 27,
+ "n_possible": 0,
+ "n_topology_possible": 0,
+ "pairs": [
+  {
+   "adm_entry_computed": false,
+   "boson_class": "higgs_portal_extension",
+   "bosonic": "A1",
+   "bosonic_latex": "\\psi (H^\\dagger H)^2",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "down-type",
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P01",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-H-d_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_field_strength",
+   "bosonic": "G1",
+   "bosonic_latex": "\\psi G^A_{\\mu\\nu}G^{A\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "down-type",
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P02",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-H-d_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_dual",
+   "bosonic": "G2",
+   "bosonic_latex": "\\psi G^A_{\\mu\\nu}\\widetilde G^{A\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "down-type",
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P03",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-H-d_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_field_strength",
+   "bosonic": "W1",
+   "bosonic_latex": "\\psi W^I_{\\mu\\nu}W^{I\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "down-type",
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P04",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-H-d_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_field_strength",
+   "bosonic": "B1",
+   "bosonic_latex": "\\psi B_{\\mu\\nu}B^{\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "down-type",
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P05",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-H-d_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_dual",
+   "bosonic": "W2",
+   "bosonic_latex": "\\psi W^I_{\\mu\\nu}\\widetilde W^{I\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "down-type",
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P06",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-H-d_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_dual",
+   "bosonic": "B2",
+   "bosonic_latex": "\\psi B_{\\mu\\nu}\\widetilde B^{\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "down-type",
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P07",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-H-d_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "multi_psi",
+   "bosonic": "M1",
+   "bosonic_latex": "\\psi^3 H^\\dagger H",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "down-type",
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P08",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-H-d_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "multi_psi",
+   "bosonic": "M2",
+   "bosonic_latex": "\\psi^5",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "down-type",
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P09",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-H-d_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "higgs_portal_extension",
+   "bosonic": "A1",
+   "bosonic_latex": "\\psi (H^\\dagger H)^2",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "up-type",
+   "fermionic": "F_u",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_u \\widetilde H u_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P10",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-Htilde-u_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_field_strength",
+   "bosonic": "G1",
+   "bosonic_latex": "\\psi G^A_{\\mu\\nu}G^{A\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "up-type",
+   "fermionic": "F_u",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_u \\widetilde H u_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P11",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-Htilde-u_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_dual",
+   "bosonic": "G2",
+   "bosonic_latex": "\\psi G^A_{\\mu\\nu}\\widetilde G^{A\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "up-type",
+   "fermionic": "F_u",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_u \\widetilde H u_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P12",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-Htilde-u_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_field_strength",
+   "bosonic": "W1",
+   "bosonic_latex": "\\psi W^I_{\\mu\\nu}W^{I\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "up-type",
+   "fermionic": "F_u",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_u \\widetilde H u_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P13",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-Htilde-u_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_field_strength",
+   "bosonic": "B1",
+   "bosonic_latex": "\\psi B_{\\mu\\nu}B^{\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "up-type",
+   "fermionic": "F_u",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_u \\widetilde H u_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P14",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-Htilde-u_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_dual",
+   "bosonic": "W2",
+   "bosonic_latex": "\\psi W^I_{\\mu\\nu}\\widetilde W^{I\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "up-type",
+   "fermionic": "F_u",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_u \\widetilde H u_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P15",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-Htilde-u_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_dual",
+   "bosonic": "B2",
+   "bosonic_latex": "\\psi B_{\\mu\\nu}\\widetilde B^{\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "up-type",
+   "fermionic": "F_u",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_u \\widetilde H u_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P16",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-Htilde-u_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "multi_psi",
+   "bosonic": "M1",
+   "bosonic_latex": "\\psi^3 H^\\dagger H",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "up-type",
+   "fermionic": "F_u",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_u \\widetilde H u_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P17",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-Htilde-u_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "multi_psi",
+   "bosonic": "M2",
+   "bosonic_latex": "\\psi^5",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "up-type",
+   "fermionic": "F_u",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_u \\widetilde H u_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P18",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa Q_L-Htilde-u_R",
+    "gauge SU(3) x SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "higgs_portal_extension",
+   "bosonic": "A1",
+   "bosonic_latex": "\\psi (H^\\dagger H)^2",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "lepton",
+   "fermionic": "F_e",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar L_L C_e H e_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P19",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa L_L-H-e_R",
+    "gauge SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_field_strength",
+   "bosonic": "G1",
+   "bosonic_latex": "\\psi G^A_{\\mu\\nu}G^{A\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "lepton",
+   "fermionic": "F_e",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar L_L C_e H e_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P20",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa L_L-H-e_R",
+    "gauge SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_dual",
+   "bosonic": "G2",
+   "bosonic_latex": "\\psi G^A_{\\mu\\nu}\\widetilde G^{A\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "lepton",
+   "fermionic": "F_e",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar L_L C_e H e_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P21",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa L_L-H-e_R",
+    "gauge SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_field_strength",
+   "bosonic": "W1",
+   "bosonic_latex": "\\psi W^I_{\\mu\\nu}W^{I\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "lepton",
+   "fermionic": "F_e",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar L_L C_e H e_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P22",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa L_L-H-e_R",
+    "gauge SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_field_strength",
+   "bosonic": "B1",
+   "bosonic_latex": "\\psi B_{\\mu\\nu}B^{\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "lepton",
+   "fermionic": "F_e",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar L_L C_e H e_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P23",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa L_L-H-e_R",
+    "gauge SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_dual",
+   "bosonic": "W2",
+   "bosonic_latex": "\\psi W^I_{\\mu\\nu}\\widetilde W^{I\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "lepton",
+   "fermionic": "F_e",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar L_L C_e H e_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P24",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa L_L-H-e_R",
+    "gauge SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "gauge_dual",
+   "bosonic": "B2",
+   "bosonic_latex": "\\psi B_{\\mu\\nu}\\widetilde B^{\\mu\\nu}",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "lepton",
+   "fermionic": "F_e",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar L_L C_e H e_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P25",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa L_L-H-e_R",
+    "gauge SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "multi_psi",
+   "bosonic": "M1",
+   "bosonic_latex": "\\psi^3 H^\\dagger H",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "lepton",
+   "fermionic": "F_e",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar L_L C_e H e_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P26",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa L_L-H-e_R",
+    "gauge SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  },
+  {
+   "adm_entry_computed": false,
+   "boson_class": "multi_psi",
+   "bosonic": "M2",
+   "bosonic_latex": "\\psi^5",
+   "cp": {
+    "bosonic": "CP(psi) metinde tanimsiz: iki kosullu dal (Q50.1, Q51)",
+    "distinguishes": false,
+    "fermionic": "c^S (skaler, CP-even) + c^P (pseudoskalar, CP-odd)"
+   },
+   "decision": "NOT_ASSESSED",
+   "decision_basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "fermion_class": "lepton",
+   "fermionic": "F_e",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar L_L C_e H e_R",
+   "gauge": {
+    "bosonic": "singlet",
+    "both_singlets": true,
+    "fermionic": "SU(3) x SU(2) x U(1) singleti"
+   },
+   "id": "P27",
+   "lorentz": {
+    "bosonic": "skaler",
+    "both_scalars": true,
+    "fermionic": "skaler (fbar ... f)"
+   },
+   "lowest_possible_loop_order": null,
+   "mass_dimension": {
+    "bosonic": 5,
+    "equal": true,
+    "fermionic": 5
+   },
+   "note": "Simetri tabanli bir yasak YOK; etiket bu yuzden NOT_ASSESSED. Karisim matrisi tanimi geregi ayni boyutlu capraz giris beklenmez, ama bu bir SIMETRI kaniti degildir.",
+   "other_defined_symmetries": {
+    "U(1)_F": [
+     0,
+     0
+    ],
+    "mod2_fermion_parity": [
+     1,
+     1
+    ]
+   },
+   "possible_topology": "ayni boyutlu (dim-5) karsiterim: T1 alan sayimi bosonik karsiterim vermiyor; kontraksiyon kanallari icin bkz. Q52_CHANNEL_TABLE.json",
+   "psi_parity": {
+    "bosonic": -1,
+    "equal": true,
+    "fermionic": -1
+   },
+   "relevant_interactions": [
+    "Yukawa L_L-H-e_R",
+    "gauge SU(2) x U(1)",
+    "psi fbar f (c^S)",
+    "psi fbar i gamma5 f (c^P)"
+   ],
+   "required_missing_inputs": [
+    "C_f (boyut/texture/deger)",
+    "Y_f degerleri",
+    "g, g_s, g' degerleri",
+    "Lambda degeri",
+    "mu / esik",
+    "duzenleyici + sema",
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "alan Z'leri"
+   ],
+   "symmetry_forbidding": null
+  }
+ ],
+ "purpose": "Uc fermiyonik tur x dokuz bosonik operator = 27 cift. Her cift icin boyut, gauge, Lorentz, CP, psi-paritesi, etkilesimler, topoloji, eksik girdiler ve TEK bir karar kaydedilir.",
+ "q51_nine_pairs_inside_matrix": [
+  "P01",
+  "P02",
+  "P03",
+  "P06",
+  "P08",
+  "P09",
+  "P10",
+  "P13",
+  "P19",
+  "P23"
+ ],
+ "q51_pair_mapping": {
+  "Q51-P1 (F_d<->A1)": [
+   "P01"
+  ],
+  "Q51-P2 (F_u<->A1)": [
+   "P10"
+  ],
+  "Q51-P3 (F_e<->A1)": [
+   "P19"
+  ],
+  "Q51-P4 (F_d<->psiHH, dim-3)": [
+   "CH2"
+  ],
+  "Q51-P5 (F_d<->G1)": [
+   "P02"
+  ],
+  "Q51-P6 (F_u<->W1)": [
+   "P13"
+  ],
+  "Q51-P7 (F_e<->B1)": [
+   "P23"
+  ],
+  "Q51-P8 (CP-odd fermionic<->dual gauge)": [
+   "P03",
+   "P06",
+   "P08",
+   "P12",
+   "P15",
+   "P17",
+   "P21",
+   "P24",
+   "P26"
+  ],
+  "Q51-P9 (F_d<->M2)": [
+   "P09"
+  ]
+ },
+ "schema": "ptum.q52/v1.0",
+ "statement": "27 ciftin tamami NOT_ASSESSED: hicbiri kurulmus bir simetriyle yasaklanmis degildir ve hicbiri hesaplanmamistir. Bu, Q51'in '9/9 yasak' sonucunun DOGRULANMADIGI anlamina gelir."
+}

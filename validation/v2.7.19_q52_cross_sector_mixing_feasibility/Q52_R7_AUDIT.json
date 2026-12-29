@@ -1,0 +1,174 @@
+{
+ "constructive_topology": {
+  "all_counterterms_fermionic": true,
+  "conclusion": "n=0..4 icin karisiterim HER ZAMAN iki fermiyon bacagi tasir; hicbir n degeri bosonik bir karisiterim vermez. Dolayisiyla dim-5 fermiyonik -> dim-5 bosonik ADM girisi bu topoloji ailesinden CIKMAZ.",
+  "construction": "Qbar ve d bacaklarini n Yukawa vertex'inden olusan bir zincirle birlestir; her vertex bir H bacagi verir. Karsiterim TUM harici bacaklari tasimalidir.",
+  "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+  "id": "T1",
+  "limit": "Bu, topolojinin YOKLUGUNU gosteren bir alan sayimi argumanidir; sifirdan farkli bir diverjans HESABI degildir.",
+  "name": "halka topolojisi: Qbar ve d bacaklarini Yukawa zinciriyle birlestirme",
+  "operator": "\\psi(x)\\bar Q_L(x) H(x) d_R(x)",
+  "table": [
+   {
+    "fermion_legs": 2,
+    "higgs": 1,
+    "is_bosonic": false,
+    "mass_dimension": 5.0,
+    "n_yukawa": 0,
+    "psi": 1
+   },
+   {
+    "fermion_legs": 2,
+    "higgs": 2,
+    "is_bosonic": false,
+    "mass_dimension": 6.0,
+    "n_yukawa": 1,
+    "psi": 1
+   },
+   {
+    "fermion_legs": 2,
+    "higgs": 3,
+    "is_bosonic": false,
+    "mass_dimension": 7.0,
+    "n_yukawa": 2,
+    "psi": 1
+   },
+   {
+    "fermion_legs": 2,
+    "higgs": 4,
+    "is_bosonic": false,
+    "mass_dimension": 8.0,
+    "n_yukawa": 3,
+    "psi": 1
+   },
+   {
+    "fermion_legs": 2,
+    "higgs": 5,
+    "is_bosonic": false,
+    "mass_dimension": 9.0,
+    "n_yukawa": 4,
+    "psi": 1
+   }
+  ]
+ },
+ "counterexample": {
+  "consequence": "R7'nin 'harici fermiyon bacagi sayisi korunur' ifadesi GENEL OLARAK YANLISTIR. R7'nin dayandigi oncul ('her vertex 0 veya 2 fermiyon bacagi tasir') bu sonucu GEREKTIRMEZ.",
+  "delta": -2,
+  "evidence_level": "ESTABLISHED_MATHEMATICS",
+  "id": "CX1",
+  "leg_count_after": 2,
+  "leg_count_before": 4,
+  "name": "dort-fermiyon -> fermiyon bilineeri (bacak sayisi korunmaz)",
+  "note": "Bu, R7'nin ETIKET olarak geri cekilmesinin gerekcesidir. Yine de dim-5 -> dim-5 karisimi icin ayri bir arguman (karsiterim bacak eslesmesi) kaydedilir.",
+  "structure": "(fbar Gamma f)(fbar Gamma f) eklemesi; iki bacak bir dongu olarak kapanir"
+ },
+ "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "label_withdrawn": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+ "n_questions": 6,
+ "purpose": "Q51 R7 kuralinin BAGIMSIZ denetimi: oncul, sonuc ve alti alt soru. R7 kanitlanmis kabul EDILMEZ.",
+ "q51_nine_of_nine_status": "UNVERIFIED_RECLASSIFIED_AS_NOT_ASSESSED",
+ "q51_rule": {
+  "conclusion": "harici fermiyon bacak sayisi korunur -> 2 vs 0 karisamaz",
+  "id": "R7",
+  "premise": "her vertex 0 veya 2 fermiyon bacagi tasir",
+  "q51_label": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+  "statement": "Her vertex 0 veya 2 fermiyon bacagi tasir; bu nedenle karsiterim ayni harici alan icerigine sahip olmalidir.",
+  "status": "WITHDRAWN_AS_STATED",
+  "why_withdrawn": "Oncul dogrudur ama sonucu GEREKTIRMEZ: bacak cifti kontrakte edilebilir (CX1), o zaman bacak sayisi 2 azalir. Yalnizca parite korunur; parite ise iki blokta aynidir (Q1)."
+ },
+ "replacement_rule_installed": false,
+ "replacement_rule_note": "R7'nin yerine yeni bir KURAL konulmadi. Yalnizca (a) karisim matrisinin TANIMI (karsiterim bacak eslesmesi) ve (b) topoloji T1'in alan sayimi ayri ayri kaydedildi; ikisi de simetri degildir.",
+ "schema": "ptum.q52/v1.0",
+ "six_questions": [
+  {
+   "answer": "Her renormalize edilebilir vertex bu derecelendirmeyi korur; ancak psi-Qbar-H-d (iki fermiyon alani) ve psi(H^dag H)^2 (sifir fermiyon alani) AYNI +1 degerini alir. Dolayisiyla bu nicelik iki blogu AYIRT ETMEZ.",
+   "distinguishes": false,
+   "evidence_level": "ESTABLISHED_MATHEMATICS",
+   "id": "Q1",
+   "quantity": "(-1)^{#fermiyon alani} (Z2 derecelendirme)",
+   "question": "Fermiyon paritesi gercekte neyi korur?",
+   "values": {
+    "bosonic_block": 1,
+    "fermionic_block": 1
+   }
+  },
+  {
+   "answer": "Lagrangian'in tum vertexleri F-notr (Yukawa: -1+1=0; gauge: -1+1=0) -> U(1)_F TAM simetri. Fakat Qbar_L H d_R icin F=0, psi(H^dag H)^2 icin F=0: AYNI. U(1)_F de iki blogu ayirt etmez.",
+   "distinguishes": false,
+   "evidence_level": "ESTABLISHED_MATHEMATICS",
+   "id": "Q2",
+   "quantity": "F = #fermiyon - #antifermiyon",
+   "question": "Fermiyon sayisi (U(1)_F) korunuyor mu?",
+   "values": {
+    "bosonic_block": 0,
+    "fermionic_block": 0
+   }
+  },
+  {
+   "answer": "HAYIR. Bir fermiyon bacak cifti kendi arasinda kontrakte edilebilir; o zaman harici bacak sayisi 2 azalir. Klasik ornek: dort-fermiyon operatorunun iki bacagi bir dongu olarak kapanir ve kalani bir fermiyon bilineerine (kutle/dalga fonksiyonu) katkida bulunur. Yani bacak sayisi degil, yalnizca PARITESI korunur.",
+   "distinguishes": "yalnizca parite",
+   "evidence_level": "ESTABLISHED_MATHEMATICS",
+   "id": "Q3",
+   "quantity": "harici fermiyon bacak sayisi",
+   "question": "Dis fermiyon bacagi sayisi etkilesimli diyagramlarda korunuyor mu?",
+   "values": {
+    "contracted": 2,
+    "four_fermion_legs": 4,
+    "remaining": 2
+   }
+  },
+  {
+   "answer": "Kapatma icin Qbar ile d bacagi birlesmelidir. Propagator Qbar-Q ve d-dbar ciftlerini baglar; Qbar ile d'yi dogrudan baglayan propagator YOKTUR. Bunlari tek bir Yukawa vertex'i birlestirebilir, ama o vertex bir H bacagi daha verir. Kapanma mumkundur; ancak karisiterim TUM harici bacaklari sogurmak zorunda oldugu icin iki fermiyon bacagi karisiterimde KALIR.",
+   "distinguishes": "hayir (ama sonuc fermiyonik kalir)",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "id": "Q4",
+   "quantity": "psi Qbar H d eklemesinin iki fermiyon bacagi",
+   "question": "Yukawa vertex'leri fermiyonik operator eklemesindeki cizgileri kapatabilir mi?",
+   "values": {
+    "fermion_legs": 2,
+    "higgs": 4,
+    "is_bosonic": false,
+    "mass_dimension": 8.0,
+    "n_yukawa": 3,
+    "psi": 1
+   }
+  },
+  {
+   "answer": "EVET: fermiyon dongusu psi F^2 (Q51 D4) veya psi(H^dag H)^2 gibi tamamen bosonik operatorler uretebilir. Ancak bu, BOSONIK bir eklemeden (0 harici fermiyon) kaynaklanir; 2 harici fermiyon bacagi olan bir amplitudun diverjansini 0 bacakli bir operatore cevirmez.",
+   "distinguishes": "hayir",
+   "evidence_level": "ESTABLISHED_MATHEMATICS",
+   "id": "Q5",
+   "quantity": "fermiyon dongusu -> bosonik operator",
+   "question": "Kapali fermiyon donguleri bosonik dis alanlara katki uretebilir mi?",
+   "values": {
+    "bosonic_from_fermion_loop": true,
+    "converts_2_leg_to_0_leg": false
+   }
+  },
+  {
+   "answer": "(i) Ayni boyutlu operator karisimi, 1PI Green fonksiyonunun diverjansi olarak TANIMLANIR; karsiterim o amplitudun TUM harici bacaklarini tasimak zorundadir. (ii) Bu bir SIMETRI degil, karisim matrisinin TANIMIDIR. (iii) Fermiyon cifti kontraksiyonlari ALT-noktali fonksiyonlara katki verir; bu ADM karisimi degildir, ama Higgs vakum beklenti degeri alindiginda fiziksel olarak ONEMLIDIR (esik eslestirmesi). (iv) Simetri tabanli kurallar (F, parite, gauge, Lorentz) bu ciftleri ayirt ETMEZ.",
+   "distinguishes": "tanim duzeyinde",
+   "evidence_level": "DEFINITIONAL",
+   "id": "Q6",
+   "quantity": "1PI karsiterim yapisi",
+   "question": "Operator karisiminin gerektirdigi gercek secim kurallari nelerdir?",
+   "values": {
+    "definitional_rule": "counterterm_matching",
+    "symmetry_rules_distinguishing": 0
+   }
+  }
+ ],
+ "symmetry_search": {
+  "candidates_tested": [
+   "U(1)_F",
+   "mod-2 fermiyon paritesi",
+   "psi-paritesi",
+   "CP",
+   "gauge temsili",
+   "Lorentz yapisi"
+  ],
+  "conclusion": "Bu calismada iki blogu ayirt eden HICBIR kurulmus simetri bulunmadi. Bu nedenle hicbir cift FORBIDDEN_BY_ESTABLISHED_SYMMETRY etiketi ALAMAZ.",
+  "n_distinguishing": 0
+ }
+}

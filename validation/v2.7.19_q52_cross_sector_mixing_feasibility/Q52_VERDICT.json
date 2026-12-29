@@ -1,0 +1,122 @@
+{
+ "answer": "Karisimin YASAGI KANITLANMAMISTIR. Hicbir kurulmus simetri iki blogu ayirt etmiyor; ayni boyutlu karisim yalnizca karisim matrisinin tanimi geregi beklenmez. Boyut dusuren kanallar (vev, kontraksiyon) mumkun ama hesaplanmamis. psi EOM'u iki sektoru baglar. Hicbir katsayi, Z, gamma veya beta uretilmedi.",
+ "consistency": {
+  "checks_passed": true,
+  "n_checks": 21,
+  "pairs_not_assessed": 27,
+  "q51_corrections": {
+   "CONFIRMED": 4,
+   "CORRECTED": 1,
+   "MISSED": 1,
+   "REVISED": 4,
+   "WITHDRAWN": 1
+  }
+ },
+ "deferred": [
+  "Q53-EXPLICIT-ONE-LOOP-AMPLITUDE",
+  "Q53-THRESHOLD-MATCHING-SPEC",
+  "Q53-EVANESCENT-AND-GAMMA5-SCHEME",
+  "Q53-DIM4-SECTOR-MIXING"
+ ],
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "next_question": "Q53-EXPLICIT-ONE-LOOP-AMPLITUDE",
+ "no_numeric_assignment": {
+  "adm_entries": false,
+  "beta_functions": false,
+  "gamma_entries": false,
+  "mixing_coefficients": false,
+  "wilson_coefficients": false,
+  "z_entries": false
+ },
+ "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+ "q47_verdict_updated": false,
+ "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+ "q48_verdict_updated": false,
+ "q49_verdict": "SYMBOLIC_STRUCTURE_ONLY",
+ "q49_verdict_updated": false,
+ "q501_verdict": "Q50_BASIS_CORRECTED",
+ "q501_verdict_updated": false,
+ "q50_verdict": "COMPLETE_BOSONIC_DIM5_BASIS",
+ "q50_verdict_updated": false,
+ "q51_sub_decision_corrected": true,
+ "q51_verdict": "COMBINED_BASIS_PARTIAL",
+ "q51_verdict_updated": false,
+ "research_question": "PTUM'nin mevcut etkilesimleri altinda fermiyonik dim-5 operator eklemeleri, bosonik dim-5 operatorlere UV diverjansi yoluyla karisabilir mi?",
+ "schema": "ptum.q52/v1.0",
+ "scope_of_verdict": "Yalnizca secim kurallarinin ve karisim siniflandirmasinin yeniden denetimi. Katsayi, anormal boyut, renormalizasyon iddiasi YOKTUR.",
+ "sub_decisions": {
+  "contraction_channels": {
+   "channels": [
+    "CH1",
+    "CH2"
+   ],
+   "decision": "DIAGRAM_TOPOLOGY_POSSIBLE_BUT_UNCOMPUTED",
+   "diagram_class": "D7",
+   "why": "Boyut dusuren kontraksiyonlar ve vev/esik eslestirmesi topolojik olarak MUMKUNDUR; hicbiri hesaplanmadi."
+  },
+  "eom_relation": {
+   "decision": "EXISTS_NOT_ADM",
+   "source": "main.tex:2096-2102",
+   "why": "psi denklemi -O_SM/Lambda icerir: iki sektor EOM duzeyinde baglidir. Alan yeniden tanimi yapilari >= 8 alanli oldugu icin dim-5 ADM girisi degildir."
+  },
+  "pair_classification": {
+   "basis": "COUNTERTERM_MATCHING_DEFINITIONAL",
+   "decision": "ALL_NOT_ASSESSED",
+   "n_not_assessed": 27,
+   "why": "Karisim matrisi TANIMI geregi ayni harici alan icerigini gerektirir; bu bir simetri kaniti degildir, bu yuzden FORBIDDEN_BY_ESTABLISHED_SYMMETRY kullanilmadi ve COMPUTED hic kullanilmadi."
+  },
+  "q51_correction": {
+   "decision": "SUB_DECISION_CORRECTED",
+   "from": "FORBIDDEN_ALL_PAIRINGS",
+   "q51_main_verdict_unchanged": true,
+   "q51_package_modified": false,
+   "to": "NOT_ESTABLISHED"
+  },
+  "r7_rule": {
+   "decision": "WITHDRAWN_AS_STATED",
+   "evidence_level": "ESTABLISHED_MATHEMATICS (karsi ornek CX1) + NOT_ESTABLISHED (sonuc)",
+   "label_withdrawn": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+   "replacement_rule_installed": false,
+   "why": "Oncul (her vertex 0/2 fermiyon bacagi) dogru, ama sonucu gerektirmiyor: bacak cifti kontrakte edilebilir, bacak sayisi 2 azalir (CX1)."
+  },
+  "renormalization": {
+   "decision": "NOT_COMPUTED",
+   "items_missing": 11,
+   "items_partial": 5,
+   "items_total": 16
+  },
+  "same_dimension_uv_mixing": {
+   "decision": "NOT_COMPUTED",
+   "entries_computed": 0,
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "excluded_by": "COUNTERTERM_MATCHING (tanim)"
+  },
+  "symmetry_based_forbiddenness": {
+   "candidates_tested": [
+    "U(1)_F",
+    "mod-2 fermiyon paritesi",
+    "psi-paritesi",
+    "CP",
+    "gauge temsili",
+    "Lorentz yapisi"
+   ],
+   "decision": "NOT_ESTABLISHED",
+   "n_pairs_assessed": 27,
+   "n_pairs_forbidden_by_established_symmetry": 0,
+   "why": "Hicbir kurulmus simetri iki blogu ayirt etmiyor (N3, N4, N9-N11)."
+  },
+  "vev_reduction": {
+   "decision": "SEPARATED_NOT_USED_AS_UV_PROOF",
+   "dim4_structures": 6
+  }
+ },
+ "verdict": "INSUFFICIENT_CANONICAL_INPUTS",
+ "verdict_options": [
+  "CROSS_SECTOR_MIXING_FORBIDDEN_BY_ESTABLISHED_SYMMETRY",
+  "CROSS_SECTOR_MIXING_POSSIBLE",
+  "DIAGRAM_TOPOLOGY_POSSIBLE_BUT_UNCOMPUTED",
+  "CROSS_SECTOR_MIXING_COMPUTED",
+  "INSUFFICIENT_CANONICAL_INPUTS"
+ ],
+ "why_this_label": "Uc bulgu ayni anda gecerli: (i) simetri tabanli yasaklama YOK (0/27), (ii) ayni boyutlu UV karisimi hesaplanmadi ve yalnizca tanim duzeyinde dislanabiliyor, (iii) boyut dusuren kontraksiyon ve esik kanallari MUMKUN ama hesaplanmamis. Bu nedenle ne FORBIDDEN_BY_ESTABLISHED_SYMMETRY, ne CROSS_SECTOR_MIXING_POSSIBLE, ne de CROSS_SECTOR_MIXING_COMPUTED secilebilir. En ihtiyatli ortak sonuc: hesaplama icin gereken kanonik girdilerin YETERSIZ olmasidir."
+}
