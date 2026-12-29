@@ -1,0 +1,770 @@
+{
+ "class_counts": {
+  "A_higgs_potential": 1,
+  "B_gauge": 8,
+  "C_higgs_derivative": 4,
+  "M_multi_psi": 2
+ },
+ "counting_convention": "Lorentz skaler, gauge-invariant, turevler dahil; her operator tek bir genel katsayi c_i/Lambda ile yazilir",
+ "curvature_operators": [
+  {
+   "c_parity": 1,
+   "class": "R_curvature",
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "declared_out_of_scope",
+   "dimension": 5,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-R1",
+   "latex": "\\psi\\,R^2",
+   "lorentz": "egrilik skaleri",
+   "n_psi": 1,
+   "note": "kapsam disi: egrilik sektoru",
+   "p_parity": 1,
+   "psi_parity": "odd"
+  },
+  {
+   "c_parity": 1,
+   "class": "R_curvature",
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "declared_out_of_scope",
+   "dimension": 5,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-R2",
+   "latex": "\\psi\\,R_{\\mu\\nu}R^{\\mu\\nu}",
+   "lorentz": "Ricci karesi",
+   "n_psi": 1,
+   "note": "kapsam disi: egrilik sektoru",
+   "p_parity": 1,
+   "psi_parity": "odd"
+  },
+  {
+   "c_parity": 1,
+   "class": "R_curvature",
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "declared_out_of_scope",
+   "dimension": 5,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-R3",
+   "latex": "\\psi\\,R_{\\mu\\nu\\rho\\sigma}R^{\\mu\\nu\\rho\\sigma}",
+   "lorentz": "Riemann karesi",
+   "n_psi": 1,
+   "note": "kapsam disi: egrilik sektoru",
+   "p_parity": 1,
+   "psi_parity": "odd"
+  },
+  {
+   "c_parity": 1,
+   "class": "R_curvature",
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": -1,
+   "cut": "declared_out_of_scope",
+   "dimension": 5,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-R4",
+   "latex": "\\psi\\,R_{\\mu\\nu\\rho\\sigma}\\widetilde R^{\\mu\\nu\\rho\\sigma}",
+   "lorentz": "Pontryagin",
+   "n_psi": 1,
+   "note": "kapsam disi: egrilik sektoru",
+   "p_parity": -1,
+   "psi_parity": "odd"
+  },
+  {
+   "c_parity": 1,
+   "class": "R_curvature",
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "declared_out_of_scope",
+   "dimension": 5,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-R5",
+   "latex": "\\psi\\,\\Box R",
+   "lorentz": "egrilik turevi",
+   "n_psi": 1,
+   "note": "kapsam disi; TD/alan yeniden tanimi tartismali",
+   "p_parity": 1,
+   "psi_parity": "odd"
+  }
+ ],
+ "field_dimensions": {
+  "F": 2,
+  "H": 1,
+  "d": 1,
+  "psi": 1
+ },
+ "generated_utc": "2026-12-29T15:31:46Z",
+ "lambda_dimension": 1,
+ "lower_dimensional": [
+  {
+   "cut": "out_of_dimension_5",
+   "dimension": 1,
+   "id": "LD1",
+   "latex": "\\psi",
+   "role": "psi tadpole'u",
+   "status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "cut": "out_of_dimension_5",
+   "dimension": 3,
+   "id": "LD2",
+   "latex": "\\psi\\,H^\\dagger H",
+   "role": "dim-5 sektorunun hareket denklemiyle karistigi alt-boyut",
+   "status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "cut": "out_of_dimension_5",
+   "dimension": 3,
+   "id": "LD3",
+   "latex": "\\psi^3",
+   "role": "lambda_psi psi^4 potansiyelinin turevi olarak EOM'da gorunur",
+   "status": "IMPLICITLY_PRESENT"
+  },
+  {
+   "cut": "out_of_dimension_5",
+   "dimension": 4,
+   "id": "LD4",
+   "latex": "\\psi^2 H^\\dagger H",
+   "role": "g_psiH skaler portal (main.tex:2141)",
+   "status": "EXPLICITLY_PRESENT"
+  },
+  {
+   "cut": "fermionic_sector",
+   "dimension": 5,
+   "id": "LD5",
+   "latex": "\\psi\\,\\mathcal O_{\\rm SM}/\\Lambda",
+   "role": "Q47-Q49 kaynak terimi (fermiyonik)",
+   "status": "EXPLICITLY_PRESENT"
+  }
+ ],
+ "matter_operators": [
+  {
+   "c_parity": 1,
+   "class": "A_higgs_potential",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "H": 4,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-A1",
+   "latex": "\\psi\\,(H^\\dagger H)^2",
+   "lorentz": "Lorentz skaler, turev yok",
+   "n_psi": 1,
+   "note": "Higgs portalun boyut-5 uzantisi",
+   "p_parity": 1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "B_gauge",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "1",
+    "su3": "8x8 -> 1 (delta_AB)",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-B1",
+   "latex": "\\psi\\,G^A_{\\mu\\nu}G^{A\\mu\\nu}",
+   "lorentz": "F_{mu nu}F^{mu nu}, iki vektordeindis cift kontrakte",
+   "n_psi": 1,
+   "note": "CP-even gluon",
+   "p_parity": 1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "B_gauge",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": -1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "1",
+    "su3": "8x8 -> 1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-B2",
+   "latex": "\\psi\\,G^A_{\\mu\\nu}\\widetilde G^{A\\mu\\nu}",
+   "lorentz": "dual alan siddeti (epsilon tensoru)",
+   "n_psi": 1,
+   "note": "CP-odd gluon",
+   "p_parity": -1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "B_gauge",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "3x3 -> 1 (delta_IJ)",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-B3",
+   "latex": "\\psi\\,W^I_{\\mu\\nu}W^{I\\mu\\nu}",
+   "lorentz": "F_{mu nu}F^{mu nu}",
+   "n_psi": 1,
+   "note": "CP-even weak",
+   "p_parity": 1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "B_gauge",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": -1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "3x3 -> 1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-B4",
+   "latex": "\\psi\\,W^I_{\\mu\\nu}\\widetilde W^{I\\mu\\nu}",
+   "lorentz": "dual alan siddeti",
+   "n_psi": 1,
+   "note": "CP-odd weak",
+   "p_parity": -1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "B_gauge",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-B5",
+   "latex": "\\psi\\,B_{\\mu\\nu}B^{\\mu\\nu}",
+   "lorentz": "F_{mu nu}F^{mu nu}",
+   "n_psi": 1,
+   "note": "CP-even hypercharge",
+   "p_parity": 1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "B_gauge",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": -1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-B6",
+   "latex": "\\psi\\,B_{\\mu\\nu}\\widetilde B^{\\mu\\nu}",
+   "lorentz": "dual alan siddeti",
+   "n_psi": 1,
+   "note": "CP-odd hypercharge",
+   "p_parity": -1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "B_gauge",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "3x3 -> 1 (adjoint cift)",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-B7",
+   "latex": "\\psi\\,W^I_{\\mu\\nu}B^{I\\mu\\nu}",
+   "lorentz": "karisik F_{mu nu}F'^{mu nu}",
+   "n_psi": 1,
+   "note": "karisim yalnizca adjoint indeks ciftiyle kurulabilir (N11 ile dogrulandi)",
+   "p_parity": 1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "B_gauge",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "F": 2,
+    "psi": 1
+   },
+   "cp": -1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "3x3 -> 1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-B8",
+   "latex": "\\psi\\,W^I_{\\mu\\nu}\\widetilde B^{I\\mu\\nu}",
+   "lorentz": "karisik dual",
+   "n_psi": 1,
+   "note": "CP-odd karisik",
+   "p_parity": -1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "C_higgs_derivative",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "H": 2,
+    "d": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-C1",
+   "latex": "\\psi\\,(D_\\mu H)^\\dagger D^\\mu H",
+   "lorentz": "iki kovaryant turev, skaler",
+   "n_psi": 1,
+   "note": "Hareket denklemi ile A1'e indirgenir",
+   "p_parity": 1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "C_higgs_derivative",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "H": 2,
+    "d": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-C2",
+   "latex": "\\partial_\\mu\\psi\\,\\partial^\\mu(H^\\dagger H)",
+   "lorentz": "tek turev psi, tek turev H-dagger-H",
+   "n_psi": 1,
+   "note": "Toplam turev ile C4'e esittir",
+   "p_parity": 1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "C_higgs_derivative",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "H": 2,
+    "d": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-C3",
+   "latex": "\\partial_\\mu\\psi\\,J^\\mu,\\quad J^\\mu=i(H^\\dagger D^\\mu H-(D^\\mu H)^\\dagger H)",
+   "lorentz": "psi turevi x gauge-invariant Higgs akimi",
+   "n_psi": 1,
+   "note": "Hareket denklemi ile yalnizca toplam turev kalir",
+   "p_parity": 1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "C_higgs_derivative",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "H": 2,
+    "d": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-C4",
+   "latex": "\\psi\\,\\Box(H^\\dagger H)",
+   "lorentz": "psi x skaler kutle kutusu",
+   "n_psi": 1,
+   "note": "C2 ile toplam turev farki kadar aynidir",
+   "p_parity": 1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "M_multi_psi",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "H": 2,
+    "psi": 3
+   },
+   "cp": 1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-M1",
+   "latex": "\\psi^3 H^\\dagger H",
+   "lorentz": "turev yok",
+   "n_psi": 3,
+   "note": "coklu-psi sinifi; psi paritesi tek",
+   "p_parity": 1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  },
+  {
+   "c_parity": 1,
+   "class": "M_multi_psi",
+   "coefficient_defined": false,
+   "coefficient_value": null,
+   "composition": {
+    "psi": 5
+   },
+   "cp": 1,
+   "cut": "in_scope",
+   "dimension": 5,
+   "explicitly_written_in_text": false,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-M2",
+   "latex": "\\psi^5",
+   "lorentz": "turev yok",
+   "n_psi": 5,
+   "note": "coklu-psi sinifi; psi paritesi tek",
+   "p_parity": 1,
+   "psi_parity": "odd",
+   "source_status": "ALLOWED_BUT_ABSENT"
+  }
+ ],
+ "n_curvature": 5,
+ "n_matter_raw": 15,
+ "n_other_scalars": 6,
+ "n_raw_total": 26,
+ "no_coefficient_claimed": true,
+ "other_scalar_operators": [
+  {
+   "c_parity": 1,
+   "class": "S_other_ptum_scalars",
+   "composition": {
+    "F": 1,
+    "H": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "declared_out_of_scope",
+   "dimension": 5,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-OS1",
+   "latex": "\\psi\\,\\Phi^2 H^\\dagger H",
+   "lorentz": "turev yok",
+   "n_psi": 1,
+   "note": "kapsam disi: Phi/chi/Phi_res sektoru",
+   "p_parity": 1,
+   "psi_parity": "odd"
+  },
+  {
+   "c_parity": 1,
+   "class": "S_other_ptum_scalars",
+   "composition": {
+    "F": 1,
+    "H": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "declared_out_of_scope",
+   "dimension": 5,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-OS2",
+   "latex": "\\psi\\,\\chi^2 H^\\dagger H",
+   "lorentz": "turev yok",
+   "n_psi": 1,
+   "note": "kapsam disi: Phi/chi/Phi_res sektoru",
+   "p_parity": 1,
+   "psi_parity": "odd"
+  },
+  {
+   "c_parity": 1,
+   "class": "S_other_ptum_scalars",
+   "composition": {
+    "F": 1,
+    "H": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "declared_out_of_scope",
+   "dimension": 5,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-OS3",
+   "latex": "\\psi\\,\\Phi_{\\rm res}^2 H^\\dagger H",
+   "lorentz": "turev yok",
+   "n_psi": 1,
+   "note": "kapsam disi: Phi/chi/Phi_res sektoru",
+   "p_parity": 1,
+   "psi_parity": "odd"
+  },
+  {
+   "c_parity": 1,
+   "class": "S_other_ptum_scalars",
+   "composition": {
+    "F": 1,
+    "H": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "declared_out_of_scope",
+   "dimension": 5,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-OS4",
+   "latex": "\\psi\\,\\Phi\\chi H^\\dagger H",
+   "lorentz": "turev yok",
+   "n_psi": 1,
+   "note": "kapsam disi: Phi/chi/Phi_res sektoru",
+   "p_parity": 1,
+   "psi_parity": "odd"
+  },
+  {
+   "c_parity": 1,
+   "class": "S_other_ptum_scalars",
+   "composition": {
+    "F": 1,
+    "H": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "declared_out_of_scope",
+   "dimension": 5,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-OS5",
+   "latex": "\\psi\\,\\Phi\\Phi_{\\rm res} H^\\dagger H",
+   "lorentz": "turev yok",
+   "n_psi": 1,
+   "note": "kapsam disi: Phi/chi/Phi_res sektoru",
+   "p_parity": 1,
+   "psi_parity": "odd"
+  },
+  {
+   "c_parity": 1,
+   "class": "S_other_ptum_scalars",
+   "composition": {
+    "F": 1,
+    "H": 2,
+    "psi": 1
+   },
+   "cp": 1,
+   "cut": "declared_out_of_scope",
+   "dimension": 5,
+   "gauge": {
+    "su2": "1",
+    "su3": "1",
+    "u1": 0.0
+   },
+   "hermitian": true,
+   "id": "D5-OS6",
+   "latex": "\\psi\\,\\chi\\Phi_{\\rm res} H^\\dagger H",
+   "lorentz": "turev yok",
+   "n_psi": 1,
+   "note": "kapsam disi: Phi/chi/Phi_res sektoru",
+   "p_parity": 1,
+   "psi_parity": "odd"
+  }
+ ],
+ "purpose": "Boyut-5 bosonik operator uzayinin ham (off-shell) listesi",
+ "schema": "ptum.q50/v1.0",
+ "scope": {
+  "background": "sabit (kuantize edilmemis) metrik; egrilik operatorleri kapsam disi",
+  "fermions": "kapsam disi (psi O_SM Q47-Q49 paketlerinde)",
+  "field_content": "psi (gercek singlet skaler) + SM bozonlari {H, G, W, B}"
+ }
+}

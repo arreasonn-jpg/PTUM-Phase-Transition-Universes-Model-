@@ -1,0 +1,143 @@
+{
+ "counts": {
+  "eom_reduced": 11,
+  "ibp_reduced": 14,
+  "off_shell": 15,
+  "physically_independent": 11
+ },
+ "generated_utc": "2026-12-29T15:31:46Z",
+ "lists": {
+  "eom_reduced": [
+   "D5-A1",
+   "D5-B1",
+   "D5-B2",
+   "D5-B3",
+   "D5-B4",
+   "D5-B5",
+   "D5-B6",
+   "D5-B7",
+   "D5-B8",
+   "D5-M1",
+   "D5-M2"
+  ],
+  "ibp_reduced": [
+   "D5-A1",
+   "D5-B1",
+   "D5-B2",
+   "D5-B3",
+   "D5-B4",
+   "D5-B5",
+   "D5-B6",
+   "D5-B7",
+   "D5-B8",
+   "D5-C1",
+   "D5-C2",
+   "D5-C3",
+   "D5-M1",
+   "D5-M2"
+  ],
+  "off_shell_candidates": [
+   "D5-A1",
+   "D5-B1",
+   "D5-B2",
+   "D5-B3",
+   "D5-B4",
+   "D5-B5",
+   "D5-B6",
+   "D5-B7",
+   "D5-B8",
+   "D5-C1",
+   "D5-C2",
+   "D5-C3",
+   "D5-C4",
+   "D5-M1",
+   "D5-M2"
+  ],
+  "physically_independent": [
+   "D5-A1",
+   "D5-B1",
+   "D5-B2",
+   "D5-B3",
+   "D5-B4",
+   "D5-B5",
+   "D5-B6",
+   "D5-B7",
+   "D5-B8",
+   "D5-M1",
+   "D5-M2"
+  ]
+ },
+ "lower_dimension_mixing": {
+  "assumption": "psi H^dag H tam EFT bazinda tutulur (d=3 sektoru)",
+  "operators": [
+   "LD2"
+  ],
+  "statement": "Hareket denklemi, boyut-5 turev operatorlerini psi H^dag H (boyut 3) operatorune tasir. Bu nedenle 11'lik baz, alt-boyut operatoru ayri tutuldugunda bagimsizdir; alt-boyut bazdan cikarilirsa 11 bagimsiz degildir."
+ },
+ "n_steps": 6,
+ "purpose": "Uc ayri liste: off-shell adaylar, EOM/TD indirgenmis, fiziksel bagimsiz baz",
+ "schema": "ptum.q50/v1.0",
+ "steps": [
+  {
+   "assumption": "psi ve H duz uzayda hizla sonen alanlar; yuzey terimi atilir",
+   "effect": "C4 bagimsiz degil: C2 ile toplam turev farki kadar aynidir",
+   "from": "D5-C4",
+   "id": "RED-IBP-1",
+   "identity": "\\Box(H^\\dagger H)=\\partial_\\mu\\partial^\\mu(H^\\dagger H)",
+   "kind": "integration_by_parts",
+   "to": "TD - D5-C2",
+   "verified_by": "N8"
+  },
+  {
+   "assumption": "Leibniz + kovaryant turevin zinciri; yuzey terimi atilir",
+   "effect": "C1, C2 ve C3 uzerinden ifade edilir; off-shell C sinifi boyutu 2'ye duser",
+   "from": "D5-C1",
+   "id": "RED-IBP-2",
+   "identity": "\\partial_\\mu[\\psi(D^\\mu H)^\\dagger H]=\\partial_\\mu\\psi(D^\\mu H)^\\dagger H+\\psi(D_\\mu D^\\mu H)^\\dagger H+\\psi(D^\\mu H)^\\dagger D_\\mu H",
+   "kind": "integration_by_parts",
+   "to": "TD - 0.5*D5-C2 + (i/2)*D5-C3 - psi H^dag D^2 H",
+   "verified_by": "N6/N8"
+  },
+  {
+   "assumption": "J^mu gercek (Hermitik) akim",
+   "effect": "C3'un gauge-invariant oldugu ve C1/C2 ile iliskisi kanitlanir",
+   "from": "D5-C3",
+   "id": "RED-CUR-1",
+   "identity": "(D^\\mu H)^\\dagger H=\\tfrac12\\partial^\\mu(H^\\dagger H)+\\tfrac{i}{2}J^\\mu,\\;\\;J^\\mu=i(H^\\dagger D^\\mu H-(D^\\mu H)^\\dagger H)",
+   "kind": "current_decomposition",
+   "to": "tanim (gauge-invariant akim)",
+   "verified_by": "N6"
+  },
+  {
+   "assumption": "H'nin kinetik terimi kanonik (main.tex:2267); V_H (main.tex:2250)",
+   "effect": "turev sinifi A1'e ve alt-boyut LD2'ye indirgenir",
+   "from": "psi H^dag D^2 H",
+   "id": "RED-EOM-1",
+   "identity": "D^2H=\\mu_H^2H-2\\lambda_H(H^\\dagger H)H",
+   "kind": "equation_of_motion_H",
+   "to": "mu_H^2*LD2 - 2*lambda_H*D5-A1",
+   "verified_by": "N7"
+  },
+  {
+   "assumption": "H EOM: D^2H gercek katsayi x H",
+   "effect": "C3 hareket denklemi uzerinde yalnizca toplam turevdir",
+   "from": "D5-C3",
+   "id": "RED-EOM-2",
+   "identity": "\\partial_\\mu J^\\mu=i[H^\\dagger D^2H-(D^2H)^\\dagger H]",
+   "kind": "equation_of_motion_H",
+   "to": "TD (H EOM uzerinde)",
+   "verified_by": "N7"
+  },
+  {
+   "assumption": "ayni H EOM",
+   "effect": "C2 de A1 + alt-boyut duzeyine iner",
+   "from": "D5-C2",
+   "id": "RED-EOM-3",
+   "identity": "\\Box(H^\\dagger H)=2(D_\\mu H)^\\dagger D^\\mu H+2H^\\dagger D^2H",
+   "kind": "equation_of_motion_H",
+   "to": "TD - 2*D5-C1 - 2*psi H^dag D^2 H -> A1 + LD2",
+   "verified_by": "N8"
+  }
+ ],
+ "warning": "Bir operatorun hareket denklemiyle baska bir sektore tasinmasi, fiziksel etkisinin sifir oldugu anlamina GELMEZ."
+}
