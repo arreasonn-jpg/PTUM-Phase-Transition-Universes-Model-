@@ -1,0 +1,204 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "id": "N0",
+   "max_abs_diff": 0.0,
+   "name": "dim-5 adaylarin kutle boyutu 5",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "A1": 5,
+    "B1": 5,
+    "B2": 5,
+    "C1": 5,
+    "C2": 5,
+    "C3": 5,
+    "C4": 5,
+    "G1": 5,
+    "G2": 5,
+    "M1": 5,
+    "M2": 5,
+    "W1": 5,
+    "W2": 5
+   }
+  },
+  {
+   "consequence": "psi W^I B^I ve psi W^I Btilde^I GECERSIZ: B, SU(2) singleti olarak I indeksini tasimaz",
+   "dim5_failing": [],
+   "id": "N1",
+   "max_abs_diff": 0.0,
+   "name": "temsil-farkinda indeks denetimi (gauge singlet)",
+   "ok": true,
+   "rejected_errors": {
+    "X1": [
+     "B alani 'I' indeksini TASIMAZ (SU(3)=1, SU(2)=1, Y=0.0); tasidigi indeksler=[]"
+    ],
+    "X2": [
+     "B alani 'I' indeksini TASIMAZ (SU(3)=1, SU(2)=1, Y=0.0); tasidigi indeksler=[]"
+    ]
+   },
+   "tolerance": 0.0
+  },
+  {
+   "dim5_failing": [],
+   "id": "N2",
+   "max_abs_diff": 0.0,
+   "name": "SU(2)_L singlet kontrolu",
+   "ok": true,
+   "rejected_failing": [
+    "X1",
+    "X2"
+   ],
+   "tolerance": 0.0
+  },
+  {
+   "id": "N3",
+   "max_abs_diff": 0.0,
+   "name": "U(1)_Y notrlik",
+   "ok": true,
+   "tolerance": 1e-12,
+   "values": {
+    "A1": 0.0,
+    "B1": 0.0,
+    "B2": 0.0,
+    "C1": 0.0,
+    "C2": 0.0,
+    "C3": 0.0,
+    "C4": 0.0,
+    "G1": 0.0,
+    "G2": 0.0,
+    "M1": 0.0,
+    "M2": 0.0,
+    "W1": 0.0,
+    "W2": 0.0
+   }
+  },
+  {
+   "failing": {},
+   "id": "N4",
+   "max_abs_diff": 0.0,
+   "name": "Lorentz skaler (serbest indeks yok)",
+   "ok": true,
+   "tolerance": 0.0
+  },
+  {
+   "branch_A": [
+    6,
+    3
+   ],
+   "branch_B": [
+    3,
+    6
+   ],
+   "id": "N5",
+   "max_abs_diff": 0.0,
+   "name": "CP siniflandirmasi (iki kosullu dal)",
+   "ok": true,
+   "tolerance": 0.0
+  },
+  {
+   "id": "N6",
+   "max_abs_diff": 0.0,
+   "n_psi": {
+    "A1": 1,
+    "B1": 1,
+    "B2": 1,
+    "C1": 1,
+    "C2": 1,
+    "C3": 1,
+    "C4": 1,
+    "G1": 1,
+    "G2": 1,
+    "M1": 3,
+    "M2": 5,
+    "W1": 1,
+    "W2": 1
+   },
+   "name": "psi paritesi (hepsi tek)",
+   "ok": true,
+   "tolerance": 0.0
+  },
+  {
+   "abs_diff": 2.220446049250313e-16,
+   "id": "N7",
+   "imag_J": 0.0,
+   "max_abs_diff": 2.220446049250313e-16,
+   "name": "(D H)^dag H = 1/2 d(H^dag H) + (i/2) J; J gercek",
+   "ok": true,
+   "tolerance": 1e-12
+  },
+  {
+   "divJ": 1.3877787807814457e-17,
+   "id": "N8",
+   "max_abs_diff": 1.3877787807814457e-17,
+   "name": "div J = 0 (H EOM)",
+   "ok": true,
+   "tolerance": 1e-12
+  },
+  {
+   "caveat": "Bu ozdeslikler GECERSIZ yapilar arasindadir; fiziksel operator esdegerligi olarak KULLANILMAZ",
+   "id": "N9",
+   "max_abs_diff": 5.551115123125783e-17,
+   "name": "Ftilde.Gtilde = F.G ve Ftilde.G = F.Gtilde",
+   "ok": true,
+   "tolerance": 1e-10,
+   "vals": {
+    "d1": 0.0,
+    "d2": 5.551115123125783e-17
+   }
+  },
+  {
+   "id": "N10",
+   "max_abs_diff": 0.0,
+   "n": 13,
+   "n_unique": 13,
+   "name": "mukerrer operator yok",
+   "ok": true,
+   "tolerance": 0.0
+  },
+  {
+   "consequence": "psi(H^dag tau^I H) B W boyut 7'dir; dim-5 bazina AIT DEGILDIR",
+   "id": "N11",
+   "max_abs_diff": 0.0,
+   "name": "dim-7 Higgs ile kapatilmis karsiliklar",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "D7-1": [
+     7,
+     true
+    ],
+    "D7-2": [
+     7,
+     true
+    ]
+   }
+  },
+  {
+   "eom": 9,
+   "ibp": 12,
+   "id": "N12",
+   "max_abs_diff": 0.0,
+   "name": "liste aritmetigi ve Q50 farki",
+   "off_shell": 13,
+   "ok": true,
+   "tolerance": 0.0
+  },
+  {
+   "basis": "psi, H^dag H, F_{munu}, J^mu gercek; her terim kendi h.c.'sine esit",
+   "id": "N13",
+   "max_abs_diff": 0.0,
+   "n": 13,
+   "name": "Hermitiklik (gercek alanlardan kurulu)",
+   "ok": true,
+   "tolerance": 0.0
+  }
+ ],
+ "explicit_limit": "Bu kontroller operator UZAYININ ve sembolik cebirin tutarliligini dogrular; fiziksel katsayilari veya operatorlerin dogada gerceklesmesini KANITLAMAZ.",
+ "failing": [],
+ "generated_utc": "2026-12-29T16:12:24Z",
+ "n_checks": 14,
+ "purpose": "Bagimsiz numerik/cebirsel kontroller: boyut, temsil-farkinda indeks tipi, SU(2) singlet, hiperyuk, Lorentz, CP (iki dal), Z2, IBP, EOM, dual ozdeslik, mukerrerlik, dim-7, aritmetik",
+ "schema": "ptum.q50.1/v1.0"
+}

@@ -1,0 +1,158 @@
+{
+ "agreements": [
+  "C sinifi indirgemesi (onkosul ayni)",
+  "A ve M sinifi listesi",
+  "boyut muhasebesi",
+  "IBP/EOM adimlarinin sayisi ve turu"
+ ],
+ "disagreements": [
+  {
+   "evidence": "N1 (temsil-farkinda indeks denetimi): 'B alani I indeksini tasimaz' hatasi",
+   "item": "D5-B7 psi W^I B^I",
+   "q50": "gauge-invariant (rank-2 karisik sektor)",
+   "q501": "GECERSIZ: B, SU(2)_L singletidir ve 'I' indeksini TASIMAZ; yazim matematiksel olarak tipte hatali, dolayisiyla gauge-invariant degil"
+  },
+  {
+   "evidence": "N1",
+   "item": "D5-B8 psi W^I Btilde^I",
+   "q50": "gauge-invariant",
+   "q501": "GECERSIZ (ayni neden)"
+  },
+  {
+   "evidence": "R1-R6 + N1",
+   "item": "bagimsiz baz boyutu",
+   "q50": "11",
+   "q501": "9"
+  },
+  {
+   "evidence": "N5; CP(psi) metinde tanimsiz",
+   "item": "CP sayilari",
+   "q50": "7 even / 4 odd (tek dal, CP(psi)=+1 varsayimi)",
+   "q501": "A dali 6/3, B dali 3/6 (iki kosullu dal)"
+  },
+  {
+   "evidence": "Q50 N11 + Q50.1 N1",
+   "item": "Q50 N11 kontrolu",
+   "q50": "B'yi SO(3) adjoint vektoru gibi ele alip degismezlik iddiasini 'dogruladi'",
+   "q501": "N11 GECERSIZDIR: B'ye adjoint temsil ATFEDILMIS; temsil tablosuyla celisir (main.tex:2204 B, SU(2) altinda singlet) ve bu yuzden iddia kanitlanmamis olur"
+  }
+ ],
+ "generated_utc": "2026-12-29T16:12:24Z",
+ "moc_relabelling": {
+  "Q50_MOC-1": {
+   "latex": "\\psi(H^\\dagger H)^2",
+   "q501_id": "A1",
+   "status": "VALID"
+  },
+  "Q50_MOC-10": {
+   "latex": "\\psi^3 H^\\dagger H",
+   "q501_id": "M1",
+   "status": "VALID"
+  },
+  "Q50_MOC-11": {
+   "latex": "\\psi^5",
+   "q501_id": "M2",
+   "status": "VALID"
+  },
+  "Q50_MOC-2": {
+   "latex": "\\psi G^2",
+   "q501_id": "G1",
+   "status": "VALID"
+  },
+  "Q50_MOC-3": {
+   "latex": "\\psi G\\tilde G",
+   "q501_id": "G2",
+   "status": "VALID"
+  },
+  "Q50_MOC-4": {
+   "latex": "\\psi W^2",
+   "q501_id": "W1",
+   "status": "VALID"
+  },
+  "Q50_MOC-5": {
+   "latex": "\\psi B^2",
+   "q501_id": "B1",
+   "status": "VALID"
+  },
+  "Q50_MOC-6": {
+   "latex": "\\psi W B",
+   "q501_id": "X1",
+   "status": "RETIRED_NOT_GAUGE_INVARIANT"
+  },
+  "Q50_MOC-7": {
+   "latex": "\\psi W\\tilde W",
+   "q501_id": "W2",
+   "status": "VALID (Q50'de eklendi)"
+  },
+  "Q50_MOC-8": {
+   "latex": "\\psi B\\tilde B",
+   "q501_id": "B2",
+   "status": "VALID (Q50'de eklendi)"
+  },
+  "Q50_MOC-9": {
+   "latex": "\\psi W\\tilde B",
+   "q501_id": "X2",
+   "status": "RETIRED_NOT_GAUGE_INVARIANT"
+  },
+  "note": "anahtar adlari Q50 etiketleridir (Q50_MOC-n); gecerli son numaralandirma renumbered_final'dir",
+  "renumbered_final": [
+   "MOC-1 A1",
+   "MOC-2 G1",
+   "MOC-3 G2",
+   "MOC-4 W1",
+   "MOC-5 B1",
+   "MOC-6 W2 (eski MOC-7)",
+   "MOC-7 B2 (eski MOC-8)",
+   "MOC-8 M1 (eski MOC-10)",
+   "MOC-9 M2 (eski MOC-11)"
+  ],
+  "retired": [
+   "MOC-R1 (eski MOC-6)",
+   "MOC-R2 (eski MOC-9)"
+  ]
+ },
+ "n50_check_11": {
+  "q501_judgement": "INVALID_REASONING",
+  "q50_id": "N11",
+  "q50_ok": true
+ },
+ "purpose": "Q50 sonuclarinin bagimsiz yeniden hesabi ve karsilastirma",
+ "q49_block": {
+  "bosonic_q50": 11,
+  "bosonic_q501": 9,
+  "fermionic": 27,
+  "note": "blok boyutu 11 -> 9 olarak duzeltildi; Q49 karari DEGISMEDI",
+  "structure": "Z = Z_ferm(27x27) (+) Z_bos(9x9); capraz blok yok (fermiyon sayisi mod 2)"
+ },
+ "q50_reported": {
+  "cp_even": 7,
+  "cp_odd": 4,
+  "eom_reduced": 11,
+  "ibp_reduced": 14,
+  "independent_basis": 11,
+  "n_matter_raw": 15,
+  "off_shell": 15
+ },
+ "rank2_claim_audit": {
+  "algebraic_identities_still_true": [
+   "Ftilde.Gtilde = F.G",
+   "Ftilde.G = F.Gtilde"
+  ],
+  "but": "bu ozdeslikler GECERSIZ yapilar arasindaki cebirsel iliskilerdir; fiziksel operator esdegerligi SAYILMAZ (N4 ve N9)",
+  "n_independent_mixed_dim5": 0,
+  "n_independent_mixed_dim7": 2,
+  "q501_finding": "karisik dim-5 gauge sektoru BOSTUR: SU(2) adjoint indeksi tek bir W ile kapatilamaz; Higgs cifti (H^dag tau^I H) gerekir ve o zaman boyut 7 olur",
+  "q50_claim": "karisik gauge sektoru rank 2: psi W B ve psi W Btilde"
+ },
+ "recomputed": {
+  "cp_even_branch_A": 6,
+  "cp_even_branch_B": 3,
+  "cp_odd_branch_A": 3,
+  "cp_odd_branch_B": 6,
+  "eom_reduced": 9,
+  "ibp_reduced": 12,
+  "independent_basis": 9,
+  "off_shell": 13
+ },
+ "schema": "ptum.q50.1/v1.0"
+}

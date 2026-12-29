@@ -1,0 +1,369 @@
+{
+ "absence_all_zero": true,
+ "absence_note": "main.tex'te psi B W karisimlari, B^{I} yazimi, H^dag tau^I H, dual alan siddetleri ve psi'nin CP tanimi HIC gecmiyor. Son iki kalem ('CP-even psi', 'CP-odd psi') psi CP donusumunun metinde TANIMLANMADIGINI belgeler.",
+ "absence_scan": [
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "B_{\\mu\\nu}W"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "B^{I}"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "W^{I\\mu\\nu}B"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "H^\\dagger\\tau^I H"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "H^\\dagger\\tau"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\widetilde G"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\widetilde W"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\widetilde B"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\psi^5"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\psi G"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\psi W"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\psi B"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\u00a7psiparity"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "CP-even psi"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "CP-odd psi"
+  }
+ ],
+ "all_tokens_ok": true,
+ "entries": [
+  {
+   "file": "main.tex",
+   "id": "Q501-S01",
+   "kind": "gauge_group",
+   "line": 2193,
+   "required_tokens": [
+    "SU(3)_c\\times SU(2)_L\\times U(1)_Y",
+    "Q_{\\rm em}=T_3+Y"
+   ],
+   "span": [
+    2193,
+    2196
+   ],
+   "text": "We take the gauge group to be\n\\(\\mathcal G_{\\rm SM}=SU(3)_c\\times SU(2)_L\\times U(1)_Y\\),\nwith electric charge normalized as \\(Q_{\\rm em}=T_3+Y\\), three\nfermion generations, and no right-handed neutrino in the minimal",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S02",
+   "kind": "representations",
+   "line": 2201,
+   "required_tokens": [
+    "u_R & \\mathbf 3 & \\mathbf 1 & 2/3",
+    "e_R & \\mathbf 1 & \\mathbf 1 & -1",
+    "H   & \\mathbf 1 & \\mathbf 2 & 1/2"
+   ],
+   "span": [
+    2201,
+    2209
+   ],
+   "text": "Q_L & \\mathbf 3 & \\mathbf 2 & 1/6\\\\\nu_R & \\mathbf 3 & \\mathbf 1 & 2/3\\\\\nd_R & \\mathbf 3 & \\mathbf 1 & -1/3\\\\\nL_L & \\mathbf 1 & \\mathbf 2 & -1/2\\\\\ne_R & \\mathbf 1 & \\mathbf 1 & -1\\\\\nH   & \\mathbf 1 & \\mathbf 2 & 1/2\n\\end{array}\n\\label{eq:sm_representations}\n\\end{equation}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S03",
+   "kind": "four_scalars_singlet",
+   "line": 2210,
+   "required_tokens": [
+    "gauge singlets",
+    "complex doublet"
+   ],
+   "span": [
+    2210,
+    2212
+   ],
+   "text": "The four PTUM scalars \\(\\Phi,\\psi,\\chi,\\Phi_{\\rm res}\\) are real\n\\((\\mathbf 1,\\mathbf 1,0)\\) gauge singlets; the Higgs field \\(H\\) is\na complex doublet. We use minimal curvature coupling: no",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S04",
+   "kind": "field_strengths",
+   "line": 2241,
+   "required_tokens": [
+    "W_{\\mu\\nu}^I",
+    "B_{\\mu\\nu}=2\\partial_{[\\mu}B_{\\nu]}",
+    "f^{ABC}"
+   ],
+   "span": [
+    2241,
+    2245
+   ],
+   "text": "G_{\\mu\\nu}^A&=2\\partial_{[\\mu}G_{\\nu]}^A\n+g_s f^{ABC}G_\\mu^B G_\\nu^C,\\nonumber\\\\\nW_{\\mu\\nu}^I&=2\\partial_{[\\mu}W_{\\nu]}^I\n+g\\epsilon^{IJK}W_\\mu^J W_\\nu^K,\\qquad\nB_{\\mu\\nu}=2\\partial_{[\\mu}B_{\\nu]} .",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S05",
+   "kind": "sm_gauge_kinetic",
+   "line": 2263,
+   "required_tokens": [
+    "-\\frac14G_{\\mu\\nu}^AG_A^{\\mu\\nu}",
+    "-\\frac14W_{\\mu\\nu}^IW_I^{\\mu\\nu}",
+    "-\\frac14B_{\\mu\\nu}B^{\\mu\\nu}"
+   ],
+   "span": [
+    2263,
+    2267
+   ],
+   "text": "\\mathcal L_{\\rm SM}^{(0)}={}&\n-\\frac14G_{\\mu\\nu}^AG_A^{\\mu\\nu}\n-\\frac14W_{\\mu\\nu}^IW_I^{\\mu\\nu}\n-\\frac14B_{\\mu\\nu}B^{\\mu\\nu}\\nonumber\\\\\n&-(D_\\mu H)^\\dagger D^\\mu H-V_H(H)\\nonumber\\\\",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S06",
+   "kind": "higgs_derivative",
+   "line": 2235,
+   "required_tokens": [
+    "\\partial_\\mu",
+    "g W_\\mu^I",
+    "\\frac{g'}{2}B_\\mu"
+   ],
+   "span": [
+    2235,
+    2239
+   ],
+   "text": "D_\\mu H =\n\\left(\\partial_\\mu-i g W_\\mu^I\\frac{\\tau^I}{2}\n-i\\frac{g'}{2}B_\\mu\\right)H .\n\\end{equation}\nThe gauge field strengths are",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S07",
+   "kind": "higgs_potential",
+   "line": 2250,
+   "required_tokens": [
+    "(H^\\dagger H)^2",
+    "\\lambda_H>0"
+   ],
+   "span": [
+    2250,
+    2252
+   ],
+   "text": "V_H(H)=-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2,\n\\end{equation}\nwith \\(\\mu_H^2>0\\) and \\(\\lambda_H>0\\), and the ordinary SM",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S08",
+   "kind": "z2_explicit_breaking",
+   "line": 1086,
+   "required_tokens": [
+    "\\mathbb{Z}_2",
+    "\\psi\\to-\\psi",
+    "C_f\\ne0",
+    "explicitly broken"
+   ],
+   "span": [
+    1086,
+    1090
+   ],
+   "text": "\\item The real-\\(\\psi\\) scalar truncation has a \\(\\mathbb{Z}_2\\)\n      symmetry \\(\\psi\\to-\\psi\\). In the full EFT it is explicitly broken when any\n      \\(C_f\\ne0\\) and the SM fields and fixed couplings are untransformed.\n      A generation-universal \\(\\mathbb{Z}_2\\) assignment cannot preserve\n      both the ordinary SM Yukawa monomials and their \\(\\psi\\)-dressed",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S09",
+   "kind": "z2_spontaneous",
+   "line": 1142,
+   "required_tokens": [
+    "domain-wall",
+    "Z_2"
+   ],
+   "span": [
+    1136,
+    1144
+   ],
+   "text": "\nThere is also a field-content issue that must be kept explicit.\nIn the present truncation $\\psi$ is a real scalar with an even\npotential. When $m_{\\rm eff}^2<0$, its potential has two degenerate\nminima,\n\\[\n\\psi_{\\rm min}=\\pm\\sqrt{-m_{\\rm eff}^2/\\lambda_\\psi},\n\\]\nso the scalar potential by itself has a $Z_2$ domain-wall",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S10",
+   "kind": "cp_even_ensemble",
+   "line": 2171,
+   "required_tokens": [
+    "pseudoscalar one-point function",
+    "\\langle\\bar f i\\gamma_5 f\\rangle_T"
+   ],
+   "span": [
+    2171,
+    2174
+   ],
+   "text": "In a CP-even equilibrium ensemble the pseudoscalar one-point function\n$\\langle\\bar f i\\gamma_5 f\\rangle_T$ vanishes, so the ideal-gas\nlinear thermal bias uses only $y^S_{\\psi f}$. The shorthand\n$-y_\\psi\\psi\\bar f f$ retains only this CP-even scalar component;",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S11",
+   "kind": "cp_amplitudes",
+   "line": 2739,
+   "required_tokens": [
+    "CP-even and CP-odd two-body amplitudes"
+   ],
+   "span": [
+    2739,
+    2741
+   ],
+   "text": "interfere. The different powers of $\\beta_f$ follow from the\nCP-even and CP-odd two-body amplitudes. This expression applies to\nsmall oscillations about a fixed minimum. It is not automatically",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S12",
+   "kind": "psi_lagrangian",
+   "line": 356,
+   "required_tokens": [
+    "\\frac{m_\\psi^2}{2}\\psi^2",
+    "\\frac{\\lambda_\\psi}{4}\\psi^4"
+   ],
+   "span": [
+    356,
+    358
+   ],
+   "text": "=-\\tfrac{1}{2}g^{\\mu\\nu}\\partial_\\mu\\psi\\partial_\\nu\\psi\n-\\frac{m_\\psi^2}{2}\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\n-\\frac{\\lambda_\\psi}{4}\\psi^4,",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S13",
+   "kind": "reheating_lagrangian",
+   "line": 2140,
+   "required_tokens": [
+    "\\mathcal{O}_{\\rm SM}",
+    "g_{\\psi H}\\psi^2 H^\\dagger H"
+   ],
+   "span": [
+    2140,
+    2142
+   ],
+   "text": "\\mathcal{L}_{\\rm rh} &= -\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}\n-\\frac{1}{2}g_{\\psi H}\\psi^2 H^\\dagger H,\n\\end{align}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S14",
+   "kind": "singlet_assumption",
+   "line": 2145,
+   "required_tokens": [
+    "gauge singlet"
+   ],
+   "span": [
+    2145,
+    2146
+   ],
+   "text": "Assume $\\psi$ is a real Standard Model gauge singlet and $H$\nis the Standard Model Higgs doublet. The chiral-fermion interaction",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S15",
+   "kind": "dimension_table",
+   "line": 2356,
+   "required_tokens": [
+    "[C_f]",
+    "dimension-five EFT interaction"
+   ],
+   "span": [
+    2348,
+    2358
+   ],
+   "text": "\\([U_Y]=[\\psi]+[\\mathcal O_{\\rm SM}]-[\\Lambda]=4\\).\nThe portal \\(U_{\\psi H}\\), the \\(\\Phi^2\\psi^2\\) interaction,\nand the \\(\\chi^2\\Phi_{\\rm res}^2\\) interaction also have dimension\nfour. The independent parameter dimensions are\n\\([m_\\psi]=[m_\\chi]=[E_{\\rm th}]=[\\Lambda]=[M_{\\rm Pl}]\n=[\\mu_H]=[\\Lambda_{\\rm NP}]=[f_{\\rm res}]=1\\),\n\\([V_0]=[W_0]=4\\),\n\\([\\alpha]=[\\lambda_\\Phi]=[\\lambda_\\psi]=[g_{\\rm DM}]\n=[g_{\\psi H}]=[\\lambda_H]=[Y_f]=[C_f]=[g_s]=[g]=[g']=0\\), and\n\\([\\kappa]=[\\lambda_{\\rm res}]=-2\\), while \\(S_E\\) is dimensionless.\nThus the chiral operator is a dimension-five EFT interaction with",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q501-S16",
+   "kind": "yukawa_block",
+   "line": 2256,
+   "required_tokens": [
+    "\\bar Q_LY_u\\widetilde H u_R",
+    "\\mathrm{h.c.}"
+   ],
+   "span": [
+    2256,
+    2260
+   ],
+   "text": "\\bar Q_LY_dHd_R+\\bar Q_LY_u\\widetilde H u_R\n+\\bar L_LY_eHe_R+\\mathrm{h.c.},\n\\label{eq:sm_yukawa_potential}\n\\end{equation}\nwhere \\(Y_{u,d,e}\\) are dimensionless complex \\(3\\times3\\)",
+   "tokens_ok": true
+  }
+ ],
+ "generated_utc": "2026-12-29T16:12:24Z",
+ "key_lines": {
+  "cp_amplitudes": 2739,
+  "cp_even_ensemble": 2171,
+  "dimension_table": 2356,
+  "field_strengths": 2241,
+  "four_scalars_singlet": 2210,
+  "gauge_group": 2193,
+  "higgs_derivative": 2235,
+  "higgs_potential": 2250,
+  "psi_lagrangian": 356,
+  "reheating_lagrangian": 2140,
+  "representations": 2201,
+  "singlet_assumption": 2145,
+  "sm_gauge_kinetic": 2263,
+  "yukawa_block": 2256,
+  "z2_explicit_breaking": 1086,
+  "z2_spontaneous": 1142
+ },
+ "missing_tokens": [],
+ "n_entries": 16,
+ "purpose": "Q50.1 kaynak haritasi: gauge grubu, temsiller, psi'nin singlet olmasi, alan siddetleri, Z2'nin iki kirilma bicimi, CP ifadelerinin sinirli kapsami",
+ "schema": "ptum.q50.1/v1.0",
+ "tex_lines": 6319,
+ "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}
