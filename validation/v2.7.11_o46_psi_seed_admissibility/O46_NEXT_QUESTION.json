@@ -1,0 +1,91 @@
+{
+ "falsifiability": [
+  "Q46, 'renormalize edilmis <psi^2> makul bir klasik etkin tohum vermez' sonucuyla yanlislanabilir.",
+  "Q46, 'kontrollu yaklasim gecerlilik penceresinin disinda kaliyor' sonucuyla sinirlanabilir."
+ ],
+ "generated_utc": "2026-12-29T13:18:01Z",
+ "id": "Q46-PSI-SEED-DERIVATION",
+ "inputs": [
+  {
+   "id": "I1",
+   "item": "Kanonik eylem ve psi denklemi (yazili)",
+   "source": "main.tex:355-359, 418-422, 637-640",
+   "status": "PRESENT"
+  },
+  {
+   "id": "I2",
+   "item": "Lineer mod denklemi ve WKB vakum secimi",
+   "source": "main.tex:724-760",
+   "status": "PRESENT"
+  },
+  {
+   "id": "I3",
+   "item": "psi vakum durumunun tam tanimi (hangi mod, hangi zaman, hangi sikistirilmis durum)",
+   "source": "-",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "id": "I4",
+   "item": "<psi^2> icin renormalizasyon semasi ve counterterm'ler",
+   "source": "main.tex:5257-5260 (acikca uygulanmiyor)",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "id": "I5",
+   "item": "Varyanstan klasik etkin tohuma gecis haritasi (klasiklestirme / ortalama-alan)",
+   "source": "-",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "id": "I6",
+   "item": "Homojen geri tepme teriminin kontrollu yaklasimi (in-in / stokastik enflasyon / Kadanoff-Baym secimi)",
+   "source": "-",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "id": "I7",
+   "item": "Gercekci arka plan: H(t), Phi(t) ve gecis suresi (donmus)",
+   "source": "O4.4.3 sabitleri (H=1.0510011235636e12, T_c=7.009292710108183e-13)",
+   "status": "PRESENT"
+  },
+  {
+   "id": "I8",
+   "item": "m_psi, alpha, E_th, lambda_psi sayisal degerleri ve onlarin belirsizligi",
+   "source": "main.tex:841 (lambda_psi ~ 0.1, psi_0 ~ 1e13 GeV)",
+   "status": "PARTIAL"
+  },
+  {
+   "id": "I9",
+   "item": "C_f Wilson katsayilari ve renormalize <O_SM> (bias yolu icin)",
+   "source": "main.tex:1283-1290 (sabitlenmemis)",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "id": "I10",
+   "item": "Termal gecmis / banyo tanimi (termal yol icin)",
+   "source": "main.tex:1329-1336",
+   "status": "MISSING_INPUT"
+  }
+ ],
+ "inputs_missing": 6,
+ "inputs_present": 3,
+ "missing_input_count": 6,
+ "model_extension_branch": {
+  "id": "Q46X-MODEL-EXTENSION",
+  "question": "Kanonik eyleme acik bir Z2-kirici lineer kaynak veya stokastik banyo terimi eklenirse psi tohumu nasil turetIlir ve hangi gozlemsel sinirlar bunu dislar?",
+  "status": "AYRI GELECEK ARASTIRMA KOLU (bu pakette baslatilmaz)",
+  "why_separate": "Model uzantisi yeni bir on-kayit ve yeni dogrulama gerektirir; mevcut kanonik modelin sonucu gibi sunulamaz."
+ },
+ "predefined_result_guard": "Mevcut eylemde bulunmayan bir terim eklenerek sonuc onceden belirlenmeyecektir; bu pakette hicbir yeni terim eklenmemistir.",
+ "purpose": "S1 onkosulu saglanmadigi icin sonraki arastirma onceligi",
+ "question": "PTUM'un kanonik eyleminden ve fiziksel olarak gerekcelendirilmis bir baslangic durumundan, psi alani icin sifir olmayan bir kuantum varyansi veya klasik etkin tohum turetilabilir mi; turetilebiliyorsa bunun klasik homojen geri beslemeye aktarilmasi hangi kontrollu yaklasim altinda mumkundur?",
+ "relation_to_S1": "PREREQUISITE (S1'in yerine gecmez, onunu acar)",
+ "required_method_choices": [
+  "hangi kuantum durumunun secildigi (adiabatik vakum / sikistirilmis durum) ve gerekcesi",
+  "renormalizasyon semasi ve subtraction noktasi",
+  "klasiklestirme kriteri (ornegin <psi^2>_ren'in homojen alana esitlenmesi icin kosullar)",
+  "yaklasim kontrolu: kuantum duzeltmenin klasik terimlere orani ve gecerlilik penceresi"
+ ],
+ "schema": "ptum.o46/v1.0",
+ "why_now": "S1'in onkosulu (psi tohumunun kaynagi) karsilanmadigi icin S1 dogrudan baslatilamaz. O4.5'in S1 gerekcesi 'mevcut donmus altyapi' idi; O4.6 bu gerekcenin eksik bacagini gosterir: tohumun kendisi turetIlmemistir."
+}

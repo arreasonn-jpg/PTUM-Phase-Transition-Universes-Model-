@@ -1,0 +1,51 @@
+{
+ "all_psi_terms_odd": true,
+ "all_zero_residuals_exact": true,
+ "definition": {
+  "f_psi": "m_eff^2(Phi)*psi + lambda_psi*psi^3",
+  "gradient_term": "-k^2/a^2 * psi",
+  "phi_backreaction_source": "0.5*d(m_eff^2)/dPhi * psi^2",
+  "phi_cross_term": "alpha*m_psi^2/E_th^2 * Phi * psi^2"
+ },
+ "f_at_psi_zero": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "f_at_psi_zero_max": 0.0,
+ "generated_utc": "2026-12-29T13:18:01Z",
+ "gradient_at_psi_zero": 0.0,
+ "invariant_subspace_argument": [
+  "Homojen denklemde butun terimler psi'nin TEK kuvvetlerini icerir: f(-psi) = -f(psi).",
+  "psi = psi_dot = 0 konuldugunda psi_ddot = -(3H*0) - 0 - 0 = 0; tum ust turevler de sifirdir.",
+  "Katsayilar (m_eff^2(Phi(t)), H(t)) sonlu ve Lipschitz ise Picard-Lindeloef teklik teoremi psi(t) == 0 verir.",
+  "Uzaysal denklemde -grad^2(0) = 0 ve Phi kaynagi <psi^2>_V = 0 oldugundan sonuc uzaysal dinamige de tasinir.",
+  "Phi denklemindeki butun psi-bagimli terimler psi^2 (cift) oldugundan psi == 0'da kaynak sifirdir."
+ ],
+ "is_special_solution_only": false,
+ "lambda_psi": 0.1,
+ "m2_samples": [
+  -1.0,
+  -0.25,
+  0.7
+ ],
+ "max_asymmetry_relative": 0.0,
+ "max_asymmetry_residual": 0.0,
+ "phi_cross_at_psi_zero": 0.0,
+ "phi_source_at_psi_zero": 0.0,
+ "psi_samples": [
+  0.0,
+  1e-18,
+  -1e-18,
+  0.3,
+  -0.3,
+  1.7,
+  -1.7,
+  5.0,
+  -5.0
+ ],
+ "purpose": "psi denkleminin ve geri tepme kaynaginin psi-paritesi (ODE cozumu DEGIL)",
+ "schema": "ptum.o46/v1.0",
+ "scope_note": "Bu bir cebirsel/parite sonucudur; ODE cozumu, parametre taramasi veya fiziksel simulasyon yapilmamistir.",
+ "verdict": "psi = 0, tam klasik alan dinamiginde KAYNAKSIZ bir DEGISMEZ ALTUZAYDIR"
+}

@@ -1,0 +1,41 @@
+{
+ "components": [
+  {
+   "basis": "28/28 capa + token dogrulandi",
+   "component": "kaynak denklemi capalari",
+   "score": 1.0,
+   "weight": 0.3
+  },
+  {
+   "basis": "5/5 denklem denetimi gecti",
+   "component": "denklem parite denetimi",
+   "score": 1.0,
+   "weight": 0.2
+  },
+  {
+   "basis": "9/9 karar kontrolu",
+   "component": "provenance",
+   "score": 1.0,
+   "weight": 0.15
+  },
+  {
+   "basis": "25/25 iddia kaynak satiri tasiyor",
+   "component": "kanit defteri kaynak kapsami",
+   "score": 1.0,
+   "weight": 0.15
+  },
+  {
+   "basis": "3 PRESENT, 1 PARTIAL, 6 MISSING_INPUT (toplam 10)",
+   "component": "fiziksel girdi tamligi",
+   "score": 0.35,
+   "weight": 0.2
+  }
+ ],
+ "definition": "Yalnizca MUHENDISLIK ve NUMERIK DOGRULAMA olgunlugu. PTUM teorisinin dogruluguna veya fiziksel gercekligine dair bir puan DEGILDIR.",
+ "engineering_maturity_pct": 87.0,
+ "generated_utc": "2026-12-29T13:18:01Z",
+ "missing_input_count": 6,
+ "physical_input_completeness_pct": 35.0,
+ "schema": "ptum.o46/v1.0",
+ "warning": "Fiziksel girdi tamligi dusuktur; yuksek muhendislik yuzdesi bilimsel icerik boslugunu gizlemez ve oyle okunmamalidir."
+}

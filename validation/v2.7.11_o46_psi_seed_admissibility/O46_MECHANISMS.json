@@ -1,0 +1,273 @@
+{
+ "aggregate": {
+  "amplifiers_only": [
+   "B2",
+   "C3"
+  ],
+  "conditional_in_eft": [
+   "D1",
+   "E1"
+  ],
+  "extension_routes": [
+   "D2",
+   "E2"
+  ],
+  "instability_present_in_model": true,
+  "label_meaning": "etiket, mekanizmanin KAYNAK rolunu siniflandirir; 'presence' alani mekanizmanin nerede yasadigini soyler",
+  "not_in_model": [
+   "C1",
+   "C2",
+   "C4",
+   "D2",
+   "E2"
+  ],
+  "present_in_canonical_model": 5,
+  "present_in_canonical_model_as_amplifier": [
+   "B2"
+  ],
+  "present_in_canonical_model_as_source": 0,
+  "verdict": "Kanonik modelde psi'yi sifirdan cikaran HICBIR kaynak mekanizmasi yoktur. Kararsizlik (B2, C3) yalnizca yumsaltec; kaynak rolundeki tum yollar ya belirtilmemis (C4, D1, E1) ya da model uzantisi (D2, E2) gerektirir."
+ },
+ "counts": {
+  "MATHEMATICALLY_ALLOWED_BUT_NOT_SPECIFIED": 5,
+  "NOT_A_SOURCE_MECHANISM": 5,
+  "PRESENT_IN_CANONICAL_MODEL": 0,
+  "REQUIRES_MODEL_EXTENSION": 2,
+  "UNRESOLVED": 1
+ },
+ "generated_utc": "2026-12-29T13:18:01Z",
+ "labels": [
+  "PRESENT_IN_CANONICAL_MODEL",
+  "MATHEMATICALLY_ALLOWED_BUT_NOT_SPECIFIED",
+  "REQUIRES_MODEL_EXTENSION",
+  "NOT_A_SOURCE_MECHANISM",
+  "UNRESOLVED"
+ ],
+ "mechanisms": [
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S07",
+    "O46-S09",
+    "parity_probe"
+   ],
+   "finding": "Homojen psi denkleminin butun terimleri psi-tek: ddot psi, 3H dot psi, m_eff^2 psi, lambda_psi psi^3. psi=0'da her terim sifirdir; psi-bagimsiz bir toplama terimi (kaynak) YOKTUR.",
+   "group": "A. Klasik homojen kaynak",
+   "id": "A1",
+   "label": "NOT_A_SOURCE_MECHANISM",
+   "limitations": "Denklem metni ve katsayilarin sonlulugu varsayilir.",
+   "name": "Homojen psi denkleminde psi=0'da sifir olmayan kaynak",
+   "presence": "IN_MODEL",
+   "presence_note": "denklem yapisi: psi-bagimsiz terim yok",
+   "role": "NONE"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S05",
+    "O46-S06",
+    "O46-S07"
+   ],
+   "finding": "Capraz etkilesim -(alpha m_psi^2/E_th^2) Phi^2 psi^2 ve capraz terim alpha m_psi^2/E_th^2 Phi psi^2 psi'de CUFTUR; psi=0'da turev ve kaynak sifirdir. Phi'nin serbest evrimi psi=0'i kirmaz; yalnizca m_eff^2(Phi(t)) katsayisini degistirir.",
+   "group": "A. Klasik homojen kaynak",
+   "id": "A2",
+   "label": "NOT_A_SOURCE_MECHANISM",
+   "limitations": "Bant ici/outside ayrimi icin bkz. S10; katsayinin isareti sinyal uretmez.",
+   "name": "Phi dinamigi tek basina psi=0 cozumunu terk ettirebilir mi?",
+   "presence": "IN_MODEL",
+   "presence_note": "capraz etkilesim psi^2 ile cift",
+   "role": "NONE"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S07",
+    "O46-S09",
+    "parity_probe"
+   ],
+   "finding": "Hayir. psi=0 tam cozumdur ve Picard-Lindeloef tekligi nedeniyle ayni baslangic verisinden baska cozum yoktur; psi(t) == 0.",
+   "group": "A. Klasik homojen kaynak",
+   "id": "A3",
+   "label": "NOT_A_SOURCE_MECHANISM",
+   "limitations": "Teklik, katsayilarin sonlu/Lipschitz olmasina baglidir (FRW'de H(t) sonlu).",
+   "name": "psi = psi_dot = 0 baslangicindan klasik deterministik evrim psi != 0 uretebilir mi?",
+   "presence": "IN_MODEL",
+   "presence_note": "teklik argumani gecerli",
+   "role": "NONE"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S23",
+    "O46-S24",
+    "parity_probe"
+   ],
+   "finding": "-grad^2 psi terimi psi'de lineerdir; psi == 0 icin sifirdir. Lattice denkleminde psi'yi sifirdan cikaran psi-bagimsiz bir terim yoktur; Phi kaynagi <psi^2>_V de psi == 0'da sifirdir.",
+   "group": "B. Klasik uzaysal perturbasyonlar",
+   "id": "B1",
+   "label": "NOT_A_SOURCE_MECHANISM",
+   "limitations": "Yalnizca yazili klasik kesim (truncation) icin gecerlidir.",
+   "name": "Uzaysal gradyanlar psi=0 arka planinda bagimsiz kaynak olusturur mu?",
+   "presence": "IN_MODEL",
+   "presence_note": "gradyan terimi psi'de lineer",
+   "role": "NONE"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S10",
+    "O46-S12",
+    "O46-S13"
+   ],
+   "finding": "Tachyonic kararsizlik (k/a < mu) VERILI bir perturbasyonun genligini buyutur; sifir perturbasyonu sifirdan cikarmaz. Kararsizlik bir YUMSALTEC (amplifier), kaynak degildir.",
+   "group": "B. Klasik uzaysal perturbasyonlar",
+   "id": "B2",
+   "label": "NOT_A_SOURCE_MECHANISM",
+   "limitations": "Buyume orani sqrt(mu^2 - k^2/a^2) yaklasik ifadedir (H << mu).",
+   "name": "Sifir baslangicli perturbasyonlar kaynak olmadan gelisebilir mi?",
+   "presence": "IN_MODEL",
+   "presence_note": "tachyonic bant yazili; yumsaltec rolunde",
+   "role": "AMPLIFIER"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S14",
+    "O46-S15",
+    "parity_probe"
+   ],
+   "finding": "Vakum durumunda <psi> = 0 iken <psi^2> = integral |u_k|^2 dk / (2 pi)^3 genel olarak SIFIR DEGILDIR. Birinci nicelik klasik homojen alan beklentisidir; ikincisi iki-nokta fonksiyonudur. Ikisi ozdes degildir.",
+   "group": "C. Kuantum vakum dalgalanmalari",
+   "id": "C1",
+   "label": "MATHEMATICALLY_ALLOWED_BUT_NOT_SPECIFIED",
+   "limitations": "<psi^2> renormalize edilmeden sonlu degildir.",
+   "name": "<psi> = 0 ile <psi^2> = 0 ifadelerinin ayrilmasi",
+   "presence": "NOT_IN_MODEL",
+   "presence_note": "vakum durumu yalnizca lineer mod duzeyinde tanimli",
+   "role": "NONE"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S14",
+    "O46-S25",
+    "O46-S26"
+   ],
+   "finding": "HAYIR. Varyans bir istatistiksel genisliktir; homojen bir klasik alan degeri degildir. Esitleme icin ayri bir ortalama-alan/klasiklestirme varsayimi gerekir; model bunu tanimlamaz.",
+   "group": "C. Kuantum vakum dalgalanmalari",
+   "id": "C2",
+   "label": "MATHEMATICALLY_ALLOWED_BUT_NOT_SPECIFIED",
+   "limitations": "Kuantum-klasik gecis recetesi modelde yok.",
+   "name": "Vakum varyansi klasik homojen tohum ile ozdes mi?",
+   "presence": "NOT_IN_MODEL",
+   "presence_note": "klasiklestirme haritasi yok",
+   "role": "NONE"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S14",
+    "O46-S15",
+    "O46-S25",
+    "O46-S27"
+   ],
+   "finding": "Lineer duzeyde bir vakum secimi (birinci mertebe WKB, Wronskian = i) yazilmistir; ancak <psi^2>'nin renormalizasyonu, vakum cikarmasi, counterterm'ler ve geri tepme dahil edilmemistir. Lattice baslaticisi kendi beyaniyla 'bare WKB Gaussian' ornekleri uretir ve 'fiziksel kuantum tahmini' degildir.",
+   "group": "C. Kuantum vakum dalgalanmalari",
+   "id": "C3",
+   "label": "MATHEMATICALLY_ALLOWED_BUT_NOT_SPECIFIED",
+   "limitations": "Model kendi icinde bu adimlari kapsam disi birakir.",
+   "name": "Kuantum modlarin buyumesi icin gerekli durum/renormalizasyon bilgileri",
+   "presence": "PARTIAL_IN_MODEL",
+   "presence_note": "WKB vakum var; renormalizasyon ve geri tepme yok",
+   "role": "AMPLIFIER"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S22",
+    "O46-S25",
+    "O46-S27"
+   ],
+   "finding": "Gerekli formalizm (stokastik enflasyon / Kadanoff-Baym / in-in ortalama alan) ve klasik etkin tohum tanimi modelde YOKTUR. Bu, sonraki arastirma sorusunun cekirdegidir.",
+   "group": "C. Kuantum vakum dalgalanmalari",
+   "id": "C4",
+   "label": "UNRESOLVED",
+   "limitations": "Bu paket bu formalizmi kurmaz (yeni fizik yasagi).",
+   "name": "Varyanstan klasik alan beklentisine / etkin geri tepmeye gecis formalizmi",
+   "presence": "NOT_IN_MODEL",
+   "presence_note": "gerekli formalizm yazili degil",
+   "role": "SOURCE"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S16",
+    "O46-S17",
+    "O46-S18"
+   ],
+   "finding": "Skaler kesimde Z2 tamdir; boyut-5 fermiyon-Higgs operatoru (C_f != 0) Z2'yi acikca kirar ve V_bias = -eps_bias psi lineer terimini mumkun kilar. Ancak renormalize vakum bias'i, isareti ve buyuklugu BELIRTILMEMISTIR; |eps_bias| < eps_crit yalnizca bir ust sinirdir.",
+   "group": "D. Acik simetri kirilmasi / dis kaynak",
+   "id": "D1",
+   "label": "MATHEMATICALLY_ALLOWED_BUT_NOT_SPECIFIED",
+   "limitations": "Operator, kirmis faz Higgs VEV'i ve SM alanlari gerektirir; ayrica duyuru zamani (discharge) olceginde gecerli oldugu gosterilmemistir.",
+   "name": "Potansiyelde psi -> -psi simetrisini kiran terim",
+   "presence": "CONDITIONAL_IN_EFT",
+   "presence_note": "boyut-5 operator EFT'de yazili; bias degeri yok",
+   "role": "SOURCE"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S02",
+    "O46-S04",
+    "O46-S07"
+   ],
+   "finding": "Kanonik L_PTUM^(0) icinde lineer psi terimi veya psi-bagimsiz kaynak YOKTUR. Boyle bir terim eklemek modelin dogrulanmasi degil, YENI MODEL UZANTISIDIR.",
+   "group": "D. Acik simetri kirilmasi / dis kaynak",
+   "id": "D2",
+   "label": "REQUIRES_MODEL_EXTENSION",
+   "limitations": "Uzanti eklenirse yeni on-kayit ve yeni dogrulama gerekir.",
+   "name": "Eylemde lineer psi kaynagi veya Phi'ye bagli bagimsiz kaynak terimi",
+   "presence": "NOT_IN_MODEL",
+   "presence_note": "kanonik Lagranjiyende boyle bir terim yok",
+   "role": "SOURCE"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S19",
+    "O46-S20",
+    "O46-S21"
+   ],
+   "finding": "Delta V_T(psi) sup Sum_f y^eff Delta_T<fbar f> psi kosullu bir tek-ilmek ideal-gaz tahminidir; kirmis elektrozayif faz, dengede fermiyon banyosu ve sabit Higgs VEV'i gerektirir. Kaynak metin bunun 'PTUM bias veya duvar omrunun tahmini OLMADIGINI' acikca soyler.",
+   "group": "E. Isil, stokastik ve cevresel kaynaklar",
+   "id": "E1",
+   "label": "MATHEMATICALLY_ALLOWED_BUT_NOT_SPECIFIED",
+   "limitations": "Gauge/QCD duzeltmeleri, termal kutleler, kimyasal potansiyel ve dengesizlik dislanmistir.",
+   "name": "Termal fermiyon kondensati kaynakli lineer terim",
+   "presence": "CONDITIONAL_IN_EFT",
+   "presence_note": "kosullu tek-ilmek tahmini var; tahmin degil",
+   "role": "SOURCE"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "evidence": [
+    "O46-S02",
+    "O46-S04",
+    "O46-S27"
+   ],
+   "finding": "Kanonik eylemde Langevin/stokastik terim, hafiza cekirdegi veya cevresel banyo YOKTUR. Boyle bir terim eklemek model uzantisidir.",
+   "group": "E. Isil, stokastik ve cevresel kaynaklar",
+   "id": "E2",
+   "label": "REQUIRES_MODEL_EXTENSION",
+   "limitations": "Bu paket boyle bir terim eklemez.",
+   "name": "Stokastik gurultu / dissipasyon / parcacik banyosu terimi",
+   "presence": "NOT_IN_MODEL",
+   "presence_note": "gurultu/banyo terimi yok",
+   "role": "SOURCE"
+  }
+ ],
+ "n_mechanisms": 13,
+ "purpose": "psi uretim mekanizmalarinin bes etiketle siniflandirilmasi",
+ "schema": "ptum.o46/v1.0"
+}

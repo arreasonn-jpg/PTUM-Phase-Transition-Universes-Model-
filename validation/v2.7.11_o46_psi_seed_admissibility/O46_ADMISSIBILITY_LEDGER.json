@@ -1,0 +1,403 @@
+{
+ "arm_link": "bkz. O46_ARM_SCOPE.json",
+ "claims": [
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Sektor ayrisimi yazildigi gibi alinir"
+   ],
+   "evidence": "ANALITIK (kaynak metni)",
+   "id": "O46-L01",
+   "label": "MP",
+   "limitations": [
+    "Etkilesim terimleri sektorler arasi dagitilmistir"
+   ],
+   "source": "main.tex:440-446",
+   "statement": "L_PTUM^(0) dort sektorden olusur: fuel + activation + DM + DE"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Isaret konvansiyonu (-,+,+,+)"
+   ],
+   "evidence": "ANALITIK (kaynak metni)",
+   "id": "O46-L02",
+   "label": "MP",
+   "limitations": [
+    "Yalnizca skaler kesim"
+   ],
+   "source": "main.tex:355-359",
+   "statement": "Aktivasyon Lagranjiyeni: -(1/2)(d psi)^2 - (m_psi^2/2)(alpha Phi^2/E_th^2 - 1) psi^2 - (lambda_psi/4) psi^4"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "E_th ve alpha sabit"
+   ],
+   "evidence": "ANALITIK (tanim)",
+   "id": "O46-L03",
+   "label": "MP",
+   "limitations": [
+    "Esik kosulu efektif kriter"
+   ],
+   "source": "main.tex:363-364",
+   "statement": "m_eff^2(Phi) = m_psi^2 (alpha Phi^2/E_th^2 - 1); isaret degisimi |Phi| = Phi_c'de"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "Katsayilar sonlu"
+   ],
+   "evidence": "ANALITIK (terim-parite denetimi + metin)",
+   "id": "O46-L04",
+   "label": "MP",
+   "limitations": [
+    "Homojen altuzay; uzaysal genelleme L05'te"
+   ],
+   "source": "main.tex:418-422",
+   "statement": "Homojen psi denkleminin her terimi psi-tek: ddot psi + 3H dot psi + m_eff^2 psi + lambda_psi psi^3 = 0 => psi=0 tam cozum"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "Yazili klasik kesim"
+   ],
+   "evidence": "ANALITIK (terim-parite denetimi)",
+   "id": "O46-L05",
+   "label": "MP",
+   "limitations": [
+    "Phi homojen tutulur"
+   ],
+   "source": "main.tex:5175-5178",
+   "statement": "Uzaysal denklemde psi=0 degismezdir: -grad^2(0)=0, tum terimler psi-tek"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "<psi^2>_V duz hacim ortalamasi"
+   ],
+   "evidence": "ANALITIK (terim-parite denetimi)",
+   "id": "O46-L06",
+   "label": "MP",
+   "limitations": [
+    "Homojen Phi"
+   ],
+   "source": "main.tex:412-416; 5179-5182",
+   "statement": "Phi denklemindeki psi-bagimli terimler psi^2 (cift); psi=0'da geri tepme kaynagi sifir"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Katsayilar Lipschitz"
+   ],
+   "evidence": "ANALITIK (teklik argumani + parite)",
+   "id": "O46-L07",
+   "label": "MP",
+   "limitations": [
+    "Kuantum duzeyi kapsamaz"
+   ],
+   "source": "main.tex:718-720",
+   "statement": "psi=0 yalnizca homojen ozel cozum degil, tam klasik dinamiğin DEGISMEZ ALTUZAYIDIR"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Skaler kesim"
+   ],
+   "evidence": "ANALITIK (kaynak metni)",
+   "id": "O46-L08",
+   "label": "MP",
+   "limitations": [
+    "Tam EFT'de kirilabilir"
+   ],
+   "source": "main.tex:1085-1087",
+   "statement": "Skaler kesimde psi -> -psi (Z2) tam simetri"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "SM alanlari donusmez"
+   ],
+   "evidence": "ANALITIK (kaynak metni)",
+   "id": "O46-L09",
+   "label": "AD",
+   "limitations": [
+    "Kirmis faz baglami"
+   ],
+   "source": "main.tex:1085-1087",
+   "statement": "Z2, C_f != 0 boyut-5 fermiyon-Higgs operatoru ile acikca kirilir"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "Statik, yari-duz uzay"
+   ],
+   "evidence": "ANALITIK (kaynak metni + turev)",
+   "id": "O46-L10",
+   "label": "AD",
+   "limitations": [
+    "eps_bias degeri verilmemis"
+   ],
+   "source": "main.tex:1196-1201",
+   "statement": "V_bias = -eps_bias psi lineer terimi psi=0'i duragan olmaktan cikarir; |eps_bias| < eps_crit iki minimum kosulu"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "Metin kendi sinirini bildirir"
+   ],
+   "evidence": "KAYNAK BEYANI",
+   "id": "O46-L11",
+   "label": "UNRESOLVED",
+   "limitations": [
+    "Wilson katsayilari yok"
+   ],
+   "source": "main.tex:1147-1153, 1283-1290",
+   "statement": "Renormalize vakum bias'i, isareti ve buyuklugu belirtilmemistir; kaynak gucu hesaplanamaz"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "Kirmis elektrozayif faz",
+    "Dengede serbest Dirac gazi",
+    "Sabit v_H"
+   ],
+   "evidence": "ANALITIK (kosullu turetim)",
+   "id": "O46-L12",
+   "label": "AD",
+   "limitations": [
+    "Gauge/QCD, termal kutle, kimyasal potansiyel dislanmis"
+   ],
+   "source": "main.tex:1315-1318",
+   "statement": "Termal lineer terim Delta V_T sup Sum y^eff Delta_T<fbar f> psi kosullu tek-ilmek ideal-gaz tahminidir"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Beyan oldugu gibi alinir"
+   ],
+   "evidence": "KAYNAK BEYANI",
+   "id": "O46-L13",
+   "label": "MP",
+   "limitations": [
+    "-"
+   ],
+   "source": "main.tex:1333-1335",
+   "statement": "Kaynak metin termal bias'in 'PTUM bias veya duvar omrunun tahmini OLMADIGINI' belirtir"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "Yazili eylem tamdir"
+   ],
+   "evidence": "ANALITIK (Lagranjiyen icerigi)",
+   "id": "O46-L14",
+   "label": "MP",
+   "limitations": [
+    "EFT ustu dolayli etkiler kapsam disi"
+   ],
+   "source": "main.tex:353-359, 440-446",
+   "statement": "Kanonik eylemde stokastik gurultu, hafiza cekirdegi veya cevresel banyo terimi YOKTUR"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "Adyabatikite toleransi saglanir"
+   ],
+   "evidence": "ANALITIK (kaynak metni)",
+   "id": "O46-L15",
+   "label": "AD",
+   "limitations": [
+    "Yalnizca lineer mod; geri tepme yok"
+   ],
+   "source": "main.tex:748-760",
+   "statement": "Lineer duzeyde bir vakum secimi tanimlidir: birinci mertebe WKB + Wronskian = i"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "Serbest mod acilimi"
+   ],
+   "evidence": "MATEMATIK (tanim + mod acilimi)",
+   "id": "O46-L16",
+   "label": "MP",
+   "limitations": [
+    "<psi^2> renormalize edilmeden sonlu degil"
+   ],
+   "source": "main.tex:748-760",
+   "statement": "<psi> = 0 iken <psi^2> genel olarak sifir degildir; iki nicelik ozdes degildir"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "Metin kendi sinirini bildirir"
+   ],
+   "evidence": "KAYNAK BEYANI (kapsam disi)",
+   "id": "O46-L17",
+   "label": "UNRESOLVED",
+   "limitations": [
+    "Yeni formalizm gerektirir"
+   ],
+   "source": "main.tex:5251-5260",
+   "statement": "Varyanstan klasik etkin tohuma gecis haritasi (renormalizasyon + klasiklestirme) modelde TANIMLI DEGIL"
+  },
+  {
+   "arm_scope": "CONTROL",
+   "assumptions": [
+    "Beyan oldugu gibi alinir"
+   ],
+   "evidence": "KAYNAK BEYANI",
+   "id": "O46-L18",
+   "label": "MP",
+   "limitations": [
+    "UV-kesim bagimliligi kayitta"
+   ],
+   "source": "main.tex:5251-5260",
+   "statement": "Lattice baslatici 'bare WKB Gaussian' ornekleri uretir; 'renormalized quantum-seeded waterfall' ve 'fiziksel kuantum tahmini' degildir"
+  },
+  {
+   "arm_scope": "PRIMARY",
+   "assumptions": [
+    "Bayrak guvenilir"
+   ],
+   "evidence": "ARTEFAKT BEYANI",
+   "id": "O46-L19",
+   "label": "MP",
+   "limitations": [
+    "Kosuya ozgu"
+   ],
+   "source": "main.tex:877-880",
+   "statement": "Artifact bayragi quantum_vacuum_seeded=false; sifir-tohum satirlari klasik degismez kontroldur"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "H << mu yaklasik"
+   ],
+   "evidence": "ANALITIK (lineer teori)",
+   "id": "O46-L20",
+   "label": "MP",
+   "limitations": [
+    "Lineer rejim; dogrusal olmayan akibet kapsam disi"
+   ],
+   "source": "main.tex:644-645; 718-720",
+   "statement": "Tachyonic kararsizlik verili perturbasyonu buyutur; sifir perturbasyonu sifirdan cikarmaz (yumsaltec, kaynak degil)"
+  },
+  {
+   "arm_scope": "PRIMARY",
+   "assumptions": [
+    "v1.0 metni degismedi"
+   ],
+   "evidence": "ON-KAYIT BEYANI",
+   "id": "O46-L21",
+   "label": "MP",
+   "limitations": [
+    "Dondurulmus; degistirilmedi"
+   ],
+   "source": "validation/v2.7.1_inventory_audit/P01_PREREGISTRATION_v1.0.json:preregistration.research_question",
+   "statement": "P01 v1.0 birincil kolu 'exact classical invariant point (psi=0, psi_dot=0)' olarak tanimlar"
+  },
+  {
+   "arm_scope": "CONTROL",
+   "assumptions": [
+    "O4.5 degerleri dondurulmus"
+   ],
+   "evidence": "SALT-OKUNUR DOGRULAMA",
+   "id": "O46-L22",
+   "label": "MP",
+   "limitations": [
+    "Esdegerlik ayri bir arastirma sorusudur"
+   ],
+   "source": "validation/v2.7.10_o45_scientific_closure/O45_ARMS.json",
+   "statement": "Kontrol kolu (g=1, psi_0/psi_min=0.141067) bir baslangic kosuludur; birincil kola fiziksel esdegerligi kanitlanmamistir"
+  },
+  {
+   "arm_scope": "CONTROL",
+   "assumptions": [
+    "Tohum elle verilmis"
+   ],
+   "evidence": "KAPSAM KURALI",
+   "id": "O46-L23",
+   "label": "MP",
+   "limitations": [
+    "-"
+   ],
+   "source": "validation/v2.7.10_o45_scientific_closure/O45_ARMS.json; main.tex:885-900",
+   "statement": "Kontrol kolu psi uretim mekanizmasinin kaniti olarak kullanilamaz"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Kanonik eylem tamdir",
+    "Ek varsayim eklenmemistir"
+   ],
+   "evidence": "ANALITIK SENTEZ (L04,L05,L07,L14,L17,L20,L23)",
+   "id": "O46-L24",
+   "label": "AD",
+   "limitations": [
+    "'Uretilemez' seklinde bir olanaksizlik iddiasi degildir"
+   ],
+   "source": "bu paket: O46_S1_ONKOSUL (turetilmis karar)",
+   "statement": "S1 onkosulu: kanonik modelde psi tohumu ureten mekanizma yoktur => NOT_ADMISSIBLE_IN_CURRENT_MODEL"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "MISSING_INPUT listesi tanimli"
+   ],
+   "evidence": "ACIK SORU",
+   "id": "O46-L25",
+   "label": "UNRESOLVED",
+   "limitations": [
+    "Bu pakette calisilmadi"
+   ],
+   "source": "bu paket: O46_NEXT_QUESTION",
+   "statement": "Sonraki arastirma sorusu: psi icin sifir olmayan kuantum varyansi/klasik etkin tohum turetimi"
+  }
+ ],
+ "decision_link": "NOT_ADMISSIBLE_IN_CURRENT_MODEL",
+ "generated_utc": "2026-12-29T13:18:01Z",
+ "ids_unique": true,
+ "label_counts": {
+  "ANALYTICALLY_DERIVED": 5,
+  "CONDITIONALLY_SUPPORTED": 0,
+  "MATHEMATICALLY_PROVEN": 17,
+  "NUMERICALLY_REPRODUCED": 0,
+  "RETRACTED": 0,
+  "UNRESOLVED": 3
+ },
+ "mechanism_counts": {
+  "MATHEMATICALLY_ALLOWED_BUT_NOT_SPECIFIED": 5,
+  "NOT_A_SOURCE_MECHANISM": 5,
+  "PRESENT_IN_CANONICAL_MODEL": 0,
+  "REQUIRES_MODEL_EXTENSION": 2,
+  "UNRESOLVED": 1
+ },
+ "mechanism_ids": [
+  "A1",
+  "A2",
+  "A3",
+  "B1",
+  "B2",
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "D1",
+  "D2",
+  "E1",
+  "E2"
+ ],
+ "mechanisms_present_in_canonical_model": 5,
+ "n_claims": 25,
+ "purpose": "O4.6'nin kendi kanit defteri (O4.5'in 45 iddiasi DEGISTIRILMEZ)",
+ "relation_to_o45": "O4.5 defteri (45 iddia) salt-okunur kaldi; bu defter yalnizca yeni sorunun (psi tohumu) iddialarini tasir.",
+ "schema": "ptum.o46/v1.0",
+ "scope_of_claims": {
+  "BOTH": 9,
+  "CONTROL": 3,
+  "DENKLEM_DUZEYI": 11,
+  "PRIMARY": 2
+ },
+ "source_mechanisms_in_canonical_model": 0
+}

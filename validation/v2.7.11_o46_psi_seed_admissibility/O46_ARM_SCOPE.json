@@ -1,0 +1,92 @@
+{
+ "all_checks_pass": true,
+ "checks": {
+  "control_R_Q_frozen": true,
+  "control_g_one": true,
+  "control_not_equivalent": true,
+  "control_ratio_frozen": true,
+  "primary_D_zero": true,
+  "primary_Q_zero": true,
+  "primary_R_Q_undefined": true,
+  "primary_no_production": true,
+  "primary_psi_zero": true
+ },
+ "control_arm_statement": "psi_0 != 0 bir baslangic kosuludur; psi = 0 koluyla ayni cozum degildir ve g -> 0 limitinde R_Q tanimsizlasir (0/0). Kontrol kolu, birincil kolun perturbatif genislemesi DEGILDIR: psi_0/psi_min = 0.1411 sonlu ve buyuktur.",
+ "generated_utc": "2026-12-29T13:18:01Z",
+ "o45_arm_scope_counts": {
+  "BOTH": 5,
+  "CONTROL": 7,
+  "PRIMARY": 0
+ },
+ "o45_n_rows": 12,
+ "primary_arm_statement": "psi hic tohumlanmaz; klasik denklemin tek cozumu psi(t) = 0'dir. Dolayisiyla Q = 0, D = 0 ve R_Q = 0/0. Bu kolda 'psi uretimi' veya 'enerji aktarimi' KANITLANMAMISTIR; kanitlanacak bir sey de yoktur — soru klasik cercevede tanimsizdir.",
+ "purpose": "O4.5'in birincil/kontrol kol ayrimini salt-okunur yeniden dogrulama",
+ "rows": [
+  {
+   "control": 14106735979665.895,
+   "item": "psi_0",
+   "primary": 0.0,
+   "scope": "PRIMARY"
+  },
+  {
+   "control": 1.990000000000003e+25,
+   "item": "psi_dot_0",
+   "primary": 0.0,
+   "scope": "PRIMARY"
+  },
+  {
+   "control": 1.0,
+   "item": "g",
+   "primary": 0.0,
+   "scope": "CONTROL"
+  },
+  {
+   "control": 0.14106735979665894,
+   "item": "psi_0/psi_min",
+   "primary": 0.0,
+   "scope": "CONTROL"
+  },
+  {
+   "control": "tanimli (Q_defined=True)",
+   "item": "Q",
+   "primary": 0.0,
+   "scope": "PRIMARY"
+  },
+  {
+   "control": "tanimli",
+   "item": "D",
+   "primary": 0.0,
+   "scope": "PRIMARY"
+  },
+  {
+   "control": 0.006184314892897948,
+   "item": "R_Q(T_c)",
+   "primary": "TANIMSIZ (0/0)",
+   "scope": "CONTROL"
+  },
+  {
+   "control": "tohum elle verilmis; uretim kaniti DEGIL",
+   "item": "uretim kaniti",
+   "primary": "YOK",
+   "scope": "BOTH"
+  },
+  {
+   "control": "KANITLANMAMIS",
+   "item": "fiziksel esdegerlik",
+   "primary": "referans",
+   "scope": "BOTH"
+  }
+ ],
+ "rules": [
+  "Kontrol kolunun (g=1, psi_0/psi_min=0.141067) nicel sonuclari birincil kanonik kola TASINAMAZ.",
+  "Kontrol kolu bir psi URETIM MEKANIZMASI kaniti degildir: psi_0 bir baslangic kosuludur.",
+  "Kontrol kolu birincil kolun perturbatif genislemesi degildir (psi_0/psi_min sonlu).",
+  "Denklem duzeyi (BOTH) ifadeler her iki kolda gecerlidir cunku psi=0'da da ayni denklemler yazilir."
+ ],
+ "schema": "ptum.o46/v1.0",
+ "source": "validation/v2.7.10_o45_scientific_closure/O45_ARMS.json",
+ "source_frozen_values": {
+  "control_R_Q_T_c": 0.006184314892897948,
+  "control_psi_over_psi_min": 0.14106735979665894
+ }
+}
