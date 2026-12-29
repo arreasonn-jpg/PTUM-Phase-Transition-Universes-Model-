@@ -1,0 +1,79 @@
+{
+  "generated_utc": "2026-12-29T07:38:06.469144+00:00",
+  "no_import_of_previous_modules": true,
+  "numpy": "2.4.6",
+  "prereg_sha256_now": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+  "prereg_unchanged": true,
+  "python": "3.11.2",
+  "raw_files": [
+    {
+      "bytes": 9089,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O441_BRANCHES.json",
+      "sha256": "e0d8db64fc8683cb71375a16233e9a19d56d85307076d0b9ebc46c500de87cdb"
+    },
+    {
+      "bytes": 8340,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O441_CLAIMS.json",
+      "sha256": "c8bf3d900a98fb21d405b5e30b0b3505acfd172c2d884d00b310d7e881acba84"
+    },
+    {
+      "bytes": 13268,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O441_ENERGY.json",
+      "sha256": "2a237c4a873162754a0fb354d9fcd693dbedbf68fc9b71005a51178bd249615d"
+    },
+    {
+      "bytes": 4520,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O441_GRONWALL.json",
+      "sha256": "474fd1bef5b4066746eaa11af8c3aff83513d7ac982f221cc433040b1b971b50"
+    },
+    {
+      "bytes": 48200,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O441_ROWS.json",
+      "sha256": "4811c2923879d2abcce4212767233c18461dd71788d47fc1bb31fd5767b12340"
+    },
+    {
+      "bytes": 3350,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O44_A_DAMPING.json",
+      "sha256": "071450ab5ac07a203839d82aadd4058aff49944a423ed9ef6c4c6012a48d0080"
+    },
+    {
+      "bytes": 5770,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O44_CLAIMS.json",
+      "sha256": "cc2d55b952b0774189c9651e5f152d43ec1ebe23c75937f05a89b49e8cc4275f"
+    },
+    {
+      "bytes": 4432,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O44_ENERGY.json",
+      "sha256": "5d17eb85100b2e2b616b6fc843f4debc865d8c1ee45976c2e8145048ecc28846"
+    },
+    {
+      "bytes": 22761,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O44_METHODS.json",
+      "sha256": "1284b3fa5e86a501ca5bd6161c6ee3137216d5e634ac68dff04457c3146874aa"
+    },
+    {
+      "bytes": 41181,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O44_ROWS.json",
+      "sha256": "d9ae17810b8ef9dd3925456e4c1b8a112066bdb66b40e1730f1ace2ec8e53205"
+    }
+  ],
+  "readonly_inputs_match_frozen": true,
+  "readonly_inputs_untouched": {
+    "O441_BRANCHES.json": "e0d8db64fc8683cb71375a16233e9a19d56d85307076d0b9ebc46c500de87cdb",
+    "O441_CLAIMS.json": "c8bf3d900a98fb21d405b5e30b0b3505acfd172c2d884d00b310d7e881acba84",
+    "O441_ENERGY.json": "2a237c4a873162754a0fb354d9fcd693dbedbf68fc9b71005a51178bd249615d",
+    "O441_GRONWALL.json": "474fd1bef5b4066746eaa11af8c3aff83513d7ac982f221cc433040b1b971b50",
+    "O441_ROWS.json": "4811c2923879d2abcce4212767233c18461dd71788d47fc1bb31fd5767b12340",
+    "O44_A_DAMPING.json": "071450ab5ac07a203839d82aadd4058aff49944a423ed9ef6c4c6012a48d0080",
+    "O44_CLAIMS.json": "cc2d55b952b0774189c9651e5f152d43ec1ebe23c75937f05a89b49e8cc4275f",
+    "O44_ENERGY.json": "5d17eb85100b2e2b616b6fc843f4debc865d8c1ee45976c2e8145048ecc28846",
+    "O44_METHODS.json": "1284b3fa5e86a501ca5bd6161c6ee3137216d5e634ac68dff04457c3146874aa",
+    "O44_ROWS.json": "d9ae17810b8ef9dd3925456e4c1b8a112066bdb66b40e1730f1ace2ec8e53205"
+  },
+  "schema": "o442.invariance/1",
+  "scipy": "1.17.1",
+  "sim_sha256_expected": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9",
+  "sim_sha256_now": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9",
+  "sim_unchanged": true,
+  "sympy": "1.14.0"
+}

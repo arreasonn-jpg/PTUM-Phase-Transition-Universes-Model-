@@ -1,0 +1,539 @@
+{
+  "answer_net_transfer": {
+    "T_c_attractor": 0.006184314892897948,
+    "T_c_rest": -0.3913702978175839,
+    "T_full_attractor": 0.013116667859064934,
+    "reading": "Ayni fiziksel pencerede net aktarim, secilen tohum konvansiyonuna gore isaret degistirir; bu yuzden 'net aktarim kucuk' ifadesi tohumdan bagimsiz bir fiziksel sonuc degildir."
+  },
+  "by_init": {
+    "attractor": {
+      "H_0": 1283481274542.3342,
+      "Phi_0": 2.4254800362234025e+18,
+      "Phi_dot_0": -4.394028121998166e+30,
+      "R_Q_quasistatic_at_0": null,
+      "eps_H_0": 0.9883679720104153,
+      "half_kinetic_over_V_0": 0.4913264246434699,
+      "init": "attractor",
+      "linear_regime_marginal_note": "psi_0 = psi_min(Phi_ref) oldugu icin tohum tam tavanda baslar; kuvartik/kuadratik orani seyrek olarak 1'i asar, yani lineer tani sinirda gecerlidir (bu A/B genlik kapisinin bilinen ozelligidir)",
+      "m2_0": 2.010000000000023e+24,
+      "omega2_over_H2_at_0": -1.029839437895769,
+      "periods_in_T_c": 0.0,
+      "phi_end_T_c": -1.900300112171435e+17,
+      "phi_end_over_Phi_c_T_c": -0.07913085593900016,
+      "psi_amplitude_growth_T_c": 83.5056680541151,
+      "quartic_over_quadratic_max_T_c": 69.82050063730894,
+      "underdamped_at_0": false,
+      "windows": {
+        "T_c": {
+          "D_hubble": 9.192217134902243e+54,
+          "D_max": 1.5962848485221224e+68,
+          "H_end": 444792178887.4619,
+          "H_start": 1283481274542.3342,
+          "I_Q_absolute": 5.294484249035699e+53,
+          "I_Q_negative": -2.3630042978872115e+53,
+          "I_Q_net": 5.684756532612765e+52,
+          "I_Q_positive": 2.931479951148488e+53,
+          "Q_max": 1.1918933093908567e+67,
+          "Q_min": -1.3061169800308598e+66,
+          "Q_positive_fraction": 0.09822544363909022,
+          "R_Q": 0.006184314892897948,
+          "R_Q_abs": 0.05759746719790692,
+          "m2_end": -9.937383076383613e+25,
+          "m2_start": 2.010000000000023e+24,
+          "m2dot_end": 1.7178387362447993e+37,
+          "m2dot_start": -3.696050283085056e+38,
+          "n_samples": 4001,
+          "psi_end": 1177992412045022.5,
+          "psi_max_abs": 1177992412045022.5,
+          "t_end": 7.009292710108183e-13,
+          "t_start": 0.0
+        },
+        "T_full": {
+          "D_hubble": 2.4710362784127215e+168,
+          "D_max": 4.879427081252847e+181,
+          "H_end": 44246719818.30273,
+          "H_start": 1283481274542.3342,
+          "I_Q_absolute": 3.27368103256603e+166,
+          "I_Q_negative": -1.6252409701036517e+164,
+          "I_Q_net": 3.2411762131639575e+166,
+          "I_Q_positive": 3.257428622864994e+166,
+          "Q_max": 7.827720780156082e+179,
+          "Q_min": -1.241121101515022e+177,
+          "Q_positive_fraction": 0.4641339665083729,
+          "R_Q": 0.013116667859064934,
+          "R_Q_abs": 0.013248211129740636,
+          "m2_end": -9.994885415159643e+25,
+          "m2_start": 2.010000000000023e+24,
+          "m2dot_end": 4.201018379782921e+35,
+          "m2dot_start": -3.696050283085056e+38,
+          "n_samples": 4001,
+          "psi_end": 1.930435830635061e+72,
+          "psi_max_abs": 1.930435830635061e+72,
+          "t_end": 1.4177624100166706e-11,
+          "t_start": 0.0
+        }
+      }
+    },
+    "rest": {
+      "H_0": 1051001123563.5835,
+      "Phi_0": 2.425480036223402e+18,
+      "Phi_dot_0": 0.0,
+      "R_Q_quasistatic_at_0": null,
+      "eps_H_0": 0.0,
+      "half_kinetic_over_V_0": 0.0,
+      "init": "rest",
+      "linear_regime_marginal_note": "psi_0 = psi_min(Phi_ref) oldugu icin tohum tam tavanda baslar; kuvartik/kuadratik orani seyrek olarak 1'i asar, yani lineer tani sinirda gecerlidir (bu A/B genlik kapisinin bilinen ozelligidir)",
+      "m2_0": 2.0099999999999785e+24,
+      "omega2_over_H2_at_0": -0.43034231142617013,
+      "periods_in_T_c": 0.0,
+      "phi_end_T_c": 6.044548172417682e+17,
+      "phi_end_over_Phi_c_T_c": 0.25170249035105025,
+      "psi_amplitude_growth_T_c": 19.446152353629614,
+      "quartic_over_quadratic_max_T_c": 425.18860372402656,
+      "underdamped_at_0": false,
+      "windows": {
+        "T_c": {
+          "D_hubble": 5.842143158850781e+53,
+          "D_max": 9.774186651561607e+66,
+          "H_end": 600723217468.8367,
+          "H_start": 1051001123563.5835,
+          "I_Q_absolute": 2.286441307972391e+53,
+          "I_Q_negative": -2.286441307972391e+53,
+          "I_Q_net": -2.286441307972391e+53,
+          "I_Q_positive": 0.0,
+          "Q_max": 0.0,
+          "Q_min": -2.5405001400849037e+66,
+          "Q_positive_fraction": 0.0,
+          "R_Q": -0.3913702978175839,
+          "R_Q_abs": 0.3913702978175839,
+          "m2_end": -9.366458563510795e+25,
+          "m2_start": 2.0099999999999785e+24,
+          "m2dot_end": -6.751943111839683e+37,
+          "m2dot_start": 0.0,
+          "n_samples": 4001,
+          "psi_end": 274321737073011.5,
+          "psi_max_abs": 274321737073011.5,
+          "t_end": 7.009292710108183e-13,
+          "t_start": 0.0
+        },
+        "T_full": {
+          "D_hubble": 1.1168012672024132e+167,
+          "D_max": 2.203556375224834e+180,
+          "H_end": 45369313891.70566,
+          "H_start": 1051001123563.5835,
+          "I_Q_absolute": 1.0184136043501371e+165,
+          "I_Q_negative": -1.0184057035282482e+165,
+          "I_Q_net": -1.0183978027063597e+165,
+          "I_Q_positive": 7.90082188872251e+159,
+          "Q_max": 6.07850950632933e+172,
+          "Q_min": -1.125938010164509e+178,
+          "Q_positive_fraction": 0.4496375906023494,
+          "R_Q": -0.009118881152932839,
+          "R_Q_abs": 0.00911902264313563,
+          "m2_end": -9.99962190373756e+25,
+          "m2_start": 2.0099999999999785e+24,
+          "m2dot_end": -1.3717820935364294e+35,
+          "m2dot_start": 0.0,
+          "n_samples": 4001,
+          "psi_end": 4.0516290221570534e+71,
+          "psi_max_abs": 4.0516290221570534e+71,
+          "t_end": 1.4177624100166706e-11,
+          "t_start": 0.0
+        }
+      }
+    },
+    "slowroll": {
+      "H_0": 1353584473098.4736,
+      "Phi_0": 2.425480036223402e+18,
+      "Phi_dot_0": -5.087649973007353e+30,
+      "R_Q_quasistatic_at_0": null,
+      "eps_H_0": 1.1913401935855503,
+      "half_kinetic_over_V_0": 0.6586867189509259,
+      "init": "slowroll",
+      "linear_regime_marginal_note": "psi_0 = psi_min(Phi_ref) oldugu icin tohum tam tavanda baslar; kuvartik/kuadratik orani seyrek olarak 1'i asar, yani lineer tani sinirda gecerlidir (bu A/B genlik kapisinin bilinen ozelligidir)",
+      "m2_0": 2.0099999999999785e+24,
+      "omega2_over_H2_at_0": -1.152952759081164,
+      "periods_in_T_c": 0.0,
+      "phi_end_T_c": -2.912023248014286e+17,
+      "phi_end_over_Phi_c_T_c": -0.12126026339404308,
+      "psi_amplitude_growth_T_c": 94.09631469177032,
+      "quartic_over_quadratic_max_T_c": 2392.547055716143,
+      "underdamped_at_0": false,
+      "windows": {
+        "T_c": {
+          "D_hubble": 1.1447524459837908e+55,
+          "D_max": 1.9860015220795452e+68,
+          "H_end": 436035815827.2041,
+          "H_start": 1353584473098.4736,
+          "I_Q_absolute": 8.890335085880194e+53,
+          "I_Q_negative": -1.668573008551495e+53,
+          "I_Q_net": 5.553189068777204e+53,
+          "I_Q_positive": 7.221762077328699e+53,
+          "Q_max": 2.2138629918488004e+67,
+          "Q_min": -8.955878157280723e+65,
+          "Q_positive_fraction": 0.15096225943514122,
+          "R_Q": 0.0485099559145719,
+          "R_Q_abs": 0.07766163869813716,
+          "m2_end": -9.852959485216074e+25,
+          "m2_start": 2.0099999999999785e+24,
+          "m2dot_end": 2.5129418016384353e+37,
+          "m2dot_start": -4.279492438573737e+38,
+          "n_samples": 4001,
+          "psi_end": 1327391868016360.8,
+          "psi_max_abs": 1327391868016360.8,
+          "t_end": 7.009292710108183e-13,
+          "t_start": 0.0
+        },
+        "T_full": {
+          "D_hubble": 2.9882563472678045e+168,
+          "D_max": 5.903340049564753e+181,
+          "H_end": 44219782358.41803,
+          "H_start": 1353584473098.4736,
+          "I_Q_absolute": 4.50003486882995e+166,
+          "I_Q_negative": -9.635914811887227e+163,
+          "I_Q_net": 4.480763039206177e+166,
+          "I_Q_positive": 4.490398954018063e+166,
+          "Q_max": 1.0150463139322778e+180,
+          "Q_min": -7.361938743130831e+176,
+          "Q_positive_fraction": 0.46738315421144716,
+          "R_Q": 0.01499457381995687,
+          "R_Q_abs": 0.015059065708818393,
+          "m2_end": -9.993273793771497e+25,
+          "m2_start": 2.0099999999999785e+24,
+          "m2dot_end": 4.499439275629629e+35,
+          "m2dot_start": -4.279492438573737e+38,
+          "n_samples": 4001,
+          "psi_end": 2.1241184419395236e+72,
+          "psi_max_abs": 2.1241184419395236e+72,
+          "t_end": 1.4177624100166706e-11,
+          "t_start": 0.0
+        }
+      }
+    }
+  },
+  "convergence_rest_T_c": [
+    {
+      "D_hubble": 5.842216088777233e+53,
+      "I_Q_absolute": 2.286456147367333e+53,
+      "I_Q_net": -2.286456147367333e+53,
+      "R_Q": -0.3913679522672166,
+      "max_steps": 200,
+      "n_samples": 1001
+    },
+    {
+      "D_hubble": 5.842157371627816e+53,
+      "I_Q_absolute": 2.2864442085950872e+53,
+      "I_Q_net": -2.2864442085950872e+53,
+      "R_Q": -0.39136984219204785,
+      "max_steps": 400,
+      "n_samples": 2001
+    },
+    {
+      "D_hubble": 5.842143158850781e+53,
+      "I_Q_absolute": 2.286441307972391e+53,
+      "I_Q_net": -2.286441307972391e+53,
+      "R_Q": -0.3913702978175839,
+      "max_steps": 400,
+      "n_samples": 4001
+    },
+    {
+      "D_hubble": 5.842143285702084e+53,
+      "I_Q_absolute": 2.2864413198551225e+53,
+      "I_Q_net": -2.2864413198551225e+53,
+      "R_Q": -0.39137029135367185,
+      "max_steps": 800,
+      "n_samples": 4001
+    },
+    {
+      "D_hubble": 5.842139558552639e+53,
+      "I_Q_absolute": 2.2864405821794456e+53,
+      "I_Q_net": -2.2864405821794456e+53,
+      "R_Q": -0.3913704147707659,
+      "max_steps": 800,
+      "n_samples": 8001
+    },
+    {
+      "D_hubble": 5.842139400047459e+53,
+      "I_Q_absolute": 2.2864405138546898e+53,
+      "I_Q_net": -2.2864405138546898e+53,
+      "R_Q": -0.3913704136940169,
+      "max_steps": 1600,
+      "n_samples": 8001
+    }
+  ],
+  "convergence_rest_T_full": [
+    {
+      "D_hubble": 1.1182773388756315e+167,
+      "I_Q_absolute": 1.0185844533910097e+165,
+      "I_Q_net": -1.018568666913551e+165,
+      "R_Q": -0.009108372596887886,
+      "max_steps": 400,
+      "n_samples": 2001
+    },
+    {
+      "D_hubble": 1.116801401046081e+167,
+      "I_Q_absolute": 1.018413726724937e+165,
+      "I_Q_net": -1.0183979250792142e+165,
+      "R_Q": -0.009118881155819695,
+      "max_steps": 800,
+      "n_samples": 4001
+    },
+    {
+      "D_hubble": 1.1164322605748113e+167,
+      "I_Q_absolute": 1.018371060634523e+165,
+      "I_Q_net": -1.018355256268788e+165,
+      "R_Q": -0.009121514060731934,
+      "max_steps": 1600,
+      "n_samples": 8001
+    },
+    {
+      "D_hubble": 1.1163400396961123e+167,
+      "I_Q_absolute": 1.018360459794509e+165,
+      "I_Q_net": -1.0183446552846603e+165,
+      "R_Q": -0.009122172627274678,
+      "max_steps": 3200,
+      "n_samples": 16001
+    }
+  ],
+  "definitions": {
+    "D": "3 H psi_dot^2           [GeV^3]",
+    "D_int": "∫ 3H psi_dot^2 dt   [GeV^2]",
+    "I_Q": "∫ Q dt   [GeV^2]",
+    "Q": "½ (dm_eff^2/dt) psi^2   [GeV^3]",
+    "R_Q": "I_Q / D_int  (boyutsuz)",
+    "normalisation": "psi_0 = rho_norm psi_min(Phi_c), psi_dot_0 = mu psi_0, mu^2 = m_psi^2(1-rho_norm^2)",
+    "sampling": "trapezoid, tektip duzgun izgara (n=4001); ayrica ODE-ici birikim",
+    "sign_convention": "Q>0 => Phi'den psi'ye enerji akisi (dE_psi/dt = -3H psi_dot^2 + Q)",
+    "window_T_c": 7.009292710108183e-13,
+    "window_T_full": 1.4177624100166706e-11
+  },
+  "diagnosis": {
+    "why_0p015_differs": "O4.4.1'in satir tablosundaki ~<=0.015 degerleri 20/mu_inverse = T_full penceresinde hesaplandi; T_full/T_c = 20.23. Farkli fiziksel pencere, farkli sayi.",
+    "why_o44_differs": "O4.4'un traj_single_field kodlamasi Phi_dot_0 = 0 ile basliyor (solve_ivp(..., [Phi0, 0.0])), O4.4.1 ise Phi_dot_0 = -V'/(3H) kullandi. Ayni pencere, ayni tohum, ayni normalizasyonla tek fark budur ve R_Q'nun isaretini degistirir.",
+    "why_ratio_is_fragile": "Pencerede omega^2 = m^2 - 9H^2/4 < 0 (asiri sonumlu): osilator periyodu yok, R_Q bir virial orani degil, gecici bir denge oranidir; tohum fazina ve ilk hiza duyarlidir."
+  },
+  "generated_utc": "2026-12-29T07:39:33.655904+00:00",
+  "independent_quadrature": {
+    "agree": true,
+    "ode_accumulated": {
+      "D": 5.842139024696101e+53,
+      "I_Q": -2.286440638331962e+53,
+      "R_Q": -0.39137046014595644
+    },
+    "relative_difference_R_Q": 4.1476926947909215e-07,
+    "trapezoid": {
+      "D": 5.842143158850781e+53,
+      "I_Q": -2.286441307972391e+53,
+      "R_Q": -0.3913702978175839
+    }
+  },
+  "phi_dot_scan": [
+    {
+      "Phi_dot_0": -0.0,
+      "Q_positive_fraction": 0.0,
+      "R_Q": -0.39137029781621185,
+      "a": 0.0,
+      "m2dot_start": -0.0,
+      "matches_attractor": false,
+      "phi_end": 6.044548172417678e+17
+    },
+    {
+      "Phi_dot_0": -1.0175299946014708e+29,
+      "Q_positive_fraction": 0.0,
+      "R_Q": -0.37757531880150735,
+      "a": 0.02,
+      "m2dot_start": -8.558984877147473e+36,
+      "matches_attractor": false,
+      "phi_end": 5.840358683100535e+17
+    },
+    {
+      "Phi_dot_0": -2.543824986503677e+29,
+      "Q_positive_fraction": 0.0,
+      "R_Q": -0.3577227041552785,
+      "a": 0.05,
+      "m2dot_start": -2.139746219286868e+37,
+      "matches_attractor": false,
+      "phi_end": 5.534629074366316e+17
+    },
+    {
+      "Phi_dot_0": -5.087649973007354e+29,
+      "Q_positive_fraction": 0.0,
+      "R_Q": -0.3265838465087969,
+      "a": 0.1,
+      "m2dot_start": -4.279492438573736e+37,
+      "matches_attractor": false,
+      "phi_end": 5.0270694909882675e+17
+    },
+    {
+      "Phi_dot_0": -1.0175299946014708e+30,
+      "Q_positive_fraction": 0.0,
+      "R_Q": -0.27009207591856815,
+      "a": 0.2,
+      "m2dot_start": -8.558984877147473e+37,
+      "matches_attractor": false,
+      "phi_end": 4.0227677015025274e+17
+    },
+    {
+      "Phi_dot_0": -1.526294991902206e+30,
+      "Q_positive_fraction": 0.0,
+      "R_Q": -0.2193212835399637,
+      "a": 0.3,
+      "m2dot_start": -1.283847731572121e+38,
+      "matches_attractor": false,
+      "phi_end": 3.0387187573014624e+17
+    },
+    {
+      "Phi_dot_0": -2.543824986503677e+30,
+      "Q_positive_fraction": 0.0,
+      "R_Q": -0.12939142875771545,
+      "a": 0.5,
+      "m2dot_start": -2.1397462192868684e+38,
+      "matches_attractor": false,
+      "phi_end": 1.1549826454822258e+17
+    },
+    {
+      "Phi_dot_0": -3.561354981105147e+30,
+      "Q_positive_fraction": 0.030242439390152462,
+      "R_Q": -0.050776738480187426,
+      "a": 0.7,
+      "m2dot_start": -2.9956447070016153e+38,
+      "matches_attractor": false,
+      "phi_end": -5.889379824360054e+16
+    },
+    {
+      "Phi_dot_0": -4.3957295766783535e+30,
+      "Q_positive_fraction": 0.09822544363909022,
+      "R_Q": 0.006293909813573811,
+      "a": 0.864,
+      "m2dot_start": -3.697481466927708e+38,
+      "matches_attractor": true,
+      "phi_end": -1.902871045020998e+17
+    },
+    {
+      "Phi_dot_0": -5.087649973007353e+30,
+      "Q_positive_fraction": 0.15096225943514122,
+      "R_Q": 0.0485099559145719,
+      "a": 1.0,
+      "m2dot_start": -4.279492438573737e+38,
+      "matches_attractor": false,
+      "phi_end": -2.912023248014286e+17
+    }
+  ],
+  "purpose": "§4 — enerji aktarimi ham integralleri ve uc oranin uyusmazligi",
+  "same_window_resolution": {
+    "R_Q_attractor_p01": 0.006184314892897948,
+    "R_Q_rest": -0.3913702978175839,
+    "R_Q_slowroll": 0.0485099559145719,
+    "o441_T_full_convergence_too_coarse": true,
+    "o441_per_row_ratios_reference": {
+      "0": -4.049353731153063e-05,
+      "1": -4.049353731153063e-05,
+      "2": -4.049353731153063e-05,
+      "3": -3.175776406672448e-06,
+      "4": -3.175776406672448e-06,
+      "5": -3.175776406672448e-06,
+      "6": 0.014998634050777771,
+      "7": 0.014998634050777771,
+      "8": 0.014998634050777771,
+      "9": 5.6473012820999045e-06,
+      "10": 5.6473012820999045e-06,
+      "11": 5.6473012820999045e-06,
+      "12": 0.001562933211892484,
+      "13": 0.001562933211892484,
+      "14": 0.001562933211892484,
+      "15": -28.698773184546443,
+      "16": -28.698773184546443,
+      "17": -28.698773184546443,
+      "18": -28.88146924557172,
+      "19": -28.88146924557172,
+      "20": -28.88146924557172
+    },
+    "o441_reported": 0.048510022908942296,
+    "o442_Q_positive_fraction_rest_T_c": 0.0,
+    "o442_Q_positive_fraction_rest_full": 0.4496375906023494,
+    "o44_Q_positive_fraction_T_c": 0.0,
+    "o44_Q_positive_fraction_full": 0.44975837360439924,
+    "o44_reported": -0.3944613328243891,
+    "rest_vs_o44_agreement": 0.00783609127077936,
+    "slowroll_vs_o441_agreement": 1.3810418214856556e-06,
+    "window": "T_c = 6/gamma_ref (O4.4'un enerji penceresi)"
+  },
+  "schema": "o442.energy_transfer/1",
+  "seed": {
+    "convention": "psi_0 = sqrt(mu^2/lambda), mu^2 = m_psi^2(1-rho_norm^2)",
+    "mu": 1410673597966.5896,
+    "psi_0": 14106735979665.895,
+    "psi_dot_0": 1.990000000000003e+25
+  },
+  "virial": {
+    "checks": [
+      {
+        "R_analytic": 0.008161426651387953,
+        "R_numeric": 0.008081775509173078,
+        "periods": 40,
+        "ratio": 0.9902405369040069
+      },
+      {
+        "R_analytic": 0.007996382752645968,
+        "R_numeric": 0.008060756799667829,
+        "periods": 80,
+        "ratio": 1.0080503959118965
+      },
+      {
+        "R_analytic": 0.007685542043776844,
+        "R_numeric": 0.007729054157295285,
+        "periods": 160,
+        "ratio": 1.0056615542886365
+      }
+    ],
+    "derivation": "Q = (1/2) m2dot psi^2, D = 3H psi_dot^2; adiabatik osilator icin <psi_dot^2> = omega^2 <psi^2>, dolayisiyla <Q>/<D> = m2dot/(6 H omega^2).",
+    "formula": "R_Q = m2dot/(6 H omega^2),  omega^2 = m^2 - 9H^2/4",
+    "label": "MATHEMATICALLY_PROVEN",
+    "max_deviation": 0.00975946309599307,
+    "validity": "omega^2 > 0 ve pencere tam sayida cok sayida periyot icermeli (adiabatik sinir)"
+  },
+  "window_scan_rest": [
+    {
+      "I_Q_net": -2.096580799945346e+51,
+      "Q_positive_fraction": 0.0,
+      "R_Q": -13.324341875090619,
+      "T": 1.7523231775270458e-13,
+      "factor_T_c": 0.25
+    },
+    {
+      "I_Q_net": -9.055776821037374e+51,
+      "Q_positive_fraction": 0.0,
+      "R_Q": -4.741749935692431,
+      "T": 3.5046463550540915e-13,
+      "factor_T_c": 0.5
+    },
+    {
+      "I_Q_net": -2.2864561375592088e+53,
+      "Q_positive_fraction": 0.0,
+      "R_Q": -0.3913679524399428,
+      "T": 7.009292710108183e-13,
+      "factor_T_c": 1.0
+    },
+    {
+      "I_Q_net": 9.468844730052429e+57,
+      "Q_positive_fraction": 0.3553223388305847,
+      "R_Q": 0.07375467818403937,
+      "T": 1.4018585420216366e-12,
+      "factor_T_c": 2.0
+    },
+    {
+      "I_Q_net": -6.724546142834384e+68,
+      "Q_positive_fraction": 0.3919020244938765,
+      "R_Q": -0.027974710645429224,
+      "T": 2.8037170840432732e-12,
+      "factor_T_c": 4.0
+    },
+    {
+      "I_Q_net": -2.5833326252311113e+92,
+      "Q_positive_fraction": 0.40132483439570055,
+      "R_Q": -0.03834611314971488,
+      "T": 5.6074341680865465e-12,
+      "factor_T_c": 8.0
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+ "symbolic_damping_removal": {
+  "omega2": "-9*H(t)**2/4 + m2(t) - 3*Derivative(H(t), t)/2",
+  "omega2_einstein": "3*(-3*M**2*H(t)**2 + Phi_dot**2 + psi_dot**2)/(4*M**2)",
+  "forward_identity_holds": true,
+  "reverse_identity_holds": true,
+  "sign_table": {
+   "m_eff^2(Phi)": "negative for |Phi| < Phi_c, positive above it, zero at Phi_c",
+   "-(9/4) H^2": "always <= 0: pure suppression, no exception",
+   "-(3/2) Hdot = +(3/4)(Phi_dot^2 + psi_dot^2)/M_Pl^2": "always >= 0: the expansion rate slowing down adds to the frequency"
+  }
+ },
+ "symbolic_energy_evolution": {
+  "linear": "-3H psi_dot^2 + (1/2)(dm_eff^2/dt) psi^2",
+  "with_quartic": "-3H psi_dot^2 + (1/2)(dm_eff^2/dt) psi^2 - lam_psi psi^3 psi_dot",
+  "damping_part": "-3H psi_dot^2 <= 0 always (a pure loss when H > 0)",
+  "exchange_part": "(1/2)(dm_eff^2/dt) psi^2, sign = sign of dm_eff^2/dt (O4.3's Q)",
+  "positive_definite": false,
+  "definiteness_counterexample": "m_eff^2 < 0 with psi_dot = 0 gives E = (1/2)m_eff^2 psi^2 < 0: E is indefinite and must not be called an energy in the tachyonic phase"
+ },
+ "symbolic_log_norm": {
+  "mu": "(-3*k0*H(t) + sqrt(9*k0**2*H(t)**2 + (k0**2 - m2(t))**2))/(2*k0)",
+  "gamma": "sqrt(4*kappa**2 + 9*H(t)**2)/2 - 3*H(t)/2",
+  "optimum_equals_gamma_for_m2_negative": true,
+  "stationary_points": [
+   "-I*(m2(t)**2)**(1/4)",
+   "I*(m2(t)**2)**(1/4)",
+   "-(m2(t)**2)**(1/4)",
+   "(m2(t)**2)**(1/4)"
+  ],
+  "stable_branch_gives_zero": true,
+  "stable_branch_reading": "for m^2 > 0 the best constant k0 = sqrt(m^2) gives mu = 0, i.e. the bound only says 'the weighted state norm does not grow'. That is weaker than the spectral decay -3H/2 +- sqrt(9H^2/4 - m^2) because the system is non-normal and a single fixed norm cannot capture the spectral rate",
+  "bound": "||(k0 psi, psi_dot)|| <= ||(k0 psi, psi_dot)(0)|| exp(int mu dt)  for any constant k0 > 0",
+  "why_constant_k0": "a time-dependent k0 changes the norm itself and adds a term to dW/dt, so the rigorous bound takes the infimum of int mu(k0, t) dt over *constant* k0; the pointwise-optimal int gamma dt is a heuristic estimate, not the theorem"
+ },
+ "symbolic_wronskian": {
+  "wronskian_derivative": "3*(-psi1(t)*Derivative(psi2(t), t) + psi2(t)*Derivative(psi1(t), t))*H(t)",
+  "identity_holds": true,
+  "consequence": "W = W0 a^{-3}: if one solution grows like e^{G}, the independent one decays at least like e^{-G} a^{-3}; there is no second growing mode"
+ },
+ "numeric_damping_removal": {
+  "cases": [
+   {
+    "background": "de_sitter",
+    "m_sq": -0.48999999999999994,
+    "max_relative_difference": 1.449118867075011e-12,
+    "ok": true
+   },
+   {
+    "background": "matter_era",
+    "m_sq": -0.48999999999999994,
+    "max_relative_difference": 9.953591148422459e-12,
+    "ok": true
+   }
+  ],
+  "all_ok": true,
+  "note": "prescribed analytic backgrounds (de Sitter, matter era) — not PTUM, not physical evidence"
+ },
+ "assumptions": {
+  "linearisation": "lam_psi psi^3 is dropped, valid while lam_psi psi^2 << |m_eff^2|, i.e. |psi| < sqrt(|m_eff^2|/lam_psi) = |psi_min|",
+  "background": "Phi evolves on the single-field FRW trajectory (psi=0): no psi backreaction on H, and Hdot = -Phi_dot^2/(2M_Pl^2) exactly",
+  "homogeneity": "FLRW, homogeneous fields, no perturbations, no decay channels",
+  "signs": "metric signature (+,+,+,+), H > 0, canonical kinetic terms"
+ }
+}

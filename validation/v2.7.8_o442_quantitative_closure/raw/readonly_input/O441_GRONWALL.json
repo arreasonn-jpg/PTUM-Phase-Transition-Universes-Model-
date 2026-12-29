@@ -1,0 +1,95 @@
+{
+  "numeric": {
+    "constant_coefficient_sharpness": {
+      "H": 0.25,
+      "T": 3.0,
+      "best_k0": 1.224727934786221,
+      "best_measured_rate": 0.905868845774111,
+      "gamma_analytic": 0.9058688457449497,
+      "int_gamma_over_T": 0.9058688457449499,
+      "m_sq": -1.5,
+      "relative_gap": 3.2191447055589835e-11,
+      "verdict": "sabit katsayida integral-min = gamma: noktasal infimum gercekten keskin"
+    },
+    "m2_positive_pointwise_infimum": {
+      "k0_optimal": 0.8366600265340756,
+      "m_sq": 0.7,
+      "minus_3H_over_2": -0.375,
+      "mu_at_optimum": 0.0,
+      "verdict": "mu = 0 (yani -3H/2 DEGIL): O44-6'nin ikinci yarisi yanlis"
+    },
+    "random_trials": {
+      "examples": [
+        {
+          "H0": 0.3734124085773734,
+          "H1": 0.37336846823570674,
+          "T": 2.3919683965314733,
+          "bound": 8.013996029614905,
+          "exact_W_norm": 7.556408898014393,
+          "m2_amp": 0.05926075929623986,
+          "m2_const": -1.6711524206270472,
+          "margin": 1.0605561633543616
+        },
+        {
+          "H0": 0.4696778944030006,
+          "H1": 0.4028595585355451,
+          "T": 4.605589291154354,
+          "bound": 7.360363956337584,
+          "exact_W_norm": 7.140708235968881,
+          "m2_amp": -0.24880522755838733,
+          "m2_const": -0.5715269143920151,
+          "margin": 1.0307610552217024
+        },
+        {
+          "H0": 0.23337517535677654,
+          "H1": 0.06733811924919088,
+          "T": 5.181715362737517,
+          "bound": 33.65533388036707,
+          "exact_W_norm": 32.08433517807005,
+          "m2_amp": -0.2705378038315047,
+          "m2_const": -0.5654791734720367,
+          "margin": 1.0489646643316084
+        }
+      ],
+      "n_trials": 40,
+      "verdict": "sinir hicbir denemede ihlal edilmedi (beklenen: Gronwall)",
+      "violations": 0,
+      "worst_margin_bound_over_exact": 1.0000143168293778
+    },
+    "schema": "o441.gronwall_numeric/1",
+    "scope_note": "bu sayisal kontroller PTUM'a ait degil; yalnizca log-norm makinesinin dogru oldugunu gosterir (sozde-rastgele katsayilar, secilmis norm)"
+  },
+  "purpose": "§4 — log-norm makinesinin bagimsiz denetimi",
+  "schema": "o441.gronwall/1",
+  "symbolic": {
+    "bound": "||v(t)||_W <= ||v(0)||_W exp(int_0^t mu(k0,s) ds)  (her sabit k0 > 0 icin)",
+    "gamma": "-3*H/2 + sqrt(9*H**2 + 4*kappa**2)/2",
+    "log_norm_definition": "mu(k0,t) = lambda_max((A_w + A_w^T)/2)",
+    "matrix": "A_w = D A D^{-1} = [[0, k0], [-m^2/k0, -3H]]  (psi denklemi: psi''+3H psi'+m^2 psi=0)",
+    "mu_closed_form": "(-3*H*k0 + sqrt(9*H**2*k0**2 + (k0**2 - m^2)**2))/(2*k0)",
+    "mu_closed_form_verified": true,
+    "norm": "W-normu: ||v||_W = sqrt(k0^2 psi^2 + psi_dot^2)  (D = diag(k0,1), Euclidean)",
+    "o44_claim_O44_6_correction": {
+      "correct": "infimum = gamma (m^2<0) ve 0 (m^2>0).  -3H/2 DEGILDIR: k0 = sqrt(m^2) noktasinda mu = -3H/2 + 3H/2 = 0.  O4.4'un kendi JSON'u (stable_branch_gives_zero: true) dogru degeri kaydetmis, iddia metni yanlis.",
+      "direction": "iyimser yonde hata (metin -3H/2 deseydi kanitlanmamis sonum iddiasi olurdu)",
+      "label": "RETRACTED",
+      "numerical_consequence": "O4.4'un sayisal ust siniri k0 izgarasinda minimum alinarak hesaplandigi icin ETKILENMEZ (G_upper > 0); yalnizca metin yanlistir",
+      "o44_text": "infimum equals gamma when m^2<0 and equals -3H/2 when m^2>0"
+    },
+    "pointwise_infimum_equals_gamma": true,
+    "pointwise_infimum_m2_negative": "-3*H/2 + sqrt(9*H**2 - 4*m2n)/2",
+    "pointwise_infimum_m2_positive": "0",
+    "pointwise_optimal_k0_m2_negative": "sqrt(-m2n)",
+    "pointwise_optimal_k0_m2_positive": "sqrt(m2p)",
+    "scope_of_infimum_claim": {
+      "coefficient_class": "H(t) > 0, m^2(t) keyfi surekli (PTUM'a ozgu degil)",
+      "integrated": "(int mu dt)'nin SABIT k0 uzerinde infimumu >= int gamma dt; esitlik yalnizca sabit katsayilarda (k0 butun aralikta optimal ise) saglanir",
+      "norm_dependence": "mu, secilen W-normuna baglidir; baska bir norm baska bir mu verir. Ust sinir bu norm icin gecerlidir, 'buyume orani' degildir",
+      "not_proven": "inf_{k0 sabit} int mu dt = int gamma dt  DEGILDIR; bu yuzden 'nihai optimal' bir iddia kurulmaz",
+      "pointwise": "her t icin inf_{k0>0} mu(k0,t) = gamma(H(t),|m^2(t)|) eger m^2<0; = 0 eger m^2>0 (k0 = sqrt(m^2))"
+    },
+    "state_vector": "v = (k0 psi, psi_dot), k0 > 0 sabit",
+    "symmetric_part": "Matrix([[0, (k0**2 - m^2)/(2*k0)], [(k0**2 - m^2)/(2*k0), -3*H]])",
+    "symmetric_part_is_symmetric": true
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "generated_utc": "2026-12-29T07:38:06.467416+00:00",
+  "questions": {
+    "1_which_set_is_zero": {
+      "answer": "Yalnizca Set A'da (W = diag(k0^2,1)). TUM sabit pozitif-belirli agirliklar (Set B) uzerinde noktasal infimum alpha(A)'dir ve m²>0 icin alpha<0'dir; yani 'sifir' bir aile urunudur.",
+      "label": "MATHEMATICALLY_PROVEN"
+    },
+    "2_why_minus_3H_over_2_invalid": {
+      "answer": "-3H/2 Set A'da gecersizdir (m²>0 icin dogru deger 0, m²<0 icin gamma). Ancak Set B'de osilatris rejimde (m² >= 9H²/4) TAM OLARAK dogrudur: karmasik eslenik ozdeger cifti icin gercek Jordan tabani simetrik parcasi -3H/2 I'dir. Dolayisiyla dogru ifade 'yanlis' degil, 'yanlis kume atfi'dir.",
+      "label": "MATHEMATICALLY_PROVEN"
+    },
+    "3_does_2525_change_ratio": {
+      "answer": "2525.19 yalnizca DERINLIK PROKSISI oranini degistirir (D_full/D_proxy); gercek potansiyel derinligi orani rho^2(2-rho^2)=0.9996'dir. Fiziksel geri tepme orani beta=|V_min|/rho_Phi'dir ve 2525 ile carpilmaz.",
+      "label": "MATHEMATICALLY_PROVEN"
+    },
+    "4_is_row20_invalid": {
+      "answer": "Evet. Dogrudan yorunge enerjisi beta_actual >> 1 verir; |V_min|/rho_Phi kriteri de ayni sonucu verir. O4.4'un 'classically_valid=True' sonucu proksi derinlik kullandigi icin yanlisti.",
+      "beta_actual_max_window": 4.020906585351666,
+      "beta_seed": 2.529490349749827,
+      "label": "NUMERICALLY_REPRODUCED"
+    },
+    "5_source_of_discrepancy": {
+      "answer": "Arka planin ILK HIZI: O4.4 Phi_dot_0=0, O4.4.1 Phi_dot_0=-V'/(3H). Ayni pencere, tohum, normalizasyon ve ornekleme ile rest tohumu O4.4'un -0.394'unu, slowroll tohumu O4.4.1'in +0.0485'ini uretir. Ikisi de P01'in on-kayitli tohumu degildir.",
+      "label": "NUMERICALLY_REPRODUCED",
+      "numbers": {
+        "R_Q_attractor_p01": 0.006184314892897948,
+        "R_Q_rest": -0.3913702978175839,
+        "R_Q_slowroll": 0.0485099559145719,
+        "o441_T_full_convergence_too_coarse": true,
+        "o441_per_row_ratios_reference": {
+          "0": -4.049353731153063e-05,
+          "1": -4.049353731153063e-05,
+          "2": -4.049353731153063e-05,
+          "3": -3.175776406672448e-06,
+          "4": -3.175776406672448e-06,
+          "5": -3.175776406672448e-06,
+          "6": 0.014998634050777771,
+          "7": 0.014998634050777771,
+          "8": 0.014998634050777771,
+          "9": 5.6473012820999045e-06,
+          "10": 5.6473012820999045e-06,
+          "11": 5.6473012820999045e-06,
+          "12": 0.001562933211892484,
+          "13": 0.001562933211892484,
+          "14": 0.001562933211892484,
+          "15": -28.698773184546443,
+          "16": -28.698773184546443,
+          "17": -28.698773184546443,
+          "18": -28.88146924557172,
+          "19": -28.88146924557172,
+          "20": -28.88146924557172
+        },
+        "o441_reported": 0.048510022908942296,
+        "o442_Q_positive_fraction_rest_T_c": 0.0,
+        "o442_Q_positive_fraction_rest_full": 0.4496375906023494,
+        "o44_Q_positive_fraction_T_c": 0.0,
+        "o44_Q_positive_fraction_full": 0.44975837360439924,
+        "o44_reported": -0.3944613328243891,
+        "rest_vs_o44_agreement": 0.00783609127077936,
+        "slowroll_vs_o441_agreement": 1.3810418214856556e-06,
+        "window": "T_c = 6/gamma_ref (O4.4'un enerji penceresi)"
+      }
+    },
+    "6_net_transfer_same_window": {
+      "answer": "Ayni fiziksel pencerede (T_c) net aktarim tohum konvansiyonuna gore isaret degistirir; bu yuzden tek sayi olarak raporlanamaz. Kanonik (P01) tohumda deger asagidadir.",
+      "label": "CONDITIONALLY_SUPPORTED",
+      "values": {
+        "T_c_attractor": 0.006184314892897948,
+        "T_c_rest": -0.3913702978175839,
+        "T_full_attractor": 0.013116667859064934,
+        "reading": "Ayni fiziksel pencerede net aktarim, secilen tohum konvansiyonuna gore isaret degistirir; bu yuzden 'net aktarim kucuk' ifadesi tohumdan bagimsiz bir fiziksel sonuc degildir."
+      }
+    },
+    "7_claim_disposition": {
+      "answer": "O4.4'un 16 iddiasindan 11 KEPT, 4 KEPT_WITH_CORRECTED_SCOPE (O44-2,3,9,14), 1 RETRACTED (O44-6) durumu korunur; O4.4.1'in O441-6 ve O441-7 iddialari kume atfi duzeyinde duzeltilir; enerji iddialari (net aktarim kucuk) RETRACTED'dan CONDITIONALLY_SUPPORTED'a cekilir.",
+      "label": "ANALYTICALLY_DERIVED"
+    }
+  },
+  "schema": "o442.answers/1"
+}
