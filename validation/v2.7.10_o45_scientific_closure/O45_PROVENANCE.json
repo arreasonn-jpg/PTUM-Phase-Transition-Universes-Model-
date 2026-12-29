@@ -1,0 +1,177 @@
+{
+ "checks": {
+  "change_scope": {
+   "added": 34,
+   "added_paths_sample": [
+    "tests/test_ptum_o443_canonical.py",
+    "validation/v2.7.9_o443_canonical_seed_closure/BIRLESIK_DEFTER_O443.md",
+    "validation/v2.7.9_o443_canonical_seed_closure/DOGRUSAL_OLMAYAN_SINIR_O443.md",
+    "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O44_ENERGY.json",
+    "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O44_ROWS.json"
+   ],
+   "compared": "deae053..a47c499",
+   "deleted": 0,
+   "expected_added": 34,
+   "match": true,
+   "modified": 0,
+   "other": 0,
+   "outside_expected_dirs": []
+  },
+  "head_sha": {
+   "actual": "a47c49994781ee868eb7697846d84582649a95d9",
+   "expected": "a47c49994781ee868eb7697846d84582649a95d9",
+   "match": true,
+   "method": "git rev-parse HEAD"
+  },
+  "package_integrity": {
+   "all_match": true,
+   "entries_checked": 226,
+   "mismatches": 0,
+   "note": "O4 (v2.7.2) – O4.4.3 (v2.7.9) paketleri kendi manifestleriyle birebir eşleşir; hiçbir kanıt dosyası sonradan değiştirilmedi",
+   "packages_checked": 10,
+   "per_package": {
+    "v2.7.1_inventory_audit": {
+     "bad": 0,
+     "entries": 22,
+     "first_bad": [],
+     "manifest": "SHA256_MANIFEST_v2.7.1.json"
+    },
+    "v2.7.2_analytic_pump_bound": {
+     "bad": 0,
+     "entries": 24,
+     "first_bad": [],
+     "manifest": "SHA256_MANIFEST_O4.json"
+    },
+    "v2.7.3_mathieu_floquet_audit": {
+     "bad": 0,
+     "entries": 20,
+     "first_bad": [],
+     "manifest": "SHA256_MANIFEST_O41.json"
+    },
+    "v2.7.4_energy_transfer_audit": {
+     "bad": 0,
+     "entries": 24,
+     "first_bad": [],
+     "manifest": "SHA256_MANIFEST_O42.json"
+    },
+    "v2.7.5_o43_independent_falsification": {
+     "bad": 0,
+     "entries": 20,
+     "first_bad": [],
+     "manifest": "SHA256_MANIFEST_O43.json"
+    },
+    "v2.7.6_o44_damped_nonautonomous_audit": {
+     "bad": 0,
+     "entries": 19,
+     "first_bad": [],
+     "manifest": "SHA256_MANIFEST_O44.json"
+    },
+    "v2.7.7_o441_background_consistency": {
+     "bad": 0,
+     "entries": 26,
+     "first_bad": [],
+     "manifest": "SHA256_MANIFEST_O441.json"
+    },
+    "v2.7.8_o442_quantitative_closure": {
+     "bad": 0,
+     "entries": 28,
+     "first_bad": [],
+     "manifest": "SHA256_MANIFEST_O442.json"
+    },
+    "v2.7.9_o443_canonical_seed_closure": {
+     "bad": 0,
+     "entries": 32,
+     "first_bad": [],
+     "manifest": "SHA256_MANIFEST_O443.json"
+    },
+    "v2.7_master_program_inventory": {
+     "bad": 0,
+     "entries": 11,
+     "first_bad": [],
+     "manifest": "SHA256_MANIFEST_v2.7.json"
+    }
+   },
+   "self_excluded": "v2.7.10_o45_scientific_closure"
+  },
+  "parent_relationship": {
+   "expected_parent": "deae05331302c0d7c3bd4c480229d6449dc03c71",
+   "match": true,
+   "method": "git cat-file -p <head>  (parent satırı; nesne derinliği gerekmez)",
+   "note": "ebeveyn nesnesi sig klonda yoksa bile commit nesnesinin 'parent' satiri ilişkiyi kanıtlar",
+   "observed_parent": "deae05331302c0d7c3bd4c480229d6449dc03c71"
+  },
+  "tree_sizes": {
+   "a47c499": {
+    "actual": 614,
+    "expected": 614
+   },
+   "base_55668f0": {
+    "actual": 208,
+    "expected": 208
+   },
+   "deae053": {
+    "actual": 580,
+    "expected": 580
+   },
+   "matches": true
+  },
+  "v274_untouched_by_o443": {
+   "changed_files": 0,
+   "match": true,
+   "note": "v2.7.4 salt-okunur; O4.4.3 ona dokunmadı"
+  },
+  "why_372_tracked_files": {
+   "branch_commits": [
+    "2a23014",
+    "a6397b2",
+    "2a47c64",
+    "55eecba",
+    "c9d5ba4",
+    "903a4f9",
+    "9c00136",
+    "2625240",
+    "deae053"
+   ],
+   "expected": 372,
+   "explanation": "Sandbox klonu 55668f0'da sig (depth-1) idi: dalin O4–O4.4.2 commit'lerinin dosyalari diskte vardi ama git index'inde YOKTU. Dal gercek ucuna (deae053) fast-forward edilince bu 372 dosya 'yeni tracked' gorundu. a47c499 bunlara YALNIZCA 34 dosya ekledi. Yani 372 sayisi O4.4.3'un degil, dalin O4.4.3 oncesi ekledigi dosyalarin sayisidir (580 - 208).",
+   "match": true,
+   "value": 372
+  },
+  "worktree_clean_at_audit": {
+   "match": true,
+   "note": "bu paketin kendi dosyaları ve testi hariç tutulur; başka bir beklenmeyen değişiklik yoksa temiz sayılır",
+   "porcelain_lines_raw": 2,
+   "unexpected_lines": 0,
+   "unexpected_sample": []
+  }
+ },
+ "decisive_checks": [
+  "head_sha",
+  "parent_relationship",
+  "change_scope",
+  "why_372_tracked_files",
+  "v274_untouched_by_o443",
+  "worktree_clean_at_audit"
+ ],
+ "expected_ci": {
+  "both_conclusions": "success",
+  "head_run": "52495641570",
+  "parent_run": "52475774265",
+  "workflow": "PTUM scientific regression tests"
+ },
+ "expected_prs": {
+  "36": "OPEN",
+  "37": "OPEN, DRAFT"
+ },
+ "generated_utc": "2026-12-29T10:56:42.295666+00:00",
+ "git_available": true,
+ "purpose": "§2 — a47c499'un deae053 devamı olduğunun ve depo bütünlüğünün denetimi; BİLİMSEL SONUÇLARDAN AYRI raporlanır",
+ "schema": "o45.provenance/1",
+ "separation": "bu dosya hiçbir fiziksel iddia içermez; yalnızca depo/provenance denetimi yapar",
+ "verdict": "TAM DOGRULANDI",
+ "verdict_detail": {
+  "missing_checks": [],
+  "package_integrity_all_match": true,
+  "tree_sizes_match": true
+ }
+}

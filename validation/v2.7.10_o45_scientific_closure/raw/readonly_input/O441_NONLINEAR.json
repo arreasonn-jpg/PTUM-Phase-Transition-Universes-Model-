@@ -1,0 +1,272 @@
+{
+  "G_nl_table": [
+    {
+      "G_nl": 1.9585177736258446,
+      "provenance": "P01 rho=0.99 konvansiyonu",
+      "psi_0_over_psi_min": 0.14106735979665894
+    },
+    {
+      "G_nl": 1.3862943611198906,
+      "provenance": "varsayimsal normalizasyon",
+      "psi_0_over_psi_min": 0.25
+    },
+    {
+      "G_nl": 0.6931471805599453,
+      "provenance": "varsayimsal normalizasyon",
+      "psi_0_over_psi_min": 0.5
+    },
+    {
+      "G_nl": -0.0,
+      "provenance": "varsayimsal normalizasyon",
+      "psi_0_over_psi_min": 1.0
+    },
+    {
+      "G_nl": 1.9585177736258446,
+      "G_total_from_floor_to_psi_min": 4.100571898520179,
+      "check_equals_req_plus_Gnl": null,
+      "psi_0_over_psi_min": 0.14106735979665894,
+      "row": 0
+    }
+  ],
+  "delta_grid": [
+    {
+      "coeff_ratio_lambda_psi2_over_m2": 0.01,
+      "delta": 0.01,
+      "energy_ratio_quartic_over_quadratic": 0.005,
+      "psi_crit_over_psi_min": 0.1
+    },
+    {
+      "coeff_ratio_lambda_psi2_over_m2": 0.1,
+      "delta": 0.1,
+      "energy_ratio_quartic_over_quadratic": 0.05,
+      "psi_crit_over_psi_min": 0.31622776601683794
+    },
+    {
+      "coeff_ratio_lambda_psi2_over_m2": 1.0,
+      "delta": 1.0,
+      "energy_ratio_quartic_over_quadratic": 0.5,
+      "psi_crit_over_psi_min": 1.0
+    }
+  ],
+  "generated_utc": "2026-12-28T10:34:26.223934+00:00",
+  "labels_used": [
+    "MATHEMATICALLY_PROVEN",
+    "ANALYTICALLY_DERIVED",
+    "NUMERICALLY_REPRODUCED"
+  ],
+  "linear_vs_nonlinear": {
+    "handover_definition": "|psi| = psi_min = sqrt(|m^2|/lam); katsayi orani 1",
+    "not_proven": "psi_min sonrasi: kuaresel terim baskin, denklem dogrusal degil",
+    "o44_wording_risk": "O4.4 'growth forced' ifadesi dogrusal rejim icin dogru; psi_min sonrasi buyume olarak okunamaz",
+    "proven": "dogrusal denklemin cozumu psi_min'e (veya asarsa) kadar gecerli"
+  },
+  "per_row": [
+    {
+      "G_lower_minus_G_nl": 56.04183715487417,
+      "G_lower_sturm": 58.000354928500016,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": true,
+      "linear_stage_reaches_req_plus_ceiling": true,
+      "note": "alt sinir hem gereksinimi hem 1.96 e-katlik nonlinear tavani asiyor; bu 'psi_min'e kadar dogrusal buyume yeter' demektir, '86 e-kat fiziksel buyume' demek DEGIL",
+      "row": 0,
+      "verdict": "RESOLVED_GROWTH"
+    },
+    {
+      "G_lower_minus_G_nl": 56.04183715487417,
+      "G_lower_sturm": 58.000354928500016,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": true,
+      "linear_stage_reaches_req_plus_ceiling": true,
+      "note": "alt sinir hem gereksinimi hem 1.96 e-katlik nonlinear tavani asiyor; bu 'psi_min'e kadar dogrusal buyume yeter' demektir, '86 e-kat fiziksel buyume' demek DEGIL",
+      "row": 1,
+      "verdict": "RESOLVED_GROWTH"
+    },
+    {
+      "G_lower_sturm": 58.000354928500016,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 2,
+      "verdict": "INVALID_BACKGROUND"
+    },
+    {
+      "G_lower_sturm": 61.10648926285612,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 3,
+      "verdict": "INVALID_BACKGROUND"
+    },
+    {
+      "G_lower_sturm": 61.10648926285612,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 4,
+      "verdict": "INVALID_BACKGROUND"
+    },
+    {
+      "G_lower_sturm": 61.10648926285612,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 5,
+      "verdict": "INVALID_BACKGROUND"
+    },
+    {
+      "G_lower_minus_G_nl": 13.116096733928,
+      "G_lower_sturm": 15.074614507553845,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": true,
+      "linear_stage_reaches_req_plus_ceiling": true,
+      "note": "alt sinir hem gereksinimi hem 1.96 e-katlik nonlinear tavani asiyor; bu 'psi_min'e kadar dogrusal buyume yeter' demektir, '86 e-kat fiziksel buyume' demek DEGIL",
+      "row": 6,
+      "verdict": "RESOLVED_GROWTH"
+    },
+    {
+      "G_lower_minus_G_nl": 13.116096733928,
+      "G_lower_sturm": 15.074614507553845,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": true,
+      "linear_stage_reaches_req_plus_ceiling": true,
+      "note": "alt sinir hem gereksinimi hem 1.96 e-katlik nonlinear tavani asiyor; bu 'psi_min'e kadar dogrusal buyume yeter' demektir, '86 e-kat fiziksel buyume' demek DEGIL",
+      "row": 7,
+      "verdict": "RESOLVED_GROWTH"
+    },
+    {
+      "G_lower_minus_G_nl": 13.116096733928,
+      "G_lower_sturm": 15.074614507553845,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": true,
+      "linear_stage_reaches_req_plus_ceiling": true,
+      "note": "alt sinir hem gereksinimi hem 1.96 e-katlik nonlinear tavani asiyor; bu 'psi_min'e kadar dogrusal buyume yeter' demektir, '86 e-kat fiziksel buyume' demek DEGIL",
+      "row": 8,
+      "verdict": "RESOLVED_GROWTH"
+    },
+    {
+      "G_lower_sturm": 76.04980733194282,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 9,
+      "verdict": "INVALID_BACKGROUND"
+    },
+    {
+      "G_lower_sturm": 76.04980733194282,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 10,
+      "verdict": "INVALID_BACKGROUND"
+    },
+    {
+      "G_lower_sturm": 76.04980733194282,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 11,
+      "verdict": "INVALID_BACKGROUND"
+    },
+    {
+      "G_lower_minus_G_nl": 29.105095280049067,
+      "G_lower_sturm": 31.06361305367491,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": true,
+      "linear_stage_reaches_req_plus_ceiling": true,
+      "note": "alt sinir hem gereksinimi hem 1.96 e-katlik nonlinear tavani asiyor; bu 'psi_min'e kadar dogrusal buyume yeter' demektir, '86 e-kat fiziksel buyume' demek DEGIL",
+      "row": 12,
+      "verdict": "RESOLVED_GROWTH"
+    },
+    {
+      "G_lower_minus_G_nl": 29.105095280049067,
+      "G_lower_sturm": 31.06361305367491,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": true,
+      "linear_stage_reaches_req_plus_ceiling": true,
+      "note": "alt sinir hem gereksinimi hem 1.96 e-katlik nonlinear tavani asiyor; bu 'psi_min'e kadar dogrusal buyume yeter' demektir, '86 e-kat fiziksel buyume' demek DEGIL",
+      "row": 13,
+      "verdict": "RESOLVED_GROWTH"
+    },
+    {
+      "G_lower_minus_G_nl": 29.105095280049067,
+      "G_lower_sturm": 31.06361305367491,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": true,
+      "linear_stage_reaches_req_plus_ceiling": true,
+      "note": "alt sinir hem gereksinimi hem 1.96 e-katlik nonlinear tavani asiyor; bu 'psi_min'e kadar dogrusal buyume yeter' demektir, '86 e-kat fiziksel buyume' demek DEGIL",
+      "row": 14,
+      "verdict": "RESOLVED_GROWTH"
+    },
+    {
+      "G_lower_sturm": null,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 15,
+      "verdict": "INVALID_BACKGROUND"
+    },
+    {
+      "G_lower_sturm": null,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 16,
+      "verdict": "INVALID_BACKGROUND"
+    },
+    {
+      "G_lower_sturm": null,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 17,
+      "verdict": "INVALID_BACKGROUND"
+    },
+    {
+      "G_lower_sturm": null,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 18,
+      "verdict": "INVALID_BACKGROUND"
+    },
+    {
+      "G_lower_sturm": null,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 19,
+      "verdict": "INVALID_BACKGROUND"
+    },
+    {
+      "G_lower_sturm": null,
+      "G_nl": 1.9585177736258446,
+      "linear_stage_reaches_ceiling": null,
+      "note": "gecersiz satir: dogrusal buyume iddiasi kurulmaz",
+      "row": 20,
+      "verdict": "INVALID_BACKGROUND"
+    }
+  ],
+  "purpose": "§6 — dogrusal gecerliligin ust siniri ve G_nl bagimliliklari",
+  "schema": "o441.nonlinear/1",
+  "symbolic": {
+    "coefficient_ratio_at_min": "1",
+    "energy_ratio_at_min": "1/2",
+    "potential": "lam*psi**4/4 - m2*psi**2/2",
+    "psi_min_matches_sqrt_m2_over_lambda": true,
+    "psi_min_solution": "sqrt(m2)/sqrt(lam)",
+    "psi_where_energies_equal": [
+      "sqrt(2)*sqrt(m2)/sqrt(lam)"
+    ],
+    "reading": "|psi| < sqrt(|m^2|/lam) kriteri KATSAYI karsilastirmasidir (lam psi^2 vs |m^2|); psi_min'da katsayi orani tam 1, enerji orani tam 1/2'dir.  Enerjiler |psi| = sqrt(2|m^2|/lam) = sqrt(2) psi_min'da esitlenir.  Iki kriteri karistirmamak gerekir.",
+    "stationary_points": [
+      "sqrt(m2)/sqrt(lam)"
+    ]
+  },
+  "what_G_nl_depends_on": {
+    "field_normalisation": "psi canonical normalize edilmisse G_nl degismez; normalize edilmemisse degisir",
+    "requirement_relation": "O4.2/O4.3 gereksinimi ln(psi_0/floor)'dur; psi_min'e toplam = req + G_nl",
+    "row_dependence": "psi_min ve psi_0 ayni |m^2| ile olceklendigi icin G_nl satirdan BAGIMSIZDIR",
+    "seed_amplitude": "psi_0/psi_min orani (P01: sqrt(1-0.99^2) = 0.1411 -> G_nl = 1.9596)",
+    "time_window": "G_nl bir e-kat sayisidir; zamana cevirmek icin gamma'ya bolunur: t_sat = G_nl/gamma"
+  }
+}

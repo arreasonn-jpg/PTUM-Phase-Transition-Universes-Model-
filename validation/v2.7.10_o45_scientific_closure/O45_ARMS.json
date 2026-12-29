@@ -1,0 +1,170 @@
+{
+ "arm_scope_counts": {
+  "BOTH": 5,
+  "CONTROL": 7,
+  "PRIMARY": 0
+ },
+ "arm_table": [
+  {
+   "arm": "CONTROL",
+   "package": "O4.4",
+   "psi_seed": "psi_0 = sqrt(mu^2/lambda), psi_dot_0 = mu*sqrt(mu^2/lambda) (g=1)",
+   "quantity": "21 satirin G_upper / G_lower / requirement",
+   "transferable_to_primary": false,
+   "why": "birincil kolda psi = 0 oldugundan psi buyumesi tanimsiz; nicelik psi tohumuna bagli"
+  },
+  {
+   "arm": "CONTROL",
+   "package": "O4.4",
+   "psi_seed": "g = 1",
+   "quantity": "enerji aktarimi ham integralleri (I_Q, D)",
+   "transferable_to_primary": false,
+   "why": "psi = 0 => Q = D = 0; oran tanimsiz"
+  },
+  {
+   "arm": "CONTROL",
+   "package": "O4.4.1",
+   "psi_seed": "g = 1 (A dali dilimi psi = 0 ile karsilastirilir)",
+   "quantity": "arka plan tutarliligi, dal A/B karsilastirmasi, beta_rho",
+   "transferable_to_primary": false,
+   "why": "dal karsilastirmasi psi tohumunun buyuklugune bagli; sonuc 'psi = 0' koluna tasinamaz"
+  },
+  {
+   "arm": "BOTH",
+   "package": "O4.4.1",
+   "psi_seed": "psi_0 = g sqrt(mu^2/lambda), herhangi bir g > 0",
+   "quantity": "G_nl = -0.5 ln(1-rho^2)",
+   "transferable_to_primary": false,
+   "why": "cebirsel esik psi normalizasyonuna bagli; g -> 0 limitinde G_nl tanimsizlasir"
+  },
+  {
+   "arm": "BOTH",
+   "package": "O4.4.1",
+   "psi_seed": "tohumdan bagimsiz (denklem duzeyi)",
+   "quantity": "Gronwall kumeleri ve infimum (Set A/B/C/D)",
+   "transferable_to_primary": true,
+   "why": "katsayi kumeleri uzerine matematiksel ifade; psi baslangic degerine bagli degil"
+  },
+  {
+   "arm": "CONTROL",
+   "package": "O4.4.2",
+   "psi_seed": "g = 1 (beta_seed ve kuantum tabani psi tarafindan belirlenir)",
+   "quantity": "21 satirin birlesik VALID/INVALID karari",
+   "transferable_to_primary": false,
+   "why": "INVALID gerekceleri psi tohum enerjisi ve psi tohum tabanindan gelir"
+  },
+  {
+   "arm": "BOTH",
+   "package": "O4.4.2",
+   "psi_seed": "tohumdan bagimsiz",
+   "quantity": "2525.19 cebiri (D_full/D_ref), dal duzeltmesi",
+   "transferable_to_primary": true,
+   "why": "psi = 0 dilimi ile psi != 0 dilimi arasindaki katsayi farki; cebirsel"
+  },
+  {
+   "arm": "CONTROL",
+   "package": "O4.4.2",
+   "psi_seed": "g = 1",
+   "quantity": "R_Q(T_c) = +0.006184314893 (rest/slowroll/attractor uclusu)",
+   "transferable_to_primary": false,
+   "why": "psi = 0 icin R_Q = 0/0; deger ayrica lineer tani ve pencereye bagli"
+  },
+  {
+   "arm": "BOTH",
+   "package": "O4.4.3",
+   "psi_seed": "psi tarafi ayri: birincil psi=0, kontrol g=1",
+   "quantity": "kanonik phi tohumu (Phi_dot_0 = -4.394e30 GeV^2)",
+   "transferable_to_primary": true,
+   "why": "phi baslangic kosulu iki kolda da aynidir; psi tarafi kollari ayirir"
+  },
+  {
+   "arm": "CONTROL",
+   "package": "O4.4.3",
+   "psi_seed": "g = 1",
+   "quantity": "uc eksen siniflandirmasi (A/B/C)",
+   "transferable_to_primary": false,
+   "why": "B ve C eksenleri psi tohumuna bagli; A ekseni phi arka planina bagli"
+  },
+  {
+   "arm": "BOTH",
+   "package": "O4.4.3",
+   "psi_seed": "formul duzeyi",
+   "quantity": "virial formulunun uygulanamazligi",
+   "transferable_to_primary": true,
+   "why": "omega^2 < 0 arka plan ozelligidir; psi tohumundan bagimsiz"
+  },
+  {
+   "arm": "CONTROL",
+   "package": "O4.4.3",
+   "psi_seed": "g = 1",
+   "quantity": "D1/D2/D3 esik tanimlari ve %96.8 dogrusal-olmayan kesir",
+   "transferable_to_primary": false,
+   "why": "psi = 0 icin dogrusal olmayan rejim yoktur; kesir psi tohumuna bagli"
+  }
+ ],
+ "control_arm": {
+  "Q_defined": true,
+  "R_Q_T_c": 0.006184314892897948,
+  "R_Q_defined": true,
+  "equivalence_to_primary": false,
+  "grid": 1.0,
+  "label": "MATHEMATICALLY_PROVEN",
+  "mu": 1410673597966.5896,
+  "name": "P01 kontrol kolu (psi != 0, g = 1)",
+  "p01_field": "control_arm_seeded",
+  "psi_0": 14106735979665.895,
+  "psi_dot_0": 1.990000000000003e+25,
+  "psi_over_psi_min": 0.14106735979665894,
+  "why_not_equivalent": "psi_0 != 0 bir baslangic kosuludur; psi = 0 koluyla ayni cozum degildir ve g -> 0 limitinde R_Q tanimsizlasir (0/0). Kontrol kolu, birincil kolun perturbatif genislemesi DEGILDIR: psi_0/psi_min = 0.1411 sonlu ve buyuktur."
+ },
+ "generated_utc": "2026-12-29T10:56:42.296605+00:00",
+ "label": "MATHEMATICALLY_PROVEN",
+ "n_rows": 12,
+ "non_transferable_rows": [
+  "21 satirin G_upper / G_lower / requirement",
+  "enerji aktarimi ham integralleri (I_Q, D)",
+  "arka plan tutarliligi, dal A/B karsilastirmasi, beta_rho",
+  "G_nl = -0.5 ln(1-rho^2)",
+  "21 satirin birlesik VALID/INVALID karari",
+  "R_Q(T_c) = +0.006184314893 (rest/slowroll/attractor uclusu)",
+  "uc eksen siniflandirmasi (A/B/C)",
+  "D1/D2/D3 esik tanimlari ve %96.8 dogrusal-olmayan kesir"
+ ],
+ "primary_arm": {
+  "D": 0.0,
+  "Q": 0.0,
+  "Q_identically_zero": true,
+  "R_Q": null,
+  "R_Q_status": "TANIMSIZ (0/0)",
+  "energy_transfer_defined": false,
+  "label": "MATHEMATICALLY_PROVEN",
+  "name": "P01 birincil kol (psi = 0)",
+  "p01_field": "primary_arm_zero_seed",
+  "phi_initial": "state_at_field_value((1 + phi_offset) Phi_c) — entegre enflasyon yorungesi uzerindeki durum (P01 v1.0 initial_conditions.phi_initial)",
+  "phi_seed_values": {
+   "H_0": 1283481274542.3345,
+   "Phi_0": 2.4254800362234025e+18,
+   "Phi_dot_0": -4.394028121998166e+30,
+   "eps_H_0": 0.988367972010415
+  },
+  "psi_0": 0.0,
+  "psi_dot_0": 0.0,
+  "psi_production_proven": false,
+  "reading": "psi hic tohumlanmaz; klasik denklemin tek cozumu psi(t) = 0'dir. Dolayisiyla Q = 0, D = 0 ve R_Q = 0/0. Bu kolda 'psi uretimi' veya 'enerji aktarimi' KANITLANMAMISTIR; kanitlanacak bir sey de yoktur — soru klasik cercevede tanimsizdir."
+ },
+ "purpose": "§3 — kanonik P01 birincil kolu ile perturbasyon kontrol kolunun ayrilmasi",
+ "schema": "o45.arms/1",
+ "separation_rules": [
+  "R_Q yalnizca kontrol kolunda tanimlidir; birincil kolda 0/0'dir.",
+  "Kontrol kolu sonuclari 'kanonik fiziksel model' olarak etiketlenemez.",
+  "Psi tohumuna bagli her nicelik (G, R_Q, kuantum tabani, beta_seed) kontrol koluna aittir; psi = 0 koluna tasinamaz.",
+  "Phi arka planina ait nicelikler (tohum, eps_H ucu, omega^2 isareti) iki kolda ortaktir."
+ ],
+ "transferable_rows": [
+  "Gronwall kumeleri ve infimum (Set A/B/C/D)",
+  "2525.19 cebiri (D_full/D_ref), dal duzeltmesi",
+  "kanonik phi tohumu (Phi_dot_0 = -4.394e30 GeV^2)",
+  "virial formulunun uygulanamazligi"
+ ],
+ "verdict": "O4.4 / O4.4.1 / O4.4.2 / O4.4.3 nicel sonuclarinin TAMAMI kontrol kolunun g = 1 noktasina aittir; kanonik birincil kolda psi uretimi veya enerji aktarimi gosterilmemistir"
+}

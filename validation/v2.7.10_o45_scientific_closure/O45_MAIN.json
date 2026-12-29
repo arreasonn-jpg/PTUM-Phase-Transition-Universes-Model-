@@ -1,0 +1,58 @@
+{
+ "branch": "arena/df1d29e2-ptum-phase-transition-universe",
+ "files": [
+  "O45_ARMS.json",
+  "O45_AXES.json",
+  "O45_DECISION.json",
+  "O45_ENERGY.json",
+  "O45_FROZEN_INPUTS.json",
+  "O45_INVARIANCE.json",
+  "O45_INVARIANTS.json",
+  "O45_LEDGER.json",
+  "O45_MAIN.json",
+  "O45_NONLINEAR.json",
+  "O45_PROVENANCE.json"
+ ],
+ "gate_statuses": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "generated_utc": "2026-12-29T10:56:42.302199+00:00",
+ "head_commit": "a47c49994781ee868eb7697846d84582649a95d9",
+ "labels": [
+  "MATHEMATICALLY_PROVEN",
+  "ANALYTICALLY_DERIVED",
+  "NUMERICALLY_REPRODUCED",
+  "CONDITIONALLY_SUPPORTED",
+  "UNRESOLVED",
+  "RETRACTED"
+ ],
+ "no_new_physics": true,
+ "no_physical_validation": true,
+ "no_simulation": true,
+ "no_wide_scan": true,
+ "o4_to_o443_readonly": true,
+ "p01": "NOT STARTED",
+ "p01_v1_0_preserved": true,
+ "p01_v1_1_not_opened": true,
+ "package": "validation/v2.7.10_o45_scientific_closure",
+ "parent_commit": "deae05331302c0d7c3bd4c480229d6449dc03c71",
+ "provenance_verdict": "TAM DOGRULANDI",
+ "purpose": "O4–O4.4.3 arastirma hattini tek bir bilimsel kanit ve karar raporunda birlestirmek",
+ "runtime_seconds": 0.0,
+ "schema": "o45.main/1",
+ "sections": [
+  "§1 degismezler",
+  "§2 provenance (ayri)",
+  "§3 kollar",
+  "§4 45 iddia defteri",
+  "§5 21 satir x 3 eksen",
+  "§6 enerji aktarimi karari",
+  "§7 dogrusal olmayan sinir",
+  "§8 bilimsel karar + oncelik"
+ ],
+ "selected_research_priority": "S1",
+ "stage5_closed": true
+}

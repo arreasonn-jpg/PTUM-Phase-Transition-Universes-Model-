@@ -1,0 +1,115 @@
+{
+ "answers": {
+  "1_closed_mathematical_results": {
+   "answer": "Kapanan matematik: (i) psi = a^{-3/2} chi donusumu ve Omega^2 ifadesi; (ii) dE_psi/dt = -3H psidot^2 + Q enerji ozdesligi (kuvartik dahil); (iii) Q = 0.5 m2dot psi^2 tek kanal; (iv) Wronskian Wdot = -3H W ile ikinci buyuyen modun yoklugu; (v) Grönwall kumeleri ve infimum (Set A/B/C/D); (vi) tachyon notrlesmesinin tam kosulu; (vii) G_nl = -0.5 ln(1-rho^2) cebiri; (viii) dal A/B katsayilari ve 2525.19 carpani; (ix) Phi_c'nin eps_H = 1 ucu (O4.3-E1 kapanisi). Bu dokuz baslik icin kanit kaynagi ve gecerlilik alani defterde kayitlidir.",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  "2_initial_condition_dependent": {
+   "answer": "Baslangic kosuluna bagli olanlar: (i) uc enerji aktarim degeri (-0.391370 / +0.048510 / +0.006184314893) — fark yalnizca Phi_dot_0'dan gelir; (ii) kontrol kolunun psi tohumu (g = 1) ve psi_0/psi_min = 0.1411; (iii) R_Q'nun isareti ve buyuklugu; (iv) pencerenin uzunlugu (ayni tohumla %3.6 uzatma 5.73 kat degisim); (v) 21 satirin A/B/C etiketleri (tohum enerjisi ve kuantum tabanina bagli).",
+   "label": "NUMERICALLY_REPRODUCED"
+  },
+  "3_primary_arm_production": {
+   "R_Q": null,
+   "R_Q_status": "TANIMSIZ",
+   "answer": "HAYIR. Kanonik P01 birincil kolunda psi = 0'dir; klasik denklemin tek cozumu psi(t) = 0'dir. Dolayisiyla ne psi uretimi ne de enerji aktarimi gosterilmistir: Q = 0, D = 0 ve R_Q = 0/0 TANIMSIZ. Bu kolda soru klasik cercevede tanimsizdir; kuantum tohumlama bu paketin kapsami disindadir.",
+   "energy_transfer": "SIFIR",
+   "label": "MATHEMATICALLY_PROVEN",
+   "psi_production": false
+  },
+  "4_transfer_to_canonical_model": {
+   "answer": "Kontrol kolu sonuclari kanonik fiziksel modele TASINAMAZ. Uc gerekce: (a) psi_0 = 0 birincil kol psi_0 != 0 kontrol kolunun limiti degildir ve g -> 0'da R_Q tanimsizlasir; (b) enerji aktarim degeri isaret degistirir, yani tohumdan bagimsiz bir fiziksel buyukluk yoktur; (c) R_Q lineer tanidir ve pencerenin %96.8'inde dogrusal rejim gecersizdir. Tasinabilen tek sey arka plan ve katsayi duzeyindeki matematiktir (Omega^2, enerji ozdesligi, Grönwall kumeleri, G_nl cebiri).",
+   "label": "ANALYTICALLY_DERIVED",
+   "non_transferable": [
+    "R_Q degerleri",
+    "psi tohumu",
+    "B ve C eksen etiketleri",
+    "kuantum tabani sonuclari"
+   ],
+   "transferable": [
+    "Omega^2 ifadesi",
+    "enerji ozdesligi",
+    "Grönwall kumeleri",
+    "G_nl cebiri",
+    "Phi arka plani ve eps_H ucu",
+    "virial gecersizligi"
+   ]
+  },
+  "5_growth_vs_transfer_link": {
+   "answer": "Iliski KURULMAMISTIR; yalnizca iki nicelik ayni pencerede yan yana hesaplanmistir. Kontrol kolunda psi genligi T_c icinde 83.5 kat artarken net aktarim +0.006184 kalmaktadir, cunku aktarim isaret degistiren iki bolgenin kismi iptalidir (net, mutlak toplamin ~%11'i). Dahasi genlik artisinin buyuk bolumu dogrusal rejimin disinda gerceklesir. Yani 'buyume var ise enerji aktarimi su kadardir' biciminde bir baginti YOKTUR; kurulmasi S1'in (dogrusal olmayan evrim) sonucuna baglidir.",
+   "label": "ANALYTICALLY_DERIVED"
+  },
+  "6_open_in_nonlinear_regime": {
+   "answer": "Cevapsiz kalanlar: (i) psi_min sonrasi kuvartik doyum genligi ve olceklenme; (ii) iki-alan geri tepmesi ve H uzerindeki etkisi; (iii) dogrusal cozumun gecerlilik sinirindan sonra genligin buyumeye devam edip etmedigi; (iv) psi'nin arka plani bozup bozmadigi (dal A varsayiminin dusup dusmedigi); (v) kuantum tohumlama ile klasik tohum arasindaki iliski; (vi) dogrusal olmayan evrimde enerji aktariminin yeniden tanimi. Bu alti baslik icin HICBIR fiziksel son durum iddiasi uretilmemistir.",
+   "label": "UNRESOLVED"
+  },
+  "7_next_question": {
+   "answer": "Adaylar: S1 (dogrusal olmayan doyum + iki-alan geri tepme), S2 (kuantum tohumlama), S3 (aktarim taniminin yeniden kurulmasi). SECILEN: S1. Gerekce: S1 O4 zincirinin butun fiziksel iceriginin onkosuludur, mevcut donmus altyapiyla yapilabilir, yeni teori/on-kayit degisikligi gerektirmez, yanlislanabilir ve S2 ile S3'un girdisidir.",
+   "label": "CONDITIONALLY_SUPPORTED",
+   "selected": "S1"
+  }
+ },
+ "gate_status_unchanged": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "generated_utc": "2026-12-29T10:56:42.300590+00:00",
+ "n_answers": 7,
+ "no_physical_validation": true,
+ "priority": {
+  "candidates": [
+   {
+    "converts_existing_evidence": true,
+    "cost": "dusuk-orta (tek modul, tek temsilci geometri, ODE seviyesi)",
+    "depends_on": [],
+    "falsifiable": true,
+    "id": "S1",
+    "needs_new_prereg": false,
+    "needs_new_theory": false,
+    "question": "psi_min sonrasi kuvartik doyumun ve iki-alan (A dali) geri tepmesinin hesaplanmasi: dogrusal genlik buyumesi fiziksel olarak neye donusuyor?",
+    "type": "matematik + sayisal (mevcut donmus altyapi)",
+    "why": "O4 zincirinin butun fiziksel icerigi bu soruya baglidir: O4.4.3 pencerenin %96.8'inde dogrusal rejimin gecersiz oldugunu gosterdi, yani mevcut 8 VALID satirin 'buyume' ifadesi dogrusal bir ifadedir. Doyum hesabi bu ifadeyi fiziksel bir sonuca cevirir veya curutur."
+   },
+   {
+    "converts_existing_evidence": false,
+    "cost": "yuksek (yeni formalizm, yeni on-kayit)",
+    "depends_on": [
+     "S1"
+    ],
+    "falsifiable": true,
+    "id": "S2",
+    "needs_new_prereg": true,
+    "needs_new_theory": true,
+    "question": "Kuantum tohumlamanin klasik analize dahil edilmesi: psi = 0 birincil kolunda psi uretimi mumkun mu?",
+    "type": "fizik/teori (stokastik enflasyon veya kuantum durum kurulumu)",
+    "why": "Birincil kolun tek fiziksel sorunudur; ancak mevcut klasik zincirin disinda yeni bir formalizm gerektirir ve S1'in sonucu olmadan yorumlanamaz."
+   },
+   {
+    "converts_existing_evidence": false,
+    "cost": "orta",
+    "depends_on": [
+     "S1"
+    ],
+    "falsifiable": false,
+    "id": "S3",
+    "needs_new_prereg": true,
+    "needs_new_theory": false,
+    "question": "Enerji aktarim oraninin fiziksel taniminin yeniden kurulmasi (R_Q'nun pencere ve lineer tani bagimliligindan kurtarilmasi)",
+    "type": "metodoloji",
+    "why": "R_Q'nun yakinsamadigi ve lineer tani oldugu gosterildi; yeni bir tanim ancak dogrusal olmayan evrim bilindikten sonra anlamli olur, yoksa tanim keyfi kalir."
+   }
+  ],
+  "scope_guard": "S1 onerilen bir sonraki adimdir; bu pakette CALISTIRILMAMISTIR. Gate durumlari degismez, P01 baslatilmaz.",
+  "selected": "S1",
+  "selection_rationale": [
+   "S1, mevcut 8 VALID satirin fiziksel statüsünü belirleyen tek sorudur; O4.4.3 pencerenin %96.8'inde dogrusal rejimin gecersiz oldugunu gosterdi.",
+   "S1 mevcut donmus altyapiyla (Phi arka plani + psi ODE'si) yapilabilir; yeni formalizm, yeni on-kayit veya gate degisikligi gerektirmez.",
+   "S1 yanlislanabilir: doyum genligi psi_min mertebesinde kaliyorsa O4'un fiziksel yorumu zayiflar; buyuk olcude asiyorsa geri tepme zorunlu hale gelir.",
+   "S2 yeni teori (kuantum/stokastik formalizm) ve yeni on-kayit ister; S3 ise S1'in sonucunu girdi olarak kullanir. Ikisi de S1'e baglidir.",
+   "S1'in kapsami dardir: tek temsilci geometri (V0=1e63, m_psi=1e13, lambda=0.01) ve tek pencere; genis tarama YAPILMAZ."
+  ]
+ },
+ "purpose": "§8 — bilimsel karar: yedi soruya dogrudan yanit ve arastirma onceligi",
+ "schema": "o45.decision/1"
+}
