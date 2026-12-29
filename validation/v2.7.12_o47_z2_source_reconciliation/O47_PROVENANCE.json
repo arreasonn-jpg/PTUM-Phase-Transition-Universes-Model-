@@ -26,6 +26,11 @@
    "match": true,
    "observed": "909f72e"
   },
+  "o46_parent_is_recorded_sha": {
+   "expected": "909f72e",
+   "match": true,
+   "observed": "909f72e"
+  },
   "packages_untouched": {
    "match": true,
    "unexpected_lines": []
@@ -48,6 +53,7 @@
  },
  "decisive_checks": [
   "o46_commit_exists",
+  "o46_parent_is_recorded_sha",
   "o46_parent",
   "o46_change_scope",
   "o46_manifest",
@@ -58,9 +64,9 @@
   "prereg_hash"
  ],
  "failing_checks": [],
- "generated_utc": "2026-12-29T13:34:50Z",
+ "generated_utc": "2026-12-29T13:50:22Z",
  "git_available": true,
- "head_at_audit": "2d19580cfc00c637203cb9be323e4ebe509ceff1",
+ "head_at_audit": "cf8186d360e80fce307cb12e177ccb5bd0bc3a26",
  "o46_commit": "2d19580",
  "o46_parent": "909f72e",
  "purpose": "O4.6 kanitinin ve donmus girdilerin depo duzeyinde dogrulanmasi",

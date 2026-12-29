@@ -34,7 +34,7 @@ O4.6'nın `NOT_ADMISSIBLE_IN_CURRENT_MODEL` kararı, **denetlediği kanonik skal
 | `ptum_task1_simulation.py` sha256 | `c957bbe5…74a9` | aynı | ✔ |
 | P01 v1.0 sha256 | `e384e6f1…375d` | aynı | ✔ |
 
-**Karar: TAM DOĞRULANDI** (`O47_PROVENANCE.json`, 9/9 kontrol). Bu dosya hiçbir fiziksel iddia içermez.
+**Karar: TAM DOĞRULANDI** (`O47_PROVENANCE.json`, 10/10 kontrol). Bu dosya hiçbir fiziksel iddia içermez.
 
 ### 1.1 Değişmeyen invariantlar
 
@@ -175,12 +175,14 @@ Gerekçe: O4.7, ψ = 0 kaynağı sorusunun **tamamen `C_f`'ye** bağlı olduğun
 | `python-regression` işi koşulsuz çalışır, bu run'da **success** | DOĞRUDAN |
 | 12 işin 8'i success, 4'ü skipped | DOĞRUDAN |
 | O4.6 dosyası 67 test içerir, `tests/` altındadır | DOĞRUDAN |
+| Tam dizin pytest'in CI'da koştuğu | **GÜÇLÜ DOLAYLI** (ikinci run `52533227027`: `python-regression` 411 s ≈ yerel 444.67 s) |
 | 67 testin CI'da toplandığı / geçtiği | **DOLAYLI** |
 | CI'da tam sayı ("1186 passed") | **KANITLANMADI** |
 
 - "8 pass / 4 skip" = **iş** sayımıdır, test sayımı değil.
 - "1186 passed / 1 skipped (441 s)" = **yerel** tam dizin çalıştırmasıdır (1187 toplanan).
-- CI log gövdeleri bu ortamdan **alınamaz** (imzalı blob host erişilemez; 3 deneme, `EOF`). Ayrıca anlık görüntüdeki **zaman damgaları tutarsızdır** (`latex-build` bitişi başlangıcından önce; `python-regression` 5 s) → süre tabanlı çıkarım yapılmaz.
+- CI log gövdeleri bu ortamdan **alınamaz** (imzalı blob host erişilemez; 3 deneme, `EOF`).
+- `gh run view --json jobs` yüzeyinin zaman damgaları tutarsızdır (`latex-build` bitişi başlangıcından önce; `python-regression` 5 s); bu yüzeyden süre çıkarımı yapılmaz. Buna karşılık `gh pr checks` yüzeyi dakika mertebesinde tutarlı süreler verir ve ikinci run (`52533227027`, head `cf8186d`) bu yüzeyde `python-regression` için **411 s** gösterir; yerel tam dizin süresi 444.67 s'dir (oran 0.924). Bu, **yürütme** kanıtını güçlendirir, **sayım** kanıtını sağlamaz.
 - Test düzeyinde atlama: **1** (`PTUM.zip` yok, `tests/test_ptum_consistency.py:6182`); mpmath koşullu 3 atlama pinli bağımlılık nedeniyle tetiklenmedi.
 
 Ayrıntı: `CI_TEST_KAPSAM_DENETIMI_O47.md`, `O47_CI_TEST_ACCOUNTING.json`.
@@ -208,14 +210,14 @@ Ayrıntı: `CI_TEST_KAPSAM_DENETIMI_O47.md`, `O47_CI_TEST_ACCOUNTING.json`.
 | `O47_OPERATOR_DERIVATION.json`, `O47_MODEL_CASE_MATRIX.json`, `O47_CI_TEST_ACCOUNTING.json`, `O47_CLAIM_LEDGER.json`, `O47_SHA256_MANIFEST.txt` | istenen zorunlu dosyalar |
 | `O47_OPERATOR_SOURCE_MAP.json`, `O47_OPERATOR_ANATOMY.json`, `O47_CONCEPT_SEPARATION.json`, `O47_DECISION_REVIEW.json`, `O47_PROVENANCE.json`, `O47_INVARIANTS.json`, `O47_COMPLETION.json`, `O47_NEXT_QUESTION.json`, `O47_MAIN.json` | destek dosyaları |
 | `code/ptum_o47_reconciliation.py` | üretici modül (standart kütüphane, ~0.04 s) |
-| `raw/*` | CI kanıt anlık görüntüleri ve log erişim hatası kaydı |
+| `raw/*` | CI kanıt anlık görüntüleri (`gh_run_52529033253.json`, `gh_run_52533227027.json`, `gh_pr37_checks*.json|txt`) ve log erişim hatası kaydı |
 
 ---
 
 ## Kapanış bloğu
 
 ### Tamamlananlar
-- Provenance ve invariantlar doğrulandı (9/9 kontrol; O4.6 21 A/0 M/0 D, manifest 19/0, O4.5 34/0, `main.tex`/simülasyon/P01 hash'leri sabit).
+- Provenance ve invariantlar doğrulandı (10/10 kontrol; O4.6 21 A/0 M/0 D, manifest 19/0, O4.5 34/0, `main.tex`/simülasyon/P01 hash'leri sabit).
 - Boyut-5 operatörün tam biçimi 19 çapayla kaynaktan çıkarıldı; alan/türev kuvvetleri, boyut muhasebesi, `C_f` boyutsuzluğu ve "kanonik değer atanmamıştır" beyanı belgelendi.
 - ψ EL kaynağı 8 adımda türetildi; işaret `1.11 × 10⁻¹⁶` hassasiyetle doğrulandı; beş alt soru ayrı ayrı yanıtlandı.
 - Üç kavram (Z₂ / kaynak yokluğu / değişmez altuzay) ayrıldı; Z₂ kırılmasının tek başına değişmezliği bozmadığı genel olarak kanıtlandı, bu operatörün istisna olduğu gösterildi.

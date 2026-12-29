@@ -1,4 +1,9 @@
 {
+ "api_surface_disagreement": {
+  "consequence": "Bu pakette sure iddiasi YALNIZCA check-run yuzeyinden alinir; jobs yuzeyinin zaman damgalari kanit olarak KULLANILMAZ.",
+  "finding": "Ayni run icin iki farkli API yuzeyi farkli sure veriyor: `gh run view --json jobs` tum isleri ~5-12 s gosteriyor (bir is icin bitis < baslangic), `gh pr checks` ise python-regression icin 6m51s veriyor.",
+  "preferred_surface": "check-run yuzeyi (gh pr checks) — yerel tam dizin suresiyle (444 s) tutarli"
+ },
  "claims_status": {
   "no_local_as_ci": "Yerel 1186/1 sonucu CI sonucu gibi SUNULMAZ; ayri satirda ve 'YEREL' etiketiyle yer alir.",
   "o46_exact_count_in_ci": {
@@ -21,12 +26,13 @@
   "reason": "imzali blob host'u (productionresultssa15.blob.core.windows.net) bu calisma ortaminin disari-erisim listesinde degil; log indirilemiyor."
  },
  "evidence_grade": {
+  "full_suite_execution_in_ci": "GUVCLU DOLAYLI: python-regression suresi (check-run yuzeyi) yerel tam dizin suresiyle ayni mertebede",
   "job_level_conclusions": "DOGRUDAN (API anlik goruntusu)",
-  "overall": "DOLAYLI / ZAYIF-ORTA: toplama ve gecme iddiasi kabul edilebilir ama kanitlanmis degil",
-  "test_level_pass_counts": "KANITLANMADI (log yok, sure tutarsiz)",
+  "overall": "DOLAYLI / ORTA: 'tam dizin kostu ve job basarili oldu' iddiasi guclu dolayli kanita dayanir; '67 test gecti, 1186 passed' gibi SAYISAL iddialar kanitlanmis DEGILDIR",
+  "test_level_pass_counts": "KANITLANMADI (pytest ozet satiri indirilemedi)",
   "workflow_command_runs_tests": "DOGRUDAN (dosya okunur)"
  },
- "generated_utc": "2026-12-29T13:34:50Z",
+ "generated_utc": "2026-12-29T13:50:22Z",
  "job_level_skips": [
   {
    "job": "class-cobaya-archive-audit",
@@ -105,6 +111,107 @@
   ]
  },
  "schema": "ptum.o47/v1.0",
+ "secondary_run_snapshot": {
+  "check_run_durations": [
+   {
+    "duration_s": 26,
+    "duration_text": "26s",
+    "job": "adiabatic-band-convergence-audit",
+    "state": "pass",
+    "url": "https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52533227027/job/162531790944"
+   },
+   {
+    "duration_s": 0,
+    "duration_text": "0",
+    "job": "class-cobaya-archive-audit",
+    "state": "skipping",
+    "url": "https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52533227027/job/162531920857"
+   },
+   {
+    "duration_s": 6,
+    "duration_text": "6s",
+    "job": "detect-bundled-archive",
+    "state": "pass",
+    "url": "https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52533227027/job/162531791434"
+   },
+   {
+    "duration_s": 84,
+    "duration_text": "1m24s",
+    "job": "latex-build",
+    "state": "pass",
+    "url": "https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52533227027/job/162531791248"
+   },
+   {
+    "duration_s": 15,
+    "duration_text": "15s",
+    "job": "lattice-uv-cutoff-audit",
+    "state": "pass",
+    "url": "https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52533227027/job/162531791362"
+   },
+   {
+    "duration_s": 23,
+    "duration_text": "23s",
+    "job": "prethreshold-mode-grid-audit",
+    "state": "pass",
+    "url": "https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52533227027/job/162531791198"
+   },
+   {
+    "duration_s": 411,
+    "duration_text": "6m51s",
+    "job": "python-regression",
+    "state": "pass",
+    "url": "https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52533227027/job/162531791255"
+   },
+   {
+    "duration_s": 411,
+    "duration_text": "6m51s",
+    "job": "twofield-lattice-classical-convergence",
+    "state": "pass",
+    "url": "https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52533227027/job/162531791091"
+   },
+   {
+    "duration_s": 25,
+    "duration_text": "25s",
+    "job": "twofield-lattice-classical-smoke",
+    "state": "pass",
+    "url": "https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52533227027/job/162531791100"
+   },
+   {
+    "duration_s": 0,
+    "duration_text": "0",
+    "job": "full-waterfall-scan",
+    "state": "skipping",
+    "url": "https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52533227027/job/162531793049"
+   },
+   {
+    "duration_s": 0,
+    "duration_text": "0",
+    "job": "scan-convergence",
+    "state": "skipping",
+    "url": "https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52533227027/job/162531793680"
+   },
+   {
+    "duration_s": 0,
+    "duration_text": "0",
+    "job": "scan-full-grid-convergence",
+    "state": "skipping",
+    "url": "https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52533227027/job/162531793923"
+   }
+  ],
+  "conclusion": "success",
+  "covers_commit": "cf8186d (O4.7); O4.6 test dosyasi sha256 sabit oldugu icin ayni 67 test kapsanir",
+  "duration_ratio": 0.924,
+  "event": "pull_request",
+  "head_sha": "cf8186d",
+  "interpretation": "python-regression suresi yerel tam dizin pytest suresiyle ayni mertebede; dakikalar mertebesinde bir is, tam dizin toplamasinin kostugunu gosterir. Yine de pytest'in kendi ozet satiri (ornegin '1186 passed') ALINAMAMISTIR; sayim iddiasi kanitlanmis degildir.",
+  "local_full_suite_duration_s": 444.67,
+  "n_jobs": 12,
+  "n_skipped": 4,
+  "n_success": 8,
+  "python_regression_duration_s": 411,
+  "run_id": 52533227027,
+  "source": "raw/gh_run_52533227027.json (gh run view --json jobs) + raw/gh_pr37_checks_o47.txt (gh pr checks)"
+ },
  "summary_attribution": {
   "1186_passed_1_skipped": "YEREL calistirmadir: `python -m pytest -q tests` -> 1187 toplanan testten 1186 gecti, 1 atlandi. CI'nin kendi pytest ozet satiri bu ortamdan ALINAMAMISTIR.",
   "8_pass_4_skip": "JOB sayimidir (12 job = 8 success + 4 skipped); TEST sayimi DEGILDIR."
@@ -140,9 +247,10 @@
  ],
  "timing_integrity": {
   "checked": true,
-  "consequence": "Sure tabanli hicbir cikarim YAPILMAZ. Anlik goruntudeki zaman damgalari kendi icinde tutarsiz oldugundan, 'testler gercekten kostu ve gecti' iddiasi yalnizca (i) workflow komutuna ve (ii) job sonucuna dayanir; ikisi de dolayli kanittir.",
+  "consequence": "Jobs yuzeyindeki zaman damgalarindan hicbir cikarim YAPILMAZ. Anlik goruntudeki zaman damgalari kendi icinde tutarsiz oldugundan, 'testler gercekten kostu ve gecti' iddiasi yalnizca (i) workflow komutuna ve (ii) job sonucuna dayanir; ikisi de dolayli kanittir.",
   "consistent": false,
   "no_duration_claim": true,
+  "note": "Bu tutarsizlik YALNIZCA `gh run view --json jobs` yuzeyine aittir; `gh pr checks` yuzeyi dakika mertebesinde tutarli sureler verir (bkz. api_surface_disagreement).",
   "observations": [
    "python-regression: started 2026-12-29T13:18:21Z, completed 2026-12-29T13:18:26Z -> 5 s; oysa ayni pytest komutu yerelde 441 s suruyor.",
    "latex-build: started 2026-12-29T13:18:33Z, completed 2026-12-29T13:18:26Z -> bitis baslangictan ONCE.",

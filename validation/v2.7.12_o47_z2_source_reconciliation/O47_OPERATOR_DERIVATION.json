@@ -38,7 +38,7 @@
    "textual_support": "main.tex:719-720: 'with the expectation value of the SM source operator neglected, the zero-field solution remains an exact classical solution'"
   }
  },
- "generated_utc": "2026-12-29T13:34:50Z",
+ "generated_utc": "2026-12-29T13:50:22Z",
  "no_number_produced": {
   "statement": "<O_SM>, C_f ve Lambda degerleri verilmedigi icin psi_* ve eps_bias icin SAYISAL deger hesaplanmamistir; bu pakette hicbir simulasyon veya ODE cozumu yapilmaz.",
   "true": true

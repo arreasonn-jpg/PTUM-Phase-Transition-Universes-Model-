@@ -29,7 +29,7 @@
    "reason": "C_f bilinmeden hesaplanamaz; Q47-CF-PROVENANCE'in arkasinda bekler"
   }
  ],
- "generated_utc": "2026-12-29T13:34:50Z",
+ "generated_utc": "2026-12-29T13:50:22Z",
  "o46_next_question_unchanged": "Q46-PSI-SEED-DERIVATION",
  "purpose": "O4.7 sonrasi TEK arastirma sorusu (en fazla uc aday arasindan secilmistir)",
  "relation_to_o46": "Q47-CF-PROVENANCE, Q46-PSI-SEED-DERIVATION'in onkosulunu adresler; onu degistirmez, ona girdi saglar.",

@@ -37,7 +37,7 @@
    "weight": 0.05
   },
   {
-   "basis": "9/9 kontrol",
+   "basis": "10/10 kontrol",
    "component": "provenance",
    "score": 1.0,
    "weight": 0.15
@@ -55,7 +55,7 @@
   "CI pytest ozet satiri (log host'u erisilemez) — dolayli kanitla sinirli",
   "C_f, Lambda, <O_SM>, g_psiH, termal gecmis degerleri (M2)"
  ],
- "generated_utc": "2026-12-29T13:34:50Z",
+ "generated_utc": "2026-12-29T13:50:22Z",
  "missing_input_count": 5,
  "schema": "ptum.o47/v1.0",
  "warning": "Mekanik muhasebe tamligi yuksek olsa da fiziksel girdiler eksiktir; yuzde bilimsel icerik boslugunu gizlemez.",

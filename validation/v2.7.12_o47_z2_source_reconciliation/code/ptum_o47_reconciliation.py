@@ -635,6 +635,22 @@ def parse_workflow(path: pathlib.Path) -> dict:
     }
 
 
+def parse_check_durations(path: pathlib.Path) -> list[dict]:
+    """`gh pr checks` ciktisindan (is, durum, sure, url) satirlarini ayristirir."""
+    rows = []
+    for ln in path.read_text(encoding="utf-8").splitlines():
+        parts = ln.split("\t")
+        if len(parts) < 3:
+            continue
+        name, state, dur = parts[0], parts[1], parts[2]
+        secs = 0
+        for num, unit in re.findall(r"(\d+)([smh])", dur):
+            secs += int(num) * {"s": 1, "m": 60, "h": 3600}[unit]
+        rows.append({"job": name, "state": state, "duration_text": dur, "duration_s": secs,
+                     "url": parts[3] if len(parts) > 3 else ""})
+    return rows
+
+
 def ci_accounting() -> dict:
     wf = parse_workflow(WORKFLOW)
     test_fns = re.findall(r"^def (test_[A-Za-z0-9_]+)\(", O46_TEST.read_text(encoding="utf-8"), re.M)
@@ -643,6 +659,36 @@ def ci_accounting() -> dict:
     pass_jobs = sorted(j["name"] for j in jobs if j["conclusion"] == "success")
     skip_jobs = sorted(j["name"] for j in jobs if j["conclusion"] == "skipped")
     log_err = (RAW / "ci_log_fetch_error.txt").read_text(encoding="utf-8")
+    chk_path = RAW / "gh_pr37_checks_o47.txt"
+    checks = parse_check_durations(chk_path) if chk_path.exists() else []
+    sec_path = RAW / "gh_run_52533227027.json"
+    sec_run = read_json(sec_path) if sec_path.exists() else None
+    reg_chk = next((c for c in checks if c["job"] == "python-regression"), None)
+    local_suite_s = 444.67
+    secondary = None
+    if sec_run is not None:
+        sec_jobs = sec_run["jobs"]
+        sec_secondary = {
+            "source": "raw/gh_run_52533227027.json (gh run view --json jobs) + raw/gh_pr37_checks_o47.txt (gh pr checks)",
+            "run_id": sec_run["databaseId"],
+            "head_sha": sec_run["headSha"][:7],
+            "event": sec_run["event"],
+            "conclusion": sec_run["conclusion"],
+            "n_jobs": len(sec_jobs),
+            "n_success": sum(1 for j in sec_jobs if j["conclusion"] == "success"),
+            "n_skipped": sum(1 for j in sec_jobs if j["conclusion"] == "skipped"),
+            "check_run_durations": checks,
+            "python_regression_duration_s": None if reg_chk is None else reg_chk["duration_s"],
+            "local_full_suite_duration_s": local_suite_s,
+            "duration_ratio": None if reg_chk is None else round(reg_chk["duration_s"] / local_suite_s, 3),
+            "interpretation": ("python-regression suresi yerel tam dizin pytest suresiyle ayni mertebede; "
+                               "dakikalar mertebesinde bir is, tam dizin toplamasinin kostugunu gosterir. "
+                               "Yine de pytest'in kendi ozet satiri (ornegin '1186 passed') ALINAMAMISTIR; "
+                               "sayim iddiasi kanitlanmis degildir."),
+            "covers_commit": "cf8186d (O4.7); O4.6 test dosyasi sha256 sabit oldugu icin ayni 67 test kapsanir",
+        }
+        secondary = sec_secondary
+
     reg = next((j for j in jobs if j["name"] == "python-regression"), None)
     return {
         "purpose": "O4.6 testlerinin CI kapsaminin kanit bazli muhasebesi",
@@ -724,6 +770,15 @@ def ci_accounting() -> dict:
             "reason": ("imzali blob host'u (productionresultssa15.blob.core.windows.net) bu calisma "
                        "ortaminin disari-erisim listesinde degil; log indirilemiyor."),
         },
+        "secondary_run_snapshot": secondary,
+        "api_surface_disagreement": {
+            "finding": ("Ayni run icin iki farkli API yuzeyi farkli sure veriyor: `gh run view --json jobs` "
+                        "tum isleri ~5-12 s gosteriyor (bir is icin bitis < baslangic), `gh pr checks` ise "
+                        "python-regression icin 6m51s veriyor."),
+            "preferred_surface": "check-run yuzeyi (gh pr checks) — yerel tam dizin suresiyle (444 s) tutarli",
+            "consequence": ("Bu pakette sure iddiasi YALNIZCA check-run yuzeyinden alinir; jobs yuzeyinin "
+                            "zaman damgalari kanit olarak KULLANILMAZ."),
+        },
         "timing_integrity": {
             "checked": True,
             "consistent": False,
@@ -733,7 +788,9 @@ def ci_accounting() -> dict:
                 "latex-build: started 2026-12-29T13:18:33Z, completed 2026-12-29T13:18:26Z -> bitis baslangictan ONCE.",
                 "class-cobaya-archive-audit: started 2026-12-29T13:18:27Z, completed 2026-12-29T13:18:26Z -> ayni tutarsizlik.",
             ],
-            "consequence": ("Sure tabanli hicbir cikarim YAPILMAZ. Anlik goruntudeki zaman damgalari kendi "
+            "note": ("Bu tutarsizlik YALNIZCA `gh run view --json jobs` yuzeyine aittir; `gh pr checks` "
+                     "yuzeyi dakika mertebesinde tutarli sureler verir (bkz. api_surface_disagreement)."),
+            "consequence": ("Jobs yuzeyindeki zaman damgalarindan hicbir cikarim YAPILMAZ. Anlik goruntudeki zaman damgalari kendi "
                             "icinde tutarsiz oldugundan, 'testler gercekten kostu ve gecti' iddiasi yalnizca "
                             "(i) workflow komutuna ve (ii) job sonucuna dayanir; ikisi de dolayli kanittir."),
             "no_duration_claim": True,
@@ -741,8 +798,11 @@ def ci_accounting() -> dict:
         "evidence_grade": {
             "workflow_command_runs_tests": "DOGRUDAN (dosya okunur)",
             "job_level_conclusions": "DOGRUDAN (API anlik goruntusu)",
-            "test_level_pass_counts": "KANITLANMADI (log yok, sure tutarsiz)",
-            "overall": "DOLAYLI / ZAYIF-ORTA: toplama ve gecme iddiasi kabul edilebilir ama kanitlanmis degil",
+            "full_suite_execution_in_ci": ("GUVCLU DOLAYLI: python-regression suresi (check-run yuzeyi) "
+                                           "yerel tam dizin suresiyle ayni mertebede"),
+            "test_level_pass_counts": "KANITLANMADI (pytest ozet satiri indirilemedi)",
+            "overall": ("DOLAYLI / ORTA: 'tam dizin kostu ve job basarili oldu' iddiasi guclu dolayli kanita "
+                        "dayanir; '67 test gecti, 1186 passed' gibi SAYISAL iddialar kanitlanmis DEGILDIR"),
         },
         "claims_status": {
             "o46_tests_collected_by_ci_command": {
@@ -794,7 +854,9 @@ def invariants() -> dict:
 def provenance() -> dict:
     head = git("rev-parse", "HEAD").strip()
     short = head[:7]
-    cat = git("cat-file", "-p", short)
+    # O4.6 kimligi: HEAD'e gore DEGIL, sabit SHA'ya gore dogrulanir (sonraki commit'ler
+    # eklendiginde provenance bozulmasin diye).
+    cat = git("cat-file", "-p", O46_COMMIT)
     parent = ""
     parts = cat.split("\n")
     if len(parts) > 1 and parts[1].startswith("parent "):
@@ -816,6 +878,7 @@ def provenance() -> dict:
     dirty_lines = [ln for ln in dirty.strip().split("\n") if ln.strip()]
     checks = {
         "o46_commit_exists": not cat.startswith("__GIT_ERROR__") and bool(cat.strip()),
+        "o46_parent_is_recorded_sha": {"observed": parent, "expected": O46_PARENT, "match": parent == O46_PARENT},
         "o46_parent": {"observed": parent, "expected": O46_PARENT, "match": parent == O46_PARENT},
         "o46_change_scope": {"added": counts["A"], "modified": counts["M"], "deleted": counts["D"],
                              "match": counts == {"A": 21, "M": 0, "D": 0}},

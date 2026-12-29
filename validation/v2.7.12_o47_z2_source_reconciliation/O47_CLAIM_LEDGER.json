@@ -349,7 +349,7 @@
    "statement": "CI anlik goruntusundeki zaman damgalari kendi icinde tutarsizdir (latex-build bitisi baslangicindan once; python-regression 5 s, yerelde 441 s) -> sure tabanli hicbir cikarim yapilmaz"
   }
  ],
- "generated_utc": "2026-12-29T13:34:50Z",
+ "generated_utc": "2026-12-29T13:50:22Z",
  "ids_unique": true,
  "label_counts": {
   "ANALYTICALLY_DERIVED": 10,

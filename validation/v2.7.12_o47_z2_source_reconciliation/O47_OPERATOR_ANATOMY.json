@@ -21,7 +21,7 @@
   "present_in_manuscript_action": true,
   "why": "L_rh, L_full'un parcasi olarak yazilmistir (main.tex:2136-2142: 'already included ... not to be added a second time'); ancak (i) katsayilar sabitlenmemis, (ii) homojen kod Higgs/fermiyon alanlarini evrilmez (main.tex:2131)."
  },
- "generated_utc": "2026-12-29T13:34:50Z",
+ "generated_utc": "2026-12-29T13:50:22Z",
  "lagrangian": {
   "expression": "L_rh = -(psi/Lambda) O_SM - (1/2) g_psiH psi^2 H^dagger H",
   "psi_power": {

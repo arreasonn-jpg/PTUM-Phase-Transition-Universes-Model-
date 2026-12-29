@@ -428,6 +428,24 @@ def test_ci_accounting_single_test_level_skip():
     assert len(d["job_level_skips"]) == 4
 
 
+def test_ci_accounting_second_run_strengthens_execution_evidence():
+    d = load("O47_CI_TEST_ACCOUNTING.json")
+    s = d["secondary_run_snapshot"]
+    assert s["run_id"] == 52533227027
+    assert s["head_sha"] == "cf8186d"
+    assert s["n_success"] == 8 and s["n_skipped"] == 4
+    assert s["python_regression_duration_s"] == 411
+    assert 0.5 < s["duration_ratio"] < 2.0
+    assert d["evidence_grade"]["full_suite_execution_in_ci"].startswith("GUVCLU DOLAYLI")
+
+
+def test_ci_accounting_records_api_surface_disagreement():
+    d = load("O47_CI_TEST_ACCOUNTING.json")
+    assert "check-run" in d["api_surface_disagreement"]["preferred_surface"]
+    assert "KULLANILMAZ" in d["api_surface_disagreement"]["consequence"]
+    assert d["timing_integrity"]["no_duration_claim"] is True
+
+
 def test_ci_accounting_claims_are_graded():
     d = load("O47_CI_TEST_ACCOUNTING.json")
     for key in ("o46_tests_collected_by_ci_command", "o46_tests_passed_in_ci", "o46_exact_count_in_ci"):

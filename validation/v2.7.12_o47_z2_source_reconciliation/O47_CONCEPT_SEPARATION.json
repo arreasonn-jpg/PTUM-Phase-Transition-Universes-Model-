@@ -27,7 +27,7 @@
    "status_m1": "SAGLANMAZ (tadpole varsa psi=0 cozum bile degildir)"
   }
  ],
- "generated_utc": "2026-12-29T13:34:50Z",
+ "generated_utc": "2026-12-29T13:50:22Z",
  "implication": {
   "dimension5_is_the_exception": true,
   "this_operator": "Boyut-5 terim psi^1 ile lineer oldugundan hem Z2'yi kirar HEM DE <O_SM> != 0 iken psi=0'da kaynak uretir; ikisi burada AYNI terimden gelir (tadpole).",
