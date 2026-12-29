@@ -1,0 +1,59 @@
+{
+ "candidates": [
+  {
+   "id": "Q47-CAND-1",
+   "question": "PTUM'nin UV tamamlanmasinda Wilson katsayilari C_f ve cutoff Lambda sabitlenebilir mi; sabitlenemiyorsa EFT belirsizligi niceleştirilebilir mi?",
+   "requires_new_parameter": false,
+   "requires_new_simulation": false
+  },
+  {
+   "id": "Q47-CAND-2",
+   "question": "<O_SM>(T) termal beklentisi ilk devirde sayisal olarak ne kadardir?",
+   "requires_new_parameter": true,
+   "requires_new_simulation": true
+  },
+  {
+   "id": "Q47-CAND-3",
+   "question": "Renormalize iki-vakum bias'i ve domain-wall omru nasil hesaplanir?",
+   "requires_new_parameter": true,
+   "requires_new_simulation": true
+  }
+ ],
+ "deferred": [
+  {
+   "id": "Q47-CAND-2",
+   "reason": "yeni simulasyon ve yeni termal girdi gerektirir; O4.7 kapsami disinda"
+  },
+  {
+   "id": "Q47-CAND-3",
+   "reason": "C_f bilinmeden hesaplanamaz; Q47-CF-PROVENANCE'in arkasinda bekler"
+  }
+ ],
+ "generated_utc": "2026-12-29T13:34:50Z",
+ "o46_next_question_unchanged": "Q46-PSI-SEED-DERIVATION",
+ "purpose": "O4.7 sonrasi TEK arastirma sorusu (en fazla uc aday arasindan secilmistir)",
+ "relation_to_o46": "Q47-CF-PROVENANCE, Q46-PSI-SEED-DERIVATION'in onkosulunu adresler; onu degistirmez, ona girdi saglar.",
+ "s1_remains_suspended": true,
+ "schema": "ptum.o47/v1.0",
+ "selected": {
+  "does_not_change": [
+   "Gate durumlari",
+   "Stage-5 kapali",
+   "P01 v1.0 dondurulmus",
+   "O4.5/O4.6 iddialari"
+  ],
+  "id": "Q47-CAND-1",
+  "name": "Q47-CF-PROVENANCE",
+  "not_a_physics_claim": true,
+  "prerequisites": [
+   "C_{u,d,e} Wilson katsayilari (deger ve flavor yapisi)",
+   "Lambda cutoff degeri",
+   "<O_SM> renormalize beklentisi ve faz (EW kirilmis/simetrik)",
+   "g_psiH Higgs-portal katsayisi",
+   "ilgili devirdeki termal gecmis (kirilmis faz mi?)"
+  ],
+  "question": "Q47-CF-PROVENANCE: PTUM'nin kendi UV motivasyonunda C_f ve Lambda sabitlenebilir mi; sabitlenemiyorsa EFT belirsizligi (C_f'nin izinli araligi ve buna bagli psi tohumu) niceleştirilebilir mi?",
+  "why": "O4.7, psi=0 kaynagi sorusunun tamamen C_f'ye bagli oldugunu gosterdi; M2 durumunun kalkmasi icin tek eksik bu katsayidir."
+ },
+ "selection_rule": "onceki paketlerin kararlarini degistirmeyen, yeni simulasyon/parametre eklemeyen, ve M0/M1/M2 belirsizligini dogrudan azaltan soru secilir"
+}

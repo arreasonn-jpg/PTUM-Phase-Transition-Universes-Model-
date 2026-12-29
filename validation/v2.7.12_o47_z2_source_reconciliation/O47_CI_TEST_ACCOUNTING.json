@@ -1,0 +1,216 @@
+{
+ "claims_status": {
+  "no_local_as_ci": "Yerel 1186/1 sonucu CI sonucu gibi SUNULMAZ; ayri satirda ve 'YEREL' etiketiyle yer alir.",
+  "o46_exact_count_in_ci": {
+   "basis": "CI log satiri (pytest ozet satiri) indirilemedi",
+   "status": "KANITLANMADI"
+  },
+  "o46_tests_collected_by_ci_command": {
+   "basis": "workflow 'python -m pytest -q tests' tum tests/ dizinini toplar; dosya tests/ altinda",
+   "status": "DOLAYLI KANIT"
+  },
+  "o46_tests_passed_in_ci": {
+   "basis": "python-regression job conclusion=success; pytest hata sayisi > 0 olsaydi adim basarisiz olurdu",
+   "status": "DOLAYLI KANIT"
+  }
+ },
+ "direct_log_evidence": {
+  "attempted": "gh run view --job 162517406026 --log ; gh api .../actions/jobs/162517406026/logs",
+  "available": false,
+  "error": "reason: sandbox outbound allowlist covers github.com / api.github.com / codeload / pypi / npm only; the signed blob host is not reachable.",
+  "reason": "imzali blob host'u (productionresultssa15.blob.core.windows.net) bu calisma ortaminin disari-erisim listesinde degil; log indirilemiyor."
+ },
+ "evidence_grade": {
+  "job_level_conclusions": "DOGRUDAN (API anlik goruntusu)",
+  "overall": "DOLAYLI / ZAYIF-ORTA: toplama ve gecme iddiasi kabul edilebilir ama kanitlanmis degil",
+  "test_level_pass_counts": "KANITLANMADI (log yok, sure tutarsiz)",
+  "workflow_command_runs_tests": "DOGRUDAN (dosya okunur)"
+ },
+ "generated_utc": "2026-12-29T13:34:50Z",
+ "job_level_skips": [
+  {
+   "job": "class-cobaya-archive-audit",
+   "reason": "needs.detect-bundled-archive.outputs.archive_present == 'true'"
+  },
+  {
+   "job": "full-waterfall-scan",
+   "reason": "yalnizca ptum/full-scan-* dali, [FULL-SCAN] PR basligi veya workflow_dispatch"
+  },
+  {
+   "job": "scan-convergence",
+   "reason": "yalnizca ptum/convergence-* dali veya [FULL-SCAN] PR basligi"
+  },
+  {
+   "job": "scan-full-grid-convergence",
+   "reason": "yalnizca ptum/full-grid-convergence-* dali veya [FULL-SCAN] PR basligi"
+  }
+ ],
+ "o46_test_file": {
+  "expected": 67,
+  "in_collection_root": true,
+  "matches": true,
+  "n_test_functions": 67,
+  "path": "tests/test_ptum_o46_admissibility.py",
+  "sha256": "78061826f9c796e67498ae71056d0170bcfe6c1e44d68d9e619d4cbda38d44ac"
+ },
+ "purpose": "O4.6 testlerinin CI kapsaminin kanit bazli muhasebesi",
+ "run_snapshot": {
+  "conclusion": "success",
+  "event": "pull_request",
+  "head_sha": "2d19580",
+  "n_jobs": 12,
+  "n_skipped": 4,
+  "n_success": 8,
+  "python_regression_job": {
+   "completed_at": "2026-12-29T13:18:26Z",
+   "conclusion": "success",
+   "name": "python-regression",
+   "started_at": "2026-12-29T13:18:21Z",
+   "steps": [
+    "Set up job",
+    "Run actions/checkout@v7",
+    "Run actions/setup-python@v7",
+    "Install test dependencies",
+    "Run PTUM regression tests",
+    "Run four-trajectory two-scale CI smoke scan",
+    "Upload two-scale CI smoke summary",
+    "Post Run actions/setup-python@v7",
+    "Post Run actions/checkout@v7",
+    "Complete job"
+   ]
+  },
+  "run_id": 52529033253,
+  "skipped_jobs": [
+   "class-cobaya-archive-audit",
+   "full-waterfall-scan",
+   "scan-convergence",
+   "scan-full-grid-convergence"
+  ],
+  "skipped_reasons": {
+   "class-cobaya-archive-audit": "needs.detect-bundled-archive.outputs.archive_present == 'true'",
+   "full-waterfall-scan": "yalnizca ptum/full-scan-* dali, [FULL-SCAN] PR basligi veya workflow_dispatch",
+   "scan-convergence": "yalnizca ptum/convergence-* dali veya [FULL-SCAN] PR basligi",
+   "scan-full-grid-convergence": "yalnizca ptum/full-grid-convergence-* dali veya [FULL-SCAN] PR basligi"
+  },
+  "source": "raw/gh_run_52529033253.json (gh run view --json jobs)",
+  "success_jobs": [
+   "adiabatic-band-convergence-audit",
+   "detect-bundled-archive",
+   "latex-build",
+   "lattice-uv-cutoff-audit",
+   "prethreshold-mode-grid-audit",
+   "python-regression",
+   "twofield-lattice-classical-convergence",
+   "twofield-lattice-classical-smoke"
+  ]
+ },
+ "schema": "ptum.o47/v1.0",
+ "summary_attribution": {
+  "1186_passed_1_skipped": "YEREL calistirmadir: `python -m pytest -q tests` -> 1187 toplanan testten 1186 gecti, 1 atlandi. CI'nin kendi pytest ozet satiri bu ortamdan ALINAMAMISTIR.",
+  "8_pass_4_skip": "JOB sayimidir (12 job = 8 success + 4 skipped); TEST sayimi DEGILDIR."
+ },
+ "test_level_skip_conditionals": [
+  {
+   "condition": "skipif(mp is None)",
+   "fires_locally": false,
+   "note": "mpmath pinli oldugu icin yerelde de atlanmadi",
+   "source": "tests/test_ptum_v24_hadamard.py:99"
+  },
+  {
+   "condition": "mpmath yoksa skip",
+   "fires_locally": false,
+   "note": "mpmath pinli",
+   "source": "tests/test_ptum_v25_hadamard_state.py:62"
+  },
+  {
+   "condition": "mpmath yoksa skip",
+   "fires_locally": false,
+   "note": "mpmath pinli",
+   "source": "tests/test_ptum_v25_hadamard_state.py:73"
+  }
+ ],
+ "test_level_skips": [
+  {
+   "ci_annotation": "detect-bundled-archive adimi PTUM.zip olmadigi icin archive_present=false yazar",
+   "count": 1,
+   "reason": "PTUM.zip bu dalin izlenen agacinda yok (arsiv envanteri atlanir); pytest.skip cagrisi",
+   "source": "tests/test_ptum_consistency.py:6182",
+   "test": "tests/test_ptum_consistency.py::test_tracked_ptum_zip_archive_inventory_is_pinned_and_contains_no_class_cobaya_inputs"
+  }
+ ],
+ "timing_integrity": {
+  "checked": true,
+  "consequence": "Sure tabanli hicbir cikarim YAPILMAZ. Anlik goruntudeki zaman damgalari kendi icinde tutarsiz oldugundan, 'testler gercekten kostu ve gecti' iddiasi yalnizca (i) workflow komutuna ve (ii) job sonucuna dayanir; ikisi de dolayli kanittir.",
+  "consistent": false,
+  "no_duration_claim": true,
+  "observations": [
+   "python-regression: started 2026-12-29T13:18:21Z, completed 2026-12-29T13:18:26Z -> 5 s; oysa ayni pytest komutu yerelde 441 s suruyor.",
+   "latex-build: started 2026-12-29T13:18:33Z, completed 2026-12-29T13:18:26Z -> bitis baslangictan ONCE.",
+   "class-cobaya-archive-audit: started 2026-12-29T13:18:27Z, completed 2026-12-29T13:18:26Z -> ayni tutarsizlik."
+  ]
+ },
+ "workflow": {
+  "always_run_jobs": [
+   "python-regression",
+   "lattice-uv-cutoff-audit",
+   "latex-build",
+   "adiabatic-band-convergence-audit",
+   "prethreshold-mode-grid-audit",
+   "twofield-lattice-classical-smoke",
+   "twofield-lattice-classical-convergence",
+   "detect-bundled-archive"
+  ],
+  "collection_root": "tests/ (dizin duzeyinde; dosya/dugum secimi yok)",
+  "conditional_jobs": [
+   "full-waterfall-scan",
+   "scan-convergence",
+   "scan-full-grid-convergence",
+   "class-cobaya-archive-audit"
+  ],
+  "dependencies": "requirements-ci.txt (pytest, numpy, scipy, sympy, mpmath pinli)",
+  "file": ".github/workflows/ptum-scientific-tests.yml",
+  "job_gates": {
+   "adiabatic-band-convergence-audit": "kosulsuz (is-duzeyi if yok; her zaman calisir)",
+   "class-cobaya-archive-audit": "needs.detect-bundled-archive.outputs.archive_present == 'true'",
+   "detect-bundled-archive": "kosulsuz (is-duzeyi if yok; her zaman calisir)",
+   "full-waterfall-scan": "yalnizca ptum/full-scan-* dali, [FULL-SCAN] PR basligi veya workflow_dispatch",
+   "latex-build": "kosulsuz (is-duzeyi if yok; her zaman calisir)",
+   "lattice-uv-cutoff-audit": "kosulsuz (is-duzeyi if yok; her zaman calisir)",
+   "prethreshold-mode-grid-audit": "kosulsuz (is-duzeyi if yok; her zaman calisir)",
+   "python-regression": "kosulsuz (is-duzeyi if yok; her zaman calisir)",
+   "scan-convergence": "yalnizca ptum/convergence-* dali veya [FULL-SCAN] PR basligi",
+   "scan-full-grid-convergence": "yalnizca ptum/full-grid-convergence-* dali veya [FULL-SCAN] PR basligi",
+   "twofield-lattice-classical-convergence": "kosulsuz (is-duzeyi if yok; her zaman calisir)",
+   "twofield-lattice-classical-smoke": "kosulsuz (is-duzeyi if yok; her zaman calisir)"
+  },
+  "job_timeout_minutes": 45,
+  "jobs": [
+   "python-regression",
+   "lattice-uv-cutoff-audit",
+   "full-waterfall-scan",
+   "scan-convergence",
+   "scan-full-grid-convergence",
+   "latex-build",
+   "adiabatic-band-convergence-audit",
+   "prethreshold-mode-grid-audit",
+   "twofield-lattice-classical-smoke",
+   "twofield-lattice-classical-convergence",
+   "detect-bundled-archive",
+   "class-cobaya-archive-audit"
+  ],
+  "n_jobs": 12,
+  "pytest_commands": [
+   "python -m pytest -q tests"
+  ],
+  "pytest_config_files": {
+   "pyproject.toml": false,
+   "pytest.ini": false,
+   "setup.cfg": false,
+   "tox.ini": false
+  },
+  "python_regression_always_runs": true,
+  "python_version": "3.11",
+  "regression_command": "python -m pytest -q tests",
+  "sha256": "1d458d2321b6ee1829ae82d709c9e0703e44274ede0e000f885ac459bc78f68e"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "gate_status": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "gate_status_changed": false,
+ "generated_utc": "2026-12-29T13:34:50Z",
+ "legend": {
+  "AD": "ANALYTICALLY_DERIVED",
+  "CS": "CONDITIONALLY_SUPPORTED",
+  "MP": "MATHEMATICALLY_PROVEN",
+  "NR": "NUMERICALLY_REPRODUCED",
+  "RETRACTED": "RETRACTED",
+  "UNRESOLVED": "UNRESOLVED"
+ },
+ "no_new_parameter_added": true,
+ "no_new_physics": true,
+ "no_new_source_term_added": true,
+ "no_ode_solution": true,
+ "no_parameter_scan": true,
+ "no_simulation": true,
+ "o45_claims_modified": false,
+ "o45_package_read_only": true,
+ "o46_claims_modified": false,
+ "o46_package_read_only": true,
+ "p01": "NOT STARTED",
+ "p01_v1_0_hash": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+ "p01_v1_0_hash_unchanged": true,
+ "p01_v1_1_opened": false,
+ "pr_state_changed_by_this_package": false,
+ "pr_state_declared": {
+  "#36": "OPEN",
+  "#37": "DRAFT"
+ },
+ "purpose": "O4.7 boyunca degismemesi gereken sinirlar",
+ "schema": "ptum.o47/v1.0",
+ "stage_5": "CLOSED",
+ "stage_5_changed": false
+}

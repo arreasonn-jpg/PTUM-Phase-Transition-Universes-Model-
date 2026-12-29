@@ -1,0 +1,68 @@
+{
+ "allowed_verdicts": [
+  "CONFIRMED_NOT_ADMISSIBLE",
+  "CONFIRMED_NOT_ADMISSIBLE_WITH_SYMMETRY_BREAKING",
+  "CONDITIONAL_ON_Cf",
+  "REQUIRES_MODEL_SPECIFICATION",
+  "RETRACTED"
+ ],
+ "gate_status_unchanged": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "generated_utc": "2026-12-29T13:34:50Z",
+ "not_a_claim": [
+  "'psi uretilemez' seklinde bir olanaksizlik iddiasi DEGILDIR.",
+  "C_f icin herhangi bir deger VARSAYILMAMISTIR.",
+  "Operatorun buyuklugu veya isareti hesaplanmamistir.",
+  "Bu degerlendirme yeni bir fiziksel sonuc uretmez."
+ ],
+ "o46_verdict": "NOT_ADMISSIBLE_IN_CURRENT_MODEL",
+ "one_line": "O4.6 karari skaler kanonik sektor (M0) icin AYNEN gecerlidir; boyut-5 operator etkinse (C_f != 0 ve <O_SM> != 0) psi=0 degismezligi kaybolur ve karar C_f'ye kosullu hale gelir. Katsayilar yazili olmadigindan kesin fiziksel hukum verilmez.",
+ "per_case": {
+  "M0": {
+   "o46_decision": "GECERLI",
+   "verdict": "CONFIRMED_NOT_ADMISSIBLE"
+  },
+  "M1": {
+   "o46_decision": "KOSULLU: skaler sektor icin gecerli, tam EFT icin degil",
+   "verdict": "CONDITIONAL_ON_Cf"
+  },
+  "M2": {
+   "o46_decision": "KARAR VERILEMEZ",
+   "verdict": "REQUIRES_MODEL_SPECIFICATION"
+  }
+ },
+ "purpose": "O4.6 kararinin Z2/boyut-5 gerilimi karsisinda yeniden degerlendirilmesi",
+ "s1_status": "S1 hala baslatilamaz: M0'da kaynak yok; M1'de kaynak katsayiye bagli ve degerler verilmemis; M2'de karar verilemez. O4.6'nin SUSPENDED_PENDING_PREREQUISITE durumu DEGISMEZ.",
+ "schema": "ptum.o47/v1.0",
+ "scope_correction": {
+  "o46_claim": "O46-L07: 'psi=0 ... tam klasik dinamiğin DEGISMEZ ALTUZAYIDIR'",
+  "o46_package_modified": false,
+  "refined": "'psi=0, L_PTUM^(0) skaler sektorunun tam klasik dinamiginde, <O_SM> ihmal edildiginde (veya C_f = 0 iken) DEGISMEZ ALTUZAYIDIR.'",
+  "where_recorded": "O47 defteri (O47-L12) — O4.6 paketi salt-okunur kaldi"
+ },
+ "verdict": "CONDITIONAL_ON_Cf",
+ "what_would_change_it": [
+  {
+   "change": "C_f = 0 oldugu gosterilirse",
+   "id": "W-1",
+   "result": "M0 -> CONFIRMED_NOT_ADMISSIBLE"
+  },
+  {
+   "change": "C_f != 0 ve <O_SM> != 0 degeri verilirse",
+   "id": "W-2",
+   "result": "M1 -> psi tohumu VAR; O4.6 degismez-altuzay iddiasi o durum icin GECERSIZ"
+  },
+  {
+   "change": "ilgili devirde EW simetrik faz (<H> = 0) gosterilirse",
+   "id": "W-3",
+   "result": "kaynak agac duzeyinde sifir -> M0'a doner"
+  }
+ ],
+ "why_not_confirmed_plain": "Operator psi=0'da gercekten kaynak uretir (tadpole); bu nedenle 'degismez altuzay' ifadesi tum EFT icin oldugu gibi korunamaz.",
+ "why_not_retracted": "O4.6'nin denetledigi L_PTUM^(0) skaler sektorunde sonuc dogrudur ve metin psi=0 cozumunun gecerliligini zaten 'SM kaynagi ihmal edilirse' kosuluna baglar (main.tex:719-720).",
+ "why_not_simply_requires_specification": "Mekanizma tam olarak belirlidir (tadpole = <O_SM>/Lambda); belirsiz olan yalnizca katsayi degeridir. Bu nedenle karar 'C_f'ye kosullu' olarak ifade edilir; M2 girdileri ayrica MISSING_INPUT olarak listelenir."
+}

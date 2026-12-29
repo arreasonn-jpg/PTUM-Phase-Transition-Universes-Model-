@@ -1,0 +1,70 @@
+{
+ "checks": {
+  "o45_manifest": {
+   "bad": [],
+   "expected": 34,
+   "match": true,
+   "mismatches": 0,
+   "observed": 34
+  },
+  "o46_change_scope": {
+   "added": 21,
+   "deleted": 0,
+   "match": true,
+   "modified": 0
+  },
+  "o46_commit_exists": true,
+  "o46_manifest": {
+   "bad": [],
+   "expected": 19,
+   "match": true,
+   "mismatches": 0,
+   "observed": 19
+  },
+  "o46_parent": {
+   "expected": "909f72e",
+   "match": true,
+   "observed": "909f72e"
+  },
+  "packages_untouched": {
+   "match": true,
+   "unexpected_lines": []
+  },
+  "prereg_hash": {
+   "expected": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+   "match": true,
+   "observed": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d"
+  },
+  "sim_hash": {
+   "expected": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9",
+   "match": true,
+   "observed": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9"
+  },
+  "tex_hash": {
+   "expected": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+   "match": true,
+   "observed": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+  }
+ },
+ "decisive_checks": [
+  "o46_commit_exists",
+  "o46_parent",
+  "o46_change_scope",
+  "o46_manifest",
+  "o45_manifest",
+  "packages_untouched",
+  "tex_hash",
+  "sim_hash",
+  "prereg_hash"
+ ],
+ "failing_checks": [],
+ "generated_utc": "2026-12-29T13:34:50Z",
+ "git_available": true,
+ "head_at_audit": "2d19580cfc00c637203cb9be323e4ebe509ceff1",
+ "o46_commit": "2d19580",
+ "o46_parent": "909f72e",
+ "purpose": "O4.6 kanitinin ve donmus girdilerin depo duzeyinde dogrulanmasi",
+ "schema": "ptum.o47/v1.0",
+ "separation": "Bu dosya HICBIR fiziksel iddia icermez; yalnizca depo butunlugu ve kaynak kimligi denetimi yapar.",
+ "verdict": "TAM DOGRULANDI"
+}

@@ -1,0 +1,4 @@
+attempt: gh api repos/.../actions/jobs/162517406026/logs
+result: EOF while fetching https://productionresultssa15.blob.core.windows.net/...
+reason: sandbox outbound allowlist covers github.com / api.github.com / codeload / pypi / npm only; the signed blob host is not reachable.
+consequence: job log lines (pytest summary) CANNOT be quoted as CI evidence from this environment; see O47_CI_TEST_ACCOUNTING.json: direct_log_evidence=false
