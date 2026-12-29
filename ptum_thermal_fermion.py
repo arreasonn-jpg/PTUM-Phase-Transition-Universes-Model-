@@ -111,3 +111,31 @@ def thermal_fermion_dV_dfield(
         # dF/d(m^2) = N_c T^2/pi^2 * integral[x^2/(E(exp(E)+1)) dx].
         total += float(dmass2) * nc * temperature**2 / math.pi**2 * occupation_integral
     return float(total)
+
+
+def chiral_yukawa_mass_matrix(yukawa_matrix, wilson_matrix, higgs_vev, psi, cutoff):
+    """Build M_f(psi)=h/sqrt(2)[Y_f+(psi/Lambda)C_f] and dM_f/dpsi.
+
+    Natural units are assumed: h, psi and cutoff must use the same mass unit.
+    Y_f and C_f are dimensionless flavour matrices. This is a chiral-SM
+    Yukawa/Wilson parameterization, not a vector-like Dirac interaction.
+    The caller supplies the matrices; no physical texture is inferred.
+    """
+    yukawa = _validated_mass_matrix(yukawa_matrix)
+    wilson = _validated_mass_matrix(wilson_matrix)
+    if wilson.shape != yukawa.shape:
+        raise ValueError("wilson_matrix must match yukawa_matrix shape")
+    scalars = (higgs_vev, psi, cutoff)
+    if any(isinstance(value, bool) or not math.isfinite(float(value)) for value in scalars):
+        raise ValueError("higgs_vev, psi and cutoff must be finite real scalars")
+    higgs_vev, psi, cutoff = map(float, scalars)
+    if higgs_vev < 0.0:
+        raise ValueError("higgs_vev must be non-negative")
+    if cutoff <= 0.0:
+        raise ValueError("cutoff must be strictly positive")
+    factor = higgs_vev / math.sqrt(2.0)
+    mass_matrix = factor * (yukawa + (psi / cutoff) * wilson)
+    mass_derivative = factor * wilson / cutoff
+    if not np.all(np.isfinite(mass_matrix)) or not np.all(np.isfinite(mass_derivative)):
+        raise ArithmeticError("constructed chiral mass matrix overflowed")
+    return mass_matrix, mass_derivative
