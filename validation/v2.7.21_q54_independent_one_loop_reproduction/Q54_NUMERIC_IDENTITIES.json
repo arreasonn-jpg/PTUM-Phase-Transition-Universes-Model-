@@ -1,0 +1,237 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "detail": {
+        "mismatched": []
+      },
+      "id": "N0",
+      "ok": true,
+      "what": "Q47-Q53 paket manifestleri degismedi (8 paket)"
+    },
+    {
+      "detail": {
+        "missing": []
+      },
+      "id": "N1",
+      "ok": true,
+      "what": "16 capa, tum token'lar mevcut"
+    },
+    {
+      "detail": {},
+      "id": "N2",
+      "ok": true,
+      "what": "9 ifadelik yokluk taramasi sifir isabet"
+    },
+    {
+      "detail": {},
+      "id": "N3",
+      "ok": true,
+      "what": "fermiyon hatti: 3x3=9 kapanis, 6 tek dongu, 3 reddedilen"
+    },
+    {
+      "detail": {},
+      "id": "N4",
+      "ok": true,
+      "what": "kiralite desenleri 16 = 2^4, A1 uyumlu 6 = C(4,2)"
+    },
+    {
+      "detail": {},
+      "id": "N5",
+      "ok": true,
+      "what": "sirali desenler 2 ve ikisi de A1 uyumlu"
+    },
+    {
+      "detail": {},
+      "id": "N6",
+      "ok": true,
+      "what": "uc Dirac motoru 16 desende ayni sonucu veriyor"
+    },
+    {
+      "detail": {},
+      "id": "N7",
+      "ok": true,
+      "what": "16 zincirin hepsi acikca hesaplandi (sifir varsayilmadi)"
+    },
+    {
+      "detail": {},
+      "id": "N8",
+      "ok": true,
+      "what": "P_R k_slash P_R = 0 uc motorda da dogrulandi"
+    },
+    {
+      "detail": {},
+      "id": "N9",
+      "ok": true,
+      "what": "T = A(k^2)^2 + B k^2 + C polinom formu 16 desende gecerli"
+    },
+    {
+      "detail": {},
+      "id": "N10",
+      "ok": true,
+      "what": "sirali desenlerde a=2, digerlerinde a=0"
+    },
+    {
+      "detail": {},
+      "id": "N11",
+      "ok": true,
+      "what": "kutup kutleden bagimsiz (5 kutle taramasi)"
+    },
+    {
+      "detail": {},
+      "id": "N12",
+      "ok": true,
+      "what": "log-diverjan desenler tam olarak {DCDC, CDCD}"
+    },
+    {
+      "detail": {},
+      "id": "N13",
+      "ok": true,
+      "what": "A1 uyumsuz desenlerde diverjans yok"
+    },
+    {
+      "detail": {},
+      "id": "N14",
+      "ok": true,
+      "what": "renk faktoru 3"
+    },
+    {
+      "detail": {},
+      "id": "N15",
+      "ok": true,
+      "what": "SU(2): sirali desenler tam olarak (H^dag H)^2 indeks yapisini verir"
+    },
+    {
+      "detail": {
+        "index_ok": [
+          "DCDC",
+          "CDDC",
+          "DCCD",
+          "CDCD"
+        ]
+      },
+      "id": "N16",
+      "ok": true,
+      "what": "SU(2): A1 indeks yapisini vermeyen desenler kutbe katkida bulunmaz (a=0)"
+    },
+    {
+      "detail": {},
+      "id": "N16b",
+      "ok": true,
+      "what": "indeks yapisi dogru 4 desenin yalnizca 2'si log-diverjan ve bu ikisi sirali"
+    },
+    {
+      "detail": {},
+      "id": "N17",
+      "ok": true,
+      "what": "flavour kurali tr[M1 M4^T M3 M2^T] 48 bagimsiz kontrolde dogrulandi"
+    },
+    {
+      "detail": {
+        "conj": "46+20i",
+        "target": "46-20i"
+      },
+      "id": "N18",
+      "ok": true,
+      "what": "iki sirali desen kompleks eslenik cift"
+    },
+    {
+      "detail": {},
+      "id": "N19",
+      "ok": true,
+      "what": "operator normalizasyonu 2T (16 indeks atamasi)"
+    },
+    {
+      "detail": {},
+      "id": "N20",
+      "ok": true,
+      "what": "genlik tensoru T ile orantili (tek oran)"
+    },
+    {
+      "detail": {
+        "12Re": "552",
+        "op": "552",
+        "tensor": "1104"
+      },
+      "id": "N21",
+      "ok": true,
+      "what": "Lagranjiyan katsayisi = tensor katsayisi / 2"
+    },
+    {
+      "detail": {},
+      "id": "N22",
+      "ok": true,
+      "what": "katsayi 12 x Re tr[...] (Q53 ile ayni)"
+    },
+    {
+      "detail": {},
+      "id": "N23",
+      "ok": true,
+      "what": "Feynman parametresi normalizasyonu 6 int x(1-x) = 1"
+    },
+    {
+      "detail": {},
+      "id": "N24",
+      "ok": true,
+      "what": "kutup yalnizca (k^2)^2 teriminden; I2, I3 sonlu"
+    },
+    {
+      "detail": {},
+      "id": "N25",
+      "ok": true,
+      "what": "d=4-eps konvansiyonunda normalizasyon 2 katina cikar (24)"
+    },
+    {
+      "detail": {},
+      "id": "N26",
+      "ok": true,
+      "what": "Z isareti genlik kutbunu iptal eder (C-a)"
+    },
+    {
+      "detail": {},
+      "id": "N27",
+      "ok": true,
+      "what": "|gamma| = 2 x kutup katsayisi = 24"
+    },
+    {
+      "detail": {},
+      "id": "N28",
+      "ok": true,
+      "what": "iki tutarli (Z, gamma) cifti listelendi; karisik kullanim tutarsiz"
+    },
+    {
+      "detail": {},
+      "id": "N29",
+      "ok": true,
+      "what": "kanonik: 16 girdi, 1 tam, etiket NOT_COMPUTABLE"
+    },
+    {
+      "detail": {},
+      "id": "N30",
+      "ok": true,
+      "what": "benchmark: 10 varsayim, etiket CONDITIONAL_COMPUTED_NONZERO"
+    },
+    {
+      "detail": {},
+      "id": "N31",
+      "ok": true,
+      "what": "benchmark varsayimlari kanonik girdi sayilmadi (sayisal katsayi 0)"
+    },
+    {
+      "detail": {},
+      "id": "N32",
+      "ok": true,
+      "what": "Q53 karsilastirmasi: 16 satir, 12 uyum, 2 cozulmemis bulgu"
+    },
+    {
+      "detail": {},
+      "id": "N33",
+      "ok": true,
+      "what": "kutle taramasinda m_Q ile m_d farkli kullanildi"
+    }
+  ],
+  "failing": [],
+  "module": "S14 numeric identities",
+  "n_checks": 35,
+  "schema": "ptum.q54/v1.0"
+}

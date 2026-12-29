@@ -1,0 +1,216 @@
+{
+  "claims": [
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L01",
+      "label": "EP",
+      "statement": "F_d = -(psi/Lambda) Qbar_L C_d H d_R + h.c. (main.tex:2149-2155)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L02",
+      "label": "EP",
+      "statement": "F_d ve A1 yapi boyutlari 5, Lagrangian terimi boyutlari 4 (main.tex:2345-2372)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L03",
+      "label": "MP",
+      "statement": "F_d direct vertex matrisi P_R, h.c. P_L; dim-5 seviyede pseudoskalar yok"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L04",
+      "label": "EP",
+      "statement": "A1 = psi(H^dag H)^2 kanonik metinde YOK; Q50.1 bazinda var"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L05",
+      "label": "EP",
+      "statement": "ekleme vertexi 2 fermiyon bacagi + 1 dis Higgs + 1 dis psi tasir"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L06",
+      "label": "MP",
+      "statement": "8 fermiyon bacaginin kapanislari 3x3=9; tek 4-dongu veren 6"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L07",
+      "label": "MP",
+      "statement": "her tek-dongu kapanisi bir 1-ilmek 1PI diyagramdir (L=I-V+1=1)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L08",
+      "label": "MP",
+      "statement": "16 kiralite deseni = 2^4 tam sayim; A1 uyumlu 6 = C(4,2)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L09",
+      "label": "MP",
+      "statement": "A1 uyumlu 6 desenin 2'si sirali (DCDC, CDCD)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L10",
+      "label": "MP",
+      "statement": "P_R k_slash P_R = 0 uc bagimsiz Dirac temsilinde dogrulandi"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L11",
+      "label": "EP",
+      "statement": "16 zincirin hepsi acikca hesaplandi; genel sifir varsayimi yok"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L12",
+      "label": "MP",
+      "statement": "T = A(k^2)^2 + B k^2 + C formu 16 desende gecerli"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L13",
+      "label": "MP",
+      "statement": "sirali desenlerde A = 2, digerlerinde A = 0"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L14",
+      "label": "MP",
+      "statement": "Q ve d propagator kutleleri farkli alindiginda A degismez"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L15",
+      "label": "MP",
+      "statement": "UV derecesi sirali desenlerde 0 (log), digerlerinde negatif (sonlu)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L16",
+      "label": "MP",
+      "statement": "renk izi tr_c[delta] = N_c = 3 (main.tex:2193)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L17",
+      "label": "MP",
+      "statement": "SU(2): sum_alpha eps_{ab} eps^{ag} = delta_b{}^g -> SU(2) faktoru 1"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L18",
+      "label": "MP",
+      "statement": "SU(2): sirali olmayan desenler ozdes olarak sifir"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L19",
+      "label": "MP",
+      "statement": "flavour kurali tr[M1 M4^T M3 M2^T]; 48 kontrolde dogrulandi"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L20",
+      "label": "MP",
+      "statement": "h.c. vertex matrisi eleman-eleman eslenik (transpoz degil)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L21",
+      "label": "MP",
+      "statement": "iki sirali desen kompleks eslenik -> toplam 2 Re"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L22",
+      "label": "MP",
+      "statement": "(H^dag H)^2 operatorunun karisik 4. turevi 2T; normalizasyon faktoru 2"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L23",
+      "label": "MP",
+      "statement": "dort propagatorlu integralin kutbu 1/(16 pi^2 eps) ve kutleden bagimsiz"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L24",
+      "label": "MP",
+      "statement": "olceksiz sinirde integral sifir; bu UV kutbunun yoklugu DEGILDIR"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L25",
+      "label": "MP",
+      "statement": "d=4-eps konvansiyonunda katsayi 24 olur (normalizasyon iki katina cikar)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L26",
+      "label": "MP",
+      "statement": "genlik kutbu M = -(1/Lambda)(1/16pi^2 eps) 12 Re tr[...] psi(H^dag H)^2"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L27",
+      "label": "MP",
+      "statement": "Z_{A1,F_d} = -(1/eps)(12/16pi^2) Re tr[...] (C-a)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L28",
+      "label": "MP",
+      "statement": "|gamma^(0)| = 24/(16pi^2) |Re tr[...]| = 2 x 12"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L29",
+      "label": "EP",
+      "statement": "gamma isareti konvansiyona bagli; Q53'un (Z, gamma) cifti kendi kuraliyla tutarsiz"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L30",
+      "label": "EP",
+      "statement": "beta fonksiyonu turetilmedi (C_f, Lambda, mu, alan Z'leri yok)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L31",
+      "label": "EP",
+      "statement": "Q53'un 12 katsayisi, 2/4/6 diyagram sayilari ve flavour yapisi BAGIMSIZ dogrulandi"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L32",
+      "label": "EP",
+      "statement": "kanonik PTUM karari NOT_COMPUTABLE_FROM_CANONICAL_INPUTS (1/16 tam)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L33",
+      "label": "EP",
+      "statement": "benchmark karari CONDITIONAL_BENCHMARK_COMPUTED_NONZERO (10 varsayim)"
+    },
+    {
+      "evidence": "S2-S13 ciktilari ve testler",
+      "id": "Q54-L34",
+      "label": "EP",
+      "statement": "fiziksel tamamlanma %0.0: kanonik Z/gamma/beta hesaplanmadi"
+    }
+  ],
+  "ids_unique": true,
+  "labels": [
+    "EP",
+    "MP"
+  ],
+  "module": "S16 claim ledger",
+  "n_claims": 34,
+  "schema": "ptum.q54/v1.0"
+}

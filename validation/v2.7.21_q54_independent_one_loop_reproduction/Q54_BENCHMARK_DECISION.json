@@ -1,0 +1,123 @@
+{
+  "assumptions": [
+    {
+      "assumption": "d = 4 - 2 eps ve MS-bar benzeri kutup cikarimi",
+      "effect_on_result": "kutup katsayisi 12; d=4-eps ile 24 olur",
+      "id": "BQ1",
+      "in_canonical_source": "no",
+      "why_needed": "1/eps tanimi",
+      "would_change_if": "baska recete secilirse sonlu kisim degisir"
+    },
+    {
+      "assumption": "C_d 3x3 karmasik, en az bir girisi sifirdan farkli",
+      "effect_on_result": "C_d=0 ise kutup sifir",
+      "id": "BQ2",
+      "in_canonical_source": "no",
+      "why_needed": "iz sayiya cevrilemez",
+      "would_change_if": "texture/deger verilirse"
+    },
+    {
+      "assumption": "Y_d 3x3 karmasik ve sifirdan farkli",
+      "effect_on_result": "Y_d=0 ise diyagram yok",
+      "id": "BQ3",
+      "in_canonical_source": "partial",
+      "why_needed": "diyagram var olmali",
+      "would_change_if": "Y_d degerleri verilirse"
+    },
+    {
+      "assumption": "Operator normalizasyonu main.tex:2154-2155 ile ayni",
+      "effect_on_result": "olcek carpani",
+      "id": "BQ4",
+      "in_canonical_source": "yes",
+      "why_needed": "karsiterim normalizasyonu",
+      "would_change_if": "normalizasyon degisirse"
+    },
+    {
+      "assumption": "Q ve d kutleleri sifirdan farkli (IR regulateur)",
+      "effect_on_result": "kutup kutleden bagimsizdir",
+      "id": "BQ5",
+      "in_canonical_source": "partial",
+      "why_needed": "olceksizligi onlemek",
+      "would_change_if": "duzen farkli secilirse"
+    },
+    {
+      "assumption": "karisim = psi H^4 Green fonksiyonundaki kutbun A1 karsiterimiyle sogurulmasi",
+      "effect_on_result": "tanim degisirse giris tanimsiz olur",
+      "id": "BQ6",
+      "in_canonical_source": "no",
+      "why_needed": "'karisim' tanimi",
+      "would_change_if": "ADM konvansiyonu kanoniklesirse"
+    },
+    {
+      "assumption": "psi + 4H yapisindaki tek dim-5 operator A1'dir",
+      "effect_on_result": "baska operator varsa kutup paylasilir",
+      "id": "BQ7",
+      "in_canonical_source": "partial",
+      "why_needed": "kutbun hangi operatorle soguruldugu",
+      "would_change_if": "baz yeniden sayilirsa"
+    },
+    {
+      "assumption": "gamma5 semasi gerekmez (genlikte gamma5 yok)",
+      "effect_on_result": "sonuc semadan bagimsiz",
+      "id": "BQ8",
+      "in_canonical_source": "yes",
+      "why_needed": "sema bagimsizligi",
+      "would_change_if": "dual/CP-tek operator eklenirse"
+    },
+    {
+      "assumption": "alan Z'leri genlige katilmaz",
+      "effect_on_result": "tam gamma eksik kalir",
+      "id": "BQ9",
+      "in_canonical_source": "no",
+      "why_needed": "kapsam siniri",
+      "would_change_if": "Z_psi, Z_H hesaplanirsa"
+    },
+    {
+      "assumption": "CP(psi) kutbun buyuklugu icin gerekmez",
+      "effect_on_result": "yalnizca CP yorumu degisir",
+      "id": "BQ10",
+      "in_canonical_source": "no",
+      "why_needed": "kapsam siniri",
+      "would_change_if": "CP(psi) tanimlanirsa"
+    }
+  ],
+  "benchmark_is_not_canonical": true,
+  "counts": {
+    "in_canonical_source": {
+      "no": 5,
+      "partial": 3,
+      "yes": 2
+    },
+    "numeric_coefficients_for_ptum": 0
+  },
+  "independent_of_q53": {
+    "code_reuse": "yok",
+    "flavour_matrices_used": "kucuk tam sayili 3x3 (Q53'ten alinmadi)",
+    "q53_data_used_only_in_comparison": true
+  },
+  "may_be_reported_as_ptum_result": false,
+  "module": "S13 benchmark decision",
+  "n_assumptions": 10,
+  "n_in_canonical_source": 2,
+  "n_not_in_canonical_source": 5,
+  "n_partial": 3,
+  "result": {
+    "coefficient": 12,
+    "decomposition": {
+      "after_operator_normalization": 12,
+      "colour": 3,
+      "dirac_a": 2,
+      "hc_conjugate_pair": 2,
+      "operator_normalization": 2,
+      "product": 24,
+      "su2_index_contraction": 1
+    },
+    "gamma5_free": true,
+    "mass_independent": true,
+    "operator": "psi (H^dag H)^2",
+    "operator_coefficient_sample0": "552",
+    "pole": "(1/Lambda)(1/16 pi^2 eps) * 12 * Re tr[C_d Y_d^dag Y_d Y_d^dag]"
+  },
+  "schema": "ptum.q54/v1.0",
+  "verdict": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO"
+}

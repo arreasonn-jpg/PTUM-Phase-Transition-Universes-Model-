@@ -1,0 +1,66 @@
+{
+  "conventions": [
+    {
+      "I4_pole": "1/(16 pi^2 eps)",
+      "a_minus_d_over_2": "eps",
+      "d": "4-2 eps",
+      "final_coefficient": "12/(16 pi^2 eps Lambda)",
+      "gamma_pole": "1/eps",
+      "label": "d=4-2eps (Q53/Q54 secimi)",
+      "note": "eps = (4-d)/2"
+    },
+    {
+      "I4_pole": "2/(16 pi^2 eps)",
+      "a_minus_d_over_2": "eps/2",
+      "d": "4-eps",
+      "final_coefficient": "24/(16 pi^2 eps Lambda)",
+      "gamma_pole": "2/eps",
+      "label": "d=4-eps (main.tex skaler konvansiyonu)",
+      "note": "eps = 4-d"
+    }
+  ],
+  "denominators": "dort propagator: Q, d, Q, d -> 1/[(k^2-m_Q^2)^2 (k^2-m_d^2)^2]; dis momentumlar sifir limitinde tumu ayni k",
+  "dimreg_fixed": "d = 4 - 2 eps, eps = (4-d)/2 ; (4 pi)^{-d/2} = (16 pi^2)^{-1}(4 pi)^eps ; MS-bar'da mu^{2eps} eklenir",
+  "feynman": {
+    "conclusion": "Kutup YALNIZCA (k^2)^2 teriminden gelir; 6 int x(1-x) dx = 1 oldugu icin kutup = 1/(16 pi^2 eps) ve KUTLEDEN BAGIMSIZDIR (Delta integrale girmez).",
+    "delta": "Delta(x) = x m_Q^2 + (1-x) m_d^2",
+    "feynman_parameter": "1/(A^2 B^2) = 6 int_0^1 dx x(1-x)/[xA+(1-x)B]^4",
+    "param_norm": "1",
+    "param_norm_is_one": true,
+    "rows": [
+      {
+        "integral": "int (k^2)^2 / (k^2-Delta)^4",
+        "pole_argument": "Gamma(eps)",
+        "pole_d4m2eps": "1/eps",
+        "pole_d4meps": "2/eps",
+        "reduction": "(k^2)^2 = (k^2-Delta)^2 + 2 Delta (k^2-Delta) + Delta^2"
+      },
+      {
+        "integral": "int (k^2) / (k^2-Delta)^4",
+        "pole_argument": "Gamma(1+eps)",
+        "pole_d4m2eps": "0",
+        "pole_d4meps": "0",
+        "reduction": "k^2 = (k^2-Delta) + Delta ; Gamma(3-d/2) sonlu"
+      },
+      {
+        "integral": "int 1 / (k^2-Delta)^4",
+        "pole_argument": "Gamma(2+eps)",
+        "pole_d4m2eps": "0",
+        "pole_d4meps": "0",
+        "reduction": "Gamma(4-d/2) sonlu"
+      }
+    ]
+  },
+  "module": "S9 loop integrals",
+  "numerators": "her propagatorun payi (k_slash + m); Dirac izi alindiktan sonra pay a (k^2)^2 + b k^2 + c olur (S6)",
+  "pole_only": "Q54 yalnizca 1/eps kutbunu raporlar; sonlu kisim ve olcek bagimliligi hesaplanmaz (recete kanonik degil).",
+  "schema": "ptum.q54/v1.0",
+  "tensor_reduction": "(k^2)^2 = (k^2-Delta)^2 + 2 Delta (k^2-Delta) + Delta^2 ; boylece integral Gamma(eps), Gamma(1+eps), Gamma(2+eps) kuplerine indirgenir",
+  "uv_ir": {
+    "finite_part_sample": "I4(m_Q=3/2, m_d=5/4) sonlu kisim -gamma_E - <ln Delta> - 11/6 ile verilir; Q54 yalnizca KUTBU raporlar.",
+    "massless_limit": "m_Q = m_d = 0 -> integrand (k^2)^2/(k^2)^4 = 1/k^4 tamamen olceksiz; dim-reg'de integral SIFIR",
+    "regulated": "m_Q, m_d != 0 (IR regulateur) ile UV kutbu 1/(16 pi^2 eps) olarak kalir; IR divergansi ln m seklinde sonlu kisimda gorunur.",
+    "scaleless_warning": "Olceksiz integralin dim-reg'de sifir olmasi UV kutbunun YOKLUGU anlamina GELMEZ: UV ve IR kutuplari birlikte gider.",
+    "uv_pole_independent_of_masses": true
+  }
+}

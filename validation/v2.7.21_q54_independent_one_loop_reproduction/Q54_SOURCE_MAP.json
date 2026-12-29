@@ -1,0 +1,565 @@
+{
+  "absence_all_zero": true,
+  "absence_scan": [
+    {
+      "count": 0,
+      "phrase": "anomalous dimension"
+    },
+    {
+      "count": 0,
+      "phrase": "operator mixing"
+    },
+    {
+      "count": 0,
+      "phrase": "mixing matrix"
+    },
+    {
+      "count": 0,
+      "phrase": "evanescent"
+    },
+    {
+      "count": 0,
+      "phrase": "NDR"
+    },
+    {
+      "count": 0,
+      "phrase": "Fierz"
+    },
+    {
+      "count": 0,
+      "phrase": "Feynman gauge"
+    },
+    {
+      "count": 0,
+      "phrase": "regularization scheme"
+    },
+    {
+      "count": 0,
+      "phrase": "'t Hooft"
+    }
+  ],
+  "all_tokens_ok": true,
+  "decisive_anchor": {
+    "id": "Q54-S11",
+    "line": 2345,
+    "why": "[U_Y] = [psi] + [O_SM] - [Lambda] = 4 satiri"
+  },
+  "entries": [
+    {
+      "id": "Q54-S01",
+      "kind": "psi_singlet",
+      "line": 2146,
+      "missing": [],
+      "span": [
+        2146,
+        2149
+      ],
+      "text": "is the Standard Model Higgs doublet. The chiral-fermion interaction\nis written with the gauge-invariant dimension-five operator\n\\begin{align}\n\\mathcal{O}_{\\rm SM}={}&",
+      "tokens": [
+        "Standard Model Higgs doublet"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S02",
+      "kind": "psiH_coupling",
+      "line": 2141,
+      "missing": [],
+      "span": [
+        2141,
+        2142
+      ],
+      "text": "-\\frac{1}{2}g_{\\psi H}\\psi^2 H^\\dagger H,\n\\end{align}",
+      "tokens": [
+        "g_{\\psi H}",
+        "\\psi^2 H^\\dagger H"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S03",
+      "kind": "osm_definition",
+      "line": 2149,
+      "missing": [],
+      "span": [
+        2149,
+        2155
+      ],
+      "text": "\\mathcal{O}_{\\rm SM}={}&\n\\bar Q_L C_d H d_R\n+\\bar Q_L C_u\\widetilde H u_R\n+\\bar L_L C_e H e_R+\\mathrm{h.c.},\n\\\\\n\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}\n={}&-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM},",
+      "tokens": [
+        "\\mathcal{O}_{\\rm SM}",
+        "C_d H d_R"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S04",
+      "kind": "psiSM_normalization",
+      "line": 2154,
+      "missing": [],
+      "span": [
+        2154,
+        2156
+      ],
+      "text": "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}\n={}&-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM},\n\\end{align}",
+      "tokens": [
+        "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}",
+        "\\psi",
+        "\\Lambda"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S05",
+      "kind": "flavour_matrix_statement",
+      "line": 2157,
+      "missing": [],
+      "span": [
+        2157,
+        2159
+      ],
+      "text": "where $C_{u,d,e}$ are dimensionless flavour matrices and\n$\\widetilde H=i\\sigma_2H^*$. After electroweak symmetry breaking,\nin a single-flavour mass basis and for a diagonal coefficient",
+      "tokens": [
+        "flavour matrices",
+        "C_{u,d,e}"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S06",
+      "kind": "parity_statement",
+      "line": 2181,
+      "missing": [],
+      "span": [
+        2181,
+        2186
+      ],
+      "text": "dimension-five fermion operator is odd in $\\psi$ and breaks that\nsymmetry for generation-universal SM charges: the ordinary Yukawa\nterms require each shared fermion-Higgs monomial to be even, whereas\nthe $\\psi$-dressed copy is odd. A generation-dependent assignment\nhas not been demonstrated because the flavour matrices and their\nmixing constraints are unspecified. The operator's contribution to",
+      "tokens": [
+        "odd in",
+        "\\psi"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S07",
+      "kind": "gauge_group",
+      "line": 2193,
+      "missing": [],
+      "span": [
+        2193,
+        2194
+      ],
+      "text": "We take the gauge group to be\n\\(\\mathcal G_{\\rm SM}=SU(3)_c\\times SU(2)_L\\times U(1)_Y\\),",
+      "tokens": [
+        "gauge group"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S08",
+      "kind": "higgs_potential",
+      "line": 2250,
+      "missing": [],
+      "span": [
+        2250,
+        2251
+      ],
+      "text": "V_H(H)=-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2,\n\\end{equation}",
+      "tokens": [
+        "-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S09",
+      "kind": "yukawa_sector",
+      "line": 2255,
+      "missing": [],
+      "span": [
+        2255,
+        2259
+      ],
+      "text": "U_{{\\rm SM},Y}=\n\\bar Q_LY_dHd_R+\\bar Q_LY_u\\widetilde H u_R\n+\\bar L_LY_eHe_R+\\mathrm{h.c.},\n\\label{eq:sm_yukawa_potential}\n\\end{equation}",
+      "tokens": [
+        "U_{{\\rm SM},Y}",
+        "Y"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S10",
+      "kind": "psi_eom",
+      "line": 2096,
+      "missing": [],
+      "span": [
+        2096,
+        2102
+      ],
+      "text": "\\Box\\psi\n-m_\\psi^2\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi\n-\\lambda_\\psi\\psi^3\n-g_{\\psi H}\\psi H^\\dagger H\n-\\frac{\\mathcal O_{\\rm SM}}{\\Lambda}=0.\n\\label{eq:psi_full_reheating_eom}\n\\end{equation}",
+      "tokens": [
+        "\\Box\\psi"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S11",
+      "kind": "dimension_table",
+      "line": 2345,
+      "missing": [],
+      "span": [
+        2345,
+        2359
+      ],
+      "text": "dimensions \\([\\Phi]=[\\psi]=[\\chi]=[\\Phi_{\\rm res}]=[H]=1\\),\n\\([f]=3/2\\), and \\([A_\\mu]=1\\), each term in\n\\(\\mathcal O_{\\rm SM}\\) has dimension four and\n\\([U_Y]=[\\psi]+[\\mathcal O_{\\rm SM}]-[\\Lambda]=4\\).\nThe portal \\(U_{\\psi H}\\), the \\(\\Phi^2\\psi^2\\) interaction,\nand the \\(\\chi^2\\Phi_{\\rm res}^2\\) interaction also have dimension\nfour. The independent parameter dimensions are\n\\([m_\\psi]=[m_\\chi]=[E_{\\rm th}]=[\\Lambda]=[M_{\\rm Pl}]\n=[\\mu_H]=[\\Lambda_{\\rm NP}]=[f_{\\rm res}]=1\\),\n\\([V_0]=[W_0]=4\\),\n\\([\\alpha]=[\\lambda_\\Phi]=[\\lambda_\\psi]=[g_{\\rm DM}]\n=[g_{\\psi H}]=[\\lambda_H]=[Y_f]=[C_f]=[g_s]=[g]=[g']=0\\), and\n\\([\\kappa]=[\\lambda_{\\rm res}]=-2\\), while \\(S_E\\) is dimensionless.\nThus the chiral operator is a dimension-five EFT interaction with\ncoefficient \\(C_f/\\Lambda\\), not a renormalizable",
+      "tokens": [
+        "dimension-five",
+        "[H]=1"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S12",
+      "kind": "psi_ff_normalization",
+      "line": 2360,
+      "missing": [],
+      "span": [
+        2360,
+        2364
+      ],
+      "text": "\\(\\psi\\bar f f\\) Yukawa coupling. Its Wilson matrices and cutoff\nremain free parameters; no numerical reheating rate follows until\nthey are fixed.\n\nAt tree level, variation with respect to the vierbein gives the",
+      "tokens": [
+        "Wilson matrices",
+        "cutoff",
+        "free parameters"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S13",
+      "kind": "dimreg_scope",
+      "line": 5532,
+      "missing": [],
+      "span": [
+        5532,
+        5534
+      ],
+      "text": "dimensional regularization with $d=4-\\epsilon$ and $\\epsilon=4-d$,\nthe scalar-sector bulk pole and its cancelling local counterterm are\n\\begin{align}",
+      "tokens": [
+        "d=4-\\epsilon",
+        "dimensional regularization"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S14",
+      "kind": "msbar_scope",
+      "line": 5543,
+      "missing": [],
+      "span": [
+        5543,
+        5546
+      ],
+      "text": "$1/\\epsilon$; no renormalization scale or $\\overline{\\mathrm{MS}}$\nfinite constant is inserted. The curvature inputs and $\\xi_I$ must use\nthe same Euclidean operator convention. Total derivatives, boundary\nand initial-surface terms are not included in Eq.~\\eqref{eq:ptum_scalar_heat_kernel_a2}.",
+      "tokens": [
+        "\\overline{\\mathrm{MS}}",
+        "no renormalization scale"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S15",
+      "kind": "beta_oracle_scope",
+      "line": 5853,
+      "missing": [],
+      "span": [
+        5853,
+        5856
+      ],
+      "text": "a one-loop MS-bar beta-function oracle for the polynomial scalar\ncontrol model only. The non-polynomial PTUM plateau instead retains\nthe functional structures $[V_{\\rm eff}''(\\Phi)]^2$ and\n$R_E V_{\\rm eff}''(\\Phi)$; replacing those by a finite quartic",
+      "tokens": [
+        "MS-bar",
+        "oracle"
+      ],
+      "tokens_ok": true
+    },
+    {
+      "id": "Q54-S16",
+      "kind": "chiral_dim5_dimension",
+      "line": 2358,
+      "missing": [],
+      "span": [
+        2358,
+        2360
+      ],
+      "text": "Thus the chiral operator is a dimension-five EFT interaction with\ncoefficient \\(C_f/\\Lambda\\), not a renormalizable\n\\(\\psi\\bar f f\\) Yukawa coupling. Its Wilson matrices and cutoff",
+      "tokens": [
+        "dimension-five",
+        "EFT"
+      ],
+      "tokens_ok": true
+    }
+  ],
+  "interpretation": "Kanonik metin operator karisimi, evanescent taban, gamma5 semasi, gauge-fixing ve MS-bar operator recetesi TANIMLAMAZ; yalnizca skaler isi cekirdegi baglaminda dim-reg ve MS-bar gecer.",
+  "missing_tokens": [],
+  "module": "S2 source map",
+  "n_entries": 16,
+  "schema": "ptum.q54/v1.0",
+  "store": {
+    "Q54-S01": {
+      "first_line": "is the Standard Model Higgs doublet. The chiral-fermion interaction",
+      "id": "Q54-S01",
+      "kind": "psi_singlet",
+      "line": 2146,
+      "missing": [],
+      "span": [
+        2146,
+        2149
+      ],
+      "tokens": [
+        "Standard Model Higgs doublet"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S02": {
+      "first_line": "-\\frac{1}{2}g_{\\psi H}\\psi^2 H^\\dagger H,",
+      "id": "Q54-S02",
+      "kind": "psiH_coupling",
+      "line": 2141,
+      "missing": [],
+      "span": [
+        2141,
+        2142
+      ],
+      "tokens": [
+        "g_{\\psi H}",
+        "\\psi^2 H^\\dagger H"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S03": {
+      "first_line": "\\mathcal{O}_{\\rm SM}={}&",
+      "id": "Q54-S03",
+      "kind": "osm_definition",
+      "line": 2149,
+      "missing": [],
+      "span": [
+        2149,
+        2155
+      ],
+      "tokens": [
+        "\\mathcal{O}_{\\rm SM}",
+        "C_d H d_R"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S04": {
+      "first_line": "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}",
+      "id": "Q54-S04",
+      "kind": "psiSM_normalization",
+      "line": 2154,
+      "missing": [],
+      "span": [
+        2154,
+        2156
+      ],
+      "tokens": [
+        "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}",
+        "\\psi",
+        "\\Lambda"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S05": {
+      "first_line": "where $C_{u,d,e}$ are dimensionless flavour matrices and",
+      "id": "Q54-S05",
+      "kind": "flavour_matrix_statement",
+      "line": 2157,
+      "missing": [],
+      "span": [
+        2157,
+        2159
+      ],
+      "tokens": [
+        "flavour matrices",
+        "C_{u,d,e}"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S06": {
+      "first_line": "dimension-five fermion operator is odd in $\\psi$ and breaks that",
+      "id": "Q54-S06",
+      "kind": "parity_statement",
+      "line": 2181,
+      "missing": [],
+      "span": [
+        2181,
+        2186
+      ],
+      "tokens": [
+        "odd in",
+        "\\psi"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S07": {
+      "first_line": "We take the gauge group to be",
+      "id": "Q54-S07",
+      "kind": "gauge_group",
+      "line": 2193,
+      "missing": [],
+      "span": [
+        2193,
+        2194
+      ],
+      "tokens": [
+        "gauge group"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S08": {
+      "first_line": "V_H(H)=-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2,",
+      "id": "Q54-S08",
+      "kind": "higgs_potential",
+      "line": 2250,
+      "missing": [],
+      "span": [
+        2250,
+        2251
+      ],
+      "tokens": [
+        "-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S09": {
+      "first_line": "U_{{\\rm SM},Y}=",
+      "id": "Q54-S09",
+      "kind": "yukawa_sector",
+      "line": 2255,
+      "missing": [],
+      "span": [
+        2255,
+        2259
+      ],
+      "tokens": [
+        "U_{{\\rm SM},Y}",
+        "Y"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S10": {
+      "first_line": "\\Box\\psi",
+      "id": "Q54-S10",
+      "kind": "psi_eom",
+      "line": 2096,
+      "missing": [],
+      "span": [
+        2096,
+        2102
+      ],
+      "tokens": [
+        "\\Box\\psi"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S11": {
+      "first_line": "dimensions \\([\\Phi]=[\\psi]=[\\chi]=[\\Phi_{\\rm res}]=[H]=1\\),",
+      "id": "Q54-S11",
+      "kind": "dimension_table",
+      "line": 2345,
+      "missing": [],
+      "span": [
+        2345,
+        2359
+      ],
+      "tokens": [
+        "dimension-five",
+        "[H]=1"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S12": {
+      "first_line": "\\(\\psi\\bar f f\\) Yukawa coupling. Its Wilson matrices and cutoff",
+      "id": "Q54-S12",
+      "kind": "psi_ff_normalization",
+      "line": 2360,
+      "missing": [],
+      "span": [
+        2360,
+        2364
+      ],
+      "tokens": [
+        "Wilson matrices",
+        "cutoff",
+        "free parameters"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S13": {
+      "first_line": "dimensional regularization with $d=4-\\epsilon$ and $\\epsilon=4-d$,",
+      "id": "Q54-S13",
+      "kind": "dimreg_scope",
+      "line": 5532,
+      "missing": [],
+      "span": [
+        5532,
+        5534
+      ],
+      "tokens": [
+        "d=4-\\epsilon",
+        "dimensional regularization"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S14": {
+      "first_line": "$1/\\epsilon$; no renormalization scale or $\\overline{\\mathrm{MS}}$",
+      "id": "Q54-S14",
+      "kind": "msbar_scope",
+      "line": 5543,
+      "missing": [],
+      "span": [
+        5543,
+        5546
+      ],
+      "tokens": [
+        "\\overline{\\mathrm{MS}}",
+        "no renormalization scale"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S15": {
+      "first_line": "a one-loop MS-bar beta-function oracle for the polynomial scalar",
+      "id": "Q54-S15",
+      "kind": "beta_oracle_scope",
+      "line": 5853,
+      "missing": [],
+      "span": [
+        5853,
+        5856
+      ],
+      "tokens": [
+        "MS-bar",
+        "oracle"
+      ],
+      "tokens_ok": true
+    },
+    "Q54-S16": {
+      "first_line": "Thus the chiral operator is a dimension-five EFT interaction with",
+      "id": "Q54-S16",
+      "kind": "chiral_dim5_dimension",
+      "line": 2358,
+      "missing": [],
+      "span": [
+        2358,
+        2360
+      ],
+      "tokens": [
+        "dimension-five",
+        "EFT"
+      ],
+      "tokens_ok": true
+    }
+  },
+  "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}

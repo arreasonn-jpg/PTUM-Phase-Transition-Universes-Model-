@@ -1,0 +1,44 @@
+{
+  "fully_specified_ids": [
+    "KC01"
+  ],
+  "module": "S12b canonical decision",
+  "n_fully_specified": 1,
+  "n_inputs": 16,
+  "schema": "ptum.q54/v1.0",
+  "status_counts": {
+    "NOT_SPECIFIED": 12,
+    "PARTIALLY_SPECIFIED": 3,
+    "SPECIFIED": 1
+  },
+  "structural_bound": {
+    "does_not_change_verdict": true,
+    "statement": "C_d != 0 ve Y_d != 0 oldugu surece bu desenlerde kutup SIFIRDAN FARKLIDIR; bu YAPISAL bir kanittir, KATSAYI degildir."
+  },
+  "structural_observations": [
+    "F_d ve A1 dis alan icerikleri farklidir (2 fermiyon vs 0).",
+    "P_R k_slash P_R = 0 -> yalnizca sirali kiralite duzenleri log-diverjandir.",
+    "A1 dis yapisina bir ilmekte yalnizca ekleme + 3 Yukawa halkasi ulasir.",
+    "Renk izi tr_c 1 = N_c = 3 (main.tex:2193).",
+    "SU(2) indis kontraksiyonu yalnizca sirali desenlerde (H^dag H) verir.",
+    "Kutup kutleden bagimsizdir (Feynman parametresi)."
+  ],
+  "verdict": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+  "what_would_make_it_computable": [
+    "C_f icin 3x3 sema + texture + deger",
+    "Lambda ve mu",
+    "MS-bar operator recetesi + d konvansiyonu",
+    "Z_psi, Z_H, Z_f",
+    "CP(psi) ve psi-paritesi dali",
+    "farkli-bacak ADM konvansiyonu"
+  ],
+  "why": [
+    "16 kanonik girdiden yalnizca 1 tanesi (F_d tanimi) TAM belirtilmistir.",
+    "C_d boyutu/texture/degeri ve Y_d degerleri yok -> iz sayiya cevrilemez.",
+    "Lambda ve mu yok -> olcek/normalizasyon belirsiz.",
+    "Operator renormalizasyon recetesi (MS-bar benzeri) yok -> 1/eps'in tanimi belirsiz.",
+    "Alan Z'leri ve diyagonal Z girdileri yok -> tam gamma yok.",
+    "CP(psi) yok -> A1 karsiteriminin CP yorumu yapilamaz.",
+    "Farkli-bacak ADM konvansiyonu metinde tanimli degil."
+  ]
+}

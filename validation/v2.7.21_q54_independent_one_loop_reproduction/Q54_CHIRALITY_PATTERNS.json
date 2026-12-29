@@ -1,0 +1,320 @@
+{
+  "a1_sequences": [
+    "DDCC",
+    "DCDC",
+    "CDDC",
+    "DCCD",
+    "CDCD",
+    "CCDD"
+  ],
+  "alternating_sequences": [
+    "DCDC",
+    "CDCD"
+  ],
+  "alternating_subset_of_a1": true,
+  "completeness": {
+    "a1_content_rule": "dis Higgs icerigi 2H + 2H^dag olmali -> 2 direct + 2 h.c.",
+    "a1_count": "C(4,2) = 6",
+    "alternating_count": "DCDC ve CDCD -> 2 (bunlar Q53'te R4-05 ve R4-10)",
+    "count": "2^4 = 16; bu sayim TAMDIR (dort bagimsiz ikili secim)",
+    "independent_route": "bagimsiz sayim: 4 bacak x (kalan 3 konumdan biri) = 12 etiketli secim; iki direct bacak ayirt edilemedigi icin 12/2 = 6 = C(4,2)",
+    "rule": "her vertex bagimsiz olarak direct (H, P_R) veya h.c. (H^dag, P_L) olabilir"
+  },
+  "insertion_position_note": "Ekleme tek ve ayirt edilebilir bir vertex'tir; 6 uyumlu desende ekleme 2'sinde direct (H), 4'unde h.c. (H^dag) olur.",
+  "module": "S5 chirality patterns",
+  "n_a1_compatible": 6,
+  "n_alternating": 2,
+  "n_patterns": 16,
+  "patterns": [
+    {
+      "a1_compatible": false,
+      "alternating": false,
+      "higgs_content": {
+        "H": 0,
+        "Hdag": 4
+      },
+      "mask": 0,
+      "n_direct": 0,
+      "n_hc": 4,
+      "projectors": [
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "sequence": "CCCC"
+    },
+    {
+      "a1_compatible": false,
+      "alternating": false,
+      "higgs_content": {
+        "H": 1,
+        "Hdag": 3
+      },
+      "mask": 1,
+      "n_direct": 1,
+      "n_hc": 3,
+      "projectors": [
+        "R",
+        "L",
+        "L",
+        "L"
+      ],
+      "sequence": "DCCC"
+    },
+    {
+      "a1_compatible": false,
+      "alternating": false,
+      "higgs_content": {
+        "H": 1,
+        "Hdag": 3
+      },
+      "mask": 2,
+      "n_direct": 1,
+      "n_hc": 3,
+      "projectors": [
+        "L",
+        "R",
+        "L",
+        "L"
+      ],
+      "sequence": "CDCC"
+    },
+    {
+      "a1_compatible": true,
+      "alternating": false,
+      "higgs_content": {
+        "H": 2,
+        "Hdag": 2
+      },
+      "mask": 3,
+      "n_direct": 2,
+      "n_hc": 2,
+      "projectors": [
+        "R",
+        "R",
+        "L",
+        "L"
+      ],
+      "sequence": "DDCC"
+    },
+    {
+      "a1_compatible": false,
+      "alternating": false,
+      "higgs_content": {
+        "H": 1,
+        "Hdag": 3
+      },
+      "mask": 4,
+      "n_direct": 1,
+      "n_hc": 3,
+      "projectors": [
+        "L",
+        "L",
+        "R",
+        "L"
+      ],
+      "sequence": "CCDC"
+    },
+    {
+      "a1_compatible": true,
+      "alternating": true,
+      "higgs_content": {
+        "H": 2,
+        "Hdag": 2
+      },
+      "mask": 5,
+      "n_direct": 2,
+      "n_hc": 2,
+      "projectors": [
+        "R",
+        "L",
+        "R",
+        "L"
+      ],
+      "sequence": "DCDC"
+    },
+    {
+      "a1_compatible": true,
+      "alternating": false,
+      "higgs_content": {
+        "H": 2,
+        "Hdag": 2
+      },
+      "mask": 6,
+      "n_direct": 2,
+      "n_hc": 2,
+      "projectors": [
+        "L",
+        "R",
+        "R",
+        "L"
+      ],
+      "sequence": "CDDC"
+    },
+    {
+      "a1_compatible": false,
+      "alternating": false,
+      "higgs_content": {
+        "H": 3,
+        "Hdag": 1
+      },
+      "mask": 7,
+      "n_direct": 3,
+      "n_hc": 1,
+      "projectors": [
+        "R",
+        "R",
+        "R",
+        "L"
+      ],
+      "sequence": "DDDC"
+    },
+    {
+      "a1_compatible": false,
+      "alternating": false,
+      "higgs_content": {
+        "H": 1,
+        "Hdag": 3
+      },
+      "mask": 8,
+      "n_direct": 1,
+      "n_hc": 3,
+      "projectors": [
+        "L",
+        "L",
+        "L",
+        "R"
+      ],
+      "sequence": "CCCD"
+    },
+    {
+      "a1_compatible": true,
+      "alternating": false,
+      "higgs_content": {
+        "H": 2,
+        "Hdag": 2
+      },
+      "mask": 9,
+      "n_direct": 2,
+      "n_hc": 2,
+      "projectors": [
+        "R",
+        "L",
+        "L",
+        "R"
+      ],
+      "sequence": "DCCD"
+    },
+    {
+      "a1_compatible": true,
+      "alternating": true,
+      "higgs_content": {
+        "H": 2,
+        "Hdag": 2
+      },
+      "mask": 10,
+      "n_direct": 2,
+      "n_hc": 2,
+      "projectors": [
+        "L",
+        "R",
+        "L",
+        "R"
+      ],
+      "sequence": "CDCD"
+    },
+    {
+      "a1_compatible": false,
+      "alternating": false,
+      "higgs_content": {
+        "H": 3,
+        "Hdag": 1
+      },
+      "mask": 11,
+      "n_direct": 3,
+      "n_hc": 1,
+      "projectors": [
+        "R",
+        "R",
+        "L",
+        "R"
+      ],
+      "sequence": "DDCD"
+    },
+    {
+      "a1_compatible": true,
+      "alternating": false,
+      "higgs_content": {
+        "H": 2,
+        "Hdag": 2
+      },
+      "mask": 12,
+      "n_direct": 2,
+      "n_hc": 2,
+      "projectors": [
+        "L",
+        "L",
+        "R",
+        "R"
+      ],
+      "sequence": "CCDD"
+    },
+    {
+      "a1_compatible": false,
+      "alternating": false,
+      "higgs_content": {
+        "H": 3,
+        "Hdag": 1
+      },
+      "mask": 13,
+      "n_direct": 3,
+      "n_hc": 1,
+      "projectors": [
+        "R",
+        "L",
+        "R",
+        "R"
+      ],
+      "sequence": "DCDD"
+    },
+    {
+      "a1_compatible": false,
+      "alternating": false,
+      "higgs_content": {
+        "H": 3,
+        "Hdag": 1
+      },
+      "mask": 14,
+      "n_direct": 3,
+      "n_hc": 1,
+      "projectors": [
+        "L",
+        "R",
+        "R",
+        "R"
+      ],
+      "sequence": "CDDD"
+    },
+    {
+      "a1_compatible": false,
+      "alternating": false,
+      "higgs_content": {
+        "H": 4,
+        "Hdag": 0
+      },
+      "mask": 15,
+      "n_direct": 4,
+      "n_hc": 0,
+      "projectors": [
+        "R",
+        "R",
+        "R",
+        "R"
+      ],
+      "sequence": "DDDD"
+    }
+  ],
+  "rotation_note": "16 desen SABIT konumlara (momentum etiketli bacaklar) atanmis tiplerdir; dongu simetrisi altinda donmus desenler ayni diyagramin farkli baslangic noktasidir, ama A1 icerigi kosulu 6'yi secer.",
+  "schema": "ptum.q54/v1.0"
+}

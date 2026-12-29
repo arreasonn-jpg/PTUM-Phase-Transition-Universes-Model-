@@ -1,0 +1,562 @@
+{
+  "assembly": {
+    "Re_target_sample0": "46",
+    "decomposition_of_24": {
+      "after_operator_normalization": 12,
+      "colour": 3,
+      "dirac_a": 2,
+      "hc_conjugate_pair": 2,
+      "operator_normalization": 2,
+      "product": 24,
+      "su2_index_contraction": 1
+    },
+    "expected_if_12Re": "552",
+    "flavour_target_sample0": "46-20i",
+    "matches_12Re": true,
+    "module": "S7c assembly",
+    "n_operator_normalization_rows": 16,
+    "operator_coefficient_sample0": "552",
+    "operator_normalization": {
+      "factor": 2,
+      "functional_derivative": "d^4/dH^dag_{g2} dH^{b1} dH^dag_{g4} dH^{b3} (H^dag H)^2 = 2 [delta_{g2}^{b1} delta_{g4}^{b3} + delta_{g2}^{b3} delta_{g4}^{b1}]",
+      "operator": "psi (H^dag H)^2",
+      "rows": [
+        {
+          "T_tensor": "2",
+          "beta1": 0,
+          "beta3": 0,
+          "equals_2T": true,
+          "gamma2": 0,
+          "gamma4": 0,
+          "mixed_fourth_derivative": "4"
+        },
+        {
+          "T_tensor": "0",
+          "beta1": 0,
+          "beta3": 0,
+          "equals_2T": true,
+          "gamma2": 0,
+          "gamma4": 1,
+          "mixed_fourth_derivative": "0"
+        },
+        {
+          "T_tensor": "0",
+          "beta1": 0,
+          "beta3": 1,
+          "equals_2T": true,
+          "gamma2": 0,
+          "gamma4": 0,
+          "mixed_fourth_derivative": "0"
+        },
+        {
+          "T_tensor": "1",
+          "beta1": 0,
+          "beta3": 1,
+          "equals_2T": true,
+          "gamma2": 0,
+          "gamma4": 1,
+          "mixed_fourth_derivative": "2"
+        },
+        {
+          "T_tensor": "0",
+          "beta1": 0,
+          "beta3": 0,
+          "equals_2T": true,
+          "gamma2": 1,
+          "gamma4": 0,
+          "mixed_fourth_derivative": "0"
+        },
+        {
+          "T_tensor": "0",
+          "beta1": 0,
+          "beta3": 0,
+          "equals_2T": true,
+          "gamma2": 1,
+          "gamma4": 1,
+          "mixed_fourth_derivative": "0"
+        },
+        {
+          "T_tensor": "1",
+          "beta1": 0,
+          "beta3": 1,
+          "equals_2T": true,
+          "gamma2": 1,
+          "gamma4": 0,
+          "mixed_fourth_derivative": "2"
+        },
+        {
+          "T_tensor": "0",
+          "beta1": 0,
+          "beta3": 1,
+          "equals_2T": true,
+          "gamma2": 1,
+          "gamma4": 1,
+          "mixed_fourth_derivative": "0"
+        },
+        {
+          "T_tensor": "0",
+          "beta1": 1,
+          "beta3": 0,
+          "equals_2T": true,
+          "gamma2": 0,
+          "gamma4": 0,
+          "mixed_fourth_derivative": "0"
+        },
+        {
+          "T_tensor": "1",
+          "beta1": 1,
+          "beta3": 0,
+          "equals_2T": true,
+          "gamma2": 0,
+          "gamma4": 1,
+          "mixed_fourth_derivative": "2"
+        },
+        {
+          "T_tensor": "0",
+          "beta1": 1,
+          "beta3": 1,
+          "equals_2T": true,
+          "gamma2": 0,
+          "gamma4": 0,
+          "mixed_fourth_derivative": "0"
+        },
+        {
+          "T_tensor": "0",
+          "beta1": 1,
+          "beta3": 1,
+          "equals_2T": true,
+          "gamma2": 0,
+          "gamma4": 1,
+          "mixed_fourth_derivative": "0"
+        },
+        {
+          "T_tensor": "1",
+          "beta1": 1,
+          "beta3": 0,
+          "equals_2T": true,
+          "gamma2": 1,
+          "gamma4": 0,
+          "mixed_fourth_derivative": "2"
+        },
+        {
+          "T_tensor": "0",
+          "beta1": 1,
+          "beta3": 0,
+          "equals_2T": true,
+          "gamma2": 1,
+          "gamma4": 1,
+          "mixed_fourth_derivative": "0"
+        },
+        {
+          "T_tensor": "0",
+          "beta1": 1,
+          "beta3": 1,
+          "equals_2T": true,
+          "gamma2": 1,
+          "gamma4": 0,
+          "mixed_fourth_derivative": "0"
+        },
+        {
+          "T_tensor": "2",
+          "beta1": 1,
+          "beta3": 1,
+          "equals_2T": true,
+          "gamma2": 1,
+          "gamma4": 1,
+          "mixed_fourth_derivative": "4"
+        }
+      ],
+      "verified": true,
+      "why": "(H^dag H)^2 = (c1 h1 + c2 h2)^2 aciliminda karisik 4. turev her indeks atamasi icin 2T verir; operatorun vertex kurali 2T'dir. Genlik tensorde T ile orantili oldugundan Lagranjiyan katsayisi c = (tensor katsayisi)/2."
+    },
+    "operator_normalization_verified": true,
+    "tensor_coefficient": "1104"
+  },
+  "decomposition": {
+    "after_operator_normalization": 12,
+    "colour": 3,
+    "dirac_a": 2,
+    "hc_conjugate_pair": 2,
+    "operator_normalization": 2,
+    "product": 24,
+    "su2_index_contraction": 1
+  },
+  "double_count_guard": {
+    "checked_by": "tensor oraninin 16 indeks atamasinda TEK olmasi (N20)",
+    "rule": "her (bacak, sira) cifti BIR kez sayilir; renk izi ve SU(2) kontraksiyonu diyagram basina bir kez alinir"
+  },
+  "module": "S8 combinatorics",
+  "n_alternating_arrangements": 8,
+  "operator_normalization": {
+    "factor": 2,
+    "functional_derivative": "d^4/dH^dag_{g2} dH^{b1} dH^dag_{g4} dH^{b3} (H^dag H)^2 = 2 [delta_{g2}^{b1} delta_{g4}^{b3} + delta_{g2}^{b3} delta_{g4}^{b1}]",
+    "operator": "psi (H^dag H)^2",
+    "rows": [
+      {
+        "T_tensor": "2",
+        "beta1": 0,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 0,
+        "mixed_fourth_derivative": "4"
+      },
+      {
+        "T_tensor": "0",
+        "beta1": 0,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 1,
+        "mixed_fourth_derivative": "0"
+      },
+      {
+        "T_tensor": "0",
+        "beta1": 0,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 0,
+        "mixed_fourth_derivative": "0"
+      },
+      {
+        "T_tensor": "1",
+        "beta1": 0,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 1,
+        "mixed_fourth_derivative": "2"
+      },
+      {
+        "T_tensor": "0",
+        "beta1": 0,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 0,
+        "mixed_fourth_derivative": "0"
+      },
+      {
+        "T_tensor": "0",
+        "beta1": 0,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 1,
+        "mixed_fourth_derivative": "0"
+      },
+      {
+        "T_tensor": "1",
+        "beta1": 0,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 0,
+        "mixed_fourth_derivative": "2"
+      },
+      {
+        "T_tensor": "0",
+        "beta1": 0,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 1,
+        "mixed_fourth_derivative": "0"
+      },
+      {
+        "T_tensor": "0",
+        "beta1": 1,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 0,
+        "mixed_fourth_derivative": "0"
+      },
+      {
+        "T_tensor": "1",
+        "beta1": 1,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 1,
+        "mixed_fourth_derivative": "2"
+      },
+      {
+        "T_tensor": "0",
+        "beta1": 1,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 0,
+        "mixed_fourth_derivative": "0"
+      },
+      {
+        "T_tensor": "0",
+        "beta1": 1,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 1,
+        "mixed_fourth_derivative": "0"
+      },
+      {
+        "T_tensor": "1",
+        "beta1": 1,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 0,
+        "mixed_fourth_derivative": "2"
+      },
+      {
+        "T_tensor": "0",
+        "beta1": 1,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 1,
+        "mixed_fourth_derivative": "0"
+      },
+      {
+        "T_tensor": "0",
+        "beta1": 1,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 0,
+        "mixed_fourth_derivative": "0"
+      },
+      {
+        "T_tensor": "2",
+        "beta1": 1,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 1,
+        "mixed_fourth_derivative": "4"
+      }
+    ],
+    "verified": true,
+    "why": "(H^dag H)^2 = (c1 h1 + c2 h2)^2 aciliminda karisik 4. turev her indeks atamasi icin 2T verir; operatorun vertex kurali 2T'dir. Genlik tensorde T ile orantili oldugundan Lagranjiyan katsayisi c = (tensor katsayisi)/2."
+  },
+  "per_diagram": [
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46-20i",
+      "insertion_leg": "H(0)",
+      "sequence": "DCDC",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50-48i",
+      "insertion_leg": "H(0)",
+      "sequence": "DCCD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54-44i",
+      "insertion_leg": "H(0)",
+      "sequence": "DDCC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54-44i",
+      "insertion_leg": "H(0)",
+      "sequence": "DDCC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50-48i",
+      "insertion_leg": "H(0)",
+      "sequence": "DCCD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46-20i",
+      "insertion_leg": "H(0)",
+      "sequence": "DCDC",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50+48i",
+      "insertion_leg": "Hc(1)",
+      "sequence": "CDDC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46+20i",
+      "insertion_leg": "Hc(1)",
+      "sequence": "CDCD",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50+48i",
+      "insertion_leg": "Hc(1)",
+      "sequence": "CDDC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46+20i",
+      "insertion_leg": "Hc(1)",
+      "sequence": "CDCD",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54+44i",
+      "insertion_leg": "Hc(1)",
+      "sequence": "CCDD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54+44i",
+      "insertion_leg": "Hc(1)",
+      "sequence": "CCDD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54-44i",
+      "insertion_leg": "H(2)",
+      "sequence": "DDCC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54-44i",
+      "insertion_leg": "H(2)",
+      "sequence": "DDCC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46-20i",
+      "insertion_leg": "H(2)",
+      "sequence": "DCDC",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50-48i",
+      "insertion_leg": "H(2)",
+      "sequence": "DCCD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46-20i",
+      "insertion_leg": "H(2)",
+      "sequence": "DCDC",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50-48i",
+      "insertion_leg": "H(2)",
+      "sequence": "DCCD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46+20i",
+      "insertion_leg": "Hc(3)",
+      "sequence": "CDCD",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50+48i",
+      "insertion_leg": "Hc(3)",
+      "sequence": "CDDC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54+44i",
+      "insertion_leg": "Hc(3)",
+      "sequence": "CCDD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54+44i",
+      "insertion_leg": "Hc(3)",
+      "sequence": "CCDD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50+48i",
+      "insertion_leg": "Hc(3)",
+      "sequence": "CDDC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46+20i",
+      "insertion_leg": "Hc(3)",
+      "sequence": "CDCD",
+      "su2_factor_for_HdagH2": 1
+    }
+  ],
+  "schema": "ptum.q54/v1.0"
+}

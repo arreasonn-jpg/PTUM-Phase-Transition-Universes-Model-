@@ -1,0 +1,153 @@
+{
+  "mismatched_quantities": [
+    "SU(2) faktoru",
+    "gamma^(0) isareti"
+  ],
+  "module": "S11 comparison",
+  "n_agree": 12,
+  "n_disagree": 2,
+  "n_not_comparable": 2,
+  "n_rows": 16,
+  "no_silent_fix": "Farklar hicbir tarafta sessizce duzeltilmedi; Q53 paketi degistirilmedi (hash'leri S1'de dogrulandi).",
+  "q53_main_verdicts": {
+    "benchmark": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO",
+    "canonical": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+    "physics_completion_pct": 0.0
+  },
+  "q53_source": "validation/v2.7.20_q53_explicit_one_loop_amplitude (salt okunur)",
+  "rows": [
+    {
+      "agree": true,
+      "q53": 2,
+      "q54": 2,
+      "quantity": "log-diverjan diyagram sayisi",
+      "source_of_difference": ""
+    },
+    {
+      "agree": true,
+      "q53": 4,
+      "q54": 4,
+      "quantity": "A1 uyumlu UV-sonlu diyagram sayisi",
+      "source_of_difference": ""
+    },
+    {
+      "agree": true,
+      "q53": 6,
+      "q54": 6,
+      "quantity": "A1 uyumlu diyagram sayisi",
+      "source_of_difference": ""
+    },
+    {
+      "agree": true,
+      "q53": [
+        2,
+        2
+      ],
+      "q54": [
+        "2",
+        "2"
+      ],
+      "quantity": "sirali desenlerin k^4 katsayisi a",
+      "source_of_difference": ""
+    },
+    {
+      "agree": true,
+      "q53": 12,
+      "q54": 12,
+      "quantity": "kutup katsayisi (12)",
+      "source_of_difference": ""
+    },
+    {
+      "agree": true,
+      "q53": "Re tr[C_d Y_d^dag Y_d Y_d^dag]",
+      "q54": "Re tr[C_d Y_d^dag Y_d Y_d^dag]",
+      "quantity": "flavour yapisi",
+      "source_of_difference": ""
+    },
+    {
+      "agree": true,
+      "q53": 3,
+      "q54": 3,
+      "quantity": "renk faktoru",
+      "source_of_difference": ""
+    },
+    {
+      "agree": false,
+      "q53": 2,
+      "q54": 1,
+      "quantity": "SU(2) faktoru",
+      "source_of_difference": "ATIF FARKI: Q53 ikinci 2'yi eps_{ab}eps^{ab} = 2 (SU(2) izi) olarak etiketler; Q54 acik indis toplamiyla SU(2) kontraksiyonunun diyagram basina 1 oldugunu, ikinci 2'nin iki sirali desenin h.c. ciftinden geldigini gosterir. CARPIM (12) AYNI."
+    },
+    {
+      "agree": true,
+      "q53": null,
+      "q54": 2,
+      "quantity": "Dirac faktoru",
+      "source_of_difference": ""
+    },
+    {
+      "agree": true,
+      "q53": true,
+      "q54": true,
+      "quantity": "kutle bagimsizligi",
+      "source_of_difference": "Q54 tek kutle yerine Q/d icin AYRI kutleler kullandi (m_Q != m_d); a ve kutup degismedi -> Q53'un esit kutle basitlestirmesi sonucu etkilemiyor."
+    },
+    {
+      "agree": true,
+      "q53": 12,
+      "q54": -12,
+      "quantity": "Z isareti",
+      "source_of_difference": "Q53 Z'yi -(1/eps)(12/16pi^2)ReT olarak yazar (sayisal carpan -12); Q54 C-a konvansiyonunda ayni isaret."
+    },
+    {
+      "agree": false,
+      "q53": -24,
+      "q54": 24,
+      "quantity": "gamma^(0) isareti",
+      "source_of_difference": "KONVANSIYON/IC TUTARSIZLIK: Q53'un kendi kurali 'gamma = -2 Delta' ile Z = -12/eps ise gamma = +24 olmaliydi; Q53 -24 raporlar. Bu, Z ve gamma'nin farkli konvansiyonlarda (C-a ve C-b) yazilmasindan kaynaklanir. BUYUKLUK |gamma| = 24 DOGRULANDI; isaret konvansiyona bagli."
+    },
+    {
+      "agree": null,
+      "q53": null,
+      "q54": 2,
+      "quantity": "operator normalizasyon faktoru",
+      "source_of_difference": "Q53 bu faktoru ayrica tartismaz. Q54 acik gosterir: d^4(H^dag H)^2/... = 2T oldugu icin 24 -> 12 gecisi bu faktorden gelir."
+    },
+    {
+      "agree": null,
+      "q53": "acikca verilmemis",
+      "q54": "M|pole = -(1/Lambda)(1/16pi^2 eps) 12 Re tr[...] psi(H^dag H)^2",
+      "quantity": "genlik isareti (acik)",
+      "source_of_difference": "Q54 isaret zincirini (vertex (-i)^4, propagator i^4, halka -1, integral i) tek tek kurar."
+    },
+    {
+      "agree": true,
+      "q53": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+      "q54": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+      "quantity": "kanonik karar",
+      "source_of_difference": ""
+    },
+    {
+      "agree": true,
+      "q53": 1,
+      "q54": 1,
+      "quantity": "tam belirtilmis kanonik girdi sayisi",
+      "source_of_difference": ""
+    }
+  ],
+  "schema": "ptum.q54/v1.0",
+  "unresolved_findings": [
+    {
+      "id": "D1",
+      "quantity": "gamma^(0) isareti",
+      "statement": "Q53'un (Z = -12/eps, gamma = -24) cifti kendi kurali gamma = -2 Delta ile tutarsizdir; tutarli ciftler (C-a) Z = -12/eps, gamma = +24 veya (C-b) Z = +12/eps, gamma = -24. BUYUKLUK 24 dogrulandi; Q53'un isareti sessizce duzeltilmedi.",
+      "type": "konvansiyon / ic tutarsizlik"
+    },
+    {
+      "id": "D2",
+      "quantity": "ikinci 2'nin kaynagi (SU(2) mi h.c. mi)",
+      "statement": "Q53: 2 = eps_{ab}eps^{ab}; Q54: SU(2) indisi = 1, ikinci 2 = h.c. cifti. Carpim 12 degismez.",
+      "type": "atif farki (sayisal sonuc ayni)"
+    }
+  ]
+}
