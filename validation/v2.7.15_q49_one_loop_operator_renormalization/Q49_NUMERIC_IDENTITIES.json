@@ -1,0 +1,90 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "CF": 1.3333333333333333,
+   "id": "N0",
+   "max_abs_diff": 2.220446049250313e-16,
+   "name": "SU(3): sum_A T^A T^A = C_F 1, C_F = 4/3",
+   "tolerance": 1e-12
+  },
+  {
+   "id": "N1",
+   "max_abs_diff": 2.220446049250313e-16,
+   "name": "T^A X T^A = C_F X (singlet renk yapisi korunur)",
+   "note": "gluon degisimi operatorun renk yapisini DEGISTIRMEZ",
+   "tolerance": 1e-12
+  },
+  {
+   "expected_ratio": -0.75,
+   "id": "N2",
+   "max_abs_diff": 0.0,
+   "name": "sum_I t^I t^I eps = -(3/4) eps (zayif singlet yapisi korunur)",
+   "ok": true,
+   "ratio": -0.75,
+   "tolerance": 1e-12
+  },
+  {
+   "O_SM_dim": 4,
+   "O_SM_from_fields": 4.0,
+   "U_Y_dim": 4,
+   "coeff_dim": -1,
+   "id": "N3",
+   "name": "boyut muhasebesi: [psi*O_SM]=5, [U_Y]=4, [C_f/Lambda]=-1",
+   "ok": true,
+   "psi_O_SM_dim": 5
+  },
+  {
+   "id": "N4",
+   "max_abs_diff_g5sq": 0.0,
+   "n_scalar_bilinears": 2,
+   "name": "gamma5^2 = 1 ve Lorentz-skaler bilineer sayisi",
+   "note": "16 bilineerden yalnizca 1 ve gamma5 skaler; gamma^mu ve sigma^{mu nu} skaler degildir (sigma^{mu nu} ayrica alan siddeti/turev gerektirir)",
+   "ok": true,
+   "scalar_bilinears": [
+    "1",
+    "gamma5"
+   ],
+   "tolerance": 1e-12
+  },
+  {
+   "O_d_sum": 5.551115123125783e-17,
+   "O_e_sum": 0.0,
+   "O_u_sum": 0.0,
+   "Y_Htilde": -0.5,
+   "id": "N5",
+   "name": "U(1)_Y singletlik: -Y(f_L) + Y(H veya Htilde) + Y(f_R) = 0",
+   "note": "Q_em = T_3 + Y konvansiyonu (main.tex:2195); Htilde hiperyuku -1/2",
+   "ok": true
+  },
+  {
+   "id": "N6",
+   "max_abs_diff": 4.965068306494546e-16,
+   "name": "dC/dt = C gamma <=> d(CZ)/dt = 0 (komut etmeyen matrisler)",
+   "tolerance": 1e-10
+  },
+  {
+   "id": "N7",
+   "name": "O + h.c. Hermitik (katsayi reel kismi alinir)",
+   "note": "tek basina O Hermitik degildir",
+   "ok": true,
+   "re_partner": 0.0
+  },
+  {
+   "b0": 0.83,
+   "checked_in": "Q49_ANOMALOUS_DIMENSION.json",
+   "id": "N8",
+   "name": "MS kutup ozdesligi z2 = z1(z1+b0)/2 (ANOMALOUS_DIMENSION ile ayni)",
+   "ok": true,
+   "z1": 0.37,
+   "z2_required": 0.222
+  }
+ ],
+ "explicit_limit": "Bu kontroller tek-ilmek hesabinin DOGRULUGUNU kanitlamaz; yalnizca grup teorisi, boyut muhasebesi ve RG konvansiyonlarinin tutarliligini gosterir.",
+ "failing": [],
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "n_checks": 9,
+ "no_physics_input": "Hicbir kontrol PTUM parametresi, C_f, Lambda, g_s degeri veya beklenti degeri kullanmaz.",
+ "purpose": "numerik/cebirsel dogrulamalar (grup teorisi + boyut + RG konvansiyonu); ILMEK HESABI DEGIL",
+ "schema": "ptum.q49/v1.0"
+}

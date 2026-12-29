@@ -1,0 +1,132 @@
+{
+ "add_hc": true,
+ "additional_classes": [
+  {
+   "class": "U_{SM,Y} (Yukawa blogu)",
+   "coefficient_computed": false,
+   "dimension": 4,
+   "id": "A01",
+   "mixing_structural": "ZORUNLU: O_i ile AYNI monom yapisi (Q48 M04)",
+   "same_quantum_numbers": true,
+   "source": "main.tex:2256",
+   "tokens": "Qbar_L Y_d H d_R + Qbar_L Y_u Htilde u_R + Lbar_L Y_e H e_R + h.c."
+  },
+  {
+   "class": "EOM ile iliskili (redundant) operatorler",
+   "coefficient_computed": false,
+   "dimension": 4,
+   "id": "A02",
+   "mixing_structural": "bazdan dusulmelidir; metin sistematik secim yapmaz (main.tex:2444)",
+   "same_quantum_numbers": "kismen",
+   "source": "main.tex:2444",
+   "tokens": "fermiyon/Higgs hareket denklemleriyle yok olan kombinasyonlar"
+  },
+  {
+   "class": "Toplam turevler",
+   "coefficient_computed": false,
+   "dimension": 4,
+   "id": "A03",
+   "mixing_structural": "fiziksel etkisiz; baz indirgemesinde dusulur",
+   "same_quantum_numbers": "kismen",
+   "source": "metinde yok",
+   "tokens": "partial_mu J^mu"
+  },
+  {
+   "class": "Alt-boyutlu (<4) gauge-singlet operatorler",
+   "coefficient_computed": false,
+   "dimension": "<4",
+   "id": "A04",
+   "mixing_structural": "kuantum sayilari + psi-paritesi geregi KARISIM YOK (tek ekleme mertebesinde)",
+   "same_quantum_numbers": false,
+   "source": "main.tex:2201",
+   "tokens": "iki fermiyon + Higgs ile kurulabilecek singlet YOK; fermiyon bilineer tek basina SM gauge singleti degil (Q_L(2) x d_R(1) -> (1,2)); psiH^dagger H boyut 3 ama psi-CIFT"
+  },
+  {
+   "class": "psi iceren bozonik boyut-5 operatorler",
+   "coefficient_computed": false,
+   "dimension": 5,
+   "id": "A05",
+   "mixing_structural": "psi O_SM/\\Lambda (psi-TEK) ile AYNI sektorde; simetri izin veriyor",
+   "same_quantum_numbers": "psi-TEK, gauge-singlet, boyut 5",
+   "source": "metinde YOK (bkz. Q49_CLOSURE)",
+   "tokens": "psi(H^dagger H)^2, psi G^A_{mu nu}G^{A mu nu}, psi G Gtilde, psi W^I W^I, psi B B, psi B_{mu nu}W^{I mu nu}"
+  },
+  {
+   "class": "Boyut-6 ve uzeri operatorler",
+   "coefficient_computed": false,
+   "dimension": ">=6",
+   "id": "A06",
+   "mixing_structural": "boyut uyusmazligi -> tek-ilmek dim-4 karisiminda yer almaz",
+   "same_quantum_numbers": false,
+   "source": "-",
+   "tokens": "(H^dagger H)O_SM, dort-fermiyon"
+  }
+ ],
+ "flavour_counting": {
+  "assumption": "uct fermiyon nesli (main.tex:2196)",
+  "complex_operators_per_species": 9,
+  "note": "C matrisinin boyutu metinde YAZILMAMISTIR; bu sayim yalnizca flavour-duzeyi YAPISAL bir sayimdir.",
+  "size_of_C_stated_in_text": false,
+  "total_complex_operators": 27
+ },
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "hc_note": "Uc operator de tek basina Hermitik degildir; bazis {O_d, O_u, O_e} ve onlarin h.c.'leri ile kurulur ve ancak bu durumda Hermitik olur.",
+ "hermiticity": {
+  "statement": "bazis h.c. ile Hermitik kapatilir",
+  "verified_by": "N7"
+ },
+ "lorentz_structure_analysis": {
+  "independent_scalar_structures": 2,
+  "spanning_parameter": "karmasik C_f (Re -> skaler, Im -> pseudoskalar)",
+  "statement": "iki fermiyon + bir skaler ile kurulabilecek Lorentz skaleri Dirac bilineerleri yalnizca 1 ve gamma5'tir; sigma^{mu nu} terimi alan siddeti veya turev gerektirdiginden boyut 5'e cikar.",
+  "verified_by": "N4 (Lorentz-skaler bilineer sayisi) ve N1/N2 (yapi korunumu)"
+ },
+ "n_additional_classes": 6,
+ "n_operators": 3,
+ "operators": [
+  {
+   "chirality": "sol-elli Q_L ile sag-elli d_R; H vasitasiyla kirallik korunur (Yukawa-benzeri)",
+   "dimension": 4,
+   "flavour_indices": "C_d: iki fermiyon flavour indeksi (boyut metinde YAZILMAMIS)",
+   "gauge_su2": "Q_L (2) x H (2) -> singlet (epsilon_{alpha beta})",
+   "gauge_su3": "Q_L (3bar) x d_R (3) -> singlet (delta_{ij})",
+   "gauge_u1": "Y: -1/6 + 1/2 - 1/3 = 0 (Qbar_L: -1/6, H: +1/2, d_R: -1/3)",
+   "hermitian_conjugate": "dbar_R H^dagger C_d^dagger Q_L",
+   "hermiticity": "tek basina Hermitik DEGIL; h.c. terimi ile birlikte Hermitik",
+   "id": "O_d",
+   "lorentz": "skaler (fbar_L ... f_R, H skaler)",
+   "operator": "Qbar_L C_d H d_R",
+   "source": "main.tex:2149"
+  },
+  {
+   "chirality": "sol-elli Q_L + sag-elli u_R",
+   "dimension": 4,
+   "flavour_indices": "C_u: iki flavour indeksi (boyut yazilmamis)",
+   "gauge_su2": "Q_L (2) x Htilde (2) -> singlet (epsilon)",
+   "gauge_su3": "3bar x 3 -> singlet",
+   "gauge_u1": "Y: -1/6 - 1/2 + 2/3 = 0 (Htilde hiperyuku -1/2)",
+   "hermitian_conjugate": "ubar_R Htilde^dagger C_u^dagger Q_L",
+   "hermiticity": "h.c. ile birlikte Hermitik",
+   "id": "O_u",
+   "lorentz": "skaler",
+   "operator": "Qbar_L C_u Htilde u_R",
+   "source": "main.tex:2149"
+  },
+  {
+   "chirality": "sol-elli L_L + sag-elli e_R",
+   "dimension": 4,
+   "flavour_indices": "C_e: iki flavour indeksi (boyut yazilmamis)",
+   "gauge_su2": "L_L (2) x H (2) -> singlet (epsilon)",
+   "gauge_su3": "singlet (renksiz)",
+   "gauge_u1": "Y: +1/2 + 1/2 - 1 = 0 (Lbar_L: +1/2, H: +1/2, e_R: -1)",
+   "hermitian_conjugate": "ebar_R H^dagger C_e^dagger L_L",
+   "hermiticity": "h.c. ile birlikte Hermitik",
+   "id": "O_e",
+   "lorentz": "skaler",
+   "operator": "Lbar_L C_e H e_R",
+   "source": "main.tex:2149"
+  }
+ ],
+ "purpose": "O_SM operator bazisinin tam siniflandirmasi (duzey: yapisal)",
+ "schema": "ptum.q49/v1.0"
+}

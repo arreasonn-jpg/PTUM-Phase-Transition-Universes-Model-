@@ -1,0 +1,272 @@
+{
+ "convention": {
+  "field_renormalization": "psi_B = Z_psi^{1/2} psi_R; f_B = Z_f^{1/2} f_R; H_B = Z_H^{1/2} H_R",
+  "note": "Bu konvansiyon metinde YAZILMAMISTIR; Q49 tarafindan ACIKCA secilmistir.",
+  "operator_renormalization": "O_i^R = Z_ij O_j^B",
+  "pole_structure": "Z_ij = delta_ij + z_ij^{(1)}/epsilon + z_ij^{(2)}/epsilon^2 + ...",
+  "stated_in_manuscript": false
+ },
+ "diagrams": [
+  {
+   "basis_counterpart": "O_d (ayni renk/Lorentz yapisi, CL1)",
+   "class": "gluon degisimi (merdiven)",
+   "divergence": "1/epsilon (logaritmik)",
+   "external": "Q_L, d_R (operator bacaklari)",
+   "flavour_factor": "C_d (flavour yapisinda birim)",
+   "gauge_factor": "C_F(3) = 4/3 (N1)",
+   "id": "D01",
+   "internal": [
+    "gluon"
+   ],
+   "missing": [
+    "g_s degeri (IN-09)",
+    "gluon propagatoru/gauge-fixing (IN-10, IN-11)"
+   ],
+   "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+   "vertices": [
+    "-i g_s T^A gamma^mu (main.tex:2227)",
+    "g_s f^{ABC} (main.tex:2242)"
+   ]
+  },
+  {
+   "basis_counterpart": "Z_Q (alan renormalizasyonu)",
+   "class": "Q_L oz-enerjisi (dalga fonksiyonu)",
+   "divergence": "1/epsilon",
+   "external": "Q_L",
+   "flavour_factor": "birim",
+   "gauge_factor": "C_F(3)",
+   "id": "D02",
+   "internal": [
+    "gluon"
+   ],
+   "missing": [
+    "g_s",
+    "gauge-fixing",
+    "Z_f (IN-15)"
+   ],
+   "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+   "vertices": [
+    "-i g_s T^A gamma^mu"
+   ]
+  },
+  {
+   "basis_counterpart": "Z_d",
+   "class": "d_R oz-enerjisi",
+   "divergence": "1/epsilon",
+   "external": "d_R",
+   "flavour_factor": "birim",
+   "gauge_factor": "C_F(3)",
+   "id": "D03",
+   "internal": [
+    "gluon"
+   ],
+   "missing": [
+    "g_s",
+    "gauge-fixing",
+    "Z_f (IN-15)"
+   ],
+   "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+   "vertices": [
+    "-i g_s T^A gamma^mu"
+   ]
+  },
+  {
+   "basis_counterpart": "Z_H ve Y_f yeniden tanimi",
+   "class": "Higgs bacagi (dalga fonksiyonu / kutle)",
+   "divergence": "1/epsilon",
+   "external": "H",
+   "flavour_factor": "Y_u (top dongusu)",
+   "gauge_factor": "g, g', y_t sembolik",
+   "id": "D04",
+   "internal": [
+    "Higgs, W, Z, top"
+   ],
+   "missing": [
+    "Z_H (IN-15)",
+    "Yukawa RG (IN-16)",
+    "gauge-fixing"
+   ],
+   "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+   "vertices": [
+    "D_mu H (main.tex:2237)",
+    "lambda_H, mu_H^2 (main.tex:2250)"
+   ]
+  },
+  {
+   "basis_counterpart": "O_d (ayni zayif yapi, CL1)",
+   "class": "W/Z degisimi (Q_L <-> H)",
+   "divergence": "1/epsilon",
+   "external": "Q_L, H",
+   "flavour_factor": "birim",
+   "gauge_factor": "Sigma_I t^I t^I epsilon = -3/4 epsilon (N2)",
+   "id": "D05",
+   "internal": [
+    "W, Z"
+   ],
+   "missing": [
+    "g, g' degerleri (IN-09)",
+    "gauge-fixing",
+    "Z_W/Z_Z"
+   ],
+   "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+   "vertices": [
+    "-i g t^I gamma^mu",
+    "-i g tau^I/2",
+    "-i g'/2"
+   ]
+  },
+  {
+   "basis_counterpart": "O_u / O_d karisimi (flavour karisimi!)",
+   "class": "Yukawa dongusu (u_R / top)",
+   "divergence": "1/epsilon",
+   "external": "Q_L, H",
+   "flavour_factor": "(Y_u Y_u^dagger) flavour matrisi",
+   "gauge_factor": "renk: N_c = 3",
+   "id": "D06",
+   "internal": [
+    "u_R (top)"
+   ],
+   "missing": [
+    "Y_f degerleri ve RG (IN-16, IN-19)",
+    "flavour yapisi"
+   ],
+   "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+   "vertices": [
+    "Y_u (main.tex:2256)"
+   ]
+  },
+  {
+   "basis_counterpart": "EOM-vanishing kombinasyonlar (A02) - off-shell operator",
+   "class": "operator ekleme (2-nokta fonksiyonu)",
+   "divergence": "1/epsilon",
+   "external": "Q_L, d_R (H disarida)",
+   "flavour_factor": "C_d",
+   "gauge_factor": "C_F(3)",
+   "id": "D07",
+   "internal": [
+    "gluon, Higgs"
+   ],
+   "missing": [
+    "EOM-redundant baz (IN-17)",
+    "Z_f",
+    "gauge-fixing"
+   ],
+   "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+   "vertices": [
+    "O_d eklemesi"
+   ]
+  },
+  {
+   "basis_counterpart": "MOC-2 / MOC-3 (psi F F, psi F Ftilde)",
+   "class": "psi bacagi + fermiyon dongusu (bozonik karsiterim)",
+   "divergence": "1/epsilon (boyut-5 kutup)",
+   "external": "psi",
+   "flavour_factor": "tr(C_f Y_f ...) benzeri (hesaplanmadi)",
+   "gauge_factor": "C_F, N_c",
+   "id": "D08",
+   "internal": [
+    "fermiyon dongusu"
+   ],
+   "missing": [
+    "bozonik boyut-5 bazis (CL5, MOC-1..6)",
+    "Lambda",
+    "C_f",
+    "gamma5 semasi"
+   ],
+   "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+   "vertices": [
+    "psi O_SM / Lambda (main.tex:2140)",
+    "Yukawa, g_s"
+   ]
+  },
+  {
+   "basis_counterpart": "MOC-1 (psi (H^dagger H)^2)",
+   "class": "psi bacagi + Higgs donguleri",
+   "divergence": "1/epsilon",
+   "external": "psi",
+   "flavour_factor": "Y_f",
+   "gauge_factor": "-",
+   "id": "D09",
+   "internal": [
+    "Higgs, top"
+   ],
+   "missing": [
+    "MOC-1 bazis elemani",
+    "g_psiH degeri",
+    "Z_H"
+   ],
+   "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+   "vertices": [
+    "psi O_SM / Lambda",
+    "lambda_H, mu_H^2, g_psiH"
+   ]
+  },
+  {
+   "basis_counterpart": "boyut-6 - tek ekleme mertebesinde katki YOK",
+   "class": "psi degisimi (iki ekleme)",
+   "divergence": "1/Lambda^2 mertebesinde (boyut-6)",
+   "external": "psi, psi",
+   "flavour_factor": "-",
+   "gauge_factor": "-",
+   "id": "D10",
+   "internal": [
+    "psi"
+   ],
+   "missing": [
+    "-"
+   ],
+   "status": "NOT_APPLICABLE",
+   "vertices": [
+    "psi O_SM / Lambda",
+    "g_psiH psi^2 H^dagger H"
+   ]
+  },
+  {
+   "basis_counterpart": "egrilik operatorleri",
+   "class": "graviton/egrilik donguleri",
+   "divergence": "1/epsilon (M_Pl bastirmali)",
+   "external": "psi / O_SM",
+   "flavour_factor": "-",
+   "gauge_factor": "-",
+   "id": "D11",
+   "internal": [
+    "graviton"
+   ],
+   "missing": [
+    "metin graviton ilmeklerini acikca disliyor (main.tex:5853)"
+   ],
+   "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+   "vertices": [
+    "sqrt(-g) acilimi"
+   ]
+  },
+  {
+   "basis_counterpart": "boyut-6 (A06) - dim-4 karisiminda YOK",
+   "class": "dort-fermiyon / boyut-6 donguler",
+   "divergence": "1/epsilon (boyut-6)",
+   "external": "Q_L, d_R, H",
+   "flavour_factor": "Y^4",
+   "gauge_factor": "renk",
+   "id": "D12",
+   "internal": [
+    "fermiyon"
+   ],
+   "missing": [
+    "-"
+   ],
+   "status": "NOT_APPLICABLE",
+   "vertices": [
+    "Yukawa, g_s"
+   ]
+  }
+ ],
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "n_computed": 0,
+ "n_diagram_classes": 12,
+ "n_not_applicable": 2,
+ "n_not_computable": 10,
+ "numeric_assignment": 0,
+ "purpose": "tek-ilmek karsiterim siniflarinin defteri (veto: katsayi uretilmez)",
+ "schema": "ptum.q49/v1.0",
+ "statement": "Hicbir diyagram icin katsayi, isaret veya buyukluk URETILMEMISTIR. Defter yalnizca koktepe/ic alan/iraksama yapisi ve eksik girdiyi kaydeder."
+}

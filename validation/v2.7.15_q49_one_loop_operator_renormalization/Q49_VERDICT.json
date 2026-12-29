@@ -1,0 +1,81 @@
+{
+ "answer": "HAYIR - tam tek-ilmek hesabi mevcut kanonik girdilerle yapilamaz. Gauge-fixing terimi, propagator tanimi, O_SM icin sema, gamma5 semasi ve Z_f/Z_H metinde yoktur. Buna karsin operator bazisi siniflandirmasi, grup-teorisi kapanisi, karsiterim siniflarinin yapisi ve RG konvansiyonlari SEMBOLIK olarak kurulabilir ve kurulmustur.",
+ "blockers": [
+  "IN-10",
+  "IN-11",
+  "IN-13",
+  "IN-14",
+  "IN-15",
+  "IN-23"
+ ],
+ "decisions": {
+  "Z_O": {
+   "decision": "NOT_COMPUTED",
+   "reason": "gauge-fixing/propagator/sema/Z_f yok (IN-10, IN-11, IN-14, IN-15)",
+   "value": null
+  },
+  "Z_Oi": {
+   "decision": "NOT_COMPUTED",
+   "mandatory_mixing_structural": true,
+   "value": null
+  },
+  "gamma_O": {
+   "decision": "NOT_COMPUTED",
+   "formalism": "tanimli ve cebirsel olarak tutarli; katsayi yok",
+   "value": null
+  },
+  "operator_basis_closure": {
+   "decision": "PARTIAL",
+   "detail": {
+    "dim4_fermionic": "CLOSED",
+    "dim5_physical": "NOT_CLOSED",
+    "missing_classes": 6
+   }
+  },
+  "physical_source_expectation": {
+   "decision": "UNDEFINED",
+   "reason": "kuantum durumu + termal gecmis + C_f/Lambda yok"
+  },
+  "wilson_rg_flow": {
+   "decision": "SYMBOLIC_ONLY",
+   "values": null
+  }
+ },
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "next_question": {
+  "candidates_considered": 3,
+  "deferred": [
+   {
+    "name": "Q50X-GAUGE-FIXING-SPECIFICATION",
+    "reason": "model tamamlanmasi (gauge-fixing + hayalet sektoru) gerektirir; metin bunu hic icermiyor"
+   },
+   {
+    "name": "Q50X-ONE-LOOP-Z-MATRIX",
+    "reason": "gauge-fixing, sema ve gamma5 semasi olmadan yapilamaz (IN-10, IN-13, IN-14)"
+   }
+  ],
+  "name": "Q50-PSI-DIM5-BOSONIC-BASIS",
+  "question": "psi O_SM/Lambda ile ayni sektorde yer alan TAM boyut-5 tek-psi operator bazisi (psi(H^dagger H)^2, psi G^2, psi G Gtilde, psi W^2, psi B^2, psi B W) kanonik girdilerden bagimsiz olarak numaralandirilabilir mi ve hangileri metnin eyleminde ZATEN mevcuttur?",
+  "why": "Q49 CL5 bulgusu: bazis metnin operator icerigi icinde kapali DEGIL. Bu, tek-ilmek hesabindan once kapatilmasi gereken yapisal bir bosluktur ve yeni UV fizigi gerektirmez."
+ },
+ "purpose": "Q49 nihai siniflandirmasi",
+ "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+ "q47_verdict_changed": false,
+ "q48_update_condition": "Yalnizca gercek bir Z_O/Z_Oi/gamma_O hesabi (katsayi duzeyinde) saglarsa guncellenir; Q49 bunu saglamadi.",
+ "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+ "q48_verdict_updated": false,
+ "research_question": "psi*O_SM bilesik operatorunun (eylemde 1/Lambda koeftizyenli) tek-ilmek renormalizasyonu, operator karisimi ve anormal boyutu mevcut kaynaklardan BAGIMSIZ olarak turetilabilir mi?",
+ "schema": "ptum.q49/v1.0",
+ "verdict": "SYMBOLIC_STRUCTURE_ONLY",
+ "verdict_options": [
+  "ONE_LOOP_RENORMALIZATION_COMPLETED",
+  "PARTIAL_ONE_LOOP_RESULT",
+  "SYMBOLIC_STRUCTURE_ONLY",
+  "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS"
+ ],
+ "why_not_others": {
+  "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS": "tam dogru degil: grup teorisi kapanisi, bazis siniflandirmasi ve RG cebiri GERCEKTEN hesaplandi; bunlar sembolik yapidir, katsayi degildir",
+  "ONE_LOOP_RENORMALIZATION_COMPLETED": "hicbir Z katsayisi hesaplanmadi",
+  "PARTIAL_ONE_LOOP_RESULT": "tek bir ilmek katsayisi (sayi/sembolik Z girdisi) uretilmedi"
+ }
+}

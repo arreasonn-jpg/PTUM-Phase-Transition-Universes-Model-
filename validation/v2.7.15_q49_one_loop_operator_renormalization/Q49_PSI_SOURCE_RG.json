@@ -1,0 +1,49 @@
+{
+ "answers": [
+  {
+   "answer": "[O_SM]_R(mu) = Z_O(mu) O_SM oldugundan L_int = -(psi/Lambda)[O_SM]_R(mu) yazilir; O_SM kendi icinde C_f tasidigi icin mu-bagimsizlik C_f(mu) kosmasiyla saglanir: mu dC_f/dmu = C_f gamma_O.",
+   "input_needed": "gamma_O (yok)",
+   "q": "1. Operatorun olcek bagimliligi Wilson katsayisina nasil aktarilir?",
+   "status": "SYMBOLIC_ONLY"
+  },
+  {
+   "answer": "psi_B = Z_psi^{1/2} psi_R -> kaynak katsayisi Z_psi^{1/2} ile carpilir.",
+   "input_needed": "Z_psi (yok)",
+   "q": "2. psi alaninin renormalizasyonu kaynak terimini nasil etkiler?",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "answer": "<[O_SM]_R> = Z_O <O_SM> + sum_i Z_Oi <O_i>; karisim, beklenti degerine diger operatorlerin beklentileri uzerinden katki verir (ozellikle U_{SM,Y} ve bozonik boyut-5 siniflari).",
+   "input_needed": "Z_Oi ve <O_i> (ikisi de yok)",
+   "q": "3. Operator karisimi beklenti degerine nasil yansir?",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "answer": "gamma_O, beta(C_f), gamma_f/gamma_H (alan) ve beta(Y_f). Bu dortlu olmadan d/dlnmu[(C_f/Lambda)<O>_R] = 0 gosterilemez.",
+   "input_needed": "dort fonksiyonun hicbiri metinde yok (yokluk taramasi)",
+   "q": "4. Kaynak teriminin RG tutarliligi icin hangi beta fonksiyonlari gerekir?",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "answer": "HAYIR. gamma_O'nun hesaplanmasi (hatta hesaplanabilir olmasi) yalnizca operatorun olcek kosmasini verir; <O_SM>'in DEGERI kuantum durumu (vakum/termal/denge-disi), termal gecmis, v_H(T) ve C_f/Lambda degerlerine baglidir. Q48'in Level C boslugu aynen durur: gamma_O != beklenti degeri.",
+   "input_needed": "kuantum durumu (Q48 MI-06) + termal gecmis + C_f/Lambda",
+   "q": "5. Bu hesap fiziksel beklenti degerini belirlemeye yeterli midir?",
+   "status": "MISSING_INPUT"
+  }
+ ],
+ "expression": "L_int^R = -(psi_R/Lambda_R) [O_SM]_R(mu)  ([O_SM]_R icindeki C_f -> C_f(mu))",
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "key_statement": "gamma_O hesaplanmasi fiziksel beklenti degerini OTOMATIK OLARAK VERMEZ; operator kosmasi ile durum-bagimli beklenti degeri farkli nesnelerdir.",
+ "n_questions": 5,
+ "purpose": "psi kaynak teriminin RG yapisi: <[O_SM]_R(mu)>/Lambda_R(mu) uzerindeki etki",
+ "q48_link": {
+  "level_b": "hala eksik (gamma_O yok)",
+  "level_c": "tanimsiz (durum/gecmis yok)",
+  "q48_verdict": "RENORMALIZATION_INCOMPLETE"
+ },
+ "schema": "ptum.q49/v1.0",
+ "status_counts": {
+  "MISSING_INPUT": 4,
+  "SYMBOLIC_ONLY": 1
+ }
+}
