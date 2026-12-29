@@ -3607,3 +3607,29 @@ curved-spacetime terms, or a real-time in-in stress/force. It therefore does
 not derive the PTUM odd-scalar bias or close the domain-wall problem. Gate 5
 remains **NOT MET**; Gates 2, 3 and 6 are unchanged. Exact-head CI is required
 before the new tests are counted as passed.
+
+
+## 2026-12-29 chiral Yukawa/Wilson mass-matrix interface
+
+Added a dimensionally explicit constructor for the caller-supplied chiral
+mass matrix
+\[
+M_f(\psi)=\frac{h}{\sqrt2}
+\left(Y_f+\frac{\psi}{\Lambda}C_f\right),
+\qquad
+\frac{\partial M_f}{\partial\psi}
+=\frac{h}{\sqrt2\Lambda}C_f.
+\]
+The helper accepts independent complex flavour matrices and returns both
+the mass matrix and its real-\(\psi\) derivative for the existing thermal
+fermion determinant. Tests cover the zero-Higgs limit, linearity in
+\(\psi\), scale/shape validation, and an end-to-end thermal-force
+finite-difference check.
+
+This closes only a software interface between chiral Yukawa/Wilson
+parameterization and the supplied-matrix thermal determinant. It does not
+supply measured Yukawa matrices, PTUM Wilson coefficients, flavour fits,
+a temperature-dependent Higgs expectation value, bosonic/gauge thermal
+terms, daisy resummation, renormalization matching, or a real-time
+in-in effective action. No numerical thermal bias or wall lifetime is
+inferred. Gate 5 remains **NOT MET**; Gate 8 remains **PARTIAL**.
