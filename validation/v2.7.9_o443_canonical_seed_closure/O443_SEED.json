@@ -1,0 +1,641 @@
+{
+  "canonical_definition": {
+    "o44_used_control_point": "g = 1 (psi_0/psi_min = 0.1411)",
+    "phi": "state_at_field_value((1 + phi_offset) Phi_c) — entegre enflasyon yorungesi uzerindeki durum (P01 v1.0 initial_conditions.phi_initial)",
+    "phi_source_sha256": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+    "psi_control_arm": "psi = g * sqrt(mu^2/lambda), psi_dot = g * mu * sqrt(mu^2/lambda), g in {0, 0.5, 1, 2, 5} (P01 control_arm_seeded)",
+    "psi_primary_arm": "psi = 0, psi_dot = 0 (P01 primary_arm_zero_seed)"
+  },
+  "epsH_endpoint_check": {
+    "N_at_Phi_c": 60.00000000024612,
+    "X_at_Phi_c": -0.5773502691194075,
+    "abs_deviation": 7.021838666076974e-11,
+    "eps_H_at_Phi_c": 0.9999999997567567,
+    "eps_V_criterion_excluded": true,
+    "minus_one_over_sqrt3": -0.5773502691896258,
+    "verdict": "NUMERICALLY_REPRODUCED",
+    "x_from_epsilon_V_equals_1": 1.3871750383002994,
+    "x_target_equals_Phi_c_over_M_Pl": true
+  },
+  "findings": {
+    "canonical_seed_is_not_rest": "kanonik tohum Phi_dot_0 != 0; eps_H,0 ~ 1 ve 1/2 Phi_dot^2/V ~ 0.49 — yani alan tam kinetik-potansiyel esitliginde",
+    "canonical_seed_is_not_slowroll": "O4.4.1'in -V'/(3H) formulu eps_V ~ 2e4 olan bir noktada degerlendirildigi icin 1/2 Phi_dot^2/V > 1 verir: slow-roll formulu kendi gecerlilik alani disinda kullanilmistir",
+    "label": "MATHEMATICALLY_PROVEN",
+    "o44_seeding_is_control_arm_g1": "O4.4/O4.4.1/O4.4.2'nin kullandigi tohum P01 kontrol kolunun g=1 noktasidir; birincil kol degildir",
+    "primary_arm_has_no_transfer": "P01 birincil kolu psi = 0 oldugu icin Q = 0, D = 0 ve R_Q = 0/0 tanimsizdir; enerji aktarimi sorusu YALNIZCA kontrol kolunda (g > 0) tanimlidir"
+  },
+  "generated_utc": "2026-12-29T09:49:15.239788+00:00",
+  "per_geometry": [
+    {
+      "V0": 1e+55,
+      "canonical": {
+        "H_0": 128348127.45423344,
+        "N_at_target": 59.99300586630133,
+        "Phi_0": 2.4254800362234025e+18,
+        "Phi_dot_0": -4.394028121998165e+26,
+        "Phi_over_Phi_c": 1.0100000000000002,
+        "V_0": 1.9648325602394748e+53,
+        "X_0": -0.5739825700055171,
+        "eps_H_0": 0.988367972010415,
+        "equation_of_state_w_0": -0.34108801865972327,
+        "half_kinetic_over_V_0": 0.4913264246434698,
+        "kinetic_0": 9.653741568455362e+52,
+        "rho_Phi_0": 2.930206717085011e+53
+      },
+      "m_psi": 1000000000000000.0,
+      "psi_sector_by_lambda": [
+        {
+          "U_psi_0": 2.9899750000000304e+58,
+          "kinetic_psi_0": 1.9800500000000074e+58,
+          "lambda_psi": 0.01,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+28,
+          "mu": 141067359796658.97,
+          "psi_0": 1410673597966589.8,
+          "psi_0_over_quantum_floor": 85169144.78978688,
+          "psi_dot_0": 1.9900000000000037e+29,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.9700250000000375e+58,
+          "rho_psi_over_rho_Phi_canonical": 169613.46006824565,
+          "rho_psi_over_rho_Phi_rest": 252949.0349749849
+        },
+        {
+          "U_psi_0": 2.98997500000003e+57,
+          "kinetic_psi_0": 1.980050000000007e+57,
+          "lambda_psi": 0.1,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+28,
+          "mu": 141067359796658.97,
+          "psi_0": 446094160463909.6,
+          "psi_0_over_quantum_floor": 26932848.390438914,
+          "psi_dot_0": 6.292932543735086e+28,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.9700250000000364e+57,
+          "rho_psi_over_rho_Phi_canonical": 16961.346006824562,
+          "rho_psi_over_rho_Phi_rest": 25294.903497498486
+        },
+        {
+          "U_psi_0": 2.9899750000000304e+56,
+          "kinetic_psi_0": 1.980050000000007e+56,
+          "lambda_psi": 1.0,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+28,
+          "mu": 141067359796658.97,
+          "psi_0": 141067359796658.97,
+          "psi_0_over_quantum_floor": 8516914.478978688,
+          "psi_dot_0": 1.9900000000000035e+28,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000037e+56,
+          "rho_psi_over_rho_Phi_canonical": 1696.1346006824565,
+          "rho_psi_over_rho_Phi_rest": 2529.490349749849
+        }
+      ],
+      "rest": {
+        "H_0": 105100112.35635835,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": 0.0,
+        "eps_H_0": 0.0,
+        "half_kinetic_over_V_0": 0.0,
+        "kinetic_0": 0.0,
+        "rho_Phi_0": 1.9648325602394735e+53
+      },
+      "slowroll": {
+        "H_0": 105100112.35635835,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": -5.087649973007352e+26,
+        "eps_H_0": 1.9760601568527765,
+        "half_kinetic_over_V_0": 0.6586867189509256,
+        "kinetic_0": 1.2942091123920855e+53,
+        "rho_Phi_0": 3.259041672631559e+53
+      }
+    },
+    {
+      "V0": 1e+58,
+      "canonical": {
+        "H_0": 4058724161.7296615,
+        "N_at_target": 59.99300586630133,
+        "Phi_0": 2.4254800362234025e+18,
+        "Phi_dot_0": -1.3895136968346414e+28,
+        "Phi_over_Phi_c": 1.0100000000000002,
+        "V_0": 1.9648325602394743e+56,
+        "X_0": -0.5739825700055171,
+        "eps_H_0": 0.988367972010415,
+        "equation_of_state_w_0": -0.3410880186597234,
+        "half_kinetic_over_V_0": 0.49132642464346976,
+        "kinetic_0": 9.653741568455358e+55,
+        "rho_Phi_0": 2.9302067170850105e+56
+      },
+      "m_psi": 1000000000000000.0,
+      "psi_sector_by_lambda": [
+        {
+          "U_psi_0": 2.9899750000000304e+58,
+          "kinetic_psi_0": 1.9800500000000074e+58,
+          "lambda_psi": 0.01,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+28,
+          "mu": 141067359796658.97,
+          "psi_0": 1410673597966589.8,
+          "psi_0_over_quantum_floor": 2693284.8390438915,
+          "psi_dot_0": 1.9900000000000037e+29,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.9700250000000375e+58,
+          "rho_psi_over_rho_Phi_canonical": 169.6134600682457,
+          "rho_psi_over_rho_Phi_rest": 252.94903497498493
+        },
+        {
+          "U_psi_0": 2.98997500000003e+57,
+          "kinetic_psi_0": 1.980050000000007e+57,
+          "lambda_psi": 0.1,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+28,
+          "mu": 141067359796658.97,
+          "psi_0": 446094160463909.6,
+          "psi_0_over_quantum_floor": 851691.4478978687,
+          "psi_dot_0": 6.292932543735086e+28,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.9700250000000364e+57,
+          "rho_psi_over_rho_Phi_canonical": 16.961346006824567,
+          "rho_psi_over_rho_Phi_rest": 25.29490349749849
+        },
+        {
+          "U_psi_0": 2.9899750000000304e+56,
+          "kinetic_psi_0": 1.980050000000007e+56,
+          "lambda_psi": 1.0,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+28,
+          "mu": 141067359796658.97,
+          "psi_0": 141067359796658.97,
+          "psi_0_over_quantum_floor": 269328.48390438914,
+          "psi_dot_0": 1.9900000000000035e+28,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000037e+56,
+          "rho_psi_over_rho_Phi_canonical": 1.696134600682457,
+          "rho_psi_over_rho_Phi_rest": 2.529490349749849
+        }
+      ],
+      "rest": {
+        "H_0": 3323557373.8569865,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": 0.0,
+        "eps_H_0": 0.0,
+        "half_kinetic_over_V_0": 0.0,
+        "kinetic_0": 0.0,
+        "rho_Phi_0": 1.9648325602394735e+56
+      },
+      "slowroll": {
+        "H_0": 3323557373.8569865,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": -1.608856185239741e+28,
+        "eps_H_0": 1.9760601568527765,
+        "half_kinetic_over_V_0": 0.6586867189509257,
+        "kinetic_0": 1.294209112392086e+56,
+        "rho_Phi_0": 3.259041672631559e+56
+      }
+    },
+    {
+      "V0": 1e+61,
+      "canonical": {
+        "H_0": 128348127454.23343,
+        "N_at_target": 59.99300586630133,
+        "Phi_0": 2.4254800362234025e+18,
+        "Phi_dot_0": -4.394028121998165e+29,
+        "Phi_over_Phi_c": 1.0100000000000002,
+        "V_0": 1.9648325602394746e+59,
+        "X_0": -0.5739825700055171,
+        "eps_H_0": 0.988367972010415,
+        "equation_of_state_w_0": -0.3410880186597232,
+        "half_kinetic_over_V_0": 0.4913264246434698,
+        "kinetic_0": 9.653741568455361e+58,
+        "rho_Phi_0": 2.930206717085011e+59
+      },
+      "m_psi": 100000000000.0,
+      "psi_sector_by_lambda": [
+        {
+          "U_psi_0": 2.989975000000029e+42,
+          "kinetic_psi_0": 1.9800500000000063e+42,
+          "lambda_psi": 0.01,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+20,
+          "mu": 14106735979.665895,
+          "psi_0": 141067359796.65897,
+          "psi_0_over_quantum_floor": 8.516914478978688,
+          "psi_dot_0": 1.9900000000000031e+21,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000035e+42,
+          "rho_psi_over_rho_Phi_canonical": 1.696134600682456e-17,
+          "rho_psi_over_rho_Phi_rest": 2.529490349749848e-17
+        },
+        {
+          "U_psi_0": 2.989975000000029e+41,
+          "kinetic_psi_0": 1.9800500000000065e+41,
+          "lambda_psi": 0.1,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+20,
+          "mu": 14106735979.665895,
+          "psi_0": 44609416046.39096,
+          "psi_0_over_quantum_floor": 2.6932848390438915,
+          "psi_dot_0": 6.292932543735085e+20,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000036e+41,
+          "rho_psi_over_rho_Phi_canonical": 1.6961346006824563e-18,
+          "rho_psi_over_rho_Phi_rest": 2.5294903497498484e-18
+        },
+        {
+          "U_psi_0": 2.9899750000000294e+40,
+          "kinetic_psi_0": 1.9800500000000065e+40,
+          "lambda_psi": 1.0,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+20,
+          "mu": 14106735979.665895,
+          "psi_0": 14106735979.665895,
+          "psi_0_over_quantum_floor": 0.8516914478978687,
+          "psi_dot_0": 1.9900000000000033e+20,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000036e+40,
+          "rho_psi_over_rho_Phi_canonical": 1.6961346006824564e-19,
+          "rho_psi_over_rho_Phi_rest": 2.5294903497498484e-19
+        }
+      ],
+      "rest": {
+        "H_0": 105100112356.35834,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": 0.0,
+        "eps_H_0": 0.0,
+        "half_kinetic_over_V_0": 0.0,
+        "kinetic_0": 0.0,
+        "rho_Phi_0": 1.9648325602394735e+59
+      },
+      "slowroll": {
+        "H_0": 105100112356.35834,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": -5.087649973007352e+29,
+        "eps_H_0": 1.9760601568527767,
+        "half_kinetic_over_V_0": 0.6586867189509256,
+        "kinetic_0": 1.2942091123920856e+59,
+        "rho_Phi_0": 3.259041672631559e+59
+      }
+    },
+    {
+      "V0": 1e+63,
+      "canonical": {
+        "H_0": 1283481274542.3345,
+        "N_at_target": 59.99300586630133,
+        "Phi_0": 2.4254800362234025e+18,
+        "Phi_dot_0": -4.394028121998166e+30,
+        "Phi_over_Phi_c": 1.0100000000000002,
+        "V_0": 1.964832560239475e+61,
+        "X_0": -0.5739825700055171,
+        "eps_H_0": 0.988367972010415,
+        "equation_of_state_w_0": -0.3410880186597232,
+        "half_kinetic_over_V_0": 0.4913264246434699,
+        "kinetic_0": 9.653741568455364e+60,
+        "rho_Phi_0": 2.9302067170850115e+61
+      },
+      "m_psi": 100000000000.0,
+      "psi_sector_by_lambda": [
+        {
+          "U_psi_0": 2.989975000000029e+42,
+          "kinetic_psi_0": 1.9800500000000063e+42,
+          "lambda_psi": 0.01,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+20,
+          "mu": 14106735979.665895,
+          "psi_0": 141067359796.65897,
+          "psi_0_over_quantum_floor": 0.8516914478978687,
+          "psi_dot_0": 1.9900000000000031e+21,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000035e+42,
+          "rho_psi_over_rho_Phi_canonical": 1.6961346006824556e-19,
+          "rho_psi_over_rho_Phi_rest": 2.529490349749848e-19
+        },
+        {
+          "U_psi_0": 2.989975000000029e+41,
+          "kinetic_psi_0": 1.9800500000000065e+41,
+          "lambda_psi": 0.1,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+20,
+          "mu": 14106735979.665895,
+          "psi_0": 44609416046.39096,
+          "psi_0_over_quantum_floor": 0.2693284839043891,
+          "psi_dot_0": 6.292932543735085e+20,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000036e+41,
+          "rho_psi_over_rho_Phi_canonical": 1.696134600682456e-20,
+          "rho_psi_over_rho_Phi_rest": 2.529490349749848e-20
+        },
+        {
+          "U_psi_0": 2.9899750000000294e+40,
+          "kinetic_psi_0": 1.9800500000000065e+40,
+          "lambda_psi": 1.0,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+20,
+          "mu": 14106735979.665895,
+          "psi_0": 14106735979.665895,
+          "psi_0_over_quantum_floor": 0.08516914478978686,
+          "psi_dot_0": 1.9900000000000033e+20,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000036e+40,
+          "rho_psi_over_rho_Phi_canonical": 1.696134600682456e-21,
+          "rho_psi_over_rho_Phi_rest": 2.529490349749848e-21
+        }
+      ],
+      "rest": {
+        "H_0": 1051001123563.5835,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": 0.0,
+        "eps_H_0": 0.0,
+        "half_kinetic_over_V_0": 0.0,
+        "kinetic_0": 0.0,
+        "rho_Phi_0": 1.9648325602394738e+61
+      },
+      "slowroll": {
+        "H_0": 1051001123563.5835,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": -5.087649973007353e+30,
+        "eps_H_0": 1.9760601568527771,
+        "half_kinetic_over_V_0": 0.6586867189509259,
+        "kinetic_0": 1.2942091123920864e+61,
+        "rho_Phi_0": 3.2590416726315604e+61
+      }
+    },
+    {
+      "V0": 1e+63,
+      "canonical": {
+        "H_0": 1283481274542.3345,
+        "N_at_target": 59.99300586630133,
+        "Phi_0": 2.4254800362234025e+18,
+        "Phi_dot_0": -4.394028121998166e+30,
+        "Phi_over_Phi_c": 1.0100000000000002,
+        "V_0": 1.964832560239475e+61,
+        "X_0": -0.5739825700055171,
+        "eps_H_0": 0.988367972010415,
+        "equation_of_state_w_0": -0.3410880186597232,
+        "half_kinetic_over_V_0": 0.4913264246434699,
+        "kinetic_0": 9.653741568455364e+60,
+        "rho_Phi_0": 2.9302067170850115e+61
+      },
+      "m_psi": 10000000000000.0,
+      "psi_sector_by_lambda": [
+        {
+          "U_psi_0": 2.989975000000029e+50,
+          "kinetic_psi_0": 1.9800500000000063e+50,
+          "lambda_psi": 0.01,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+24,
+          "mu": 1410673597966.5896,
+          "psi_0": 14106735979665.895,
+          "psi_0_over_quantum_floor": 85.16914478978686,
+          "psi_dot_0": 1.990000000000003e+25,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000035e+50,
+          "rho_psi_over_rho_Phi_canonical": 1.6961346006824557e-11,
+          "rho_psi_over_rho_Phi_rest": 2.5294903497498477e-11
+        },
+        {
+          "U_psi_0": 2.9899750000000293e+49,
+          "kinetic_psi_0": 1.9800500000000066e+49,
+          "lambda_psi": 0.1,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+24,
+          "mu": 1410673597966.5896,
+          "psi_0": 4460941604639.096,
+          "psi_0_over_quantum_floor": 26.93284839043891,
+          "psi_dot_0": 6.292932543735085e+24,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000035e+49,
+          "rho_psi_over_rho_Phi_canonical": 1.6961346006824557e-12,
+          "rho_psi_over_rho_Phi_rest": 2.529490349749848e-12
+        },
+        {
+          "U_psi_0": 2.9899750000000296e+48,
+          "kinetic_psi_0": 1.9800500000000064e+48,
+          "lambda_psi": 1.0,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+24,
+          "mu": 1410673597966.5896,
+          "psi_0": 1410673597966.5896,
+          "psi_0_over_quantum_floor": 8.516914478978686,
+          "psi_dot_0": 1.9900000000000032e+24,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000036e+48,
+          "rho_psi_over_rho_Phi_canonical": 1.6961346006824559e-13,
+          "rho_psi_over_rho_Phi_rest": 2.5294903497498483e-13
+        }
+      ],
+      "rest": {
+        "H_0": 1051001123563.5835,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": 0.0,
+        "eps_H_0": 0.0,
+        "half_kinetic_over_V_0": 0.0,
+        "kinetic_0": 0.0,
+        "rho_Phi_0": 1.9648325602394738e+61
+      },
+      "slowroll": {
+        "H_0": 1051001123563.5835,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": -5.087649973007353e+30,
+        "eps_H_0": 1.9760601568527771,
+        "half_kinetic_over_V_0": 0.6586867189509259,
+        "kinetic_0": 1.2942091123920864e+61,
+        "rho_Phi_0": 3.2590416726315604e+61
+      }
+    },
+    {
+      "V0": 1e+64,
+      "canonical": {
+        "H_0": 4058724161729.662,
+        "N_at_target": 59.99300586630133,
+        "Phi_0": 2.4254800362234025e+18,
+        "Phi_dot_0": -1.3895136968346415e+31,
+        "Phi_over_Phi_c": 1.0100000000000002,
+        "V_0": 1.9648325602394746e+62,
+        "X_0": -0.5739825700055171,
+        "eps_H_0": 0.988367972010415,
+        "equation_of_state_w_0": -0.34108801865972327,
+        "half_kinetic_over_V_0": 0.49132642464346976,
+        "kinetic_0": 9.65374156845536e+61,
+        "rho_Phi_0": 2.9302067170850107e+62
+      },
+      "m_psi": 100000000000.0,
+      "psi_sector_by_lambda": [
+        {
+          "U_psi_0": 2.989975000000029e+42,
+          "kinetic_psi_0": 1.9800500000000063e+42,
+          "lambda_psi": 0.01,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+20,
+          "mu": 14106735979.665895,
+          "psi_0": 141067359796.65897,
+          "psi_0_over_quantum_floor": 0.2693284839043891,
+          "psi_dot_0": 1.9900000000000031e+21,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000035e+42,
+          "rho_psi_over_rho_Phi_canonical": 1.696134600682456e-20,
+          "rho_psi_over_rho_Phi_rest": 2.5294903497498477e-20
+        },
+        {
+          "U_psi_0": 2.989975000000029e+41,
+          "kinetic_psi_0": 1.9800500000000065e+41,
+          "lambda_psi": 0.1,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+20,
+          "mu": 14106735979.665895,
+          "psi_0": 44609416046.39096,
+          "psi_0_over_quantum_floor": 0.08516914478978686,
+          "psi_dot_0": 6.292932543735085e+20,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000036e+41,
+          "rho_psi_over_rho_Phi_canonical": 1.6961346006824563e-21,
+          "rho_psi_over_rho_Phi_rest": 2.529490349749848e-21
+        },
+        {
+          "U_psi_0": 2.9899750000000294e+40,
+          "kinetic_psi_0": 1.9800500000000065e+40,
+          "lambda_psi": 1.0,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+20,
+          "mu": 14106735979.665895,
+          "psi_0": 14106735979.665895,
+          "psi_0_over_quantum_floor": 0.02693284839043891,
+          "psi_dot_0": 1.9900000000000033e+20,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000036e+40,
+          "rho_psi_over_rho_Phi_canonical": 1.6961346006824563e-22,
+          "rho_psi_over_rho_Phi_rest": 2.5294903497498484e-22
+        }
+      ],
+      "rest": {
+        "H_0": 3323557373856.9863,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": 0.0,
+        "eps_H_0": 0.0,
+        "half_kinetic_over_V_0": 0.0,
+        "kinetic_0": 0.0,
+        "rho_Phi_0": 1.9648325602394737e+62
+      },
+      "slowroll": {
+        "H_0": 3323557373856.9863,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": -1.6088561852397409e+31,
+        "eps_H_0": 1.976060156852777,
+        "half_kinetic_over_V_0": 0.6586867189509256,
+        "kinetic_0": 1.2942091123920858e+62,
+        "rho_Phi_0": 3.2590416726315597e+62
+      }
+    },
+    {
+      "V0": 1e+64,
+      "canonical": {
+        "H_0": 4058724161729.662,
+        "N_at_target": 59.99300586630133,
+        "Phi_0": 2.4254800362234025e+18,
+        "Phi_dot_0": -1.3895136968346415e+31,
+        "Phi_over_Phi_c": 1.0100000000000002,
+        "V_0": 1.9648325602394746e+62,
+        "X_0": -0.5739825700055171,
+        "eps_H_0": 0.988367972010415,
+        "equation_of_state_w_0": -0.34108801865972327,
+        "half_kinetic_over_V_0": 0.49132642464346976,
+        "kinetic_0": 9.65374156845536e+61,
+        "rho_Phi_0": 2.9302067170850107e+62
+      },
+      "m_psi": 10000000000000.0,
+      "psi_sector_by_lambda": [
+        {
+          "U_psi_0": 2.989975000000029e+50,
+          "kinetic_psi_0": 1.9800500000000063e+50,
+          "lambda_psi": 0.01,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+24,
+          "mu": 1410673597966.5896,
+          "psi_0": 14106735979665.895,
+          "psi_0_over_quantum_floor": 26.93284839043891,
+          "psi_dot_0": 1.990000000000003e+25,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000035e+50,
+          "rho_psi_over_rho_Phi_canonical": 1.6961346006824561e-12,
+          "rho_psi_over_rho_Phi_rest": 2.529490349749848e-12
+        },
+        {
+          "U_psi_0": 2.9899750000000293e+49,
+          "kinetic_psi_0": 1.9800500000000066e+49,
+          "lambda_psi": 0.1,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+24,
+          "mu": 1410673597966.5896,
+          "psi_0": 4460941604639.096,
+          "psi_0_over_quantum_floor": 8.516914478978686,
+          "psi_dot_0": 6.292932543735085e+24,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000035e+49,
+          "rho_psi_over_rho_Phi_canonical": 1.696134600682456e-13,
+          "rho_psi_over_rho_Phi_rest": 2.529490349749848e-13
+        },
+        {
+          "U_psi_0": 2.9899750000000296e+48,
+          "kinetic_psi_0": 1.9800500000000064e+48,
+          "lambda_psi": 1.0,
+          "m_eff_sq_at_Phi_0": 2.010000000000023e+24,
+          "mu": 1410673597966.5896,
+          "psi_0": 1410673597966.5896,
+          "psi_0_over_quantum_floor": 2.693284839043891,
+          "psi_dot_0": 1.9900000000000032e+24,
+          "psi_over_psi_min_canonical": 0.14106735979665894,
+          "rho_psi_0": 4.970025000000036e+48,
+          "rho_psi_over_rho_Phi_canonical": 1.6961346006824564e-14,
+          "rho_psi_over_rho_Phi_rest": 2.5294903497498484e-14
+        }
+      ],
+      "rest": {
+        "H_0": 3323557373856.9863,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": 0.0,
+        "eps_H_0": 0.0,
+        "half_kinetic_over_V_0": 0.0,
+        "kinetic_0": 0.0,
+        "rho_Phi_0": 1.9648325602394737e+62
+      },
+      "slowroll": {
+        "H_0": 3323557373856.9863,
+        "Phi_0": 2.425480036223402e+18,
+        "Phi_dot_0": -1.6088561852397409e+31,
+        "eps_H_0": 1.976060156852777,
+        "half_kinetic_over_V_0": 0.6586867189509256,
+        "kinetic_0": 1.2942091123920858e+62,
+        "rho_Phi_0": 3.2590416726315597e+62
+      }
+    }
+  ],
+  "purpose": "§2 — kanonik P01 tohumu: kaynak, sayisal icerik, iki eski tohumla farki",
+  "schema": "o443.seed/1",
+  "three_seeds_representative": [
+    {
+      "H_0": 1051001123563.5835,
+      "Phi_0": 2.425480036223402e+18,
+      "Phi_dot_0": 0.0,
+      "eps_H_0": 0.0,
+      "eps_H_above_1": false,
+      "half_kinetic_over_V_0": 0.0,
+      "provenance": "O4.4 traj_single_field: solve_ivp(..., [Phi0, 0.0])",
+      "seed": "rest",
+      "slow_roll_consistent": true
+    },
+    {
+      "H_0": 1051001123563.5835,
+      "Phi_0": 2.425480036223402e+18,
+      "Phi_dot_0": -5.087649973007353e+30,
+      "eps_H_0": 1.9760601568527771,
+      "eps_H_above_1": true,
+      "half_kinetic_over_V_0": 0.6586867189509259,
+      "provenance": "O4.4.1: Phi_dot_0 = -V'/(3H), H = sqrt(V/3M^2)",
+      "seed": "slowroll",
+      "slow_roll_consistent": true
+    },
+    {
+      "H_0": 1283481274542.3345,
+      "Phi_0": 2.4254800362234025e+18,
+      "Phi_dot_0": -4.394028121998166e+30,
+      "eps_H_0": 0.988367972010415,
+      "eps_H_above_1": false,
+      "half_kinetic_over_V_0": 0.4913264246434699,
+      "provenance": "P01 v1.0 state_at_field_value((1+0.01) Phi_c)",
+      "seed": "canonical",
+      "slow_roll_consistent": true
+    }
+  ],
+  "units": {
+    "H": "GeV",
+    "M_Pl": "GeV (reduced, 2.435e18)",
+    "Phi": "GeV",
+    "Phi_dot": "GeV^2",
+    "V": "GeV^4",
+    "natural_units": "hbar = c = 1; G = 1/M_Pl^2",
+    "normalisation": "psi_0 = sqrt(mu^2/lambda) = psi_min(Phi_ref), Phi_ref = rho_norm Phi_c, mu = m_psi sqrt(1-rho_norm^2)",
+    "psi": "GeV",
+    "psi_dot": "GeV^2",
+    "rho": "GeV^4",
+    "rho_norm_meaning": "rho_norm = 0.99: tohum, |m_eff| = mu olan alan noktasina (Phi = 0.99 Phi_c) referanslidir; psi_0/psi_min(m_psi) = sqrt(1-rho^2)",
+    "time": "GeV^-1"
+  }
+}

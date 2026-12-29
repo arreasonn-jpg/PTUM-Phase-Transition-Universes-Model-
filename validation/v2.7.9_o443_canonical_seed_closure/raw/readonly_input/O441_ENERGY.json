@@ -1,0 +1,328 @@
+{
+  "audit": {
+    "full_window_ratio_summary": {
+      "growth_rows_max_abs": 0.014998634050777771,
+      "invalid_rows_values": [
+        -28.881,
+        -28.699,
+        -0.0
+      ],
+      "reading": "TAM satir penceresinde (20/mu_scale) net transfer/sonum orani buyume satirlarinda <= 0.015: zamana bagli kutle kanali Hubble sonumune gore IHMAL EDILEBILIR.  -0.394 yalnizca kisa defter diliminde ortaya cikar"
+    },
+    "generated_utc": "2026-12-28T10:34:26.233089+00:00",
+    "independent_ratio_growth_rows": {
+      "agrees_with_o44_within_10pct": false,
+      "mean": 0.006200464339173463,
+      "spread": 0.015039127588089302,
+      "values": [
+        -4.049353731153063e-05,
+        -4.049353731153063e-05,
+        0.014998634050777771,
+        0.014998634050777771,
+        0.014998634050777771,
+        0.001562933211892484,
+        0.001562933211892484,
+        0.001562933211892484
+      ]
+    },
+    "labels_used": [
+      "MATHEMATICALLY_PROVEN",
+      "NUMERICALLY_REPRODUCED",
+      "CONDITIONALLY_SUPPORTED"
+    ],
+    "o44_reported_ratio": -0.3944613328243891,
+    "per_row_ratios": [
+      {
+        "Q_positive_fraction": 0.495752123938031,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": -4.049353731153063e-05,
+        "row": 0,
+        "verdict": "RESOLVED_GROWTH"
+      },
+      {
+        "Q_positive_fraction": 0.495752123938031,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": -4.049353731153063e-05,
+        "row": 1,
+        "verdict": "RESOLVED_GROWTH"
+      },
+      {
+        "Q_positive_fraction": 0.495752123938031,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": -4.049353731153063e-05,
+        "row": 2,
+        "verdict": "INVALID_BACKGROUND"
+      },
+      {
+        "Q_positive_fraction": 0.4987506246876562,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": -3.175776406672448e-06,
+        "row": 3,
+        "verdict": "INVALID_BACKGROUND"
+      },
+      {
+        "Q_positive_fraction": 0.4987506246876562,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": -3.175776406672448e-06,
+        "row": 4,
+        "verdict": "INVALID_BACKGROUND"
+      },
+      {
+        "Q_positive_fraction": 0.4987506246876562,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": -3.175776406672448e-06,
+        "row": 5,
+        "verdict": "INVALID_BACKGROUND"
+      },
+      {
+        "Q_positive_fraction": 0.4687656171914043,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": 0.014998634050777771,
+        "row": 6,
+        "verdict": "RESOLVED_GROWTH"
+      },
+      {
+        "Q_positive_fraction": 0.4687656171914043,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": 0.014998634050777771,
+        "row": 7,
+        "verdict": "RESOLVED_GROWTH"
+      },
+      {
+        "Q_positive_fraction": 0.4687656171914043,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": 0.014998634050777771,
+        "row": 8,
+        "verdict": "RESOLVED_GROWTH"
+      },
+      {
+        "Q_positive_fraction": 0.49825087456271866,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": 5.6473012820999045e-06,
+        "row": 9,
+        "verdict": "INVALID_BACKGROUND"
+      },
+      {
+        "Q_positive_fraction": 0.49825087456271866,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": 5.6473012820999045e-06,
+        "row": 10,
+        "verdict": "INVALID_BACKGROUND"
+      },
+      {
+        "Q_positive_fraction": 0.49825087456271866,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": 5.6473012820999045e-06,
+        "row": 11,
+        "verdict": "INVALID_BACKGROUND"
+      },
+      {
+        "Q_positive_fraction": 0.4877561219390305,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": 0.001562933211892484,
+        "row": 12,
+        "verdict": "RESOLVED_GROWTH"
+      },
+      {
+        "Q_positive_fraction": 0.4877561219390305,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": 0.001562933211892484,
+        "row": 13,
+        "verdict": "RESOLVED_GROWTH"
+      },
+      {
+        "Q_positive_fraction": 0.4877561219390305,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": 0.001562933211892484,
+        "row": 14,
+        "verdict": "RESOLVED_GROWTH"
+      },
+      {
+        "Q_positive_fraction": 0.0,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": -28.698773184546443,
+        "row": 15,
+        "verdict": "INVALID_BACKGROUND"
+      },
+      {
+        "Q_positive_fraction": 0.0,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": -28.698773184546443,
+        "row": 16,
+        "verdict": "INVALID_BACKGROUND"
+      },
+      {
+        "Q_positive_fraction": 0.0,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": -28.698773184546443,
+        "row": 17,
+        "verdict": "INVALID_BACKGROUND"
+      },
+      {
+        "Q_positive_fraction": 0.0,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": -28.88146924557172,
+        "row": 18,
+        "verdict": "INVALID_BACKGROUND"
+      },
+      {
+        "Q_positive_fraction": 0.0,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": -28.88146924557172,
+        "row": 19,
+        "verdict": "INVALID_BACKGROUND"
+      },
+      {
+        "Q_positive_fraction": 0.0,
+        "negative_E_psi_fraction": 0.0,
+        "ratio_Q_over_3Hpsi2": -28.88146924557172,
+        "row": 20,
+        "verdict": "INVALID_BACKGROUND"
+      }
+    ],
+    "purpose": "§7 — Hubble sonumu ile zamana bagli kutle arasindaki ayrimin bagimsiz denetimi",
+    "schema": "o441.energy/1",
+    "sector_derivation": {
+      "definition": "Q := (1/2)(dm_eff^2/dt) psi^2,  dE_psi/dt = -3H psidot^2 + Q (+ kuaresel terim)",
+      "infall_sign": "m2dot = 2 m_psi^2 Phi Phidot/Phi_c^2; infall'de Phi > 0, Phidot < 0 => m2dot < 0 => Q < 0 => enerji psi'den Phi'ye akar",
+      "interaction_assignment": "etkilesim potansiyeli U = (1/2)(alpha m_psi^2/E_th^2) Phi^2 psi^2 rho_psi'ye sayilir (rho_phi'ye degil) => U'nun Phi bagimliligi tam olarak Q kanalidir",
+      "not_energy": "E_psi tachyonik fazda isaretsizdir (m_eff^2 < 0, psidot = 0 icin E < 0); bu yuzden E_psi 'enerji' olarak adlandirilmaz",
+      "sign_convention": "Q > 0 => psi sektoru enerji KAZANIR; Q < 0 => psi sektoru enerji KAYBEDER",
+      "which_sector_loses_for_Q_negative": "Q < 0 ise psi sektoru kaybeder ve fark Phi sektorune gecer: toplam enerji korunur, tek tek sektorler korunmaz",
+      "why": "d/dt[(1/2)m_eff^2 psi^2] = (1/2)m2dot psi^2 + m_eff^2 psi psidot; ikinci terim hareket denklemiyle iptal olur, geriye yalnizca (1/2)m2dot psi^2 kalir"
+    },
+    "seed_scaling_invariance": "Q ve 3H psidot^2 integralleri psi -> c psi altinda c^2 ile olceklenir; oran c'den bagimsizdir (analitik)",
+    "symbolic": {
+      "E_psi": "lambda_psi*psi**4/4 + m_eff^2*psi**2/2 + psidot**2/2",
+      "dE_dt_full": "-3*H*psidot**2 + m2dot*psi**2/2",
+      "dE_dt_full_equals_linear": true,
+      "dE_dt_linear": "-3*H*psidot**2 + m2dot*psi**2/2",
+      "dE_dt_linear_equals_minus3H_psidot2_plus_Q": true,
+      "damping_term": "-3H psidot^2 <= 0 (H > 0): her zaman kayip",
+      "exchange_term": "m2dot*psi**2/2",
+      "quartic_term": "YOK: psi^3 psidot terimleri hareket denklemiyle TAM olarak iptal olur.  O4.4 (O44-3) '-lam psi^3 psidot eklenir' der; bu, EOM uygulanirken kuaresel terimin E'de tutulmasi ile celisir.  Dogru ifade: dE/dt = -3H psidot^2 + (1/2)m2dot psi^2 (kuaresel dahil, ek terim yok)"
+    },
+    "what_the_ratio_does_not_prove": [
+      "-0.394 'toplam enerjinin korundugunu' KANITLAMAZ: iki integralin oranidir, korunum yasasi degil",
+      "pencereye bagimlidir (T = 20/mu_scale konvansiyonu); evrensel bir sabit degildir",
+      "tohum genligine gore olceksizdir (her iki integral psi^2 ile olceklenir) - bu yuzden oran tek basina fiziksel bir buyukluk degildir",
+      "E_psi isaretsiz oldugu icin 'psi sektoru su kadar enerji kaybetti' ifadesi nicel bir enerji beyani degil, isaret beyanidir"
+    ]
+  },
+  "bookkeeping": {
+    "generated_utc": "2026-12-28T10:34:30.642183+00:00",
+    "labels_used": [
+      "NUMERICALLY_REPRODUCED",
+      "CONDITIONALLY_SUPPORTED"
+    ],
+    "main_run": {
+      "Q_positive_fraction": 0.1509496834388537,
+      "amplitude_growth": 94.09630899677498,
+      "cancellation_ratio": 0.6246326278307588,
+      "int_3H_psidot2": 5.752527601116591e+28,
+      "int_Q": 2.790552457144887e+27,
+      "int_Q_abs": 4.4675099135246797e+27,
+      "negative_E_psi_fraction": 0.9870043318893702,
+      "phi_dot_sign_changes": 0,
+      "phi_sign_changes": 1,
+      "q_positive_fraction": 0.1509496834388537,
+      "ratio": 0.048510022908942296,
+      "seed_scale": 1.0,
+      "sign_Q_net": "Phi'den psi'ye",
+      "window": 7.009292710108183e-13,
+      "window_factor": 1.0
+    },
+    "o44_reported_ratio": -0.3944613328243891,
+    "representative": {
+      "V0": 1e+63,
+      "lambda_psi": 0.01,
+      "m_psi": 10000000000000.0
+    },
+    "reproduction": {
+      "abs_difference": 0.4429713557333314,
+      "correct_conclusion": "-0.394 UYGULAMAYA/PENCERE DILIMINE OZGU bir sayidir; fiziksel bir buyukluk olarak raporlanmamalidir.  Saglam olan sey isaret yapisidir: infall'de dm^2/dt < 0 => Q < 0 => enerji psi'den Phi'ye akar (MATHEMATICALLY_PROVEN), oran degil.",
+      "diagnostic_from_o44_itself": {
+        "Q_positive_fraction_bookkeeping_window": 0.0,
+        "Q_positive_fraction_full_window": 0.4498,
+        "reading": "payin isaret degistirmesi O4.4'un kendi sayilarinda da gorunuyor"
+      },
+      "note": "BAGIMSIZ UYGULAMA -0.394'u URETMEDI.  Nedeni arka plan baslangic konvansiyonu (bu paket: 1.01 Phi_c + Phi_dot = -V'/(3H); O4.4: state_at_field_value) ve Q'nun isaret degistirmesidir: Q = (1/2)(dm^2/dt)psi^2, isaretini sign(Phi_dot) = -sign(Phi) oldugunda degistirir.  O4.4'un KENDI kaydi bunu dogruluyor: Q_positive_fraction_full_window = 0.4498, Q_positive_fraction (defter penceresi) = 0.0.  Yani pay isaret degistiren iki buyuk terimin farkidir ve oran pencere dilimine baglidir.",
+      "relative_difference": 1.122977891296987,
+      "reproduced": false
+    },
+    "schema": "o441.energy_bookkeeping/1",
+    "seed": {
+      "psi_0": 14106735979665.895,
+      "psidot_0": 1.990000000000003e+25,
+      "psidot_0_over_mu_psi0": 1.0
+    },
+    "seed_scaling_test": {
+      "ratio_seed_1": 0.048510022908942296,
+      "ratio_seed_2": 0.04851002291161426,
+      "relative_difference": 5.5080716401370986e-11,
+      "verdict": "oran tohum genliginden bagimsiz (psi -> c psi altinda c^2 ile olceklenir)"
+    },
+    "sign_changing_numerator_evidence": {
+      "int_Q_over_int_abs_Q_main_run": 0.6246326278307588,
+      "phi_sign_changes_in_window": 1,
+      "phidot_sign_changes_in_window": 0,
+      "q_positive_fraction_in_window": 0.1509496834388537,
+      "ratio_by_window_factor": {
+        "0.25": -6.810850686480443,
+        "0.5": -0.9451788958572108,
+        "1.0": 0.048510022908942296,
+        "2.0": -0.14246975521957328,
+        "4.0": -0.08327501348659665
+      },
+      "reading": "Q = (1/2)(dm^2/dt)psi^2 isaretini sign(Phi)=−sign(Phi_dot) oldugunda degistirir (m2dot = 2 m_psi^2 Phi Phi_dot/Phi_c^2).  Defter penceresinde Phi bir kez sifiri gecer ve Q'nun %15'i pozitif olur.  Oran bu yuzden pencere dilimine gore -6.8 ile +0.05 arasinda salinir: robust bir buyukluk degildir"
+    },
+    "what_it_does_not_prove": [
+      "toplam enerjinin korundugunu kanitlamaz (oran bir korunum yasasi degildir)",
+      "psi sektorunun enerji kaybettigini NICEL olarak gostermez: E_psi isaretsizdir",
+      "tek bir temsili satirdan tum 21 satira genellenemez"
+    ],
+    "window_convention": {
+      "H_pot": 1040696562804.129,
+      "T_c": 7.009292710108183e-13,
+      "definition": "T_c = 6/gamma(H_pot, -m_psi^2),  gamma = sqrt(9H^2/4 + m_psi^2) - 3H/2",
+      "gamma_ref": 8560064828434.586,
+      "matches_o44_window": null,
+      "provenance": "O44_ENERGY.json::bookkeeping_window degerinden geri cozuldu (7.0092927e-13)"
+    },
+    "window_dependence": [
+      {
+        "Q_positive_fraction": 0.0,
+        "ratio": -6.810850686480443,
+        "window": 1.7523231775270458e-13,
+        "window_factor": 0.25
+      },
+      {
+        "Q_positive_fraction": 0.0,
+        "ratio": -0.9451788958572108,
+        "window": 3.5046463550540915e-13,
+        "window_factor": 0.5
+      },
+      {
+        "Q_positive_fraction": 0.1509496834388537,
+        "ratio": 0.048510022908942296,
+        "window": 7.009292710108183e-13,
+        "window_factor": 1.0
+      },
+      {
+        "Q_positive_fraction": 0.37920693102299236,
+        "ratio": -0.14246975521957328,
+        "window": 1.4018585420216366e-12,
+        "window_factor": 2.0
+      },
+      {
+        "Q_positive_fraction": 0.388870376541153,
+        "ratio": -0.08327501348659665,
+        "window": 2.8037170840432732e-12,
+        "window_factor": 4.0
+      }
+    ],
+    "window_dependence_verdict": "oran pencereye BELIRGIN sekilde bagimlidir; bu yuzden '-0.394' evrensel bir sabit degil, secilen defter penceresinin ozelligidir"
+  },
+  "generated_utc": "2026-12-28T10:34:30.678720+00:00",
+  "schema": "o441.energy_package/1"
+}
