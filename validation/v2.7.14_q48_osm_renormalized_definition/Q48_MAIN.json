@@ -1,0 +1,146 @@
+{
+ "completion": {
+  "definition": "Yalnizca MUHENDISLIK ve NUMERIK DOGRULAMA olgunlugu. PTUM teorisinin dogruluguna veya fiziksel gercekligine dair bir puan DEGILDIR.",
+  "engineering_maturity_pct": 90.0
+ },
+ "generated_utc": "2026-12-29T14:35:17Z",
+ "invariants": {
+  "claims_prior": {
+   "o45": 45,
+   "o46": 25,
+   "o47": 23,
+   "q47": 24
+  },
+  "gate_status": {
+   "Gate 5": "NOT MET",
+   "Gate 6": "NOT MET",
+   "Gate 8": "PARTIAL",
+   "Gate 9": "NOT MET"
+  },
+  "gate_status_changed": false,
+  "legend": {
+   "AD": "ANALYTICALLY_DERIVED",
+   "CS": "CONDITIONALLY_SUPPORTED",
+   "MP": "MATHEMATICALLY_PROVEN",
+   "NR": "NUMERICALLY_REPRODUCED",
+   "RETRACTED": "RETRACTED",
+   "UNRESOLVED": "UNRESOLVED"
+  },
+  "no_new_parameter_added": true,
+  "no_new_physics": true,
+  "no_new_source_term_added": true,
+  "no_ode_solution": true,
+  "no_parameter_scan": true,
+  "no_simulation": true,
+  "numeric_assignment_audit": {
+   "<O_SM>": {
+    "assigned": false,
+    "reason": "metinde sayisal deger yok; Q48 de atamaz"
+   },
+   "C_d": {
+    "assigned": false,
+    "reason": "metinde sayisal deger yok; Q48 de atamaz"
+   },
+   "C_e": {
+    "assigned": false,
+    "reason": "metinde sayisal deger yok; Q48 de atamaz"
+   },
+   "C_f": {
+    "assigned": false,
+    "reason": "metinde sayisal deger yok; Q48 de atamaz"
+   },
+   "C_u": {
+    "assigned": false,
+    "reason": "metinde sayisal deger yok; Q48 de atamaz"
+   },
+   "Lambda": {
+    "assigned": false,
+    "reason": "metinde sayisal deger yok; Q48 de atamaz"
+   },
+   "Z_O": {
+    "assigned": false,
+    "reason": "metinde sayisal deger yok; Q48 de atamaz"
+   },
+   "Z_Oi": {
+    "assigned": false,
+    "reason": "metinde sayisal deger yok; Q48 de atamaz"
+   },
+   "g_psiH": {
+    "assigned": false,
+    "reason": "metinde sayisal deger yok; Q48 de atamaz"
+   },
+   "gamma_O": {
+    "assigned": false,
+    "reason": "metinde sayisal deger yok; Q48 de atamaz"
+   }
+  },
+  "numeric_assignments": 0,
+  "p01": "NOT STARTED",
+  "p01_v1_0_hash": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+  "p01_v1_0_hash_unchanged": true,
+  "p01_v1_1_opened": false,
+  "pr_state_changed_by_this_package": false,
+  "pr_state_declared": {
+   "#36": "OPEN",
+   "#37": "DRAFT"
+  },
+  "prior_packages_read_only": [
+   "v2.7.10_o45_scientific_closure",
+   "v2.7.11_o46_psi_seed_admissibility",
+   "v2.7.12_o47_z2_source_reconciliation",
+   "v2.7.13_q47_cf_provenance"
+  ],
+  "purpose": "Q48 boyunca degismemesi gereken sinirlar",
+  "stage_5": "CLOSED",
+  "stage_5_changed": false
+ },
+ "levels": {
+  "A": "TAMAM",
+  "B": "EKSIK",
+  "C": "TANIMSIZ"
+ },
+ "manifest": {
+  "all_match": true,
+  "bad": [],
+  "exists": true,
+  "mismatches": 0,
+  "n_entries": 24
+ },
+ "next_question": "Q49-OSM-ONE-LOOP-ANOMALOUS-DIMENSION",
+ "no_new_parameter_added": true,
+ "no_new_physics": true,
+ "no_new_source_term_added": true,
+ "no_ode_solution": true,
+ "no_parameter_scan": true,
+ "no_simulation": true,
+ "numeric_assignments": 0,
+ "purpose": "Q48 ozeti",
+ "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+ "q47_verdict_changed": false,
+ "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+ "research_question": "Renormalize edilmis O_SM operatorunun vakum ve termal beklenti degerlerini PTUM'un kozmolojik arka planinda hesaplamak icin hangi kesin fiziksel ve kuantum alan kurami girdileri eksiktir?",
+ "s1_status": "S1 hala baslatilamaz: kaynak ne tanimli (Level B eksik) ne de hesaplanabilir (Level C tanimsiz). O4.6'nin SUSPENDED_PENDING_PREREQUISITE durumu DEGISMEZ.",
+ "schema": "ptum.q48/v1.0",
+ "sections": {
+  "anchors": 37,
+  "claims": 26,
+  "engineering_maturity_pct": 90.0,
+  "expectation_concepts": 4,
+  "levels": {
+   "A": "TAMAM",
+   "B": "EKSIK",
+   "C": "TANIMSIZ"
+  },
+  "missing_inputs": 14,
+  "mixing_basis": 9,
+  "monomials": 3,
+  "numeric_all_passed": true,
+  "numeric_checks": 6,
+  "provenance": "TAM DOGRULANDI",
+  "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+  "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+  "renorm_missing": 9,
+  "renorm_requirements": 12,
+  "source_questions": 5
+ }
+}

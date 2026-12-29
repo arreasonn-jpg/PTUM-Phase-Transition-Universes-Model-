@@ -1,0 +1,72 @@
+{
+ "generated_utc": "2026-12-29T14:35:17Z",
+ "key_rule": "A'nin tamamlanmis olmasi, kaynak buyuklugunun HESAPLANABILIR oldugu anlamina GELMEZ.",
+ "levels": [
+  {
+   "completed": [
+    "O_SM ifadesi",
+    "uc monomial + h.c.",
+    "Htilde tanimi",
+    "psi singlet",
+    "katsayi konumu (psi/Lambda)",
+    "boyut 4",
+    "Hermitiklik"
+   ],
+   "content": "alan icerigi ve cebirsel yapi (monomlar, h.c., katsayi konumu, gauge-invariance)",
+   "level": "A",
+   "missing": [
+    "SU(2)/SU(3) indekslerinin acik yazimi (metinde yok)",
+    "C_{u,d,e} matris boyutu ve bilesenleri"
+   ],
+   "name": "Formal operator tanimi",
+   "status": "TAMAM"
+  },
+  {
+   "completed": [
+    "kanonik boyut",
+    "gauge-invariance",
+    "Hermitiklik",
+    "zorunlu U_SM,Y karisimi (yapisal)",
+    "karisim icin gereken baz sayimi"
+   ],
+   "content": "sema, olcek, operator bazisi ve karisim yapisi",
+   "level": "B",
+   "missing": [
+    "Z_O",
+    "Z_Oi",
+    "gamma_O",
+    "sema (O_SM icin)",
+    "mu (O_SM icin)",
+    "EOM-redundant baz secimi",
+    "karisim hesabi"
+   ],
+   "name": "Reormalize operator",
+   "status": "EKSIK"
+  },
+  {
+   "completed": [
+    "formal ifade (Delta_T<fbar f>, y^eff, eps^(T))",
+    "vakum cikarmasi kavrami"
+   ],
+   "content": "kuantum durumu, termal gecmis, renormalize beklenti degeri",
+   "level": "C",
+   "missing": [
+    "kuantum durumu",
+    "termal gecmis",
+    "v_H(T)/EW crossover",
+    "C_f",
+    "Lambda",
+    "<O_SM>_R degeri"
+   ],
+   "name": "Fiziksel beklenti degeri",
+   "status": "TANIMSIZ"
+  }
+ ],
+ "purpose": "formal operator / renormalize operator / fiziksel beklenti seviyelerinin ayrilmasi",
+ "schema": "ptum.q48/v1.0",
+ "summary": {
+  "A": "TAMAM",
+  "B": "EKSIK",
+  "C": "TANIMSIZ"
+ }
+}

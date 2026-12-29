@@ -1,0 +1,83 @@
+{
+ "anchors_ok": true,
+ "components": [
+  {
+   "basis": "11/11 kontrol",
+   "component": "provenance (onceki paketler + hash)",
+   "score": 1.0,
+   "weight": 0.1
+  },
+  {
+   "basis": "3 monomial + h.c. + katsayi konumu + dortlu ayrim",
+   "component": "formal operator tanimi (Level A)",
+   "score": 1.0,
+   "weight": 0.16
+  },
+  {
+   "basis": "12 gereksinim, 9 eksik olarak isaretlendi",
+   "component": "renormalizasyon haritasi (Level B gereksinimleri)",
+   "score": 1.0,
+   "weight": 0.16
+  },
+  {
+   "basis": "9 baz elemani; zorunlu karisim M04 isaretlendi",
+   "component": "operator karisim defteri",
+   "score": 1.0,
+   "weight": 0.11
+  },
+  {
+   "basis": "5 soru; 4 MISSING_INPUT + 1 KISMI",
+   "component": "psi kaynak terimi renormalizasyonu (5 soru)",
+   "score": 1.0,
+   "weight": 0.11
+  },
+  {
+   "basis": "4 kavram + termal fark + sema tartismasi",
+   "component": "beklenti degeri gereksinimleri",
+   "score": 1.0,
+   "weight": 0.1
+  },
+  {
+   "basis": "3 seviye ayri raporlandi",
+   "component": "seviye ayrimi A/B/C",
+   "score": 1.0,
+   "weight": 0.06
+  },
+  {
+   "basis": "Q48: RENORMALIZATION_INCOMPLETE; Q47 degismedi",
+   "component": "Q47 uzlastirmasi + tek etiket",
+   "score": 1.0,
+   "weight": 0.06
+  },
+  {
+   "basis": "14 girdi / 6 sinif",
+   "component": "eksik girdi siniflandirmasi",
+   "score": 1.0,
+   "weight": 0.04
+  },
+  {
+   "basis": "metinde hicbir ilmek hesabi yok; sayi URETILEMEZ",
+   "component": "Z_O / Z_Oi / gamma_O'nun SAYISAL hesabi",
+   "score": 0.0,
+   "weight": 0.05
+  },
+  {
+   "basis": "kuantum durumu/termal gecmis/C_f yok; sayi URETILEMEZ",
+   "component": "fiziksel beklenti degerinin hesabi",
+   "score": 0.0,
+   "weight": 0.05
+  }
+ ],
+ "definition": "Yalnizca MUHENDISLIK ve NUMERIK DOGRULAMA olgunlugu. PTUM teorisinin dogruluguna veya fiziksel gercekligine dair bir puan DEGILDIR.",
+ "engineering_maturity_pct": 90.0,
+ "evidence_gaps": [
+  "Z_O / Z_Oi / gamma_O / Z_psi icin hicbir sayisal ya da analitik katsayi yok",
+  "fiziksel beklenti degeri icin durum/termal gecmis/katsayi yok",
+  "yeni testler icin CI pytest ozet satiri indirilemiyor (is duzeyi sonuc alinabilir)"
+ ],
+ "generated_utc": "2026-12-29T14:35:17Z",
+ "n_anchors": 37,
+ "schema": "ptum.q48/v1.0",
+ "warning": "Mekanik muhasebe tamligi yuksek olsa da Level B ve Level C'de fiziksel girdiler eksiktir; yuzde bu bosluklari gizlemez.",
+ "weight_sum": 1.0
+}

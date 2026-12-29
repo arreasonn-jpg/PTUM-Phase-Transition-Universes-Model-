@@ -1,0 +1,210 @@
+{
+ "coefficient_normalization": {
+  "dimension": {
+   "Lambda": 1,
+   "O_SM": 4,
+   "psi": 1,
+   "total": 4
+  },
+  "expression": "L_int = -(psi/Lambda) O_SM",
+  "extra_factors": "yok (1/2 veya 1/Lambda^2 YOK)",
+  "hc_handling": "O_SM icinde h.c. ACIKCA vardir; kirallik projektorleri ile h.c. yutuldugunda fazladan 2 carpani CIKMAZ (numerik kimlik ile dogrulandi)",
+  "source": "main.tex:2149, 2356, 2358"
+ },
+ "components": [
+  {
+   "complex_conjugate_included": true,
+   "fermions": [
+    "Q_L",
+    "d_R"
+   ],
+   "higgs": "H",
+   "monomial": "Qbar_L C_d H d_R",
+   "representations": {
+    "H": "(1,2,1/2)",
+    "Q_L": "(3,2,1/6)",
+    "d_R": "(3,1,-1/3)"
+   },
+   "yukawa_analogue": "asagi-tip kuark"
+  },
+  {
+   "complex_conjugate_included": true,
+   "fermions": [
+    "Q_L",
+    "u_R"
+   ],
+   "higgs": "Htilde = i tau_2 H^*",
+   "monomial": "Qbar_L C_u Htilde u_R",
+   "representations": {
+    "H": "(1,2,1/2)",
+    "Q_L": "(3,2,1/6)",
+    "u_R": "(3,1,2/3)"
+   },
+   "yukawa_analogue": "yukari-tip kuark"
+  },
+  {
+   "complex_conjugate_included": true,
+   "fermions": [
+    "L_L",
+    "e_R"
+   ],
+   "higgs": "H",
+   "monomial": "Lbar_L C_e H e_R",
+   "representations": {
+    "H": "(1,2,1/2)",
+    "L_L": "(1,2,-1/2)",
+    "e_R": "(1,1,-1)"
+   },
+   "yukawa_analogue": "yuklu lepton"
+  }
+ ],
+ "expression": "O_SM = Qbar_L C_d H d_R + Qbar_L C_u Htilde u_R + Lbar_L C_e H e_R + h.c.",
+ "fields": {
+  "fermions": [
+   "Q_L",
+   "u_R",
+   "d_R",
+   "L_L",
+   "e_R"
+  ],
+  "higgs": [
+   "H",
+   "Htilde = i tau_2 H^*"
+  ],
+  "psi": "operatorun ICINDE YOK (psi yalnizca carpan olarak: psi/Lambda)"
+ },
+ "flavour_structure": {
+  "assumed_by_this_package": null,
+  "note": "Bu paket C'nin boyutunu/bilesenlerini VARSAYMAZ (kaynak belirtmedikce).",
+  "size_Y": "3x3 karmasik",
+  "size_stated_for_C": false,
+  "size_stated_for_Y": true,
+  "textual": "C_{u,d,e} 'dimensionless flavour matrices'"
+ },
+ "four_way_classification": {
+  "explicitly_defined_in_text": [
+   {
+    "item": "O_SM = Qbar_L C_d H d_R + Qbar_L C_u Htilde u_R + Lbar_L C_e H e_R + h.c.",
+    "source": "main.tex:2149"
+   },
+   {
+    "item": "L_rh = -(psi/Lambda) O_SM - (1/2) g_psiH psi^2 H^dagger H",
+    "source": "main.tex:2140"
+   },
+   {
+    "item": "U_Y = psi O_SM / Lambda, S_matter = int sqrt(-g)[L_PTUM + L_SM - U_Y - U_psiH]",
+    "source": "main.tex:2294"
+   },
+   {
+    "item": "Htilde = i tau_2 H^*; H dubleti (1,2,1/2)",
+    "source": "main.tex:2250, 2201"
+   },
+   {
+    "item": "Tam psi EOM'de -O_SM/Lambda terimi",
+    "source": "main.tex:2100-2101"
+   },
+   {
+    "item": "Kirilmis fazda L_psi f = -psi fbar(y^S + i y^P gamma5) f, y^S = c^S v/(sqrt2 Lambda)",
+    "source": "main.tex:2166"
+   }
+  ],
+  "generic_sm_structure": [
+   {
+    "item": "U_{SM,Y} = Qbar_L Y_d H d_R + Qbar_L Y_u Htilde u_R + Lbar_L Y_e H e_R + h.c.; Y: 3x3 karmasik",
+    "source": "main.tex:2255"
+   },
+   {
+    "item": "L_SM^(0) (gauge + Higgs + fermion kinetik + Yukawa)",
+    "source": "main.tex:2263"
+   },
+   {
+    "item": "SU(3)xSU(2)xU(1) temsilleri tablosu",
+    "source": "main.tex:2201"
+   },
+   {
+    "item": "Sag-elli notrino yok; uc fermiyon nesli",
+    "source": "main.tex:2196"
+   }
+  ],
+  "ptum_specific_missing_physical_inputs": [
+   {
+    "item": "C_f degerleri (Wilson katsayilari)",
+    "source": "main.tex:2827",
+    "status": "MISSING_INPUT"
+   },
+   {
+    "item": "Lambda degeri",
+    "source": "main.tex:2827",
+    "status": "MISSING_INPUT"
+   },
+   {
+    "item": "<O_SM> renormalize beklenti degeri",
+    "source": "main.tex:1285",
+    "status": "MISSING_INPUT"
+   },
+   {
+    "item": "operator renormalizasyonu / karisim / sema",
+    "source": "main.tex:1288",
+    "status": "MISSING_INPUT"
+   },
+   {
+    "item": "termal gecmis ve Higgs gecmisi",
+    "source": "main.tex:2827, 1330",
+    "status": "MISSING_INPUT"
+   }
+  ],
+  "used_but_not_fully_defined": [
+   {
+    "source": "main.tex:2157",
+    "symbol": "C_{u,d,e}",
+    "textual": "'dimensionless flavour matrices' - '3x3' ifadesi C icin YAZILMAMISTIR",
+    "what_is_missing": "matris boyutu, bilesenler, flavor yapisi, degerler"
+   },
+   {
+    "source": "main.tex:2166",
+    "symbol": "C_f (diagonal)",
+    "what_is_missing": "c^S, c^P degerleri"
+   },
+   {
+    "source": "main.tex:2827",
+    "symbol": "Lambda",
+    "what_is_missing": "deger ve UV mocu"
+   },
+   {
+    "source": "main.tex:1288",
+    "symbol": "<O_SM>",
+    "what_is_missing": "renormalize tanim, durum, deger"
+   },
+   {
+    "source": "main.tex:1311",
+    "symbol": "v_H (v)",
+    "what_is_missing": "deger ve sicaklik/zaman bagimliligi"
+   },
+   {
+    "source": "main.tex:2827",
+    "symbol": "g_psiH",
+    "what_is_missing": "deger"
+   }
+  ]
+ },
+ "gauge_indices": {
+  "explicit_index_notation_in_text": false,
+  "gauge_invariance_argument": "Qbar(3bar,2) x H(1,2) -> (3bar,1) ile d_R(3,1) singlet; Lbar(1,2) x H(1,2) -> (1,1)/(1,3) - yalnizca (1,1) singlet; epsilon yapisi metinde yazili degildir.",
+  "source": "main.tex:2145, 2201",
+  "textual": "Metin SU(2)/SU(3) indekslerini ACIKCA yazmaz; yalnizca her monomialin gauge-invariant oldugunu ve psi'nin singlet oldugunu belirtir."
+ },
+ "generated_utc": "2026-12-29T14:35:17Z",
+ "hermiticity": {
+  "source": "main.tex:2149",
+  "statement": "O_SM, h.c. dahil edildigi icin Hermitiktir",
+  "verified_numerically": true
+ },
+ "includes_hc": true,
+ "level": "A",
+ "level_A_note": "Formal tanim (alan icerigi, monomlar, h.c., katsayi konumu) KAYNAKTA TAMDIR; eksik olan sayisal/gauge-indeks/flavor ayrintilari ve renormalizasyon tanimidir (Level B).",
+ "level_A_status": "TAMAM",
+ "n_monomials": 3,
+ "purpose": "O_SM'in kanonik (formal) taniminin kaynaklardan yeniden olusturulmasi",
+ "schema": "ptum.q48/v1.0",
+ "source": "main.tex:2149"
+}

@@ -1,0 +1,677 @@
+{
+ "all_tokens_ok": true,
+ "entries": [
+  {
+   "file": "main.tex",
+   "id": "Q48-S01",
+   "kind": "reheating_lagrangian",
+   "line": 2140,
+   "required_tokens": [
+    "\\mathcal{L}_{\\rm rh}",
+    "-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}",
+    "g_{\\psi H}\\psi^2 H^\\dagger H"
+   ],
+   "span": [
+    2140,
+    2142
+   ],
+   "text": "\\mathcal{L}_{\\rm rh} &= -\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}\n-\\frac{1}{2}g_{\\psi H}\\psi^2 H^\\dagger H,\n\\end{align}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S02",
+   "kind": "operator_definition",
+   "line": 2149,
+   "required_tokens": [
+    "\\bar Q_L C_d H d_R",
+    "\\bar Q_L C_u\\widetilde H u_R",
+    "\\bar L_L C_e H e_R",
+    "\\mathrm{h.c.}",
+    "-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}"
+   ],
+   "span": [
+    2149,
+    2156
+   ],
+   "text": "\\mathcal{O}_{\\rm SM}={}&\n\\bar Q_L C_d H d_R\n+\\bar Q_L C_u\\widetilde H u_R\n+\\bar L_L C_e H e_R+\\mathrm{h.c.},\n\\\\\n\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}\n={}&-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM},\n\\end{align}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S03",
+   "kind": "wilson_definition",
+   "line": 2157,
+   "required_tokens": [
+    "dimensionless flavour matrices",
+    "\\widetilde H=i\\sigma_2H^*"
+   ],
+   "span": [
+    2157,
+    2158
+   ],
+   "text": "where $C_{u,d,e}$ are dimensionless flavour matrices and\n$\\widetilde H=i\\sigma_2H^*$. After electroweak symmetry breaking,",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S04",
+   "kind": "broken_phase_form",
+   "line": 2166,
+   "required_tokens": [
+    "C_{f,ii}=c^S_{fi}+i c^P_{fi}",
+    "y^S_{\\psi f}",
+    "y^P_{\\psi f}",
+    "\\frac{c^S_{fi}v}{\\sqrt{2}\\Lambda}"
+   ],
+   "span": [
+    2160,
+    2168
+   ],
+   "text": "$C_{f,ii}=c^S_{fi}+i c^P_{fi}$, the interaction is\n\\begin{equation}\n\\begin{aligned}\n\\mathcal{L}_{\\psi f}\n&=-\\psi\\bar f\\left(y^S_{\\psi f}\n+i y^P_{\\psi f}\\gamma_5\\right)f,\\\\\ny^S_{\\psi f}&=\\frac{c^S_{fi}v}{\\sqrt{2}\\Lambda},\\\\\ny^P_{\\psi f}&=\\frac{c^P_{fi}v}{\\sqrt{2}\\Lambda}.\n\\end{aligned}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S05",
+   "kind": "pseudoscalar_vanishing",
+   "line": 2171,
+   "required_tokens": [
+    "\\langle\\bar f i\\gamma_5 f\\rangle_T",
+    "$y^S_{\\psi f}$"
+   ],
+   "span": [
+    2171,
+    2175
+   ],
+   "text": "In a CP-even equilibrium ensemble the pseudoscalar one-point function\n$\\langle\\bar f i\\gamma_5 f\\rangle_T$ vanishes, so the ideal-gas\nlinear thermal bias uses only $y^S_{\\psi f}$. The shorthand\n$-y_\\psi\\psi\\bar f f$ retains only this CP-even scalar component;\nit is not a renormalizable chiral-SM interaction.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S06",
+   "kind": "z2_odd",
+   "line": 2181,
+   "required_tokens": [
+    "dimension-five fermion operator is odd",
+    "breaks that"
+   ],
+   "span": [
+    2180,
+    2184
+   ],
+   "text": "$\\psi\\mapsto-\\psi$ symmetry forbids a single-$\\psi$ decay. The\ndimension-five fermion operator is odd in $\\psi$ and breaks that\nsymmetry for generation-universal SM charges: the ordinary Yukawa\nterms require each shared fermion-Higgs monomial to be even, whereas\nthe $\\psi$-dressed copy is odd. A generation-dependent assignment",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S07",
+   "kind": "gauge_scope",
+   "line": 2145,
+   "required_tokens": [
+    "real Standard Model gauge singlet",
+    "gauge-invariant dimension-five operator"
+   ],
+   "span": [
+    2144,
+    2149
+   ],
+   "text": "\\paragraph{Gauge-invariance scope of the reheating operators.}\nAssume $\\psi$ is a real Standard Model gauge singlet and $H$\nis the Standard Model Higgs doublet. The chiral-fermion interaction\nis written with the gauge-invariant dimension-five operator\n\\begin{align}\n\\mathcal{O}_{\\rm SM}={}&",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S08",
+   "kind": "not_renormalizable",
+   "line": 2175,
+   "required_tokens": [
+    "not a renormalizable chiral-SM interaction"
+   ],
+   "span": [
+    2175,
+    2175
+   ],
+   "text": "it is not a renormalizable chiral-SM interaction.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S09",
+   "kind": "sm_representations",
+   "line": 2201,
+   "required_tokens": [
+    "Q_L",
+    "u_R",
+    "d_R",
+    "L_L",
+    "e_R",
+    "H"
+   ],
+   "span": [
+    2199,
+    2206
+   ],
+   "text": "\\begin{array}{c|ccc}\n\\text{field} & SU(3)_c & SU(2)_L & Y\\\\ \\hline\nQ_L & \\mathbf 3 & \\mathbf 2 & 1/6\\\\\nu_R & \\mathbf 3 & \\mathbf 1 & 2/3\\\\\nd_R & \\mathbf 3 & \\mathbf 1 & -1/3\\\\\nL_L & \\mathbf 1 & \\mathbf 2 & -1/2\\\\\ne_R & \\mathbf 1 & \\mathbf 1 & -1\\\\\nH   & \\mathbf 1 & \\mathbf 2 & 1/2",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S10",
+   "kind": "higgs_sector",
+   "line": 2250,
+   "required_tokens": [
+    "\\widetilde H=i\\tau^2H^*",
+    "\\mu_H^2>0",
+    "\\lambda_H>0"
+   ],
+   "span": [
+    2249,
+    2252
+   ],
+   "text": "\\widetilde H=i\\tau^2H^*,\\qquad\nV_H(H)=-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2,\n\\end{equation}\nwith \\(\\mu_H^2>0\\) and \\(\\lambda_H>0\\), and the ordinary SM",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S11",
+   "kind": "sm_yukawa",
+   "line": 2255,
+   "required_tokens": [
+    "\\bar Q_LY_dHd_R",
+    "\\bar Q_LY_u\\widetilde H u_R",
+    "\\bar L_LY_eHe_R",
+    "3\\times3"
+   ],
+   "span": [
+    2255,
+    2260
+   ],
+   "text": "U_{{\\rm SM},Y}=\n\\bar Q_LY_dHd_R+\\bar Q_LY_u\\widetilde H u_R\n+\\bar L_LY_eHe_R+\\mathrm{h.c.},\n\\label{eq:sm_yukawa_potential}\n\\end{equation}\nwhere \\(Y_{u,d,e}\\) are dimensionless complex \\(3\\times3\\)",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S12",
+   "kind": "sm_lagrangian",
+   "line": 2263,
+   "required_tokens": [
+    "(D_\\mu H)^\\dagger D^\\mu H",
+    "V_H(H)",
+    "U_{{\\rm SM},Y}"
+   ],
+   "span": [
+    2263,
+    2271
+   ],
+   "text": "\\mathcal L_{\\rm SM}^{(0)}={}&\n-\\frac14G_{\\mu\\nu}^AG_A^{\\mu\\nu}\n-\\frac14W_{\\mu\\nu}^IW_I^{\\mu\\nu}\n-\\frac14B_{\\mu\\nu}B^{\\mu\\nu}\\nonumber\\\\\n&-(D_\\mu H)^\\dagger D^\\mu H-V_H(H)\\nonumber\\\\\n&+\\frac{i}{2}\\sum_{\\text{generations},\\,f}\n\\bar f\\gamma^\\mu\\overleftrightarrow{\\mathscr D}_\\mu f\n-U_{{\\rm SM},Y}.\n\\label{eq:sm_curved_action}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S13",
+   "kind": "matter_action",
+   "line": 2294,
+   "required_tokens": [
+    "S_{\\rm matter}",
+    "\\mathcal L_{\\rm PTUM}^{(0)}",
+    "-U_Y-U_{\\psi H}"
+   ],
+   "span": [
+    2286,
+    2295
+   ],
+   "text": "\\mathcal L_{\\rm PTUM}^{(0)}\n+\\mathcal L_{\\rm SM}^{(0)}\n-U_Y-U_{\\psi H}\n\\right],\\nonumber\\\\\nS_{\\rm tot}&=S_{\\rm EH}+S_{\\rm matter}.\n\\end{align}\nwhere\n\\(S_{\\rm EH}=\\tfrac12M_{\\rm Pl}^2\\int d^4x\\sqrt{-g}\\,R\\),\n\\(U_Y=\\psi\\mathcal O_{\\rm SM}/\\Lambda\\), and\n\\(U_{\\psi H}=\\tfrac12g_{\\psi H}\\psi^2H^\\dagger H\\).",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S14",
+   "kind": "dimension_statement",
+   "line": 2358,
+   "required_tokens": [
+    "dimension-five EFT interaction",
+    "C_f/\\Lambda",
+    "not a renormalizable",
+    "remain free parameters"
+   ],
+   "span": [
+    2358,
+    2361
+   ],
+   "text": "Thus the chiral operator is a dimension-five EFT interaction with\ncoefficient \\(C_f/\\Lambda\\), not a renormalizable\n\\(\\psi\\bar f f\\) Yukawa coupling. Its Wilson matrices and cutoff\nremain free parameters; no numerical reheating rate follows until",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S15",
+   "kind": "dimension_table",
+   "line": 2356,
+   "required_tokens": [
+    "[U_Y]",
+    "[\\Lambda]=[M_{\\rm Pl}]",
+    "[C_f]=[g_s]"
+   ],
+   "span": [
+    2348,
+    2358
+   ],
+   "text": "\\([U_Y]=[\\psi]+[\\mathcal O_{\\rm SM}]-[\\Lambda]=4\\).\nThe portal \\(U_{\\psi H}\\), the \\(\\Phi^2\\psi^2\\) interaction,\nand the \\(\\chi^2\\Phi_{\\rm res}^2\\) interaction also have dimension\nfour. The independent parameter dimensions are\n\\([m_\\psi]=[m_\\chi]=[E_{\\rm th}]=[\\Lambda]=[M_{\\rm Pl}]\n=[\\mu_H]=[\\Lambda_{\\rm NP}]=[f_{\\rm res}]=1\\),\n\\([V_0]=[W_0]=4\\),\n\\([\\alpha]=[\\lambda_\\Phi]=[\\lambda_\\psi]=[g_{\\rm DM}]\n=[g_{\\psi H}]=[\\lambda_H]=[Y_f]=[C_f]=[g_s]=[g]=[g']=0\\), and\n\\([\\kappa]=[\\lambda_{\\rm res}]=-2\\), while \\(S_E\\) is dimensionless.\nThus the chiral operator is a dimension-five EFT interaction with",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S16",
+   "kind": "ms_bar_scheme",
+   "line": 341,
+   "required_tokens": [
+    "renormalization scale",
+    "\\mu_R",
+    "symmetry-breaking scale",
+    "\\overline{\\rm MS}"
+   ],
+   "span": [
+    337,
+    342
+   ],
+   "text": "$\\Phi$ and acquire $\\Phi$-dependent masses. The renormalization scale\n$\\mu_R$ is chosen to be of order the symmetry-breaking scale\n$E_{\\rm th}$, which minimizes large logarithms in the effective\npotential. The constant $c_i = 3/2$ corresponds to the\n$\\overline{\\rm MS}$ renormalization scheme.\n",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S17",
+   "kind": "zero_field_exact",
+   "line": 719,
+   "required_tokens": [
+    "expectation value of the SM source operator",
+    "zero-field solution remains an exact classical solution"
+   ],
+   "span": [
+    718,
+    720
+   ],
+   "text": "For the homogeneous \\(\\bar\\psi=0\\) background used in the linear mode\ncalculation, and with the expectation value of the SM source operator\nneglected, the zero-field solution remains an exact classical solution",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S18",
+   "kind": "psi_eom",
+   "line": 419,
+   "required_tokens": [
+    "\\ddot\\psi+3H\\dot\\psi",
+    "\\lambda_\\psi\\psi^3"
+   ],
+   "span": [
+    418,
+    421
+   ],
+   "text": "\\ddot\\psi+3H\\dot\\psi\n+m_\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi\n+\\lambda_\\psi\\psi^3\n&=0,",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S19",
+   "kind": "written_full_eom",
+   "line": 2100,
+   "required_tokens": [
+    "\\Box\\psi",
+    "g_{\\psi H}\\psi H^\\dagger H",
+    "-\\frac{\\mathcal O_{\\rm SM}}{\\Lambda}=0."
+   ],
+   "span": [
+    2095,
+    2101
+   ],
+   "text": "\\begin{equation}\n\\Box\\psi\n-m_\\psi^2\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi\n-\\lambda_\\psi\\psi^3\n-g_{\\psi H}\\psi H^\\dagger H\n-\\frac{\\mathcal O_{\\rm SM}}{\\Lambda}=0.\n\\label{eq:psi_full_reheating_eom}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S20",
+   "kind": "fermion_eom_from_action",
+   "line": 2128,
+   "required_tokens": [
+    "U_{\\rm tot,Y}",
+    "do",
+    "not imply",
+    "homogeneous code evolves"
+   ],
+   "span": [
+    2128,
+    2132
+   ],
+   "text": "The fermion equations are obtained by varying\n\\(U_{\\rm tot,Y}\\), as written below. These equations make explicit\nwhich sources enter once the reheating operators are active; they do\nnot imply that the present homogeneous code evolves the Higgs or\nfermion fields. Gauge-field equations likewise follow from variation",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S21",
+   "kind": "bias_parameterization",
+   "line": 1190,
+   "required_tokens": [
+    "V_{\\rm bias}=-\\epsilon_{\\rm bias}\\psi",
+    "[\\epsilon_{\\rm bias}]=3"
+   ],
+   "span": [
+    1189,
+    1192
+   ],
+   "text": "tilt $V_{\\rm bias}=-\\epsilon_{\\rm bias}\\psi$, where\n$[\\epsilon_{\\rm bias}]=3$. The stationary points obey\n\\begin{equation}\n\\lambda_\\psi\\psi^3-\\mu_{\\rm eff}^2\\psi",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S22",
+   "kind": "bias_required_inputs",
+   "line": 1278,
+   "required_tokens": [
+    "renormalized SM expectation value",
+    "not fixed here"
+   ],
+   "span": [
+    1278,
+    1279
+   ],
+   "text": "The Wilson coefficients, renormalized SM expectation value, and thermal\nhistory needed to predict $\\epsilon_{\\rm bias}$ are not fixed here.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S23",
+   "kind": "bias_from_operator",
+   "line": 1285,
+   "required_tokens": [
+    "|C\\langle\\mathcal O_{\\rm SM}\\rangle|/\\Lambda",
+    "renormalized state",
+    "explicitly breaks"
+   ],
+   "span": [
+    1283,
+    1287
+   ],
+   "text": "|C\\langle\\mathcal O_{\\rm SM}\\rangle|/\\Lambda$ in the chosen\nrenormalized state. The odd operator explicitly breaks the\nLagrangian-level reflection symmetry, but it does not fix this\nrenormalized expectation value or guarantee that the bias exceeds\nthe bound above. The Wilson coefficients, thermal state, operator",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S24",
+   "kind": "renormalization_requirement",
+   "line": 1288,
+   "required_tokens": [
+    "renormalization and effective potential must be specified"
+   ],
+   "span": [
+    1288,
+    1288
+   ],
+   "text": "renormalization and effective potential must be specified before",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S25",
+   "kind": "thermal_condensate",
+   "line": 1299,
+   "required_tokens": [
+    "\\Delta_T\\langle\\bar f f\\rangle",
+    "e^{E_f(x)}+1",
+    "Subtracting",
+    "zero-temperature"
+   ],
+   "span": [
+    1294,
+    1309
+   ],
+   "text": "interactions beyond the ideal Dirac gas are neglected. Subtracting\nthe zero-temperature vacuum condensate, a free Dirac species gives\n\\begin{equation}\n\\begin{aligned}\n\\Delta_T\\langle\\bar f f\\rangle\n&=\\frac{2N_c m_f T^2}{\\pi^2}\n\\int_0^\\infty dx\\,\\frac{x^2}{E_f(x)}\\\\\n&\\qquad\\times\\frac{1}{e^{E_f(x)}+1},\n\\qquad E_f(x)=\\sqrt{x^2+(m_f/T)^2}.\n\\end{aligned}\n\\label{eq:ptum_thermal_fermion_condensate}\n\\end{equation}\nFor $m_f\\ll T$ this approaches\n$\\Delta_T\\langle\\bar f f\\rangle\\simeq N_c m_fT^2/6$.\nWith the broken-phase scalar coupling\n\\begin{equation}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S26",
+   "kind": "y_eff",
+   "line": 1311,
+   "required_tokens": [
+    "y_{\\psi f}^{\\rm eff}",
+    "\\sqrt2\\Lambda"
+   ],
+   "span": [
+    1310,
+    1312
+   ],
+   "text": "y_{\\psi f}^{\\rm eff}\n=\\frac{\\operatorname{Re}[(C_f)_{ii}]v_H}{\\sqrt2\\Lambda},\n\\end{equation}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S27",
+   "kind": "thermal_bias",
+   "line": 1325,
+   "required_tokens": [
+    "\\epsilon_{\\rm bias}^{(T)}",
+    "\\Delta_T\\langle\\bar f f\\rangle"
+   ],
+   "span": [
+    1325,
+    1327
+   ],
+   "text": "\\epsilon_{\\rm bias}^{(T)}\n=-\\sum_f y_{\\psi f}^{\\rm eff}\n\\Delta_T\\langle\\bar f f\\rangle.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S28",
+   "kind": "thermal_caveats",
+   "line": 1330,
+   "required_tokens": [
+    "conditional one-loop ideal-gas",
+    "not a prediction of the PTUM bias",
+    "operator renormalization"
+   ],
+   "span": [
+    1330,
+    1337
+   ],
+   "text": "This is a conditional one-loop ideal-gas contribution only. It\nrequires the broken-phase Higgs expectation value and an equilibrated\nfermion bath; it omits gauge/QCD corrections, thermal masses,\nfinite chemical potentials, non-equilibrium production, the\nelectroweak crossover, and the renormalized zero-temperature\ncondensate. It is therefore not a prediction of the PTUM bias or\nwall lifetime. The Wilson matrices, cutoff, thermal history and\noperator renormalization remain necessary physical inputs.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S29",
+   "kind": "eom_redundancy",
+   "line": 2444,
+   "required_tokens": [
+    "already accounted for in the off-shell trace",
+    "EOM",
+    "-g^{\\mu\\nu}U_{{\\rm SM},Y}"
+   ],
+   "span": [
+    2443,
+    2446
+   ],
+   "text": "of motion while \\(U_Y\\) is active. The ordinary Yukawa potential\nis already accounted for in the off-shell trace and its EOM\nreduction, so no separate \\(-g^{\\mu\\nu}U_{{\\rm SM},Y}\\) term is\nadded a second time.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S30",
+   "kind": "no_quantum_anomalies",
+   "line": 2448,
+   "required_tokens": [
+    "quantum trace anomalies",
+    "renormalized in-in effective action",
+    "does not evolve these SM fields"
+   ],
+   "span": [
+    2447,
+    2450
+   ],
+   "text": "This is a classical tree-level EFT derivation. It does not include\nquantum trace anomalies, loop-induced curvature operators, or a\nrenormalized in-in effective action, and the current homogeneous\nsimulation does not evolve these SM fields.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S31",
+   "kind": "cw_realtime_scope",
+   "line": 2299,
+   "required_tokens": [
+    "real-time treatment of",
+    "not specified here"
+   ],
+   "span": [
+    2298,
+    2301
+   ],
+   "text": "The Coleman--Weinberg correction is not included in the present\nbackground integration; in particular, the real-time treatment of\nloop effects across the tachyonic branch is not specified here.\n",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S32",
+   "kind": "thermal_history_machinery",
+   "line": 2850,
+   "required_tokens": [
+    "T(N)",
+    "g_*",
+    "S_{\\rm com}"
+   ],
+   "span": [
+    2847,
+    2853
+   ],
+   "text": "constant $g_*$. Its temperature and comoving entropy are then\n\\begin{equation}\n\\begin{aligned}\nT(N)&=\\left(\\frac{30\\rho_r(N)}{\\pi^2g_*}\\right)^{1/4},\\\\\nS_{\\rm com}(N)&=a^3\\frac{2\\pi^2}{45}g_*T^3.\n\\end{aligned}\n\\label{eq:ptum_continuous_reheating_entropy}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S33",
+   "kind": "no_right_handed_neutrino",
+   "line": 2196,
+   "required_tokens": [
+    "fermion generations",
+    "no right-handed neutrino"
+   ],
+   "span": [
+    2194,
+    2197
+   ],
+   "text": "\\(\\mathcal G_{\\rm SM}=SU(3)_c\\times SU(2)_L\\times U(1)_Y\\),\nwith electric charge normalized as \\(Q_{\\rm em}=T_3+Y\\), three\nfermion generations, and no right-handed neutrino in the minimal\nfield content. The representations are",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S34",
+   "kind": "renorm_module_not_complete",
+   "line": 5757,
+   "required_tokens": [
+    "\\Lambda_{\\rm EFT}",
+    "\\mu_R",
+    "not a completed renormalization prescription"
+   ],
+   "span": [
+    5753,
+    5758
+   ],
+   "text": "$\\Lambda_{\\rm EFT}$ or $\\mu_R$, fix finite renormalization conditions,\napply a pole prefactor, include SM/gauge/fermion or graviton loops,\ncompute CTP finite parts, or construct the renormalized force and stress\ntensor. It is therefore an R0 algebraic UV-coefficient check only,\nnot a completed renormalization prescription\n\\cite{Vassilevich2003,MarkkanenTranberg2013}.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S35",
+   "kind": "finite_renormalized_variance",
+   "line": 5976,
+   "required_tokens": [
+    "renormalized",
+    "need not be positive",
+    "must be evaluated"
+   ],
+   "span": [
+    5974,
+    5978
+   ],
+   "text": "corresponds to negative transfer into the $\\psi$ sector under the\ndeclared $(-+++)$ split. A finite renormalized $\\langle\\psi^2\\rangle$\nneed not be positive, so the sign of the renormalized finite source\nmust be evaluated rather than inferred from $\\dot M^2$ alone. The\nregression suite checks the matched order-four WKB counterterm identity,",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S36",
+   "kind": "unfixed_coefficients",
+   "line": 2827,
+   "required_tokens": [
+    "$C_f$",
+    "$\\Lambda$",
+    "$g_{\\psi H}$",
+    "not fixed",
+    "no PTUM benchmark value is assigned"
+   ],
+   "span": [
+    2827,
+    2830
+   ],
+   "text": "coefficients $C_f$, cutoff $\\Lambda$, Higgs-portal coupling\n$g_{\\psi H}$, condensate history, and competing non-perturbative\nchannels are not fixed, so no PTUM benchmark value is assigned.\n",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q48-S37",
+   "kind": "no_rate_until_fixed",
+   "line": 2361,
+   "required_tokens": [
+    "no numerical reheating rate follows",
+    "Wilson matrices",
+    "cutoff"
+   ],
+   "span": [
+    2360,
+    2362
+   ],
+   "text": "\\(\\psi\\bar f f\\) Yukawa coupling. Its Wilson matrices and cutoff\nremain free parameters; no numerical reheating rate follows until\nthey are fixed.",
+   "tokens_ok": true
+  }
+ ],
+ "generated_utc": "2026-12-29T14:35:17Z",
+ "key_lines": {
+  "bias_from_operator": 1285,
+  "bias_parameterization": 1190,
+  "bias_required_inputs": 1278,
+  "broken_phase_form": 2166,
+  "cw_realtime_scope": 2299,
+  "dimension_statement": 2358,
+  "dimension_table": 2356,
+  "eom_redundancy": 2444,
+  "fermion_eom_from_action": 2128,
+  "finite_renormalized_variance": 5976,
+  "gauge_scope": 2145,
+  "higgs_sector": 2250,
+  "matter_action": 2294,
+  "ms_bar_scheme": 341,
+  "no_quantum_anomalies": 2448,
+  "no_rate_until_fixed": 2361,
+  "no_right_handed_neutrino": 2196,
+  "not_renormalizable": 2175,
+  "operator_definition": 2149,
+  "pseudoscalar_vanishing": 2171,
+  "psi_eom": 419,
+  "reheating_lagrangian": 2140,
+  "renorm_module_not_complete": 5757,
+  "renormalization_requirement": 1288,
+  "sm_lagrangian": 2263,
+  "sm_representations": 2201,
+  "sm_yukawa": 2255,
+  "thermal_bias": 1325,
+  "thermal_caveats": 1330,
+  "thermal_condensate": 1299,
+  "thermal_history_machinery": 2850,
+  "unfixed_coefficients": 2827,
+  "wilson_definition": 2157,
+  "written_full_eom": 2100,
+  "y_eff": 1311,
+  "z2_odd": 2181,
+  "zero_field_exact": 719
+ },
+ "missing_tokens": [],
+ "n_entries": 37,
+ "purpose": "Q48 kaynak haritasi (operator tanimi, renormalizasyon, kaynak terimi, beklenti degerleri)",
+ "schema": "ptum.q48/v1.0",
+ "tex_lines": 6319,
+ "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}

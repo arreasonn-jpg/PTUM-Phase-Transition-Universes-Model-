@@ -1,0 +1,123 @@
+{
+ "basis": [
+  {
+   "computed_in_text": false,
+   "dimension": 4,
+   "gauge_singlet": true,
+   "id": "M01",
+   "mixing_type": "O_SM'in KENDI bileseni (carpan Z_O)",
+   "needs": "flavor-duzeyi Z matrisi",
+   "operator": "Qbar_L C_d H d_R",
+   "same_quantum_numbers_as_O_SM": true
+  },
+  {
+   "computed_in_text": false,
+   "dimension": 4,
+   "gauge_singlet": true,
+   "id": "M02",
+   "mixing_type": "O_SM'in KENDI bileseni (carpan Z_O)",
+   "needs": "flavor-duzeyi Z matrisi",
+   "operator": "Qbar_L C_u Htilde u_R",
+   "same_quantum_numbers_as_O_SM": true
+  },
+  {
+   "computed_in_text": false,
+   "dimension": 4,
+   "gauge_singlet": true,
+   "id": "M03",
+   "mixing_type": "O_SM'in KENDI bileseni (carpan Z_O)",
+   "needs": "flavor-duzeyi Z matrisi",
+   "operator": "Lbar_L C_e H e_R",
+   "same_quantum_numbers_as_O_SM": true
+  },
+  {
+   "computed_in_text": false,
+   "dimension": 4,
+   "gauge_singlet": true,
+   "id": "M04",
+   "mixing_type": "ZORUNLU karisim: O_SM ile AYNI monom yapisi; fiziksel olarak yalnizca (Y_f + C_f psi/Lambda) kombinasyonu gorunur",
+   "needs": "Y_f ve C_f'nin birlikte kosmasi; sema",
+   "operator": "U_{SM,Y} = Qbar_L Y_d H d_R + ... + h.c.",
+   "same_quantum_numbers_as_O_SM": true
+  },
+  {
+   "computed_in_text": false,
+   "dimension": 4,
+   "gauge_singlet": true,
+   "id": "M05",
+   "mixing_type": "bazdan dusulebilir (fiziksel etkisiz)",
+   "needs": "baz secimi",
+   "operator": "toplam turevler (partial_mu J^mu)",
+   "same_quantum_numbers_as_O_SM": "kismen"
+  },
+  {
+   "computed_in_text": false,
+   "dimension": 4,
+   "gauge_singlet": true,
+   "id": "M06",
+   "mixing_type": "redundant; metin yalnizca off-shell iz baglaminda EOM indirgemesine deginir (main.tex:2444)",
+   "needs": "sistematik redundant-operator analizi",
+   "operator": "EOM ile yok olan kombinasyonlar (fermiyon/Higgs EOM)",
+   "same_quantum_numbers_as_O_SM": "kismen"
+  },
+  {
+   "computed_in_text": false,
+   "dimension": 4,
+   "gauge_singlet": true,
+   "id": "M07",
+   "mixing_type": "ayni SM kuantum sayilari ama EK bir psi icerir; psi sayisi korunuyorsa karismaz (psi'nin Z2'si burada kirilmis oldugundan dikkat gerekir)",
+   "needs": "psi sayisi/simetri analizi",
+   "operator": "psi-dressed Yukawa (psi fbar f)",
+   "same_quantum_numbers_as_O_SM": false
+  },
+  {
+   "computed_in_text": false,
+   "dimension": 6,
+   "gauge_singlet": true,
+   "id": "M08",
+   "mixing_type": "boyut uyusmazligi -> karismaz (boyut-6 etkileri bastirilmis)",
+   "needs": "-",
+   "operator": "boyut-6 dort-fermiyon operatorleri",
+   "same_quantum_numbers_as_O_SM": false
+  },
+  {
+   "computed_in_text": false,
+   "dimension": 6,
+   "gauge_singlet": true,
+   "id": "M09",
+   "mixing_type": "boyut 6 -> karismaz",
+   "needs": "-",
+   "operator": "(H^dagger H) O_SM",
+   "same_quantum_numbers_as_O_SM": false
+  }
+ ],
+ "flavour_mixing_status": {
+  "assumed_by_this_package": null,
+  "consequence_for_basis": "flavour-duzeyi baz sayimi (27) yalnizca YAPISAL bir sayimdir; gercek doku (texture) belirtilmedigi icin katsayi duzeyinde bir baz kurulamaz",
+  "sources": [
+   "main.tex:1097",
+   "main.tex:1152",
+   "main.tex:2186"
+  ],
+  "statement": "flavour matrisleri ve onlarin karisim kisitlari metinde belirtilmemistir; nesil-bagimli atama bu nedenle gosterilemez"
+ },
+ "generated_utc": "2026-12-29T14:35:17Z",
+ "level": "B",
+ "mandatory_mixing": [
+  "M04"
+ ],
+ "mandatory_mixing_reason": "O_SM ve U_{SM,Y} ayni alan icerigine sahiptir; dolayisiyla renormalizasyon grubu altinda AYNI operator ailesidir ve fiziksel olarak yalnizca toplam katsayi gorunur.",
+ "n_basis_elements": 9,
+ "no_mixing_computed": true,
+ "not_assumed": "Bu defterde hicbir karisim katsayisi VARSAYILMAMIS veya hesaplanmamistir.",
+ "purpose": "operator karisim defteri (baz + karisim yapisi); karisim VARSAYILAN SONUC DEGILDIR",
+ "requirements_for_mixing": [
+  "uygun operator bazisi (boyut 4, gauge-singlet, flavor-duzeyi)",
+  "SM simetri kisitlari (SU(3)xSU(2)xU(1), CP)",
+  "hesaplama duzeni (tek-ilmek en az)",
+  "sema ve mu secimi",
+  "EOM-redundant operatorlerin bazdan cikarilmasi"
+ ],
+ "schema": "ptum.q48/v1.0",
+ "textual_gap": "metinde 'mixing' 4 kez gecer ve HICBIRI kuantum operator karisimi baglaminda degildir: 1097 ve 1152 (flavour mixing), 2186 (flavour mixing constraints), 5750 (Hessian off-diagonal mixing). Kuantum operator karisimi metinde YOKTUR."
+}
