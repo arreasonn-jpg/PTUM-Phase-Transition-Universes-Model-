@@ -2455,3 +2455,15 @@ physical Yukawa/Wilson matrices and the background-dependent mass matrix are
 not specified; bosonic, gauge, resummation, matching, and real-time terms
 are absent. Do not interpret the helper as a domain-wall annihilation
 calculation. Gate 5 remains NOT MET.
+
+
+## 2026-12-29 chiral Yukawa/Wilson matrix interface
+
+The thermal fermion module now constructs
+\(M_f(\psi)=h[Y_f+(\psi/\Lambda)C_f]/\sqrt2\) and
+\(\partial_\psi M_f=hC_f/(\sqrt2\Lambda)\) from caller-supplied
+chiral flavour matrices. This is the matrix structure of a Yukawa term
+plus a dimension-five chiral operator, distinct from an unspecified
+vector-like Dirac toy coupling. It is only an interface: no physical
+\(Y_f\), \(C_f\), Higgs thermal history, renormalization prescription,
+or bias result is supplied. Do not claim an SM-derived domain-wall bias.
