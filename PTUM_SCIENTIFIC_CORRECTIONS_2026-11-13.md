@@ -3885,3 +3885,23 @@ This is a finite-temperature determinant building block, not a PTUM
 prediction. No physical Yukawa/Wilson texture, Higgs history, bosonic/gauge
 thermal terms, daisy resummation, finite counterterm matching, or real-time
 in-in force/stress has been supplied. Gate 5 remains NOT MET.
+
+
+## 2026-12-29 chiral mass-matrix bridge to thermal determinant
+
+Added a dimensionally consistent constructor for the chiral
+Yukawa-plus-dimension-five mass matrix
+\(M_f(\psi)=h(Y_f+\psi C_f/\Lambda)/\sqrt2\), together with
+\(\partial M_f/\partial\psi=hC_f/(\sqrt2\Lambda)\). The same
+caller-supplied complex flavour matrices feed the finite-temperature
+Dirac determinant, enabling an end-to-end conditional thermal-force
+calculation without treating a vector-like toy coupling as an SM Yukawa.
+Regressions cover the zero-Higgs limit, linearity, invalid scales and
+shapes, and agreement of the analytic thermal force with a finite
+difference of the complete \(\psi\)-dependent free energy.
+
+No measured Yukawa texture, Wilson coefficient, Higgs thermal history,
+bosonic/gauge determinant, daisy resummation, finite counterterm matching,
+or real-time in-in force/stress is supplied. This is not a PTUM bias
+prediction and does not resolve the real-\(\psi\) domain-wall problem.
+Gate 5 remains NOT MET.
