@@ -1,0 +1,61 @@
+{
+  "eom_used_as_adm": false,
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "n_objects": 5,
+  "n_uv_mixing": 1,
+  "objects": [
+    {
+      "evidence": "S7-S8 (bu paket)",
+      "expression": "\\gamma_{A1,F_d}^{(0)}\\neq 0\\ \\text{(kosullu)}",
+      "id": "E1",
+      "is_uv_mixing": true,
+      "name": "dim-5 UV operator karisimi (bu raporun konusu)",
+      "note": "F_d eklemesi psi H^4 Green fonksiyonunda 1/eps kutbu uretir; karsiterim A1 yapisindadir. Bu, 'ayni-bacak ADM' konvansiyonundan FARKLI bir tanimdir (AS6).",
+      "status": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO"
+    },
+    {
+      "evidence": "main.tex:2096-2102",
+      "expression": "\\Box\\psi-\\dots-g_{\\psi H}\\psi H^\\dagger H-\\frac{\\mathcal O_{\\rm SM}}{\\Lambda}=0",
+      "id": "E2",
+      "is_uv_mixing": false,
+      "name": "psi EOM kaynak iliskisi",
+      "note": "Iki sektor EOM duzeyinde BAGLIDIR. Bu bir anormal boyut girisi DEGILDIR; Q52'nin CH3 kaydiyla ayni.",
+      "status": "EXISTS_NOT_ADM"
+    },
+    {
+      "evidence": "main.tex:2160-2173",
+      "expression": "-\\psi\\bar f(y^S_{\\psi f}+iy^P_{\\psi f}\\gamma_5)f",
+      "id": "E3",
+      "is_uv_mixing": false,
+      "name": "vev sonrasi dim-4 etkin operator",
+      "note": "Agac duzeyi indirgeme. UV karisim KANITI degildir ve bu raporda kutup hesabi icin KULLANILMADI.",
+      "status": "TREE_LEVEL_ONLY"
+    },
+    {
+      "evidence": "main.tex:5857 (kapsam disi)",
+      "expression": "\\mathcal L_{\\rm eff}(\\mu\\sim v)\\ \\text{eslesmesi}",
+      "id": "E4",
+      "is_uv_mixing": false,
+      "name": "esik duzeltmesi / matching",
+      "note": "Finite matching kosullari kanonik olarak secilmemis.",
+      "status": "NOT_COMPUTED"
+    },
+    {
+      "evidence": "Z_psi, Z_H tanimli degil",
+      "expression": "\\psi\\to Z_\\psi^{1/2}\\psi,\\ H\\to Z_H^{1/2}H",
+      "id": "E5",
+      "is_uv_mixing": false,
+      "name": "alan yeniden tanimlari (psi, H)",
+      "note": "Alan Z'leri kutup hesabina KATILMAMISTIR (AS9). Tam bir gamma hesabi icin zorunludur.",
+      "status": "NOT_COMPUTED"
+    }
+  ],
+  "purpose": "Bes nesnenin AYRI degerlendirilmesi: dim-5 UV karisim, psi EOM, vev sonrasi dim-4, esik/matching ve alan yeniden tanimlari.",
+  "schema": "ptum.q53/v1.0",
+  "separation_rules": [
+    "psi EOM'un iki sektoru baglamasi UV karisim sayilmaz.",
+    "Vev indirgemesi dim-5 UV karisiminin kaniti degildir.",
+    "Esik duzeltmesi ve alan Z'leri bu hesaba katilmamistir."
+  ],
+  "vev_used_as_uv_proof": false
+}

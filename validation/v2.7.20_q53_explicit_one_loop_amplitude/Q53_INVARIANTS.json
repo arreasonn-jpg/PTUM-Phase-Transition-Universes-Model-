@@ -1,0 +1,74 @@
+{
+  "benchmark_values_are_ptum_values": false,
+  "benchmark_verdict": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO",
+  "canonical_verdict": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+  "checks_passed": true,
+  "cterm_numeric_value": true,
+  "frozen_decisions": {
+    "q47": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+    "q48": "RENORMALIZATION_INCOMPLETE",
+    "q49": "SYMBOLIC_STRUCTURE_ONLY",
+    "q51": "COMBINED_BASIS_PARTIAL",
+    "q52": "INSUFFICIENT_CANONICAL_INPUTS"
+  },
+  "gate_status": {
+    "Gate 5": "NOT MET",
+    "Gate 6": "NOT MET",
+    "Gate 8": "PARTIAL",
+    "Gate 9": "NOT MET"
+  },
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "no_invented_coefficient": true,
+  "no_new_interaction_added": true,
+  "no_new_parameter_added": true,
+  "no_simulation_started": true,
+  "numeric_assignment_audit": {
+    "beta_functions": {
+      "assigned": false
+    },
+    "cf_values": {
+      "assigned": false
+    },
+    "gamma_entries_ptum": {
+      "assigned": false
+    },
+    "lambda_value": {
+      "assigned": false
+    },
+    "masses": {
+      "assigned": false
+    },
+    "mu_value": {
+      "assigned": false
+    },
+    "wilson_coefficients": {
+      "assigned": false
+    },
+    "yf_values": {
+      "assigned": false
+    },
+    "z_entries_ptum": {
+      "assigned": false
+    }
+  },
+  "numeric_assignments_for_ptum": 0,
+  "p01": "NOT STARTED",
+  "p01_v1_1_opened": false,
+  "pr_state_declared": {
+    "#36": "OPEN",
+    "#37": "DRAFT"
+  },
+  "prior_packages_read_only": true,
+  "purpose": "Q53'un degistirmedigi kararlar ve atamadigi sayilar.",
+  "q47_verdict_changed": false,
+  "q48_verdict_updated": false,
+  "q49_verdict_updated": false,
+  "q501_verdict_updated": false,
+  "q50_verdict_updated": false,
+  "q51_verdict_updated": false,
+  "q52_verdict_updated": false,
+  "s1_status": "SUSPENDED_PENDING_PREREQUISITE",
+  "schema": "ptum.q53/v1.0",
+  "stage_5": "CLOSED",
+  "statement": "Q53 kanonik hatta HICBIR sayi atamaz; benchmark hattinda bir kutup katsayisi (12) ve bir gamma yapisi turetilmistir, ama bunlar PTUM katsayisi DEGILDIR ve kanonik karar yerine KULLANILAMAZ."
+}

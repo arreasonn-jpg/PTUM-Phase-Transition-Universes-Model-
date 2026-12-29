@@ -1,0 +1,65 @@
+{
+  "Z_matrix": {
+    "definition": "O_i^{bare}=Z_{ij}O_j^{ren}",
+    "diagonal_entries": "HESAPLANMADI (Z_{A1,A1}, Z_{Fd,Fd} ve tum alan Z'leri yok)",
+    "no_numeric_value": true,
+    "offdiagonal_is_computed": true,
+    "one_loop_entry": {
+      "convention_dependent": [
+        "genel isaret",
+        "i faktorleri"
+      ],
+      "dimensionless_multiplier": 12,
+      "latex": "Z_{A1,F_d}= -\\frac{1}{\\varepsilon}\\frac{12}{16\\pi^2}\\,\\mathrm{Re}\\,\\mathrm{tr}\\!\\left(C_dY_d^\\dagger Y_dY_d^\\dagger\\right)+\\mathcal O(1/\\varepsilon^2)",
+      "sign_convention": "karsiterim delta L = -(1/eps) Delta O -> Z = delta + Delta/eps"
+    }
+  },
+  "anomalous_dimension": {
+    "beta_link": "beta fonksiyonu buradan TURETILMEZ: PTUM'da C_f ve Lambda serbesttir (main.tex:2362) ve alan Z'leri yoktur. Yalnizca gamma'nin capraz girisi kosullu olarak turetilmistir.",
+    "definition": "\\gamma=Z^{-1}\\mu\\frac{dZ}{d\\mu}",
+    "is_ptum_anomalous_dimension": false,
+    "numeric_value": null,
+    "one_loop": {
+      "dimensionless_multiplier": -24,
+      "latex": "\\gamma^{(0)}_{A1,F_d}= -\\frac{24}{16\\pi^2}\\,\\mathrm{Re}\\,\\mathrm{tr}\\!\\left(C_dY_d^\\dagger Y_dY_d^\\dagger\\right)",
+      "relation_used": "Z = delta + a/eps  ->  gamma^(0) = -2 a  ->  -24 = -2 x 12"
+    },
+    "rg_equation": "\\frac{dC_{A1}}{d\\ln\\mu}=(\\gamma^{T}C)_{A1}=\\gamma_{A1,F_d}C_{F_d}+\\dots",
+    "warning": "Bu ifade KOSULLU BENCHMARK'a aittir; PTUM'un anormal boyutu olarak RAPORLANMAZ. C_d ve Y_d degerleri girilmedikce sayi uretmez."
+  },
+  "counterterm": {
+    "absorbs": "psi H^4 bes-nokta fonksiyonunun 1/eps kutbu",
+    "evidence_level": "CONDITIONAL_BENCHMARK_DERIVED",
+    "field_content_matches_A1": true,
+    "latex": "\\delta\\mathcal L_{A1}= -\\frac{1}{\\Lambda}\\frac{1}{16\\pi^2\\varepsilon}\\,12\\,\\mathrm{Re}\\,\\mathrm{tr}\\!\\left(C_dY_d^\\dagger Y_dY_d^\\dagger\\right)\\,\\psi(H^\\dagger H)^2",
+    "no_derivative_structure": true,
+    "structure": "\\psi(H^\\dagger H)^2 \\ \\text{(A1 ile AYNI dis alan yapisi)}"
+  },
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "operator_basis": {
+    "A1": {
+      "coefficient_dimension": 0,
+      "dimension": 5,
+      "latex": "\\frac{c_{A1}}{\\Lambda}\\psi(H^\\dagger H)^2"
+    },
+    "F_d": {
+      "coefficient_dimension": 0,
+      "dimension": 5,
+      "latex": "-\\frac{\\psi}{\\Lambda}\\bar Q_L C_d H d_R+\\mathrm{h.c.}"
+    }
+  },
+  "purpose": "1/eps kutbunu soguran karsiterimin operator yapisi, Z_{A1,F_d} elemani ve anormal boyut konvansiyonu. Yalnizca KOSULLU BENCHMARK hattina aittir.",
+  "schema": "ptum.q53/v1.0",
+  "separation_of_contributions": {
+    "field_renormalization": "HESAPLANMADI - Z_psi ve Z_H carpanlari eksik",
+    "mixing_vs_field": "Kutbun tamami operator karisimindan gelir; alan yeniden tanimlari bu hesaba KATILMAMISTIR (eksik girdi).",
+    "operator_renormalization": "yalnizca capraz (A1,F_d) girisi hesaplandi"
+  },
+  "why_not_a_ptum_result": [
+    "C_d ve Y_d kanonik olarak verilmemistir (main.tex:2157, 2260, 2362)",
+    "MS-bar operator recetesi metinde yoktur (kapsam: yalnizca CW oracle)",
+    "alan renormalizasyonlari (Z_psi, Z_H) tanimli degildir",
+    "Lambda degeri yoktur",
+    "CP(psi) tanimli degildir"
+  ]
+}
