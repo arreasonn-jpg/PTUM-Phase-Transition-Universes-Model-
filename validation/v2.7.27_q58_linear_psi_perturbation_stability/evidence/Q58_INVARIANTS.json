@@ -1,0 +1,32 @@
+{
+  "canonical_source_modified": false,
+  "engine_imports_prior_engines": false,
+  "gates": {
+    "gate_5": "NOT MET",
+    "gate_6": "NOT MET",
+    "gate_8": "PARTIAL",
+    "gate_9": "NOT MET"
+  },
+  "new_campaigns_started": {
+    "3d_lattice": false,
+    "quantum_seed": false,
+    "stage_5": false
+  },
+  "new_coefficients_assigned": false,
+  "null_values_replaced_by_zero": false,
+  "p01": "NOT STARTED",
+  "physical_completion_claim_pct": null,
+  "prior_packages_modified": false,
+  "pull_requests": {
+    "merge": "NONE",
+    "pr_36": "OPEN",
+    "pr_37": "DRAFT"
+  },
+  "q56_started": false,
+  "q571_files_modified": false,
+  "q57_files_modified": false,
+  "q59_started": false,
+  "schema": "ptum.q58/v1.0",
+  "stage_5": "CLOSED",
+  "title": "Q58 degismezleri"
+}

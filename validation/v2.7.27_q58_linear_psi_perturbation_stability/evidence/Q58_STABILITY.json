@@ -1,0 +1,208 @@
+{
+  "canonical_domain": {
+    "H_c_GeV": 3920658270111.945,
+    "m_phi_over_H_c": 2.0949421743817997,
+    "m_psi_GeV": 10000000000000.0,
+    "m_psi_over_H_c": 2.5505920973098415,
+    "mu_over_H_c": 0.3598052930857223,
+    "note": "Kanonik benchmark: m_psi/H_c~2.5, mu/H_c~0.35, m_Phi/H_c~2.0. Bu, tachyonic buyumenin Hubble tarafindan kismen bastirildigi gecis rejimidir."
+  },
+  "hubble_suppression": {
+    "conclusion": "Esik civarinda H>>|m_eff| oldugu icin buyume ORTAM SONUMLEMELI ve yavas; esikten ~1 e-kat sonra |m_eff|/H>1 olur ve buyume hizlanir.",
+    "definition": "lambda=[-3H+sqrt(9H^2+4|m_eff|^2)]/2 , buyume per e-fold=lambda/H",
+    "rows": [
+      {
+        "H_over_mu": 2.7792809589428513,
+        "abs_meff_over_mu": 1.9653674048546486,
+        "dN": 0.0,
+        "growth_per_efold": 0.15833065155452125,
+        "lambda_over_abs_meff": 0.22389979807110946,
+        "lambda_over_mu": 0.44004536508249625
+      },
+      {
+        "H_over_mu": 1.0450446393155324,
+        "abs_meff_over_mu": 7.083181769838675,
+        "dN": 0.5,
+        "growth_per_efold": 5.4418720369309455,
+        "lambda_over_abs_meff": 0.8028876548462919,
+        "lambda_over_mu": 5.686999200035781
+      },
+      {
+        "H_over_mu": 0.482166715518757,
+        "abs_meff_over_mu": 6.980015359207436,
+        "dN": 1.0,
+        "growth_per_efold": 13.053858010875128,
+        "lambda_over_abs_meff": 0.9017366750703768,
+        "lambda_over_mu": 6.294135841951875
+      },
+      {
+        "H_over_mu": 0.11617193719241783,
+        "abs_meff_over_mu": 7.081033472953445,
+        "dN": 2.0,
+        "growth_per_efold": 59.47150039218529,
+        "lambda_over_abs_meff": 0.975693651878494,
+        "lambda_over_mu": 6.908919408299802
+      },
+      {
+        "H_over_mu": 0.025818424305914182,
+        "abs_meff_over_mu": 7.0887212832524265,
+        "dN": 3.0,
+        "growth_per_efold": 273.0646670122549,
+        "lambda_over_abs_meff": 0.9945516481980878,
+        "lambda_over_mu": 7.050099435875565
+      }
+    ]
+  },
+  "meff2_sign_history": {
+    "conclusion": "m_eff^2(t) kanonik arka planda TAM OLARAK BIR KEZ isaret degistirir: Phi>Phi_c iken pozitif (dormant), Phi<Phi_c iken negatif (tachyonic).",
+    "n_sign_changes_total": 1,
+    "sign_at_Phi_i": "+",
+    "sign_at_end": "-",
+    "value_over_mu2_at_Phi_i": 5881.412769843673,
+    "value_over_mu2_at_end": -50.25122022840542,
+    "zero_crossing_at_Phi_c": true
+  },
+  "omega_regions": {
+    "definition": "omega_k^2(t)=k^2/a^2+m_eff^2(t)",
+    "negative_band_condition": "k/a<|m_eff(t)|",
+    "note": "omega^2>0 tek basina tam dinamik kararlilik KANITI DEGILDIR; Hubble surtunmesi ve zaman bagimliligi ayrica degerlendirilir (S7).",
+    "per_kappa": [
+      {
+        "first_negative_dN": 0.0,
+        "kappa": 0.001,
+        "min_omega2_over_mu2": -50.25125627979643,
+        "omega2_negative_fraction_after_c": 1.0
+      },
+      {
+        "first_negative_dN": 0.0,
+        "kappa": 0.003,
+        "min_omega2_over_mu2": -50.25125627236265,
+        "omega2_negative_fraction_after_c": 1.0
+      },
+      {
+        "first_negative_dN": 0.0,
+        "kappa": 0.01,
+        "min_omega2_over_mu2": -50.25125618780349,
+        "omega2_negative_fraction_after_c": 1.0
+      },
+      {
+        "first_negative_dN": 0.0,
+        "kappa": 0.03,
+        "min_omega2_over_mu2": -50.25125544442625,
+        "omega2_negative_fraction_after_c": 1.0
+      },
+      {
+        "first_negative_dN": 0.0,
+        "kappa": 0.1,
+        "min_omega2_over_mu2": -50.25124718733498,
+        "omega2_negative_fraction_after_c": 1.0
+      },
+      {
+        "first_negative_dN": 0.0,
+        "kappa": 0.2,
+        "min_omega2_over_mu2": -50.25122003668273,
+        "omega2_negative_fraction_after_c": 1.0
+      },
+      {
+        "first_negative_dN": 0.0,
+        "kappa": 0.3,
+        "min_omega2_over_mu2": -50.25117478559564,
+        "omega2_negative_fraction_after_c": 1.0
+      },
+      {
+        "first_negative_dN": 0.0,
+        "kappa": 0.5,
+        "min_omega2_over_mu2": -50.25102998211694,
+        "omega2_negative_fraction_after_c": 1.0
+      },
+      {
+        "first_negative_dN": 0.0,
+        "kappa": 0.7,
+        "min_omega2_over_mu2": -50.2508127768989,
+        "omega2_negative_fraction_after_c": 1.0
+      },
+      {
+        "first_negative_dN": 0.0,
+        "kappa": 1.0,
+        "min_omega2_over_mu2": -50.250351215810554,
+        "omega2_negative_fraction_after_c": 1.0
+      },
+      {
+        "first_negative_dN": 0.0,
+        "kappa": 1.5,
+        "min_omega2_over_mu2": -50.24921993863324,
+        "omega2_negative_fraction_after_c": 1.0
+      },
+      {
+        "first_negative_dN": 0.04078374435529497,
+        "kappa": 2.0,
+        "min_omega2_over_mu2": -50.24764433033079,
+        "omega2_negative_fraction_after_c": 0.9997287767832926
+      },
+      {
+        "first_negative_dN": 0.04078374435529497,
+        "kappa": 3.0,
+        "min_omega2_over_mu2": -50.24317445773751,
+        "omega2_negative_fraction_after_c": 0.9997287767832926
+      },
+      {
+        "first_negative_dN": 0.15251456712014289,
+        "kappa": 5.0,
+        "min_omega2_over_mu2": -50.228870865439006,
+        "omega2_negative_fraction_after_c": 0.9989151071331706
+      },
+      {
+        "first_negative_dN": 0.218504795292489,
+        "kappa": 7.0,
+        "min_omega2_over_mu2": -50.207415476991244,
+        "omega2_negative_fraction_after_c": 0.9983726606997559
+      },
+      {
+        "first_negative_dN": 0.4017741512919528,
+        "kappa": 10.0,
+        "min_omega2_over_mu2": -50.16182277653975,
+        "omega2_negative_fraction_after_c": 0.9964740981828044
+      },
+      {
+        "first_negative_dN": 1.0634629819618837,
+        "kappa": 20.0,
+        "min_omega2_over_mu2": -49.89363042094275,
+        "omega2_negative_fraction_after_c": 0.9802007051803634
+      },
+      {
+        "first_negative_dN": 1.9553150116550668,
+        "kappa": 50.0,
+        "min_omega2_over_mu2": -48.01628393176371,
+        "omega2_negative_fraction_after_c": 0.9083265527529156
+      },
+      {
+        "first_negative_dN": 2.6468847195296448,
+        "kappa": 100.0,
+        "min_omega2_over_mu2": -41.311475041838555,
+        "omega2_negative_fraction_after_c": 0.730404122592894
+      },
+      {
+        "first_negative_dN": null,
+        "kappa": 300.0,
+        "min_omega2_over_mu2": 30.20648645069638,
+        "omega2_negative_fraction_after_c": 0.0
+      },
+      {
+        "first_negative_dN": null,
+        "kappa": 1000.0,
+        "min_omega2_over_mu2": 843.7232984282814,
+        "omega2_negative_fraction_after_c": 0.0
+      }
+    ]
+  },
+  "parametric_modulation": {
+    "m_eff2_modulation_depth_after_c": 0.9231328861819684,
+    "m_psi_over_m_phi": 1.2175,
+    "modulation_frequency_over_mu": 5.8224328953456705,
+    "nonadiabaticity_measure_max": 15.989547655985687,
+    "phi_oscillation_cycles_in_window": 102.0,
+    "statement": "Esik sonrasi Phi alani sifir etrafinda salinir (m_Phi>H); m_eff^2(t) ayni frekansta %100'e yakin derinlikte module olur. m_psi~m_Phi oldugu icin modulasyon ADIYABATIK DEGILDIR."
+  },
+  "schema": "ptum.q58/v1.0",
+  "title": "Kanonik parametrelerde m_eff^2(t) ve omega_k^2(t) isaret yapisi"
+}

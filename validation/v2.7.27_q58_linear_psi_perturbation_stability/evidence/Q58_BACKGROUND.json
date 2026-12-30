@@ -1,0 +1,82 @@
+{
+  "canonical_comparison": {
+    "3H_c_over_2mu_numeric_endpoint_ic": 4.2858250066889365,
+    "3H_c_over_2mu_numeric_inflationary_ic": 4.285825362170748,
+    "H_c_GeV_expected_3H_c_over_2mu": 4.285825362442728,
+    "H_i_over_mu": 15.939735659009884,
+    "K_over_V0_canonical": 0.00963246,
+    "K_over_V0_numeric": 0.009632464793708113,
+    "N_end_canonical": 60.0,
+    "N_end_numeric": 60.32734288749917,
+    "V_over_V0_canonical": 0.01926493,
+    "V_over_V0_numeric": 0.019264929594751234,
+    "endpoint_ic_note": "Phi(0)=Phi_c, u(0)=-sqrt(2 K_end/V0) M_Pl mu / (M_Pl mu)",
+    "rho_over_V0_canonical": 0.02889739,
+    "rho_over_V0_numeric": 0.028897394388459348
+  },
+  "schema": "ptum.q58/v1.0",
+  "setup": {
+    "A_fuel": 847.5181205200843,
+    "friedmann": "h^2=(u^2/2 + A f(phi))/3, h=H/mu, A=V0/(mu^2 M_Pl^2)",
+    "ic": "Phi_i/M_Pl=10.715 (main.tex:1622), u_i=0 (yavas yuvarlanma)",
+    "independent_variable": "tau = mu t",
+    "m_phi_GeV": 8213552361396.304,
+    "mu_GeV": 1410673597966.5894,
+    "note": "psi=0 arka plani: psi EOM'u trivially saglanir; arka plan tek alanlidir.",
+    "phi_rhs": "du/dtau=-3 h u - A f'(phi)",
+    "state": "[Phi/M_Pl, d(Phi/M_Pl)/d tau, N]"
+  },
+  "solver": {
+    "atol": 1e-14,
+    "max_step": 0.002,
+    "method": "DOP853",
+    "nfev": 450032,
+    "rtol": 1e-11,
+    "success": true
+  },
+  "threshold_crossing": {
+    "H_c_GeV": 4030600455939.913,
+    "K_over_V0": 0.009632464793708113,
+    "N_at_Phi_c": 60.32734288749917,
+    "V_over_V0": 0.019264929594751234,
+    "eps_H_at_cross": 0.9999999997461706,
+    "phi_at_cross_over_Phi_c": 0.9999999999999984,
+    "rho_over_V0": 0.028897394388459348,
+    "tau_c": 4.700410342975702
+  },
+  "title": "Bagimsiz kanonik arka plan ve kanonik kaynakla karsilastirma",
+  "trajectory_summary": {
+    "H_over_mu_at": {
+      "0.0": 2.7792809589428513,
+      "0.5": 1.0450446393155324,
+      "1.0": 0.482166715518757,
+      "2.0": 0.11617193719241783,
+      "3.0": 0.025818424305914182
+    },
+    "abs_meff_over_H_at": {
+      "0.0": 0.7071495951248522,
+      "0.5": 6.141513073879417,
+      "1.0": 13.993413894821753,
+      "2.0": 59.76667490648828,
+      "3.0": 264.2227207877096
+    },
+    "crossing_precise": {
+      "H_c": 4030600455939.913,
+      "K": 9.632464793708113e+61,
+      "N": 60.32734288749917,
+      "V": 1.9264929594751236e+62,
+      "eps_H": 0.9999999997461706,
+      "h": 2.857216908113832,
+      "h_p": -8.163688457982898,
+      "meff2": -310862446895.0438,
+      "phi": 0.9862280831209053,
+      "rho": 2.889739438845935e+62,
+      "tau_c": 4.700410342975702,
+      "u": -4.040714901583477
+    },
+    "deltaN_total": 3.536942116077988,
+    "phi_max_after_cross": 0.9475660156783698,
+    "phi_min_after_cross": -0.3322613408846756,
+    "phi_sign_changes_after_cross": 102
+  }
+}

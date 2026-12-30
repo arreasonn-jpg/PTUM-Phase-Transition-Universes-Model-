@@ -1,0 +1,280 @@
+{
+  "checks": {
+    "all_passed": true,
+    "checks": [
+      {
+        "desc": "13 onceki manifest dogrulandi",
+        "detail": "351 dosya, 0 uyusmazlik",
+        "id": "N1",
+        "passed": true
+      },
+      {
+        "desc": "main.tex hash beklenen",
+        "detail": "0d326d5ed388a3bd",
+        "id": "N2",
+        "passed": true
+      },
+      {
+        "desc": "dV/dpsi, d2V/dpsi2, d2V/dPhi dpsi analitik==sayisal",
+        "detail": "1.3e-11 9.0e-11 8.1e-12",
+        "id": "N3",
+        "passed": true
+      },
+      {
+        "desc": "karisik ikinci turev psi=0'da tam sifir",
+        "detail": "",
+        "id": "N4",
+        "passed": true
+      },
+      {
+        "desc": "boyut kontrolleri",
+        "detail": "tum terimler [GeV^4]/[GeV^2]",
+        "id": "N5",
+        "passed": true
+      },
+      {
+        "desc": "m_eff^2(Phi_c)==0",
+        "detail": "0.000e+00",
+        "id": "N6",
+        "passed": true
+      },
+      {
+        "desc": "iki turetme yolu ayni operator",
+        "detail": "3.17e-07",
+        "id": "N7",
+        "passed": true
+      },
+      {
+        "desc": "X degiskeni donusumu tutarli",
+        "detail": "1.80e-08",
+        "id": "N8",
+        "passed": true
+      },
+      {
+        "desc": "Wronskian: u icin i/a^3 ve X icin i",
+        "detail": "",
+        "id": "N9",
+        "passed": true
+      },
+      {
+        "desc": "varyasyonel kontrol (eylem -> EOM)",
+        "detail": "2.93e-09",
+        "id": "N10",
+        "passed": true
+      },
+      {
+        "desc": "arka plan kanonik V(Phi_c)/V0 ile uyusur (%%2)",
+        "detail": "0.01926 vs 0.01926",
+        "id": "N11",
+        "passed": true
+      },
+      {
+        "desc": "arka plan kanonik K_end/V0 ile uyusur (%%2)",
+        "detail": "0.00963 vs 0.00963",
+        "id": "N12",
+        "passed": true
+      },
+      {
+        "desc": "arka plan kanonik rho_end/V0 ile uyusur (%%2)",
+        "detail": "0.02890 vs 0.02890",
+        "id": "N13",
+        "passed": true
+      },
+      {
+        "desc": "epsilon_H(Phi_c)=1 (%%5)",
+        "detail": "1.0000",
+        "id": "N14",
+        "passed": true
+      },
+      {
+        "desc": "3H_c/(2mu) esik-eslesmeli IC ile 4.2858 (%%1)",
+        "detail": "4.285825",
+        "id": "N15",
+        "passed": true
+      },
+      {
+        "desc": "8 analitik kontrol gecti",
+        "detail": "8/8",
+        "id": "N16",
+        "passed": true
+      },
+      {
+        "desc": "m_eff^2 tek isaret gecisi",
+        "detail": "Phi_i:+5.881e+03 Phi_end:-5.025e+01",
+        "id": "N17",
+        "passed": true
+      },
+      {
+        "desc": "omega^2 negatif bandi mevcut (kucuk kappa)",
+        "detail": "",
+        "id": "N18",
+        "passed": true
+      },
+      {
+        "desc": "esikte H>|m_eff| (sonumlemeli)",
+        "detail": "lambda/|m_eff|=0.224",
+        "id": "N19",
+        "passed": true
+      },
+      {
+        "desc": "mod cozumu tamamlandi (>=20 kappa)",
+        "detail": "21/21",
+        "id": "N20",
+        "passed": true
+      },
+      {
+        "desc": "gorel Wronskian korunumu (drift<1e-3)",
+        "detail": "1.49e-08",
+        "id": "N21",
+        "passed": true
+      },
+      {
+        "desc": "buyuyen band mevcut",
+        "detail": "kappa=[0.001, 0.003, 0.01, 0.03, 0.1, 0.2, 0.3, 0.5, 0.7, 1.0, 1.5, 2.0, 3.0, 5.0, 7.0, 10.0, 20.0, 50.0, 100.0]",
+        "id": "N22",
+        "passed": true
+      },
+      {
+        "desc": "vakum tanimi kanonik kaynakta var",
+        "detail": "main.tex:744-760 (WKB + Wronskian)",
+        "id": "N23",
+        "passed": true
+      },
+      {
+        "desc": "UV iraksama usseli ~4",
+        "detail": "4.000",
+        "id": "N24",
+        "passed": true
+      },
+      {
+        "desc": "n_k tanimsiz mod sayisi > 0",
+        "detail": "21/21",
+        "id": "N25",
+        "passed": true
+      },
+      {
+        "desc": "null'lar sifir yazilmadi",
+        "detail": "",
+        "id": "N26",
+        "passed": true
+      },
+      {
+        "desc": "geri tepme kosullari saglanmiyor",
+        "detail": "0/5",
+        "id": "N27",
+        "passed": true
+      },
+      {
+        "desc": "geri tepme statusu null-tabanli",
+        "detail": "",
+        "id": "N28",
+        "passed": true
+      },
+      {
+        "desc": "Q57.1 psi=0 degismezligi referansi dogru",
+        "detail": "",
+        "id": "N29",
+        "passed": true
+      },
+      {
+        "desc": "Q57.1 karari okunuyor (degistirilmedi)",
+        "detail": "",
+        "id": "N30",
+        "passed": true
+      },
+      {
+        "desc": "QFA sonucu korunuyor",
+        "detail": "",
+        "id": "N31",
+        "passed": true
+      },
+      {
+        "desc": "her parametre bir kategoriye atandi",
+        "detail": "",
+        "id": "N32",
+        "passed": true
+      },
+      {
+        "desc": "eksik parametreler adlandirildi",
+        "detail": "",
+        "id": "N33",
+        "passed": true
+      },
+      {
+        "desc": "kanit defteri >=20 iddia",
+        "detail": "22",
+        "id": "N34",
+        "passed": true
+      },
+      {
+        "desc": "karar statuleri kanitla destekli",
+        "detail": "",
+        "id": "N35",
+        "passed": true
+      },
+      {
+        "desc": "10 soru yanitlandi",
+        "detail": "",
+        "id": "N36",
+        "passed": true
+      },
+      {
+        "desc": "Gate/Stage-5/P01 degismedi",
+        "detail": "",
+        "id": "N37",
+        "passed": true
+      },
+      {
+        "desc": "yeni kampanya baslatilmadi",
+        "detail": "",
+        "id": "N38",
+        "passed": true
+      },
+      {
+        "desc": "null -> 0 yapilmadi",
+        "detail": "",
+        "id": "N39",
+        "passed": true
+      }
+    ],
+    "failed": [],
+    "n_checks": 39,
+    "n_passed": 39,
+    "schema": "ptum.q58/v1.0",
+    "title": "Q58 ic denetimler"
+  },
+  "key_numbers": {
+    "H_c_GeV": 4030600455939.913,
+    "K_over_V0": 0.009632464793708113,
+    "N_end_numeric": 60.32734288749917,
+    "V_over_V0": 0.019264929594751234,
+    "controls_passed": "8/8",
+    "eps_H_at_threshold": 0.9999999997461706,
+    "kappa_at_max_rate": 100.0,
+    "m_eff2_sign_changes": 1,
+    "m_psi_over_H_c": 2.5505920973098415,
+    "max_rate_per_efold": 163.66630406823617,
+    "modulation_depth": 0.9231328861819684,
+    "mu_GeV": 1410673597966.5894,
+    "n_modes": 21,
+    "n_modes_nk_undefined": 21,
+    "three_Hc_over_2mu": 4.285825362170748,
+    "uv_scaling": 4.0
+  },
+  "maturity": {
+    "Fiziksel dogrulama": "NONE",
+    "Sayisal dogrulama": "MODERATE",
+    "Teorik/matematiksel kapanis": "MODERATE",
+    "Yazilim ve kanit kokeni": "STRONG"
+  },
+  "primary_decision": "LINEAR_INSTABILITY_FOUND",
+  "qfa_retained": "QFA_RESULT_UNCHANGED",
+  "schema": "ptum.q58/v1.0",
+  "statuses": [
+    "LINEAR_INSTABILITY_FOUND",
+    "QUANTUM_PRODUCTION_NOT_COMPUTABLE",
+    "BACKREACTION_NOT_COMPUTABLE",
+    "INSUFFICIENT_CANONICAL_INPUTS"
+  ],
+  "title": "Q58 ozet"
+}
