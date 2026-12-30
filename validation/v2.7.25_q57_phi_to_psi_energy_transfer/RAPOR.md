@@ -124,8 +124,11 @@ QFA'nın `THRESHOLD_DYNAMICS_SUPPRESSES_QUARTIC_ACTIVATION` kararı **kanaldan b
 
 * **Yerel:** Q57 test dosyası **159 geçti / 0 başarısız**; motor iç denetimleri **64/64 geçti**;
   tam suite **2348 geçti / 1 atlandı / 0 başarısız** (433.6 s).
-* **CI:** **CI_SUMMARY** (altyapı hatası ile bilimsel başarısızlık ayrı raporlanır; kuyrukta
-  bekleyen workflow başarılı sayılmaz).
+* **CI:** koşu **52833479399** (`0b394a8`) **kuyrukta** — `python-regression` dâhil 8 iş hiç
+  başlamadı, 3 iş workflow koşulu gereği `skipped`. Aynı workflow'un önceki üç koşusu
+  (`52799926532`, `52814491756`, `52823261020`) **`cancelled`** ile sonuçlandı ⇒ **runner/altyapı
+  sorunu**. Bu bir bilimsel başarısızlık **değildir**, ama **başarı da değildir**: CI
+  **DOĞRULANMAMIŞTIR** ve kuyrukta bekleyen workflow başarılı sayılmaz.
 
 ## 9. İlke
 
