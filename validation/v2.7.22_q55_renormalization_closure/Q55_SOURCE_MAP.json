@@ -1,0 +1,514 @@
+{
+  "absence_all_zero": true,
+  "absence_scan": [
+    {
+      "count": 0,
+      "phrase": "operator mixing"
+    },
+    {
+      "count": 0,
+      "phrase": "anomalous dimension"
+    },
+    {
+      "count": 0,
+      "phrase": "evanescent"
+    },
+    {
+      "count": 0,
+      "phrase": "NDR"
+    },
+    {
+      "count": 0,
+      "phrase": "Fierz"
+    },
+    {
+      "count": 0,
+      "phrase": "Feynman gauge"
+    },
+    {
+      "count": 0,
+      "phrase": "regularization scheme"
+    },
+    {
+      "count": 0,
+      "phrase": "'t Hooft"
+    },
+    {
+      "count": 0,
+      "phrase": "mixing matrix"
+    },
+    {
+      "count": 0,
+      "phrase": "wavefunction renormalization"
+    },
+    {
+      "count": 0,
+      "phrase": "running mass"
+    },
+    {
+      "count": 0,
+      "phrase": "field renormalization"
+    },
+    {
+      "count": 0,
+      "phrase": "beta function"
+    },
+    {
+      "count": 0,
+      "phrase": "renormalization group"
+    },
+    {
+      "count": 0,
+      "phrase": "scheme dependence"
+    }
+  ],
+  "all_tokens_ok": true,
+  "contextual_note": "Bu ifadeler metinde GECER, ancak dim-5 operator sektoru icin renormalizasyon semasi/olcegi TANIMLAMAZ; 5543 satiri olcegin YOKLUGUNU acikca soyler.",
+  "contextual_phrases": [
+    {
+      "count": 15,
+      "matters_for_q55": false,
+      "phrase": "counterterm",
+      "where": "skaler/CW baglaminda (dim-5 operator sektoru icin DEGIL)"
+    },
+    {
+      "count": 1,
+      "matters_for_q55": false,
+      "phrase": "operator renormalization",
+      "where": "tek bir baglamsal anma; tanim/sema vermez"
+    },
+    {
+      "count": 3,
+      "matters_for_q55": true,
+      "phrase": "renormalization scale",
+      "where": "satir 5543: 'no renormalization scale or MSbar' -> olcegin YOKLUGUNU soyler"
+    }
+  ],
+  "decisive_anchor": {
+    "id": "Q55-S07",
+    "line": 2356,
+    "why": "[lambda_H]=0 satiri: kuartik etkilesim marjinaldir; iki-ilmekte lambda_H kanali acilir, ancak sayisal degeri kanonik metinde YOKTUR."
+  },
+  "entries": [
+    {
+      "id": "Q55-S01",
+      "kind": "psiH_coupling",
+      "line": 2141,
+      "ok": true,
+      "text": "-\\frac{1}{2}g_{\\psi H}\\psi^2 H^\\dagger H,",
+      "tokens": {
+        "g_{\\psi H}": true
+      }
+    },
+    {
+      "id": "Q55-S02",
+      "kind": "osm_definition",
+      "line": 2149,
+      "ok": true,
+      "text": "\\mathcal{O}_{\\rm SM}={}&",
+      "tokens": {
+        "\\mathcal{O}_{\\rm SM}={}": true
+      }
+    },
+    {
+      "id": "Q55-S02b",
+      "kind": "osm_fermion_content",
+      "line": 2150,
+      "ok": true,
+      "text": "\\bar Q_L C_d H d_R",
+      "tokens": {
+        "C_d H d_R": true
+      }
+    },
+    {
+      "id": "Q55-S03",
+      "kind": "psiSM_normalization",
+      "line": 2154,
+      "ok": true,
+      "text": "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}",
+      "tokens": {
+        "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}": true
+      }
+    },
+    {
+      "id": "Q55-S03b",
+      "kind": "psi_over_lambda",
+      "line": 2155,
+      "ok": true,
+      "text": "={}&-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM},",
+      "tokens": {
+        "\\frac{\\psi}{\\Lambda}": true
+      }
+    },
+    {
+      "id": "Q55-S04",
+      "kind": "flavour_matrix_statement",
+      "line": 2157,
+      "ok": true,
+      "text": "where $C_{u,d,e}$ are dimensionless flavour matrices and",
+      "tokens": {
+        "C_{u,d,e}": true,
+        "flavour matrices": true
+      }
+    },
+    {
+      "id": "Q55-S05",
+      "kind": "higgs_potential_lambda",
+      "line": 2250,
+      "ok": true,
+      "text": "V_H(H)=-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2,",
+      "tokens": {
+        "\\lambda_H(H^\\dagger H)^2": true
+      }
+    },
+    {
+      "id": "Q55-S06",
+      "kind": "higgs_quartic_eom",
+      "line": 2115,
+      "ok": true,
+      "text": "-2\\lambda_H(H^\\dagger H)H\\\\",
+      "tokens": {
+        "-2\\lambda_H(H^\\dagger H)H": true
+      }
+    },
+    {
+      "id": "Q55-S07",
+      "kind": "dimension_table_zero",
+      "line": 2356,
+      "ok": true,
+      "text": "=[g_{\\psi H}]=[\\lambda_H]=[Y_f]=[C_f]=[g_s]=[g]=[g']=0\\), and",
+      "tokens": {
+        "[C_f]": true,
+        "[\\lambda_H]": true,
+        "[g_s]": true
+      }
+    },
+    {
+      "id": "Q55-S08",
+      "kind": "yukawa_sector",
+      "line": 2255,
+      "ok": true,
+      "text": "U_{{\\rm SM},Y}=",
+      "tokens": {
+        "U_{{\\rm SM},Y}": true,
+        "Y": true
+      }
+    },
+    {
+      "id": "Q55-S09",
+      "kind": "canonical_dimension_row",
+      "line": 2348,
+      "ok": true,
+      "text": "\\([U_Y]=[\\psi]+[\\mathcal O_{\\rm SM}]-[\\Lambda]=4\\).",
+      "tokens": {
+        "[U_Y]": true
+      }
+    },
+    {
+      "id": "Q55-S10",
+      "kind": "dim5_eft",
+      "line": 2358,
+      "ok": true,
+      "text": "Thus the chiral operator is a dimension-five EFT interaction with",
+      "tokens": {
+        "dimension-five": true
+      }
+    },
+    {
+      "id": "Q55-S11",
+      "kind": "free_parameters",
+      "line": 2361,
+      "ok": true,
+      "text": "remain free parameters; no numerical reheating rate follows until",
+      "tokens": {
+        "free parameters": true
+      }
+    },
+    {
+      "id": "Q55-S12",
+      "kind": "gauge_group",
+      "line": 2193,
+      "ok": true,
+      "text": "We take the gauge group to be",
+      "tokens": {
+        "gauge group": true
+      }
+    },
+    {
+      "id": "Q55-S13",
+      "kind": "scalar_dimreg",
+      "line": 5532,
+      "ok": true,
+      "text": "dimensional regularization with $d=4-\\epsilon$ and $\\epsilon=4-d$,",
+      "tokens": {
+        "d=4-\\epsilon": true
+      }
+    },
+    {
+      "id": "Q55-S14",
+      "kind": "no_msbar_scale",
+      "line": 5543,
+      "ok": true,
+      "text": "$1/\\epsilon$; no renormalization scale or $\\overline{\\mathrm{MS}}$",
+      "tokens": {
+        "no renormalization scale": true
+      }
+    },
+    {
+      "id": "Q55-S15",
+      "kind": "parity_statement",
+      "line": 2181,
+      "ok": true,
+      "text": "dimension-five fermion operator is odd in $\\psi$ and breaks that",
+      "tokens": {
+        "\\psi": true,
+        "odd in": true
+      }
+    },
+    {
+      "id": "Q55-S16",
+      "kind": "psi_eom",
+      "line": 2096,
+      "ok": true,
+      "text": "\\Box\\psi",
+      "tokens": {
+        "\\Box\\psi": true
+      }
+    },
+    {
+      "id": "Q55-S17",
+      "kind": "canonical_dimension_table_header",
+      "line": 2345,
+      "ok": true,
+      "text": "dimensions \\([\\Phi]=[\\psi]=[\\chi]=[\\Phi_{\\rm res}]=[H]=1\\),",
+      "tokens": {
+        "[H]=1": true,
+        "[\\Phi]": true
+      }
+    },
+    {
+      "id": "Q55-S18",
+      "kind": "wilson_matrices_cutoff",
+      "line": 2360,
+      "ok": true,
+      "text": "\\(\\psi\\bar f f\\) Yukawa coupling. Its Wilson matrices and cutoff",
+      "tokens": {
+        "Wilson matrices": true
+      }
+    }
+  ],
+  "interpretation": "Kanonik metin operator karisimi, anormal boyut, evanescent taban, gamma5 semasi, gauge fixing, alan renormalizasyonu ve renormalizasyon olcegi hakkinda HICBIR sey soylemez; bu nedenle Z/gamma/beta kanonik olarak hesaplanamaz.",
+  "missing_tokens": [],
+  "module": "S2 source map",
+  "n_entries": 20,
+  "schema": "ptum.q55/v1.0",
+  "store": {
+    "Q55-S01": {
+      "id": "Q55-S01",
+      "kind": "psiH_coupling",
+      "line": 2141,
+      "ok": true,
+      "text": "-\\frac{1}{2}g_{\\psi H}\\psi^2 H^\\dagger H,",
+      "tokens": {
+        "g_{\\psi H}": true
+      }
+    },
+    "Q55-S02": {
+      "id": "Q55-S02",
+      "kind": "osm_definition",
+      "line": 2149,
+      "ok": true,
+      "text": "\\mathcal{O}_{\\rm SM}={}&",
+      "tokens": {
+        "\\mathcal{O}_{\\rm SM}={}": true
+      }
+    },
+    "Q55-S02b": {
+      "id": "Q55-S02b",
+      "kind": "osm_fermion_content",
+      "line": 2150,
+      "ok": true,
+      "text": "\\bar Q_L C_d H d_R",
+      "tokens": {
+        "C_d H d_R": true
+      }
+    },
+    "Q55-S03": {
+      "id": "Q55-S03",
+      "kind": "psiSM_normalization",
+      "line": 2154,
+      "ok": true,
+      "text": "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}",
+      "tokens": {
+        "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}": true
+      }
+    },
+    "Q55-S03b": {
+      "id": "Q55-S03b",
+      "kind": "psi_over_lambda",
+      "line": 2155,
+      "ok": true,
+      "text": "={}&-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM},",
+      "tokens": {
+        "\\frac{\\psi}{\\Lambda}": true
+      }
+    },
+    "Q55-S04": {
+      "id": "Q55-S04",
+      "kind": "flavour_matrix_statement",
+      "line": 2157,
+      "ok": true,
+      "text": "where $C_{u,d,e}$ are dimensionless flavour matrices and",
+      "tokens": {
+        "C_{u,d,e}": true,
+        "flavour matrices": true
+      }
+    },
+    "Q55-S05": {
+      "id": "Q55-S05",
+      "kind": "higgs_potential_lambda",
+      "line": 2250,
+      "ok": true,
+      "text": "V_H(H)=-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2,",
+      "tokens": {
+        "\\lambda_H(H^\\dagger H)^2": true
+      }
+    },
+    "Q55-S06": {
+      "id": "Q55-S06",
+      "kind": "higgs_quartic_eom",
+      "line": 2115,
+      "ok": true,
+      "text": "-2\\lambda_H(H^\\dagger H)H\\\\",
+      "tokens": {
+        "-2\\lambda_H(H^\\dagger H)H": true
+      }
+    },
+    "Q55-S07": {
+      "id": "Q55-S07",
+      "kind": "dimension_table_zero",
+      "line": 2356,
+      "ok": true,
+      "text": "=[g_{\\psi H}]=[\\lambda_H]=[Y_f]=[C_f]=[g_s]=[g]=[g']=0\\), and",
+      "tokens": {
+        "[C_f]": true,
+        "[\\lambda_H]": true,
+        "[g_s]": true
+      }
+    },
+    "Q55-S08": {
+      "id": "Q55-S08",
+      "kind": "yukawa_sector",
+      "line": 2255,
+      "ok": true,
+      "text": "U_{{\\rm SM},Y}=",
+      "tokens": {
+        "U_{{\\rm SM},Y}": true,
+        "Y": true
+      }
+    },
+    "Q55-S09": {
+      "id": "Q55-S09",
+      "kind": "canonical_dimension_row",
+      "line": 2348,
+      "ok": true,
+      "text": "\\([U_Y]=[\\psi]+[\\mathcal O_{\\rm SM}]-[\\Lambda]=4\\).",
+      "tokens": {
+        "[U_Y]": true
+      }
+    },
+    "Q55-S10": {
+      "id": "Q55-S10",
+      "kind": "dim5_eft",
+      "line": 2358,
+      "ok": true,
+      "text": "Thus the chiral operator is a dimension-five EFT interaction with",
+      "tokens": {
+        "dimension-five": true
+      }
+    },
+    "Q55-S11": {
+      "id": "Q55-S11",
+      "kind": "free_parameters",
+      "line": 2361,
+      "ok": true,
+      "text": "remain free parameters; no numerical reheating rate follows until",
+      "tokens": {
+        "free parameters": true
+      }
+    },
+    "Q55-S12": {
+      "id": "Q55-S12",
+      "kind": "gauge_group",
+      "line": 2193,
+      "ok": true,
+      "text": "We take the gauge group to be",
+      "tokens": {
+        "gauge group": true
+      }
+    },
+    "Q55-S13": {
+      "id": "Q55-S13",
+      "kind": "scalar_dimreg",
+      "line": 5532,
+      "ok": true,
+      "text": "dimensional regularization with $d=4-\\epsilon$ and $\\epsilon=4-d$,",
+      "tokens": {
+        "d=4-\\epsilon": true
+      }
+    },
+    "Q55-S14": {
+      "id": "Q55-S14",
+      "kind": "no_msbar_scale",
+      "line": 5543,
+      "ok": true,
+      "text": "$1/\\epsilon$; no renormalization scale or $\\overline{\\mathrm{MS}}$",
+      "tokens": {
+        "no renormalization scale": true
+      }
+    },
+    "Q55-S15": {
+      "id": "Q55-S15",
+      "kind": "parity_statement",
+      "line": 2181,
+      "ok": true,
+      "text": "dimension-five fermion operator is odd in $\\psi$ and breaks that",
+      "tokens": {
+        "\\psi": true,
+        "odd in": true
+      }
+    },
+    "Q55-S16": {
+      "id": "Q55-S16",
+      "kind": "psi_eom",
+      "line": 2096,
+      "ok": true,
+      "text": "\\Box\\psi",
+      "tokens": {
+        "\\Box\\psi": true
+      }
+    },
+    "Q55-S17": {
+      "id": "Q55-S17",
+      "kind": "canonical_dimension_table_header",
+      "line": 2345,
+      "ok": true,
+      "text": "dimensions \\([\\Phi]=[\\psi]=[\\chi]=[\\Phi_{\\rm res}]=[H]=1\\),",
+      "tokens": {
+        "[H]=1": true,
+        "[\\Phi]": true
+      }
+    },
+    "Q55-S18": {
+      "id": "Q55-S18",
+      "kind": "wilson_matrices_cutoff",
+      "line": 2360,
+      "ok": true,
+      "text": "\\(\\psi\\bar f f\\) Yukawa coupling. Its Wilson matrices and cutoff",
+      "tokens": {
+        "Wilson matrices": true
+      }
+    }
+  },
+  "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}

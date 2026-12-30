@@ -1,0 +1,163 @@
+{
+  "all_loops_two": true,
+  "class_enumeration_caveat": "Bu bir BACAK/DONGU sayimidir: siniflarin her birinin cekilmis bir diyagram olarak GERCEKLESMESI ayrica denetlenmelidir. Hicbir iki-ilmek genligi HESAPLANMADI.",
+  "classes": [
+    {
+      "euler_check": true,
+      "id": "T2-1-2",
+      "lambdaH_channel": true,
+      "lambdaH_channel_note": "lambda_H girisi Higgs oz-etkilesimi kanalini acar",
+      "loops": 2,
+      "n_fermion_propagators": 2,
+      "n_higgs_propagators": 3,
+      "n_insertion": 1,
+      "n_lambdaH": 2,
+      "n_propagators": 5,
+      "n_vertices": 4,
+      "n_yukawa": 1
+    },
+    {
+      "euler_check": true,
+      "id": "T2-3-1",
+      "lambdaH_channel": true,
+      "lambdaH_channel_note": "lambda_H girisi Higgs oz-etkilesimi kanalini acar",
+      "loops": 2,
+      "n_fermion_propagators": 4,
+      "n_higgs_propagators": 2,
+      "n_insertion": 1,
+      "n_lambdaH": 1,
+      "n_propagators": 6,
+      "n_vertices": 5,
+      "n_yukawa": 3
+    },
+    {
+      "euler_check": true,
+      "id": "T2-5-0",
+      "lambdaH_channel": false,
+      "lambdaH_channel_note": "yalnizca Yukawa zinciri; lambda_H YOK",
+      "loops": 2,
+      "n_fermion_propagators": 6,
+      "n_higgs_propagators": 1,
+      "n_insertion": 1,
+      "n_lambdaH": 0,
+      "n_propagators": 7,
+      "n_vertices": 6,
+      "n_yukawa": 5
+    }
+  ],
+  "classes_with_lambdaH": [
+    "T2-1-2",
+    "T2-3-1"
+  ],
+  "counting_rule": "n_f = n_I + n_Y ; n_H = (n_I + n_Y + 4 n_lambdaH - 4)/2 ; L = n_f + n_H - V + 1",
+  "d1_resolved_before_two_loop": true,
+  "external_content": {
+    "higgs": 4,
+    "psi": 1
+  },
+  "feasibility": "TWO_LOOP_NOT_READY",
+  "field_inventory_nulls": 15,
+  "gauge_and_flavour_effects": {
+    "computed": false,
+    "flavour": "iki-ilmekte iz yapisi tr[C_d Y Y^dag Y Y^dag ...] seklinde uzar; yeni indeks kontraksiyonlari gerekir; sayisal deger YOK",
+    "gauge": "iki-ilmekte gauge boson + ghost donguleri girer; gauge fixing parametresi ve ghost sektoru kanonik metinde YOK -> hesaplama yapilamaz"
+  },
+  "insertion": "F_d (tek ekleme)",
+  "missing_inputs": [
+    "lambda_H sayisal degeri (kanonik metinde yok; yalnizca isareti/pozitifligi var)",
+    "g_s, g, g' coupling degerleri (kanonikte yok)",
+    "Y_d sayisal degerleri (kanonikte sembolik)",
+    "g_psiH (kanonikte yok)",
+    "Z_psi, Z_H, Z_Q, Z_d (hesaplanmadi)",
+    "Z_lambdaH ve Z_y (hesaplanmadi)",
+    "mu renormalizasyon olcegi (kanonikte tanimsiz)",
+    "MS-bar operator renormalizasyon semasi (kanonikte yok)",
+    "gauge fixing parametresi ve ghost sektoru (kanonikte yok)",
+    "evanescent/gamma5 semasi (iki-ilmekte ucgensel anomali riski nedeniyle gerekli)"
+  ],
+  "module": "S8 two-loop readiness",
+  "n_classes": 3,
+  "n_missing_inputs": 10,
+  "n_subdivergences": 8,
+  "schema": "ptum.q55/v1.0",
+  "subdivergences": [
+    {
+      "id": "SD1",
+      "mandatory": true,
+      "needs": "Z_psi",
+      "object": "psi oz-enerjisi",
+      "status": "kanonik: g_psiH degeri YOK",
+      "why": "1/eps alt-kutup; alan guclendirmesi gerekir"
+    },
+    {
+      "id": "SD2",
+      "mandatory": true,
+      "needs": "Z_H",
+      "object": "Higgs oz-enerjisi",
+      "status": "kanonik: lambda_H degeri YOK",
+      "why": "lambda_H, y_d, g, g' donguleri; alan guclendirmesi gerekir"
+    },
+    {
+      "id": "SD3",
+      "mandatory": true,
+      "needs": "Z_Q, Z_d",
+      "object": "Q_L ve d_R oz-enerjileri",
+      "status": "kanonik: Yukawa degerleri YOK",
+      "why": "Yukawa ve gauge donguleri"
+    },
+    {
+      "id": "SD4",
+      "mandatory": true,
+      "needs": "Z_y",
+      "object": "Yukawa vertex duzeltmesi",
+      "status": "kanonik: y_d degerleri YOK",
+      "why": "bir-ilmek ucgen; alt-kutup"
+    },
+    {
+      "id": "SD5",
+      "mandatory": true,
+      "needs": "Z_lambdaH",
+      "object": "Higgs 4-nokta (lambda_H kosusu)",
+      "status": "kanonik: lambda_H degeri YOK",
+      "why": "lambda_H^2 dongusu; iki-ilmekte ZORUNLU alt-kutup"
+    },
+    {
+      "id": "SD6",
+      "mandatory": false,
+      "needs": "Z_Fd_A1",
+      "object": "F_d -> A1 bir-ilmek karisimi",
+      "status": "yalnizca KOSULLU BENCHMARK'ta",
+      "why": "Q53/Q54'te hesaplandi (12); iki-ilmekte GIRDI olarak kullanilir"
+    },
+    {
+      "id": "SD7",
+      "mandatory": true,
+      "needs": "Z_A1A1",
+      "object": "A1 diyagonal bir-ilmek",
+      "status": "hesaplanmadi",
+      "why": "psi-H-H Yukawa dongusu; iki-ilmekte alt-kutup"
+    },
+    {
+      "id": "SD8",
+      "mandatory": true,
+      "needs": "Z^(2)",
+      "object": "ortusen (overlapping) iki-ilmek diverjansi",
+      "status": "hesaplanmadi",
+      "why": "1/eps^2 ve logaritmik ortusme; iki-ilmek Z'si gerekir"
+    }
+  ],
+  "subtraction_requirement": {
+    "nested": "alt-kutup x kutup -> 1/eps^2 terimleri; MS'te karsiterimle iptal",
+    "overlapping": "ortusen diverjanslar icin iki-ilmek Z'si (R*) gerekir",
+    "q55_status": "yalnizca GEREKSINIM listelendi; hesaplama YAPILMADI",
+    "renormalization_condition": "Gamma^(2)_R sonlu olmali; 1/eps^2 ve 1/eps katsayilari bir-ilmek Z'lerle TAM olarak iptal edilmeli"
+  },
+  "two_loop_coefficient": null,
+  "two_loop_coefficient_note": "Hicbir iki-ilmek katsayisi ILAN EDILMEZ: alan Z'leri ve lambda_H degeri yok. '0' da yazilmaz - null.",
+  "what_would_unblock": [
+    "lambda_H, g_s, g, g', y_d icin sayisal deger (kanonik veya ilan edilmis benchmark)",
+    "gauge fixing parametresi + ghost sektoru tanimi",
+    "MS-bar operatorel sema + mu degeri",
+    "alan Z'leri icin bir-ilmek hesap (kanonik girdilerle)"
+  ]
+}

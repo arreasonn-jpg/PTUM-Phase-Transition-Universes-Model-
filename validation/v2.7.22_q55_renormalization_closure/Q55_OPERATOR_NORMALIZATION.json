@@ -1,0 +1,262 @@
+{
+  "all_checks_ok": true,
+  "amplitude_to_lagrangian_steps": [
+    "1. Genlik: sirali 8 duzenleme (4 T-tipi + 4 T*-tipi) -> 8 ReT",
+    "2. Renk: diyagram basina bir kez tr_c[delta] = 3 -> x3",
+    "3. SU(2): sum_alpha eps eps = -delta, iki eksi carpisir -> x1",
+    "4. Toplam genlik tensorde: 8 ReT * 3 * 1 = 24 ReT",
+    "5. Operator: d^4 O/dH^4 = 2T -> 24 ReT / 2 = 12 ReT",
+    "6. Lagranjiyen katsayisi: C = 12 Re tr[C_d Y_d^dag Y_d Y_d^dag] (1/Lambda ile)"
+  ],
+  "checks": {
+    "all_index_assignments_distinct": true,
+    "hc_factor_is_two": true,
+    "no_arrangement_double_counted": true,
+    "operator_coefficient_equals_12_ReT": true,
+    "operator_coefficient_equals_tensor_over_2": true,
+    "operator_normalization_factor_is_two": true,
+    "tensor_equals_24_ReT": true
+  },
+  "decomposition": {
+    "after_division": 12,
+    "colour": 3,
+    "dirac": 2,
+    "hc_pair": 2,
+    "operator_normalization": 2,
+    "product": 24,
+    "su2": 1
+  },
+  "derivation_of_the_two_trailing_factors": [
+    {
+      "derivation": "24 duzenlemenin 8'i siralidir (4 T-tipi + 4 T*-tipi). Eslenik ciftler T+T* = 2ReT verir; bu carpan WICK SAYIMINDAN gelmez, h.c. eslenmesinden gelir.",
+      "factor": 2,
+      "independent_check": "conjugation_has_no_fixed_point_on_alternating",
+      "name": "h.c. cifti"
+    },
+    {
+      "derivation": "d^4/dH dH^dag dH dH^dag (H^dag H)^2 = 2T (16 atamada). Genlik tensore orantili oldugundan Lagranjiyen katsayisi = tensorkatsayisi/2.",
+      "factor": 2,
+      "independent_check": "functional_derivative: 16 ayri atama, hepsi factor 2",
+      "name": "operator normalizasyonu"
+    }
+  ],
+  "double_count_guard": {
+    "distinct_sequences": 6,
+    "rule": "her (bacak, sira) cifti bir kez; renk izi ve SU(2) kontraksiyonu diyagram basina bir kez",
+    "unique_arrangements": 24
+  },
+  "functional_derivative": {
+    "T_values": [
+      0,
+      1,
+      2
+    ],
+    "distinct_index_assignments": 16,
+    "factor": 2,
+    "module": "S6a functional derivative",
+    "n_nonzero": 6,
+    "n_rows": 16,
+    "no_double_count": "16 indeks atamasi BIRBIRINDEN FARKLIDIR (distinct_index_assignments = 16)",
+    "operator": "psi (H^dag H)^2",
+    "rows": [
+      {
+        "T": 2,
+        "beta1": 0,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 0,
+        "mixed_fourth_derivative": 4
+      },
+      {
+        "T": 0,
+        "beta1": 0,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 1,
+        "mixed_fourth_derivative": 0
+      },
+      {
+        "T": 0,
+        "beta1": 0,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 0,
+        "mixed_fourth_derivative": 0
+      },
+      {
+        "T": 1,
+        "beta1": 0,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 1,
+        "mixed_fourth_derivative": 2
+      },
+      {
+        "T": 0,
+        "beta1": 0,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 0,
+        "mixed_fourth_derivative": 0
+      },
+      {
+        "T": 0,
+        "beta1": 0,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 1,
+        "mixed_fourth_derivative": 0
+      },
+      {
+        "T": 1,
+        "beta1": 0,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 0,
+        "mixed_fourth_derivative": 2
+      },
+      {
+        "T": 0,
+        "beta1": 0,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 1,
+        "mixed_fourth_derivative": 0
+      },
+      {
+        "T": 0,
+        "beta1": 1,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 0,
+        "mixed_fourth_derivative": 0
+      },
+      {
+        "T": 1,
+        "beta1": 1,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 1,
+        "mixed_fourth_derivative": 2
+      },
+      {
+        "T": 0,
+        "beta1": 1,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 0,
+        "mixed_fourth_derivative": 0
+      },
+      {
+        "T": 0,
+        "beta1": 1,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 0,
+        "gamma4": 1,
+        "mixed_fourth_derivative": 0
+      },
+      {
+        "T": 1,
+        "beta1": 1,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 0,
+        "mixed_fourth_derivative": 2
+      },
+      {
+        "T": 0,
+        "beta1": 1,
+        "beta3": 0,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 1,
+        "mixed_fourth_derivative": 0
+      },
+      {
+        "T": 0,
+        "beta1": 1,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 0,
+        "mixed_fourth_derivative": 0
+      },
+      {
+        "T": 2,
+        "beta1": 1,
+        "beta3": 1,
+        "equals_2T": true,
+        "gamma2": 1,
+        "gamma4": 1,
+        "mixed_fourth_derivative": 4
+      }
+    ],
+    "why": "(H^dag H)^2 = (c1 h1 + c2 h2)^2 aciliminda karisik 4. turev her 16 indeks atamasinda T = delta delta + delta delta verir; katsayi 2T'dir. Genlik tensore orantili oldugundan Lagranjiyen katsayisi = (tensor katsayisi)/2."
+  },
+  "hc_pair": {
+    "a1_sequences": [
+      "CCDD",
+      "CDCD",
+      "CDDC",
+      "DCCD",
+      "DCDC",
+      "DDCC"
+    ],
+    "all_unique": true,
+    "alternating_sequences": [
+      "CDCD",
+      "DCDC"
+    ],
+    "conjugate_pairs": {
+      "CCDD": [
+        "DDCC"
+      ],
+      "CDCD": [
+        "DCDC"
+      ],
+      "CDDC": [
+        "DCCD"
+      ],
+      "DCCD": [
+        "CDDC"
+      ],
+      "DCDC": [
+        "CDCD"
+      ],
+      "DDCC": [
+        "CCDD"
+      ]
+    },
+    "conjugation_has_no_fixed_point_on_alternating": true,
+    "module": "S6b h.c. pair enumeration",
+    "n_a1_content": 24,
+    "n_alternating": 8,
+    "n_arrangements": 24,
+    "n_distinct_sequences": 6,
+    "no_double_count_argument": "24 duzenleme (bacak, sira) ciftleriyle TEKildir; her duzenleme tam olarak bir kez sayilir. h.c. eslesmesi duzenlemeleri COGALTMAZ, yalnizca eslenik desenleri ciftler.",
+    "why_factor_2": "Iki sirali desen (DCDC, CDCD) kompleks eslenik cift olusturur; genlikte T + T* = 2 Re T gelir. Bu '2' bir Wick coklugu DEGIL, h.c. ciftinin Re'ye donusmesidir."
+  },
+  "module": "S6 operator normalization audit",
+  "q54_recorded": {
+    "Re_target_sample0": 46,
+    "all_engines_agree": true,
+    "n_dirac_engines": 3,
+    "operator_coefficient_sample0": 552,
+    "source": "Q54_COMBINATORICS.json (salt okunur)",
+    "tensor_coefficient": 1104
+  },
+  "schema": "ptum.q55/v1.0"
+}

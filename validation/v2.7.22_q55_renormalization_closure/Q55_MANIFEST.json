@@ -1,0 +1,11 @@
+{
+  "module": "S15 manifest",
+  "n_entries": 28,
+  "path": "Q55_SHA256_MANIFEST.txt",
+  "schema": "ptum.q55/v1.0",
+  "verified": {
+    "mismatches": [],
+    "n": 28,
+    "ok": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "conversions": {
+    "Z": "Delta' = 2 Delta",
+    "eps_to_eps_prime": "eps' = 2 eps",
+    "gamma_invariance": "2 p == 2 p",
+    "gamma_rule": "gamma = -2 Delta (E1)  ==  gamma = -Delta' (E2)",
+    "numeric_amplitude_coefficient": "12 (E1) vs 24 (E2) : AYNI FIZIK",
+    "pole": "1/eps = 2/eps'"
+  },
+  "invariance_proved": true,
+  "module": "S5 epsilon conventions",
+  "physical_statement": "Raporlanan 12 ve 24 AYNI fiziksel niceligin iki eps yazimidir; hangi yazimda olundugu her zaman belirtilmelidir.",
+  "schema": "ptum.q55/v1.0",
+  "table": [
+    {
+      "Z_pole_coefficient_Delta": "-1 * p",
+      "amplitude_pole": "-p/eps",
+      "d": "4 - 2 eps",
+      "eps_definition": "eps = (4-d)/2",
+      "final_coefficient": "12/(16 pi^2 eps Lambda)",
+      "gamma": "2 * p",
+      "id": "E1",
+      "loop_pole": "1/eps  (I4 = 1/(16 pi^2 eps))",
+      "rule_to_gamma": "gamma = -2 Delta"
+    },
+    {
+      "Z_pole_coefficient_Delta": "-2 * p  (Delta' = 2 Delta)",
+      "amplitude_pole": "-2p/eps'",
+      "d": "4 - eps'",
+      "eps_definition": "eps' = 4-d = 2 eps",
+      "final_coefficient": "24/(16 pi^2 eps' Lambda)",
+      "gamma": "2 * p",
+      "id": "E2",
+      "loop_pole": "2/eps'  (I4 = 2/(16 pi^2 eps'))",
+      "rule_to_gamma": "gamma = -Delta'"
+    }
+  ],
+  "why": "eps tanimi degisince kutup katsayisi 2 katina cikar; Z'nin 1/eps katsayisi da 2 katina cikar; gamma'ya giden kuraldaki 2 carpani bu nedenle 1 olur. Fiziksel anormal boyut DEGISMEZ."
+}

@@ -1,0 +1,95 @@
+{
+  "components": [
+    {
+      "component": "provenans ve salt-okunurluk",
+      "note": "9 paket manifesti dogrulandi",
+      "score": 1.0,
+      "weight": 0.07
+    },
+    {
+      "component": "kaynak capalari ve yokluk taramasi",
+      "note": "20 capa, 15 ifade",
+      "score": 1.0,
+      "weight": 0.05
+    },
+    {
+      "component": "tanim tablosu (bare/renormalize/Z/gamma/RG)",
+      "note": "9 nesne acikca tanimlandi",
+      "score": 1.0,
+      "weight": 0.07
+    },
+    {
+      "component": "D1: Z-gamma isaret turetimi",
+      "note": "7 adim, tam Fraction cebir",
+      "score": 1.0,
+      "weight": 0.12
+    },
+    {
+      "component": "epsilon konvansiyonu ve degismezlik",
+      "note": "E1/E2 tablosu",
+      "score": 1.0,
+      "weight": 0.08
+    },
+    {
+      "component": "operator normalizasyonu ve h.c. carpani",
+      "note": "2T + 24 duzenleme tekligi",
+      "score": 1.0,
+      "weight": 0.11
+    },
+    {
+      "component": "alan renormalizasyonu envanteri",
+      "note": "15 kalem, hepsi null",
+      "score": 1.0,
+      "weight": 0.07
+    },
+    {
+      "component": "iki-ilmek hazirligi (topoloji + alt-divergence)",
+      "note": "3 sinif, 8 alt-divergence",
+      "score": 1.0,
+      "weight": 0.09
+    },
+    {
+      "component": "uzlastirma (Q53/Q54/Q55)",
+      "note": "13 satir",
+      "score": 1.0,
+      "weight": 0.06
+    },
+    {
+      "component": "kanonik/benchmark ayrimi",
+      "note": "16 renormalizasyon girdisi + 10 varsayim",
+      "score": 1.0,
+      "weight": 0.06
+    },
+    {
+      "component": "sayisal denetimler",
+      "note": "40 kontrol",
+      "score": 1.0,
+      "weight": 0.08
+    },
+    {
+      "component": "test dosyasi ve manifest",
+      "note": "tests/ + manifest",
+      "score": 1.0,
+      "weight": 0.04
+    },
+    {
+      "component": "KANONIK Z/gamma/beta sayisal hesabi",
+      "note": "kanonik girdiler YOK",
+      "score": 0.0,
+      "weight": 0.07
+    },
+    {
+      "component": "iki-ilmek katsayisi (hesaplanmis)",
+      "note": "NOT_READY: lambda_H, gauge, mu, Z'ler yok",
+      "score": 0.0,
+      "weight": 0.03
+    }
+  ],
+  "engineering_maturity_pct": 90.0,
+  "module": "S14 completion",
+  "physics_completion_canonical_pct": 0.0,
+  "physics_note": "Kanonik Z, gamma, beta ve Wilson katsayisi HESAPLANMADIGI icin fiziksel tamamlanma %0.0'dir; kosullu benchmark katsayisi (12) PTUM katsayisi degildir.",
+  "schema": "ptum.q55/v1.0",
+  "warning": "Muhendislik yuzdesi yalnizca test/provenans/kapsam/cebir kalitesini olcer; FIZIKSEL HESABIN YAPILMADIGINI gizlemez.",
+  "weight_sum": 1.0
+}

@@ -1,0 +1,79 @@
+{
+  "all_magnitudes_equal": true,
+  "canonical_pair": {
+    "Delta": "-p  (p = 12 ReT/(16 pi^2 Lambda))",
+    "Z": "1 - (1/eps)(12/16 pi^2) ReT",
+    "direction": "A (O_0 = Z O_R)",
+    "gamma": "+2p = +(24/16 pi^2) Re tr[C_d Y_d^dag Y_d Y_d^dag]",
+    "physical_running": "dlnC_R/dlnmu = +24 ReT/(16 pi^2 Lambda) : katsayi mu ile ARTAR",
+    "rule": "gamma = -2 Delta"
+  },
+  "findings": [
+    {
+      "consequence": "Q53'un (Z=-12/eps, gamma=-24) cifti kendi kuraliyla CELISIR; dogru deger +24.",
+      "id": "F1",
+      "statement": "Turetilmis kural gamma = -2 Delta'dir (yon A) ve bu, Q53 ile Q54'un ILAN ETTIGI kuralin AYNISIDIR; sorun kuralda degil, Q53'un gamma ISARETINDEDIR."
+    },
+    {
+      "consequence": "Q54'un |gamma|=24 sonucu korunur; isaret + olarak sabitlenir.",
+      "id": "F2",
+      "statement": "Q54'un C-a cifti (Z=-12/eps, gamma=+24) turetilmis kuralla TUTARLIDIR ve kanonik cift budur."
+    },
+    {
+      "consequence": "Alternatif konvansiyon olarak da kullanilamaz; yalnizca C-a gecerlidir.",
+      "id": "F3",
+      "statement": "Q54'un C-b cifti (Z=+12/eps, gamma=-24) kendi ilan ettigi kural (gamma=+2 Delta') ile TUTARSIZDIR: +24 beklenirken -24 yazilmistir."
+    },
+    {
+      "consequence": "Q53/Q54 paketleri DEGISTIRILMEZ; duzeltme yalnizca Q55'te kaydedilir.",
+      "id": "F4",
+      "statement": "Fizik DEGISMEZ: |gamma| = 24 ve kosunun yonu tektir; hicbir sayisal katsayi degismez."
+    }
+  ],
+  "inconsistent_pairs": [
+    "D1-Q53",
+    "D1-Q54-Cb"
+  ],
+  "module": "S4b D1 decision",
+  "no_edit_to_prior": true,
+  "rows": [
+    {
+      "Delta_units": -12,
+      "Z_entry": "-(12/16 pi^2 eps) ReT",
+      "consistent": false,
+      "direction": "A",
+      "gamma_expected": 24,
+      "gamma_printed": -24,
+      "id": "D1-Q53",
+      "magnitude_ok": true,
+      "package": "Q53",
+      "rule_applied": "gamma = -2 Delta"
+    },
+    {
+      "Delta_units": -12,
+      "Z_entry": "-(12/16 pi^2 eps) ReT",
+      "consistent": true,
+      "direction": "A",
+      "gamma_expected": 24,
+      "gamma_printed": 24,
+      "id": "D1-Q54-Ca",
+      "magnitude_ok": true,
+      "package": "Q54",
+      "rule_applied": "gamma = -2 Delta"
+    },
+    {
+      "Delta_units": 12,
+      "Z_entry": "+(12/16 pi^2 eps) ReT",
+      "consistent": false,
+      "direction": "B",
+      "gamma_expected": 24,
+      "gamma_printed": -24,
+      "id": "D1-Q54-Cb",
+      "magnitude_ok": true,
+      "package": "Q54",
+      "rule_applied": "gamma = +2 Delta'"
+    }
+  ],
+  "schema": "ptum.q55/v1.0",
+  "verdict": "SIGN_CONVENTION_RECONCILED"
+}

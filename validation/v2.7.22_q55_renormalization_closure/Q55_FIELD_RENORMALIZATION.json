@@ -1,0 +1,252 @@
+{
+  "benchmark_inventory_note": "Kosullu benchmark icin bile alan Z'leri HESAPLANMADI: benchmark varsayimlari yalnizca karisim kanalini sabitler, alan guclendirmesini degil.",
+  "consequence_for_gamma": "Tam gamma = karisim katkisi + alan guclendirme katkilari. Yalnizca karisim katkisi hesaplandigi icin 'tam gamma' ILAN EDILMEZ.",
+  "entries": [
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_psi",
+      "is_zero": false,
+      "name": "psi alan guclendirmesi",
+      "reason": "kanonik: g_psiH degeri YOK",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "g_psiH",
+        "F_d insertion"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_H",
+      "is_zero": false,
+      "name": "Higgs alan guclendirmesi",
+      "reason": "lambda_H ve Yukawa degerleri YOK",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "lambda_H",
+        "y_d",
+        "g",
+        "g'",
+        "g_s"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_Q",
+      "is_zero": false,
+      "name": "Q_L alan guclendirmesi",
+      "reason": "Yukawa degerleri YOK",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "y_u",
+        "y_d",
+        "g_s",
+        "g",
+        "g'"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_d",
+      "is_zero": false,
+      "name": "d_R alan guclendirmesi",
+      "reason": "y_d degerleri YOK",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "y_d",
+        "g_s",
+        "g'"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_u",
+      "is_zero": false,
+      "name": "u_R alan guclendirmesi",
+      "reason": "y_u degerleri YOK",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "y_u",
+        "g_s",
+        "g'"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_l",
+      "is_zero": false,
+      "name": "L ve e_R alan guclendirmesi",
+      "reason": "y_e degerleri YOK",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "y_e",
+        "g",
+        "g'"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_gs",
+      "is_zero": false,
+      "name": "guclu coupling renormalizasyonu",
+      "reason": "g_s degeri YOK",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "g_s"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_g",
+      "is_zero": false,
+      "name": "SU(2) coupling renormalizasyonu",
+      "reason": "g degeri YOK",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "g"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_gp",
+      "is_zero": false,
+      "name": "U(1) coupling renormalizasyonu",
+      "reason": "g' degeri YOK",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "g'"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_lambdaH",
+      "is_zero": false,
+      "name": "Higgs kuartik renormalizasyonu",
+      "reason": "lambda_H sayisal degeri YOK (yalnizca isareti kanonik)",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "lambda_H"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_muH2",
+      "is_zero": false,
+      "name": "Higgs kutle parametresi renormalizasyonu",
+      "reason": "mu_H^2 degeri YOK",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "mu_H^2",
+        "lambda_H"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_A1A1",
+      "is_zero": false,
+      "name": "A1 operatorel DIYAGONAL renormalizasyonu",
+      "reason": "hesaplanmadi: alan Z'leri ve lambda_H olmadan kurulamaz",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "psi",
+        "H",
+        "lambda_H"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_FdFd",
+      "is_zero": false,
+      "name": "F_d operatorunun diyagonal renormalizasyonu",
+      "reason": "hesaplanmadi: y_d degerleri YOK",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "y_d",
+        "g_s"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "Z_Fd_A1",
+      "is_zero": false,
+      "name": "F_d -> A1 karisim girdisi",
+      "reason": "KOSULLU BENCHMARK'ta hesaplandi (12); kanonikte DEGIL",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "y_d",
+        "C_d"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    },
+    {
+      "benchmark_value": null,
+      "canonical_value": null,
+      "id": "mu_scale",
+      "is_zero": false,
+      "name": "renormalizasyon olcegi",
+      "reason": "kanonik metinde TANIMLI DEGIL (main.tex:5543 yalnizca skaler baglam)",
+      "recording_rule": "hesaplanmamis Z elemani 0 olarak KAYDEDILMEZ; null + gerekce yazilir",
+      "required_interactions": [
+        "mu"
+      ],
+      "status": "NOT_COMPUTED",
+      "value": null
+    }
+  ],
+  "missing_inputs_for_field_renorm": [
+    "C_d matris degerleri (kanonikte yok)",
+    "Y_d degerleri (kanonikte sembolik)",
+    "lambda_H sayisal degeri (kanonikte yok)",
+    "g_s, g, g' (kanonikte yok)",
+    "g_psiH (kanonikte yok)",
+    "Lambda (kanonikte serbest parametre)",
+    "mu (kanonikte tanimsiz)",
+    "MS-bar alan renormalizasyon semasi (kanonikte yok)"
+  ],
+  "module": "S7 field renormalization inventory",
+  "n_computed": 0,
+  "n_entries": 15,
+  "n_null": 15,
+  "no_zero_substitution": true,
+  "schema": "ptum.q55/v1.0"
+}

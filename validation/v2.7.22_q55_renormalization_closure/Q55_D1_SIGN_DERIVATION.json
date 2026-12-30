@@ -1,0 +1,75 @@
+{
+  "Z_direction_A": {
+    "Delta": "-1",
+    "Z": "1 + -1*p*eps^-1",
+    "gamma_coefficient_of_p": "2",
+    "relation": "O_0 = Z O_R",
+    "rule": "gamma = -2 Delta"
+  },
+  "Z_direction_B": {
+    "Delta_prime": "1",
+    "gamma_coefficient_of_p": "2",
+    "relation": "O_R = Z' O_0",
+    "rule": "gamma = +2 Delta'"
+  },
+  "bare_vertex": "1 + -1*p*L + -1*p*eps^-1",
+  "directions_equivalent": true,
+  "equivalence_argument": "Yon A ve B AYNI renormalize operatoru tanimlar (Z' = Z^-1); fiziksel kosu tek ve aynidir (gamma = 2p). Iki yazim arasinda Delta isareti VE kuralin isareti BIRLIKTE doner.",
+  "gamma_R_spurious_p1_pole": false,
+  "gamma_phys_from_mu_independence": "2",
+  "module": "S4 D1 sign derivation",
+  "residual_L1_note": "L^1 kalintisi 0 (p^1 eps^0 L^1 bileseni); bu kirpilmada tutarlidir - tek-ilmek duyarliligi p^1'de kapanir.",
+  "schema": "ptum.q55/v1.0",
+  "steps": [
+    {
+      "claim": "Bare 1PI vertexi Q54 S10'dan alinir",
+      "expression": "1 + -1*p*L + -1*p*eps^-1",
+      "note": "kutup katsayisi NEGATIF: p_sign = -1",
+      "source": "Q54 S10: M|pole = -(1/Lambda)(1/16pi^2 eps) 12 ReT psi(H^dag H)^2",
+      "step": 1
+    },
+    {
+      "claim": "Z, kutbu iptal edecek sekilde TURETILIR (varsayilmaz)",
+      "expression": "Z = 1 + Delta/eps, Delta = -p",
+      "note": "Delta = -1 (p biriminde)",
+      "source": "Gamma_R = Z^-1 Gamma_0 kutupsuz olmali",
+      "step": 2
+    },
+    {
+      "claim": "Z^-1 Gamma_0 carpimi 1/eps kutbunu iptal eder",
+      "expression": "1 + -1*p*L",
+      "note": "kalan 1/eps kutbu yalnizca O(p^2): iki-ilmek Z'si gerekir",
+      "source": "tam Fraction seri cebiri",
+      "step": 3
+    },
+    {
+      "claim": "mu-turevi: L = ln(mu^2/Delta), dL/dlnmu = 2",
+      "expression": "d/dlnmu (1 - p L) = -2 p",
+      "note": "bare niceligin mu-bagimsizligi kullanilir",
+      "source": "dmu() operatoru",
+      "step": 4
+    },
+    {
+      "claim": "d/dlnmu (C_R Gamma_R) = 0 denklemi g'yi belirler",
+      "expression": "C_R = 1 + g L  ->  g = p",
+      "note": "g = 1 * p",
+      "source": "solve_running(): L^0 katsayisi",
+      "step": 5
+    },
+    {
+      "claim": "fiziksel kosu katsayisi",
+      "expression": "gamma_phys = dlnC_R/dlnmu = 2g = 2p",
+      "note": "gamma_phys = 2 * p",
+      "source": "S3 D-ADM tanimi",
+      "step": 6
+    },
+    {
+      "claim": "Delta ile iliski (TURETILMIS kural)",
+      "expression": "gamma = -2 Delta   [yon A]",
+      "note": "bu iliski VARSAYILMADI; yukaridaki adimlardan cikti",
+      "source": "Delta = -p ve gamma = 2p",
+      "step": 7
+    }
+  ],
+  "truncation_declared": "yalnizca p^0 ve p^1 terimleri tutuldu (tek-ilmek duyarliligi)"
+}

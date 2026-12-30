@@ -1,0 +1,78 @@
+{
+  "declared_conventions": {
+    "eps_canonical": "d = 4 - 2 eps, eps = (4-d)/2",
+    "gamma_definition": "gamma_O = d ln C_R / d ln mu",
+    "rg_direction": "dC_R/dln mu = +gamma_O C_R",
+    "sign_rule_derived": "gamma_O = -2 Delta  (yon A icin; TURETILIR, varsayilmaz)",
+    "z_direction_canonical": "O_0 = Z_O O_R (Delta = 1/eps katsayisi)"
+  },
+  "definitions": [
+    {
+      "definition": "d=4 dim-reg'de tanimli, mu'ya bagimli OLMAYAN operator",
+      "id": "D-OP-BARE",
+      "mu_dependence": "yok",
+      "object": "bare operator",
+      "symbol": "O_0 = psi (H^dag H)^2"
+    },
+    {
+      "definition": "MS/M S-bar altinda sonlu matris elemanlari veren operator",
+      "id": "D-OP-REN",
+      "mu_dependence": "var (anormal boyut ile)",
+      "object": "renormalize operator",
+      "symbol": "O_R(mu)"
+    },
+    {
+      "definition": "Z_O = 1 + Delta/eps + ... ; Delta kutup katsayisidir",
+      "id": "D-Z-DIR-A",
+      "mu_dependence": "Z_O renormalize katsayi uzerinden mu'ya baglidir",
+      "object": "Z yonu (Q55 kanonik)",
+      "symbol": "O_0 = Z_O O_R"
+    },
+    {
+      "definition": "Z'_O = Z_O^{-1} = 1 + Delta'/eps + ... ; Delta' = -Delta (tek ilmek)",
+      "id": "D-Z-DIR-B",
+      "mu_dependence": "ayni fizik, ters yazim",
+      "object": "Z yonu (alternatif)",
+      "symbol": "O_R = Z'_O O_0"
+    },
+    {
+      "definition": "Lagranjiyen L = C_0 O_0 ; mu'dan BAGIMSIZ (tanim geregi)",
+      "id": "D-WILSON-BARE",
+      "mu_dependence": "yok",
+      "object": "bare Wilson katsayisi",
+      "symbol": "C_0"
+    },
+    {
+      "definition": "L = C_0 O_0 = C_R O_R ile TANIMLANIR -> C_R = C_0 O_0/O_R",
+      "id": "D-WILSON-REN",
+      "mu_dependence": "var",
+      "object": "renormalize Wilson katsayisi",
+      "symbol": "C_R(mu)"
+    },
+    {
+      "definition": "gamma_O = d ln C_R / d ln mu (Q55'te bu tanim SABITLENIR)",
+      "id": "D-ADM",
+      "mu_dependence": "-",
+      "object": "anormal boyut",
+      "symbol": "gamma_O"
+    },
+    {
+      "definition": "tek operatorlu sektorde; karisim matrisi icin gamma matrisi",
+      "id": "D-RG",
+      "mu_dependence": "-",
+      "object": "Wilson RG denklemi",
+      "symbol": "dC_R/d ln mu = gamma_O C_R (+ karisim terimleri)"
+    },
+    {
+      "definition": "bare katsayilar mu-bagimsizdir; renormalize katsayilar Z matrisiyle karisir",
+      "id": "D-MIXING",
+      "mu_dependence": "-",
+      "object": "karisim",
+      "symbol": "C_i^0 = C_j (Z^{-1})_{ji}"
+    }
+  ],
+  "module": "S3 definitions",
+  "n_definitions": 9,
+  "note": "Bu tanimlar KEYFI degildir: Z yonu ve gamma tanimi secildikten sonra gamma ile Delta arasindaki isaret iliskisi TURETILIR (S4).",
+  "schema": "ptum.q55/v1.0"
+}

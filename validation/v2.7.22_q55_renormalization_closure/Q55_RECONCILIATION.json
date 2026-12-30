@@ -1,0 +1,124 @@
+{
+  "d1_consistent_pairs": [
+    "D1-Q54-Ca"
+  ],
+  "d1_inconsistent_pairs": [
+    "D1-Q53",
+    "D1-Q54-Cb"
+  ],
+  "d1_verdict": "SIGN_CONVENTION_RECONCILED",
+  "epsilon_invariance": true,
+  "module": "S9 reconciliation",
+  "n_agree": 12,
+  "n_rows": 13,
+  "no_silent_fix": "Q53/Q54 paketlerinde HICBIR dosya degistirilmedi; hicbir sayi sessizce duzeltilmedi. Tum farklar bu pakette ACIKCA kaydedildi.",
+  "opnorm_checks_ok": true,
+  "prior_packages_untouched": true,
+  "rows": [
+    {
+      "Q53": "12",
+      "Q54": "12",
+      "Q55": "12",
+      "agree": true,
+      "note": "Q54 bagimsiz olarak dogruladi (3 Dirac motoru)",
+      "quantity": "kutup katsayisi (birim katsayi)"
+    },
+    {
+      "Q53": "psi (H^dag H)^2",
+      "Q54": "psi (H^dag H)^2",
+      "Q55": "psi (H^dag H)^2",
+      "agree": true,
+      "note": "-",
+      "quantity": "operator"
+    },
+    {
+      "Q53": "Re tr[C_d Y_d^dag Y_d Y_d^dag]",
+      "Q54": "Re tr[C_d Y_d^dag Y_d Y_d^dag]",
+      "Q55": "Re tr[C_d Y_d^dag Y_d Y_d^dag]",
+      "agree": true,
+      "note": "Q54: 48 bagimsiz kontrolde dogrulandi",
+      "quantity": "flavour yapisi"
+    },
+    {
+      "Q53": "-(12/16pi^2 eps) ReT",
+      "Q54": "C-a: -(12/16pi^2 eps) ReT | C-b: +(...)",
+      "Q55": "C-a kanonik: -(12/16pi^2 eps) ReT",
+      "agree": true,
+      "note": "Q55: yon A + turetilmis kural",
+      "quantity": "Z girdisi (yon A)"
+    },
+    {
+      "Q53": "-24",
+      "Q54": "C-a: +24 | C-b: -24",
+      "Q55": "kanonik +24",
+      "agree": false,
+      "note": "D1: |gamma|=24 her yerde; isaret Q55'te + olarak sabitlendi",
+      "quantity": "gamma degeri"
+    },
+    {
+      "Q53": "gamma = -2 Delta",
+      "Q54": "gamma = -2 Delta (C-a) / +2 Delta' (C-b)",
+      "Q55": "gamma = -2 Delta (yon A) -- TURETILDI",
+      "agree": true,
+      "note": "kural ayni; sorun yalnizca Q53'un isaretinde ve Q54 C-b'nin ic tutarsizliginda",
+      "quantity": "gamma kurali"
+    },
+    {
+      "Q53": "d = 4-2eps",
+      "Q54": "d = 4-2eps (tablo: 12 vs 24)",
+      "Q55": "d = 4-2eps kanonik; d = 4-eps' donusumu kanitlandi",
+      "agree": true,
+      "note": "-",
+      "quantity": "epsilon konvansiyonu"
+    },
+    {
+      "Q53": "raporlanmiyor",
+      "Q54": "24 = 2*3*1*2*2 -> 12",
+      "Q55": "iki son carpan BAGIMSIZ turetildi",
+      "agree": true,
+      "note": "h.c. cifti (2) + fonksiyonel turev (2); cift sayim yok",
+      "quantity": "operator normalizasyonu (24 -> 12)"
+    },
+    {
+      "Q53": "hesaplanmadi",
+      "Q54": "hesaplanmadi",
+      "Q55": "envanter: 15 kalem, hepsi null",
+      "agree": true,
+      "note": "0 yazilmadi",
+      "quantity": "alan renormalizasyonu"
+    },
+    {
+      "Q53": "turetIlmedi",
+      "Q54": "turetIlmedi",
+      "Q55": "turetIlmedi (lambda_H, mu, alan Z'leri yok)",
+      "agree": true,
+      "note": "-",
+      "quantity": "beta fonksiyonu"
+    },
+    {
+      "Q53": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+      "Q54": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+      "Q55": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+      "agree": true,
+      "note": "degismedi",
+      "quantity": "kanonik karar"
+    },
+    {
+      "Q53": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO",
+      "Q54": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO",
+      "Q55": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO + renormalizasyon kapanisi (kosullu)",
+      "agree": true,
+      "note": "kapanis KOSULLU; kanonik degil",
+      "quantity": "benchmark karar"
+    },
+    {
+      "Q53": "0.0",
+      "Q54": "0.0",
+      "Q55": "0.0",
+      "agree": true,
+      "note": "kanonik Z/gamma/beta hesaplanmadi",
+      "quantity": "fiziksel tamamlanma"
+    }
+  ],
+  "schema": "ptum.q55/v1.0"
+}

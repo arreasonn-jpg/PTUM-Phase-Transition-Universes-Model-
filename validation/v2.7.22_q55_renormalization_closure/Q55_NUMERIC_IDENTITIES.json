@@ -1,0 +1,250 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "desc": "provenans: Q47-Q54 manifestleri dogrulandi",
+      "detail": "9 paket",
+      "id": "N0",
+      "ok": true
+    },
+    {
+      "desc": "main.tex sha256 kayitli ve paket ici tutarli",
+      "detail": "",
+      "id": "N1",
+      "ok": true
+    },
+    {
+      "desc": "kaynak capalari: 20/20 token bulundu",
+      "detail": "[]",
+      "id": "N2",
+      "ok": true
+    },
+    {
+      "desc": "yokluk taramasi: 12 ifade, hepsi 0 isabet",
+      "detail": "[]",
+      "id": "N3",
+      "ok": true
+    },
+    {
+      "desc": "tanim tablosu: 9 nesne, hepsi tek anlamli",
+      "detail": "",
+      "id": "N4",
+      "ok": true
+    },
+    {
+      "desc": "Z yonu ve gamma tanimi ACIKCA beyan edildi",
+      "detail": "",
+      "id": "N5",
+      "ok": true
+    },
+    {
+      "desc": "D1 turetimi 7 adimda tamamlandi",
+      "detail": "",
+      "id": "N6",
+      "ok": true
+    },
+    {
+      "desc": "Delta = -p (Z = 1 - p/eps) turetildi",
+      "detail": "-1",
+      "id": "N7",
+      "ok": true
+    },
+    {
+      "desc": "gamma_phys = 2p (mu-bagimsizliktan)",
+      "detail": "",
+      "id": "N8",
+      "ok": true
+    },
+    {
+      "desc": "turetilmis kural gamma = -2 Delta ile tutarli",
+      "detail": "",
+      "id": "N9",
+      "ok": true
+    },
+    {
+      "desc": "alternatif Z yonu ayni fiziksel gamma'yi verir",
+      "detail": "",
+      "id": "N10",
+      "ok": true
+    },
+    {
+      "desc": "Gamma_R'de p^1 mertebesinde artik kutup YOK",
+      "detail": "",
+      "id": "N11",
+      "ok": true
+    },
+    {
+      "desc": "D1 karari: SIGN_CONVENTION_RECONCILED",
+      "detail": "",
+      "id": "N12",
+      "ok": true
+    },
+    {
+      "desc": "D1: tum |gamma| degerleri 24",
+      "detail": "",
+      "id": "N13",
+      "ok": true
+    },
+    {
+      "desc": "D1: Q53 cifti tutarsiz, Q54 C-a tutarli, C-b tutarsiz",
+      "detail": "['D1-Q53', 'D1-Q54-Cb']",
+      "id": "N14",
+      "ok": true
+    },
+    {
+      "desc": "epsilon: d=4-2eps kutbu 1/eps",
+      "detail": "",
+      "id": "N15",
+      "ok": true
+    },
+    {
+      "desc": "epsilon: d=4-eps' kutbu 2/eps'",
+      "detail": "",
+      "id": "N16",
+      "ok": true
+    },
+    {
+      "desc": "epsilon: Delta' = 2 Delta",
+      "detail": "-2 * p  (Delta' = 2 Delta)",
+      "id": "N17",
+      "ok": true
+    },
+    {
+      "desc": "epsilon: fiziksel gamma degismez",
+      "detail": "",
+      "id": "N18",
+      "ok": true
+    },
+    {
+      "desc": "epsilon: sayisal katsayi 12 (E1) vs 24 (E2) AYNI fizik",
+      "detail": "",
+      "id": "N19",
+      "ok": true
+    },
+    {
+      "desc": "operator normalizasyonu: d^4(H^dag H)^2 = 2T (16 atama)",
+      "detail": "",
+      "id": "N20",
+      "ok": true
+    },
+    {
+      "desc": "h.c. carpani: sirali desenler cift olusturur, sabit nokta yok",
+      "detail": "",
+      "id": "N21",
+      "ok": true
+    },
+    {
+      "desc": "24 duzenleme TEKildir (cift sayim yok)",
+      "detail": "",
+      "id": "N22",
+      "ok": true
+    },
+    {
+      "desc": "tensordeki oran 1104 = 24 ReT; operator katsayisi 552 = 12 ReT",
+      "detail": "",
+      "id": "N23",
+      "ok": true
+    },
+    {
+      "desc": "operator normalizasyon denetimlerinin hepsi gecti",
+      "detail": "",
+      "id": "N24",
+      "ok": true
+    },
+    {
+      "desc": "alan envanteri: hesaplanmamis eleman SIFIR yazilmadi",
+      "detail": "15/15 null",
+      "id": "N25",
+      "ok": true
+    },
+    {
+      "desc": "iki-ilmek sinif sayimi: 3 sinif, hepsi L=2",
+      "detail": "['T2-1-2', 'T2-3-1', 'T2-5-0']",
+      "id": "N26",
+      "ok": true
+    },
+    {
+      "desc": "iki-ilmek: lambda_H kanali en az bir sinifta var",
+      "detail": "['T2-1-2', 'T2-3-1']",
+      "id": "N27",
+      "ok": true
+    },
+    {
+      "desc": "iki-ilmek katsayisi ILAN EDILMEDI (null)",
+      "detail": "",
+      "id": "N28",
+      "ok": true
+    },
+    {
+      "desc": "iki-ilmek fizibilitesi: NOT_READY",
+      "detail": "",
+      "id": "N29",
+      "ok": true
+    },
+    {
+      "desc": "alt-divergence envanteri 8 kalem, hepsi gerekce ile",
+      "detail": "",
+      "id": "N30",
+      "ok": true
+    },
+    {
+      "desc": "uzlastirma: 13 satirin 12'si uyumlu (tek fark D1 isareti)",
+      "detail": "12",
+      "id": "N31",
+      "ok": true
+    },
+    {
+      "desc": "kanonik karar degismedi",
+      "detail": "",
+      "id": "N32",
+      "ok": true
+    },
+    {
+      "desc": "benchmark karari kosullu ve kanonik sayilmiyor",
+      "detail": "",
+      "id": "N33",
+      "ok": true
+    },
+    {
+      "desc": "fiziksel tamamlanma %0.0",
+      "detail": "",
+      "id": "N34",
+      "ok": true
+    },
+    {
+      "desc": "degismezler: kapi/PR/stage durumlari korundu",
+      "detail": "",
+      "id": "N35",
+      "ok": true
+    },
+    {
+      "desc": "sayisal atama yasagi: PTUM icin 0 atama",
+      "detail": "",
+      "id": "N36",
+      "ok": true
+    },
+    {
+      "desc": "Q53/Q54 paketleri degistirilmedi",
+      "detail": "",
+      "id": "N37",
+      "ok": true
+    },
+    {
+      "desc": "hicbir birlestirme yapilmadi",
+      "detail": "",
+      "id": "N38",
+      "ok": true
+    },
+    {
+      "desc": "kod ASCII-only",
+      "detail": "",
+      "id": "N39",
+      "ok": true
+    }
+  ],
+  "failing": [],
+  "module": "S11 numeric identities",
+  "n_checks": 40,
+  "n_failed": 0,
+  "schema": "ptum.q55/v1.0"
+}

@@ -1,0 +1,44 @@
+{
+  "benchmark_is_ptum_result": false,
+  "module": "S16 main",
+  "next_question": "Q56-CANONICAL-SCHEME-AND-FIELD-RENORMALIZATION",
+  "next_question_note": "Iki-ilmek hesabina gecmeden ONCE kanonik sema (MS-bar + gamma5 recetesi + mu) ve alan Z'leri icin girdi tanimlanmalidir.",
+  "numeric_coefficients_for_ptum": 0,
+  "q53_package_modified": false,
+  "q54_package_modified": false,
+  "read_only_prior_packages": true,
+  "schema": "ptum.q55/v1.0",
+  "sections": {
+    "benchmark_verdict": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO",
+    "canonical_pair": {
+      "Delta": "-p  (p = 12 ReT/(16 pi^2 Lambda))",
+      "Z": "1 - (1/eps)(12/16 pi^2) ReT",
+      "direction": "A (O_0 = Z O_R)",
+      "gamma": "+2p = +(24/16 pi^2) Re tr[C_d Y_d^dag Y_d Y_d^dag]",
+      "physical_running": "dlnC_R/dlnmu = +24 ReT/(16 pi^2 Lambda) : katsayi mu ile ARTAR",
+      "rule": "gamma = -2 Delta"
+    },
+    "canonical_verdict": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+    "checks_passed": true,
+    "d1_verdict": "SIGN_CONVENTION_RECONCILED",
+    "engineering_maturity_pct": 90.0,
+    "epsilon_invariance": true,
+    "field_entries_null": 15,
+    "gamma_canonical": "+24 ReT/(16 pi^2 Lambda)",
+    "n_benchmark_assumptions": 10,
+    "n_checks": 40,
+    "n_renorm_inputs": 16,
+    "n_unresolved": 2,
+    "one_loop_closure": "CLOSED_CONDITIONALLY",
+    "operator_normalization_ok": true,
+    "physics_completion_pct": 0.0,
+    "two_loop_classes": [
+      "T2-1-2",
+      "T2-3-1",
+      "T2-5-0"
+    ],
+    "two_loop_coefficient": null,
+    "two_loop_verdict": "TWO_LOOP_NOT_READY"
+  },
+  "title": "Q55 bir-ilmek renormalizasyon kapanisi ve iki-ilmek hazirligi"
+}
