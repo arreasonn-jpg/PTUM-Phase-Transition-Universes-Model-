@@ -1,0 +1,77 @@
+{
+  "conclusion": "Iki konvansiyon AYNI toplam enerji ve AYNI toplam basinci verir; yalnizca SEKTORLER ARASINDAKI bolusme farklidir. Q57'nin Q_psi^0 = -Q_Phi^0 ifadesi yalnizca konvansiyon B'de gecerlidir.",
+  "convention_A": {
+    "name": "SEPARABLE (etkilesim enerjisi ayri tutulur)",
+    "p_total": "p_Phi + p_psi - U_Phi_psi",
+    "rho_Phi": "Phi_dot^2/2 + V_eff(Phi)",
+    "rho_psi": "psi_dot^2/2 + V_psi(psi),  V_psi = -m_psi^2 psi^2/2 + lambda_psi psi^4/4",
+    "rho_total": "rho_Phi + rho_psi + U_Phi_psi",
+    "sources": "Q_Phi = -dU/dPhi Phi_dot ; Q_psi^A = -dU/dpsi psi_dot",
+    "sum_sources": "Q_Phi + Q_psi^A = -dU/dt  (antisimetrik DEGIL)"
+  },
+  "convention_B": {
+    "name": "EFFECTIVE-MASS (Q57'nin kullandigi; U, psi sektorune dahil edilir)",
+    "p_total": "p_Phi + p_psi",
+    "rho_Phi": "Phi_dot^2/2 + V_eff(Phi)",
+    "rho_psi": "psi_dot^2/2 + m_eff^2(Phi) psi^2/2 + lambda_psi psi^4/4",
+    "rho_total": "rho_Phi + rho_psi (ayri U terimi YOK)",
+    "sources": "Q_Phi = -dU/dPhi Phi_dot ; Q_psi^B = +2 c Phi psi^2 Phi_dot = -Q_Phi",
+    "sum_sources": "Q_Phi + Q_psi^B = 0 (antisimetrik)"
+  },
+  "identity_between_conventions": "Q_psi^B - Q_psi^A = dU/dt ; rho_psi^B = rho_psi^A + U",
+  "module": "S2 energy split conventions",
+  "sample_state": {
+    "Phi": 1e+18,
+    "Phi_dot": -1e+60,
+    "Q_Phi": 6.935971982637801e+91,
+    "Q_psi_A": -1.0403957973956703e+88,
+    "Q_psi_B": -6.935971982637801e+91,
+    "dU_dt": -6.934931586840407e+91,
+    "identity_residual": 1.4474011154664524e+76,
+    "psi": 2000000000000.0,
+    "psi_dot": 3e+50
+  },
+  "schema": "ptum.q571/v1.0",
+  "source_terms_dimensional": {
+    "Q_Phi": "-2 c Phi psi^2 Phi_dot = -(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot",
+    "Q_psi_A": "-2 c Phi^2 psi psi_dot",
+    "Q_psi_B": "+2 c Phi psi^2 Phi_dot = +(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot",
+    "dU_dt": "2 c (Phi Phi_dot psi^2 + Phi^2 psi psi_dot)"
+  },
+  "test_states": [
+    {
+      "Phi": 1e+18,
+      "Phi_dot": -1e+60,
+      "p_tot_A": 4.999999999999999e+119,
+      "p_tot_B": 4.999999999999999e+119,
+      "psi": 2000000000000.0,
+      "psi_dot": 3e+50,
+      "rho_tot_A": 4.999999999999999e+119,
+      "rho_tot_B": 4.999999999999999e+119
+    },
+    {
+      "Phi": 2.4e+18,
+      "Phi_dot": 4e+29,
+      "p_tot_A": 2.0000000000000004e+100,
+      "p_tot_B": 2.0000000000000004e+100,
+      "psi": 1000000000000.0,
+      "psi_dot": -2e+50,
+      "rho_tot_A": 2.0000000000000004e+100,
+      "rho_tot_B": 2.0000000000000004e+100
+    },
+    {
+      "Phi": 1e+17,
+      "Phi_dot": -3e+29,
+      "p_tot_A": 5e+101,
+      "p_tot_B": 5e+101,
+      "psi": 5000000000000.0,
+      "psi_dot": 1e+51,
+      "rho_tot_A": 5e+101,
+      "rho_tot_B": 5e+101
+    }
+  ],
+  "totals_agree": {
+    "p_tot_max_rel_diff": 0.0,
+    "rho_tot_max_rel_diff": 0.0
+  }
+}

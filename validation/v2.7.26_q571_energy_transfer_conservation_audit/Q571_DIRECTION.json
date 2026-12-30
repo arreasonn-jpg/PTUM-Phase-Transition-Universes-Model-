@@ -1,0 +1,87 @@
+{
+  "cases": [
+    {
+      "Phi": 1e+18,
+      "Phi_dot": -1e+57,
+      "Phi_gains": true,
+      "Q_Phi": 6.935971982637802e+88,
+      "Q_psi_A": -3.4679859913189014e+87,
+      "Q_psi_B": -6.935971982637802e+88,
+      "case": "kanonik yokus (Phi>0, Phi_dot<0)",
+      "conventions_agree_on_psi_sign": true,
+      "dU_dt": -6.589173383505912e+88,
+      "psi": 2000000000000.0,
+      "psi_A_loses": true,
+      "psi_B_loses": true,
+      "psi_dot": 1e+50
+    },
+    {
+      "Phi": 1e+18,
+      "Phi_dot": -1e+57,
+      "Phi_gains": true,
+      "Q_Phi": 6.935971982637802e+88,
+      "Q_psi_A": 3.4679859913189014e+87,
+      "Q_psi_B": -6.935971982637802e+88,
+      "case": "kanonik yokus, psi ice dogru",
+      "conventions_agree_on_psi_sign": false,
+      "dU_dt": -7.282770581769692e+88,
+      "psi": 2000000000000.0,
+      "psi_A_loses": false,
+      "psi_B_loses": true,
+      "psi_dot": -1e+50
+    },
+    {
+      "Phi": 1e+18,
+      "Phi_dot": 1e+57,
+      "Phi_gains": false,
+      "Q_Phi": -6.935971982637802e+88,
+      "Q_psi_A": -3.4679859913189014e+87,
+      "Q_psi_B": 6.935971982637802e+88,
+      "case": "fuel tirmaniyor (Phi_dot>0)",
+      "conventions_agree_on_psi_sign": false,
+      "dU_dt": 7.282770581769692e+88,
+      "psi": 2000000000000.0,
+      "psi_A_loses": true,
+      "psi_B_loses": false,
+      "psi_dot": 1e+50
+    },
+    {
+      "Phi": -1e+18,
+      "Phi_dot": -1e+57,
+      "Phi_gains": false,
+      "Q_Phi": -6.935971982637802e+88,
+      "Q_psi_A": -3.4679859913189014e+87,
+      "Q_psi_B": 6.935971982637802e+88,
+      "case": "Phi<0, Phi_dot<0",
+      "conventions_agree_on_psi_sign": false,
+      "dU_dt": 7.282770581769692e+88,
+      "psi": 2000000000000.0,
+      "psi_A_loses": true,
+      "psi_B_loses": false,
+      "psi_dot": 1e+50
+    }
+  ],
+  "convention_dependence": "psi sektorunun kazandigi/kaybettigi enerji isareti iki konvansiyonda HER ZAMAN ayni degildir; yon iddiasi konvansiyon belirtilmeden yapilamaz",
+  "module": "S4 transfer direction reassessment",
+  "prior_package_decision": "CANONICAL_TRANSFER_EXISTS_BUT_INSUFFICIENT",
+  "psi_zero_submanifold": {
+    "all_zero": true,
+    "source": "main.tex:720 (zero-field exact solution)",
+    "statement": "psi=0 => dV_act/dpsi=0 => psi(t)=0 => Q_psi^0=0 ve Phi capraz terimi=0",
+    "values": [
+      0.0,
+      -0.0,
+      -0.0,
+      -0.0
+    ]
+  },
+  "q57_direction_statement": "Kanonik yokus boyunca (Phi>0, Phi_dot<0) isaret NEGATIFTIR: psi sektoru enerji kaybeder; psi'ye pozitif aktarim olarak sunulamaz (main.tex:2688-2691).",
+  "schema": "ptum.q571/v1.0",
+  "sign_rule": {
+    "Q_Phi": "-2 c Phi psi^2 Phi_dot ; sign = -sign(Phi Phi_dot)",
+    "Q_psi_A": "-2 c Phi^2 psi psi_dot ; sign = -sign(psi psi_dot)",
+    "Q_psi_B": "+2 c Phi psi^2 Phi_dot ; sign = +sign(Phi Phi_dot)",
+    "conclusion_A": "kanonik yokus: Q_Phi>0, fakat Q_psi^A isareti psi psi_dot'a baglidir",
+    "conclusion_B": "kanonik yokus (Phi>0, Phi_dot<0): Q_Phi>0, Q_psi^B<0 => psi -> Phi"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "damping_formula": "3 H_c/(2 mu), H_c = sqrt(1.5)*sqrt(V_c/(3 M_Pl^2)) (QFA/Q57 ile ayni)",
+  "damping_recomputed": 4.285825362442728,
+  "damping_recomputed_endpoint_rounding": 4.2858250066889365,
+  "module": "S7 QFA impact assessment",
+  "qfa_decision": "THRESHOLD_DYNAMICS_SUPPRESSES_QUARTIC_ACTIVATION",
+  "reasoning": "Q57.1 yalnizca enerji bolusturme konvansiyonunu ve kaynak terim kimligini denetler. Hareket denklemleri (ve dolayisiyla H, R4, tarama) DEGISMEZ. Bu nedenle QFA'nin Hubble damping, dogal IC ve yuksek olcekli tarama bulgulari aynen korunur.",
+  "rows": [
+    {
+      "changed_by_q571": false,
+      "item": "Hubble damping 3H_c/(2 mu)",
+      "qfa_recorded": "4.2858",
+      "recomputed": 4.285825362442728,
+      "recomputed_endpoint_rounding": 4.2858250066889365
+    },
+    {
+      "changed_by_q571": false,
+      "item": "natural IC R4",
+      "qfa_recorded": 0.5,
+      "recomputed": 0.5,
+      "why": "psi=0 IC'de tum enerji aktarim kaynaklari tam sifirdir (S4)"
+    },
+    {
+      "changed_by_q571": false,
+      "item": "high-scale quartic rows (V0=1e64)",
+      "qfa_recorded": "0 / 42",
+      "recomputed": "0 / 42",
+      "why": "aktarim terimi enerji bolusturme konvansiyonuna bagli; bolusturme degisimi hareket denklemlerini ve dolayisiyla tarama sonucunu DEGISTIRMEZ"
+    }
+  ],
+  "schema": "ptum.q571/v1.0",
+  "separation_warning": "'H uzerindeki etki kucuk' ifadesi psi enerji aktariminin kucuk oldugunu tek basina kanitlamaz; iki iddia ayridir.",
+  "stopping_rule": "QFA sonucu degismedigi icin Q57'nin birincil karari da korunur",
+  "verdict": "QFA_RESULT_UNCHANGED"
+}

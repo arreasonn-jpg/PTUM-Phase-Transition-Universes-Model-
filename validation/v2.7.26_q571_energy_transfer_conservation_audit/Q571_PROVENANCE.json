@@ -1,0 +1,81 @@
+{
+  "actions_infrastructure": "CI kuyrugu ayri raporlanir; kuyrukta bekleyen workflow basarili sayilmaz",
+  "module": "S0 provenance",
+  "prior_files_mismatched": [],
+  "prior_files_total": 321,
+  "prior_packages": {
+    "v2.7.13_q47_cf_provenance": {
+      "files": 19,
+      "mismatches": []
+    },
+    "v2.7.14_q48_osm_renormalized_definition": {
+      "files": 24,
+      "mismatches": []
+    },
+    "v2.7.15_q49_one_loop_operator_renormalization": {
+      "files": 26,
+      "mismatches": []
+    },
+    "v2.7.16_q50_psi_dim5_bosonic_basis": {
+      "files": 23,
+      "mismatches": []
+    },
+    "v2.7.17_q501_gauge_invariant_basis_correction": {
+      "files": 21,
+      "mismatches": []
+    },
+    "v2.7.18_q51_combined_dim5_basis_prerequisites": {
+      "files": 27,
+      "mismatches": []
+    },
+    "v2.7.19_q52_cross_sector_mixing_feasibility": {
+      "files": 25,
+      "mismatches": []
+    },
+    "v2.7.20_q53_explicit_one_loop_amplitude": {
+      "files": 29,
+      "mismatches": []
+    },
+    "v2.7.21_q54_independent_one_loop_reproduction": {
+      "files": 32,
+      "mismatches": []
+    },
+    "v2.7.22_q55_renormalization_closure": {
+      "files": 28,
+      "mismatches": []
+    },
+    "v2.7.24_quartic_regime_feasibility_audit": {
+      "files": 29,
+      "mismatches": []
+    },
+    "v2.7.25_q57_phi_to_psi_energy_transfer": {
+      "files": 38,
+      "mismatches": []
+    }
+  },
+  "prior_packages_verified": 12,
+  "pull_requests": {
+    "declared": {
+      "merge": "NONE",
+      "pr36": "OPEN",
+      "pr37": "DRAFT"
+    },
+    "source": "gh CLI (uretim aninda; degismedi)"
+  },
+  "q57_evidence_hashes": {
+    "Q57_DECISION.json": "55131eee8097c7f4d657467acdd1e9e2cb65ae4aa9547c1503250b8bde32b182",
+    "Q57_EFFICIENCY_BOUNDS.json": "4764cd34a3c1131ba814d7ef347f4d64d41fe12cff183b99b1ae6babda0920cd",
+    "Q57_SHA256_MANIFEST.txt": "49d5d348ffcb6ba731acaeeee7006efcab201b797f9cf2c96643a7ff935623a9",
+    "Q57_TRANSFER_DERIVATION.json": "e2500590fa5d8633a95dcddfe696c9da7144e3d007b64827ba0e0d065e6a3ee4"
+  },
+  "q57_package_read_only": true,
+  "repository": {
+    "branch": "arena/df1d29e2-ptum-phase-transition-universe",
+    "head_at_generation": "67328fa2992cca76f965b5f5a3294f385a419e1c",
+    "note": "uretim aninda yalnizca bu paketin yeni dosyalari ve test dosyasi",
+    "tree_at_generation": "f366063a7c42a29e08f6ab7da4a56a8492477526",
+    "worktree_status_lines": 2
+  },
+  "schema": "ptum.q571/v1.0",
+  "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}

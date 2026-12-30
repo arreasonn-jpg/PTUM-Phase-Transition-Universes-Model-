@@ -1,0 +1,30 @@
+{
+  "gates": {
+    "gate_5": "NOT MET",
+    "gate_6": "NOT MET",
+    "gate_8": "PARTIAL",
+    "gate_9": "NOT MET"
+  },
+  "module": "S10 invariants",
+  "new_campaigns_started": {
+    "inhomogeneous_modes": false,
+    "new_3d_lattice": false,
+    "quantum_seed": false,
+    "stage5_3d": false
+  },
+  "new_coefficients_assigned": false,
+  "null_values_replaced_by_zero": false,
+  "p01": "NOT STARTED",
+  "physical_completion_claim_pct": null,
+  "pull_requests": {
+    "merge": "NONE",
+    "pr_36": "OPEN",
+    "pr_37": "DRAFT"
+  },
+  "q47_to_q57_modified": false,
+  "q56_started": false,
+  "q57_files_modified": false,
+  "q58_started": false,
+  "schema": "ptum.q571/v1.0",
+  "stage_5": "CLOSED"
+}
