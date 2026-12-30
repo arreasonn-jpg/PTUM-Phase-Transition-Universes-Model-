@@ -1,0 +1,190 @@
+{
+ "H_lt_mu": true,
+ "V0_GeV4": 1e+56,
+ "claimed_as_high_scale_evidence": false,
+ "damping_ratio": 0.0004285825362442747,
+ "h_over_mu": 0.0002857216908295165,
+ "interpretation": "Dusuk olcekte quartik rejim MUMKUNDUR, ancak (i) V0=1e56 kozmik olcekte GECERSIZ bir kontrol degeridir ve (ii) seed 5 psi_0 + hiz elle konur. Bu, yuksek olcekli mekanizmanin kaniti DEGILDIR.",
+ "module": "S8 low-scale control",
+ "n_quartic": 13,
+ "n_rows": 42,
+ "quartic_H_over_omega_range": [
+  6.684680858281556e-05,
+  0.00010686394569361612
+ ],
+ "quartic_rows": [
+  {
+   "quartic_duration_tau": 39.82,
+   "tail_H_over_omega_max": 0.00010368076433252872,
+   "tail_Q": 8.841789999484435,
+   "tail_R_vir": 0.8751344933922195,
+   "tail_w": 0.37564411080858245,
+   "v0": 8.0,
+   "x0": 0.0
+  },
+  {
+   "quartic_duration_tau": 39.82,
+   "tail_H_over_omega_max": 0.00010368076433252937,
+   "tail_Q": 8.847031572535384,
+   "tail_R_vir": 0.8732248109097465,
+   "tail_w": 0.37464320291148506,
+   "v0": 8.0,
+   "x0": 0.01
+  },
+  {
+   "quartic_duration_tau": 39.885,
+   "tail_H_over_omega_max": 0.00010368076433252937,
+   "tail_Q": 8.827203857176949,
+   "tail_R_vir": 0.8753487597875579,
+   "tail_w": 0.37590746963849936,
+   "v0": 8.0,
+   "x0": 0.5
+  },
+  {
+   "quartic_duration_tau": 39.945,
+   "tail_H_over_omega_max": 0.00010368076433252937,
+   "tail_Q": 8.811996097444451,
+   "tail_R_vir": 0.8742626423710087,
+   "tail_w": 0.37554580377769425,
+   "v0": 8.0,
+   "x0": 1.0
+  },
+  {
+   "quartic_duration_tau": 40.0,
+   "tail_H_over_omega_max": 0.00010186180355476605,
+   "tail_Q": 9.091007261073823,
+   "tail_R_vir": 0.8777141417207787,
+   "tail_w": 0.37416220218587043,
+   "v0": 8.0,
+   "x0": 2.0
+  },
+  {
+   "quartic_duration_tau": 40.0,
+   "tail_H_over_omega_max": 0.00010686394569361612,
+   "tail_Q": 8.354409973534807,
+   "tail_R_vir": 0.8680943260520664,
+   "tail_w": 0.37800179044340976,
+   "v0": 5.0,
+   "x0": 3.0
+  },
+  {
+   "quartic_duration_tau": 40.0,
+   "tail_H_over_omega_max": 9.322173986038873e-05,
+   "tail_Q": 10.638889072832631,
+   "tail_R_vir": 0.892393074138244,
+   "tail_w": 0.367132464749768,
+   "v0": 8.0,
+   "x0": 3.0
+  },
+  {
+   "quartic_duration_tau": 40.0,
+   "tail_H_over_omega_max": 7.048473013834284e-05,
+   "tail_Q": 17.93621776849132,
+   "tail_R_vir": 0.926052755228139,
+   "tail_w": 0.3491296297963963,
+   "v0": 0.0,
+   "x0": 5.0
+  },
+  {
+   "quartic_duration_tau": 40.0,
+   "tail_H_over_omega_max": 7.048473013834219e-05,
+   "tail_Q": 17.937790757263727,
+   "tail_R_vir": 0.9272254126668183,
+   "tail_w": 0.3496840876062712,
+   "v0": 0.5,
+   "x0": 5.0
+  },
+  {
+   "quartic_duration_tau": 40.0,
+   "tail_H_over_omega_max": 7.048473013834284e-05,
+   "tail_Q": 17.970055218297055,
+   "tail_R_vir": 0.9254456512746261,
+   "tail_w": 0.3487510155076629,
+   "v0": 1.0,
+   "x0": 5.0
+  },
+  {
+   "quartic_duration_tau": 40.0,
+   "tail_H_over_omega_max": 7.002998994390168e-05,
+   "tail_Q": 18.112621873408024,
+   "tail_R_vir": 0.9252154118585396,
+   "tail_w": 0.34825875006802665,
+   "v0": 2.372,
+   "x0": 5.0
+  },
+  {
+   "quartic_duration_tau": 40.0,
+   "tail_H_over_omega_max": 6.912050955502001e-05,
+   "tail_Q": 18.675472810073373,
+   "tail_R_vir": 0.9269931378925452,
+   "tail_w": 0.3476053602796031,
+   "v0": 5.0,
+   "x0": 5.0
+  },
+  {
+   "quartic_duration_tau": 40.0,
+   "tail_H_over_omega_max": 6.684680858281556e-05,
+   "tail_Q": 19.766748885286592,
+   "tail_R_vir": 0.9298227859508857,
+   "tail_w": 0.34630643584770754,
+   "v0": 8.0,
+   "x0": 5.0
+  }
+ ],
+ "quartic_w_range": [
+  0.34630643584770754,
+  0.37800179044340976
+ ],
+ "recorded": {
+  "H_over_omega_range": [
+   6.87e-05,
+   7.01e-05
+  ],
+  "n_quartic_rows_at_baseline": 5,
+  "seed_psi0": 5.0,
+  "w_range": [
+   0.37218,
+   0.37363
+  ]
+ },
+ "reproduction_status": "KISMEN YENIDEN URETILDI: elle konan 5 psi_0 seed'i ile QUARTIC etiketi bagimsiz indirgenmis modelde de cikiyor; sayisal degerler kayitli araliga ayni mertebede ama BIREBIR ayni degil (frozen-H ve frozen-|m_eff^2| yaklasimlari; kanonik tarama Phi'yi evolvet eder).",
+ "schema": "ptum.qfa/v1.0",
+ "seed5_rows": [
+  {
+   "regime": "QUARTIC",
+   "tail_w": 0.3491296297963963,
+   "v0": 0.0,
+   "x0": 5.0
+  },
+  {
+   "regime": "QUARTIC",
+   "tail_w": 0.3496840876062712,
+   "v0": 0.5,
+   "x0": 5.0
+  },
+  {
+   "regime": "QUARTIC",
+   "tail_w": 0.3487510155076629,
+   "v0": 1.0,
+   "x0": 5.0
+  },
+  {
+   "regime": "QUARTIC",
+   "tail_w": 0.34825875006802665,
+   "v0": 2.372,
+   "x0": 5.0
+  },
+  {
+   "regime": "QUARTIC",
+   "tail_w": 0.3476053602796031,
+   "v0": 5.0,
+   "x0": 5.0
+  },
+  {
+   "regime": "QUARTIC",
+   "tail_w": 0.34630643584770754,
+   "v0": 8.0,
+   "x0": 5.0
+  }
+ ]
+}

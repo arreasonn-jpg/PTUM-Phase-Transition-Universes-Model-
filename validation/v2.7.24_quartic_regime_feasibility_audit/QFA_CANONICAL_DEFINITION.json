@@ -1,0 +1,67 @@
+{
+ "activation_start_criteria": {
+  "end": "omega <= H (donmus) veya quartik baskinligin kaybi (|psi| <= psi_0)",
+  "note": "main.tex quartik rejimi KOSULLU bir kapanis olarak sunar; otomatik oldugunu iddia etmez.",
+  "start": "m_eff^2 < 0 (Phi esigin altina inis) + psi'nin sifirdan farkli hale gelmesi",
+  "status": "CANONICAL_SEQUENCE + PROPOSED_DIAGNOSTIC_OPERATIONALIZATION"
+ },
+ "dimensionless_form": {
+  "equation": "x'' + 3 h x' - x + x^3 = 0",
+  "reason": "lambda_psi psi_0^2 = mu^2 oldugu icin lambda_psi ELENIR",
+  "status": "DERIVED_BY_QFA",
+  "substitution": "x = psi/psi_0, tau = mu t, h = H/mu"
+ },
+ "field_equation": {
+  "assumptions": [
+   "homojen alan",
+   "FRW",
+   "SM kaynagi ihmal"
+  ],
+  "equation": "psi_ddot + 3 H psi_dot - mu^2 psi + lambda_psi psi^3 = 0",
+  "source": "main.tex:623 (eq:psi_eom_full)"
+ },
+ "minima_expansion": {
+  "consequence": "kucuk salinimlar KUADRATIKTIR; <w> ~ 0 (radrasyon degil). Minimum civarindaki quartik terim bunu degistirmez.",
+  "oscillation_mass": "m_osc^2 = U''(pm psi_0) = 2 mu^2",
+  "source": "main.tex:645-667"
+ },
+ "module": "S1 canonical quartic definition",
+ "not_claimed": [
+  "quartik rejimin otomatik olarak aktive oldugu",
+  "inhomojen/kuantum dinamigin cozuldugu",
+  "proxy-fluid kapanisinin kanitlandigi"
+ ],
+ "potential": {
+  "U_shifted": "U(psi) = lambda_psi/4 (psi^2 - psi_0^2)^2",
+  "V_act": "1/2 m_eff^2 psi^2 + lambda_psi/4 psi^4",
+  "V_min": "-mu^4/(4 lambda_psi)",
+  "mu_definition": "mu^2 = |m_eff^2|",
+  "psi_0": "psi_0^2 = mu^2/lambda_psi",
+  "signs": "m_eff^2 < 0, lambda_psi > 0",
+  "source": "main.tex:615-640"
+ },
+ "quartic_dominance_criterion": {
+  "condition": "lambda_psi psi^4 >> mu^2 psi^2  <=>  |psi| >> psi_0",
+  "source": "main.tex:669-687",
+  "status": "CANONICAL_DEFINITION",
+  "supplement": "omega >> H (hizli salinim)"
+ },
+ "schema": "ptum.qfa/v1.0",
+ "scope": "CANONICAL_SOURCE_ONLY",
+ "validity_conditions": {
+  "list": [
+   "quartik baskinlik sampled orbit boyunca",
+   "omega >> H",
+   "enerji transferi/rescattering yeterince kucuk",
+   "perturbation-level closure kontrol edilmis"
+  ],
+  "source": "main.tex:829-836",
+  "status": "CANONICAL_REQUIREMENTS"
+ },
+ "virial_and_eos": {
+  "eos": "<p> = <rho>/3, <rho> ~ a^-4",
+  "source": "main.tex:683-700",
+  "virial": "<psi_dot^2> = 4 <U>",
+  "w_definition": "w_psi = (psi_dot^2/2 - U)/(psi_dot^2/2 + U)"
+ }
+}

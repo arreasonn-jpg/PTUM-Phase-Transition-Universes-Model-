@@ -1,0 +1,58 @@
+{
+ "classifier": {
+  "H_over_omega_max": 0.1,
+  "Q_threshold": 2.0,
+  "min_tail_half_cycles": 3,
+  "status": "CANONICAL_CLASSIFIER (main.tex + ptum_task1_simulation ile ayni esikler)",
+  "tail_fraction": 0.2,
+  "virial_target": 1.0,
+  "virial_tolerance": 0.2,
+  "w_target": 0.3333333333333333,
+  "w_tolerance": 0.05
+ },
+ "dimensionless_mapping": {
+  "U/(lambda psi_0^4/4) = (x^2-1)^2": "boyutsuz potansiyel",
+  "V4/(lambda psi_0^4/4) = x^4": "boyutsuz quartik terim",
+  "h = H/mu": "boyutsuz Hubble",
+  "tau = mu t": "boyutsuz zaman",
+  "x = psi/psi_0": "boyutsuz alan",
+  "|V2|/(lambda psi_0^4/4) = 2x^2": "boyutsuz kuadratik terim"
+ },
+ "labels": {
+  "H_over_omega": {
+   "definition": "H/omega, omega=pi/Delta_tau; esik 0.1 NUMERIK siniflandirici secimi (teorem degil)",
+   "status": "CANONICAL_CLASSIFIER"
+  },
+  "Q": {
+   "definition": "Q = lambda_psi <psi^4>/<|m_eff^2| psi^2> = <x^4>/<x^2>; kanonik siniflandirici (ptum_task1_simulation.compute_quartic_dominance)",
+   "status": "CANONICAL_CLASSIFIER"
+  },
+  "R2": {
+   "definition": "R2 = 1 - R4",
+   "status": "DERIVED_FROM_CANONICAL"
+  },
+  "R4": {
+   "definition": "R4 = <V4>/(<V4>+<|V2|>) = Q/(Q+2); R4>1/2 <=> Q>2",
+   "status": "DERIVED_FROM_CANONICAL"
+  },
+  "R_vir": {
+   "definition": "R_vir = <x'^2>/(2<x^4>); quartik osilator icin 1",
+   "status": "CANONICAL"
+  },
+  "activation_sensitivity": {
+   "definition": "siniflandirmanin (x0, v0, h) perturasyonlarina duyarliligi",
+   "status": "PROPOSED_DIAGNOSTIC"
+  },
+  "quartic_duration": {
+   "definition": "R4>1/2 ve H/omega<0.1 kosulunun kesintisiz surdugu tau araligi",
+   "status": "PROPOSED_DIAGNOSTIC"
+  },
+  "w": {
+   "definition": "w_psi = (K-U)/(K+U), yarim cevrim ortalamasi",
+   "status": "CANONICAL"
+  }
+ },
+ "module": "S5 diagnostics",
+ "note": "Bu tanimlar main.tex eq:quartic_dominance_condition ile AYNI esigi verir; yeni bir fizik kriteri IHDAS EDILMEZ. Yalnizca 'quartic_duration' ve 'activation_sensitivity' PROPOSED_DIAGNOSTIC olarak isaretlenmistir.",
+ "schema": "ptum.qfa/v1.0"
+}

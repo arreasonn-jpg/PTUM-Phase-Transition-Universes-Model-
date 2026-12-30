@@ -1,0 +1,218 @@
+{
+ "claims": [
+  {
+   "claim": "main.tex ve 10 onceki paket manifesti dogrulandi (0 uyusmazlik)",
+   "evidence": "QFA_PROVENANCE.json",
+   "id": "QFA-L01",
+   "label": "EP"
+  },
+  {
+   "claim": "20 kaynak capa birebir bulundu",
+   "evidence": "QFA_SOURCE_ANCHORS.json",
+   "id": "QFA-L02",
+   "label": "EP"
+  },
+  {
+   "claim": "mu = 1.4107e12 GeV, psi_0 = 4.4609e12 GeV (kanonik sabitlerle)",
+   "evidence": "QFA_DERIVED_QUANTITIES.json",
+   "id": "QFA-L03",
+   "label": "EP"
+  },
+  {
+   "claim": "3H_c/(2mu) = 4.286; kayitli 4.29 ile uyumlu",
+   "evidence": "QFA_DERIVED_QUANTITIES.json",
+   "id": "QFA-L04",
+   "label": "EP"
+  },
+  {
+   "claim": "potansiyel-tabanli oran 3.4994 (kayitli 3.50)",
+   "evidence": "QFA_DERIVED_QUANTITIES.json",
+   "id": "QFA-L05",
+   "label": "EP"
+  },
+  {
+   "claim": "plato orani 25.21 (kayitli ~25)",
+   "evidence": "QFA_DERIVED_QUANTITIES.json",
+   "id": "QFA-L06",
+   "label": "EP"
+  },
+  {
+   "claim": "kritik V0 = 5.444e62 GeV^4 (analitik turetildi)",
+   "evidence": "QFA_DERIVED_QUANTITIES.json",
+   "id": "QFA-L07",
+   "label": "EP"
+  },
+  {
+   "claim": "onceki 'kritik V0=1.58e63' degeri farkli mu normalizasyonu kullanmistir",
+   "evidence": "QFA_DERIVED_QUANTITIES.json",
+   "id": "QFA-L08",
+   "label": "EP"
+  },
+  {
+   "claim": "dogal esik-sonrasi IC tam olarak e=1, x_max=sqrt(2), R4=1/2",
+   "evidence": "QFA_ANALYTIC_FEASIBILITY.json",
+   "id": "QFA-L09",
+   "label": "EP"
+  },
+  {
+   "claim": "quartik baskinlik R4>1/2 <=> x>sqrt(2); dogal IC sinirda kalir",
+   "evidence": "QFA_ANALYTIC_FEASIBILITY.json",
+   "id": "QFA-L10",
+   "label": "EP"
+  },
+  {
+   "claim": "x_max = k sqrt2 icin kick v0 = sqrt((e-1)/2), e=(2k^2-1)^2",
+   "evidence": "QFA_ANALYTIC_FEASIBILITY.json",
+   "id": "QFA-L11",
+   "label": "EP"
+  },
+  {
+   "claim": "k=1.5 icin v0 = 2.372 (mu psi_0 biriminde)",
+   "evidence": "QFA_ANALYTIC_FEASIBILITY.json",
+   "id": "QFA-L12",
+   "label": "EP"
+  },
+  {
+   "claim": "denklem boyutsuzlastirmada lambda_psi'den bagimsizdir",
+   "evidence": "QFA_CANONICAL_DEFINITION.json",
+   "id": "QFA-L13",
+   "label": "EP"
+  },
+  {
+   "claim": "homojen enerji butcesi: Phi'nin kinetik enerjisi gerekli psi enerjisinden buyuk",
+   "evidence": "QFA_ANALYTIC_FEASIBILITY.json",
+   "id": "QFA-L14",
+   "label": "EP"
+  },
+  {
+   "claim": "yuksek olcekte tarama satirlarinin HICBIRI quartik degil",
+   "evidence": "QFA_SCAN_RESULTS.json",
+   "id": "QFA-L15",
+   "label": "MP"
+  },
+  {
+   "claim": "yuksek olcekte max R4 1/2'yi asmaz",
+   "evidence": "QFA_NEGATIVE_ANALYSIS.json",
+   "id": "QFA-L16",
+   "label": "MP"
+  },
+  {
+   "claim": "yuksek olcekte salinim yok (OVERDAMPED_NO_OSCILLATION)",
+   "evidence": "QFA_SCAN_RESULTS.json",
+   "id": "QFA-L17",
+   "label": "MP"
+  },
+  {
+   "claim": "dusuk olcekte 5 psi_0 seed'i ile QUARTIC etiketi uretilir",
+   "evidence": "QFA_LOW_SCALE_CONTROL.json",
+   "id": "QFA-L18",
+   "label": "MP"
+  },
+  {
+   "claim": "dusuk olcek kontrolu kozmolojik kanit DEGILDIR",
+   "evidence": "QFA_LOW_SCALE_CONTROL.json",
+   "id": "QFA-L19",
+   "label": "MP"
+  },
+  {
+   "claim": "Minkowski kontrolunde natural IC quartik degil, buyuk kick quartik",
+   "evidence": "QFA_SCAN_RESULTS.json",
+   "id": "QFA-L20",
+   "label": "MP"
+  },
+  {
+   "claim": "3 solver ayni siniflandirmayi verir",
+   "evidence": "QFA_CONVERGENCE.json",
+   "id": "QFA-L21",
+   "label": "MP"
+  },
+  {
+   "claim": "tolerans ve izgara duyarliligi siniflandirmayi degistirmez",
+   "evidence": "QFA_CONVERGENCE.json",
+   "id": "QFA-L22",
+   "label": "MP"
+  },
+  {
+   "claim": "h=0 enerji korunumu 1e-5'ten iyi",
+   "evidence": "QFA_CONVERGENCE.json",
+   "id": "QFA-L23",
+   "label": "EP"
+  },
+  {
+   "claim": "negatif sonuc iki bagimsiz analitik nedene baglanir (M1, M2)",
+   "evidence": "QFA_NEGATIVE_ANALYSIS.json",
+   "id": "QFA-L24",
+   "label": "MP"
+  },
+  {
+   "claim": "model denklemlerinin mekanizmayi desteklemedigi iddiasi REDDEDILDI",
+   "evidence": "QFA_NEGATIVE_ANALYSIS.json",
+   "id": "QFA-L25",
+   "label": "MP"
+  },
+  {
+   "claim": "karar: THRESHOLD_DYNAMICS_SUPPRESSES_QUARTIC_ACTIVATION (yuksek olcek)",
+   "evidence": "QFA_DECISION.json",
+   "id": "QFA-L26",
+   "label": "MP"
+  },
+  {
+   "claim": "karar: NO_QUARTIC_WINDOW_IN_TESTED_CANONICAL_DOMAIN (taranan aralik)",
+   "evidence": "QFA_DECISION.json",
+   "id": "QFA-L27",
+   "label": "MP"
+  },
+  {
+   "claim": "karar: CONDITIONAL_BENCHMARK_WINDOW_ONLY (dusuk olcek)",
+   "evidence": "QFA_DECISION.json",
+   "id": "QFA-L28",
+   "label": "MP"
+  },
+  {
+   "claim": "INSUFFICIENT_CANONICAL_INPUTS ikincil olarak gecerlidir",
+   "evidence": "QFA_DECISION.json",
+   "id": "QFA-L29",
+   "label": "MP"
+  },
+  {
+   "claim": "tum parametre uzayinda imkansizlik iddia EDILMEDI",
+   "evidence": "QFA_DECISION.json",
+   "id": "QFA-L30",
+   "label": "MP"
+  },
+  {
+   "claim": "Gate 5/6/9 NOT MET, Gate 8 PARTIAL, Stage-5 CLOSED, P01 NOT STARTED",
+   "evidence": "QFA_INVARIANTS.json",
+   "id": "QFA-L31",
+   "label": "MP"
+  },
+  {
+   "claim": "PR #36 OPEN, PR #37 DRAFT, merge yok",
+   "evidence": "QFA_INVARIANTS.json",
+   "id": "QFA-L32",
+   "label": "MP"
+  },
+  {
+   "claim": "yeni Stage-5 simulasyonu/kampanyasi baslatilmadi",
+   "evidence": "QFA_INVARIANTS.json",
+   "id": "QFA-L33",
+   "label": "MP"
+  },
+  {
+   "claim": "fiziksel tamamlanma %0.0 (degismedi)",
+   "evidence": "QFA_INVARIANTS.json",
+   "id": "QFA-L34",
+   "label": "MP"
+  }
+ ],
+ "ids_unique": true,
+ "labels": [
+  "EP",
+  "MP"
+ ],
+ "module": "S13 claim ledger",
+ "n_EP": 15,
+ "n_MP": 19,
+ "n_claims": 34,
+ "schema": "ptum.qfa/v1.0"
+}

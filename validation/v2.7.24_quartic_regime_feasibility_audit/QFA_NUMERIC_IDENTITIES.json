@@ -1,0 +1,274 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "main.tex hash kayitli",
+   "detail": "",
+   "id": "N0",
+   "passed": true
+  },
+  {
+   "check": "20 kaynak capa dogrulandi",
+   "detail": "[]",
+   "id": "N1",
+   "passed": true
+  },
+  {
+   "check": "10 onceki paket manifesti dogrulandi",
+   "detail": "[]",
+   "id": "N2",
+   "passed": true
+  },
+  {
+   "check": "quartic ham kanit envanteri tam",
+   "detail": "",
+   "id": "N3",
+   "passed": true
+  },
+  {
+   "check": "mu^2 = |m_eff^2| pozitif buyukluk",
+   "detail": "",
+   "id": "N4",
+   "passed": true
+  },
+  {
+   "check": "psi_0^2 = mu^2/lambda_psi",
+   "detail": "",
+   "id": "N5",
+   "passed": true
+  },
+  {
+   "check": "m_osc^2 = 2 mu^2 (omega/mu = sqrt2)",
+   "detail": "",
+   "id": "N6",
+   "passed": true
+  },
+  {
+   "check": "boyut tablosu tutarli",
+   "detail": "",
+   "id": "N7",
+   "passed": true
+  },
+  {
+   "check": "3H_c/(2mu) kayitli 4.29 ile uyumlu (<=1%)",
+   "detail": "4.285825362442748",
+   "id": "N8",
+   "passed": true
+  },
+  {
+   "check": "potansiyel-tabanli 3H_{c,V}/(2mu) kayitli 3.50 ile uyumlu (<=1%)",
+   "detail": "3.499361754887836",
+   "id": "N9",
+   "passed": true
+  },
+  {
+   "check": "plateau orani kayitli 25 ile uyumlu (<=2%)",
+   "detail": "25.2118739959978",
+   "id": "N10",
+   "passed": true
+  },
+  {
+   "check": "kritik V0 analitik ve oransal olarak tutarli",
+   "detail": "",
+   "id": "N11",
+   "passed": true
+  },
+  {
+   "check": "V0=1e64 kritik degerin UZERINDE (overdamped)",
+   "detail": "",
+   "id": "N12",
+   "passed": true
+  },
+  {
+   "check": "V0=1e56 kritik degerin ALTINDA (underdamped)",
+   "detail": "",
+   "id": "N13",
+   "passed": true
+  },
+  {
+   "check": "high scale h = H_c/mu > 1",
+   "detail": "2.857216908295165",
+   "id": "N14",
+   "passed": true
+  },
+  {
+   "check": "low scale h = H_c/mu < 1e-2",
+   "detail": "0.0002857216908295165",
+   "id": "N15",
+   "passed": true
+  },
+  {
+   "check": "dogal IC e = 1 tam olarak",
+   "detail": "",
+   "id": "N16",
+   "passed": true
+  },
+  {
+   "check": "dogal IC x_max = sqrt(2)",
+   "detail": "",
+   "id": "N17",
+   "passed": true
+  },
+  {
+   "check": "dogal IC R4 = 1/2 (strict degil)",
+   "detail": "",
+   "id": "N18",
+   "passed": true
+  },
+  {
+   "check": "R4 = Q/(Q+2) donusumu dogru",
+   "detail": "",
+   "id": "N19",
+   "passed": true
+  },
+  {
+   "check": "kick tablosu monoton",
+   "detail": "",
+   "id": "N20",
+   "passed": true
+  },
+  {
+   "check": "k=1.5 kick degeri 2.372 (bagimsiz hesap)",
+   "detail": "2.3717082451262845",
+   "id": "N21",
+   "passed": true
+  },
+  {
+   "check": "taramada basarisiz cozum yok",
+   "detail": "[]",
+   "id": "N22",
+   "passed": true
+  },
+  {
+   "check": "tarama satir sayisi = izgara carpimi",
+   "detail": "",
+   "id": "N23",
+   "passed": true
+  },
+  {
+   "check": "tum tarama satirlari kaydedildi (solver alanlari dolu)",
+   "detail": "",
+   "id": "N24",
+   "passed": true
+  },
+  {
+   "check": "yuksek olcekte quartik satir YOK",
+   "detail": "{'TRIVIAL_ZERO_SEED_INVARIANT': 1, 'OVERDAMPED_NO_OSCILLATION': 40, 'NO_OSCILLATION_FIXED_POINT': 1}",
+   "id": "N25",
+   "passed": true
+  },
+  {
+   "check": "yuksek olcekte salinim/tail yok; tail R4 (varsa) <= 1/2",
+   "detail": "tail_R4=None -> hic yarim cevrim yok (salinim yok)",
+   "id": "N26",
+   "passed": true
+  },
+  {
+   "check": "dusuk olcekte en az bir quartik satir var",
+   "detail": "13",
+   "id": "N27",
+   "passed": true
+  },
+  {
+   "check": "dusuk olcek quartik satirlari dogal OLMAYAN IC gerektirir (e>1)",
+   "detail": "[129.0, 129.0, 128.562, 128.0, 137.0, 114.0]",
+   "id": "N28",
+   "passed": true
+  },
+  {
+   "check": "Minkowski kontrolunde de natural IC quartik DEGIL",
+   "detail": "",
+   "id": "N29",
+   "passed": true
+  },
+  {
+   "check": "Minkowski kontrolunde yuksek genlikli kick quartik URETIR",
+   "detail": "13",
+   "id": "N30",
+   "passed": true
+  },
+  {
+   "check": "3 solver ayni siniflandirmayi verir",
+   "detail": "",
+   "id": "N31",
+   "passed": true
+  },
+  {
+   "check": "tolerans calismasi kararli",
+   "detail": "",
+   "id": "N32",
+   "passed": true
+  },
+  {
+   "check": "izgara calismasi kararli",
+   "detail": "",
+   "id": "N33",
+   "passed": true
+  },
+  {
+   "check": "IC perturasyonu kararli",
+   "detail": "",
+   "id": "N34",
+   "passed": true
+  },
+  {
+   "check": "h=0 enerji korunumu < 1e-5",
+   "detail": "9.536896776027472e-09",
+   "id": "N35",
+   "passed": true
+  },
+  {
+   "check": "h=0 genlik analitik-formul ile uyumlu (<1%)",
+   "detail": "1.046098088196605e-08",
+   "id": "N36",
+   "passed": true
+  },
+  {
+   "check": "lambda_psi olcekleme: x-dinamigi lambda'dan bagimsiz",
+   "detail": "",
+   "id": "N37",
+   "passed": true
+  },
+  {
+   "check": "karar etiketleri izinli kume icinde",
+   "detail": "",
+   "id": "N38",
+   "passed": true
+  },
+  {
+   "check": "Stage-5 siniri korunuyor (hicbir bayrak True degil)",
+   "detail": "",
+   "id": "N39",
+   "passed": true
+  },
+  {
+   "check": "kanonik/benchmark etiketleri karismiyor",
+   "detail": "",
+   "id": "N40",
+   "passed": true
+  },
+  {
+   "check": "hicbir eksik girdi sifir olarak kodlanmadi",
+   "detail": "",
+   "id": "N41",
+   "passed": true
+  },
+  {
+   "check": "dusuk olcek kontrolu yuksek olcek kaniti olarak SUNULMADI",
+   "detail": "",
+   "id": "N42",
+   "passed": true
+  },
+  {
+   "check": "karar metni tum uzay imkansizligi iddia etmiyor",
+   "detail": "",
+   "id": "N43",
+   "passed": true
+  }
+ ],
+ "failing": [],
+ "module": "S11 numeric identities",
+ "n_checks": 44,
+ "n_failed": 0,
+ "schema": "ptum.qfa/v1.0"
+}
