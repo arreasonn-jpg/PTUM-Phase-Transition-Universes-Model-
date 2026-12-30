@@ -141,11 +141,13 @@ Yakınsama: 3 solver aynı sınıf (`max ΔQ/Q ≤ 1.4×10⁻⁸`), tolerans/ız
   `test_manifest_verifies` idi: MD'ler manifest üretildikten **sonra** düzenlendiği için
   hash bayatlamıştı; manifest yenilendi ve hata giderildi (yenileme sonrası QFA dosyası
   **133 passed**). `v2.7.4_energy_transfer_audit/` mutasyonu `git checkout --` ile geri alındı.
-* **CI (ayrı):** run **52799926532** (sha `0db2cca`) — 11 işin **11'i de `queued`**, ~1.5 saat
-  boyunca hiçbir iş başlamadı. Bu bir **altyapı/runner kuyruğu gecikmesidir**, bilimsel
-  başarısızlık **değildir**; ancak CI **doğrulanmamıştır** ve paket "CI-yeşil" ilan
-  **edilmemiştir**. (Önceki dal run'ları `52746298916` ve `52748461628` success idi; onlar
-  Q55 commit'lerine aittir ve bu paketi kapsamaz.)
+* **CI (ayrı):** run **52799926532** (sha `0db2cca`) 82 dk `queued` kaldıktan sonra yeni commit
+  tarafından **supersede edilip `cancelled`** oldu; run **52814491756** (sha `b1add26`) 50+ dk
+  **`queued`** kaldı ve hiçbir iş başlamadı. `python-regression` **çalışmadı**. Bu bir
+  **altyapı/runner kuyruğu gecikmesidir**, bilimsel başarısızlık **değildir** — ancak CI
+  **doğrulanmamıştır** ve paket "CI-yeşil" ilan **edilmemiştir**; yerel sonuçlar CI sonucu
+  yerine geçmez. (Önceki dal run'ları `52746298916` ve `52748461628` success idi; onlar Q55
+  commit'lerine aittir ve bu paketi kapsamaz.)
 
 ## 8. İlke
 
