@@ -1,0 +1,109 @@
+{
+ "channels": [
+  {
+   "analytic_transfer": "EVET. Q_psi^0 = +(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot; Q_Phi^0 = -Q_psi^0. Korunumlu, dissipatif degil.",
+   "canonical_params": {
+    "E_th": 1e+16,
+    "Phi_c": 2.401465382399408e+18,
+    "alpha": 1.7339929956594507e-05,
+    "lambda_psi": 0.1,
+    "m_psi": 10000000000000.0
+   },
+   "computable": "Q_psi^0 [GeV^5], int Q dt [GeV^4], oranlar",
+   "conditions": "psi != 0 (aksi halde tam sifir) ve Phi_dot != 0; buyukluk ~ C_A Phi |Phi_dot| psi^2",
+   "direction": "sign(Q_psi^0) = sign(Phi Phi_dot). Kanonik yokus (Phi>0, Phi_dot<0) icin NEGATIF: psi -> Phi. Yalnizca |Phi| artarken Phi -> psi olur.",
+   "direction_determined": true,
+   "id": "M1",
+   "in_canonical": true,
+   "name": "Dogrudan Phi-psi potansiyel etkilesimi (psi kutlesinin Phi bagimliligi)",
+   "source": "main.tex:2481, 2138, 355-360, 362-364",
+   "status": "CANONICAL_EXPLICIT + QUANTIFIED"
+  },
+  {
+   "analytic_transfer": "Kismen. m_eff^2(Phi) isaret degistirir; psi'nin GENLIGI tachyonik buyume ile artar, ama bu artis Phi'den ENERJI ALMAZ: negatif potansiyel kuyusundan gelir (V_min < 0).",
+   "canonical_params": {
+    "Phi_c": 2.401465382399408e+18,
+    "m_psi": 10000000000000.0
+   },
+   "computable": "psi_0,loc(Phi), buyume orani |m_eff(Phi)|, genlik ust siniri psi_0,loc",
+   "conditions": "|Phi| < Phi_c ve psi'nin sifirdan farkli (klasik veya kuantum) seed'i; buyume orani ~ |m_eff|; H << |m_eff| gerekmez ama genligi sinirlar",
+   "direction": "psi genligi: sifirdan psi_0,loc = |m_eff|/sqrt(lambda_psi) degerine dogru",
+   "direction_determined": true,
+   "id": "M2",
+   "in_canonical": true,
+   "name": "Zamanla degisen etkin psi kutlesi (tachyonik gecis)",
+   "source": "main.tex:362-364, 371, 615-640",
+   "status": "CANONICAL_EXPLICIT + QUANTIFIED (genlik), seed KANONIK DEGIL"
+  },
+  {
+   "analytic_transfer": "EVET ama ISARETI TERS. Uyarma enerjisi kaynagi Q_psi_exc^0 = C_A Phi Phi_dot (psi^2 - psi_0,loc^2); psi anlik minimumu izlerken TAM SIFIR.",
+   "canonical_params": {
+    "lambda_psi": 0.1,
+    "mu": 1410673597966.5815
+   },
+   "computable": "Q_psi_exc^0, psi_0,loc(Phi)",
+   "conditions": "psi ~ psi_0,loc etrafinda salinim + Phi'nin hizli degismesi (kuenc)",
+   "direction": "psi < psi_0,loc ve Phi Phi_dot<0 iken uyarma enerjisi ARTAR (kaydirmadan dolayi), ama Q_Phi,split = -Q_psi,exc oldugu icin bu bir kayit tutma secimidir; fiziksel diss ipasyon degildir.",
+   "direction_determined": true,
+   "id": "M3",
+   "in_canonical": true,
+   "name": "Esik gecisi kaynakli enerji aktarimi (ani kuenc)",
+   "source": "main.tex:2547-2549 (kaydirilmis kaynak), 2680-2695",
+   "status": "CANONICAL_EXPLICIT (kayit tutma) - FIZIKSEL AKTARIM DEGIL"
+  },
+  {
+   "analytic_transfer": "HAYIR. Parametrik rezonans tek psi'li bir surucu terim (or. sigma Phi psi^2 veya g Phi^2 psi^2 ile zorlanan osilator) gerektirir; U_Phi_psi yalnizca kutle carpanini degistirir, rezonansli pompalama terimi uretmez.",
+   "canonical_params": {},
+   "computable": "hesaplanamaz (kanonik degil)",
+   "conditions": "kanonik degil",
+   "direction": "belirlenemez (kanonik degil)",
+   "direction_determined": false,
+   "id": "M4",
+   "in_canonical": false,
+   "name": "Parametrik / rezonans aktarimi (Phi -> psi)",
+   "source": "YOK (kanonik Phi-psi cifti icin); benzer yapi yalnizca chi-Phi_res ciftinde (main.tex:2715)",
+   "status": "MISSING"
+  },
+  {
+   "analytic_transfer": "Yon TERSTIR: bu operatorler psi'DEN SM'e akitir (Q_SM = -Q_psi ~ Gamma_psi rho_psi,exc). Phi'nin SM'e dogrudan baglanmasi yalnizca yer cekimi ve V_eff uzerindendir.",
+   "canonical_params": {},
+   "computable": "yalnizca Gamma_psi formulu (main.tex:2454-2462); sayisal deger YOK",
+   "conditions": "perturbatif reheating aktif; Lambda, g_psiH, C_f sayisal degerleri YOK",
+   "direction": "psi -> SM (psi sektorunu BOSALTIR)",
+   "direction_determined": true,
+   "id": "M5",
+   "in_canonical": true,
+   "name": "SM operatorleri uzerinden aktarim (psi -> SM, ve SM uzerinden Phi'ye)",
+   "source": "main.tex:2140-2141, 2648-2656, 2702",
+   "status": "CONDITIONAL - INSUFFICIENT_CANONICAL_INPUTS"
+  },
+  {
+   "analytic_transfer": "HAYIR. Envanterde turev baglasmasi veya tek psi'li Phi terimi bulunmadi.",
+   "canonical_params": {},
+   "computable": "hesaplanamaz",
+   "conditions": "kanonik degil",
+   "direction": "yok",
+   "direction_determined": false,
+   "id": "M6",
+   "in_canonical": false,
+   "name": "Diger kanonik capraz etkilesimler (kinetik karisim, trilinear, xi R)",
+   "source": "main.tex:2205-2213 (xi R acikca disarida); baska capraz terim YOK",
+   "status": "MISSING"
+  }
+ ],
+ "decision_relevance": "Bu nedenle 'Phi enerjisi psi'ye aktarilabilir' ifadesi kanonik olarak DESTEKLENMEZ; yalnizca 'iki alan arasinda korunumlu enerji alisverisi vardir' denebilir.",
+ "missing_channels": [
+  "M4",
+  "M6"
+ ],
+ "module": "S4 channel classification",
+ "n_channels": 6,
+ "net_statement": "Kanonik modelde TEK dogrudan Phi-psi kanali (M1) korunumlu bir kutle karisimidir; Phi'nin enerjisini psi'ye AKITAN dissipatif bir kanal YOKTUR. Tek gercek aktarim kanali psi'DEN SM'e dogru calisir (M5).",
+ "present_channels": [
+  "M1",
+  "M2",
+  "M3",
+  "M5"
+ ],
+ "schema": "ptum.q57/v1.0"
+}

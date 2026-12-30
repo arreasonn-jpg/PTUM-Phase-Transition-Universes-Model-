@@ -1,0 +1,394 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "desc": "11 onceki manifest dogrulandi",
+   "detail": "283 dosya",
+   "id": "N1",
+   "pass": true
+  },
+  {
+   "desc": "kanonik kaynak main.tex mevcut ve hash kayitli",
+   "detail": "",
+   "id": "N2",
+   "pass": true
+  },
+  {
+   "desc": "ham kanit envanteri tam (10 dosya)",
+   "detail": "",
+   "id": "N3",
+   "pass": true
+  },
+  {
+   "desc": "QFA paketi manifesti dogrulandi",
+   "detail": "29",
+   "id": "N4",
+   "pass": true
+  },
+  {
+   "desc": "tum kaynak capalari dogrulandi",
+   "detail": "35 capa",
+   "id": "N5",
+   "pass": true
+  },
+  {
+   "desc": "Phi-psi etkilesimi tam olarak TEK operator (A08 = A18)",
+   "detail": "",
+   "id": "N6",
+   "pass": true
+  },
+  {
+   "desc": "isaret konvansiyonu capasi mevcut (nabla^0 = -d/dt)",
+   "detail": "",
+   "id": "N7",
+   "pass": true
+  },
+  {
+   "desc": "xi R terimlerinin YOKLUGU belgelenmis",
+   "detail": "",
+   "id": "N8",
+   "pass": true
+  },
+  {
+   "desc": "her parametre noktasi etiketli",
+   "detail": "",
+   "id": "N60",
+   "pass": true
+  },
+  {
+   "desc": "mu probe konvansiyonu kayitli (Phi bagimli m_eff)",
+   "detail": "",
+   "id": "N61",
+   "pass": true
+  },
+  {
+   "desc": "eksik kanonik girdiler listelendi",
+   "detail": "",
+   "id": "N62",
+   "pass": true
+  },
+  {
+   "desc": "envanter eksiksiz ve siniflandirmalar dengeli",
+   "detail": "{'CANONICAL_EXPLICIT': 10, 'CANONICAL_DERIVED': 2, 'CONDITIONAL': 3, 'MISSING': 5}",
+   "id": "N9",
+   "pass": true
+  },
+  {
+   "desc": "Phi-psi arasinda tam olarak BIR dogrudan operator var (3 kayit, tek serbestlik)",
+   "detail": "['I05', 'I08', 'I09'] (I05, I07, I08, I09 ayni serbestligin farkli ifadeleridir)",
+   "id": "N10",
+   "pass": true
+  },
+  {
+   "desc": "turev baglasmasi / trilinear portal YOK olarak isaretlendi",
+   "detail": "",
+   "id": "N11",
+   "pass": true
+  },
+  {
+   "desc": "eksik parametreler sifira kodlanmadi",
+   "detail": "",
+   "id": "N12",
+   "pass": true
+  },
+  {
+   "desc": "psi proxy uyarisi kayitli",
+   "detail": "",
+   "id": "N13",
+   "pass": true
+  },
+  {
+   "desc": "psi sureklilik denklemi zincir kurali ile dogrulandi",
+   "detail": "4.166e-16",
+   "id": "N14",
+   "pass": true
+  },
+  {
+   "desc": "Phi sureklilik denklemi dogrulandi",
+   "detail": "9.741e-16",
+   "id": "N15",
+   "pass": true
+  },
+  {
+   "desc": "toplam enerji korunumu (sonlu fark) dogrulandi",
+   "detail": "2.550e-08",
+   "id": "N16",
+   "pass": true
+  },
+  {
+   "desc": "uyarma kaynagi kapali formu dogrulandi",
+   "detail": "8.206e-16",
+   "id": "N17",
+   "pass": true
+  },
+  {
+   "desc": "kontravaryant -> zaman bileseni gecisi dogrulandi",
+   "detail": "0.000e+00",
+   "id": "N18",
+   "pass": true
+  },
+  {
+   "desc": "tachyon esigi Phi_c'de dogru isaret degistiriyor",
+   "detail": "",
+   "id": "N19",
+   "pass": true
+  },
+  {
+   "desc": "psi=0 degismez alt-manifold: Q = 0 ve Phi geri tepkimesi = 0",
+   "detail": "",
+   "id": "N20",
+   "pass": true
+  },
+  {
+   "desc": "isaret kurali (Phi Phi_dot) dogrulandi",
+   "detail": "",
+   "id": "N21",
+   "pass": true
+  },
+  {
+   "desc": "boyutlar: [U_Phi_psi]=4, [m_eff^2]=2, [Q]=5",
+   "detail": "{'U_Phi_psi': 4, 'm_eff^2': 2, 'Q_nu': 5, 'Q_0': 5}",
+   "id": "N22",
+   "pass": true
+  },
+  {
+   "desc": "aktarim kapasitesi / gereken uyarma enerjisi orani hesaplandi",
+   "detail": "1.005e+02",
+   "id": "N23",
+   "pass": true
+  },
+  {
+   "desc": "alti mekanizma ayri ayri siniflandirildi",
+   "detail": "",
+   "id": "N24",
+   "pass": true
+  },
+  {
+   "desc": "dissipatif Phi->psi kanali YOK olarak kaydedildi",
+   "detail": "",
+   "id": "N25",
+   "pass": true
+  },
+  {
+   "desc": "psi->SM kanali yonu ters olarak kaydedildi",
+   "detail": "",
+   "id": "N26",
+   "pass": true
+  },
+  {
+   "desc": "kanonik olmayan mekanizmalar benchmark bile yapilmadan ayrildi",
+   "detail": "",
+   "id": "N27",
+   "pass": true
+  },
+  {
+   "desc": "QFA sonum orani bagimsiz yeniden uretildi",
+   "detail": "4.285825",
+   "id": "N28",
+   "pass": true
+  },
+  {
+   "desc": "dogal IC quartik kriteri saglamiyor (R4 = 1/2 sinirda)",
+   "detail": "0.5000000000000001",
+   "id": "N29",
+   "pass": true
+  },
+  {
+   "desc": "yuksek olcekte quartik satir sayisi = 0",
+   "detail": "0/42",
+   "id": "N30",
+   "pass": true
+  },
+  {
+   "desc": "enerji rezervi yeterli ama kanal ayri konu olarak kaydedildi",
+   "detail": "",
+   "id": "N31",
+   "pass": true
+  },
+  {
+   "desc": "aktarimin dogal IC'yi degistirmedigi kaydedildi",
+   "detail": "",
+   "id": "N32",
+   "pass": true
+  },
+  {
+   "desc": "psi=0 kosusu tam degismez (Q = 0, psi = 0)",
+   "detail": "",
+   "id": "N33",
+   "pass": true
+  },
+  {
+   "desc": "zincir kurali artigi tum kosularda < 1e-12",
+   "detail": "2.74e-16",
+   "id": "N34",
+   "pass": true
+  },
+  {
+   "desc": "enerji bilanco artigi (FD) izgara inceldikce monoton kuculuyor",
+   "detail": "6.79e-01 -> 1.78e-01 -> 7.09e-02",
+   "id": "N35",
+   "pass": true
+  },
+  {
+   "desc": "FD artigi birinci mertebe yakinsiyor (gozlenen mertebe >= 0.8)",
+   "detail": "p=0.97 son=7.09e-02",
+   "id": "N35b",
+   "pass": true
+  },
+  {
+   "desc": "3 cozucu (solver) ayni rejimi veriyor",
+   "detail": "['ADIABATIC_TRACKING_OF_MINIMUM', 'ADIABATIC_TRACKING_OF_MINIMUM', 'ADIABATIC_TRACKING_OF_MINIMUM']",
+   "id": "N36",
+   "pass": true
+  },
+  {
+   "desc": "izgara ve tolerans calismalari 1e-4 duzeyinde kararli",
+   "detail": "grid=1.3e-06 tol=0.0e+00",
+   "id": "N37",
+   "pass": true
+  },
+  {
+   "desc": "Phi geri tepkimesi ihmal edilebilir",
+   "detail": "1.2871618715292235e-10",
+   "id": "N38",
+   "pass": true
+  },
+  {
+   "desc": "kanonik (dogal IC) kosullarda kuartik aday YOK",
+   "detail": "[]",
+   "id": "N39",
+   "pass": true
+  },
+  {
+   "desc": "kuartik aday yalnizca buyuk (kanonik olmayan) seed ile",
+   "detail": "{'between_psi_over_psi_0': [100.0, 200.0], 'E_excitation_at_upper_GeV4': 1.5840399999999685e+58, 'capacity_over_requirement_at_upper': 0.0008762368547996527, 'R4_lower': 0.4066370642513799, 'R4_upper': 0.6229581097287721}",
+   "id": "N40",
+   "pass": true
+  },
+  {
+   "desc": "aktarim kapasitesi gereken uyarmanin altinda",
+   "detail": "0.0008762368547996527",
+   "id": "N41",
+   "pass": true
+  },
+  {
+   "desc": "iki-alan kesitinin gec zaman patolojisi (H^2<=0) belgelendi",
+   "detail": "['MINKOWSKI_s1.41421', 'MINKOWSKI_s6']",
+   "id": "N42b",
+   "pass": true
+  },
+  {
+   "desc": "Minkowski kontrolu ayri etiketlendi",
+   "detail": "",
+   "id": "N42",
+   "pass": true
+  },
+  {
+   "desc": "verimlilik tanimi yerel korunuma dayandirildi",
+   "detail": "",
+   "id": "N43",
+   "pass": true
+  },
+  {
+   "desc": "isaretli verim negatif (kanonik yokus psi'den alir)",
+   "detail": "-2.476e-11",
+   "id": "N44",
+   "pass": true
+  },
+  {
+   "desc": "kanonik olarak hesaplanamayan buyuklukler listelendi",
+   "detail": "",
+   "id": "N45",
+   "pass": true
+  },
+  {
+   "desc": "kuartik adaylarin gereksinimi kapasiteyi asiyor",
+   "detail": "",
+   "id": "N46",
+   "pass": true
+  },
+  {
+   "desc": "kategori A ve B ayri listelendi",
+   "detail": "",
+   "id": "N47",
+   "pass": true
+  },
+  {
+   "desc": "uzantilara katsayi atanmadi ve gate etkisi yok",
+   "detail": "",
+   "id": "N48",
+   "pass": true
+  },
+  {
+   "desc": "kanonik ama hesaplanamayan mekanizmalar ayrildi",
+   "detail": "",
+   "id": "N49",
+   "pass": true
+  },
+  {
+   "desc": "birincil karar etiketi tanimli listeden",
+   "detail": "",
+   "id": "N50",
+   "pass": true
+  },
+  {
+   "desc": "kullanilmayan etiketler gerekcesiyle kaydedildi",
+   "detail": "",
+   "id": "N51",
+   "pass": true
+  },
+  {
+   "desc": "kuartik etkinlesme iddia edilmedi",
+   "detail": "",
+   "id": "N52",
+   "pass": true
+  },
+  {
+   "desc": "kapsam uyarisi (imkansizlik iddiasi yok) kayitli",
+   "detail": "",
+   "id": "N53",
+   "pass": true
+  },
+  {
+   "desc": "iddia defteri tam ve iki durumlu",
+   "detail": "",
+   "id": "N54",
+   "pass": true
+  },
+  {
+   "desc": "dort olgunluk ekseni ayri etiketlendi",
+   "detail": "",
+   "id": "N55",
+   "pass": true
+  },
+  {
+   "desc": "sahte yuzde yok",
+   "detail": "",
+   "id": "N56",
+   "pass": true
+  },
+  {
+   "desc": "gate ve PR degismezleri kayitli",
+   "detail": "",
+   "id": "N57",
+   "pass": true
+  },
+  {
+   "desc": "yeni kampanya baslatilmadi",
+   "detail": "",
+   "id": "N58",
+   "pass": true
+  },
+  {
+   "desc": "fiziksel tamamlanma yuzdesi iddia edilmedi",
+   "detail": "",
+   "id": "N59",
+   "pass": true
+  }
+ ],
+ "failed": [],
+ "module": "S10 audit checks",
+ "n_checks": 64,
+ "n_passed": 64,
+ "schema": "ptum.q57/v1.0"
+}

@@ -1,0 +1,141 @@
+{
+ "benchmark_choice": {
+  "E_th_GeV": {
+   "label": "BENCHMARK_CHOICE",
+   "value": 1e+16,
+   "why": "kanonik araligin [1e15,1e16] ust ucu; sayisal kosular icin secildi"
+  },
+  "mu_probe": {
+   "label": "BENCHMARK_CHOICE",
+   "value": 1410673597966.5815,
+   "why": "QFA ile tutarlilik icin Phi=0.99 Phi_c probe'u"
+  }
+ },
+ "canonical": {
+  "E_th_range_GeV": {
+   "label": "CANONICAL",
+   "source": "main.tex:1476",
+   "value": [
+    1000000000000000.0,
+    1e+16
+   ]
+  },
+  "M_Pl_GeV": {
+   "label": "CANONICAL",
+   "source": "main.tex (indirgenmis Planck kutlesi)",
+   "value": 2.435e+18
+  },
+  "Phi_c_over_M_Pl": {
+   "label": "CANONICAL",
+   "source": "ptum_inflation_background (epsilon_H=1 ucu), main.tex:1466-1478",
+   "value": 0.9862280831209068
+  },
+  "V0_GeV4": {
+   "label": "CANONICAL",
+   "source": "main.tex:950",
+   "value": 1e+64
+  },
+  "lambda_phi": {
+   "label": "CANONICAL",
+   "source": "main.tex:66",
+   "value": 0.02
+  },
+  "lambda_psi": {
+   "label": "CANONICAL (mertebe)",
+   "source": "main.tex:841 (mertebe duzeyi)",
+   "value": 0.1
+  },
+  "m_psi_GeV": {
+   "label": "CANONICAL",
+   "source": "main.tex:1242",
+   "value": 10000000000000.0
+  }
+ },
+ "derived": {
+  "C_A": {
+   "formula": "alpha m_psi^2 / E_th^2 (boyutsuz)",
+   "label": "CANONICAL_DERIVED",
+   "role": "U_Phi_psi katsayisi",
+   "value": 1.7339929956594505e-11
+  },
+  "H_c_GeV": {
+   "formula": "sqrt(rho_end/(3 M_Pl^2)), rho_end/V_0=0.02889739",
+   "label": "CANONICAL_DERIVED",
+   "value": 4030600456195.6963
+  },
+  "V_min_at_Phi_zero_GeV4": {
+   "formula": "-m_eff^4/(4 lambda_psi) at Phi=0",
+   "label": "CANONICAL_DERIVED",
+   "note": "psi sektoru Hilbert enerjisinin alt siniri (negatif)",
+   "value": -2.5e+52
+  },
+  "alpha": {
+   "formula": "(E_th/Phi_c)^2",
+   "label": "CANONICAL_DERIVED",
+   "source": "main.tex:1472",
+   "value": 1.7339929956594507e-05
+  },
+  "damping_ratio": {
+   "formula": "3 H_c/(2 mu)",
+   "label": "CANONICAL_DERIVED",
+   "recorded": 4.29,
+   "source": "main.tex:378",
+   "value": 4.285825362442751
+  },
+  "excitation_for_quartic_GeV4": {
+   "formula": "U(sqrt2 psi_0)",
+   "label": "CANONICAL_DERIVED",
+   "value": 9.900249999999806e+48
+  },
+  "kappa": {
+   "formula": "alpha M_Pl^2/E_th^2 = (M_Pl/Phi_c)^2",
+   "label": "CANONICAL_DERIVED",
+   "value": 1.0281234619688906
+  },
+  "mu_GeV": {
+   "formula": "sqrt(|m_eff^2|) at Phi = 0.99 Phi_c",
+   "label": "CANONICAL_DERIVED",
+   "note": "QFA ile AYNI konvansiyon: mu bir PROBE noktasidir; m_eff^2 Phi'ye baglidir ve Phi->0 icin m_psi^2'e yaklasir",
+   "value": 1410673597966.5815
+  },
+  "psi_0_GeV": {
+   "formula": "mu/sqrt(lambda_psi)",
+   "label": "CANONICAL_DERIVED",
+   "value": 4460941604639.07
+  },
+  "psi_0loc_range_over_psi_0": {
+   "formula": "sqrt(|m_eff^2(Phi)|/lambda_psi)/psi_0",
+   "label": "CANONICAL_DERIVED",
+   "value": [
+    0.0,
+    7.088812050083394
+   ]
+  }
+ },
+ "label_rule": "Her sayisal nokta CANONICAL / CANONICAL_DERIVED / BENCHMARK_CHOICE / HYPOTHETICAL etiketlerinden birini tasir; etiketsiz nokta yoktur.",
+ "missing_canonical_inputs": [
+  {
+   "symbol": "Lambda",
+   "why": "psi-SM boyut-5 operatoru katsayisi"
+  },
+  {
+   "symbol": "g_psiH",
+   "why": "Higgs portali katsayisi"
+  },
+  {
+   "symbol": "C_f",
+   "why": "flavor matrisleri"
+  },
+  {
+   "symbol": "E_th (nokta degeri)",
+   "why": "yalnizca aralik ve V_0^{1/4} iliskisi verili"
+  },
+  {
+   "symbol": "lambda_psi (nokta degeri)",
+   "why": "yalnizca ~0.1 mertebesi verili"
+  }
+ ],
+ "module": "S2b parameter sets",
+ "null_zero_policy": "Eksik parametreler SIFIR kabul edilmedi; 'MISSING' olarak isaretlendi ve hicbir hesapta kullanilmadi.",
+ "schema": "ptum.q57/v1.0"
+}

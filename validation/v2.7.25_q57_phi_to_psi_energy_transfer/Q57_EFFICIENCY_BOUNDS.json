@@ -1,0 +1,112 @@
+{
+ "analytic_bounds": {
+  "capacity_GeV4": 9.949999999999901e+50,
+  "capacity_formula": "|int Q_psi^0 dt| <= C_A psi_max^2 |Delta(Phi^2)|/2",
+  "capacity_over_excitation": 100.50251256281504,
+  "excitation_energy_for_quartic_GeV4": 9.900249999999806e+48,
+  "note": "Kapasite psi sektorunun KENDI enerji olcegine gore buyuktur; ancak isaret kanonik yokus boyunca NEGATIFTIR, yani kanal psi'ye enerji AKITMAZ."
+ },
+ "benchmark_and_hypothetical": {
+  "minkowski_control": [
+   {
+    "R4_tail": 0.2038760828087052,
+    "classification": "ADIABATIC_TRACKING_OF_MINIMUM",
+    "h2_pathology_tau": 0.0,
+    "tag": "MINKOWSKI_s1.41421",
+    "w_tail": -0.226919192545166
+   },
+   {
+    "R4_tail": 0.32909398371034504,
+    "classification": "ADIABATIC_TRACKING_OF_MINIMUM",
+    "h2_pathology_tau": 0.0,
+    "tag": "MINKOWSKI_s6",
+    "w_tail": 0.034236669013271305
+   },
+   {
+    "R4_tail": 0.9289590230751703,
+    "classification": "QUARTIC_CANDIDATE",
+    "h2_pathology_tau": null,
+    "tag": "MINKOWSKI_s200",
+    "w_tail": 0.33555363779675146
+   },
+   {
+    "R4_tail": 0.9582146036685507,
+    "classification": "QUARTIC_CANDIDATE",
+    "h2_pathology_tau": null,
+    "tag": "MINKOWSKI_s1000",
+    "w_tail": 0.33430105645962976
+   }
+  ],
+  "note": "H=0 icin Hilbert sektoru toplam enerjisi negatif oldugundan H^2<=0 patolojisi olusur; bu kosular KANIT OLARAK KULLANILMAZ, yalnizca kayit tutma uyarisi."
+ },
+ "computed": {
+  "E_phi_available_GeV4": 2.8897389594751316e+62,
+  "Q_negative_fraction": 0.5263092113485814,
+  "Q_over_3H_rho_psi_max": 414.6787869795166,
+  "Q_over_H_rho_phi_max": 1.5014838051237252e-08,
+  "eta_absolute": 6.798316029390551e-11,
+  "eta_signed": -2.475848052649531e-11,
+  "int_Q_dt_GeV4": -7.154554575481987e+51,
+  "int_Q_exc_dt_GeV4": 1.7750570812235751e+52,
+  "int_absQ_dt_GeV4": 1.9645358688954158e+52,
+  "interpretation": "eta_signed < 0: kanonik yokus boyunca psi sektoru enerji KAYBEDER. |eta| ~ 1e-11 mertebesindedir; fuel enerjisinin ihmal edilebilir bir kismi yer degistirir."
+ },
+ "definition": {
+  "Delta_E_psi": "int Q_psi^0 dt (Hilbert sektoru, GeV^4)",
+  "E_Phi_available": "rho_Phi(t=0), esik anindaki fuel enerjisi (GeV^4)",
+  "eta_phi_to_psi": "eta = Delta E_psi / E_Phi,available",
+  "justification": "Yerel (kovaryant) korunum kullanilir: nabla_mu T_i^{mu nu} = Q_i^nu. Kuresel enerji korunumu VARSAYILMADI; FRW arka planinda rho_dot + 3H(rho+p) = Q^0 kullanildi.",
+  "sign_convention": "Q_psi^0 > 0, psi sektorune enerji GIRISI demektir (main.tex:2601-2605)"
+ },
+ "module": "S6 transfer efficiency and bounds",
+ "not_canonically_computable": [
+  "psi -> SM aktarim hizi (Gamma_psi): Lambda, g_psiH, C_f sayisal degerleri YOK",
+  "kuantum mod uretimi (delta psi_k): homojen kodda evrilmiyor; seed genligi KANONIK DEGIL",
+  "chi-Phi_res aktarimi: Q57 kapsami disi (ayri sektor cifti)",
+  "reheating sonrasi entropi uretimi: kanonik sayisal girdiler YOK"
+ ],
+ "quartic_candidates_summary": {
+  "critical_seed": {
+   "E_excitation_at_upper_GeV4": 1.5840399999999685e+58,
+   "R4_lower": 0.4066370642513799,
+   "R4_upper": 0.6229581097287721,
+   "between_psi_over_psi_0": [
+    100.0,
+    200.0
+   ],
+   "capacity_over_requirement_at_upper": 0.0008762368547996527
+  },
+  "n": 2,
+  "statement": "Kuartik salinim yalnizca |psi_init| >= ~200 psi_0 (kanonik olmayan) ile gorulur; bu kosularda bile kanal yalnizca ~1e55 GeV^4 mertebesinde enerji alisverisi yapar, gereken uyarma enerjisi ise ~1e58 GeV^4'dur.",
+  "table": [
+   {
+    "E_excitation_initial_GeV4": 1.5840399999999685e+58,
+    "R4_tail": 0.6229581097287721,
+    "capacity_over_requirement": 0.0008762368547996527,
+    "int_Q_dt_GeV4": -1.237248856283958e+55,
+    "int_absQ_dt_GeV4": 1.3879942274768142e+55,
+    "seed_over_psi_0": 200.0,
+    "tag": "SEED_200",
+    "w_tail": 0.3753729077419932
+   },
+   {
+    "E_excitation_initial_GeV4": 9.900249999999807e+60,
+    "R4_tail": 0.9117780150319513,
+    "capacity_over_requirement": 3.468095408271714e-05,
+    "int_Q_dt_GeV4": -3.0705630288753167e+56,
+    "int_absQ_dt_GeV4": 3.433501156574137e+56,
+    "seed_over_psi_0": 1000.0,
+    "tag": "SEED_1000",
+    "w_tail": 0.3315567272140924
+   }
+  ]
+ },
+ "schema": "ptum.q57/v1.0",
+ "verdict_input": {
+  "channel_dissipative": false,
+  "channel_exists": true,
+  "signed_flow_into_psi_during_roll": false,
+  "sufficient_reason": "kapasite/gereksinim ~ 1e-3 (kritik seed) ve isaret ters",
+  "sufficient_to_reach_quartic": false
+ }
+}

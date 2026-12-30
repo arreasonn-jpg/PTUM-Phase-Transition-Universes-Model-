@@ -1,0 +1,36 @@
+{
+ "declared_boundaries": [
+  "Yeni Stage-5 / 3B lattice / kuantum seed kampanyasi BASLATILMADI",
+  "Q56 BASLATILMADI",
+  "Hicbir PR merge EDILMEDI",
+  "Kanonik kaynakta bulunmayan katsayi veya baslangic kosulu UYDURULMADI",
+  "'null' degerler SIFIRA donusturulmedi; MISSING olarak isaretlendi"
+ ],
+ "gates": {
+  "gate_5": "NOT MET",
+  "gate_6": "NOT MET",
+  "gate_8": "PARTIAL",
+  "gate_9": "NOT MET"
+ },
+ "module": "S13 invariants",
+ "new_campaigns_started": {
+  "inhomogeneous_modes": false,
+  "q56_started": false,
+  "quantum_seed": false,
+  "stage5_3d": false
+ },
+ "new_coefficients_assigned": false,
+ "note": "Gate ve Stage durumlari bu paket tarafindan DEGISTIRILMEDI; Q57 bilimsel bir arastirma paketidir, gate kaniti degildir.",
+ "null_values_replaced_by_zero": false,
+ "p01": "NOT STARTED",
+ "physical_completion_claim_pct": null,
+ "pull_requests": {
+  "merge": "NONE",
+  "pr_36": "OPEN",
+  "pr_37": "DRAFT"
+ },
+ "q47_to_q55_modified": false,
+ "qfa_package_modified": false,
+ "schema": "ptum.q57/v1.0",
+ "stage_5": "CLOSED"
+}

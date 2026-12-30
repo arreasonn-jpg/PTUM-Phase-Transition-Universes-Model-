@@ -1,0 +1,42 @@
+{
+ "axes": [
+  {
+   "axis": "Yazilim ve kanit kokeni",
+   "basis": "11 onceki manifest + QFA manifesti dogrulandi (283 dosya), 35 kaynak capasi, ASCII-only modul, SHA256 manifest + test dosyasi",
+   "gaps": [],
+   "status": "STRONG"
+  },
+  {
+   "axis": "Sayisal dogrulama",
+   "basis": "3 cozucu (solver), 3 tolerans, 3 izgara, IC duyarliligi, zincir kurali artigi 2.7e-16, FD artigi izgara ile monoton azaliyor",
+   "gaps": [
+    "FD artigi cikti izgarasina duyarli (birinci mertebe)",
+    "kuantum mod dinamigi yok",
+    "gec zaman H^2<=0 patolojisi"
+   ],
+   "status": "MODERATE"
+  },
+  {
+   "axis": "Teorik/matematiksel kapanis",
+   "basis": "Q^nu ve Q^0 kanonik kaynakta kapali formda; bagimsiz yeniden turetildi ve isaret konvansiyonu cozuldu; korunum kimlikleri tam",
+   "gaps": [
+    "psi->SM aktarim hizi hesaplanamaz (Lambda, g_psiH yok)",
+    "kuantum seed genligi kanonik degil"
+   ],
+   "status": "MODERATE_WEAK"
+  },
+  {
+   "axis": "Fiziksel dogrulama",
+   "basis": "Kanonik yuksek olcekte kuartik etkinlesme GORULMEDI; kuartik adaylar yalnizca kanonik olmayan seedlerle ve kontrol amaciyla elde edildi",
+   "gaps": [
+    "yeni fiziksel parametre yok",
+    "Stage-5/3B kampanyasi yok"
+   ],
+   "status": "NONE"
+  }
+ ],
+ "module": "S12 maturity (durum etiketleri, sahte yuzde yok)",
+ "no_fake_percentages": true,
+ "policy": "Yuzde yerine STRONG/MODERATE/MODERATE_WEAK/NONE durum etiketleri kullanildi.",
+ "schema": "ptum.q57/v1.0"
+}

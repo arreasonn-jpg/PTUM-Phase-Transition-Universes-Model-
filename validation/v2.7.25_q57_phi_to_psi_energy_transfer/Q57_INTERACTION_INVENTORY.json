@@ -1,0 +1,308 @@
+{
+ "class_counts": {
+  "CANONICAL_DERIVED": 2,
+  "CANONICAL_EXPLICIT": 10,
+  "CONDITIONAL": 3,
+  "MISSING": 5
+ },
+ "derivative_or_trilinear_phi_psi_terms": [
+  "I16",
+  "I17"
+ ],
+ "direct_phi_psi_terms": [
+  "I05",
+  "I08",
+  "I09"
+ ],
+ "inventory": [
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "field_dims": {
+    "Phi": 1
+   },
+   "id": "I01",
+   "mass_dim": 4,
+   "note": "enerji aktarimina dogrudan katilmaz",
+   "sector": "Phi",
+   "sign": "kinetik (+ rho_Phi icinde)",
+   "source": "main.tex:287-289",
+   "term": "-1/2 (d Phi)^2",
+   "transfer_role": "kinetik rezervuar"
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "field_dims": {
+    "psi": 1
+   },
+   "id": "I02",
+   "mass_dim": 4,
+   "note": "",
+   "sector": "psi",
+   "sign": "kinetik",
+   "source": "main.tex:356",
+   "term": "-1/2 (d psi)^2",
+   "transfer_role": "alinan taraf"
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "field_dims": {
+    "Phi": 1
+   },
+   "id": "I03",
+   "mass_dim": 4,
+   "note": "CW duzeltmesi ayrica degerlendirilmedi",
+   "sector": "Phi",
+   "sign": "potansiyel (rho_Phi icinde +)",
+   "source": "main.tex:290-300",
+   "term": "V_eff(Phi) = V_0(1-e^{-lambda_Phi Phi^2/M_Pl^2})",
+   "transfer_role": "ana enerji rezervuari"
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "field_dims": {
+    "psi": 1
+   },
+   "id": "I04",
+   "mass_dim": 4,
+   "note": "",
+   "sector": "psi",
+   "sign": "potansiyel; m_eff^2<0 tachyonik",
+   "source": "main.tex:355-360",
+   "term": "V_act = 1/2 m_eff^2(Phi) psi^2 + lambda_psi/4 psi^4",
+   "transfer_role": "psi potansiyeli"
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "field_dims": {
+    "Phi": 1,
+    "psi": 1
+   },
+   "id": "I05",
+   "mass_dim": 4,
+   "note": "boyut-4 operator, boyutsuz katsayi alpha; E_th^2 ile bastirilmis gorunum kutle teriminden gelir",
+   "sector": "Phi-psi",
+   "sign": "L'de -U; U >= 0 (alpha>0)",
+   "source": "main.tex:2481 (ayni operator: 2138, 355-360)",
+   "term": "U_Phi_psi = (alpha m_psi^2/(2E_th^2)) Phi^2 psi^2",
+   "transfer_role": "TEK dogrudan Phi-psi terimi; psi kutlesinin Phi bagimliligi"
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "field_dims": {},
+   "id": "I06",
+   "mass_dim": 2,
+   "note": "cift sayilmamali",
+   "sector": "psi",
+   "sign": "Phi<Phi_c icin m_eff^2 < 0",
+   "source": "main.tex:362-364",
+   "term": "m_eff^2(Phi) = m_psi^2(alpha Phi^2/E_th^2 - 1)",
+   "transfer_role": "I05'in yeniden ifadesi (ayni serbestlik)"
+  },
+  {
+   "classification": "CANONICAL_DERIVED",
+   "field_dims": {
+    "Phi": 1,
+    "psi": 1
+   },
+   "id": "I07",
+   "mass_dim": 3,
+   "note": "I05'in Euler-Lagrange turevi",
+   "sector": "Phi",
+   "sign": "+ (kuvvet terimi)",
+   "source": "main.tex:414",
+   "term": "+(alpha m_psi^2/E_th^2) Phi psi^2 (Phi EOM'de)",
+   "transfer_role": "psi'nin Phi uzerindeki geri tepkimesi"
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "field_dims": {
+    "Phi": 1,
+    "psi": 1
+   },
+   "id": "I08",
+   "mass_dim": 5,
+   "note": "",
+   "sector": "Phi-psi",
+   "sign": "antisimetrik (toplam sifir)",
+   "source": "main.tex:2565-2569",
+   "term": "Q_Phi^nu = -Q_psi^nu = +alpha m_psi^2 (Phi/E_th^2) psi^2 d^nu Phi",
+   "transfer_role": "aktarim vektoru (Hilbert sektor ayrimi)"
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "field_dims": {
+    "Phi": 1,
+    "psi": 1
+   },
+   "id": "I09",
+   "mass_dim": 5,
+   "note": "isaret uyarisi main.tex:2688",
+   "sector": "Phi-psi",
+   "sign": "(-,+,+,+) imzada nabla^0 = -d/dt; Phi_dot<0 => Q_psi^0<0",
+   "source": "main.tex:2584-2586",
+   "term": "Q_psi^0 = -Q_Phi^0 = +(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot",
+   "transfer_role": "arka plan enerji aktarim hizi"
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "field_dims": {
+    "Phi": 1,
+    "psi": 1
+   },
+   "id": "I10",
+   "mass_dim": 5,
+   "note": "yeni etkilesim DEGIL",
+   "sector": "psi",
+   "sign": "psi -> psi_0,loc izlediginde SIFIR",
+   "source": "main.tex:2547-2549",
+   "term": "Q_psi_exc^0 = Q_psi^0 - dV_min/dt",
+   "transfer_role": "uyarma enerjisi kayit tutma kaydirmasi"
+  },
+  {
+   "classification": "CONDITIONAL",
+   "field_dims": {
+    "O_SM": 4,
+    "psi": 1
+   },
+   "id": "I11",
+   "mass_dim": 4,
+   "note": "Lambda ve C_f belirtilmemis; sayisal hesap YAPILAMAZ",
+   "sector": "psi-SM",
+   "sign": "L'de -",
+   "source": "main.tex:2140",
+   "term": "-(psi/Lambda) O_SM",
+   "transfer_role": "psi'DEN SM'e akis (kaynak degil, KANAL CIKISI)"
+  },
+  {
+   "classification": "CONDITIONAL",
+   "field_dims": {
+    "H": 1,
+    "psi": 1
+   },
+   "id": "I12",
+   "mass_dim": 4,
+   "note": "g_psiH sayisal deger YOK",
+   "sector": "psi-Higgs",
+   "sign": "L'de -",
+   "source": "main.tex:2141",
+   "term": "-(1/2) g_psiH psi^2 H^dag H",
+   "transfer_role": "psi'DEN Higgs/SM'e akis"
+  },
+  {
+   "classification": "CANONICAL_DERIVED",
+   "field_dims": {
+    "psi": 1
+   },
+   "id": "I13",
+   "mass_dim": 5,
+   "note": "sayisal olarak hesaplanamaz (Lambda, g_psiH yok)",
+   "sector": "psi-SM",
+   "sign": "iki yonlu, psi genligine bagli",
+   "source": "main.tex:2648-2656",
+   "term": "Q_psi,Y^0 = -(O_SM/Lambda) psi_dot; Q_psi,H^0 = +(g_psiH/2) psi^2 d(H^dag H)/dt",
+   "transfer_role": "reheating aktarimi (perturbatif rejimde)"
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "field_dims": {
+    "Phi_res": 1,
+    "chi": 1
+   },
+   "id": "I14",
+   "mass_dim": 4,
+   "note": "Q57 kapsami disi, yalnizca envanter",
+   "sector": "chi-Phi_res",
+   "sign": "L'de -",
+   "source": "main.tex:383-386",
+   "term": "-g_DM chi^2 Phi_res^2",
+   "transfer_role": "Phi-psi ile ILGISIZ (baska sektor cifti)"
+  },
+  {
+   "classification": "MISSING",
+   "field_dims": {
+    "phi": 1
+   },
+   "id": "I15",
+   "mass_dim": 4,
+   "note": "kanonik kaynakta ACIKCA disarida birakilmis",
+   "sector": "crossover",
+   "sign": "YOK",
+   "source": "main.tex:2205-2213",
+   "term": "xi_varphi phi^2 R, xi_H H^dag H R",
+   "transfer_role": "egri uzay baglasmasi ile etkin sonum degisimi (model uzantisi)"
+  },
+  {
+   "classification": "MISSING",
+   "field_dims": {
+    "Phi": 1,
+    "psi": 1
+   },
+   "id": "I16",
+   "mass_dim": 4,
+   "note": "denklemlerden TURETILEMEZ; katsayi atanamaz",
+   "sector": "Phi-psi",
+   "sign": "YOK",
+   "source": "YOK",
+   "term": "kinetik karisim / turev baglasmasi (or. xi Phi d_mu psi d^mu psi, G^{mu nu} d_mu Phi d_nu psi)",
+   "transfer_role": "kanonik olmayan aktarim kanali"
+  },
+  {
+   "classification": "MISSING",
+   "field_dims": {
+    "Phi": 1,
+    "psi": 1
+   },
+   "id": "I17",
+   "mass_dim": 3,
+   "note": "psi -> -psi simetrisini bozar; kaynakta YOK",
+   "sector": "Phi-psi",
+   "sign": "YOK",
+   "source": "YOK",
+   "term": "trilinear sigma Phi psi^2 veya sigma Phi psi (tek psi'li portal)",
+   "transfer_role": "gercek bozunma kanali (Phi -> psi psi)"
+  },
+  {
+   "classification": "CONDITIONAL",
+   "field_dims": {
+    "psi": 1
+   },
+   "id": "I18",
+   "mass_dim": 4,
+   "note": "sayisal olarak Q57 kapsaminda cozulmedi",
+   "sector": "psi (inhomojen)",
+   "sign": "tachyonik buyume",
+   "source": "main.tex:723-742",
+   "term": "delta psi_k lineer mod denklemi",
+   "transfer_role": "homojen kodda EVRILMEZ; kuantum seed'in tek kanonik tanimi"
+  },
+  {
+   "classification": "MISSING",
+   "field_dims": {},
+   "id": "I19",
+   "mass_dim": 1,
+   "note": "yalnizca 1e15-1e16 GeV araligi ve V_0^{1/4} iliskisi verili",
+   "sector": "parametre",
+   "sign": "-",
+   "source": "main.tex:1476, 3856",
+   "term": "E_th sayisal degeri",
+   "transfer_role": "Q aktariminin normalize edilmesi"
+  },
+  {
+   "classification": "MISSING",
+   "field_dims": {},
+   "id": "I20",
+   "mass_dim": 1,
+   "note": "sifir olarak KODLANMADI; 'hesaplanamaz' olarak isaretlendi",
+   "sector": "parametre",
+   "sign": "-",
+   "source": "main.tex (sayisal deger YOK)",
+   "term": "Lambda, g_psiH, C_f, m_chi, g_DM sayisal degerleri",
+   "transfer_role": "psi->SM ve chi-Phi_res aktarimlari"
+  }
+ ],
+ "module": "S2 interaction inventory",
+ "n_terms": 20,
+ "null_zero_policy": "Sayisal degeri verilmemis parametreler (Lambda, g_psiH, E_th'in nokta degeri) SIFIR kabul edilmedi; 'MISSING' olarak isaretlendi.",
+ "proxy_note": "psi kanonik metinde 'proxy activation mode' olarak tanimlanir (main.tex:261); PSI'yi bagimsiz fiziksel alan gibi ele alan hicbir sonuc bu pakette KANONIK iddia olarak sunulmaz.",
+ "schema": "ptum.q57/v1.0"
+}

@@ -1,0 +1,95 @@
+{
+ "canonical_but_not_computed": [
+  {
+   "id": "C1",
+   "name": "Kuantum mod uretimi (delta psi_k, eq:waterfall_mode_eom)",
+   "source": "main.tex:723-742",
+   "status": "INSUFFICIENT_CANONICAL_INPUTS (seed genligi kanonik degil)",
+   "why_not": "homojen kod mod dinamigini evrimiyor"
+  },
+  {
+   "id": "C2",
+   "name": "psi -> SM perturbatif bozunma (Gamma_psi)",
+   "source": "main.tex:2454-2462, 2702",
+   "status": "INSUFFICIENT_CANONICAL_INPUTS",
+   "why_not": "Lambda, g_psiH, C_f sayisal degerleri YOK"
+  },
+  {
+   "id": "C3",
+   "name": "SM alanlarinin arka plan dinamigi (Higgs, fermionlar)",
+   "source": "main.tex:2095-2105",
+   "status": "OUT_OF_SCOPE (Stage-5/3B kampanyasi GEREKTIRIR; baslatilmadi)",
+   "why_not": "homojen kod SM alanlarini evrimiyor"
+  }
+ ],
+ "category_A_not_in_canonical_not_derivable": [
+  {
+   "coefficient_assigned": null,
+   "derivable_from_existing_equations": false,
+   "gate_impact": "NONE",
+   "id": "A1",
+   "in_canonical": false,
+   "name": "Turev baglasmasi / kinetik karisim (or. G^{mu nu} d_mu Phi d_nu psi, xi Phi (d psi)^2)",
+   "what_would_be_needed": "Yeni bir operator ve yeni bir katsayi (kanonik kaynakta YOK)",
+   "why": "Kanonik lagrangian yalnizca U_Phi_psi ~ Phi^2 psi^2 icerir; tek turevli capraz terim YOK."
+  },
+  {
+   "coefficient_assigned": null,
+   "derivable_from_existing_equations": false,
+   "gate_impact": "NONE",
+   "id": "A2",
+   "in_canonical": false,
+   "name": "Trilinear bozunma kanali (sigma Phi psi^2 veya sigma Phi psi)",
+   "what_would_be_needed": "Yeni operator + katsayi; ayrica simetri kirilmasinin gerekcesi",
+   "why": "psi -> -psi simetrisini bozar; kanonik lagrangian bu simetriyi korur. Gercek bir Phi -> psi psi bozunmasi icin gereklidir."
+  },
+  {
+   "coefficient_assigned": null,
+   "derivable_from_existing_equations": false,
+   "gate_impact": "NONE",
+   "id": "A3",
+   "in_canonical": false,
+   "name": "Egri uzay baglasmasi (xi_varphi Phi^2 R, xi_H H^dag H R)",
+   "what_would_be_needed": "xi katsayilari + yeni arka plan integrasyonu (main.tex secenek (a))",
+   "why": "main.tex:2205-2213 bu terimleri ACIKCA disarida birakir (minimal baglama)."
+  }
+ ],
+ "category_B_model_extensions": [
+  {
+   "canonical": false,
+   "coefficient_assigned": null,
+   "gate_impact": "NONE",
+   "id": "B1",
+   "name": "Etkin sonumun degistirilmesi (modified friction) ile 3H/(2mu) < 1",
+   "source_in_manuscript": "main.tex:946-951 (cozum senaryosu (a), VARSAYIM olarak listelenir)",
+   "what_would_be_needed": "Yeni bir dissipatif sektor veya xi R baglasmasi; yeni arka plan kosusu"
+  },
+  {
+   "canonical": false,
+   "coefficient_assigned": null,
+   "gate_impact": "NONE",
+   "id": "B2",
+   "name": "Rescattering / surdurulen enerji aktarimi ile psi'yi besleme",
+   "source_in_manuscript": "main.tex:953-960 (cozum senaryosu (b), VARSAYIM)",
+   "what_would_be_needed": "Kuantum mod geri tepkimesi, nonlineer rescattering veya SM kaynakli aktarim; hicbiri mevcut homojen kodda YOK"
+  },
+  {
+   "canonical": false,
+   "coefficient_assigned": null,
+   "gate_impact": "NONE",
+   "id": "B3",
+   "name": "psi'nin buyuk bir klasik seed ile baslatilmasi",
+   "source_in_manuscript": "Q57 bu pakette HESAPLANDI: |psi_init| >= ~200 psi_0 kuartik salinima goturur, ama bu seed KANONIK DEGILDIR",
+   "what_would_be_needed": "Seed'in fiziksel kaynagi (kuantum mod uretimi) gosterilmeli"
+  }
+ ],
+ "module": "S8 missing mechanisms and extensions",
+ "policy": {
+  "extensions_not_presented_as_canonical": true,
+  "no_gate_change": true,
+  "no_new_coefficients": true,
+  "statement": "Hicbir uzanti katsayisi atanmadi; hicbir uzanti kanonik sonuc olarak sunulmadi; hicbir uzanti Gate durumunu degistirmez."
+ },
+ "qfa_consistency": "QFA'nin 'enerji aktarim kanali modellenmedi' ifadesi Q57 ile KESKINLESTIRILDI: kanal kanonik olarak VARDIR (U_Phi_psi), fakat diss ipatif degildir ve psi'yi beslemez.",
+ "schema": "ptum.q57/v1.0"
+}

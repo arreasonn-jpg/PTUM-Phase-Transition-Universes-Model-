@@ -1,0 +1,11 @@
+{
+ "module": "S15 manifest",
+ "n_files": 38,
+ "note": "manifest kendisini ve Q57_MANIFEST.json'u ICERMEZ",
+ "schema": "ptum.q57/v1.0",
+ "verify": {
+  "mismatches": [],
+  "n": 38,
+  "ok": true
+ }
+}

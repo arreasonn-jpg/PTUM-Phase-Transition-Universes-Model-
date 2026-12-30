@@ -1,0 +1,71 @@
+{
+ "channel_capacity_vs_requirement": {
+  "Q_peak_GeV5": 1.1501655378149381e+64,
+  "hubble_time_GeV^-1": 2.481019914694932e-13,
+  "interpretation": "Kanal isaretini ve yonunu bir yana birakirsak bile, gereken uyarma enerjisi Hubble zamaninin ~%0.35'i kadar bir surede karsilanabilir; yani EN BASTAKI engel enerji DEGILDIR.",
+  "t_needed_over_Hubble_time": 0.003469409476679279,
+  "time_to_supply_needed_energy_at_peak_rate_GeV^-1": 8.607674003872613e-16
+ },
+ "consistency": {
+  "damping_ratio_rel_diff": 8.289450405360421e-16,
+  "h_formula_note": "QFA'da 3H_c/(2mu)=4.285825; H_c/mu = (2/3)*(3H_c/(2mu))",
+  "h_rel_diff": 9.325631706030466e-16,
+  "qfa_values_confirmed": true
+ },
+ "damping_robustness": {
+  "q_over_H_rho_phi_at_threshold": 9.874883664346521e-12,
+  "statement": "Aktarim genligi degistirir, H/mu oranini degistirmez. |Q|/(H rho_Phi) ~ 1e-12 oldugu icin H uzerindeki etkisi de ~1e-12'dir; 3H_c/(2mu) = 4.2858 > 1 sonucu kanaldan BAGIMSIZDIR."
+ },
+ "effect_on_qfa_natural_ic": {
+  "channel_effect": "TAM SIFIR: psi=0 => Q_psi^0 = 0 ve psi=0 tam cozumdur (main.tex:720). Aktarim dogal baslangic kosulunu DEGISTIRMEZ.",
+  "natural_ic": "(psi, psi_dot) = (0, 0) esik sonrasi",
+  "to_change_ic_requires": "psi'de sifirdan farkli bir seed (klasik veya kuantum mod)"
+ },
+ "energy_reserve": {
+  "needed_over_rho_phi": 3.426001496618922e-14,
+  "reserve_sufficient": true,
+  "rho_phi_at_threshold_GeV4": 2.889738959475131e+62,
+  "warning": "Rezervin yeterli olmasi kanalin var oldugu anlamina GELMEZ (ana ilke)."
+ },
+ "module": "S5 QFA connection",
+ "qfa_values": {
+  "H_c_GeV": 4030600456195.6963,
+  "H_over_omega_effective_at_minimum": 2.0203574511763747,
+  "damping_ratio_exact_endpoint_recorded": 4.285825362442748,
+  "damping_ratio_independent_recompute": 4.285825362442751,
+  "h_exact_endpoint_recorded": 2.857216908295165,
+  "h_independent_recompute": 2.8572169082951677,
+  "high_scale_quartic_rows": 0,
+  "high_scale_total_rows": 42,
+  "mu_GeV": 1410673597966.5815,
+  "natural_ic_R4": 0.5000000000000001,
+  "natural_ic_x_max": 1.4142135623730951,
+  "qfa_labels_used": [
+   "THRESHOLD_DYNAMICS_SUPPRESSES_QUARTIC_ACTIVATION",
+   "NO_QUARTIC_WINDOW_IN_TESTED_CANONICAL_DOMAIN",
+   "CONDITIONAL_BENCHMARK_WINDOW_ONLY",
+   "INSUFFICIENT_CANONICAL_INPUTS"
+  ],
+  "qfa_primary_decision": {
+   "basis": "3H_c/(2mu)=4.286 (analitik), h=2.857, dogal IC e=1 -> R4=1/2; taramada yuksek olcekte 0 quartik satir",
+   "is_canonical_result": true,
+   "label": "THRESHOLD_DYNAMICS_SUPPRESSES_QUARTIC_ACTIVATION",
+   "numerically_resolved": true,
+   "quartic_rows": 0,
+   "secondary_label": "NO_QUARTIC_WINDOW_IN_TESTED_CANONICAL_DOMAIN"
+  },
+  "source": "validation/v2.7.24_quartic_regime_feasibility_audit/*.json"
+ },
+ "quartic_activation_vs_transfer": {
+  "qfa_verdict_unchanged": true,
+  "statement": "Kanalin varligi ile quartik etkinlesmenin gerceklesmesi AYRI iddialardir; bu paket ikincisini iddia ETMEZ."
+ },
+ "requirements_for_quartic": {
+  "excitation_energy_required_GeV4": 9.900249999999806e+48,
+  "formula": "|psi| > sqrt(2) psi_0 ; U(sqrt2 psi_0) = mu^4/(4 lambda_psi)",
+  "kinetic_energy_at_boundary_GeV4": 6.794457432925994e+48,
+  "psi_required_GeV": 6308724118234.971,
+  "psi_required_over_psi_0": 1.4142135623730951
+ },
+ "schema": "ptum.q57/v1.0"
+}
