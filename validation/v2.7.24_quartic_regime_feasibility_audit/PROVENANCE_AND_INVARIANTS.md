@@ -100,9 +100,12 @@ ortamında ek bağımlılık gerektirmez.
 
 | kapsam | sonuç |
 |---|---|
-| workflow run | **CI_RUN_ID** |
-| `python-regression` | **CI_PY_RESULT** |
-| diğer işler | **CI_OTHER_RESULT** |
-| runner/altyapı hatası | **CI_INFRA_NOTE** |
+| workflow run | **52799926532** (sha `0db2cca`) |
+| `python-regression` | **queued** — iş BAŞLAMADI |
+| diğer 10 iş | **queued** |
+| kuyruk süresi | ~1.5 saat (17:13 → 19:0x UTC), ilerleme yok |
+| değerlendirme | **ALTYAPI GECİKMESİ** (GitHub runner kuyruğu); bilimsel başarısızlık **değil** |
+| önceki dal run'ları | `52746298916`, `52748461628` → success (bunlar **Q55** commit'lerine aittir, bu paketi kapsamaz) |
+| CI doğrulama durumu | **BEKLEMEDE** — paket "CI-yeşil" ilan EDİLMEDİ |
 
-CI doğrulanmadan paket "başarılı" ilan edilmez; yerel ve CI sonuçları ayrı tutulur.
+CI doğrulanmadan paket başarılı ilan edilmez. Kuyruk açıldığında sonuç ayrıca raporlanmalıdır.
