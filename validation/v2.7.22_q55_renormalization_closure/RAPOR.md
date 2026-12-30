@@ -120,6 +120,12 @@ ghost) ve flavour (`tr[C_dYY†YY†…]` tipi yeni izler) etkileri **niteliksel
 8. Kanonik/benchmark ayrımı: 16 renormalizasyon girdisi + 10 benchmark varsayımı.
 9. 40 sayısal denetim (40/40), 34 iddia, 9 Türkçe rapor, manifest.
 
+**Testler (ayrı raporlanır).** *Yerel* (`/tmp/q53venv`): Q55 test dosyası **137 passed**; tam
+suite **2056 passed, 1 skipped**; `v2.7.4` mutasyonu `git checkout --` ile geri alındı.
+*CI* (run `52746298916`, sha `62810bf`): **success** — `python-regression`, `latex-build`,
+`detect-bundled-archive` ve dört lattice/grid işi başarılı; `scan-*` ve `class-cobaya-archive-audit`
+tasarım gereği **skipped**.
+
 ### Kalanlar
 1. Kanonik `Z_ψ, Z_H, Z_{λ_H}`, `Z_γ`, `Z_y` (girdi yok).
 2. Kanonik `λ_H`, `g_s`, `g`, `g'`, `y_d` **sayısal** değerleri.

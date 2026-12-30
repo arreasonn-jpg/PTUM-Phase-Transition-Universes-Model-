@@ -55,8 +55,27 @@
 * `γ = +24/(16π²)ReT` **yalnızca karışım katkısıdır**; tam `γ` için alan `Z`'leri gerekir.
 * Benchmark sayıları PTUM sonucu **değildir**.
 
-## 6. Yerel testler ve CI
+## 6. Yerel testler ve CI (AYRI raporlanır)
 
-Yerel test sonuçları ile CI sonuçları **ayrı** raporlanır; CI tamamlanmadan paket başarılı ilan
-edilmez. Tam suite sonrası `validation/v2.7.4_energy_transfer_audit/` mutasyonu
-`git checkout --` ile geri alınır.
+### 6.1 Yerel (sandbox, `/tmp/q53venv`: pytest + numpy/scipy/sympy/mpmath)
+
+| kapsam | sonuç |
+|---|---|
+| `tests/test_ptum_q55_renormalization_closure.py` | **137 passed** (0 failed, 0 skipped) |
+| tam `tests/` suite | **2056 passed, 1 skipped** (5 uyarı, 333.7 s) |
+| `v2.7.4_energy_transfer_audit/` mutasyonu | `git checkout --` ile **geri alındı** (temiz ağaç) |
+| commit | `62810bf` |
+
+### 6.2 CI (GitHub Actions, workflow run `52746298916`, `headSha 62810bf`)
+
+| iş | sonuç |
+|---|---|
+| `python-regression` | **success** |
+| `latex-build` | **success** |
+| `detect-bundled-archive` | **success** |
+| `twofield-lattice-classical-smoke` / `-convergence` | success |
+| `lattice-uv-cutoff-audit`, `adiabatic-band-convergence-audit`, `prethreshold-mode-grid-audit` | success |
+| `scan-*`, `class-cobaya-archive-audit` | **skipped** (tasarım gereği; `PTUM.zip` ağaçta yok) |
+| workflow sonucu | **success** |
+
+**Yerel ve CI sonuçları ayrıdır**; ikisi de yeşil olmadan paket başarılı ilan edilmez.
