@@ -83,9 +83,9 @@ token kontrolüyle doğrulanmış (`all_tokens_ok = true`). En kritik üç çapa
 
 | kapsam | sonuç |
 |---|---|
-| workflow run | **52833479399** (head `0b394a8`) |
-| `python-regression` | **QUEUED — hiç çalışmadı; sonuç YOK** |
+| workflow run | **52833479399** (head `0b394a8`) → **`cancelled`**; **52835085395** (head `fd0ba36`) → `queued` |
+| `python-regression` | **HİÇ ÇALIŞMADI** (`queued` → `cancelled`); sonuç YOK |
 | diğer işler | 8 iş `queued`; 3 iş (`scan-*`, `full-waterfall-scan`) `skipped` |
-| runner/altyapı hatası | koşu ~10 dk kuyrukta kaldı; aynı workflow'un önceki üç koşusu (`52799926532`, `52814491756`, `52823261020`) **`cancelled`** ile sonuçlandı |
+| runner/altyapı hatası | bu workflow'un **beş** ardışık koşusu (`52799926532`, `52814491756`, `52823261020`, `52833479399`) iş başlamadan **`cancelled`** oldu; son koşu hâlâ `queued` |
 
 CI doğrulanmadan paket "başarılı" ilan edilmez; kuyrukta bekleyen bir workflow başarılı sayılmaz.
