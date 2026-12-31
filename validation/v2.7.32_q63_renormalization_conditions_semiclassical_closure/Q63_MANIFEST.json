@@ -1,11 +1,16 @@
 {
   "campaign": "Q63",
-  "count": 34,
+  "count": 36,
   "files": [
     {
       "bytes": 3542,
       "path": "README.md",
       "sha256": "a7df692690d96e36f789fd1a66d2d02197cb2ed3e55fa7d5a77e1a4d0af9fc4e"
+    },
+    {
+      "bytes": 6432,
+      "path": "TR-00_FINAL_RAPOR.md",
+      "sha256": "2b0c4f63e2d18d759c876759d4dc83170e5a458292d97b17594424bfdbc2d648"
     },
     {
       "bytes": 4064,
@@ -88,9 +93,14 @@
       "sha256": "776ba05c26f515889534d68fea2aa9060cb3c423b9be081927772c351f9a06f9"
     },
     {
-      "bytes": 33445,
+      "bytes": 2003,
+      "path": "TR-17_ALTERNATIF_YONTEM_PROTOKOLU.md",
+      "sha256": "20f9ae1c29d569e91caf90407f76221fafa1e9bc525ef797367ac3ec381c8eb7"
+    },
+    {
+      "bytes": 42381,
       "path": "code/make_reports.py",
-      "sha256": "eda0c46c12f312494542925780bfce4b0c7ff50bf0eda87e01b2ca2aee32f47b"
+      "sha256": "92d88ea8cd30d3534fe5fcdb14e99ca6d9f60dba235a1e574a468b6590af3fb0"
     },
     {
       "bytes": 80443,

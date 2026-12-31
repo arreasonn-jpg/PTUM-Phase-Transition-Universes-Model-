@@ -724,6 +724,188 @@ kurmak; bunu yaparken noktasal ayirma limitini Lambda/Hcal >= 10^3 ile veya
 analitik parametrix ile gerceklestirmek.
 """
 
+REPORTS["TR-00_FINAL_RAPOR.md"] = lambda: head("Nihai Rapor (Bolum XIII)") + """
+Bu rapor, kampanya sartnamesinin XIII. bolumunde istenen alanlarin TAMAMINI
+sirayla ve yalnizca Turkce olarak verir. Ayrintilar icin ilgili TR dosyalarina
+bakilir.
+
+## 1. Genel karar
+
+**%s**
+
+%s
+
+## 2. Kanonik renormalizasyon kosullari
+
+On girdilik denetim (TR-02): psi sektorunun renormalizasyon olcegi `mu_R`
+kanonik kaynakta TANIMSIZ (main.tex bunu yalnizca Phi sektorunun Coleman-Weinberg
+potansiyelinde, mu_R ~ E_th ve MS-bar c_i = 3/2 olarak tanimlar); ayirma mertebesi
+(K06) ve baslangic durumu (K08) hicbir kanonik metinde tanimli degildir. Bu
+nedenle Dal A (tek kanonik sema) elendi ve Dal B (R1/R2/R3 kosul aileleri)
+izlendi. Keyfi bir benchmark kanonik ilan EDILMEDI.
+
+## 3. Hadamard baslangic durumu
+
+B0 (1. mertebe adiyabatik vakum) kullanildi. Kosidans noktasindaki Lambda^2
+katsayisi orani B0 icin %.4f (kanonik 1/(8 pi^2 a^2) ile uyumlu), Hadamard
+olmayan B4 icin %.4f. Iki adiyabatik aile (B0, B2) ayni sonlu parcayi verir
+(rel < 1e-6); B5 farklidir. Hadamard olmayan durumlarda standart renormalize
+T_munu tanimli degildir; bu kural sayisal olarak dogrulandi.
+
+## 4. Tam noktasal ayirma
+
+**YAPILMADI.** Kosidans normalizasyonu birebir tutarli (rel 1e-16) ve kosidans
+Lambda^2 katsayisi kanonik degerle uyusuyor, ancak Lambda/Hcal = %.1f oraninda
+sigma->0 limiti kurulamadi (gerekli Lambda*r >= %s, gecerlilik Hcal*r <= 0.2;
+kullanilabilir dinamik aralik faktor %.2f). Yerel katsayilar kararsiz
+(1/r^2: %.3e +- %.3e). T_munu icin tam parametrix (Delta^{1/2}, V) kurulmadi.
+
+## 5. Adiyabatik / noktasal karsilastirma
+
+Kosidans Lambda^2 katsayisi iki yontemde de kanonik degeri verir. Ancak
+noktasal ayirma sigma->0 limitine ulasmadigi icin **mutlak sonlu parcasi
+cikarilamadi**; iki yontemin mutlak degerleri karsilastirilmadi ve fark
+ortalanmadi. kappa-uzayi log katsayisi cL(psi^2) = %.4f, analitik beklenti
+%.4f (rel %.4f).
+
+## 6. <psi^2>_ren
+
+As-subtracted (mertebe 8, Lambda=8192): %.6e. Sema aileleri (R1/R2/R3)
+arasindaki fark, degerin kendisinin ~%.1e katidir: sayisal deger kanonik
+olarak tanimli DEGILDIR (KOSULLU_KAPANDI).
+
+## 7. rho_ren
+
+As-subtracted: %.8f (Q62: %.8f, rel %.2e). Mertebe ailesi (6 vs 8) yakinsak,
+mu_R ailesi degil; sema yayilimi rel %.1e (KOSULLU_KAPANDI).
+
+## 8. p_ren
+
+Mertebe 8 ile hesaplandi, sonlu ve N'e bagimli (TR-08). Bagimsiz noktasal
+ayirma dogrulamasi YOK (KISMI).
+
+## 9. UV yakinsamasi
+
+Ciplak us 4.00; c4 = %.6e (analitik %.6e), c2(psi^2) = %.6e (analitik %.6e);
+cikarilmis ussu (mertebe 8) %.4e; mertebe-4 ve mertebe-8 %s icinde ortusur;
+Lambda merdiveni 512...8192. Q62'nin yakinsak degeri bagimsiz yeniden uretildi
+(rel 1.4e-4). KAPANDI.
+
+## 10. Kovaryant korunum
+
+R = Hcal[d rho/dN + 3(rho+p)]: R(h=0.2) = 25.87, R(h=0.1) = 2.74, Richardson
+= 1.20 +- 1.54 (FD belirsizligi). Order-4 truncation baskin; Lambda olceklemesi
+ayirt edilemiyor. **Residual OLCULEMEDI** (sifirdan ayirt edilemiyor);
+korunum KAPANMADI. En olasi kaynak sonlu-mertebe adiyabatik cikarmanin
+kovaryant olmamasi (teshis). Q62'nin -0.095 degeri dogrulanamadi. Residual
+kucultulmedi; Phi/psi enerji bolusumu (Q57.1 A/B) toplam korunumla
+karistirilmadi.
+
+## 11. Phi kuantum kaynagi
+
+Kaynak = 2 C Phi <psi^2> (ve (1/2)<psi^2> dm^2/dPhi). <psi^2>_ren sema
+ailesine bagli oldugundan kaynak da kanonik degildir; aileler arasi yayilim
+%.1e.
+
+## 12. Yari-klasik geri tepme
+
+**KURULMADI.** Kaynak belirsizligi kaynagin kendisinden buyuktur; "rho_ren /
+rho_bg kucuk" argumani kanit sayilmadi.
+
+## 13. Kanonik girdiler
+
+main.tex: m_psi = 1e13 GeV, lambda_Phi = 0.02, V_0 ~ 1e64 GeV^4, E_th = 1e16 GeV,
+M_Pl = 2.435e18 GeV, mu = 1.4106736e12 GeV; psi sektoru xi = 0 (minimal),
+Z = 1. Eksik: mu_R, ayirma mertebesi, baslangic durumu secimi.
+
+## 14. Kosullu sonuclar
+
+Eger mu_R = E_th kabul edilirse rho_ren = %s ve <psi^2>_ren = %s olur (kosul,
+turetim degil). Eger ayirma mertebesi >= 8 alinirsa rho_ren Lambda ile
+yakinsar. Kosullardan bagimsiz olarak korunum ve geri tepme kapanmamistir.
+
+## 15. Dallanma gunlugu
+
+TR-13_DALLANMA_GUNLUGU.md: her dugum (S0...S9) icin baslangic kosulu, gozlenen
+sonuc, secilen dal, calistirilan islemler, elenen dallar ve gerekce, basarisiz
+islemler, alternatif yontemler, sonuc ve kanit referansi verilmistir.
+
+## 16. Muhendislik ve provenance
+
+Commit `%s`, dal `%s`; Q62 referans commit `c1e1826`; motor kontrolleri %s/%s;
+yeni testler 57 (stdlib); yerel tam regresyon 3086 gecti / 1 atlandi / 2 kaldi
+(kalan iki test, manifest'in kod duzenlemesinden sonra tazelenmemesinden
+kaynaklandi ve manifest yeniden uretildikten sonra 57/57 gecti); manifest
+`SHA256SUMS` + `Q63_MANIFEST.json` (en son yazilir, kendisini icermez); onceki
+paket hash denetimi uyusmazlik 0 / eksik 0; main.tex sha256 prefix `%s`
+(degismedi); PR #37 DRAFT (merge edilmedi), PR #36 dokunulmadi. CI durumu bu
+rapor uretildiginde **iddia edilmemistir**.
+
+## 17. Tamamlananlar
+
+Bagimsiz cekirdek ve UV kapanisi; Q61 ussunun birebir yeniden uretimi ve
+artefakt siniflandirmasi; 10 girdilik kanonik denetim; R1/R2/R3 aileleri ve
+logaritmik katsayilar; noktasal ayirma motoru (kosidans testleri); Hadamard
+durum ayrimi; N-taramasi; korunum ayristirmasi; Phi kaynagi testi.
+
+## 18. Kalanlar
+
+Tam T_munu noktasal ayrimi (analitik parametrix veya Lambda/Hcal >= 1e3);
+korunumun kovaryant cikarma ile kapatilmasi ve Phi degisimi teriminin
+hesaplanmasi; geri tepmenin sema-bagimsiz kaynakla kurulmasi; p_ren'in bagimsiz
+dogrulamasi.
+
+## 19. Q64 icin tek dar bogaz
+
+**psi sektorunun renormalizasyon olceginin (mu_R) kanonik bir tanimi yoktur.**
+Bu tanim olmadan sonlu parcalar, korunum kaynagi ve geri tepme sayisal olarak
+anlamsizdir.
+""" % (GENEL, MATR.get("gerekce", ""),
+       STAT.get("lambda2_katsayi", {}).get("B0_orani") or 0.0,
+       STAT.get("lambda2_katsayi", {}).get("B4_orani") or 0.0,
+       PSPL.get("Lambda_Hcal_orani") or 0.0, PSPL.get("gerekli_Lambda_r"),
+       PSPL.get("dinamik_aralik") or 0.0,
+       PSPL.get("yerel_ozet", {}).get("1_over_r2_medyan") or 0.0,
+       PSPL.get("yerel_ozet", {}).get("1_over_r2_yayilim") or 0.0,
+       KN.get("cL_psi2_fit") or 0.0, KN.get("cL_psi2_analitik") or 0.0,
+       abs((KN.get("cL_psi2_fit") or 1.0) / (KN.get("cL_psi2_analitik") or 1.0) - 1.0),
+       SCHM.get("as_subtracted_referans", {}).get("psi2") or 0.0,
+       KN.get("sema_yayilimi_psi2") or 0.0,
+       KN.get("ren8_rho") or 0.0, KN.get("ren8_rho_Q62") or 0.0,
+       abs((KN.get("ren8_rho") or 1.0) / (KN.get("ren8_rho_Q62") or 1.0) - 1.0),
+       KN.get("sema_yayilimi_rho") or 0.0,
+       KN.get("c4_olculen") or 0.0, KN.get("c4_analitik") or 0.0,
+       KN.get("c2_psi2_olculen") or 0.0, KN.get("c2_psi2_analitik") or 0.0,
+       (KN.get("mertebe_egimleri_8192") or {}).get("o8") or 0.0,
+       "yuzde 2.7",
+       BACK.get("sema_yayilimi") or 0.0,
+       fnum((SCHM.get("aileler") or [{}])[0].get("deger", {}).get("rho")),
+       fnum((SCHM.get("aileler") or [{}])[0].get("deger", {}).get("psi2")),
+       (PROV.get("git_head") or "yok"), PROV.get("branch", "yok"),
+       CHK.get("passed"), CHK.get("total"),
+       PROV.get("main_tex_sha256_prefix"))
+
+REPORTS["TR-17_ALTERNATIF_YONTEM_PROTOKOLU.md"] = lambda: head("Alternatif Yontem ve Hata Duzeltme Protokolu (Bolum IX)") + """
+Bes problem tipi ve kampanyada uygulanan otomatik davranis:
+
+| # | Problem tipi | Uygulanan protokol | Kanit / ornek |
+|---|---|---|---|
+| 1 | Sayisal kararsizlik / iraksama | Once teshis: faz cozunurlugu olutu `kappa*deta <= 0.4` (`nsteps_for`), sonra hassasiyet (clongdouble). Ikisi ayri ayri olculur, birlikte raporlanir. | S2 2x2 ayristirmasi: hassasiyet tek basina 0.6225 -> 0.6225; cozunurluk tek basina -0.0023 |
+| 2 | Yontem uyusmazligi | Iki yontem ORTALANMAZ; fark bulgu olarak kayda gecirilir ve hangi buyuklugun karsilastirilabilir oldugu yazilir. | Noktasal vs adiyabatik: yalniz kosidans Lambda^2 katsayisi karsilastirildi; mutlak sonlu parca karsilastirilmadi |
+| 3 | Tanimsiz / eksik kanonik girdi | `null` yazilir, sifir ikamesi YAPILMAZ; kosul ailesi (Dal B) tanimlanir ve varsayim acikca isaretlenir. | K07 KAPSAM_DISI; korunumda `phi_degisimi: null` |
+| 4 | UV / regulator artefakti | Lambda merdiveni (512...16384), mertebe merdiveni (0...8), Richardson ekstrapolasyonu ve analitik ongoru ile karsilastirma. | S1/S4 Lambda merdiveni; S8 Richardson; S5 F(x) pencere tablosu |
+| 5 | Manifest / provenance uyusmazligi | Hash denetimi iki kokten (paket ve depo koku) cozulur; motor kendi paketini denetim disinda tutar (kendine referans dongusu olmasin); manifest EN SON yazilir. | S0 `verify_manifests`; C04 ok=143 uyusmazlik=0 eksik=0 |
+
+Ek kurallar:
+
+- Basarisiz bir islem sessizce gecistirilmez; `basarisiz islemler` alani
+  dallanma gunlugunde doldurulur (TR-13).
+- Bir yontem sinir limitine ulasmadiysa "yapildi" denmez; Dal D gibi acik bir
+  olumsuz dal secilir ve devam yolu yazilir.
+- Sonucu iyilestirmek icin esik gevsetilmez; esik degisikligi gerekliyse
+  gerekcesi ve sayisal kaniti raporlanir.
+"""
+
 
 def write_manifest():
     files = []
