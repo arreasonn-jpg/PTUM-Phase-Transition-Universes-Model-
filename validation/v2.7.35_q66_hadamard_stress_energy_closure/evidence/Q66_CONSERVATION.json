@@ -1,0 +1,83 @@
+{
+  "Q57_Q62_Q64_Q65": {
+    "Q57.1": "enerji aktarim konvansiyonu yeniden turetildi (klasik kimlik)",
+    "Q62": -0.095,
+    "Q63": [
+      25.869,
+      2.7418
+    ],
+    "Q64": 9.435,
+    "Q65": "toplam korunum sembolik sifir (klasik)",
+    "karar": "HICBIRI ortalanmadi. Q62 farkli normalizasyonda; Q63/Q64 cifti kendi icinde tutarli (oran 9.435); Q65 kimligi klasiktir ve renormalize versiyona kosulsuz tasinamaz."
+  },
+  "klasik_kimlik": "rho_dot + 3H(rho+p) = (1/2) mdot^2 <psi^2>  [S3 sembolik; S6 sayisal: HAM niceliklerde dogrulandi]",
+  "model": "duz uzay, xi=0, zaman bagimli kutle m^2(t) = m^2(1+0.5 tanh(t/T)), T=10/m; kutle PTUM'un m_eff^2(t) yapisini taklit eder",
+  "renormalize_kimlik": "RENORMALIZE niceliklerde ek KARSI-TERIM AKISI gerekir: rho_ren ~ 0 iken <psi^2>_ren != 0 olabilir (bu modelde oluyor), dolayisiyla 'kaynak = (1/2)mdot^2<psi^2>_ren' YANLIS olur. Bu, Q65'in klasik sembolik kimliginin kuantum versiyona KOSULSUZ tasinamayacagini gosterir.",
+  "schema": "ptum.q66/v1.0",
+  "toplam_vs_sektor": {
+    "sektor": "psi sektoru tek basina korunmaz; kaynak (1/2) mdot^2 <psi^2>",
+    "toplam": "zaman bagimli kutlede bile TOPLAM (alan + kutle kaynagi) korunur"
+  },
+  "vakum_varsayimi": {
+    "gecerli": "(i) duz uzayda zaman-tersinir simetrik durumlar, (ii) duragan/termal durumlar, (iii) sabit kutle fazlari",
+    "gecerli_degil": "kutlenin hizla degistigi (adiyabatik olmayan) fazlar ve sikistirilmis durumlar; orada aktarim SIFIR DEGIL",
+    "ifade": "<psi psidot> = 0"
+  },
+  "zincir": [
+    {
+      "beklenen_kaynak_ham": 0.652173271324783,
+      "beklenen_kaynak_ren": -2.3136275796636763e-10,
+      "drho_dt_ham": null,
+      "drho_dt_ren": null,
+      "iz_ren": 9.812356438487768e-08,
+      "p_ren": 3.270179149694741e-08,
+      "psi2_ren": -1.1767482988034317e-08,
+      "rho_ren": -2.1827872842550278e-11,
+      "t": 5.0
+    },
+    {
+      "beklenen_kaynak_ham": 0.3482002472320332,
+      "beklenen_kaynak_ren": 1.7618557344011182e-11,
+      "drho_dt_ham": 0.3482539649994578,
+      "drho_dt_ren": 1.4551915228366852e-11,
+      "iz_ren": -5.2532413974404335e-08,
+      "p_ren": -1.751141098793596e-08,
+      "psi2_ren": 1.6780603573351982e-09,
+      "rho_ren": 0.0,
+      "t": 10.0
+    },
+    {
+      "beklenen_kaynak_ham": 0.1498094822228326,
+      "beklenen_kaynak_ren": 1.3925085580914206e-11,
+      "drho_dt_ham": 0.14985499232716393,
+      "drho_dt_ren": -1.4551915228366852e-11,
+      "iz_ren": -2.7132045943289995e-08,
+      "p_ren": -9.049472282640636e-09,
+      "psi2_ren": 3.082362809436745e-09,
+      "rho_ren": -2.1827872842550278e-11,
+      "t": 15.0
+    },
+    {
+      "beklenen_kaynak_ham": 0.058568709060653014,
+      "beklenen_kaynak_ren": 3.3774724055140053e-12,
+      "drho_dt_ham": 0.05859052966115996,
+      "drho_dt_ren": 1.4551915228366852e-11,
+      "iz_ren": -1.386797521263361e-08,
+      "p_ren": -4.625690053217113e-09,
+      "psi2_ren": 1.912205505050224e-09,
+      "rho_ren": -1.4551915228366852e-11,
+      "t": 20.0
+    },
+    {
+      "beklenen_kaynak_ham": 0.022044319428418245,
+      "beklenen_kaynak_ren": 6.966318420074732e-13,
+      "drho_dt_ham": null,
+      "drho_dt_ren": null,
+      "iz_ren": -2.898741513490677e-08,
+      "p_ren": -9.673385648056865e-09,
+      "psi2_ren": 1.0478728995622077e-09,
+      "rho_ren": -3.637978807091713e-11,
+      "t": 25.0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "V0_cozumu": "[{V0: m2/2, V1: m2**2/8}]",
+  "karsilastirma_Q62_Q65": {
+    "Q63_cL_psi2_an": -67.60408,
+    "Q63_ren8": 0.44140625,
+    "V0_kanonik": 0.0,
+    "esleme": "Q63'un cL_psi2_an'i <psi^2> icin bir FIT katsayisidir; Hadamard'da <psi^2>'nin UV parcasi V0'in eszamanli degeridir. Sayisal ortusme BEKLENMEZ."
+  },
+  "katsayilar": {
+    "U": "Van Vleck determinant (kok): U(x,x)=1, nabla_mu U=0",
+    "V0": "(1/2)[m^2 + (xi - 1/6) R]   [duz uzay kontrolu: m^2/2]",
+    "V1": "a2 katsayisi; duz uzay (sabit kutle): m^4/8",
+    "W": "Hadamard kuyrugu (tail) - DURUM BAGIMLI tek parca"
+  },
+  "konvansiyon": {
+    "form": "G^(1) = 1/(8 pi^2)[U/sigma + V ln(mu_R^2 sigma) + W]",
+    "imza": "(-,+,+,+)",
+    "sigma": "Synge dunya fonksiyonu; sigma=0 isik iliskisi",
+    "sinir_degeri": "sigma_+ = sigma + i0 (Feynman)"
+  },
+  "schema": "ptum.q66/v1.0",
+  "siniflandirma": {
+    "durum_bagimli": [
+      "W"
+    ],
+    "geometrik_yerel": [
+      "U",
+      "V0",
+      "V1 (ve tum V_n)"
+    ],
+    "gerekce": "U, V_n yalnizca metrik ve alan arka planina baglidir; kuantum durumu W ile girer. Hadamard durumlari W'nin yeterince duzgun (C^inf, belirli buyume) oldugu durumlardir."
+  },
+  "zaman_bagimli_kutle": {
+    "V0_eszamanli": "degismez: (1/2)[m_eff^2 + (xi-1/6)R]",
+    "V0_kanonik": 0.0,
+    "V1_ek_terimler": "m_eff^2'nin turevleri (ikinci mertebe)",
+    "esdegerlik": "V1'in turev icerigi <-> 4. mertebe adyabatik cikarma terimleri; S4'te sayisal olarak uygulanir.",
+    "etkin_kutle": "m_eff^2(t) = m_psi^2(Phi^2(t)/Phi_c^2 - 1)"
+  }
+}

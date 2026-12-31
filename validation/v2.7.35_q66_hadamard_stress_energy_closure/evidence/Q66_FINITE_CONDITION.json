@@ -1,0 +1,78 @@
+{
+  "RG_olcek_bagimsizligi": {
+    "durum": "RG-olcek bagimsizligi 1-ilmekte TUTARLI; UV-merdiven bagimsizligi (C29/C30) AYRI testtir",
+    "kosul": "yalnizca Lambda karsi-terimi kosuyorsa; bu pakette 1-ilmek beta turetildi, 2-ilmek yok",
+    "yargi": "AYRI degerlendirildi: d rho/dln mu_R = m^4/(32 pi^2) (yerel, a2 yok) -> kosan CC ile yutulur"
+  },
+  "aileler": {
+    "R1": "Adyabatik/Hadamard taban: rho_ren ~ 0; durum-bagimli; sikistirilmis durumlarda merdiven-bagimli oldugu icin fiziksel vakum degil",
+    "R2": "MS-bar / CW (main.tex): RG-tutarli; O(m^4), O(m^2 R) yerel belirsizlikler kosan karsi-terimlerle tasinir; gozlemlenebilir basina ayri sabit",
+    "R3": "Kritik-nokta normalizasyonu rho(Phi_c)=0; Phi_c'de P2 ile ortusur, tek kombinasyonu sabitler"
+  },
+  "aranan_kosullar": [
+    {
+      "kosul": "K1: adyabatik (Hadamard) taban",
+      "saglanan": "rho_ren ~ 0 (bu pencere)",
+      "sorun": "durum secimine bagli; kanonik CW/MS ile 1e8 mertebesinde celisir"
+    },
+    {
+      "kosul": "K2: MS-bar (main.tex, c=3/2)",
+      "saglanan": "RG-tutarli, log'lar minimize",
+      "sorun": "O(m^4) ve O(m^2 R) yerel sabitler serbest kalir; CC'yi olcmez, kosar"
+    },
+    {
+      "kosul": "K3: kritik-nokta normalizasyonu rho(Phi_c)=0",
+      "saglanan": "bir sabiti sabitler",
+      "sorun": "tek bagimsiz kombinasyonu sabitler; p, iz, <psi^2> serbest"
+    },
+    {
+      "kosul": "K4: trace-anomali normalizasyonu",
+      "saglanan": "anomali katsayisi kesin (a2)",
+      "sorun": "anomali disi (m^4, m^2 R) parcalari sabitlemez"
+    }
+  ],
+  "durum_ekseni": {
+    "adyabatik2": 5.7053739510593e-10,
+    "adyabatik4": 5.618971954390872e-10,
+    "not": "S5'teki 'adyabatik2' FARKLI BIR DURUMDUR (2. mertebe adyabatik baslangic), farkli bir cikarma semasi DEGIL; bu yuzden S8 sema ekseni P1/P2/P3'tur."
+  },
+  "gozlemlenebilir_basina_sema_bagimliligi": {
+    "iz": "anomali parcasi sema-bagimsiz (a2/16pi^2); m^4 parcasi sema-bagimli",
+    "p": "rho ile ayni yapi (p = 1/2 psidot^2 - grad/6 - m^2 psi^2/2); iz uzerinden bagimli",
+    "psi2": "P1=+5.62e-10 ; P2=-1.37e-01 -> 2.4e+08 x ve ters isaret",
+    "rho": "P1 ~ 2.3e-10 ; P2 ~ 5.3e-2 -> 2.3e+08 x, TAMAMEN sema-bagimli"
+  },
+  "karsilastirma_noktasi": {
+    "birim": "m_psi = 1 (mod toplami) ; mu_R = E_th",
+    "m2_mpsi2": 1.4975273768433652,
+    "mu_R_mpsi": 1000.0,
+    "t": 30.0
+  },
+  "oranlar": {
+    "psi2_P2_over_P1": 243227820.0135174,
+    "psi2_ters_isaret": true,
+    "rho_P2_over_P1": 227382324.47153646
+  },
+  "schema": "ptum.q66/v1.0",
+  "sema_tablosu": {
+    "P1_adyabatik_Hadamard": {
+      "aciklama": "4. mertebe adyabatik (Hadamard) cikarma - bu paketin varsayilani",
+      "birim": "m_psi^4 / m_psi^2",
+      "psi2_ren": 5.618971954390872e-10,
+      "rho_ren": 2.3283064365386963e-10
+    },
+    "P2_CW_MS_kanonik": {
+      "aciklama": "main.tex CW/MS-bar (c=3/2, mu_R=E_th); rho=-V_CW, <psi2>=2dV/dm^2",
+      "birim": "m_psi^4 / m_psi^2",
+      "psi2_ren": -0.13666902991835853,
+      "rho_ren": 0.052941572962220865
+    },
+    "P3_kritik_nokta": {
+      "aciklama": "rho(Phi_c)=0 normalizasyonu; Phi_c'de MS zaten 0 -> R2 ile ortusur",
+      "birim": "m_psi^4 / m_psi^2",
+      "psi2_ren": 0.0,
+      "rho_ren": 0.0
+    }
+  },
+  "sonuc": "SONLU RENORMALIZASYON KOSULU BULUNAMADI (tek, dogal, butun gozlemlenebilirleri sabitleyen kosul yok)"
+}

@@ -1,0 +1,95 @@
+{
+  "gecerlilik": {
+    "kosullar": [
+      "|Phi| <= 3 Phi_c (test edilen aralik)",
+      "tek ilmek (2-ilmek HAZIR DEGIL, S9)",
+      "adiyabatik kutle degisimi (S4 adyabatik tabani)",
+      "sikistirilmis (Hadamard olmayan) durumlar HARIC (S5/C34)",
+      "m_eff^2 > 0 bolgesi; Phi < Phi_c'de CW tanimsiz (tachyonik)"
+    ],
+    "neden_kucuk": "V_0 = 1e64 GeV^4, m_psi = 1e13 GeV, mu_R = E_th = 1e16 GeV -> log kucuk",
+    "uyari": "Kucuk geri tepme YALNIZCA bu parametre/durum araliginda gecerlidir; sonlu renormalizasyon kosulu bulunmadigi icin 'rho_psi = 0' OKUNAMAZ (S8)."
+  },
+  "schema": "ptum.q66/v1.0",
+  "sema": "main.tex eq:veff (V_0(1-exp(-lam Phi^2/Mpl^2)) + CW, n_psi=1, c=3/2, mu_R=E_th)",
+  "sema_bandi": {
+    "adyabatik_hadamard_rho_ren_mpsi4": 2.3283064365386963e-10,
+    "kanonik_CW_rho_GeV4": 2.0256651005172042e+51,
+    "oran": 870016535.9369946,
+    "yorum": "Hadamard/adyabatik semada rho_ren ~ 0 cikar; kanonik CW/MS semada O(m^4/64pi^2) cikar. Ikisi de ayni fiziksel durumun farkli CARPANLARIDIR."
+  },
+  "tablo": [
+    {
+      "Phi/Phi_c": 1.0,
+      "V_cw": 0.0,
+      "V_tree": 1.926492351889808e+62,
+      "egim_notu": "sayisal turev tanimsiz (tachyonik taraf); analitik sonuc C38: 0",
+      "egim_orani": null,
+      "enerji_orani": 0.0,
+      "m2eff/mpsi2": -3.3306690738754696e-16
+    },
+    {
+      "Phi/Phi_c": 1.25,
+      "V_cw": -7.960001278963537e+49,
+      "V_tree": 2.9937884142027138e+62,
+      "egim_notu": null,
+      "egim_orani": 1.4526202131627161e-12,
+      "enerji_orani": 7.960001278963537e-15,
+      "m2eff/mpsi2": 0.5624999999999996
+    },
+    {
+      "Phi/Phi_c": 1.5,
+      "V_cw": -3.7333410377889382e+50,
+      "V_tree": 4.282500704980563e+62,
+      "egim_notu": null,
+      "egim_orani": 3.101774013624908e-12,
+      "enerji_orani": 3.733341037788938e-14,
+      "m2eff/mpsi2": 1.2499999999999991
+    },
+    {
+      "Phi/Phi_c": 2.0,
+      "V_cw": -2.0256651005172042e+51,
+      "V_tree": 7.486133238869642e+62,
+      "egim_notu": null,
+      "egim_orani": 7.2399580470163885e-12,
+      "enerji_orani": 2.0256651005172042e-13,
+      "m2eff/mpsi2": 2.9999999999999987
+    },
+    {
+      "Phi/Phi_c": 3.0,
+      "V_cw": -1.3410941795016114e+52,
+      "V_tree": 1.606069383753923e+63,
+      "egim_notu": null,
+      "egim_orani": 1.975721440276195e-11,
+      "enerji_orani": 1.3410941795016113e-12,
+      "m2eff/mpsi2": 7.999999999999996
+    }
+  ],
+  "zincir": [
+    {
+      "durum": "hesaplandi",
+      "halka": "psi vakum enerjisi -> V_eff",
+      "sonuc": "|V_cw|/V_0 <= 1.3e-12 (Phi<=3 Phi_c)"
+    },
+    {
+      "durum": "hesaplandi (sembolik)",
+      "halka": "V_eff -> Phi_c kaymasi",
+      "sonuc": "bir-ilmekte dV_cw/dPhi|_{Phi_c} = 0 -> dPhi_c/Phi_c = 0"
+    },
+    {
+      "durum": "turetilmis",
+      "halka": "Phi_c -> alpha=(E_th/Phi_c)^2 kaymasi",
+      "sonuc": "dalpha/alpha = -2 dPhi_c/Phi_c = 0 (bir-ilmek, bu sema)"
+    },
+    {
+      "durum": "hesaplandi",
+      "halka": "V_eff -> yuvarlanma hizi (3H Phi_dot = -V_eff')",
+      "sonuc": "egim orani <= 2.0e-11"
+    },
+    {
+      "durum": "EKSIK",
+      "halka": "kayma -> gozlemlenebilirler (n_s, r, ...)",
+      "sonuc": "bu pakette hesaplanmadi; gozlemlenebilir iddiasi YOK"
+    }
+  ]
+}
