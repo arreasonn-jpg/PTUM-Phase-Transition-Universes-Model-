@@ -1,0 +1,69 @@
+{
+  "answers": {
+    "10_nonlineer_rejime_gecis_kanonik_girdilerle_gosterildi_mi": "KOSULLU olarak EVET, KESIN olarak HAYIR. Kanonik girdilerle (i) kuartik terimin basladigi genlik, (ii) esigi asmak icin gereken baslangic genligi ve (iii) esigin asildigi e-kat hesaplanabilir; ancak baslangic genligi kanonik degildir ve tam nonlineer evolusyon (3B, mod-mod baglasma, geri tepki) HESAPLANMAMISTIR. Bu nedenle durum NONLINEAR_THRESHOLD_CONDITIONALLY_REACHED'dir.",
+    "11_kuantum_ve_geri_tepme_hala_hesaplanamiyor_mu": "EVET. n_k 0/21 (bagimsiz kriter denetimiyle), formal |beta|^2 yalnizca tanisal, renormalize vakum enerjisi YOK, geri tepme 5 kosuldan 0'i. Q59 bu alanlari KAPATMAZ ve kapatmis gibi SUNMAZ.",
+    "12_q60_icin_kalan_bosluklar": "(i) fiziksel baslangic genligi/vakum (kanonik olarak yok); (ii) tam nonlineer evolusyon (3B lattice / Stage-5 - BASLATILMADI); (iii) psi sektoru renormalizasyon semasi (Q55 kapanisi); (iv) geri tepme icin rho_psi'nin arka plana tutarli eklenmesi; (v) metrik perturbasyonlari uzerinden Phi-psi baglasmasi; (vi) arka planin gec-zaman (reheating) eksikligi: tau=80 sonrasi kanonik kaynakta modellenmemistir.",
+    "1_max_buyume_hizi_bagimsiz_uretim": "EVET (ayni metrikle). Q58'in kappa=100 degeri 163.67 e-kat^-1 iken Q59 bagimsiz motorla 162.68 buldu (goreli fark 6.00e-03). ANCAK bu sayi birikimli bir buyume ussu DEGILDIR: |psi|/|psi_i|=e^40 kesmesiyle DURDURULAN pencerede, dln|psi|/dN egrisinin pencere uzunlugunun %25'i genisligindeki hareketli ortalamasinin MAKSIMUMUDUR (TRUNCATED_LOCAL_INSTANTANEOUS_RATE). Tam pencerede anlik hiz daha da buyuktur (802.7 e-kat^-1'e kadar), cunku h -> 0 iken gamma ~ |m_eff|/H buyur.",
+    "2_birikimli_buyume_ussu_hesaplandi_mi": "EVET. Gcal = ln|psi(t)/psi(t_i)| = int gamma dN her bant modu icin hesaplandi: 348.5 ... 520.8 e-kat (tau=80.0'e kadar); kanonik kesitte (esikten sonra dN=3.542) 219.8 ... 382.4 e-kat. Genlik faktoru G=exp(Gcal) double araligini astigi icin log10 G raporlanir; Guc faktoru G^2 ayri alanlarda verilir.",
+    "3_hangi_modlar_tachyonic": "kappa < 298.926 olan 19 mod (21 modun 19'u). kappa >= 298.926 icin omega_k^2 her zaman pozitiftir: tachyonic bant YOKTUR. Bant suresi kappa arttikca kisalir (kappa=1e-3: 3.74 e-kat; kappa=100: 1.10 e-kat).",
+    "4_buyume_fiziksel_zaman_anlamli_mi": "EVET, ama pencereye BAGLI. Tachyonic bant kanonik gecis penceresi icinde acilir ve bant suresi 1.10-3.74 e-kat, 4.323e-11-5.338e-11 GeV^-1 (2.85e-35-3.51e-35 s) araligindadir. Birikimli us kanonik kesitte 220-382 e-kat olup HERHANGI bir makul baslangic genligi icin lineer rejimi kesinlikle gecersiz kilar. Usun buyuk kismi gec-zaman (H -> 0) bolgesinde birikir; arka plan integrasyonunun bittigi tau=80.0 fiziksel bir bitis DEGIL, sayisal kesittir. Bu yuzden us, kanonik kesitte ayrica raporlanmistir.",
+    "5_hubble_surtunmesi_ne_kadar_azaltiyor": "Surtunme birikimli ussu kappa=1 icin 535.6 -> 519.6 e-kat seviyesine indirir (baskilama faktoru 1.03); yani buyume AZALIR ama ORTADAN KALMAZ. Kontrol: ayni omega_k^2(t) ile 3h psi' terimi kaldirildiginda us artar.",
+    "6_parametrik_rezonans_gosterildi_mi": "HAYIR. Arka plan KESINLIKLI periyodik degildir (salinim genligi ve H suruklenir; yarim periyotlar arasi goreli kayma 3.23e-02), bu yuzden Floquet bantlari TANIMLANAMAZ. Bant disi modlarda (kappa=300, 1000) adiabatik beklentinin uzerinde buyume BULUNAMADI (fazla us: 300.0: -0.13 e-kat, 1000.0: -0.00 e-kat). Dondurulmus m_eff^2 kontrolu modulasyonun katkisini sinirli tutar. Sonuc: gozlenen buyume TACHYONIC kaynaklidir, PARAMETRIK REZONANS olarak kurulamamistir.",
+    "7_lineer_yaklasim_hangi_genlikte_gecersiz": "R_nl = lambda_psi psi_rms^2/|m_eff^2| = 1 kosulu psi_nl = sqrt(|m_eff^2|/lambda_psi) verir: |m_eff| maksimum bolgesinde 3.603e+12 GeV (R_nl=1), 1.139e+12 GeV (R_nl=0.1). Esik gecisi civarinda m_eff^2 -> 0 oldugu icin psi_nl -> 0 olur ve olcut YORUMLANAMAZ; bu bolge dislanmistir. R_nl ~ 1 ayni zamanda mod-mod baglasmanin da basladigi olcektir.",
+    "8_nonlineer_esik_icin_gereken_baslangic_genligi": "Kosullu: psi_rms(t0)_crit = psi_nl/G. Temsili mod (kappa=1) icin Gcal ~ 520 e-kat oldugundan gereken baslangic genligi son derece kucuktur; test edilen 8 genlikten 8'i esigi KOSULLU olarak asar (en kucuk: 1.0e+06 GeV). Bu, 'herhangi bir makul baslangic genligi esigi asar' demektir; fiziksel baslangic genligi secilmis DEGILDIR.",
+    "9_baslangic_genligi_kanonik_olarak_belirlenmis_mi": "HAYIR - INITIAL_AMPLITUDE_NOT_SPECIFIED. Kanonik kaynakta psi perturbasyonunun fiziksel baslangic genligi YOK; kuantum vakum genligi Q58'de hesaplanamadi (n_k 0/21). Q57'nin psi_init=psi_0 degeri ELLE konulan homojen klasik seed'dir ve baslangic genligi olarak KULLANILMADI."
+  },
+  "energy_check": {
+    "max_psi_energy_ratio_at_threshold": 4.976108866349614e-06,
+    "min_psi_energy_ratio_at_threshold": 8.277256944625592e-12,
+    "not_claimed": [
+      "enerji butcesi",
+      "geri tepme",
+      "korunum denklemi cozumu"
+    ],
+    "statement": "R_nl=1 genliginde bile psi enerjisi arka planin 1e-6..1e-11 kadaridir; esik, enerji butcesinde baskinlik ANLAMINA GELMEZ.",
+    "status": "CONDITIONAL_DIAGNOSTIC"
+  },
+  "gates_effect": {
+    "gate_5": "NOT MET",
+    "gate_6": "NOT MET",
+    "gate_8": "PARTIAL",
+    "gate_9": "NOT MET",
+    "p01": "NOT STARTED",
+    "stage_5": "CLOSED"
+  },
+  "not_claimed": [
+    "kuantum parcacik uretiminin hesaplandigi",
+    "geri tepmenin hesaplandigi",
+    "tam nonlineer evolusyonun hesaplandigi",
+    "3B lattice / Stage-5 kampanyasinin baslatildigi",
+    "parametrik rezonansin KURULDUGU",
+    "fiziksel baslangic genliginin belirlendigi",
+    "Gate 5/6/9'un MET oldugu"
+  ],
+  "primary_decision": {
+    "label": "TACHYONIC_GROWTH_REPRODUCED",
+    "meaning": "Q58'in lineer tachyonic kararsizligi bagimsiz motorla yeniden uretildi ve birikimli buyume ussu nicelestirildi."
+  },
+  "qfa": "QFA_RESULT_UNCHANGED",
+  "schema": "ptum.q59/v1.0",
+  "scope_warning": "Sonuclar test edilen kanonik nokta icin gecerlidir (lambda_Phi=0.02, m_psi=1e13 GeV, E_th=1e16 GeV, V0=1e64 GeV^4) ve lineer analiz + kosullu esik analizi ile sinirlidir.",
+  "secondary": {
+    "backreaction": "BACKREACTION_NOT_COMPUTABLE",
+    "initial_amplitude": "INITIAL_AMPLITUDE_NOT_SPECIFIED",
+    "nonlinear": "NONLINEAR_THRESHOLD_CONDITIONALLY_REACHED",
+    "parametric": "PARAMETRIC_RESONANCE_NOT_ESTABLISHED",
+    "quantum": "QUANTUM_PRODUCTION_NOT_COMPUTABLE"
+  },
+  "statuses": [
+    "TACHYONIC_GROWTH_REPRODUCED",
+    "FINITE_TIME_AMPLIFICATION_QUANTIFIED",
+    "PARAMETRIC_RESONANCE_NOT_ESTABLISHED",
+    "INITIAL_AMPLITUDE_NOT_SPECIFIED",
+    "QUANTUM_PRODUCTION_NOT_COMPUTABLE",
+    "BACKREACTION_NOT_COMPUTABLE",
+    "INSUFFICIENT_CANONICAL_INPUTS",
+    "NONLINEAR_THRESHOLD_CONDITIONALLY_REACHED"
+  ],
+  "title": "Q59 nihai karar"
+}

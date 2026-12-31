@@ -1,0 +1,122 @@
+{
+  "all_passed": true,
+  "n_checks": 12,
+  "n_passed": 12,
+  "note": "Kontroller MOTORUN ve matematigin dogrulugunu denetler; fiziksel mekanizmayi KANITLAMAZ.",
+  "rows": [
+    {
+      "analytic": 1.5999999999999999,
+      "case": "sabit negatif m^2 (analitik us)",
+      "id": "C1",
+      "numeric": 1.5999999999998764,
+      "passed": true,
+      "rel_err": 7.716050021144839e-14,
+      "tol": 1e-08
+    },
+    {
+      "analytic": -0.44999999999999996,
+      "case": "sabit pozitif m^2 (sonum zarf -3h/2)",
+      "id": "C2",
+      "numeric": -0.45002717204311754,
+      "passed": true,
+      "rel_err": 6.038231803907736e-05,
+      "tol": 0.002
+    },
+    {
+      "analytic": 2.0,
+      "case": "surtunmesiz (h=0) us = sqrt(|m^2|)",
+      "id": "C3",
+      "numeric": 1.999999999999847,
+      "passed": true,
+      "rel_err": 7.649436639667329e-14,
+      "tol": 1e-06
+    },
+    {
+      "analytic": 6.028311945654839,
+      "case": "surtunmeli kontrol (H=0.7, |m^2|=49)",
+      "id": "C4",
+      "numeric": 6.028311945654372,
+      "passed": true,
+      "rel_err": 7.74979551446416e-14,
+      "tol": 1e-08
+    },
+    {
+      "analytic": "integral",
+      "case": "buyume ussu = int gamma dN",
+      "id": "C5",
+      "numeric": "int=519.572076 Gcal=519.572109 rel=6.46e-08",
+      "passed": true,
+      "rel_err": 0.0,
+      "tol": 0.0001
+    },
+    {
+      "analytic": "ayni",
+      "case": "DOP853 vs RK45",
+      "id": "C6",
+      "numeric": 1.6560120021760214e-09,
+      "passed": true,
+      "rel_err": 1.6560120021760214e-09,
+      "tol": 1e-06
+    },
+    {
+      "analytic": "yakinsama",
+      "case": "rtol yakinsamasi (1e-8..1e-11)",
+      "id": "C7",
+      "numeric": [
+        518.020070187176,
+        518.0200701382608,
+        518.0200696391058
+      ],
+      "passed": true,
+      "rel_err": 1.0580094857518994e-09,
+      "tol": 1e-05
+    },
+    {
+      "analytic": "yumusak (birikimli us kappa'ya duyarli)",
+      "case": "kappa +-%1 dalga sayisi yakinsamasi",
+      "id": "C8",
+      "numeric": "Gcal(0.99/1.0/1.01)=[np.float64(350.735), np.float64(348.4832), np.float64(346.2319)]",
+      "passed": true,
+      "rel_err": 0.013006196402568098,
+      "tol": 0.03
+    },
+    {
+      "analytic": "tutarli",
+      "case": "boyut/birim kontrolu (m_eff^2(mu^2), kappa, psi GeV)",
+      "id": "C9",
+      "numeric": 2.857219347737845,
+      "passed": true,
+      "rel_err": 0.0,
+      "tol": 0.0
+    },
+    {
+      "analytic": 4.0,
+      "case": "R_nl ~ psi^2 olceklemesi",
+      "id": "C10",
+      "numeric": 4.0,
+      "passed": true,
+      "rel_err": 0.0,
+      "tol": 1e-10
+    },
+    {
+      "analytic": 0.0,
+      "case": "psi(t0)=0 korunur (linearite)",
+      "id": "C11",
+      "numeric": 0.0,
+      "passed": true,
+      "rel_err": 0.0,
+      "tol": 0.0
+    },
+    {
+      "analytic": 7.026987657639736,
+      "case": "analitik vs sayisal buyume faktoru",
+      "id": "C12",
+      "numeric": 7.0269876576391965,
+      "passed": true,
+      "rel_err": 7.672196494778819e-14,
+      "tol": 1e-08
+    }
+  ],
+  "schema": "ptum.q59/v1.0",
+  "title": "Q59 kontrolleri (C1-C12)"
+}

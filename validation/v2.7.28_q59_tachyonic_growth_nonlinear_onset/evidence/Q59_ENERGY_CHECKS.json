@@ -1,0 +1,98 @@
+{
+  "definitions": {
+    "delta_E_psi": "0.5 m_eff^2 psi^2 + lambda_psi psi^4/4 (donum noktasi, psi_dot=0, k=0)",
+    "not_a_budget": "Bu bir enerji butcesi DEGILDIR; psi sektoru renormalize edilmemistir ve konvansiyon etiketi tasimaz.",
+    "rho_background": "3 M_Pl^2 H^2 (arka plan toplam enerji yogunlugu)"
+  },
+  "em_conservation_inventory": [
+    {
+      "note": "genlik verilirse hesaplanabilir; IC kanonik degil",
+      "status": "CONDITIONAL",
+      "term": "0.5 psi_dot^2 (kinetik)"
+    },
+    {
+      "note": "mod toplami + a_c normalizasyonu gerekir",
+      "status": "NOT_COMPUTABLE",
+      "term": "0.5 (grad psi)^2/a^2 (gradyan)"
+    },
+    {
+      "note": "arka plandan",
+      "status": "COMPUTABLE",
+      "term": "0.5 m_eff^2 psi^2"
+    },
+    {
+      "note": "dogrulanmis potansiyel",
+      "status": "COMPUTABLE",
+      "term": "lambda_psi psi^4/4"
+    },
+    {
+      "note": "arka plan turevi; psi enerjisinin tek basina korunmadigini gosterir",
+      "status": "COMPUTABLE",
+      "term": "0.5 (d/dt m_eff^2) psi^2 (kaynak)"
+    },
+    {
+      "note": "metrik perturbasyonu / geri tepme cozumu yok",
+      "status": "NOT_COMPUTED",
+      "term": "metrik uzerinden Phi-psi enerji aktarimi"
+    },
+    {
+      "note": "Q55 kapanisi eksik",
+      "status": "NOT_COMPUTED",
+      "term": "renormalize vakum cikarmasi"
+    }
+  ],
+  "em_conservation_status": "NOT_CHECKED (nabla_mu T^{mu nu}_psi != 0; envanter yalnizca terimleri listeler)",
+  "psi2_scaling_ratio_2x": 8.0,
+  "quadratic_scaling_ratio_2x": 4.0,
+  "quartic_scaling_ratio_2x": 16.0,
+  "rows": [
+    {
+      "H_GeV": 3613207226018.1646,
+      "abs_ratio_psi_over_background": 8.277256944625592e-12,
+      "dN": 0.1,
+      "delta_E_psi_at_turning_GeV4": -1.9221680885701077e+51,
+      "exchange_rate_over_H_rho_GeV5_per_GeV5": 1.5921687363140218e-10,
+      "m_eff2_GeV2": -2.7728455337938375e+25,
+      "psi_nl_GeV": 16651863360578.71,
+      "quartic_over_quadratic": 0.5,
+      "rho_background_GeV4": 2.3222283679597116e+62
+    },
+    {
+      "H_GeV": 714530825773.9271,
+      "abs_ratio_psi_over_background": 2.6779598714825965e-09,
+      "dN": 1.0,
+      "delta_E_psi_at_turning_GeV4": -2.432009067683929e+52,
+      "exchange_rate_over_H_rho_GeV5_per_GeV5": 2.653020198811461e-09,
+      "m_eff2_GeV2": -9.86308079189039e+25,
+      "psi_nl_GeV": 31405542173142.61,
+      "quartic_over_quadratic": 0.5,
+      "rho_background_GeV4": 9.081573975705237e+60
+    },
+    {
+      "H_GeV": 167501841937.28253,
+      "abs_ratio_psi_over_background": 5.004338215671254e-08,
+      "dN": 2.0,
+      "delta_E_psi_at_turning_GeV4": -2.49749722104903e+52,
+      "exchange_rate_over_H_rho_GeV5_per_GeV5": 9.983206935873561e-09,
+      "m_eff2_GeV2": -9.994993188690086e+25,
+      "psi_nl_GeV": 31614859146752.633,
+      "quartic_over_quadratic": 0.5,
+      "rho_background_GeV4": 4.990664326459857e+59
+    },
+    {
+      "H_GeV": 16805802865.385498,
+      "abs_ratio_psi_over_background": 4.976108866349614e-06,
+      "dN": 3.542,
+      "delta_E_psi_at_turning_GeV4": -2.499928506563972e+52,
+      "exchange_rate_over_H_rho_GeV5_per_GeV5": 1.248769429343165e-07,
+      "m_eff2_GeV2": -9.999857012105667e+25,
+      "psi_nl_GeV": 31622550517163.645,
+      "quartic_over_quadratic": 0.5,
+      "rho_background_GeV4": 5.023862165615913e+57
+    }
+  ],
+  "schema": "ptum.q59/v1.0",
+  "statement": "R_nl=1 genliginde bile |delta_E_psi|/rho_arka_plan << 1: esik, psi sektorunun enerji butcesinde BASKIN oldugu an DEGILDIR. Bu, geri tepmenin ihmal edilebilir oldugu anlamina GELMEZ (renormalize vakum ve metrik aktarimi hesaplanmamistir).",
+  "status": "CONDITIONAL_DIAGNOSTIC",
+  "title": "Indirgenmis enerji kontrolleri (kosullu tanisal)"
+}

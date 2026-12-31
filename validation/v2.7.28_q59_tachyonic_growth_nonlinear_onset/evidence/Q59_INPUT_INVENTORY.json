@@ -1,0 +1,111 @@
+{
+  "counts_by_category": {
+    "CANONICAL_NUMERICALLY_SPECIFIED": 6,
+    "CONDITIONALLY_ASSUMED": 4,
+    "DERIVABLE": 1,
+    "NOT_COMPUTABLE": 2,
+    "NOT_SPECIFIED": 3
+  },
+  "n_rows": 16,
+  "policy": "Kanonik kaynakta olmayan girdi DOLDURULMAZ; null ve 0 ayridir.",
+  "rows": [
+    {
+      "category": "DERIVABLE",
+      "name": "alpha",
+      "source": "main.tex:1478-1483",
+      "value": "1.733993e-05"
+    },
+    {
+      "category": "CANONICAL_NUMERICALLY_SPECIFIED",
+      "name": "E_th",
+      "source": "main.tex:1481",
+      "value": "1e16 GeV"
+    },
+    {
+      "category": "CANONICAL_NUMERICALLY_SPECIFIED",
+      "name": "m_psi",
+      "source": "main.tex:840",
+      "value": "1e13 GeV"
+    },
+    {
+      "category": "CANONICAL_NUMERICALLY_SPECIFIED",
+      "name": "lambda_psi",
+      "source": "main.tex:841",
+      "value": "0.1"
+    },
+    {
+      "category": "CANONICAL_NUMERICALLY_SPECIFIED",
+      "name": "lambda_Phi",
+      "source": "main.tex:162",
+      "value": "0.02"
+    },
+    {
+      "category": "CANONICAL_NUMERICALLY_SPECIFIED",
+      "name": "V_0",
+      "source": "main.tex:950",
+      "value": "1e64 GeV^4"
+    },
+    {
+      "category": "CANONICAL_NUMERICALLY_SPECIFIED",
+      "name": "Phi_i/M_Pl",
+      "source": "main.tex:1622",
+      "value": "10.715"
+    },
+    {
+      "category": "CONDITIONALLY_ASSUMED",
+      "name": "mu probe",
+      "source": "QFA/Q57/Q57.1/Q58 ile ayni",
+      "value": "1.410674e+12 GeV"
+    },
+    {
+      "category": "CONDITIONALLY_ASSUMED",
+      "name": "kappa tanimi",
+      "source": "main.tex:777-787",
+      "value": "(k/a_c)/mu"
+    },
+    {
+      "category": "CONDITIONALLY_ASSUMED",
+      "name": "r_start (adiyabatik baslangic)",
+      "source": "Q58 secimi",
+      "value": "100"
+    },
+    {
+      "category": "CONDITIONALLY_ASSUMED",
+      "name": "arka plan bitis tau",
+      "source": "sayisal kesit; kanonik bitis YOK",
+      "value": "80.0"
+    },
+    {
+      "category": "NOT_SPECIFIED",
+      "name": "psi baslangic genligi",
+      "source": "kanonik kaynakta yok",
+      "value": null
+    },
+    {
+      "category": "NOT_SPECIFIED",
+      "name": "psi sektoru renormalizasyon semasi",
+      "source": "Q55 kapanisi eksik",
+      "value": null
+    },
+    {
+      "category": "NOT_SPECIFIED",
+      "name": "Lambda (psi-SM)",
+      "source": "kanonik kaynakta yok",
+      "value": null
+    },
+    {
+      "category": "NOT_COMPUTABLE",
+      "name": "n_k",
+      "source": "S12",
+      "value": null
+    },
+    {
+      "category": "NOT_COMPUTABLE",
+      "name": "geri tepme",
+      "source": "S12",
+      "value": null
+    }
+  ],
+  "schema": "ptum.q59/v1.0",
+  "title": "Q59 kanonik girdi envanteri"
+}

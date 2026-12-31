@@ -1,0 +1,181 @@
+{
+  "background_periodicity": {
+    "H_c_over_H_end": 324.1323621270237,
+    "amplitude_ratio_last_over_first": 0.011202455731207595,
+    "conclusion": "Katsayilar KESINLIKLI periyodik DEGIL (genlik ve H surukleniyor) -> Floquet teoremi dogrudan UYGULANAMAZ.",
+    "half_period_median": 0.5399999999999991,
+    "half_period_rel_drift": 0.03225806451611757,
+    "period_tau": 1.0799999999999983,
+    "verdict": "NON_PERIODIC"
+  },
+  "decision": "PARAMETRIC_RESONANCE_NOT_ESTABLISHED",
+  "floquet_bands": {
+    "reason": "periyodik olmayan katsayilar + kisa lineer rejim; bant tanimi matematiksel olarak kurulamaz",
+    "resolved": false
+  },
+  "frozen_modulation_control": {
+    "1.0": {
+      "Gcal_frozen_m2": 517.7357146964091,
+      "Gcal_modulated": 519.5721093147902,
+      "delta_Gcal": 1.836394618381064
+    },
+    "10.0": {
+      "Gcal_frozen_m2": 517.1986110516534,
+      "Gcal_modulated": 518.0200701382608,
+      "delta_Gcal": 0.8214590866074332
+    },
+    "100.0": {
+      "Gcal_frozen_m2": 348.48397595213726,
+      "Gcal_modulated": 348.48315963241697,
+      "delta_Gcal": -0.0008163197202861738
+    }
+  },
+  "local_monodromy": {
+    "1.0": [
+      {
+        "M": [
+          [
+            998.2800220055017,
+            142.8708349729629
+          ],
+          [
+            7042.660171197849,
+            1007.9253482020149
+          ]
+        ],
+        "Om2_max": -48.57205736279592,
+        "Om2_mean": -49.56559959718513,
+        "Om2_min": -49.991407574689106,
+        "abs_eig_max": 2006.2048719068905,
+        "dN_start": 1.0787788997324141,
+        "det": 0.9996931436570556,
+        "t0": 5.7804103429757
+      },
+      {
+        "M": [
+          [
+            1033.3634613161805,
+            146.47754461130685
+          ],
+          [
+            7307.951929814429,
+            1035.8909471315403
+          ]
+        ],
+        "Om2_max": -49.70349766881453,
+        "Om2_mean": -49.974224596585834,
+        "Om2_min": -50.124165207154896,
+        "abs_eig_max": 2069.253925250732,
+        "dN_start": 1.4625411295975372,
+        "det": 0.9998572659013385,
+        "t0": 6.860410342975698
+      },
+      {
+        "M": [
+          [
+            1043.8948797432026,
+            147.61663515627237
+          ],
+          [
+            7389.418277056722,
+            1044.934775146267
+          ]
+        ],
+        "Om2_max": -49.978591158799375,
+        "Om2_mean": -50.09860680764662,
+        "Om2_min": -50.17448736248828,
+        "abs_eig_max": 2088.8291763345733,
+        "dN_start": 1.7040936880764241,
+        "det": 0.9996194300362411,
+        "t0": 7.940410342975697
+      }
+    ],
+    "300.0": [
+      {
+        "M": [
+          [
+            0.2084069485043025,
+            0.011739919501533476
+          ],
+          [
+            -82.60401106139236,
+            0.14507942175720162
+          ]
+        ],
+        "Om2_max": 10355.952443410504,
+        "Om2_mean": 6941.281936595886,
+        "Om2_min": 4779.667833246986,
+        "abs_eig_max": 0.9999999999718574,
+        "dN_start": 1.0787788997324141,
+        "det": 0.9999999999437144,
+        "t0": 5.7804103429757
+      },
+      {
+        "M": [
+          [
+            -1.0920995770468855,
+            0.00424154654146376
+          ],
+          [
+            -15.858637876496882,
+            -0.8540749054344797
+          ]
+        ],
+        "Om2_max": 4779.667833246986,
+        "Om2_mean": 3722.5417136615915,
+        "Om2_min": 2929.091443789985,
+        "abs_eig_max": 0.999999996814368,
+        "dN_start": 1.4625411295975372,
+        "det": 0.9999999936287356,
+        "t0": 6.860410342975698
+      },
+      {
+        "M": [
+          [
+            -1.0822408112472928,
+            0.003046196931199655
+          ],
+          [
+            -7.442900936753022,
+            -0.9030591567330942
+          ]
+        ],
+        "Om2_max": 2929.091443789985,
+        "Om2_mean": 2438.9242501895824,
+        "Om2_min": 2041.5746547537851,
+        "abs_eig_max": 1.00000000818994,
+        "dN_start": 1.7040936880764241,
+        "det": 1.0000000163798803,
+        "t0": 7.940410342975697
+      }
+    ]
+  },
+  "modulation_share_of_growth": {
+    "1.0": 0.003534436482364103,
+    "10.0": 0.0015857669112862435,
+    "100.0": -2.3424940279674773e-06
+  },
+  "monodromy_drift_between_periods": {
+    "1.0": 0.03766925453843919,
+    "300.0": 0.8080161281186389
+  },
+  "offband_resonance_probe": {
+    "1000.0": {
+      "Gcal_adiabatic_prediction": -5.71831784976949,
+      "Gcal_measured": -5.718331494067521,
+      "dN_window": 5.741722602507903,
+      "excess_over_adiabatic": -1.3644298030968116e-05,
+      "w2_min_over_mu2": 512.0655229974278
+    },
+    "300.0": {
+      "Gcal_adiabatic_prediction": -4.50334897773521,
+      "Gcal_measured": -4.634158226117727,
+      "dN_window": 5.741722602507903,
+      "excess_over_adiabatic": -0.1308092483825174,
+      "w2_min_over_mu2": 0.35725505285103054
+    }
+  },
+  "schema": "ptum.q59/v1.0",
+  "statement": "Arka plan periyodik olmadigi icin Floquet bantlari TANIMLANAMAZ. Bant DISI modlarda (kappa=300, 1000) adiabatik beklentinin uzerinde buyume BULUNAMADI; dolayisiyla gozlenen buyume PARAMETRIK REZONANS olarak kurulamaz. Bant ici buyume ise dogrudan tachyonic (omega_k^2<0) kaynaklidir (mevcut). Dondurulmus m_eff^2 kontrolu, modulasyonun birikimli usse katkisini 1.0: 0.4%, 10.0: 0.2%, 100.0: -0.0% olarak verir.",
+  "title": "Parametrik rezonans iddiasinin bagimsiz denetimi"
+}
