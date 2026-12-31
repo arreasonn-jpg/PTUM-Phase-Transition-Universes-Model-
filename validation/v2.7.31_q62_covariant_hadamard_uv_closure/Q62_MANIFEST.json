@@ -1,0 +1,169 @@
+{
+  "campaign": "Q62",
+  "count": 32,
+  "files": [
+    {
+      "bytes": 1795,
+      "path": "README.md",
+      "sha256": "80d6892f7b7e49253eff76b0b9b866ea4384bb4fc82b13abf7f30d5af23c989f"
+    },
+    {
+      "bytes": 4150,
+      "path": "TR-01_YONETICI_OZET.md",
+      "sha256": "dec33dc27a0ecd8d413e929e5a685e7180e2db9d28674cb45ce09bc3b08075d8"
+    },
+    {
+      "bytes": 2943,
+      "path": "TR-02_Q61_PROBLEM_DEVIRI.md",
+      "sha256": "1601664ddf3f7022abad34995468664c2ce6876db6a228b5e81dcc0358403892"
+    },
+    {
+      "bytes": 5336,
+      "path": "TR-03_HADAMARD_TURETMESI.md",
+      "sha256": "9b83d84fc2307b5ab7ac9f1036ed5e849d1ac784c436de3ed2ae2e8fad8c5b7b"
+    },
+    {
+      "bytes": 3343,
+      "path": "TR-04_ADIYABATIK_CIKARMA.md",
+      "sha256": "3d0f58525c37dce482183d90535cfc018f354fd0112984cad460968ad2cbbf4e"
+    },
+    {
+      "bytes": 2472,
+      "path": "TR-05_IKI_MOTOR_KARSILASTIRMA.md",
+      "sha256": "246a117975a4c22f1f2e62100ce2e035276f39562f580944dd8b742c335e7417"
+    },
+    {
+      "bytes": 2722,
+      "path": "TR-06_B0_B5_SINIFLANDIRMA.md",
+      "sha256": "deeb42d8179345534b0f8a66766f6e8aaeb8df8e37fbcde621b0d74132a3dc44"
+    },
+    {
+      "bytes": 3029,
+      "path": "TR-07_UV_YAKINSAMA_KESME.md",
+      "sha256": "d7681f582978baa552836007ad1a2d8cac08c5059947027ed676006f0f46c8fb"
+    },
+    {
+      "bytes": 4018,
+      "path": "TR-08_KARSI_TERIMLER_RENORM_KOSULLARI.md",
+      "sha256": "d9c62c5ca5552e246a48b701046638f51547de58c5388d93d3fd1b97f3ca6ad3"
+    },
+    {
+      "bytes": 2199,
+      "path": "TR-09_KOVARYANT_KORUNUM.md",
+      "sha256": "bcce604bc14c14ca886e363bf6eaf891c88310f244492e87aa82fe3049b8a2da"
+    },
+    {
+      "bytes": 2246,
+      "path": "TR-10_PHI_GERI_TEPMESI.md",
+      "sha256": "feaef3bacbd1f810247940d6c6b054e74fb667e810c57ca819b8af1a412776bc"
+    },
+    {
+      "bytes": 1758,
+      "path": "TR-11_KANONIK_BENCHMARK_AYRIMI.md",
+      "sha256": "5ed7c4f24b994f1222fb1495fa4f0f33dcb6fe9fa60b4420ddc5163ea9199a90"
+    },
+    {
+      "bytes": 5210,
+      "path": "TR-12_SINIRLAR_KONTROLLER.md",
+      "sha256": "69bbb847e56e82fa3a7407da5fbff595acf435047612ae7b7e7de27d888654a7"
+    },
+    {
+      "bytes": 1988,
+      "path": "TR-13_Q63_DARBOGAZI.md",
+      "sha256": "7eb236aabf81755ca2e872796efa6cc7a154746f70e007780bd5111af2b00522"
+    },
+    {
+      "bytes": 46170,
+      "path": "code/make_reports.py",
+      "sha256": "fea72fe8311496c04b2cd467c3f08392f2201e29f8012ef0536dbd751c478d37"
+    },
+    {
+      "bytes": 88771,
+      "path": "code/ptum_q62_covariant_hadamard.py",
+      "sha256": "e1c65e22ebf068859b0d06187c58c932da8f4119c64ded932516b0a3732d602a"
+    },
+    {
+      "bytes": 2708,
+      "path": "evidence/Q62_BACKGROUND_AND_CONTROLS.json",
+      "sha256": "31304370fd7d784ce3dfc72153e80907fbc1fa65198e91e7475c8bf95ceabc3e"
+    },
+    {
+      "bytes": 2571,
+      "path": "evidence/Q62_BACKREACTION_MATRIX.json",
+      "sha256": "40426247bb04d3b2706086dac30d0ad47f8eb6425934ee4eafbe9c2e2209d487"
+    },
+    {
+      "bytes": 9926,
+      "path": "evidence/Q62_CHECKS.json",
+      "sha256": "d9632fe9d8a8f82030b1e8e8511da1200b4177dccbc436390ed0677ea5d43f82"
+    },
+    {
+      "bytes": 3651,
+      "path": "evidence/Q62_CONSERVATION.json",
+      "sha256": "7c254aa351e9ba3930eee7e1564bc1876e57b3824bb318d9077b4044d90c6d3e"
+    },
+    {
+      "bytes": 3530,
+      "path": "evidence/Q62_CONTRACT.json",
+      "sha256": "c0ae3319022362d776ab5a45f31ed4f751f81a992cef37d226d871c26f78ae83"
+    },
+    {
+      "bytes": 4866,
+      "path": "evidence/Q62_COUNTERTERMS.json",
+      "sha256": "4f424e3235b4eb6161cafc4e9fc11823562fc0e953b51a2f51ae4fa82c376aa3"
+    },
+    {
+      "bytes": 32764,
+      "path": "evidence/Q62_ENGINE_A_CAMPAIGN.json",
+      "sha256": "0f5a3798a46b0c00b1732d32a914bdaeede09b37b65dd317d015f65754be0773"
+    },
+    {
+      "bytes": 50316,
+      "path": "evidence/Q62_ENGINE_A_EXTENDED.json",
+      "sha256": "b7775c415bbface25538cba8ee832118d9db4a541c50f4484736162408ff680e"
+    },
+    {
+      "bytes": 6669,
+      "path": "evidence/Q62_ENGINE_B_LOCAL_FIT.json",
+      "sha256": "09720caadf18bdad2e44c472dc8cc4f4a739aa15f5cf5a358e1769b7d479b0cf"
+    },
+    {
+      "bytes": 2874,
+      "path": "evidence/Q62_ENGINE_COMPARISON.json",
+      "sha256": "6c0ed0cb0bed3811e818ea9b2999ff7866985df712a87014990105d5ff1cb920"
+    },
+    {
+      "bytes": 378,
+      "path": "evidence/Q62_NUMERICAL_CONTROLS.json",
+      "sha256": "690efa3415431df547463fac3c2fd5df96fb48226e6e9af8a59bf8a1f622d333"
+    },
+    {
+      "bytes": 860,
+      "path": "evidence/Q62_PRIOR_IMMUTABILITY.json",
+      "sha256": "705e2af8bc3d3b8e5e5c52deb99522b43f09402e07d704cd1d9efd7ee6b65154"
+    },
+    {
+      "bytes": 737476,
+      "path": "evidence/Q62_STATE_CLASSIFICATION.json",
+      "sha256": "fedecc1e902acf73e4408800eebcb18b982167e2c4ffdabec35715574bbb235a"
+    },
+    {
+      "bytes": 15387,
+      "path": "evidence/Q62_SUMMARY.json",
+      "sha256": "b69696769d3016090b9779403fec949c9dce9690e894b3fa831a33435d740fb0"
+    },
+    {
+      "bytes": 2560,
+      "path": "evidence/Q62_VERDICTS.json",
+      "sha256": "d68b88a89401ed4f8c0b4ff518b75498ed9883517d7f0708bbc0d042ff419781"
+    },
+    {
+      "bytes": 154,
+      "path": "tests/README.md",
+      "sha256": "11cce5a2c83eb9c53846d45dcf66a3267d9538b18c477d899d7aa9bfa4c910eb"
+    }
+  ],
+  "git_head": "bbdd46eb8bd9beea748d5180b05c6c0b65843a3e",
+  "note": "manifest EN SON yazilir; kendisini ve SHA256SUMS'i icermez",
+  "schema": "ptum.q62/v1.0"
+}

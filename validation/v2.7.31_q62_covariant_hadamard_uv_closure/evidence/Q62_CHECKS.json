@@ -1,0 +1,270 @@
+{
+  "checks": [
+    {
+      "desc": "Onceki 37+ paket dosyasi hash bakimindan degismemis",
+      "detail": "files=111 mismatch=0 missing=0",
+      "id": "C0a_prior_manifests_verified",
+      "passed": true
+    },
+    {
+      "desc": "main.tex sha256 degismemis (0d326d5e...)",
+      "detail": "0d326d5ed388a3bd",
+      "id": "C0b_main_tex_immutable",
+      "passed": true
+    },
+    {
+      "desc": "H_i ODE ile analitik ifade uyumlu",
+      "detail": "rel=0.000e+00",
+      "id": "C1_hubble_initial",
+      "passed": true
+    },
+    {
+      "desc": "eta(N) erken pencerede monoton artan",
+      "detail": "eta_c=0.0627843 N_c=60.32734",
+      "id": "C2_eta_monotone",
+      "passed": true
+    },
+    {
+      "desc": "Konformal Taylor serisi (ucgen ozyineleme) ODE cozumunu yeniden uretir",
+      "detail": "worst_rel=1.711e-10",
+      "id": "C3_jet_recursion",
+      "passed": true
+    },
+    {
+      "desc": "Exact adim + Yoshida kompozisyonu det M = 1 korur",
+      "detail": "max|det-1|=6.661e-16",
+      "id": "C4_propagator_symplectic",
+      "passed": true
+    },
+    {
+      "desc": "Duz uzay sabit kutle: rho_i=k^2 w, p_i=k^3/(3w) ve rho-3p=m^2 psi2 (iz ozdesligi)",
+      "detail": "rho=4.58e-16 p=1.48e-15 trace=9.48e-13",
+      "id": "C5_minkowski_trace_identity",
+      "passed": true
+    },
+    {
+      "desc": "W sabit-nokta iterasyonu 8 -> 12 mertebe yakinsiyor",
+      "detail": "max_rel=3.994e-07 (asimptotik seri)",
+      "id": "C6_w_series_fixed_point",
+      "passed": true
+    },
+    {
+      "desc": "W-serisi artik terimi yuksek kappa'da hizla azalir (ust oktav egimi <= -2)",
+      "detail": "slope_top=-7.393 (tum aralik -3.869)",
+      "id": "C7_w_residual_scaling",
+      "passed": true
+    },
+    {
+      "desc": "Olcek kovaryansi (integrand): rho_i -> lam^3 rho_i, psi2_i -> lam psi2_i; boylece rho -> lam^4 rho, psi2 -> lam^2 psi2 (boyut analizi)",
+      "detail": "lam=2 rho=4.4e-16; lam=10 rho=4.5e-16",
+      "id": "C32_dimensional_scale_covariance",
+      "passed": true
+    },
+    {
+      "desc": "Ciplak rho buyuk Lambda'da ~ Lambda^4 (son cift egimi ~4)",
+      "detail": "slope=3.9971",
+      "id": "C8_bare_uv_exponent",
+      "passed": true
+    },
+    {
+      "desc": "Ciplak rho / (Lambda^4/(16 pi^2 a^4)) -> 1 (Hadamard baskin katsayi)",
+      "detail": "ratio=1.000671",
+      "id": "C9a_leading_hadamard_coefficient",
+      "passed": true
+    },
+    {
+      "desc": "Ciplak <psi^2> / (Lambda^2/(8 pi^2 a^2)) -> 1",
+      "detail": "ratio=0.997709",
+      "id": "C10_psi2_leading_coefficient",
+      "passed": true
+    },
+    {
+      "desc": "Yeterli faz cozunurlugunde 4. ve 8. mertebe cikarilmis rho'nun Lambda ussu ~0 (Q61'in 1.79 ussu YENIDEN URETILMEDI)",
+      "detail": "ust4=0.0048 ust8=0.0046 (Q61: 1.7943)",
+      "id": "C11_uv_convergence_exponent",
+      "passed": true
+    },
+    {
+      "desc": "4. ve 8. mertebe cikarilmis rho en buyuk Lambda'da %5 icinde anlasir (sonlu sema kaymasi)",
+      "detail": "rel=2.737e-02",
+      "id": "C12_order4_vs_order8",
+      "passed": true
+    },
+    {
+      "desc": "Q61 benzeri adim sayisi (n1=700) Lambda=16384'te sonucu >%20 kaydiriyor; yeterli cozunurlukte (n1=1400) 16384 ile 8192 %2 icinde ayni",
+      "detail": "kayma(n1=700 vs 1400)=52.2%, 16384 vs 8192 (n1=1400)=1.19%",
+      "id": "C13_timestep_resolution_is_the_artifact",
+      "passed": true
+    },
+    {
+      "desc": "Yetersiz adim sayisi sahte bir pozitif us uretir (Q61'in 1.79'unun kaynagi sinifi)",
+      "detail": "sahte us=0.623",
+      "id": "C14_artifact_mimics_power_law",
+      "passed": true
+    },
+    {
+      "desc": "Yuksek hassasiyette 6./8. mertebe rho'nun Lambda ussu ~0: Lambda^2 artigi YOK (Q61'in israri yeniden uretilmedi)",
+      "detail": "ust6=-0.0003 ust8=-0.0004",
+      "id": "C15_lambda2_residual_absent_extended",
+      "passed": true
+    },
+    {
+      "desc": "Yuksek hassasiyette 6. ve 8. mertebe cikarilmis rho yakinsiyor (< %1)",
+      "detail": "rel=1.227e-03",
+      "id": "C16_high_order_convergence_ext",
+      "passed": true
+    },
+    {
+      "desc": "<psi^2> icin 4. ve 8. mertebe cikarma %25 icinde ayni (psi2 sema hassasiyeti rho'dan buyuk: Lambda^2 iraksamasi)",
+      "detail": "rel=1.671e-01",
+      "id": "C17_psi2_order_convergence",
+      "passed": true
+    },
+    {
+      "desc": "kappa izgara araligi dk=2 -> dk=1: cikarilmis rho degismiyor (< %1)",
+      "detail": "rel=1.051e-06",
+      "id": "C_Q1_kappa_grid_convergence",
+      "passed": true
+    },
+    {
+      "desc": "Trapez vs Simpson kurali: cikarilmis rho ayni (< %1)",
+      "detail": "rel=1.389e-06",
+      "id": "C_Q2_quadrature_rule",
+      "passed": true
+    },
+    {
+      "desc": "Zaman penceresi N_ref=0.5'te de 4./8. mertebe yakinsamasi korunuyor (< %1)",
+      "detail": "rel=3.748e-03",
+      "id": "C_Q3_time_window",
+      "passed": true
+    },
+    {
+      "desc": "Motor B: fit edilen Lambda^4 katsayisi analitik 1/(16 pi^2 a^4) ile uyumlu (<%0.5)",
+      "detail": "c4/analitik=1.0000251",
+      "id": "C18_local_c4_matches_analytic",
+      "passed": true
+    },
+    {
+      "desc": "Motor B: c2/c4 orani analitik (a^2 m^2 + Hcal^2) tahminiyle uyumlu (<%2)",
+      "detail": "c2/(c4*pred)=0.996049",
+      "id": "C18b_local_c2_matches_analytic",
+      "passed": true
+    },
+    {
+      "desc": "Motor B: <psi^2> Lambda^2 katsayisi analitik 1/(8 pi^2 a^2) ile uyumlu (<%2)",
+      "detail": "c2/analitik=0.996819",
+      "id": "C18c_psi2_c2_matches_analytic",
+      "passed": true
+    },
+    {
+      "desc": "Hadamard yerel formu (L^4,L^2,lnL,1) ciplak veriyi 1e-4 bagil artikla temsil eder",
+      "detail": "artik/en buyuk terim=2.140e-06",
+      "id": "C19_hadamard_form_consistency",
+      "passed": true
+    },
+    {
+      "desc": "Motor B: ln L ile dejenere oldugu icin c0 TEK BASINA belirlenemez; belirsizlik niceliksel raporlandi (log'lu ve log'suz varyant farki > %10)",
+      "detail": "c0(log)=3.233e+05 c0(log'suz)=-7.945e+04 fark=124.6% ; lnL belirsizligi=63.6%",
+      "id": "C20_c0_underdetermination_quantified",
+      "passed": true
+    },
+    {
+      "desc": "B0-B5 durum farki (yerel terimler iptal) Lambda'dan bagimsiz (< %1)",
+      "detail": "yayilim=7.513e-03, ortalama drho=4.501989e-01",
+      "id": "C21_state_difference_cutoff_independent",
+      "passed": true
+    },
+    {
+      "desc": "Durum farki (sema-bagimsiz kanal): Motor A ile Motor B ayni isaret ve O(1) oranda",
+      "detail": "dA(order8)=4.496067e-01 dB(fit)=1.842421e-01 oran=0.410",
+      "id": "C22_cross_engine_state_difference",
+      "passed": true
+    },
+    {
+      "desc": "Durum farki 4. ve 8. mertebe cikarmada ayni (sema bagimsizligi, < %2)",
+      "detail": "rel=0.000e+00",
+      "id": "C23_state_difference_scheme_independent",
+      "passed": true
+    },
+    {
+      "desc": "Motor A ile Motor B'nin MUTLAK degerleri arasindaki fark yerel sonlu terimdir (sema farki olarak raporlandi, uyusma iddia edilmedi)",
+      "detail": "A8=0.440000 B_c0=323254 (fark sema terimi)",
+      "id": "C23b_absolute_c0_is_scheme_term",
+      "passed": true
+    },
+    {
+      "desc": "B0-B5 siniflari izin verilen kumeden ve her biri gerekceli",
+      "detail": "B0=ADIABATIC_ORDER_FINITE, B1=NON_HADAMARD_ESTABLISHED, B2=ADIABATIC_ORDER_FINITE, B3=NON_HADAMARD_ESTABLISHED, B4=NON_HADAMARD_ESTABLISHED, B5=ADIABATIC_ORDER_FINITE",
+      "id": "C24_state_classification_valid",
+      "passed": true
+    },
+    {
+      "desc": "B4 icin NON_HADAMARD yalnizca analitik |beta|^2 kanitiyla (UV asimptotik) ilan edildi",
+      "detail": "|beta|^2_ic=0.2500",
+      "id": "C25_B4_nonhadamard_proven",
+      "passed": true
+    },
+    {
+      "desc": "Gelismis |beta|^2 kanali: B1/B3/B4 O(1), B0/B2/B5 < 1e-8 (iki tarafli kanit)",
+      "detail": "O(1): B1,B3,B4 ; <1e-8: B0,B2,B5",
+      "id": "C26_numeric_channel_discriminates",
+      "passed": true
+    },
+    {
+      "desc": "Karsi-terim envanterindeki her kalem izin verilen 5 durumdan birine sahip",
+      "detail": "10 kalem, 2 eksik girdi",
+      "id": "C27_counterterm_inventory_statuses",
+      "passed": true
+    },
+    {
+      "desc": "Hicbir benchmark degeri kanonik olarak sunulmadi (CONDITIONAL_BENCHMARK etiketli)",
+      "detail": "",
+      "id": "C28_no_benchmark_as_canonical",
+      "passed": true
+    },
+    {
+      "desc": "Ciplak (cikarilmamis) seviyede kozmik-zaman korunumu |3H(rho+p)| olceginde 1e-3'ten iyi saglanir (mod denkleminin dogrudan sonucu; 5-nokta FD)",
+      "detail": "rel=3.237e-04 (FD O(dt^4) taban)",
+      "id": "C29_conservation_integrand_level",
+      "passed": true
+    },
+    {
+      "desc": "8. mertebe yeniden normalizasyondan sonra korunum artigi kutle kaynagi cikarilinca azalir ve %1 altinda kalir; 4. mertebe semasinda O(1) ihlal edilir",
+      "detail": "o8: rel_raw=5.31e-03 rel_with_source=2.44e-03 (azalma x2.18); o4: rel=5.44e+00",
+      "id": "C30_conservation_after_renormalization",
+      "passed": true
+    },
+    {
+      "desc": "Kutle kaynak terimi 0.5 mdot^2 <psi^2> korunum artiginin dogru isaret ve buyuklugunu aciklar",
+      "detail": "kaynak=-1.1181e-01 artigin=-2.0690e-01 oran=0.54",
+      "id": "C30b_mass_source_accounts_for_residual",
+      "passed": true
+    },
+    {
+      "desc": "Sonlu sema/mertebe kaymasi niceliksel olarak raporlandi (< %5)",
+      "detail": "|rho4-rho8|/|rho8| = 2.743e-02",
+      "id": "C33_scheme_shift_quantified",
+      "passed": true
+    },
+    {
+      "desc": "Geri tepme matrisi 7 halka, her biri durum + eksik girdi ile",
+      "detail": "7 halka",
+      "id": "C31_backreaction_matrix_complete",
+      "passed": true
+    },
+    {
+      "desc": "Olculmemis buyuklukler 0.0 ile doldurulmadi (null korunur)",
+      "detail": "7 halka null",
+      "id": "C34_null_vs_zero",
+      "passed": true
+    },
+    {
+      "desc": "Manifest en son yazildi ve motor dosyasini iceriyor",
+      "detail": "count=32",
+      "id": "C35_manifest_last",
+      "passed": true
+    }
+  ],
+  "passed": 44,
+  "total": 44
+}

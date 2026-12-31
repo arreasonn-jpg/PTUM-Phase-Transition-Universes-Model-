@@ -1,0 +1,113 @@
+{
+  "condition_family": {
+    "assumptions": [
+      "tek gercek skaler, minimal baglanma",
+      "m_eff^2(t) kanonik Phi arka planindan",
+      "Lambda >> mu, adiabatik pencere icinde",
+      "PTUM baslangic durumu Hadamard sinifinda secilmis"
+    ],
+    "fixed_by_theory": [
+      "Lambda^4, Lambda^2, ln Lambda katsayilari (Hadamard)",
+      "iz anomalisi b_i"
+    ],
+    "form": "rho_ren(mu) = rho_ren(M) + sum_i b_i ln(M/mu) + alpha_R R^2 + beta_cc",
+    "free_parameters": [
+      "mu_R (referans olcek)",
+      "alpha_R (R^2 katsayisi)",
+      "beta_cc (kozmoloji-sabiti sonlu kaymasi)"
+    ],
+    "marking": "CONDITIONAL_BENCHMARK"
+  },
+  "inventory": [
+    {
+      "canonical_value": null,
+      "divergence": "yok (serbest alan, dalga fonksiyonu yeniden normalizasyonu sonlu)",
+      "name": "Z_psi (alan normalizasyonu)",
+      "reason": "Kinetic terimin katsayisi 1'e sabitlenmedikce sonlu kayma keyfi.",
+      "required_input": "psi alan normalizasyon kosulu (orn. kinetik terim = 1/2)",
+      "status": "REQUIRES_RENORMALIZATION_CONDITION"
+    },
+    {
+      "canonical_value": 10000000000000.0,
+      "divergence": "~ Lambda^2 (ve m^2 ln Lambda)",
+      "name": "delta m^2 (kutle karsi-terimi)",
+      "reason": "m_psi = 1e13 GeV kanonik; iraksak kisim yapi tarafindan sabitlenir (Lambda^2 katsayisi Hadamard katsayisi).",
+      "required_input": "yok (kanonik); sonlu kisim SCHEME_DEPENDENT",
+      "status": "CANONICALLY_SPECIFIED"
+    },
+    {
+      "canonical_value": null,
+      "divergence": "~ Lambda^4",
+      "name": "Lambda_cc (kozmoloji-sabiti tipi terim)",
+      "reason": "Lambda^4 katkisi gozlenen kozmoloji sabitine karsi yeniden normalizasyon kosulu gerektirir; kanonik deger yok.",
+      "required_input": "kozmoloji sabiti gozlem degeri veya PTUM vac. enerjisi kosulu",
+      "status": "REQUIRES_RENORMALIZATION_CONDITION"
+    },
+    {
+      "canonical_value": 2.435e+18,
+      "divergence": "~ R Lambda^2",
+      "name": "Einstein-Hilbert (R) karsi-terimi",
+      "reason": "G_N yeniden normalizasyonu; kanonik M_Pl zaten kullaniliyor fakat sonlu kayma kosula bagli.",
+      "required_input": "G_N olcegi / graviton sektoru kosulu",
+      "status": "REQUIRES_RENORMALIZATION_CONDITION"
+    },
+    {
+      "canonical_value": null,
+      "divergence": "~ ln Lambda",
+      "name": "ikinci mertebe egrilik (R^2, R_munu R^munu)",
+      "reason": "Katsayilar iz anomalisinden gelir (sabit), fakat sonlu degerleri sema secimine baglidir; PTUM'da baglanma sabiti yok.",
+      "required_input": "yuksek-turev egrilik sektorunun baglanma sabitleri (kanonik degil)",
+      "status": "SCHEME_DEPENDENT"
+    },
+    {
+      "canonical_value": null,
+      "divergence": "~ ln Lambda ve Lambda^2",
+      "measured_cL_rho": -74168.65221096626,
+      "name": "zamana bagli kutle yerel terimleri ((dm^2)^2, m^2 d^2)",
+      "reason": "Mod denklemi ve m_eff^2(t) kanonik girdilerden turetilir; katsayilar Hadamard yerel formundan sabit.",
+      "required_input": "yok (turetilebilir); sayisal deger Motor B lnL katsayisinda",
+      "status": "DERIVABLE_FROM_CANONICAL_INPUTS"
+    },
+    {
+      "benchmark_c0_rho_mu": 323254.0490469373,
+      "benchmark_label": "CONDITIONAL_BENCHMARK",
+      "canonical_value": null,
+      "divergence": "sonlu",
+      "name": "sonlu yeniden normalizasyon sabitleri / mu_R",
+      "reason": "c0 yalnizca bir referans olcekte kosulla sabitlenir; c0(mu) = c0(M) + b ln(M/mu).",
+      "required_input": "referans olcek mu_R ve olcum kosulu",
+      "status": "REQUIRES_RENORMALIZATION_CONDITION"
+    },
+    {
+      "canonical_value": 8.669966439734935e-12,
+      "divergence": "yok",
+      "name": "Phi-psi baglanti sabiti c",
+      "reason": "c = alpha M_psi^2/(2 E_th^2) main.tex'ten turetilir.",
+      "required_input": "yok",
+      "status": "CANONICALLY_SPECIFIED"
+    },
+    {
+      "canonical_value": null,
+      "divergence": "durum bagimli (Hadamard sinifi)",
+      "name": "ilk kuantum durumu (B0-B5 secimi)",
+      "reason": "PTUM kanonik kaynagi baslangic kuantum durumunu belirlemiyor; Bunch-Davies benzeri varsayimlar kosullu dallardir.",
+      "required_input": "sicrama/PTUM gecisinde durum kosulu (kanonik kaynakta yok)",
+      "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS"
+    },
+    {
+      "canonical_value": null,
+      "divergence": "sonlu",
+      "name": "gravitational karsi-terim degerleri (sicrama aninda)",
+      "reason": "PTUM arka plani klasik olarak veriliyor; kuantum karsi-terim degerleri kanonik girdilerden hesaplanamaz.",
+      "required_input": "kuantum-gravite sektorunun sinir kosulu (kanonik kaynakta yok)",
+      "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS"
+    }
+  ],
+  "statuses_used": [
+    "CANONICALLY_SPECIFIED",
+    "DERIVABLE_FROM_CANONICAL_INPUTS",
+    "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+    "REQUIRES_RENORMALIZATION_CONDITION",
+    "SCHEME_DEPENDENT"
+  ]
+}
