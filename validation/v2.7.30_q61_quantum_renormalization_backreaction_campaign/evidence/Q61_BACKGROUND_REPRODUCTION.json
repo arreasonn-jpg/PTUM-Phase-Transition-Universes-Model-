@@ -1,0 +1,59 @@
+{
+  "grid_convergence": {
+    "N_c": 0.0,
+    "h_c": 0.0,
+    "tau_c": 0.0
+  },
+  "rows": {
+    "N_c": {
+      "q60_target": 59.996309,
+      "q61": 60.327342946274584,
+      "rel_diff": 0.0055175718605387425,
+      "status": "REPRODUCED",
+      "tolerance": 0.01
+    },
+    "h_c": {
+      "q60_target": 2.853603,
+      "q61": 2.857216740179892,
+      "rel_diff": 0.0012663780420372733,
+      "status": "REPRODUCED",
+      "tolerance": 0.01
+    },
+    "h_i": {
+      "q60_target": 15.94279,
+      "q61": 15.939735659009884,
+      "rel_diff": 0.00019158133489287005,
+      "status": "REPRODUCED",
+      "tolerance": 0.001
+    },
+    "m2_i_over_mu2": {
+      "q60_target": 5881.414,
+      "q61": 5881.413769704381,
+      "rel_diff": 3.915650540432278e-08,
+      "status": "REPRODUCED",
+      "tolerance": 0.001
+    },
+    "tau_c": {
+      "q60_target": 4.68,
+      "q61": 4.700410363546547,
+      "rel_diff": 0.004361188791997345,
+      "status": "REPRODUCED",
+      "tolerance": 0.01
+    }
+  },
+  "sign_change": {
+    "crossing": "m_eff^2 = 0 <=> Phi = Phi_c (tek gecis)",
+    "m2_at_0p999_phi_c_over_mu2": -0.10045226130653118,
+    "m2_monotone_decreasing": true,
+    "note": "Q60 bitis noktasi Phi_c'yi asiyor (Phi/Phi_c ~ 0.073); Q61 olay tabanli olarak tam Phi_c'de durur, bu yuzden m2(t_c) = 0'dir.",
+    "q60_final_m2_over_mu2": -49.983,
+    "q60_final_phi_over_phic": 0.07306367086315056
+  },
+  "targets": {
+    "N_c": 59.996309,
+    "h_c": 2.853603,
+    "h_i": 15.94279,
+    "m2_i_over_mu2": 5881.414,
+    "tau_c": 4.68
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "checks": [
+    {
+      "desc": "onceki manifestler dogrulandi",
+      "detail": "36/36",
+      "id": "C0",
+      "passed": true
+    },
+    {
+      "desc": "FH jet ozyinelemesi bagimsiz formul ile uyusuyor",
+      "detail": "en kotu bagil sapma 3.07e-14",
+      "id": "C1",
+      "passed": true
+    },
+    {
+      "desc": "W(0) yuksek mertebeden uzak (seri gerekli)",
+      "detail": "kappa=64: 3.27e-02",
+      "id": "C2_0",
+      "passed": true
+    },
+    {
+      "desc": "W(2) W(0)'dan >=10x daha yakin",
+      "detail": "2.36e-05 vs 3.27e-02",
+      "id": "C2_2",
+      "passed": true
+    },
+    {
+      "desc": "W(4) W(2)'den belirgin daha yakin (>2x)",
+      "detail": "3.26e-06 vs 2.36e-05",
+      "id": "C2_4",
+      "passed": true
+    },
+    {
+      "desc": "W(4) yuksek mertebeye UV'de 1e-4'ten yakin (kappa>=1024)",
+      "detail": "max 5.93e-09",
+      "id": "C2_5",
+      "passed": true
+    },
+    {
+      "desc": "durgun limit: W_n = omega (tum mertebeler)",
+      "detail": "en kotu 0.00e+00",
+      "id": "C3",
+      "passed": true
+    },
+    {
+      "desc": "durgun limitte rho(4) = rho(0)",
+      "detail": "bagil 0.00e+00",
+      "id": "C4",
+      "passed": true
+    },
+    {
+      "desc": "adiyabatik mod Wronskian = 1 (kappa=64)",
+      "detail": "|W-1| = 2.22e-16",
+      "id": "C6_64",
+      "passed": true
+    },
+    {
+      "desc": "adiyabatik mod Wronskian = 1 (kappa=512)",
+      "detail": "|W-1| = 1.11e-16",
+      "id": "C6_512",
+      "passed": true
+    },
+    {
+      "desc": "adiyabatik mod Wronskian = 1 (kappa=4096)",
+      "detail": "|W-1| = 2.22e-16",
+      "id": "C6_4096",
+      "passed": true
+    },
+    {
+      "desc": "surtunme duzeltmesi (H/W)^2 olceginde (kappa=64)",
+      "detail": "W farki 3.270e-02 ; (H/W)^2 = 2.716e-02 ; oran 1.204",
+      "id": "C7_64",
+      "passed": true
+    },
+    {
+      "desc": "surtunme duzeltmesi (H/W)^2 olceginde (kappa=512)",
+      "detail": "W farki 9.632e-04 ; (H/W)^2 = 9.498e-04 ; oran 1.014",
+      "id": "C7_512",
+      "passed": true
+    },
+    {
+      "desc": "surtunme duzeltmesi (H/W)^2 olceginde (kappa=4096)",
+      "detail": "W farki 1.514e-05 ; (H/W)^2 = 1.514e-05 ; oran 1.000",
+      "id": "C7_4096",
+      "passed": true
+    }
+  ],
+  "definitions": {
+    "Q": "Q = Wdot/(2W) + (3/2) H",
+    "W_equation": "W^2 = omega^2 - Qdot + Q^2 - 3 H Q",
+    "adiabatic_solution": "phi = (2 W a^3)^{-1/2} exp(-i Int W dt)",
+    "mode_equation": "phidotdot + 3 H phidot + omega^2 phi = 0, omega^2 = kappa^2/a^2 + m_eff^2",
+    "renormalization": "rho_ren = rho_bare - rho^(n), ayni kappa izgarasi, ayni formuller"
+  },
+  "friction_terms": [
+    {
+      "H_over_W": 0.16479656831363798,
+      "W_correct": 96.72371107069205,
+      "W_naive": 99.88700500918215,
+      "kappa": 64.0,
+      "rel_diff": 0.032704431038405424
+    },
+    {
+      "H_over_W": 0.030818483125117375,
+      "W_correct": 517.2135044511272,
+      "W_naive": 517.7117091294192,
+      "kappa": 512.0,
+      "rel_diff": 0.0009632476221222047
+    },
+    {
+      "H_over_W": 0.003890914015728453,
+      "W_correct": 4096.655848619585,
+      "W_naive": 4096.717883107122,
+      "kappa": 4096.0,
+      "rel_diff": 1.5142713918195377e-05
+    }
+  ],
+  "jet_consistency": {
+    "rows": [
+      {
+        "Hdot_rel": 0.0,
+        "m2dot_rel": 0.0,
+        "t": 0.0,
+        "u_pp_rel": 3.887377080802299e-16
+      },
+      {
+        "Hdot_rel": 1.7712237391004878e-16,
+        "m2dot_rel": 0.0,
+        "t": 0.17,
+        "u_pp_rel": 3.0675328081374717e-14
+      },
+      {
+        "Hdot_rel": 1.597979156725036e-16,
+        "m2dot_rel": 1.2627836847031876e-16,
+        "t": 0.35,
+        "u_pp_rel": 0.0
+      },
+      {
+        "Hdot_rel": 2.13873830466161e-16,
+        "m2dot_rel": 0.0,
+        "t": 1.0,
+        "u_pp_rel": 2.1138530830920695e-14
+      }
+    ],
+    "worst_rel": 3.0675328081374717e-14
+  },
+  "static_limit": {
+    "0": {
+      "W": 3.1622776601683795,
+      "rel_err": 0.0
+    },
+    "2": {
+      "W": 3.1622776601683795,
+      "rel_err": 0.0
+    },
+    "4": {
+      "W": 3.1622776601683795,
+      "rel_err": 0.0
+    }
+  },
+  "static_rho": {
+    "0": 633332.3897310281,
+    "2": 633332.3897310281,
+    "4": 633332.3897310281
+  },
+  "w_convergence": {
+    "kappa": [
+      64.0,
+      128.0,
+      256.0,
+      512.0,
+      1024.0,
+      2048.0,
+      4096.0
+    ],
+    "orders": {
+      "0": [
+        0.03270106729145217,
+        0.01330733664844647,
+        0.0037647059889734896,
+        0.0009632535620013277,
+        0.0002419531882806932,
+        6.055460830209634e-05,
+        1.5142713943948818e-05
+      ],
+      "2": [
+        2.3606503823584314e-05,
+        0.00012088098143715562,
+        1.7851483978268492e-05,
+        1.3361273883189867e-06,
+        8.68411111928321e-08,
+        5.478070358497815e-09,
+        3.431607314469352e-10
+      ],
+      "4": [
+        3.257221381215613e-06,
+        4.7058094560154e-07,
+        2.267627878391044e-07,
+        5.9341630545130505e-09,
+        1.0301919436812326e-10,
+        1.6494014693628676e-12,
+        2.575305061107642e-14
+      ]
+    },
+    "reference": "8 yinelemeli seri (n=24 jet)"
+  },
+  "wronskian": [
+    {
+      "kappa": 64.0,
+      "wronskian": 1.0000000000000002
+    },
+    {
+      "kappa": 512.0,
+      "wronskian": 0.9999999999999999
+    },
+    {
+      "kappa": 4096.0,
+      "wronskian": 0.9999999999999998
+    }
+  ]
+}

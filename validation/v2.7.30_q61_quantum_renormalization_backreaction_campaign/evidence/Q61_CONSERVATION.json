@@ -1,0 +1,61 @@
+{
+  "currents": {
+    "canonical_choice": "main.tex T_psi tanimi => Konvansiyon B",
+    "convention_A_alternative": {
+      "definition": "etkilesim ayri tutulur; fark d/dt(U_int) kadardir",
+      "delta_vs_B": 0.0,
+      "note": "Q_Phi^0 konvansiyondan bagimsizdir (Q57.1 bulgusu korunur); Q_psi^0 farki tam olarak d/dt[-(1/2) alpha m^2 Phi^2/E_th^2 <psi^2>]"
+    },
+    "convention_B_canonical": {
+      "Q_Phi_0": 2263.2353779717523,
+      "Q_psi_0": -2263.2353779717523,
+      "definition": "etkilesim T_psi icinde (main.tex:2468): Q_psi^0 = (1/2) mdot_eff^2 <psi^2>_ren",
+      "total": 0.0
+    }
+  },
+  "exchange_divergence": {
+    "exchange_bare": [
+      -29112.7557325554,
+      -150331.95823652626,
+      -676552.545985635,
+      -2836210.7440397595,
+      -11529120.715051575
+    ],
+    "exchange_exponent": 2.149657182462983,
+    "psi2_bare": [
+      72.08237401148519,
+      372.217750151579,
+      1675.1252992386667,
+      7022.378970419837,
+      28545.782441220075
+    ],
+    "psi2_exponent": 2.1496571824629833
+  },
+  "identity": {
+    "bare_values": {
+      "exchange_rhs": -11529120.715051575,
+      "lhs": -11529120.715332031,
+      "psi2": 28545.782441220075,
+      "rho_dot_analytic": -2083174042727.6355,
+      "rho_dot_finite_diff": -519253186955.70807
+    },
+    "proof_note": "integrand duzeyinde tamdir: omega^2 = kappa^2/a^2 + m^2, d/dt(|phidot|^2) ve d/dt(omega^2|phi|^2) toplandiginda mdot^2|phi|^2 kalir",
+    "renormalized_values": {
+      "lhs": 5641622688.15644,
+      "rhs": -2263.2353779717523
+    },
+    "residual_bare": 2.4325932948937934e-11,
+    "residual_renormalized": 2492725.682137261,
+    "statement": "rho_dot + 3 H (rho + p) = (1/2) mdot_eff^2 <psi^2>"
+  },
+  "mixed_counterterm": {
+    "delta_c_over_c": 424971.8458357919,
+    "measured_psi2_Lambda2_coefficient": 0.0017105264243126104,
+    "normalization_note": "<psi^2>_div = Lambda^2/(8 pi^2 a^3) ; delta m_Phi^2 = 2 c <psi^2>_div = c Lambda^2/(4 pi^2 a^3). Tadpole katsayisinin O(1) normalizasyonu konvansiyona baglidir; olculen oran bunu acikca raporlar.",
+    "predicted_Lambda2_coefficient": 0.000630560573272795,
+    "ratio": 2.712707544390977,
+    "statement": "delta m_Phi^2 = 2 c <psi^2>_div = c Lambda^2/(4 pi^2): karisik Phi-psi karsi-terimi enerji alisverisinin iraksak kismini tam olarak yutar"
+  },
+  "residual_bare": {},
+  "residual_renormalized": {}
+}

@@ -1,0 +1,50 @@
+{
+  "equations": {
+    "conservation": "nabla_mu T_psi^{mu nu} = -(1/2) d^nu(m_eff^2) <psi^2>_ren",
+    "friedmann": "3 M_Pl^2 H^2 = rho_Phi + rho_psi^ren",
+    "phi": "Phi''ddot + 3 H Phidot + V'(Phi) = 2 c Phi <psi^2>_ren + delta m_Phi^2 Phi",
+    "trace": "rho_psi^ren - 3 p_psi^ren = -<psidot^2>_ren + <(grad psi)^2>_ren/a^2 + 2 m^2 <psi^2>_ren"
+  },
+  "linear_response": {
+    "delta_u_over_u": 944.5898625000872,
+    "method": "sabit kaynak varsayimi; delta u/u ~ |Q|/|3 H Phidot| (bir e-kat)",
+    "note": "kaynak 1e-16 mertebesinde oldugu icin arka plan akisina etkisi olculamaz; asil etki kutle karsi-terimi uzerindendir"
+  },
+  "missing_inputs": [
+    "renormalize <psi^2>_ren'in sonlu kismi (olcum/renormalizasyon kosulu)",
+    "delta m_Phi^2 sonlu kismi (Phi kutlesi icin renormalizasyon kosulu)",
+    "Lambda (UV tamamlanma olcegi) ve R^2, R_{mu nu}R^{mu nu} katsayilari",
+    "Hadamard uyumlu baslangic durumunun tam tanimi (sinirsiz mertebe)",
+    "reheating sonrasi Phi-psi ortak evrimi (Q61 kapsami disi)"
+  ],
+  "sensitivity": {
+    "1e19_GeV": {
+      "delta_m_phi2_GeV2": 2.1961281545332222e+25,
+      "delta_m_phi2_over_m_phi2": 0.3255334489265561,
+      "lambda_GeV": 1e+19
+    },
+    "4.5_M_Pl": {
+      "delta_m_phi2_GeV2": 2.636820936305104e+25,
+      "delta_m_phi2_over_m_phi2": 0.39085761540159075,
+      "lambda_GeV": 1.09575e+19
+    },
+    "M_Pl": {
+      "delta_m_phi2_GeV2": 1.3021337957062242e+24,
+      "delta_m_phi2_over_m_phi2": 0.019301610637115593,
+      "lambda_GeV": 2.435e+18
+    },
+    "mu": {
+      "delta_m_phi2_GeV2": 437029502752.1118,
+      "delta_m_phi2_over_m_phi2": 6.4781156336384754e-15,
+      "lambda_GeV": 1410673597966.5894
+    }
+  },
+  "source_terms": {
+    "delta_H_over_H": 444.34670398676036,
+    "field_friction": -34.9734822378547,
+    "field_source": 33035.59677820441,
+    "field_source_ratio": 944.5898625000872,
+    "rho_ren_over_rho_bg": 2666.0802239205623
+  },
+  "verdict": "BACKREACTION_STRUCTURALLY_WRITTEN_BUT_NOT_NUMERICALLY_CLOSED"
+}

@@ -1,0 +1,159 @@
+{
+  "branches": {
+    "B0_ADIABATIC_1": {
+      "by_kappa": {
+        "1024": {
+          "amp_dev_rel": 0.0031688739935544774,
+          "defect_4th_order": 0.0031688739935544774
+        },
+        "256": {
+          "amp_dev_rel": 0.03048228563045574,
+          "defect_4th_order": 0.03048228563045574
+        },
+        "4096": {
+          "amp_dev_rel": 0.007715434604500859,
+          "defect_4th_order": 0.007715434604500859
+        },
+        "64": {
+          "amp_dev_rel": 0.21556791041381862,
+          "defect_4th_order": 0.21556791041381862
+        }
+      },
+      "exponents": {
+        "amp_dev_rel": -0.8839341239670948,
+        "defect_4th_order": -0.8839341239670948
+      }
+    },
+    "B1_PHASE_INVERTED": {
+      "by_kappa": {
+        "1024": {
+          "amp_dev_rel": 0.0014632995561461026,
+          "defect_4th_order": 0.0014632995561463247
+        },
+        "256": {
+          "amp_dev_rel": 0.01718675011832771,
+          "defect_4th_order": 0.01718675011832771
+        },
+        "4096": {
+          "amp_dev_rel": 0.003865260123123271,
+          "defect_4th_order": 0.003865260123123271
+        },
+        "64": {
+          "amp_dev_rel": 0.13143749818140793,
+          "defect_4th_order": 0.13143749818140804
+        }
+      },
+      "exponents": {
+        "amp_dev_rel": -0.9408501273517348,
+        "defect_4th_order": -0.9408501273517348
+      }
+    },
+    "B2_ADIABATIC_2": {
+      "by_kappa": {
+        "1024": {
+          "amp_dev_rel": 0.003409815906751934,
+          "defect_4th_order": 0.003409815906751934
+        },
+        "256": {
+          "amp_dev_rel": 0.03405538281465392,
+          "defect_4th_order": 0.03405538281465381
+        },
+        "4096": {
+          "amp_dev_rel": 0.007716888632191776,
+          "defect_4th_order": 0.007716888632191887
+        },
+        "64": {
+          "amp_dev_rel": 0.23851367733893614,
+          "defect_4th_order": 0.23851367733893614
+        }
+      },
+      "exponents": {
+        "amp_dev_rel": -0.9084921900991885,
+        "defect_4th_order": -0.9084921900991885
+      }
+    },
+    "B3_SQUEEZED_2": {
+      "by_kappa": {
+        "1024": {
+          "amp_dev_rel": 0.003409815906751934,
+          "defect_4th_order": 0.003409815906751934
+        },
+        "256": {
+          "amp_dev_rel": 0.03405538281465392,
+          "defect_4th_order": 0.03405538281465381
+        },
+        "4096": {
+          "amp_dev_rel": 0.007716888632191776,
+          "defect_4th_order": 0.007716888632191887
+        },
+        "64": {
+          "amp_dev_rel": 0.23851367733893614,
+          "defect_4th_order": 0.23851367733893614
+        }
+      },
+      "exponents": {
+        "amp_dev_rel": -0.9084921900991885,
+        "defect_4th_order": -0.9084921900991885
+      }
+    },
+    "B4_REAL_REST": {
+      "by_kappa": {
+        "1024": {
+          "amp_dev_rel": 0.001540202430041937,
+          "defect_4th_order": 0.001540202430041937
+        },
+        "256": {
+          "amp_dev_rel": 0.9805284163219052,
+          "defect_4th_order": 0.9805284163219052
+        },
+        "4096": {
+          "amp_dev_rel": 0.5499418777560194,
+          "defect_4th_order": 0.5499418777560195
+        },
+        "64": {
+          "amp_dev_rel": 0.8955312776375556,
+          "defect_4th_order": 0.8955312776375556
+        }
+      },
+      "exponents": {
+        "amp_dev_rel": -0.5712344831501724,
+        "defect_4th_order": -0.5712344831501724
+      }
+    },
+    "B5_ADIABATIC_4": {
+      "by_kappa": {
+        "1024": {
+          "amp_dev_rel": 0.003409729482585222,
+          "defect_4th_order": 0.003409729482585222
+        },
+        "256": {
+          "amp_dev_rel": 0.03403843805435214,
+          "defect_4th_order": 0.03403843805435214
+        },
+        "4096": {
+          "amp_dev_rel": 0.007716888600559524,
+          "defect_4th_order": 0.007716888600559524
+        },
+        "64": {
+          "amp_dev_rel": 0.2385209736637106,
+          "defect_4th_order": 0.23852097366371072
+        }
+      },
+      "exponents": {
+        "amp_dev_rel": -0.9084647385468436,
+        "defect_4th_order": -0.9084647385468436
+      }
+    }
+  },
+  "definitions": {
+    "B0_ADIABATIC_1": "1. mertebe adiyabatik genlik+faz: |phi|^2=1/(2Wa^3), phidot=(-iW+Q)phi",
+    "B1_PHASE_INVERTED": "B0 ile ayni genlik, ters faz (+iW)",
+    "B2_ADIABATIC_2": "2. mertebe W (Q dahil) genlik ve faz",
+    "B3_SQUEEZED_2": "2. mertebe genlik, Q isareti ters (sikistirilmis)",
+    "B4_REAL_REST": "gercek durum: phidot=0, |phi|^2=1/(2Wa^3) (Hadamard adayi degil)",
+    "B5_ADIABATIC_4": "4. mertebe adiyabatik durum (Hadamard uyumlu aday)"
+  },
+  "hadamard_test": {
+    "criterion": "Hadamard uyumlu iki durumun stres-enerjisi FARKI UV'de sonlu olmalidir: |Delta rho|(Lambda) yakinsamali; yakinsamiyorsa durum Hadamard disidir."
+  }
+}
