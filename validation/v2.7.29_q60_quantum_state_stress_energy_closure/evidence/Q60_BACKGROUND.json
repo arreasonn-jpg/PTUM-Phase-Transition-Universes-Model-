@@ -1,0 +1,50 @@
+{
+ "K_phi": 847.5181205200843,
+ "N_c": 59.996309334804415,
+ "Phi_c_GeV": 2.40146518e+18,
+ "alpha": 1.733993287946987e-05,
+ "dN_total": 61.71414335728377,
+ "friedmann": "h^2 = (1/3)(u'^2/2 + K(1-e^{-lambda u^2})),  h=H/mu, u=Phi/M_Pl",
+ "h_c": 2.853603233771993,
+ "h_end": 0.186210570317714,
+ "h_i": 15.94279070914847,
+ "hd ot": "h' = -u'^2/2 (Phi icin rho+p = mu^2 M_Pl^2 u'^2)",
+ "initial_condition": {
+  "source": "main.tex:1622 (Phi_i/M_Pl=10.715)",
+  "u_dot_i": "slow-roll: -V_u/(3h)",
+  "u_i": 10.715
+ },
+ "kg": "u'' + 3h u' + 2 K lambda_Phi u e^{-lambda_Phi u^2} = 0",
+ "m2_over_mu2_at_start": 5881.413769704382,
+ "m2_over_mu2_end": -49.98334969883787,
+ "m2_over_mu2_min": -50.251255412109565,
+ "m_phi_over_mu": 5.8224328953456705,
+ "m_psi2_over_mu2": 50.25125628140697,
+ "potential": "V(Phi) = V_0 (1 - exp(-lambda_Phi Phi^2/M_Pl^2))",
+ "potential_source": "main.tex:297, 1407, 1545",
+ "q59_reference": {
+  "N_c": 60.327343,
+  "h_i": 15.939736,
+  "m2_end_over_mu2": -50.2513,
+  "m2_start_over_mu2": 5881.4128,
+  "note": "SALT KARSILASTIRMA; Q59 dosyalarindan okunmadi",
+  "tau_c": 4.70041
+ },
+ "reproduction_vs_q59": {
+  "h_i_rel": 0.00019164113812614465,
+  "m2_start_rel": 1.6487609601764569e-07,
+  "single_sign_change": true,
+  "tau_c_rel": 0.004342174406062459
+ },
+ "schema": "ptum.q60/v1.0",
+ "sign_change_count": 1,
+ "solver": {
+  "method": "DOP853",
+  "n_grid": 8001,
+  "nfev": 4787,
+  "rtol": 1e-10,
+  "success": true
+ },
+ "tau_c": 4.68,
+ "title": "Bagimsiz kanonik arka plan"
+}

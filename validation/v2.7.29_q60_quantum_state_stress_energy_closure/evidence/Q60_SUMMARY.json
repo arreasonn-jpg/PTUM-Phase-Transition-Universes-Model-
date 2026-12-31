@@ -1,0 +1,252 @@
+{
+ "checks": [
+  {
+   "desc": "onceki 14 manifest dogrulandi",
+   "detail": "15 paket, 414 dosya, kirik: []",
+   "id": "N1",
+   "passed": true
+  },
+  {
+   "desc": "main.tex sha degismedi",
+   "detail": "0d326d5ed388a3bd",
+   "id": "N2",
+   "passed": true
+  },
+  {
+   "desc": "onceki Hadamard/renormalizasyon denetimleri okunabildi",
+   "detail": "7/7",
+   "id": "N19",
+   "passed": true
+  },
+  {
+   "desc": "Q58/Q59 motorlari import edilmedi",
+   "detail": "bagimsiz motor",
+   "id": "N3",
+   "passed": true
+  },
+  {
+   "desc": "Q59 '51/51' envanteri mutabik",
+   "detail": "naif=61 tekil_aynali=49 motor=51",
+   "id": "N4",
+   "passed": true
+  },
+  {
+   "desc": "durum denetimi >=11 girdi + 5 dal iceriyor",
+   "detail": "12 girdi / 5 dal",
+   "id": "N5",
+   "passed": true
+  },
+  {
+   "desc": "Hadamard/UV girdisi NOT_SPECIFIED olarak isaretlendi",
+   "detail": "uv_hadamard",
+   "id": "N6",
+   "passed": true
+  },
+  {
+   "desc": "iki turetme yolu ayni mod denklemini veriyor",
+   "detail": "rel=3.96e-08",
+   "id": "C1",
+   "passed": true
+  },
+  {
+   "desc": "Wronskian W_X=i korunuyor",
+   "detail": "sapma=8.07e-11",
+   "id": "C2",
+   "passed": true
+  },
+  {
+   "desc": "m_eff^2 iki ifade ayni",
+   "detail": "rel=1.61e-16",
+   "id": "C3",
+   "passed": true
+  },
+  {
+   "desc": "arka plan h_i kanonik degerle uyumlu",
+   "detail": "h_i=15.942791",
+   "id": "C4",
+   "passed": true
+  },
+  {
+   "desc": "esik gecisi tek ve tau_c Q59 ile uyumlu",
+   "detail": "tau_c=4.680000, degisim=1",
+   "id": "C5",
+   "passed": true
+  },
+  {
+   "desc": "m_eff^2 baslangic degeri Q59 ile uyumlu",
+   "detail": "m2/mu2=5881.4138",
+   "id": "C6",
+   "passed": true
+  },
+  {
+   "desc": "ortak baslangic hiperyuzeyi bulundu ve kural raporlandi",
+   "detail": "tau_i=0.0000, en kotu adiyabatiklik=0.000",
+   "id": "N7",
+   "passed": true
+  },
+  {
+   "desc": "quench testinde |beta|^2 analitik degerle uyusuyor",
+   "detail": "rel_hata=4.811e-15, bos |beta|^2=0.00e+00",
+   "id": "C7",
+   "passed": true
+  },
+  {
+   "desc": "Bogoliubov Wronskian ve normu birim (|W|=1, |a|^2-|b|^2=1)",
+   "detail": "W ve norm",
+   "id": "C8",
+   "passed": true
+  },
+  {
+   "desc": "kanonik durumda |beta|^2 UV'de azaliyor",
+   "detail": "us=-1.20",
+   "id": "C9",
+   "passed": true
+  },
+  {
+   "desc": "ciplak rho'da Lambda^4 ve Lambda^2 iraksama terimleri tespit edildi",
+   "detail": "fit residual=3.26e-04, c4=6.3959e-03, c2=3.2646e+01",
+   "id": "N10",
+   "passed": true
+  },
+  {
+   "desc": "ciplak Lambda^4 katsayisi 1/(16 pi^2) analitik degerine %5 icinde uyuyor",
+   "detail": "c4=6.395862e-03 vs 1/(16pi^2)=6.332574e-03",
+   "id": "C12",
+   "passed": true
+  },
+  {
+   "desc": "2. mertebe cikarma residuali ciplak degerden >=1e3 kez kucuk",
+   "detail": "en kotu oran=1.82e-04",
+   "id": "N11",
+   "passed": true
+  },
+  {
+   "desc": "Lambda^4 katsayisi yalnizca Hadamard uyumsuz dalda degisiyor",
+   "detail": "c4: B3=-2.55e-05, B4=5.76e-03 (ciplak 6.40e-03)",
+   "id": "N12",
+   "passed": true
+  },
+  {
+   "desc": "durum farki iraksama usleri adiyabatik mertebeye bagli (>=2)",
+   "detail": "us: B1=3.08, B2=-3.14, B3=3.08, B4=3.51",
+   "id": "N13",
+   "passed": true
+  },
+  {
+   "desc": "enerji korunum ozdesligi 1/6 konvansiyonuyla saglaniyor",
+   "detail": "rel residual=1.82e-04",
+   "id": "C11",
+   "passed": true
+  },
+  {
+   "desc": "1/2 konvansiyonu ozdesligi BOZUYOR (konvansiyon ayrimi)",
+   "detail": "1/2 residual=1.03e+06 vs 1/6=1.63e+03",
+   "id": "C13",
+   "passed": true
+  },
+  {
+   "desc": "enerji aktarim isareti raporlandi",
+   "detail": "FIELD_TO_BACKGROUND",
+   "id": "N14",
+   "passed": true
+  },
+  {
+   "desc": "kapanis matrisi 9 adim ve dagilim raporlandi",
+   "detail": "{'PARTIAL': 2, 'NOT_MET': 3, 'MET': 1, 'NOT_STARTED': 2, 'NOT_CLOSED': 1}",
+   "id": "N16",
+   "passed": true
+  },
+  {
+   "desc": "reheating girdileri NOT_SPECIFIED olarak kaydedildi",
+   "detail": "{'NOT_SPECIFIED': 4}",
+   "id": "N17",
+   "passed": true
+  },
+  {
+   "desc": "bant modlarinda adiyabatiklik geri kazanilmiyor",
+   "detail": "bant ornekleri",
+   "id": "N18",
+   "passed": true
+  },
+  {
+   "desc": "arka plan N_c ve h_c Q59 referansiyla uyumlu",
+   "detail": "N_c=59.9963, h_c=2.8536",
+   "id": "C10",
+   "passed": true
+  },
+  {
+   "desc": "main.tex sha256 beklenen deger ve bayat sayi taramasi temiz",
+   "detail": "sha=0d326d5ed388..., stale={}",
+   "id": "C14",
+   "passed": true
+  },
+  {
+   "desc": "sayi defteri 16 satir ve her satirda kanit dosyasi var",
+   "detail": "16 satir",
+   "id": "N20",
+   "passed": true
+  }
+ ],
+ "evidence_files": [
+  "Q60_BACKGROUND",
+  "Q60_BOGOLIUBOV",
+  "Q60_CLOSURE_MATRIX",
+  "Q60_DECISIONS",
+  "Q60_ENERGY_EXCHANGE",
+  "Q60_LATE_TIME",
+  "Q60_MODE_EQUATION",
+  "Q60_PROVENANCE",
+  "Q60_Q59_CONTROL_AUDIT",
+  "Q60_QUENCH_TEST",
+  "Q60_STATE_AND_CUTOFF",
+  "Q60_STATE_AUDIT",
+  "Q60_STATE_BRANCHES",
+  "Q60_STRESS_ENERGY",
+  "Q60_SUMMARY"
+ ],
+ "gates": [
+  {
+   "gate": "G1 state uniqueness",
+   "met": false,
+   "note": "5 dal kanonik kuralla uyumlu; tek durum secili degil"
+  },
+  {
+   "gate": "G2 renormalization scheme",
+   "met": false,
+   "note": "kanonik kaynakta cikarma semasi/karsi terim yok"
+  },
+  {
+   "gate": "G3 finite <T_munu>",
+   "met": false,
+   "note": "durum farklari cutoff'a bagli (S7)"
+  },
+  {
+   "gate": "G4 conservation identity",
+   "met": true,
+   "note": "S8 ozdesligi 1.82e-04 rel ile saglandi"
+  },
+  {
+   "gate": "G5 backreaction bound",
+   "met": false,
+   "note": "sinir semadan bagimsiz degil"
+  },
+  {
+   "gate": "G6 late-time matching",
+   "met": false,
+   "note": "reheating modeli yok"
+  }
+ ],
+ "manifest_note": "SHA256SUMS bu dosya YAZILDIKTAN sonra uretilir ve bu dosyayi icerir; kendisi ve Q60_MANIFEST.json manifeste girmez",
+ "n_checks": 31,
+ "n_passed": 31,
+ "primary_status": "QUANTUM_INITIAL_STATE_PARTIALLY_SPECIFIED",
+ "runtime_s": 25.3,
+ "schema": "ptum.q60/v1.0",
+ "secondary_statuses": [
+  "STRESS_ENERGY_RENORMALIZATION_NOT_CLOSED",
+  "BACKREACTION_CLOSURE_NOT_ESTABLISHED",
+  "LATE_TIME_MATCHING_NOT_SPECIFIED",
+  "ENERGY_TRANSFER_SIGN_COMPUTABLE_BUT_STATE_DEPENDENT",
+  "LEADING_DIVERGENCE_COEFFICIENT_MEASURED"
+ ]
+}

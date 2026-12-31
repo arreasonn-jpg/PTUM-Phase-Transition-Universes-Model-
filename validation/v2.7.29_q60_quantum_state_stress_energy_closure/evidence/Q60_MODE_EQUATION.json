@@ -1,0 +1,31 @@
+{
+ "canonical_X_equation_source": "main.tex:735-739",
+ "canonical_mode_equation": "psi'' + 3h psi' + (kappa^2 e^{-2N} + m_eff^2/mu^2) psi = 0",
+ "check_scope": {
+  "integrator": "DOP853 rtol 1e-12",
+  "kappa": 8.788887821895248e-27,
+  "p_phys_over_mu_at_t0": 1.0,
+  "tau0": 0.0,
+  "tau1": 4.18
+ },
+ "m_eff2": {
+  "Phi_c_GeV": 2.40146518e+18,
+  "alpha": 1.733993287946987e-05,
+  "c_value": 8.669966439734935e-12,
+  "expression_a": "m_psi^2 (alpha Phi^2/E_th^2 - 1)",
+  "expression_b": "2 c Phi^2 - m_psi^2",
+  "rel_difference": 1.609711306384127e-16
+ },
+ "routes": {
+  "route_a": "Euler-Lagrange (kozmik zaman, psi) - lineer mertebe",
+  "route_b": "kanonik degisken X=a^{3/2}psi (main.tex:735-739 ifadesi)",
+  "two_route_rel_difference": 3.964209590456919e-08
+ },
+ "schema": "ptum.q60/v1.0",
+ "title": "Mod denklemi ve m_eff^2 bagimsiz turetme",
+ "wronskian": {
+  "max_abs_deviation": 8.066247669802351e-11,
+  "note": "psi cinsinden W_psi = a^{-3} i olur",
+  "target": "W_X = i"
+ }
+}

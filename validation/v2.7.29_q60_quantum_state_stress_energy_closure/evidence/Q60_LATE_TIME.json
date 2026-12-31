@@ -1,0 +1,127 @@
+{
+ "band_measurements": [
+  {
+   "N": 0.7146080995059947,
+   "Omega2_over_mu2": -45.97667065585234,
+   "adiabaticity": null,
+   "kappa": 0.01,
+   "tau": 5.18
+  },
+  {
+   "N": 1.0395641564393685,
+   "Omega2_over_mu2": -48.87215593533729,
+   "adiabaticity": null,
+   "kappa": 0.01,
+   "tau": 5.68
+  },
+  {
+   "N": 1.2556557572526046,
+   "Omega2_over_mu2": -49.670109478027456,
+   "adiabaticity": null,
+   "kappa": 0.01,
+   "tau": 6.18
+  },
+  {
+   "N": 1.41811221598239,
+   "Omega2_over_mu2": -49.976228190579214,
+   "adiabaticity": null,
+   "kappa": 0.01,
+   "tau": 6.68
+  },
+  {
+   "N": 0.7146080995059947,
+   "Omega2_over_mu2": -45.974299639845555,
+   "adiabaticity": null,
+   "kappa": 0.1,
+   "tau": 5.18
+  },
+  {
+   "N": 1.0395641564393685,
+   "Omega2_over_mu2": -48.870918047655934,
+   "adiabaticity": null,
+   "kappa": 0.1,
+   "tau": 5.68
+  },
+  {
+   "N": 1.2556557572526046,
+   "Omega2_over_mu2": -49.66930597695362,
+   "adiabaticity": null,
+   "kappa": 0.1,
+   "tau": 6.18
+  },
+  {
+   "N": 1.41811221598239,
+   "Omega2_over_mu2": -49.975647588516594,
+   "adiabaticity": null,
+   "kappa": 0.1,
+   "tau": 6.68
+  },
+  {
+   "N": 0.7146080995059947,
+   "Omega2_over_mu2": -45.73719803916732,
+   "adiabaticity": null,
+   "kappa": 1.0,
+   "tau": 5.18
+  },
+  {
+   "N": 1.0395641564393685,
+   "Omega2_over_mu2": -48.74712927952047,
+   "adiabaticity": null,
+   "kappa": 1.0,
+   "tau": 5.68
+  },
+  {
+   "N": 1.2556557572526046,
+   "Omega2_over_mu2": -49.588955869570604,
+   "adiabaticity": null,
+   "kappa": 1.0,
+   "tau": 6.18
+  },
+  {
+   "N": 1.41811221598239,
+   "Omega2_over_mu2": -49.91758738225416,
+   "adiabaticity": null,
+   "kappa": 1.0,
+   "tau": 6.68
+  }
+ ],
+ "counts": {
+  "NOT_SPECIFIED": 4
+ },
+ "note": "bant olcumu t_c sonrasi arka plan uzerinde yapildi; bu bir reheating modeli DEGILDIR",
+ "requirements": [
+  {
+   "id": "reheating_model",
+   "source": "main.tex",
+   "status": "NOT_SPECIFIED",
+   "why": "Phi salinimlarinin psi'ye bozunma kanali ve orani tanimli degil"
+  },
+  {
+   "id": "initial_amplitude",
+   "source": "main.tex",
+   "status": "NOT_SPECIFIED",
+   "why": "psi_0 (veya |beta_k|^2 spektrumu) kanonik kaynakta verilmiyor"
+  },
+  {
+   "id": "matching_rule",
+   "source": "main.tex",
+   "status": "NOT_SPECIFIED",
+   "why": "erken (test alani) ile gec (geri tepmeli) rejim arasinda eslesme kurali yok"
+  },
+  {
+   "id": "decay_width",
+   "source": "main.tex",
+   "status": "NOT_SPECIFIED",
+   "why": "Gamma_psi ve termalizasyon olcegi yok"
+  },
+  {
+   "id": "adiabaticity_recovery",
+   "source": "S10 hesabi",
+   "status": "NOT_RESTORED",
+   "why": "bant modlarinda Omega^2 isaret degistirdigi surece adiyabatiklik < 0.1 saglanmiyor (olculen: 12 / 12 ornekte Omega^2<=0)"
+  }
+ ],
+ "schema": "ptum.q60/v1.0",
+ "status": "LATE_TIME_MATCHING_NOT_SPECIFIED",
+ "title": "Gec donem ve reheating gereksinimleri"
+}
