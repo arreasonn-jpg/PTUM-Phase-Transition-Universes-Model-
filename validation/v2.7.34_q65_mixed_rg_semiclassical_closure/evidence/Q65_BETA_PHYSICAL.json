@@ -1,0 +1,115 @@
+{
+  "Q64_karsilastirma": {
+    "Q64_b_alpha": 6.1129e-06,
+    "Q65_b_alpha": 1.2813196364115919e-17,
+    "fark": -6.112899999987187e-06,
+    "oran": 477078460853.02515,
+    "yorum": "Q64 degeri gercek betanin 4.771e+11 katidir; mutlak fark -6.113e-06. Q64 yontemi b_alpha'yi mu_R'ye bagimli uretir (asagidaki tarama) -> bir beta fonksiyonu DEGILDIR; kesilmis tek-ozdeger CW ansatz'inin fit parametresidir."
+  },
+  "Q64_yontemi_mu_taramasi": {
+    "1.0000e+11": {
+      "artik_iki": 0.002419163910767741,
+      "artik_tek": 0.015227334752937109,
+      "b_alpha": 1.4495041343852874e-06,
+      "b_m2": 9.198119155500359e+24
+    },
+    "1.0000e+12": {
+      "artik_iki": 0.0035079592094111123,
+      "artik_tek": 0.026504358289427325,
+      "b_alpha": 4.731214725243835e-06,
+      "b_m2": 1.5952199707415177e+25
+    },
+    "1.0000e+13": {
+      "artik_iki": 0.0320787964407463,
+      "artik_tek": 0.1013971269737238,
+      "b_alpha": 9.245176219831087e-05,
+      "b_m2": 5.961654250229636e+25
+    },
+    "1.0000e+14": {
+      "artik_iki": 0.018166594571293302,
+      "artik_tek": 0.05468733924381163,
+      "b_alpha": 1.2362175593055615e-05,
+      "b_m2": -3.3815993722425152e+25
+    },
+    "1.4107e+12": {
+      "artik_iki": 0.003670015704304396,
+      "artik_tek": 0.02980062004007253,
+      "b_alpha": 6.11298475504675e-06,
+      "b_m2": 1.791726809184792e+25
+    }
+  },
+  "b_alpha_kapali_form": "b_alpha/alpha = (4h + 6 lambda_Phi - h m_Phi^2/m_psi^2)/(16 pi^2)  [lambda_psi TAMAMEN IPTAL]",
+  "b_alpha_uzerinden_alpha": 7.389414095414255e-13,
+  "b_alpha_uzerinden_sayisal": 7.389423274661855e-13,
+  "b_h_uzerinden_h": 0.003799544387474765,
+  "b_m_psi2_uzerinden": 0.003799544386735823,
+  "betas": {
+    "b_V0": 4.60732154955869e+49,
+    "b_alpha": 1.2813196364115919e-17,
+    "b_h": 1.3176770905585434e-13,
+    "b_lambda_Phi": 3.813975189531882e-24,
+    "b_lambda_psi": 0.0011398633159763003,
+    "b_m_Phi2": 22544579103758.13,
+    "b_m_psi2": 3.799544386735823e+23,
+    "gamma_Phi": 0.0,
+    "gamma_psi": 0.0
+  },
+  "etiketler": {
+    "Q64_b_alpha": "Q64_FIT_PARAMETER (beta degil)",
+    "b_V0": "DERIVED",
+    "b_alpha": "DERIVED",
+    "b_alpha_kapali_form": "DERIVED",
+    "b_h": "DERIVED",
+    "b_lambda_Phi": "DERIVED",
+    "b_lambda_psi": "CONDITIONALLY_DERIVED (lambda_psi kanonik degil)",
+    "b_m_Phi2": "DERIVED",
+    "b_m_psi2": "DERIVED",
+    "gamma": "DERIVED (1-loop: 0)"
+  },
+  "girdiler": {
+    "E_th": 1e+16,
+    "Phi_c": 2.401465e+18,
+    "alpha": 1.733993547887318e-05,
+    "h": 3.4679870957746373e-11,
+    "lambda_Phi_eff": 2.275590566841326e-13,
+    "lambda_psi": 0.1,
+    "lambda_psi_kanonik_mu": "YOK (benchmark)",
+    "m_Phi^2": 6.74624423933988e+25,
+    "m_psi^2": 1e+26
+  },
+  "lambda_psi_duyarliligi": [
+    {
+      "b_alpha_float": 1.2813195360875887e-17,
+      "b_alpha_mp50": 1.2813196364115916e-17,
+      "b_h": 2.6353541835782405e-14,
+      "b_mS2": 7.599088774656896e+22,
+      "float_iptal_hassasiyeti": 7.829740530508515e-08,
+      "lambda_psi": 0.02
+    },
+    {
+      "b_alpha_float": 1.2813212280872033e-17,
+      "b_alpha_mp50": 1.2813196364115916e-17,
+      "b_h": 1.3176770905585434e-13,
+      "b_mS2": 3.799544386735823e+23,
+      "float_iptal_hassasiyeti": 1.2422158893128288e-06,
+      "lambda_psi": 0.1
+    },
+    {
+      "b_alpha_float": 1.2813114520894304e-17,
+      "b_alpha_mp50": 1.2813196364115916e-17,
+      "b_h": 1.3176770902816632e-12,
+      "b_mS2": 3.7995443866024824e+24,
+      "float_iptal_hassasiyeti": 6.387416479537231e-06,
+      "lambda_psi": 1.0
+    },
+    {
+      "b_alpha_float": 1.2811670681223243e-17,
+      "b_alpha_mp50": 1.2813196364115916e-17,
+      "b_h": 1.3176770902539752e-11,
+      "b_mS2": 3.799544386589149e+25,
+      "float_iptal_hassasiyeti": 0.00011907121761950432,
+      "lambda_psi": 10.0
+    }
+  ],
+  "schema": "ptum.q65/v1.0"
+}

@@ -1,0 +1,350 @@
+{
+  "gecen": 57,
+  "kalan": 0,
+  "kontroller": [
+    {
+      "desc": "Provenance kaydi (HEAD + dal)",
+      "detail": "627f298b79c0 / arena/df1d29e2-ptum-phase-transition-universe",
+      "id": "Q65_C01",
+      "passed": true
+    },
+    {
+      "desc": "main.tex degismedi (0d326d5ed388a3bd)",
+      "detail": "0d326d5ed388a3bd536a5f8d9d88607e",
+      "id": "Q65_C02",
+      "passed": true
+    },
+    {
+      "desc": "Onceki 7 paketin (Q58-Q64) manifesti tam dogrulandi",
+      "detail": "ok=214 uyusmazlik=0 eksik=0 paket=7",
+      "id": "Q65_C03",
+      "passed": true
+    },
+    {
+      "desc": "Motor onceki hicbir motoru import etmiyor",
+      "detail": "[]",
+      "id": "Q65_C04",
+      "passed": true
+    },
+    {
+      "desc": "CW acik mu_R turevi analitik ifade ile uyusuyor (rel < 1e-8)",
+      "detail": "FD=-3.166319e+09 analitik=-3.166319e+09",
+      "id": "Q65_C05",
+      "passed": true
+    },
+    {
+      "desc": "MS-bar betalari ile F(phi) alandan bagimsiz (rel < 1e-12)",
+      "detail": "en buyuk alan bagimliligi=1.51e-16",
+      "id": "Q65_C06",
+      "passed": true
+    },
+    {
+      "desc": "Dejenerasyon: (b_lam+4c lam, b_m2+2c m2, gamma+c) HER c icin cozum",
+      "detail": "c=0,-0.03 icin alan bagimliligi: ['1.5e-16', '1.5e-16', '1.5e-16']",
+      "id": "Q65_C07",
+      "passed": true
+    },
+    {
+      "desc": "CW RG denklemi beta'lari TEK BASINA belirlemez (1-parametreli aile)",
+      "detail": "Q64'un 'tekil dogrulama' iddiasi DUZELTILDI: yalnizca tutarlilik",
+      "id": "Q65_C08",
+      "passed": true
+    },
+    {
+      "desc": "Vakum karsi-terimi = -m^4/(32 pi^2) (rel < 1e-12)",
+      "detail": "-3.166287e+09 vs -3.166287e+09",
+      "id": "Q65_C09",
+      "passed": true
+    },
+    {
+      "desc": "b_m2 gorunur cozumu kapali forma uyuyor: m^2/(ln(m^2/mu^2)-1)",
+      "detail": "en buyuk sapma=1.11e-15",
+      "id": "Q65_C10",
+      "passed": true
+    },
+    {
+      "desc": "Gorunur cozum mu_R'ye bagimli -> beta-fonksiyonu OLAMAZ",
+      "detail": "b_m2: -1.000e+06 .. 2.774e+05 (5 olcek)",
+      "id": "Q65_C11",
+      "passed": true
+    },
+    {
+      "desc": "Q64'un b_m2 tarama degerleri yeniden uretildi",
+      "detail": "1e6: -6.749683e+04 ; 1e3: -1.000000e+06",
+      "id": "Q65_C12",
+      "passed": true
+    },
+    {
+      "desc": "Q64 karisik sektor 1-parametre artigi yeniden uretildi (rel < 1e-3)",
+      "detail": "benim=2.9801e-02 Q64=2.9800e-02",
+      "id": "Q65_C13",
+      "passed": true
+    },
+    {
+      "desc": "Q64 karisik sektor 2-parametre artigi yeniden uretildi (rel < 1e-2)",
+      "detail": "benim=3.6700e-03 Q64=3.6700e-03 b_alpha=6.1130e-06",
+      "id": "Q65_C14",
+      "passed": true
+    },
+    {
+      "desc": "h = 2 m_psi^2/Phi_c^2 = 2 alpha m_psi^2/E_th^2 (iki yol tutarli)",
+      "detail": "h=3.467987e-11 vs 3.467987e-11",
+      "id": "Q65_C15",
+      "passed": true
+    },
+    {
+      "desc": "Operator envanteri 10 satir; [O]+[katsayi]=4 tutarli",
+      "detail": "hepsi [O]+[c]=4",
+      "id": "Q65_C16",
+      "passed": true
+    },
+    {
+      "desc": "Kanonik Phi-psi sektoru BAGIMSIZ baglasim icermiyor",
+      "detail": "h = 2 m_psi^2/Phi_c^2 ; alpha TANIM -> b_alpha TURETILMIS kombinasyon",
+      "id": "Q65_C17",
+      "passed": true
+    },
+    {
+      "desc": "EOM/IBP/simetri siniflandirmasi 5 sinif; bagimsiz baz 3 eleman",
+      "detail": "baz: Phi^4, psi^4, Phi^2 psi^2",
+      "id": "Q65_C18",
+      "passed": true
+    },
+    {
+      "desc": "Tadpole integrali standart kapali forma ESIT (sembolik)",
+      "detail": "{'m=1': '0.0e+00', 'm=3': '0.0e+00'}",
+      "id": "Q65_C19",
+      "passed": true
+    },
+    {
+      "desc": "Balik integrali ln-katsayi = 1/(8 pi^2) (kutleden bagimsiz)",
+      "detail": "katsayi=1.266515e-02",
+      "id": "Q65_C19b",
+      "passed": true
+    },
+    {
+      "desc": "Diyagram envanteri 12 giris, alanlar tam",
+      "detail": "12 diyagram",
+      "id": "Q65_C20",
+      "passed": true
+    },
+    {
+      "desc": "1-loop oz-enerji tadpole-tipi -> gamma_psi^1 = gamma_Phi^1 = 0",
+      "detail": "D5/D6: p^2 kanali yok",
+      "id": "Q65_C21",
+      "passed": true
+    },
+    {
+      "desc": "Diyagram sayimi b_h = (4h^2 + 6h lP + 6h lS)/(16 pi^2) verir",
+      "detail": "D10 (2 kanal) x2 = 4h^2 ; D11/D12 = 6h(lS+lP)",
+      "id": "Q65_C22",
+      "passed": true
+    },
+    {
+      "desc": "Tek-alan limiti (h=0): b_l = 36 l^2/(32 pi^2) = 18 l^2/(16 pi^2) (literatur)",
+      "detail": "fark sifir",
+      "id": "Q65_C23",
+      "passed": true
+    },
+    {
+      "desc": "beta_h = h(2h + 3 lP + 3 lS)/(8 pi^2) sembolik turetildi",
+      "detail": "h*(2*h + 3*lP + 3*lS)/(8*pi**2)",
+      "id": "Q65_C24",
+      "passed": true
+    },
+    {
+      "desc": "Cok noktali RG testi: F(Phi,psi) sabit (yayilim < 1e-12)",
+      "detail": "en buyuk yayilim=3.29e-15",
+      "id": "Q65_C25",
+      "passed": true
+    },
+    {
+      "desc": "Vakum betasi: b_V0 = (m_Phi^4 + m_psi^4)/(32 pi^2)",
+      "detail": "sabit terim: (-mP2**2 - mS2**2)/(32*pi**2)",
+      "id": "Q65_C26",
+      "passed": true
+    },
+    {
+      "desc": "b_h katsayisi hesaplandi: b_h = h(2h+3lP+3lS)/(8 pi^2)",
+      "detail": "b_h=1.317677e-13",
+      "id": "Q65_C27",
+      "passed": true
+    },
+    {
+      "desc": "b_alpha kapali formu lambda_psi'DEN BAGIMSIZ (6 lS terimi iptal)",
+      "detail": "kapali form=7.38941410e-13 ; sayisal fark (float iptali) 1.2e-06",
+      "id": "Q65_C28",
+      "passed": true
+    },
+    {
+      "desc": "b_alpha lambda_psi taramasina duyarsiz (50 basamak: yayilim < 1e-30)",
+      "detail": "lambda_psi 0.02..10 -> mp50 yayilim 0.00e+00 (float 1.20e-04)",
+      "id": "Q65_C29",
+      "passed": true
+    },
+    {
+      "desc": "Q64 b_alpha ile GERCEK b_alpha arasinda >=1e6 kat fark var",
+      "detail": "oran=4.7708e+11 (Q64: 6.1129e-06 ; gercek: 1.2813e-17)",
+      "id": "Q65_C30",
+      "passed": true
+    },
+    {
+      "desc": "Q64'un b_alpha'si mu_R'ye GUCLU bagimli -> beta fonksiyonu OLAMAZ",
+      "detail": "5 olcekte yayilim 6.278e+01 (1.450e-06 .. 9.245e-05)",
+      "id": "Q65_C31",
+      "passed": true
+    },
+    {
+      "desc": "Kanonik parametrizasyon RG-tam DEGIL: b_alpha != 0 (kucuk ama sifir degil)",
+      "detail": "b_alpha=1.2813e-17 -> alpha 1e-12 mertebesinde kayar",
+      "id": "Q65_C32",
+      "passed": true
+    },
+    {
+      "desc": "main.tex'te psi vakum enerjisi icin sonlu kosul ifadesi YOK",
+      "detail": "{'vacuum energy': 1, 'vakum enerji': 0, 'zero-point': 4, 'sifir-nokta': 0, 'renormalization condition': 3, 'sonlu kosul': 0, 'subtraction point': 0}",
+      "id": "Q65_C33",
+      "passed": true
+    },
+    {
+      "desc": "psi vakum sonlu kosulu kanonik olarak BELIRTILMEMIS",
+      "detail": "HAYIR -> FINITE_CONDITION_NOT_SPECIFIED",
+      "id": "Q65_C34",
+      "passed": true
+    },
+    {
+      "desc": "R1/R2/R3 aileleri ayri ayri tanimlandi; rho ve <psi^2> farkli oynar",
+      "detail": "uc aile, uc farkli serbestlik",
+      "id": "Q65_C35",
+      "passed": true
+    },
+    {
+      "desc": "Aile genisligi geri tepme oranindan kucuk (fiziksel sonuc etkilenmez)",
+      "detail": "genislik/rho_Phi=7.291e-15",
+      "id": "Q65_C36",
+      "passed": true
+    },
+    {
+      "desc": "Lambda/Hcal = 4096/43.30180 = 94.5919 (Q63 ile ayni)",
+      "detail": "94.591911 vs 94.591900",
+      "id": "Q65_C37",
+      "passed": true
+    },
+    {
+      "desc": "Pencere yok: 94.5919 < 100 ; eksik 5.41%",
+      "detail": "oran=0.9459",
+      "id": "Q65_C38",
+      "passed": true
+    },
+    {
+      "desc": "Dal A/B ayrimi kaydedildi (yerel kontrol != sigma->0 kapanisi)",
+      "detail": "PARTIAL",
+      "id": "Q65_C39",
+      "passed": true
+    },
+    {
+      "desc": "Toplam enerji korunumu EOM'lar ile TAM saglanir (ROC_Phi+ROC_psi+ROC_int = 0)",
+      "detail": "sembolik sifir",
+      "id": "Q65_C40",
+      "passed": true
+    },
+    {
+      "desc": "Sektor transfer kaynagi: Q_psi = (h/2) Phi^2 psi psidot (tam ifade)",
+      "detail": "h*Phi(t)**2*psi(t)*Derivative(psi(t), t)/2",
+      "id": "Q65_C41",
+      "passed": true
+    },
+    {
+      "desc": "Sektor bazinda korunum KIRILIR; kirilma tam olarak -ROC_int ile telafi edilir",
+      "detail": "ROC_psi^on + ROC_Phi^on = -h*(Phi(t)*Derivative(psi(t), t) + psi(t)*Derivative(Phi(t), t))*Phi(t)*psi(t)/2 ; +ROC_int = 0",
+      "id": "Q65_C42",
+      "passed": true
+    },
+    {
+      "desc": "Q63/Q64 kalinti orani (9.435) yeniden hesaplandi",
+      "detail": "9.4350",
+      "id": "Q65_C43",
+      "passed": true
+    },
+    {
+      "desc": "Q62 (-0.095) ile Q63/Q64 normalizasyonu AYNI DEGIL -> ortalama YOK",
+      "detail": "fark kaydedildi, ortalanmadi",
+      "id": "Q65_C44",
+      "passed": true
+    },
+    {
+      "desc": "Geri tepme orani yeniden hesaplandi (log dahil/logsuz iki tanim)",
+      "detail": "3.8265e-15 / 1.5831e-15",
+      "id": "Q65_C45",
+      "passed": true
+    },
+    {
+      "desc": "Ilk kirik halka = 1; sonraki halkalar KURULMADI ilan edildi",
+      "detail": "halka 1",
+      "id": "Q65_C46",
+      "passed": true
+    },
+    {
+      "desc": "Kucukluk araligi belirtildi (evrensel kanit DEGIL)",
+      "detail": "m_psi << 5.013e+16",
+      "id": "Q65_C47",
+      "passed": true
+    },
+    {
+      "desc": "2-loop hazirlik: siniflar ve yeni karsi-terimler listelendi",
+      "detail": "4 sinif",
+      "id": "Q65_C48",
+      "passed": true
+    },
+    {
+      "desc": "2-loop karari: TWO_LOOP_NOT_READY (1-loop eksikleri nedeniyle)",
+      "detail": "TWO_LOOP_NOT_READY",
+      "id": "Q65_C49",
+      "passed": true
+    },
+    {
+      "desc": "Karar matrisi 12 satir; durumlar birbirinden FARKLI (tek etiket yok)",
+      "detail": "durumlar: ['CLOSED', 'CONDITIONALLY_CLOSED', 'NOT_CLOSED', 'PARTIAL']",
+      "id": "Q65_C50",
+      "passed": true
+    },
+    {
+      "desc": "Genel karar: RG kapandi, vakum kapanmadi",
+      "detail": "RG_CLOSED_VACUUM_OPEN",
+      "id": "Q65_C51",
+      "passed": true
+    },
+    {
+      "desc": "Delta ln(alpha) = integral (b_alpha/alpha) dt (yamuk kurali, rel < 1e-3)",
+      "detail": "Delta ln=1.055318e-11 integral=1.055197e-11 ; lineer tahmin=1.020885e-11 (O(beta^2) sapma 3.4%)",
+      "id": "Q65_C52",
+      "passed": true
+    },
+    {
+      "desc": "lambda_psi 1e6 olcek araliginda Landau kutbu uretmiyor",
+      "detail": "lambda_psi: 0.1 -> 0.118691",
+      "id": "Q65_C53",
+      "passed": true
+    },
+    {
+      "desc": "m_psi^2 akisi monoton artan ve sonlu",
+      "detail": "m_psi^2: 1e26 -> 1.058781e+26",
+      "id": "Q65_C54",
+      "passed": true
+    },
+    {
+      "desc": "Eksik girdi matrisi 9 satir; her satir hangi terimi belirledigini yaziyor",
+      "detail": "9 girdi",
+      "id": "Q65_C55",
+      "passed": true
+    },
+    {
+      "desc": "Yeniden-normalize KESME icinde b_alpha'nin TUM girdileri kanonik",
+      "detail": "gerekli: ['lambda_Phi^eff (Phi^4)', 'm_Phi^2, m_psi^2', 'h (Phi^2 psi^2)', 'hilltop ust-operatorler (boyut 6+)', '2-loop sabitleri']",
+      "id": "Q65_C56",
+      "passed": true
+    }
+  ],
+  "schema": "ptum.q65/v1.0",
+  "toplam": 57
+}

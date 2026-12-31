@@ -1,0 +1,39 @@
+{
+  "Dal_C": "Kucukluk su aralikta gecerlidir: m_psi^4/(64 pi^2)/V_0 << 1, yani m_psi << (64 pi^2 V_0)^{1/4} = 5.0133e+16. Kanonik m_psi=1e13 bu sinirin cok altinda -> oran 3.83e-15. Ancak kucuk oran EVRENSEL bir kanit DEGILDIR: (i) halka 1 kirik, (ii) m_psi degisirse oran m_psi^4 ile buyur.",
+  "halkalar": [
+    {
+      "ad": "<T^{psi}_munu>_ren",
+      "durum": "KIRIK",
+      "neden": "sonlu vakum kosulu belirtilmemis (S6) + nokta-ayirma penceresi yok (S7)",
+      "no": 1
+    },
+    {
+      "ad": "Q_Phi kaynagi",
+      "durum": "KURULMADI",
+      "neden": "halka 1 kirik; ayrica <psi psidot> uretim miktarina bagli",
+      "no": 2
+    },
+    {
+      "ad": "Phi hareket denklemi",
+      "durum": "KURULMADI",
+      "neden": "halka 2 yok",
+      "no": 3
+    },
+    {
+      "ad": "arka plan evrimi ve gozlenebilirler",
+      "durum": "KURULMADI",
+      "neden": "halka 3 yok",
+      "no": 4
+    }
+  ],
+  "ilk_kirik_halka": 1,
+  "karar": "KURULMADI (ilk kirik halka: 1)",
+  "kucukluk": {
+    "Q64_raporlanan": 1.583e-15,
+    "dH_over_H": 1.913257051196459e-15,
+    "rho_psi_over_rho_Phi_log_dahil": 3.826514102392918e-15,
+    "rho_psi_over_rho_Phi_logsuz": 1.5831434944115278e-15,
+    "yorum": "Q64'un 1.583e-15 degeri m^4/(64 pi^2) (log carpani YOK) tanimina karsilik gelir; log dahil edilince 3.827e-15 bulunur. Ikisi de << 1; ORTALAMA ALINMAZ, iki tanim ayri kaydedilir."
+  },
+  "schema": "ptum.q65/v1.0"
+}

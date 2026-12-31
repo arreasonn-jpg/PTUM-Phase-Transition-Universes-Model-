@@ -1,0 +1,113 @@
+{
+  "Q64_karsilastirma": {
+    "Lambda_over_Hcal": 94.5919,
+    "Q62_kalinti": -0.095,
+    "_kaynak": "Q64 (commit 627f298) yayimlanmis degerleri; SADECE karsilastirma",
+    "alan_bagimsiz_kalinti": 1.99572e-13,
+    "artik_iki_parametre": 0.00367,
+    "artik_tek_parametre": 0.0298,
+    "b_alpha_fit": 6.1129e-06,
+    "b_m2_gorunur_mu": {
+      "10": 121797.63014615451,
+      "1e3": -1000000.0,
+      "1e6": -67496.83016913911
+    },
+    "b_m2_tek_parametre_fit": -1.9818e+25,
+    "beta_V0_over_m4": 0.0031662869888230555,
+    "dinamik_aralik_Q63": 0.9459189996363953,
+    "genel_karar": "RG_CONDITIONALLY_CLOSED",
+    "korunum_kalinti_Q63": [
+      25.869,
+      2.7418
+    ],
+    "pencere_orani": 0.946,
+    "vakum_sabiti_over_m4": -0.0031662869888230555
+  },
+  "acik_mu_turevi": {
+    "FD": -3166318651.676178,
+    "analitik": -3166318651.772101
+  },
+  "amax": "Q64 motoru IMPORT EDILMEDI; tum ifadeler bagimsiz yeniden turetildi",
+  "beta_on_tree": {
+    "alan_bagimliligi": 1.5059821168654416e-16,
+    "b_lam": 0.00018997721932938338,
+    "b_m2": 633.2573977646111
+  },
+  "dejenerasyon": {
+    "aile": "(b_lam + 4c lam, b_m2 + 2c m^2, gamma + c), c serbest",
+    "alan_bagimliligi": [
+      1.5059821168654416e-16,
+      1.5059821168654416e-16,
+      1.5059821168654416e-16
+    ],
+    "c_degerleri": [
+      0.0,
+      0.01,
+      -0.03
+    ],
+    "yorum": "(b_lam + 4c*lam, b_m2 + 2c*m^2, gamma + c) HER c icin RG denklemini saglar -> CW tek basina beta'lari BELIRLEMEZ. Q64'un 'tekil dogrulama' yorumu burada DUZELTILDI: yalnizca tutarlilik."
+  },
+  "gorunur_calisma": [
+    {
+      "artik_rel": 7.529609396939486e-16,
+      "b_lam": 0.024332904925841795,
+      "b_m2": 121797.63014615509,
+      "b_m2_kapali_form": 121797.63014615502,
+      "gamma": 0.06091770226095965,
+      "mu": 10.0
+    },
+    {
+      "artik_rel": 1.3553296914491076e-15,
+      "b_lam": 0.05541485526652698,
+      "b_m2": 277379.4157864209,
+      "b_m2_kapali_form": 277379.4157864211,
+      "gamma": 0.1387332230456192,
+      "mu": 100.0
+    },
+    {
+      "artik_rel": 1.5059218793878973e-16,
+      "b_lam": -0.19977851882339648,
+      "b_m2": -999999.9999999999,
+      "b_m2_kapali_form": -1000000.0,
+      "gamma": -0.5001587152397212,
+      "mu": 1000.0
+    },
+    {
+      "artik_rel": 1.3553296914491076e-15,
+      "b_lam": -0.03564156366844959,
+      "b_m2": -178406.71501818442,
+      "b_m2_kapali_form": -178406.71501818422,
+      "gamma": -0.08923200568909384,
+      "mu": 10000.0
+    },
+    {
+      "artik_rel": 6.023687517551589e-16,
+      "b_lam": -0.013484110102624259,
+      "b_m2": -67496.83016913895,
+      "b_m2_kapali_form": -67496.83016913898,
+      "gamma": -0.03375951067999526,
+      "mu": 1000000.0
+    }
+  ],
+  "gorunur_kapali_form": "b_m2 = m^2/(ln(m^2/mu^2) - 1)",
+  "karisik_artiklar": {
+    "iki": {
+      "artik_rel": 0.003670015704304396,
+      "katsayi": [
+        -1.9817651950216305e+25,
+        6.11298475504675e-06
+      ]
+    },
+    "tek": {
+      "artik_rel": 0.02980062004007253,
+      "katsayi": [
+        1.791726809184792e+25
+      ]
+    }
+  },
+  "schema": "ptum.q65/v1.0",
+  "vakum": {
+    "F(0)": -3166286988.8230557,
+    "beklenen": -3166286988.8230557
+  }
+}

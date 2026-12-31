@@ -1,0 +1,81 @@
+{
+  "betas_sembolik": {
+    "b_h": "h*(2*h + 3*lP + 3*lS)/(8*pi**2)",
+    "b_lP": "(h**2 + 36*lP**2)/(32*pi**2)",
+    "b_lS": "(h**2 + 36*lS**2)/(32*pi**2)",
+    "b_mP2": "(h*mS2 + 6*lP*mP2)/(16*pi**2)",
+    "b_mS2": "(h*mP2 + 6*lS*mS2)/(16*pi**2)",
+    "vakum_terimi": "(-mP2**2 - mS2**2)/(32*pi**2)"
+  },
+  "cok_noktali_test": [
+    {
+      "F_yayilimi": 3.287238615009355e-15,
+      "betas": {
+        "b_h": 0.00011651936118868844,
+        "b_lP": 0.0011401799446751825,
+        "b_lS": 0.0045597698926040835,
+        "b_mP2": 0.003926195866140589,
+        "b_mS2": 0.015261503286127128
+      },
+      "nokta": [
+        1.0,
+        2.0,
+        0.1,
+        0.2,
+        0.01
+      ]
+    },
+    {
+      "F_yayilimi": 8.292133443266842e-16,
+      "betas": {
+        "b_h": 0.00027610022542537047,
+        "b_lP": 0.0002862323437896043,
+        "b_lS": 0.010260036358582228,
+        "b_mP2": 0.005762642319657962,
+        "b_mS2": 0.006079271018540266
+      },
+      "nokta": [
+        3.0,
+        0.5,
+        0.05,
+        0.3,
+        0.02
+      ]
+    },
+    {
+      "F_yayilimi": 0.0,
+      "betas": {
+        "b_h": 1.3176819935762498e-13,
+        "b_lP": 3.8140056531389625e-24,
+        "b_lS": 0.0011398633159763003,
+        "b_mP2": 22826142856864.066,
+        "b_mS2": 3.799544386807281e+23
+      },
+      "nokta": [
+        1e+26,
+        1e+26,
+        2.276e-13,
+        0.1,
+        3.468e-11
+      ]
+    }
+  ],
+  "etiketler": {
+    "b_V0": "DERIVED",
+    "b_h": "DERIVED",
+    "b_lP": "DERIVED",
+    "b_lS": "DERIVED",
+    "b_mP2": "DERIVED",
+    "b_mS2": "DERIVED",
+    "gamma_Phi": "DERIVED",
+    "gamma_psi": "DERIVED",
+    "hilltop_ust_operatorler": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS"
+  },
+  "gamma": {
+    "dayanak": "D5/D6: 1-loop oz-enerji tadpole-tipi",
+    "deger": 0.0
+  },
+  "normalizasyon": "V = mP2 Phi^2/2 + lP Phi^4/4 + mS2 psi^2/2 + lS psi^4/4 + h Phi^2 psi^2/4",
+  "schema": "ptum.q65/v1.0",
+  "yontem": "1-loop CW tr M^4; RG denklemi mu dV/dmu + beta_p dV/dp = sabit; monom katsayilari eslestirilir"
+}

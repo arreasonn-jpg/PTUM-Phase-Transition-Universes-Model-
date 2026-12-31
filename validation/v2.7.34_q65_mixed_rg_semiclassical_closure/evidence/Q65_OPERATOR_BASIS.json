@@ -1,0 +1,125 @@
+{
+  "alan_boyutlari": {
+    "Phi": 1,
+    "psi": 1
+  },
+  "eom_ibp_siniflandirma": [
+    {
+      "islem": "hareket denklemi -> alt boyut + tam turev",
+      "karar": "BAZDAN CIKAR",
+      "ornek": "Phi^2 Box Phi, psi^2 Box psi, Box(Phi^2)",
+      "sinif": "EOM-indirgenebilir"
+    },
+    {
+      "islem": "kismi integrasyon",
+      "karar": "BAZDAN CIKAR",
+      "ornek": "Phi^3 d^2 Phi, dPhi dpsi Box kenarlari",
+      "sinif": "IBP-iliskili"
+    },
+    {
+      "islem": "Z2 x Z2",
+      "karar": "YASAK",
+      "ornek": "Phi psi, dPhi dpsi, tek sayida psi",
+      "sinif": "Simetri-yasak"
+    },
+    {
+      "islem": "karisik kinetik uretir; gamma^(1)=0",
+      "karar": "KULLANILMAZ",
+      "ornek": "Phi -> Phi(1+c psi^2)",
+      "sinif": "Alan yeniden tanimlama"
+    },
+    {
+      "islem": "boyut 4, Z2-even, EOM/IBP bagimsiz",
+      "karar": "BAZ (3 eleman)",
+      "ornek": "Phi^4, psi^4, Phi^2 psi^2",
+      "sinif": "BAGIMSIZ baz"
+    }
+  ],
+  "h_coupling": 3.4679870957746373e-11,
+  "kritik_yapi": "Kanonik Phi-psi sektoru BAGIMSIZ baglasim icermez: h = 2 m_psi^2/Phi_c^2 ve alpha = (E_th/Phi_c)^2 TANIMDIR. Bu nedenle 'b_alpha' bagimsiz bir betayi degil, turetilmis bir kombinasyonu ifade eder (S5).",
+  "lambda_Phi_eff": 2.275590566841326e-13,
+  "m_Phi2": 6.74624423933988e+25,
+  "operatorler": [
+    {
+      "Z2": "EVEN",
+      "boyut": 2,
+      "durum": "KANONIK",
+      "katsayi": "m_Phi^2 (hilltop egriligi)",
+      "katsayi_boyut": 2,
+      "operator": "Phi^2"
+    },
+    {
+      "Z2": "EVEN",
+      "boyut": 2,
+      "durum": "KANONIK",
+      "katsayi": "m_psi^2",
+      "katsayi_boyut": 2,
+      "operator": "psi^2"
+    },
+    {
+      "Z2": "EVEN",
+      "boyut": 4,
+      "durum": "KANONIK_TURETILMIS",
+      "katsayi": "lambda_Phi^eff = 2 V_0 lambda_Phi^2/M_Pl^4",
+      "katsayi_boyut": 0,
+      "operator": "Phi^4"
+    },
+    {
+      "Z2": "EVEN",
+      "boyut": 4,
+      "durum": "BENCHMARK",
+      "katsayi": "lambda_psi (BENCHMARK; kanonik YOK)",
+      "katsayi_boyut": 0,
+      "operator": "psi^4"
+    },
+    {
+      "Z2": "EVEN",
+      "boyut": 4,
+      "durum": "KANONIK",
+      "katsayi": "h/4 = alpha m_psi^2/(2 E_th^2) = m_psi^2/(2 Phi_c^2)",
+      "katsayi_boyut": 0,
+      "operator": "Phi^2 psi^2"
+    },
+    {
+      "Z2": "EVEN (izinli, yok)",
+      "boyut": 5,
+      "durum": "KANONIK_DEGIL",
+      "katsayi": "yok",
+      "katsayi_boyut": -1,
+      "operator": "Phi^3 psi"
+    },
+    {
+      "Z2": "EVEN (izinli, yok)",
+      "boyut": 5,
+      "durum": "KANONIK_DEGIL",
+      "katsayi": "yok",
+      "katsayi_boyut": -1,
+      "operator": "Phi psi^3"
+    },
+    {
+      "Z2": "ODD -> YASAK",
+      "boyut": 2,
+      "durum": "YASAK",
+      "katsayi": "yok",
+      "katsayi_boyut": 2,
+      "operator": "Phi psi"
+    },
+    {
+      "Z2": "EVEN",
+      "boyut": 4,
+      "durum": "KANONIK",
+      "katsayi": "1/2 (kanonik)",
+      "katsayi_boyut": 0,
+      "operator": "(dPhi)^2, (dpsi)^2"
+    },
+    {
+      "Z2": "ODD -> YASAK",
+      "boyut": 4,
+      "durum": "YASAK",
+      "katsayi": "yok",
+      "katsayi_boyut": 0,
+      "operator": "dPhi dpsi"
+    }
+  ],
+  "schema": "ptum.q65/v1.0"
+}

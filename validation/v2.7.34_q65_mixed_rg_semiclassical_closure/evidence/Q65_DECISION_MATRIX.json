@@ -1,0 +1,110 @@
+{
+  "gate_durumu": {
+    "Gate 5": "NOT MET",
+    "Gate 6": "NOT MET",
+    "Gate 8": "PARTIAL",
+    "Gate 9": "NOT MET",
+    "P01": "NOT STARTED",
+    "Stage-5": "CLOSED",
+    "not": "Kampanya hicbir gate'i acmadi/kapatmadi."
+  },
+  "genel_karar": "RG_CLOSED_VACUUM_OPEN",
+  "genel_karar_yorumu": "RG sektoru (beta fonksiyonlari, b_alpha, vakum betasi) KAPANDI; yari-klasik kapanis (sonlu kosul, nokta-ayirma penceresi, <T_munu>_ren, geri tepme) KAPANMADI. Tek bir 'basari' etiketi bu farki gizlememeli.",
+  "kapali_sayisi": 5,
+  "kapanan": [
+    "M01",
+    "M02",
+    "M03",
+    "M05"
+  ],
+  "kapanmayan": [
+    "M06",
+    "M07",
+    "M09",
+    "M11",
+    "M12"
+  ],
+  "kismi": [
+    "M04",
+    "M10"
+  ],
+  "kosullu": [
+    "M08"
+  ],
+  "matris": [
+    {
+      "baslik": "psi tek-sektor 1-loop RG",
+      "durum": "CLOSED",
+      "gerekce": "Q64'te kosullu idi; Q65'te topsuz cikarma (subtraction) ile etkin potansiyel farki RG-degismez oldugu KANITLANDI; beta'lar S1'de bagimsiz yeniden turetildi ve beta-on-tree yontemi dogrulandi (C05,C06,C09).",
+      "id": "M01"
+    },
+    {
+      "baslik": "Phi-psi karisik 1-loop RG",
+      "durum": "CLOSED",
+      "gerekce": "S4: 2x2 kutle matrisi -> 5 beta tam sembolik turetildi; diyagram sayimi (S3) terim terim ortusuyor; cok noktali RG testi 1e-15 (C25). KISIT: hilltop kuyrugu (boyut-6+) disarida.",
+      "id": "M02"
+    },
+    {
+      "baslik": "b_alpha'nin fiziksel turetimi",
+      "durum": "CLOSED",
+      "gerekce": "b_alpha = 1.2813e-17 TURETILDI; lambda_psi'den BAGIMSIZ (C28,C29); Q64'un 6.1e-6 degeri 4.771e+11 kat buyuk ve mu_R'ye bagimli (C31) -> beta DEGIL, fit parametresi.",
+      "id": "M03"
+    },
+    {
+      "baslik": "operator karisim matrisi",
+      "durum": "PARTIAL",
+      "gerekce": "1-loop 3x3 karisim (Phi^4, psi^4, Phi^2 psi^2) beta'lardan OKUNUYOR; ancak matris formu (anomali boyutu matrisi) ayrica yazilmadi; boyut-6 operatorler YOK.",
+      "id": "M04"
+    },
+    {
+      "baslik": "vakum enerjisi betasi",
+      "durum": "CLOSED",
+      "gerekce": "b_V0 = (m_Phi^4 + m_psi^4)/(32 pi^2) sembolik (C26)",
+      "id": "M05"
+    },
+    {
+      "baslik": "vakum sonlu kosulu",
+      "durum": "NOT_CLOSED",
+      "gerekce": "FINITE_CONDITION_NOT_SPECIFIED (C34); R1/R2/R3 aileleri (C35)",
+      "id": "M06"
+    },
+    {
+      "baslik": "nokta-ayirma / UV penceresi",
+      "durum": "NOT_CLOSED",
+      "gerekce": "Lambda/Hcal = 94.59 < 100; pencere YOK (C37,C38)",
+      "id": "M07"
+    },
+    {
+      "baslik": "<psi^2>_ren",
+      "durum": "CONDITIONALLY_CLOSED",
+      "gerekce": "vakum kosuluna bagli; R2 ile belirlenebilir (S6)",
+      "id": "M08"
+    },
+    {
+      "baslik": "<T^{psi}_munu>_ren",
+      "durum": "NOT_CLOSED",
+      "gerekce": "halka 1 kirik (S9): sonlu kosul + pencere yok",
+      "id": "M09"
+    },
+    {
+      "baslik": "kovaryant korunum",
+      "durum": "PARTIAL",
+      "gerekce": "TOPLAM korunum sembolik TAM (C40-C42); SEKTOR bazinda kaynak Q = (h/2)Phi^2 psi psidot; sayisal kalintilar cozunurluk+uretim kaynakli (C43,C44)",
+      "id": "M10"
+    },
+    {
+      "baslik": "Phi geri tepmesi",
+      "durum": "NOT_CLOSED",
+      "gerekce": "ilk kirik halka 1 (C46); kucukluk araligi kaydedildi (C47)",
+      "id": "M11"
+    },
+    {
+      "baslik": "iki-ilmek hazirligi",
+      "durum": "NOT_CLOSED",
+      "gerekce": "TWO_LOOP_NOT_READY (C49)",
+      "id": "M12"
+    }
+  ],
+  "schema": "ptum.q65/v1.0",
+  "toplam": 12
+}

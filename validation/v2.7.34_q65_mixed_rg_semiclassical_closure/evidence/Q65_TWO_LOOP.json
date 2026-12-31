@@ -1,0 +1,38 @@
+{
+  "engel": "(i) psi vakum sonlu kosulu belirtilmemis, (ii) hilltop kuyrugu yeniden-normalize EDILEMEZ (boyut-6+ operatorler), (iii) 2-loop sabitleri bu calismada turetIlmedi",
+  "karar": "TWO_LOOP_NOT_READY",
+  "operator_karisimi": "1-loop'da 3x3 karisim (Phi^4, psi^4, Phi^2 psi^2) kapali; 2-loop'da boyut-6 operatorler (Phi^6, psi^6, Phi^4 psi^2, ...) devreye girer -> baz GENISLER",
+  "schema": "ptum.q65/v1.0",
+  "sema_olcek_kosullari": [
+    "MS-bar 2-loop sabitleri mevcut DEGIL (bu pakette)",
+    "mu_R bagimsizligi 2-loop'da O(hbar^3) kalinti verir"
+  ],
+  "siniflar": [
+    {
+      "alt_diverjans": "1-loop kitle/alan yeniden normalize",
+      "sinif": "iki-ilmek gunes batimi (sunset)",
+      "yeni_karsi_terim": "delta h (2-loop)"
+    },
+    {
+      "alt_diverjans": "yok",
+      "sinif": "cift tadpole (kutu)",
+      "yeni_karsi_terim": "delta m^2 (2-loop)"
+    },
+    {
+      "alt_diverjans": "1-loop lambda, h",
+      "sinif": "1-loop balik uzerine 1-loop",
+      "yeni_karsi_terim": "delta lambda (2-loop)"
+    },
+    {
+      "alt_diverjans": "1-loop matris",
+      "sinif": "karisik operator karisimi (Phi^2 psi^2 <-> psi^4, Phi^4)",
+      "yeni_karsi_terim": "karisim matrisi (2-loop)"
+    }
+  ],
+  "yeni_karsi_terimler": [
+    "delta h^(2)",
+    "delta m^2^(2)",
+    "delta lambda^(2)",
+    "delta V_0^(2)"
+  ]
+}
