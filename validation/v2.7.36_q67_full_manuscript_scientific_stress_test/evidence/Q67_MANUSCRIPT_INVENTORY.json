@@ -1,0 +1,3742 @@
+{
+ "equations": [
+  {
+   "env": "equation",
+   "id": "EQ-0001",
+   "label": "eq:pfd_signature",
+   "labels": [
+    "eq:pfd_signature"
+   ],
+   "latex": "\\begin{equation} w = \\tfrac{1}{3},\\qquad c_s^{2} = \\tfrac{1}{3},\\qquad \\sigma = 0\\,. \\label{eq:pfd_signature} \\end{equation}",
+   "line": 139,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0002",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} G_{\\mu\\nu} &= \\frac{1}{M_{\\rm Pl}^2}\\,T_{\\mu\\nu},\\\\ M_{\\rm Pl} &= (8\\pi G)^{-1/2} \\simeq 2.435\\times10^{18}\\,\\mathrm{GeV}. \\end{aligned} \\end{equation}",
+   "line": 220,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Conventions",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0003",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\mathcal{L}_{\\rm PTUM}^{(0)} =\\mathcal{L}_{\\rm fuel} +\\mathcal{L}_{\\rm activation} +\\mathcal{L}_{\\rm DM} +\\mathcal{L}_{\\rm DE}. \\end{equation}",
+   "line": 273,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "PTUM Lagrangian",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0004",
+   "label": "eq:tbl_Lfuel",
+   "labels": [
+    "eq:tbl_Lfuel"
+   ],
+   "latex": "\\begin{equation} \\mathcal{L}_{\\rm fuel} =-\\tfrac{1}{2}g^{\\mu\\nu}\\partial_\\mu\\Phi\\partial_\\nu\\Phi -V_{\\rm eff}(\\Phi), \\label{eq:tbl_Lfuel} \\end{equation}",
+   "line": 287,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "PTUM Lagrangian",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0005",
+   "label": "eq:veff",
+   "labels": [
+    "eq:veff"
+   ],
+   "latex": "\\begin{equation} \\begin{split} V_{\\rm eff}(\\Phi) &=V_0\\!\\left(1-e^{-\\lambda_\\Phi\\Phi^2/M_{\\rm Pl}^2}\\right) \\\\ &\\quad +\\frac{1}{64\\pi^2} \\sum_i n_i\\,m_{{\\rm eff},i}^4(\\Phi) \\left[\\ln\\frac{m_{{\\rm eff},i}^2(\\Phi)}{\\mu_R^2} -\\tfrac{3}{2}\\right]. \\end{split} \\lab",
+   "line": 294,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "PTUM Lagrangian",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0006",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} V_{\\rm CW}(\\Phi) = \\frac{1}{64\\pi^2} \\sum_i n_i\\,m_i^4(\\Phi) \\left[\\ln\\frac{m_i^2(\\Phi)}{\\mu_R^2} - c_i\\right], \\end{equation}",
+   "line": 313,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "PTUM Lagrangian",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0007",
+   "label": "eq:lact",
+   "labels": [
+    "eq:lact"
+   ],
+   "latex": "\\begin{equation} \\mathcal{L}_{\\rm activation} =-\\tfrac{1}{2}g^{\\mu\\nu}\\partial_\\mu\\psi\\partial_\\nu\\psi -\\frac{m_\\psi^2}{2}\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right) -\\frac{\\lambda_\\psi}{4}\\psi^4, \\label{eq:lact} \\end{equation}",
+   "line": 354,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "PTUM Lagrangian",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0008",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} m_{\\rm eff}^2(\\Phi) =m_\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right). \\end{equation}",
+   "line": 362,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "PTUM Lagrangian",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0009",
+   "label": "eq:ptum_threshold_box",
+   "labels": [
+    "eq:ptum_threshold_box"
+   ],
+   "latex": "\\begin{equation} \\boxed{ m_{\\rm eff}^2(\\Phi)<0 \\quad\\Longleftrightarrow\\quad |\\Phi|<\\Phi_c\\equiv \\frac{E_{\\rm th}}{\\sqrt{\\alpha}} . } \\label{eq:ptum_threshold_box} \\end{equation}",
+   "line": 367,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "PTUM Lagrangian",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0010",
+   "label": "eq:tbl_LDM",
+   "labels": [
+    "eq:tbl_LDM"
+   ],
+   "latex": "\\begin{equation} \\mathcal{L}_{\\rm DM} =-\\tfrac{1}{2}g^{\\mu\\nu}\\partial_\\mu\\chi\\partial_\\nu\\chi -\\tfrac{1}{2}m_\\chi^2\\chi^2 -g_{\\rm DM}\\chi^2\\Phi_{\\rm res}^2, \\label{eq:tbl_LDM} \\end{equation}",
+   "line": 381,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "PTUM Lagrangian",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0011",
+   "label": "eq:tbl_LDE",
+   "labels": [
+    "eq:tbl_LDE"
+   ],
+   "latex": "\\begin{equation} \\mathcal{L}_{\\rm DE} =-\\tfrac{1}{2}g^{\\mu\\nu}\\partial_\\mu\\Phi_{\\rm res}\\partial_\\nu\\Phi_{\\rm res} -W(\\Phi_{\\rm res}), \\label{eq:tbl_LDE} \\end{equation}",
+   "line": 389,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "PTUM Lagrangian",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0012",
+   "label": "eq:wpot",
+   "labels": [
+    "eq:wpot"
+   ],
+   "latex": "\\begin{equation} \\begin{split} W(\\Phi_{\\rm res}) &=W_0\\,e^{-\\kappa\\Phi_{\\rm res}^2} \\!\\left(1-e^{-\\lambda_{\\rm res}\\Phi_{\\rm res}^2}\\right) \\\\ &\\quad +\\Lambda_{\\rm NP}^4\\,e^{-S_E} \\cos\\!\\left(\\frac{\\Phi_{\\rm res}}{f_{\\rm res}}\\right). \\end{split} \\label{eq:wpo",
+   "line": 396,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "PTUM Lagrangian",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0013",
+   "label": "eq:frw1",
+   "labels": [
+    "eq:frw1",
+    "eq:frw2",
+    "eq:frw3",
+    "eq:frw4"
+   ],
+   "latex": "\\begin{align} \\ddot\\Phi+3H\\dot\\Phi +\\frac{\\partial V_{\\rm eff}}{\\partial\\Phi} +\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}\\Phi\\psi^2 &=0, \\label{eq:frw1} \\\\ \\ddot\\psi+3H\\dot\\psi +m_\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi +\\lambda_\\psi\\psi^3 &=0, ",
+   "line": 411,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Equations of motion",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0014",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} S = \\int d^4x\\,\\sqrt{-g}\\,\\mathcal{L}_{\\rm PTUM}^{(0)}, \\end{equation}",
+   "line": 445,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Equations of motion",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0015",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\frac{1}{\\sqrt{-g}}\\partial_\\mu\\left(\\sqrt{-g}\\,g^{\\mu\\nu} \\partial_\\nu\\phi\\right) - \\frac{\\partial V}{\\partial\\phi} = 0. \\end{equation}",
+   "line": 452,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Equations of motion",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0016",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\ddot\\phi + 3H\\dot\\phi + \\frac{\\partial V}{\\partial\\phi} = 0. \\end{equation}",
+   "line": 458,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Equations of motion",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0017",
+   "label": null,
+   "labels": [],
+   "latex": " \\begin{equation} \\begin{split} &\\frac{\\partial}{\\partial\\Phi}\\left[V_{\\rm eff}(\\Phi) + \\frac{m_\\psi^2}{2}\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi^2\\right] \\\\ &\\quad= \\frac{\\partial V_{\\rm eff}}{\\partial\\Phi} + \\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}\\",
+   "line": 469,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Equations of motion",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0018",
+   "label": "eq:Phi_eom",
+   "labels": [
+    "eq:Phi_eom"
+   ],
+   "latex": " \\begin{equation} \\ddot\\Phi + 3H\\dot\\Phi + \\frac{\\partial V_{\\rm eff}}{\\partial\\Phi} + \\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}\\Phi\\psi^2 = 0, \\label{eq:Phi_eom} \\end{equation}",
+   "line": 478,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Equations of motion",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0019",
+   "label": null,
+   "labels": [],
+   "latex": " \\begin{equation} \\begin{split} &\\frac{\\partial}{\\partial\\psi}\\left[ \\frac{m_\\psi^2}{2}\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi^2 + \\frac{\\lambda_\\psi}{4}\\psi^4\\right] \\\\ &\\quad= m_\\psi^2\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi + \\lambd",
+   "line": 491,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Equations of motion",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0020",
+   "label": null,
+   "labels": [],
+   "latex": " \\begin{equation} \\ddot\\psi + 3H\\dot\\psi + m_\\psi^2\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi + \\lambda_\\psi\\psi^3 = 0, \\end{equation}",
+   "line": 501,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Equations of motion",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0021",
+   "label": null,
+   "labels": [],
+   "latex": " \\begin{equation} \\frac{\\partial}{\\partial\\chi}\\left[\\frac{m_\\chi^2}{2}\\chi^2 + g_{\\rm DM}\\chi^2\\Phi_{\\rm res}^2\\right] = m_\\chi^2\\chi + 2g_{\\rm DM}\\chi\\Phi_{\\rm res}^2. \\end{equation}",
+   "line": 511,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Equations of motion",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0022",
+   "label": null,
+   "labels": [],
+   "latex": " \\begin{equation} \\ddot\\chi + 3H\\dot\\chi + m_\\chi^2\\chi + 2g_{\\rm DM}\\chi\\Phi_{\\rm res}^2 = 0, \\end{equation}",
+   "line": 517,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Equations of motion",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0023",
+   "label": null,
+   "labels": [],
+   "latex": " \\begin{equation} \\frac{\\partial}{\\partial\\Phi_{\\rm res}}\\left[W(\\Phi_{\\rm res}) + g_{\\rm DM}\\chi^2\\Phi_{\\rm res}^2\\right] = \\frac{\\partial W}{\\partial\\Phi_{\\rm res}} + 2g_{\\rm DM}\\chi^2\\Phi_{\\rm res}. \\end{equation}",
+   "line": 526,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Equations of motion",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0024",
+   "label": null,
+   "labels": [],
+   "latex": " \\begin{equation} \\ddot\\Phi_{\\rm res} + 3H\\dot\\Phi_{\\rm res} + \\frac{\\partial W}{\\partial\\Phi_{\\rm res}} + 2g_{\\rm DM}\\chi^2\\Phi_{\\rm res} = 0, \\end{equation}",
+   "line": 533,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Equations of motion",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0025",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} w_\\psi=\\tfrac{1}{3},\\qquad \\rho_\\psi\\propto a^{-4}. \\end{equation}",
+   "line": 556,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Quartic regime (conditional) and the proxy-fluid sector",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0026",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\sigma_\\psi=0. \\end{equation}",
+   "line": 562,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Quartic regime (conditional) and the proxy-fluid sector",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0027",
+   "label": "eq:pfd_closure_box",
+   "labels": [
+    "eq:pfd_closure_box"
+   ],
+   "latex": "\\begin{equation} \\boxed{ w_\\psi=\\frac{1}{3},\\qquad c_{s,\\psi}^2=\\frac{1}{3},\\qquad \\sigma_\\psi=0 . } \\label{eq:pfd_closure_box} \\end{equation}",
+   "line": 567,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Quartic regime (conditional) and the proxy-fluid sector",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0028",
+   "label": "eq:V_double_well_corrected",
+   "labels": [
+    "eq:V_double_well_corrected"
+   ],
+   "latex": "\\begin{equation} V_{\\rm act}(\\psi)=\\frac{1}{2}m_{\\rm eff}^2\\psi^2 +\\frac{\\lambda_\\psi}{4}\\psi^4,\\qquad m_{\\rm eff}^2<0,\\quad \\lambda_\\psi>0. \\label{eq:V_double_well_corrected} \\end{equation}",
+   "line": 615,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0029",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\psi_0^2=\\frac{\\mu^2}{\\lambda_\\psi},\\qquad V_{\\rm min}=-\\frac{\\mu^4}{4\\lambda_\\psi}. \\end{equation}",
+   "line": 623,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0030",
+   "label": "eq:U_double_well_corrected",
+   "labels": [
+    "eq:U_double_well_corrected"
+   ],
+   "latex": "\\begin{equation} U(\\psi)\\equiv V_{\\rm act}(\\psi)-V_{\\rm min} =\\frac{\\lambda_\\psi}{4}(\\psi^2-\\psi_0^2)^2\\geq0. \\label{eq:U_double_well_corrected} \\end{equation}",
+   "line": 631,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0031",
+   "label": "eq:psi_eom_full",
+   "labels": [
+    "eq:psi_eom_full"
+   ],
+   "latex": "\\begin{equation} \\ddot\\psi+3H\\dot\\psi-\\mu^2\\psi+\\lambda_\\psi\\psi^3=0. \\label{eq:psi_eom_full} \\end{equation}",
+   "line": 638,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0032",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} U(\\pm\\psi_0+\\eta)=\\mu^2\\eta^2 \\pm\\lambda_\\psi\\psi_0\\eta^3 +\\frac{\\lambda_\\psi}{4}\\eta^4, \\end{equation}",
+   "line": 652,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0033",
+   "label": "eq:minimum_expansion_corrected",
+   "labels": [
+    "eq:minimum_expansion_corrected"
+   ],
+   "latex": "\\begin{equation} m_{\\rm osc}^2=U''(\\pm\\psi_0)=2\\mu^2. \\label{eq:minimum_expansion_corrected} \\end{equation}",
+   "line": 658,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0034",
+   "label": "eq:quartic_dominance_condition",
+   "labels": [
+    "eq:quartic_dominance_condition"
+   ],
+   "latex": "\\begin{equation} \\lambda_\\psi\\psi^4\\gg\\mu^2\\psi^2 \\quad\\Longleftrightarrow\\quad |\\psi|\\gg\\psi_0 \\label{eq:quartic_dominance_condition} \\end{equation}",
+   "line": 671,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0035",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\langle\\dot\\psi^2\\rangle=4\\langle U\\rangle, \\end{equation}",
+   "line": 681,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0036",
+   "label": "eq:w_psi_energy",
+   "labels": [
+    "eq:w_psi_energy"
+   ],
+   "latex": "\\begin{align} \\rho_\\psi&=\\frac12\\dot\\psi^2+U(\\psi),\\qquad p_\\psi=\\frac12\\dot\\psi^2-U(\\psi), \\notag\\\\ w_\\psi&=\\frac{\\dot\\psi^2/2-U}{\\dot\\psi^2/2+U}. \\label{eq:w_psi_energy} \\end{align}",
+   "line": 690,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0037",
+   "label": "eq:waterfall_mode_eom",
+   "labels": [
+    "eq:waterfall_mode_eom"
+   ],
+   "latex": "\\begin{align} \\delta\\ddot\\psi_k+3H\\delta\\dot\\psi_k &+\\left(\\frac{k^2}{a^2}+m_{\\rm eff}^2(\\Phi(t))\\right)\\delta\\psi_k =0,\\nonumber\\\\ m_{\\rm eff}^2(\\Phi) &=m_\\psi^2 \\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right). \\label{eq:waterfall_mode_eom} \\end{align}",
+   "line": 724,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0038",
+   "label": "eq:waterfall_canonical_frequency",
+   "labels": [
+    "eq:waterfall_canonical_frequency"
+   ],
+   "latex": "\\begin{equation} \\ddot X_k+\\Omega_k^2 X_k=0,\\qquad \\Omega_k^2=\\frac{k^2}{a^2}+m_{\\rm eff}^2 -\\frac{3}{2}\\dot H-\\frac{9}{4}H^2. \\label{eq:waterfall_canonical_frequency} \\end{equation}",
+   "line": 734,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0039",
+   "label": "eq:waterfall_wkb_initial",
+   "labels": [
+    "eq:waterfall_wkb_initial"
+   ],
+   "latex": "\\begin{equation} \\begin{aligned} X_k(t_i)&=\\frac{1}{\\sqrt{2\\Omega_{k,i}}},\\\\ \\dot X_k(t_i)&= \\left(-i\\Omega_{k,i} -\\frac{\\dot\\Omega_{k,i}}{2\\Omega_{k,i}}\\right)X_k(t_i). \\end{aligned} \\label{eq:waterfall_wkb_initial} \\end{equation}",
+   "line": 748,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0040",
+   "label": "eq:waterfall_wronskian",
+   "labels": [
+    "eq:waterfall_wronskian"
+   ],
+   "latex": "\\begin{equation} X_k\\dot X_k^*-\\dot X_kX_k^*=i. \\label{eq:waterfall_wronskian} \\end{equation}",
+   "line": 758,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0041",
+   "label": "eq:waterfall_finite_band_number",
+   "labels": [
+    "eq:waterfall_finite_band_number"
+   ],
+   "latex": "\\begin{equation} n_{\\rm com}^{\\rm band}= \\frac{1}{2\\pi^2}\\int_{k_{\\min}}^{k_{\\max}}dk\\,k^2 n_k, \\label{eq:waterfall_finite_band_number} \\end{equation}",
+   "line": 779,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0042",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} c_a^2\\equiv\\frac{\\dot{\\langle p_\\psi\\rangle}} {\\dot{\\langle\\rho_\\psi\\rangle}}, \\end{equation}",
+   "line": 800,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0043",
+   "label": "eq:pfd_phenomenological_closure",
+   "labels": [
+    "eq:pfd_phenomenological_closure"
+   ],
+   "latex": "\\begin{equation} w_\\psi=\\frac13,\\qquad c_{s,\\psi}^2=\\frac13,\\qquad \\sigma_\\psi=0 \\label{eq:pfd_phenomenological_closure} \\end{equation}",
+   "line": 811,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Tachyonic activation and the conditions for a quartic-fluid regime",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0044",
+   "label": "eq:PTUM_meff_operational",
+   "labels": [
+    "eq:PTUM_meff_operational"
+   ],
+   "latex": "\\begin{equation} m_{\\rm eff}^2(\\Phi) = m_\\psi^2 \\left( \\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1 \\right), \\label{eq:PTUM_meff_operational} \\end{equation}",
+   "line": 989,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Operational stability and observable closure of the discharge sector",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0045",
+   "label": "eq:PTUM_critical_phi_operational",
+   "labels": [
+    "eq:PTUM_critical_phi_operational"
+   ],
+   "latex": "\\begin{equation} \\Phi_c = \\frac{E_{\\rm th}}{\\sqrt{\\alpha}} . \\label{eq:PTUM_critical_phi_operational} \\end{equation}",
+   "line": 999,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Operational stability and observable closure of the discharge sector",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0046",
+   "label": "eq:PTUM_activation_potential_operational",
+   "labels": [
+    "eq:PTUM_activation_potential_operational"
+   ],
+   "latex": "\\begin{equation} V_{\\rm act}(\\psi;\\Phi) = \\frac{1}{2}m_{\\rm eff}^2(\\Phi)\\psi^2 + \\frac{\\lambda_\\psi}{4}\\psi^4 . \\label{eq:PTUM_activation_potential_operational} \\end{equation}",
+   "line": 1008,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Operational stability and observable closure of the discharge sector",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0047",
+   "label": "eq:PTUM_proxy_minimum_operational",
+   "labels": [
+    "eq:PTUM_proxy_minimum_operational"
+   ],
+   "latex": "\\begin{equation} \\psi_0^2 = -\\frac{m_{\\rm eff}^2(\\Phi)}{\\lambda_\\psi}, \\label{eq:PTUM_proxy_minimum_operational} \\end{equation}",
+   "line": 1017,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Operational stability and observable closure of the discharge sector",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0048",
+   "label": "eq:PTUM_potential_stability_operational",
+   "labels": [
+    "eq:PTUM_potential_stability_operational"
+   ],
+   "latex": "\\begin{equation} \\left. \\frac{\\partial^2 V_{\\rm act}}{\\partial \\psi^2} \\right|_{\\psi=\\psi_0} = -2m_{\\rm eff}^2(\\Phi) > 0 . \\label{eq:PTUM_potential_stability_operational} \\end{equation}",
+   "line": 1024,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Operational stability and observable closure of the discharge sector",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0049",
+   "label": "eq:PTUM_quartic_fluid_operational",
+   "labels": [
+    "eq:PTUM_quartic_fluid_operational"
+   ],
+   "latex": "\\begin{equation} w_\\psi=\\frac{1}{3}, \\qquad \\rho_\\psi\\propto a^{-4}, \\label{eq:PTUM_quartic_fluid_operational} \\end{equation}",
+   "line": 1040,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Operational stability and observable closure of the discharge sector",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0050",
+   "label": "eq:PTUM_proxy_signature_operational",
+   "labels": [
+    "eq:PTUM_proxy_signature_operational"
+   ],
+   "latex": "\\begin{equation} c_{s,\\psi}^2=\\frac{1}{3}, \\qquad \\sigma_\\psi=0 . \\label{eq:PTUM_proxy_signature_operational} \\end{equation}",
+   "line": 1052,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Operational stability and observable closure of the discharge sector",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0051",
+   "label": "eq:ptum_operational_closure",
+   "labels": [
+    "eq:ptum_operational_closure"
+   ],
+   "latex": "\\begin{equation} \\boxed{ \\begin{gathered} \\text{activation: } m_{\\rm eff}^2(\\Phi)<0,\\\\[2pt] \\text{stability: } -2m_{\\rm eff}^2(\\Phi)>0,\\\\[2pt] \\text{fluid closure: } w_\\psi=1/3,\\; c_{s,\\psi}^2=1/3,\\; \\sigma_\\psi=0 . \\end{gathered}} \\label{eq:ptum_operational_c",
+   "line": 1063,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "Operational stability and observable closure of the discharge sector",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0052",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} V_\\psi-V_{\\min} =\\frac{\\lambda_\\psi}{4}(\\psi^2-v^2)^2. \\end{equation}",
+   "line": 1166,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0053",
+   "label": "eq:ptum_domain_wall_tension",
+   "labels": [
+    "eq:ptum_domain_wall_tension"
+   ],
+   "latex": "\\begin{equation} \\begin{aligned} \\psi_{\\rm wall}(z) &=v\\tanh\\left(\\frac{\\mu_{\\rm eff}z}{\\sqrt2}\\right),\\\\ \\sigma_{\\rm wall} &=\\int dz\\,\\left[ \\frac12(\\partial_z\\psi)^2+V_\\psi-V_{\\min} \\right]\\\\ &=\\frac{2\\sqrt2}{3} \\frac{\\mu_{\\rm eff}^3}{\\lambda_\\psi}. \\end{ali",
+   "line": 1171,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0054",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\lambda_\\psi\\psi^3-\\mu_{\\rm eff}^2\\psi -\\epsilon_{\\rm bias}=0, \\qquad |\\epsilon_{\\rm bias}|< \\epsilon_{\\rm crit} =\\frac{2\\mu_{\\rm eff}^3} {3\\sqrt{3\\lambda_\\psi}} \\end{equation}",
+   "line": 1191,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0055",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\Delta V_{\\rm vac} =2|\\epsilon_{\\rm bias}|v +O(\\epsilon_{\\rm bias}^3). \\end{equation}",
+   "line": 1202,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0056",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} H_{\\rm dom}\\simeq \\frac{\\mathcal A\\sigma_{\\rm wall}}{3M_{\\rm Pl}^2}, \\qquad H_{\\rm ann}\\sim \\frac{\\Delta V_{\\rm vac}}{\\sigma_{\\rm wall}}. \\end{equation}",
+   "line": 1214,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0057",
+   "label": "eq:ptum_domain_wall_bias_bound",
+   "labels": [
+    "eq:ptum_domain_wall_bias_bound"
+   ],
+   "latex": "\\begin{equation} \\Delta V_{\\rm vac} \\gtrsim\\sigma_{\\rm wall} \\max(H_{\\rm BBN},H_{\\rm dom}). \\label{eq:ptum_domain_wall_bias_bound} \\end{equation}",
+   "line": 1223,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0058",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} H_{\\rm BBN} =\\sqrt{\\frac{\\pi^2g_*}{90}}\\, \\frac{T_{\\rm BBN}^2}{M_{\\rm Pl}} \\simeq1.11\\times10^{-23}\\,\\mathrm{GeV}. \\end{equation}",
+   "line": 1246,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0059",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} \\sigma_{\\rm wall}&\\simeq9.43\\times10^{39}\\,\\mathrm{GeV}^3,\\\\ H_{\\rm dom}&\\simeq5.30\\times10^2\\,\\mathrm{GeV},\\\\ |\\epsilon_{\\rm bias}|_{\\rm req} &\\simeq7.90\\times10^{28}\\,\\mathrm{GeV}^3 \\simeq6.49\\times10^{-11}\\epsilon_{\\rm crit}",
+   "line": 1254,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0060",
+   "label": "eq:ptum_domain_wall_area_critical",
+   "labels": [
+    "eq:ptum_domain_wall_area_critical"
+   ],
+   "latex": "\\begin{equation} \\mathcal A_{\\rm crit} =\\frac{3M_{\\rm Pl}^2H_{\\rm BBN}}{\\sigma_{\\rm wall}} \\simeq2.10\\times10^{-26}. \\label{eq:ptum_domain_wall_area_critical} \\end{equation}",
+   "line": 1265,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0061",
+   "label": "eq:ptum_thermal_fermion_condensate",
+   "labels": [
+    "eq:ptum_thermal_fermion_condensate"
+   ],
+   "latex": "\\begin{equation} \\begin{aligned} \\Delta_T\\langle\\bar f f\\rangle &=\\frac{2N_c m_f T^2}{\\pi^2} \\int_0^\\infty dx\\,\\frac{x^2}{E_f(x)}\\\\ &\\qquad\\times\\frac{1}{e^{E_f(x)}+1}, \\qquad E_f(x)=\\sqrt{x^2+(m_f/T)^2}. \\end{aligned} \\label{eq:ptum_thermal_fermion_condensate",
+   "line": 1296,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0062",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} y_{\\psi f}^{\\rm eff} =\\frac{\\operatorname{Re}[(C_f)_{ii}]v_H}{\\sqrt2\\Lambda}, \\end{equation}",
+   "line": 1309,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0063",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} \\Delta V_T(\\psi) &\\supset \\sum_f y_{\\psi f}^{\\rm eff} \\Delta_T\\langle\\bar f f\\rangle\\,\\psi . \\end{aligned} \\end{equation}",
+   "line": 1316,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0064",
+   "label": "eq:ptum_thermal_bias",
+   "labels": [
+    "eq:ptum_thermal_bias"
+   ],
+   "latex": "\\begin{equation} \\epsilon_{\\rm bias}^{(T)} =-\\sum_f y_{\\psi f}^{\\rm eff} \\Delta_T\\langle\\bar f f\\rangle. \\label{eq:ptum_thermal_bias} \\end{equation}",
+   "line": 1324,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0065",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} M_{\\rm Pl}\\frac{|V_{,\\Phi}|}{V} =\\frac{2\\lambda_\\Phi|\\Phi|}{M_{\\rm Pl}} \\frac{e^{-x}}{1-e^{-x}}. \\end{equation}",
+   "line": 1352,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0066",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} V(\\Phi)=V_0\\left(1-e^{-x}\\right), \\qquad x\\equiv\\lambda_\\Phi\\frac{\\Phi^2}{M_{\\rm Pl}^2}, \\end{equation}",
+   "line": 1406,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0067",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} \\epsilon_V &=\\frac{M_{\\rm Pl}^2}{2} \\left(\\frac{V_{,\\Phi}}{V}\\right)^2 =2\\lambda_\\Phi^2u^2 \\frac{e^{-2x}}{(1-e^{-x})^2},\\\\ \\eta_V &=M_{\\rm Pl}^2\\frac{V_{,\\Phi\\Phi}}{V} =2\\lambda_\\Phi \\frac{e^{-x}(1-2x)}{1-e^{-x}}. \\end{align}",
+   "line": 1413,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0068",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\Phi_{\\epsilon_V=1}\\simeq1.387175\\,M_{\\rm Pl}. \\end{equation}",
+   "line": 1426,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0069",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\Phi_{\\rm end}^{(H)}\\simeq0.986228\\,M_{\\rm Pl}, \\qquad \\epsilon_V(\\Phi_{\\rm end}^{(H)})\\simeq2.01657. \\end{equation}",
+   "line": 1432,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0070",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\Phi_c=\\frac{E_{\\rm th}}{\\sqrt{\\alpha}}. \\end{equation}",
+   "line": 1465,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0071",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\alpha\\simeq\\left(\\frac{E_{\\rm th}}{\\Phi_{\\rm end}}\\right)^2. \\end{equation}",
+   "line": 1471,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0072",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\frac{V(\\Phi_c)}{V_0}\\simeq0.01926493. \\end{equation}",
+   "line": 1489,
+   "section": "Introduction",
+   "status": "NOT TESTED",
+   "subsection": "UV perspective and effective field theory scope",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0073",
+   "label": "eq:fuelpot",
+   "labels": [
+    "eq:fuelpot"
+   ],
+   "latex": "\\begin{equation} V(\\Phi)=V_0\\!\\left(1-e^{-\\lambda_\\Phi\\Phi^2/M_{\\rm Pl}^2}\\right). \\label{eq:fuelpot} \\end{equation}",
+   "line": 1544,
+   "section": "Primordial consistency of the creation sector",
+   "status": "NOT TESTED",
+   "subsection": "Slow-roll analysis",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0074",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\epsilon_V=\\frac{M_{\\rm Pl}^2}{2} \\left(\\frac{V_{,\\Phi}}{V}\\right)^2,\\qquad \\eta_V=M_{\\rm Pl}^2\\frac{V_{,\\Phi\\Phi}}{V}. \\end{equation}",
+   "line": 1555,
+   "section": "Primordial consistency of the creation sector",
+   "status": "NOT TESTED",
+   "subsection": "Slow-roll analysis",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0075",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} n_s\\simeq1-6\\epsilon_V+2\\eta_V,\\qquad r\\simeq16\\epsilon_V. \\end{equation}",
+   "line": 1561,
+   "section": "Primordial consistency of the creation sector",
+   "status": "NOT TESTED",
+   "subsection": "Slow-roll analysis",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0076",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} f_{\\rm NL}^{\\rm local} =\\tfrac{5}{12}(1-n_s)\\sim0.017\\text{--}0.018,\\qquad f_{\\rm NL}^{\\rm equil}\\sim10^{-3}. \\end{equation}",
+   "line": 1575,
+   "section": "Primordial consistency of the creation sector",
+   "status": "NOT TESTED",
+   "subsection": "Non-Gaussianity",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0077",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} x\\equiv\\frac{\\Phi}{M_{\\rm Pl}},\\qquad X\\equiv\\frac{\\dot\\Phi}{\\sqrt{6}\\,H M_{\\rm Pl}},\\qquad \\epsilon_H=3X^2. \\end{equation}",
+   "line": 1591,
+   "section": "Primordial consistency of the creation sector",
+   "status": "NOT TESTED",
+   "subsection": "Exact-background consistency",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0078",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} \\frac{dx}{dN}&=\\sqrt{6}\\,X,\\\\[4pt] \\frac{dX}{dN}&=(1-X^2)\\! \\left(\\sqrt{\\tfrac{3}{2}}\\,s(x)-3X\\right), \\end{align}",
+   "line": 1598,
+   "section": "Primordial consistency of the creation sector",
+   "status": "NOT TESTED",
+   "subsection": "Exact-background consistency",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0079",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} A_s\\simeq\\frac{V_*}{24\\pi^2 M_{\\rm Pl}^4\\,\\epsilon_*}, \\end{equation}",
+   "line": 1672,
+   "section": "Primordial consistency of the creation sector",
+   "status": "NOT TESTED",
+   "subsection": "Primordial normalization and creation scale",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0080",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} V_0^{1/4}\\sim2\\times10^{15}\\text{--}1.3\\times10^{16}\\ {\\rm GeV}, \\qquad H_*\\sim10^{12}\\text{--}10^{13}\\ {\\rm GeV}. \\end{equation}",
+   "line": 1676,
+   "section": "Primordial consistency of the creation sector",
+   "status": "NOT TESTED",
+   "subsection": "Primordial normalization and creation scale",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0081",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} v_k''+\\left(k^2-\\frac{z''}{z}\\right)v_k=0, \\end{equation}",
+   "line": 1706,
+   "section": "Primordial consistency of the creation sector",
+   "status": "NOT TESTED",
+   "subsection": "Mukhanov--Sasaki mode-by-mode integration",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0082",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\frac{z''}{z}=a^2H^2\\left( 2-\\epsilon_1+\\frac32\\epsilon_2 -\\frac12\\epsilon_1\\epsilon_2 +\\frac14\\epsilon_2^2+\\frac12\\epsilon_2\\epsilon_3 \\right). \\end{equation}",
+   "line": 1713,
+   "section": "Primordial consistency of the creation sector",
+   "status": "NOT TESTED",
+   "subsection": "Mukhanov--Sasaki mode-by-mode integration",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0083",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\mathcal{P}_{\\mathcal{R}}(k) =\\frac{k^3}{2\\pi^2}|\\mathcal{R}_k|^2. \\end{equation}",
+   "line": 1731,
+   "section": "Primordial consistency of the creation sector",
+   "status": "NOT TESTED",
+   "subsection": "Mukhanov--Sasaki mode-by-mode integration",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0084",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\gamma(z) \\equiv \\frac{\\rho_{\\rm DE}(z)} {\\rho_{\\rm DM}(z)+\\rho_{\\rm DE}(z)}. \\end{equation}",
+   "line": 1793,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Dark-sector evolution function",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0085",
+   "label": "eq:gamma",
+   "labels": [
+    "eq:gamma"
+   ],
+   "latex": "\\begin{equation} \\gamma_{\\Lambda{\\rm CDM}}(z) =\\frac{1}{1+c(1+z)^3}, \\qquad c=\\frac{\\rho_{{\\rm DM},0}}{\\rho_{{\\rm DE},0}}. \\label{eq:gamma} \\end{equation}",
+   "line": 1804,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Dark-sector evolution function",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0086",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} f_{\\rm DE}(z) &=\\exp\\left[ 3\\int_0^z \\frac{1+w_{\\rm DE}(z')}{1+z'}\\,dz' \\right],\\\\ \\rho_{\\rm DE}(z) &=\\rho_{{\\rm DE},0}f_{\\rm DE}(z). \\end{aligned} \\end{equation}",
+   "line": 1815,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Dark-sector evolution function",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0087",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\gamma_{\\rm uncoupled}(z) =\\frac{1}{ 1+c(1+z)^3/f_{\\rm DE}(z) }. \\end{equation}",
+   "line": 1827,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Dark-sector evolution function",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0088",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} \\dot\\rho_{\\rm DM}+3H\\rho_{\\rm DM} &=Q_{\\rm DM},\\\\ \\dot\\rho_{\\rm DE} +3H(1+w_{\\rm DE})\\rho_{\\rm DE} &=Q_{\\rm DE},\\\\ Q_{\\rm DM}+Q_{\\rm DE}&=0. \\end{align}",
+   "line": 1837,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Dark-sector evolution function",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0089",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} Q_{\\rm DM} =2g_{\\rm DM}\\chi^2\\Phi_{\\rm res}\\dot\\Phi_{\\rm res}, \\qquad Q_{\\rm DE}=-Q_{\\rm DM}, \\end{equation}",
+   "line": 1848,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Dark-sector evolution function",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0090",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\gamma_{\\rm PTUM}(z) = \\frac{\\rho_{\\rm DE}(z)} {\\rho_{\\rm DM}(z)+\\rho_{\\rm DE}(z)}. \\end{equation}",
+   "line": 1857,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Dark-sector evolution function",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0091",
+   "label": "eq:tbl_dNfluid",
+   "labels": [
+    "eq:tbl_dNfluid"
+   ],
+   "latex": "\\begin{equation} \\frac{\\rho_\\psi}{\\rho_{\\rm rad}} \\label{eq:tbl_dNfluid} =\\frac{\\Delta N_{\\rm fluid}}{N_{\\rm eff}^{\\rm std}} \\sim3\\text{--}11\\% \\quad(0.10\\le\\Delta N_{\\rm fluid}\\le0.31), \\end{equation}",
+   "line": 1920,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Post-creation energy partition",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0092",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\nabla_\\mu T^{\\mu\\nu}_{\\rm total}=0, \\qquad T^{\\mu\\nu}_{\\rm total}=\\sum_i T_i^{\\mu\\nu}. \\end{equation}",
+   "line": 1942,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0093",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\dot\\rho_i+3H(\\rho_i+p_i)=Q_i^0, \\qquad \\sum_i Q_i^0=0, \\end{equation}",
+   "line": 1948,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0094",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\nabla_\\mu T_i^{\\mu\\nu}=Q_i^\\nu, \\qquad \\sum_i Q_i^\\nu=0. \\end{equation}",
+   "line": 1955,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0095",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} T^{\\mu\\nu}_{\\rm DM} &= \\partial^\\mu\\chi\\partial^\\nu\\chi - g^{\\mu\\nu}\\left[\\tfrac12(\\partial_\\rho\\chi)^2 + \\tfrac12 m_\\chi^2\\chi^2 + g_{\\rm DM}\\chi^2\\Phi_{\\rm res}^2\\right], \\\\ T^{\\mu\\nu}_{\\rm DE} &= \\partial^\\mu\\Phi_{\\rm res}\\partial^\\nu\\Phi_{\\rm",
+   "line": 1986,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0096",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} Q_{\\rm DM}^\\nu &= -2g_{\\rm DM}\\chi^2\\Phi_{\\rm res}\\partial^\\nu\\Phi_{\\rm res}, \\\\ Q_{\\rm DE}^\\nu &= +2g_{\\rm DM}\\chi^2\\Phi_{\\rm res}\\partial^\\nu\\Phi_{\\rm res}. \\end{align}",
+   "line": 1997,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0097",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} Q_{\\rm DM} &= +2g_{\\rm DM}\\chi^2\\Phi_{\\rm res}\\dot\\Phi_{\\rm res}, \\\\ Q_{\\rm DE} &= -2g_{\\rm DM}\\chi^2\\Phi_{\\rm res}\\dot\\Phi_{\\rm res}, \\end{align}",
+   "line": 2002,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0098",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} Q_{\\rm DM}^{0} =+2g_{\\rm DM}\\chi^2\\Phi_{\\rm res}\\dot\\Phi_{\\rm res}, \\qquad Q_{\\rm DE}^{0}=-Q_{\\rm DM}^{0}. \\end{equation}",
+   "line": 2014,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0099",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\langle Q_{\\rm DM}^{0}\\rangle_\\chi \\simeq 2g_{\\rm DM}\\Phi_{\\rm res}\\dot\\Phi_{\\rm res} \\langle\\chi^2\\rangle_\\chi, \\qquad \\rho_{\\rm DM}\\simeq m_\\chi^2 \\langle\\chi^2\\rangle_\\chi, \\end{equation}",
+   "line": 2021,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0100",
+   "label": "eq:dmde_transfer_ratio",
+   "labels": [
+    "eq:dmde_transfer_ratio"
+   ],
+   "latex": "\\begin{equation} \\frac{|\\langle Q_{\\rm DM}^{0}\\rangle_\\chi|} {H\\rho_{\\rm DM}} \\simeq \\frac{2g_{\\rm DM}|\\Phi_{\\rm res} \\dot\\Phi_{\\rm res}|}{H m_\\chi^2}. \\label{eq:dmde_transfer_ratio} \\end{equation}",
+   "line": 2032,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0101",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\frac{|\\langle Q_{\\rm DM}^{0}\\rangle_\\chi|} {H\\rho_{\\rm DM}} \\sim \\frac{2g_{\\rm DM}m_{\\rm res}\\Phi_{\\rm res}^{2}} {H m_\\chi^{2}}. \\end{equation}",
+   "line": 2043,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0102",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\mathcal{L}_{\\rm full} =\\mathcal{L}_{\\rm PTUM}^{(0)} +\\mathcal{L}_{\\rm SM}^{(0)} +\\mathcal{L}_{\\rm rh}, \\end{equation}",
+   "line": 2068,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0103",
+   "label": "eq:psi_full_reheating_eom",
+   "labels": [
+    "eq:psi_full_reheating_eom"
+   ],
+   "latex": "\\begin{equation} \\Box\\psi -m_\\psi^2\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi -\\lambda_\\psi\\psi^3 -g_{\\psi H}\\psi H^\\dagger H -\\frac{\\mathcal O_{\\rm SM}}{\\Lambda}=0. \\label{eq:psi_full_reheating_eom} \\end{equation}",
+   "line": 2095,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0104",
+   "label": "eq:higgs_full_reheating_eom",
+   "labels": [
+    "eq:higgs_full_reheating_eom"
+   ],
+   "latex": "\\begin{equation} D_\\mu D^\\mu H -\\frac{\\partial}{\\partial H^\\dagger} \\left(V_H+U_{{\\rm SM},Y}+U_Y+U_{\\psi H}\\right)=0, \\label{eq:higgs_full_reheating_eom} \\end{equation}",
+   "line": 2105,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0105",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} D_\\mu D^\\mu H+\\mu_H^2H -2\\lambda_H(H^\\dagger H)H\\\\ &-\\frac{g_{\\psi H}}{2}\\psi^2H =J_H. \\end{aligned} \\end{equation}",
+   "line": 2112,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0106",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} J_H \\equiv{}& \\frac{\\partial U_{{\\rm SM},Y}}{\\partial H^\\dagger}\\\\ &+\\frac{\\partial U_Y}{\\partial H^\\dagger}. \\end{aligned} \\end{equation}",
+   "line": 2121,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0107",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} \\mathcal{L}_{\\rm int}^{\\psi\\Phi} &= -\\frac{1}{2}\\alpha m_\\psi^2 \\frac{\\Phi^2}{E_{\\rm th}^2} \\psi^2, \\\\ \\mathcal{L}_{\\rm int}^{\\chi\\Phi_{\\rm res}} &= -g_{\\rm DM} \\chi^2 \\Phi_{\\rm res}^2, \\\\ \\mathcal{L}_{\\rm rh} &= -\\frac{\\psi}{\\Lambda}\\mathcal{O}_",
+   "line": 2137,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0108",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} \\mathcal{O}_{\\rm SM}={}& \\bar Q_L C_d H d_R +\\bar Q_L C_u\\widetilde H u_R +\\bar L_L C_e H e_R+\\mathrm{h.c.}, \\\\ \\mathcal{L}_{\\psi{\\rm SM}}^{(5)} ={}&-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}, \\end{align}",
+   "line": 2148,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0109",
+   "label": "eq:ptum_broken_phase_scalar_pseudoscalar",
+   "labels": [
+    "eq:ptum_broken_phase_scalar_pseudoscalar"
+   ],
+   "latex": "\\begin{equation} \\begin{aligned} \\mathcal{L}_{\\psi f} &=-\\psi\\bar f\\left(y^S_{\\psi f} +i y^P_{\\psi f}\\gamma_5\\right)f,\\\\ y^S_{\\psi f}&=\\frac{c^S_{fi}v}{\\sqrt{2}\\Lambda},\\\\ y^P_{\\psi f}&=\\frac{c^P_{fi}v}{\\sqrt{2}\\Lambda}. \\end{aligned} \\label{eq:ptum_broken_pha",
+   "line": 2161,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0110",
+   "label": "eq:sm_representations",
+   "labels": [
+    "eq:sm_representations"
+   ],
+   "latex": "\\begin{equation} \\begin{array}{c|ccc} \\text{field} & SU(3)_c & SU(2)_L & Y\\\\ \\hline Q_L & \\mathbf 3 & \\mathbf 2 & 1/6\\\\ u_R & \\mathbf 3 & \\mathbf 1 & 2/3\\\\ d_R & \\mathbf 3 & \\mathbf 1 & -1/3\\\\ L_L & \\mathbf 1 & \\mathbf 2 & -1/2\\\\ e_R & \\mathbf 1 & \\mathbf 1 & ",
+   "line": 2198,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0111",
+   "label": "eq:sm_spinor_derivative",
+   "labels": [
+    "eq:sm_spinor_derivative"
+   ],
+   "latex": "\\begin{equation} \\begin{split} \\mathscr D_\\mu f =\\Bigl(&\\partial_\\mu-\\frac14\\omega_{\\mu ab}\\gamma^{ab} -i g_s G_\\mu^A T^A\\\\ &-i g W_\\mu^I t^I-i g'Y_f B_\\mu\\Bigr)f, \\end{split} \\label{eq:sm_spinor_derivative} \\end{equation}",
+   "line": 2223,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0112",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} D_\\mu H = \\left(\\partial_\\mu-i g W_\\mu^I\\frac{\\tau^I}{2} -i\\frac{g'}{2}B_\\mu\\right)H . \\end{equation}",
+   "line": 2234,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0113",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} G_{\\mu\\nu}^A&=2\\partial_{[\\mu}G_{\\nu]}^A +g_s f^{ABC}G_\\mu^B G_\\nu^C,\\nonumber\\\\ W_{\\mu\\nu}^I&=2\\partial_{[\\mu}W_{\\nu]}^I +g\\epsilon^{IJK}W_\\mu^J W_\\nu^K,\\qquad B_{\\mu\\nu}=2\\partial_{[\\mu}B_{\\nu]} . \\end{align}",
+   "line": 2240,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0114",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\widetilde H=i\\tau^2H^*,\\qquad V_H(H)=-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2, \\end{equation}",
+   "line": 2248,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0115",
+   "label": "eq:sm_yukawa_potential",
+   "labels": [
+    "eq:sm_yukawa_potential"
+   ],
+   "latex": "\\begin{equation} U_{{\\rm SM},Y}= \\bar Q_LY_dHd_R+\\bar Q_LY_u\\widetilde H u_R +\\bar L_LY_eHe_R+\\mathrm{h.c.}, \\label{eq:sm_yukawa_potential} \\end{equation}",
+   "line": 2254,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0116",
+   "label": "eq:sm_curved_action",
+   "labels": [
+    "eq:sm_curved_action"
+   ],
+   "latex": "\\begin{align} \\mathcal L_{\\rm SM}^{(0)}={}& -\\frac14G_{\\mu\\nu}^AG_A^{\\mu\\nu} -\\frac14W_{\\mu\\nu}^IW_I^{\\mu\\nu} -\\frac14B_{\\mu\\nu}B^{\\mu\\nu}\\nonumber\\\\ &-(D_\\mu H)^\\dagger D^\\mu H-V_H(H)\\nonumber\\\\ &+\\frac{i}{2}\\sum_{\\text{generations},\\,f} \\bar f\\gamma^\\mu\\over",
+   "line": 2262,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0117",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} S_{\\rm matter}&=\\int d^4x\\sqrt{-g}\\, \\left[ \\mathcal L_{\\rm PTUM}^{(0)} +\\mathcal L_{\\rm SM}^{(0)} -U_Y-U_{\\psi H} \\right],\\nonumber\\\\ S_{\\rm tot}&=S_{\\rm EH}+S_{\\rm matter}. \\end{align}",
+   "line": 2283,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0118",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} Y(\\bar Q_L H d_R)&=-\\tfrac16+\\tfrac12-\\tfrac13=0,\\nonumber\\\\ Y(\\bar Q_L\\widetilde H u_R)&=-\\tfrac16-\\tfrac12+\\tfrac23=0,\\nonumber\\\\ Y(\\bar L_L H e_R)&=+\\tfrac12+\\tfrac12-1=0. \\end{align}",
+   "line": 2304,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0119",
+   "label": "eq:sm_gauge_anomaly_cancellation",
+   "labels": [
+    "eq:sm_gauge_anomaly_cancellation"
+   ],
+   "latex": "\\begin{align} \\mathcal A_{SU(3)^3} &=2-1-1=0,\\nonumber\\\\ \\mathcal A_{SU(3)^2U(1)_Y} &=2\\left(\\frac16\\right)\\frac12 -\\frac23\\frac12+\\frac13\\frac12=0,\\nonumber\\\\ \\mathcal A_{SU(2)^2U(1)_Y} &=3\\left(\\frac16\\right)\\frac12 -\\frac12\\frac12=0,\\nonumber\\\\ \\mathcal A_{",
+   "line": 2320,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0120",
+   "label": "eq:sm_hilbert_tensor",
+   "labels": [
+    "eq:sm_hilbert_tensor"
+   ],
+   "latex": "\\begin{align} T_{\\rm gauge}^{\\mu\\nu}={}& \\sum_A\\left(G^{A\\mu\\rho}G^{A\\nu}{}_\\rho -\\tfrac14g^{\\mu\\nu}G_{\\rho\\sigma}^AG_A^{\\rho\\sigma}\\right) \\nonumber\\\\ &+\\sum_I\\left(W^{I\\mu\\rho}W^{I\\nu}{}_\\rho -\\tfrac14g^{\\mu\\nu}W_{\\rho\\sigma}^IW_I^{\\rho\\sigma}\\right) \\nonumb",
+   "line": 2366,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0121",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} i\\gamma^\\mu\\mathscr D_\\mu f =\\frac{\\partial U_{\\rm tot,Y}}{\\partial\\bar f}, \\qquad -i(\\mathscr D_\\mu\\bar f)\\gamma^\\mu =\\frac{\\partial U_{\\rm tot,Y}}{\\partial f}. \\end{equation}",
+   "line": 2406,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0122",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} \\mathcal K_f &=\\frac12\\sum_f\\left[ \\bar f\\frac{\\partial U_{\\rm tot,Y}}{\\partial\\bar f} +\\frac{\\partial U_{\\rm tot,Y}}{\\partial f}f \\right]\\nonumber\\\\ &=U_{{\\rm SM},Y}+U_Y, \\end{align}",
+   "line": 2415,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0123",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} T_{f,0}^{\\mu\\nu} =T_{f,\\mathrm{kin}}^{\\mu\\nu}+g^{\\mu\\nu}U_Y. \\end{equation}",
+   "line": 2428,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0124",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} T_{\\rm SM}^{\\mu\\nu} =T_{\\rm gauge}^{\\mu\\nu}+T_H^{\\mu\\nu} +T_{f,\\mathrm{kin}}^{\\mu\\nu} \\qquad\\text{(on shell)}. \\end{equation}",
+   "line": 2435,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0125",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\Gamma_{\\psi\\to f\\bar f}= \\frac{N_c|y_{\\psi f}^{\\rm eff}|^2m_{\\rm osc}}{8\\pi} \\left(1-\\frac{4m_f^2}{m_{\\rm osc}^2}\\right)^{3/2}. \\end{equation}",
+   "line": 2457,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0126",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} T_\\Phi^{\\mu\\nu} &=\\nabla^\\mu\\Phi\\nabla^\\nu\\Phi -g^{\\mu\\nu}\\left[\\frac12(\\nabla\\Phi)^2+V_{\\rm eff}(\\Phi)\\right], \\\\ T_\\psi^{\\mu\\nu} &=\\nabla^\\mu\\psi\\nabla^\\nu\\psi -g^{\\mu\\nu}\\left[\\frac12(\\nabla\\psi)^2 +V_\\psi^{(0)}+U_{\\Phi\\psi}+U_{\\psi H}\\right].",
+   "line": 2489,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0127",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} V_{\\min}(\\Phi)&= -\\frac{\\left[\\max(-m_{\\rm eff}^2(\\Phi),0)\\right]^2} {4\\lambda_\\psi},\\nonumber\\\\ V_{\\rm exc}(\\Phi,\\psi)&=V_\\psi(\\Phi,\\psi)-V_{\\min}(\\Phi)\\ge0. \\end{align}",
+   "line": 2522,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0128",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} T_{\\psi,\\rm exc}^{\\mu\\nu} =T_\\psi^{\\mu\\nu}+g^{\\mu\\nu}V_{\\min}, \\qquad T_{\\Phi,\\rm split}^{\\mu\\nu} =T_\\Phi^{\\mu\\nu}-g^{\\mu\\nu}V_{\\min}. \\end{equation}",
+   "line": 2529,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0129",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} Q_{\\psi,\\rm exc}^{\\nu} =Q_\\psi^\\nu+\\nabla^\\nu V_{\\min}, \\qquad Q_{\\Phi,\\rm split}^{\\nu} =Q_\\Phi^\\nu-\\nabla^\\nu V_{\\min}. \\end{equation}",
+   "line": 2539,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0130",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} Q_\\psi^\\nu &= -\\alpha m_\\psi^2 \\frac{\\Phi}{E_{\\rm th}^2} \\psi^2 \\partial^\\nu\\Phi + \\frac{\\mathcal{O}_{\\rm SM}}{\\Lambda}\\nabla^\\nu\\psi\\nonumber\\\\ &\\quad - \\frac{g_{\\psi H}}{2}\\psi^2 \\left[H^\\dagger D^\\nu H+(D^\\nu H)^\\dagger H\\right], \\\\ Q_\\Phi^\\nu",
+   "line": 2564,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0131",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} Q_\\psi^0=+\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2} \\Phi\\psi^2\\dot\\Phi,\\qquad Q_\\Phi^0=-\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2} \\Phi\\psi^2\\dot\\Phi. \\end{equation}",
+   "line": 2583,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0132",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} Q_{\\rm DM}^0=+2g_{\\rm DM}\\chi^2\\Phi_{\\rm res} \\dot\\Phi_{\\rm res},\\qquad Q_{\\rm DE}^0=-2g_{\\rm DM}\\chi^2\\Phi_{\\rm res} \\dot\\Phi_{\\rm res}. \\end{equation}",
+   "line": 2595,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0133",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} Q_{\\psi,Y}^{\\nu} =+y_\\psi\\bar f f\\,\\nabla^\\nu\\psi,\\qquad Q_{{\\rm toy},Y}^{\\nu} =-y_\\psi\\bar f f\\,\\nabla^\\nu\\psi. \\end{equation}",
+   "line": 2613,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0134",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} Q_{\\psi,{\\rm toy}}^\\nu &=-\\frac{\\partial U_{\\rm toy}}{\\partial\\varphi_{\\rm toy}} \\nabla^\\nu\\varphi_{\\rm toy}\\nonumber\\\\ &=-g_{\\rm toy}\\psi^2\\varphi_{\\rm toy} \\nabla^\\nu\\varphi_{\\rm toy},\\qquad Q_{{\\rm toy},{\\rm toy}}^\\nu=-Q_{\\psi,{\\rm toy}}^\\nu. ",
+   "line": 2633,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0135",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} Q_{\\psi,Y}^0&=-\\frac{\\mathcal O_{\\rm SM}}{\\Lambda}\\dot\\psi, & Q_{{\\rm SM},Y}^0&=+\\frac{\\mathcal O_{\\rm SM}}{\\Lambda}\\dot\\psi, \\\\ Q_{\\psi,H}^0&=+\\frac{g_{\\psi H}}{2}\\psi^2 \\frac{d}{dt}(H^\\dagger H),\\nonumber\\\\ Q_{{\\rm SM},H}^0&=-\\frac{g_{\\psi H}}{",
+   "line": 2650,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0136",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\sum_i Q_i^\\nu=0, \\end{equation}",
+   "line": 2667,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0137",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} Q_\\psi^0 \\simeq -Q_\\Phi^0 \\simeq +\\alpha m_\\psi^2\\frac{\\Phi_c}{E_{\\rm th}^2} \\psi^2\\dot\\Phi. \\end{equation}",
+   "line": 2681,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0138",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} Q_{\\rm SM}\\simeq -Q_\\psi\\simeq\\Gamma_\\psi\\rho_{\\psi,\\rm exc}. \\end{equation}",
+   "line": 2701,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0139",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} Q_{\\rm DM} \\approx -Q_{\\rm DE} \\approx 2g_{\\rm DM}\\chi^2\\Phi_{\\rm res}\\dot\\Phi_{\\rm res}. \\end{equation}",
+   "line": 2708,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0140",
+   "label": "eq:ptum_broken_phase_decay_width",
+   "labels": [
+    "eq:ptum_broken_phase_decay_width"
+   ],
+   "latex": "\\begin{equation} \\Gamma_{\\psi\\to f\\bar f}= \\frac{N_c m_{\\rm osc}}{8\\pi} \\left[(y^S_{\\psi f})^2\\beta_f^3 +(y^P_{\\psi f})^2\\beta_f\\right]. \\label{eq:ptum_broken_phase_decay_width} \\end{equation}",
+   "line": 2731,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0141",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} \\sum|\\mathcal M|^2 &=\\frac{|C_f|^2s}{\\Lambda^2},\\\\ \\frac{d\\Phi_3}{ds} &=\\frac{m_{\\rm osc}^2-s}{128\\pi^3m_{\\rm osc}^2}, \\qquad 0\\leq s\\leq m_{\\rm osc}^2. \\end{aligned} \\end{equation}",
+   "line": 2750,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0142",
+   "label": "eq:ptum_unbroken_phase_three_body_width",
+   "labels": [
+    "eq:ptum_unbroken_phase_three_body_width"
+   ],
+   "latex": "\\begin{equation} \\begin{aligned} \\Gamma_{3,\\,\\mathrm{one\\ channel}} &=\\frac{|C_f|^2m_{\\rm osc}^3} {1536\\pi^3\\Lambda^2},\\\\ \\Gamma_{3,\\,\\mathrm{total}} &=N_{\\rm ch}\\Gamma_{3,\\,\\mathrm{one\\ channel}}. \\end{aligned} \\label{eq:ptum_unbroken_phase_three_body_width} ",
+   "line": 2761,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0143",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} T_{\\rm rh}\\simeq \\left(\\frac{90}{\\pi^2g_*}\\right)^{1/4} \\sqrt{\\Gamma_\\psi M_{\\rm Pl}}, \\qquad H(T_{\\rm rh})=\\Gamma_\\psi. \\end{equation}",
+   "line": 2813,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0144",
+   "label": "eq:ptum_continuous_reheating_boltzmann",
+   "labels": [
+    "eq:ptum_continuous_reheating_boltzmann"
+   ],
+   "latex": "\\begin{equation} \\begin{aligned} \\frac{d\\rho_c}{dN} &=-3(1+w_c)\\rho_c-\\frac{\\Gamma}{H}\\rho_c,\\\\ \\frac{d\\rho_r}{dN} &=-4\\rho_r+\\frac{\\Gamma}{H}\\rho_c,\\\\ H^2&=\\frac{\\rho_c+\\rho_r}{3\\bar M_{\\rm Pl}^2}. \\end{aligned} \\label{eq:ptum_continuous_reheating_boltzmann} ",
+   "line": 2836,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0145",
+   "label": "eq:ptum_continuous_reheating_entropy",
+   "labels": [
+    "eq:ptum_continuous_reheating_entropy"
+   ],
+   "latex": "\\begin{equation} \\begin{aligned} T(N)&=\\left(\\frac{30\\rho_r(N)}{\\pi^2g_*}\\right)^{1/4},\\\\ S_{\\rm com}(N)&=a^3\\frac{2\\pi^2}{45}g_*T^3. \\end{aligned} \\label{eq:ptum_continuous_reheating_entropy} \\end{equation}",
+   "line": 2848,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0146",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\frac{T_{\\rm continuous}(H=\\Gamma)} {T_{\\rm sudden}(H=\\Gamma)} =\\Omega_r^{1/4}, \\end{equation}",
+   "line": 2864,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0147",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} V(\\Phi_c)/V_0\\simeq0.01926493. \\end{equation}",
+   "line": 2889,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0148",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} K_{\\rm end}/V_0\\simeq0.00963246,\\qquad \\rho_{\\rm end}/V_0\\simeq0.02889739. \\end{equation}",
+   "line": 2896,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0149",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} s_{\\rm rh}=\\frac{2\\pi^2}{45}g_{*s}T_{\\rm rh}^3, \\qquad \\rho_{\\rm rad}=\\frac{\\pi^2}{30}g_*T_{\\rm rh}^4 \\simeq\\rho_{\\rm end}. \\end{equation}",
+   "line": 2907,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0150",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} T_{\\rm rh}^{\\rm ideal} &\\simeq \\left(\\frac{30\\rho_{\\rm end}}{\\pi^2g_*}\\right)^{1/4} \\nonumber\\\\ &\\simeq1.72\\times10^{15}\\,\\mathrm{GeV} \\left(\\frac{V_0^{1/4}}{10^{16}\\,\\mathrm{GeV}}\\right) \\nonumber\\\\ &\\quad\\times \\left(\\frac{g_*}{100}\\right)^{-1/",
+   "line": 2914,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0151",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} S_{\\rm com}=s a^3. \\end{equation}",
+   "line": 2934,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0152",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\frac{a_{\\rm end}}{a_{\\rm start}} =\\exp\\!\\left(\\int_{t_{\\rm start}}^{t_{\\rm end}}H(t)\\,dt\\right). \\end{equation}",
+   "line": 2949,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Energy-momentum conservation and inter-sector transfer",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0153",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\Delta N_{\\rm fluid} =\\frac{\\rho_{\\rm pfd}} {\\tfrac{7}{8}\\!\\left(\\tfrac{4}{11}\\right)^{4/3}\\!\\rho_\\gamma}. \\end{equation}",
+   "line": 2996,
+   "section": "Late-time dark sector viability",
+   "status": "NOT TESTED",
+   "subsection": "Proxy-fluid dark radiation",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0154",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} \\dot\\delta_{\\rm pfd} &=-\\tfrac{4}{3}\\!\\left(\\theta_{\\rm pfd}+\\tfrac{\\dot h}{2}\\right), \\\\[4pt] \\dot\\theta_{\\rm pfd} &=\\tfrac{k^2}{4}\\delta_{\\rm pfd}. \\end{align}",
+   "line": 3014,
+   "section": "Perturbations and numerical implementation",
+   "status": "NOT TESTED",
+   "subsection": "Proxy-fluid dark radiation",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0155",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} T_{\\mu\\nu}^{(\\psi)} =\\partial_\\mu\\psi\\,\\partial_\\nu\\psi -g_{\\mu\\nu}\\Bigl[\\tfrac12(\\partial_\\rho\\psi)^{2} -V(\\psi)\\Bigr]. \\end{equation}",
+   "line": 3038,
+   "section": "Perturbations and numerical implementation",
+   "status": "NOT TESTED",
+   "subsection": "Proxy-fluid dark radiation: origin of $\\sigma_\\psi=0$",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0156",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\sigma_\\psi \\equiv \\frac{\\rho_\\psi-p_\\psi-2p_\\perp}{\\rho_\\psi+p_\\psi}=0\\,, \\end{equation}",
+   "line": 3055,
+   "section": "Perturbations and numerical implementation",
+   "status": "NOT TESTED",
+   "subsection": "Proxy-fluid dark radiation: origin of $\\sigma_\\psi=0$",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0157",
+   "label": "eq:delta_pfd_main",
+   "labels": [
+    "eq:delta_pfd_main",
+    "eq:theta_pfd_main"
+   ],
+   "latex": "\\begin{align} \\dot\\delta_\\psi &=-\\frac{4}{3}\\Bigl(\\theta_\\psi+\\frac{\\dot h}{2}\\Bigr)\\,, \\label{eq:delta_pfd_main}\\\\[4pt] \\dot\\theta_\\psi &=\\frac{k^2}{4}\\,\\delta_\\psi\\,. \\label{eq:theta_pfd_main} \\end{align}",
+   "line": 3078,
+   "section": "Perturbations and numerical implementation",
+   "status": "NOT TESTED",
+   "subsection": "Proxy-fluid dark radiation: origin of $\\sigma_\\psi=0$",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0158",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} \\frac{\\Delta C_L^{\\phi\\phi}}{C_L^{\\phi\\phi}} &\\simeq -1.46\\%\\quad(\\Delta N=0.10),\\\\ &\\simeq -4.67\\%\\quad(\\Delta N=0.31). \\end{aligned} \\end{equation}",
+   "line": 3186,
+   "section": "Cosmological signatures",
+   "status": "NOT TESTED",
+   "subsection": "Lensing potential",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0159",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{split} \\delta\\phi_{\\rm peak} &\\approx 0.19\\pi\\,R_{\\rm extra}, \\\\ R_{\\rm extra} &=\\frac{\\Delta N_{\\rm fluid}\\,\\tfrac{7}{8} \\!\\left(\\tfrac{4}{11}\\right)^{4/3}} {\\sum_i\\Omega_{i,{\\rm rad}}}, \\end{split} \\end{equation}",
+   "line": 3215,
+   "section": "Cosmological signatures",
+   "status": "NOT TESTED",
+   "subsection": "Fluid versus free-streaming dark radiation",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0160",
+   "label": "eq:bound",
+   "labels": [
+    "eq:bound"
+   ],
+   "latex": "\\begin{align} \\omega_b &= 0.02244^{+0.00014}_{-0.00016},\\\\ \\omega_{\\rm cdm} &= 0.1222^{+0.0013}_{-0.0023},\\\\ H_0 &= 68.64^{+0.55}_{-0.87}\\ {\\rm km\\,s^{-1}\\,Mpc^{-1}},\\\\ n_s &= 0.9639\\pm0.0036,\\\\ \\tau_{\\rm reio} &= 0.0529\\pm0.0071,\\\\ \\Delta N_{\\rm fluid} &< 0.3",
+   "line": 3370,
+   "section": "Bayesian constraints and model comparison",
+   "status": "NOT TESTED",
+   "subsection": "Posterior constraints",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0161",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} \\omega_b &= 0.02235\\pm0.00013,\\\\ \\omega_{\\rm cdm} &= 0.12004\\pm0.00087,\\\\ H_0 &= 67.85\\pm0.39\\ {\\rm km\\,s^{-1}\\,Mpc^{-1}},\\\\ n_s &= 0.9635\\pm0.0037,\\\\ \\tau_{\\rm reio} &= 0.0533^{+0.0065}_{-0.0075}. \\end{align}",
+   "line": 3380,
+   "section": "Bayesian constraints and model comparison",
+   "status": "NOT TESTED",
+   "subsection": "Posterior constraints",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0162",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\Delta\\chi^2_{\\rm sampled}=+0.26,\\qquad \\Delta{\\rm AIC}=\\Delta\\chi^2_{\\rm sampled}+2=2.26 . \\end{equation}",
+   "line": 3506,
+   "section": "Bayesian constraints and model comparison",
+   "status": "NOT TESTED",
+   "subsection": "Model comparison",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0163",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} S_{ij} = 3(\\zeta_i - \\zeta_j) = \\frac{\\delta\\rho_i}{\\rho_i+p_i} - \\frac{\\delta\\rho_j}{\\rho_j+p_j}, \\end{equation}",
+   "line": 3668,
+   "section": "Stability and consistency tests",
+   "status": "NOT TESTED",
+   "subsection": "Isocurvature constraints",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0164",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\beta_{\\rm iso} \\equiv \\frac{P_{S}}{P_{\\zeta}+P_{S}} \\sim \\epsilon^2 \\sim 10^{-12}\\text{--}10^{-6}, \\end{equation}",
+   "line": 3687,
+   "section": "Stability and consistency tests",
+   "status": "NOT TESTED",
+   "subsection": "Isocurvature constraints",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0165",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} T_\\psi(k) = \\frac{\\delta_\\psi(k,\\eta_0)}{\\zeta(k)}, \\qquad T_\\nu(k) = \\frac{\\delta_\\nu(k,\\eta_0)}{\\zeta(k)}. \\end{equation}",
+   "line": 3723,
+   "section": "Stability and consistency tests",
+   "status": "NOT TESTED",
+   "subsection": "Isocurvature constraints",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0166",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} \\beta_{\\rm iso}^{\\rm CDM} &< 1.2 \\times 10^{-3}, \\\\ \\beta_{\\rm iso}^{\\nu} &< 8.5 \\times 10^{-3}, \\\\ \\beta_{\\rm iso}^{\\psi} &< 3.1 \\times 10^{-4}, \\\\ \\beta_{\\rm iso}^{\\chi} &< 2.7 \\times 10^{-5}. \\end{align}",
+   "line": 3740,
+   "section": "Stability and consistency tests",
+   "status": "NOT TESTED",
+   "subsection": "Isocurvature constraints",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0167",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} H_* \\ll \\Lambda_{\\rm EFT} \\ll M_{\\rm Pl}. \\end{equation}",
+   "line": 3782,
+   "section": "Stability and consistency tests",
+   "status": "NOT TESTED",
+   "subsection": "EFT validity",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0168",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} H_0 \\ll H_*, \\qquad m_\\Phi, m_\\psi, m_\\chi \\ll V_0^{1/4} \\ll M_{\\rm Pl}. \\end{equation}",
+   "line": 3795,
+   "section": "Stability and consistency tests",
+   "status": "NOT TESTED",
+   "subsection": "EFT validity",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0169",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} \\mathcal{L}_{\\rm kin} &= \\tfrac{1}{2}(\\partial_\\mu\\Phi)^2 +\\tfrac{1}{2}(\\partial_\\mu\\psi)^2 +\\tfrac{1}{2}(\\partial_\\mu\\chi)^2 +\\tfrac{1}{2}(\\partial_\\mu\\Phi_{\\rm res})^2. \\end{align}",
+   "line": 3815,
+   "section": "Stability and consistency tests",
+   "status": "NOT TESTED",
+   "subsection": "EFT validity",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0170",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} H_*,m_i<\\Lambda_{\\rm EFT}<M_{\\rm Pl} \\end{equation}",
+   "line": 3877,
+   "section": "Stability and consistency tests",
+   "status": "NOT TESTED",
+   "subsection": "EFT validity",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0171",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{split} {\\rm Cov}(C_\\ell^{XY}, C_\\ell^{WZ}) &= \\frac{1}{(2\\ell+1)f_{\\rm sky}} \\\\ &\\qquad \\times \\left(\\tilde C_\\ell^{XW}\\tilde C_\\ell^{YZ} + \\tilde C_\\ell^{XZ}\\tilde C_\\ell^{YW}\\right), \\end{split} \\end{equation}",
+   "line": 3967,
+   "section": "Observational forecasts",
+   "status": "NOT TESTED",
+   "subsection": "EFT validity",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0172",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} F_{\\alpha\\beta} = \\sum_\\ell \\frac{\\partial C_\\ell}{\\partial\\theta_\\alpha} {\\rm Cov}^{-1}(C_\\ell, C_\\ell) \\frac{\\partial C_\\ell}{\\partial\\theta_\\beta}, \\end{equation}",
+   "line": 3999,
+   "section": "Observational forecasts",
+   "status": "NOT TESTED",
+   "subsection": "EFT validity",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0173",
+   "label": null,
+   "labels": [],
+   "latex": " \\begin{equation} ds^2 \\approx -dt^2 + e^{2H_* t}d\\mathbf{x}^2. \\end{equation}",
+   "line": 4323,
+   "section": "Discussion",
+   "status": "NOT TESTED",
+   "subsection": "PTUM research programme: open questions and future directions",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0174",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} m_{\\chi,\\rm eff}^2(t) = m_\\chi^2 + 2g_{\\rm DM}\\Phi_{\\rm res}^2(t), \\end{equation}",
+   "line": 4409,
+   "section": "Discussion",
+   "status": "NOT TESTED",
+   "subsection": "PTUM research programme: open questions and future directions",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0175",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\frac{d^2X_k}{dz^2}+[A_k-2q\\cos(2z)]X_k=0, \\qquad z=\\omega_{\\rm res}t, \\end{equation}",
+   "line": 4421,
+   "section": "Discussion",
+   "status": "NOT TESTED",
+   "subsection": "PTUM research programme: open questions and future directions",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0176",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} q&=-\\frac{g_{\\rm DM}\\mathcal{A}_{\\rm res}^2} {2\\omega_{\\rm res}^2},\\nonumber\\\\ A_k&=\\frac{1}{\\omega_{\\rm res}^2} \\left[ \\frac{k^2}{a^2}+m_\\chi^2+g_{\\rm DM}\\mathcal{A}_{\\rm res}^2 -\\frac{3}{2}\\dot H-\\frac{9}{4}H^2 \\right]. \\end{align}",
+   "line": 4426,
+   "section": "Discussion",
+   "status": "NOT TESTED",
+   "subsection": "PTUM research programme: open questions and future directions",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0177",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\sqrt{\\frac{k^2}{a^2}+m_\\chi^2+ g_{\\rm DM}\\mathcal A_{\\rm res}^2} \\simeq\\omega_{\\rm res}. \\end{equation}",
+   "line": 4439,
+   "section": "Discussion",
+   "status": "NOT TESTED",
+   "subsection": "PTUM research programme: open questions and future directions",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0178",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\ddot\\chi_k + 3H\\dot\\chi_k + \\left(\\frac{k^2}{a^2}+m_\\chi^2+ 2g_{\\rm DM}\\Phi_{\\rm res}^2(t)\\right)\\chi_k=0. \\end{equation}",
+   "line": 4449,
+   "section": "Discussion",
+   "status": "NOT TESTED",
+   "subsection": "PTUM research programme: open questions and future directions",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0179",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\ddot X_k+\\left[\\frac{k^2}{a^2}+m_\\chi^2+ 2g_{\\rm DM}\\Phi_{\\rm res}^2 -\\frac{3}{2}\\dot H-\\frac{9}{4}H^2\\right]X_k=0. \\end{equation}",
+   "line": 4455,
+   "section": "Discussion",
+   "status": "NOT TESTED",
+   "subsection": "PTUM research programme: open questions and future directions",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0180",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\chi_k(t) \\propto \\exp(\\mu_k^{(t)} t), \\qquad \\mu_k^{(t)}=\\omega_{\\rm res}\\mu_k^{(z)}. \\end{equation}",
+   "line": 4465,
+   "section": "Discussion",
+   "status": "NOT TESTED",
+   "subsection": "PTUM research programme: open questions and future directions",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0181",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} n_k(N_{\\rm osc})\\propto \\exp\\!\\left(2\\pi\\mu_k^{(z)}N_{\\rm osc}\\right), \\end{equation}",
+   "line": 4478,
+   "section": "Discussion",
+   "status": "NOT TESTED",
+   "subsection": "PTUM research programme: open questions and future directions",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0182",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} n_\\chi^{\\rm com}(t) &=\\frac{1}{2\\pi^2}\\int_0^\\infty dk\\,k^2 n_k(t),\\\\ n_\\chi^{\\rm phys}(t)&=\\frac{n_\\chi^{\\rm com}(t)}{a^3(t)}. \\end{aligned} \\end{equation}",
+   "line": 4565,
+   "section": "Discussion",
+   "status": "NOT TESTED",
+   "subsection": "PTUM research programme: open questions and future directions",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0183",
+   "label": "eq:rho_pfd_app",
+   "labels": [
+    "eq:rho_pfd_app"
+   ],
+   "latex": "\\begin{equation} \\rho_\\psi = \\frac{7}{8}\\left(\\frac{4}{11}\\right)^{4/3} \\Delta N_{\\rm fluid}\\,\\rho_\\gamma\\,, \\label{eq:rho_pfd_app} \\end{equation}",
+   "line": 4834,
+   "section": "CLASS implementation details",
+   "status": "NOT TESTED",
+   "subsection": "Background module",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0184",
+   "label": "eq:pfd_pert_app",
+   "labels": [
+    "eq:pfd_pert_app"
+   ],
+   "latex": "\\begin{equation} c_s^2 = \\tfrac{1}{3}\\,,\\qquad \\sigma_\\psi = 0\\,, \\label{eq:pfd_pert_app} \\end{equation}",
+   "line": 4848,
+   "section": "CLASS implementation details",
+   "status": "NOT TESTED",
+   "subsection": "Perturbation module",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0185",
+   "label": "eq:delta_pfd_app",
+   "labels": [
+    "eq:delta_pfd_app",
+    "eq:theta_pfd_app"
+   ],
+   "latex": "\\begin{align} \\dot{\\delta}_\\psi &= -\\tfrac{4}{3}\\bigl(\\theta_\\psi+\\tfrac{\\dot{h}}{2}\\bigr)\\,, \\label{eq:delta_pfd_app}\\\\[4pt] \\dot{\\theta}_\\psi &= \\tfrac{k^2}{4}\\,\\delta_\\psi\\,, \\label{eq:theta_pfd_app} \\end{align}",
+   "line": 4857,
+   "section": "CLASS implementation details",
+   "status": "NOT TESTED",
+   "subsection": "Perturbation module",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0186",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\delta_\\psi^{(\\rm ini)} = \\delta_\\gamma^{(\\rm ini)}\\,, \\qquad \\theta_\\psi^{(\\rm ini)} = \\theta_\\gamma^{(\\rm ini)}\\,. \\end{equation}",
+   "line": 4874,
+   "section": "CLASS implementation details",
+   "status": "NOT TESTED",
+   "subsection": "State-vector layout",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0187",
+   "label": "eq:ptum_lattice_psi",
+   "labels": [
+    "eq:ptum_lattice_psi",
+    "eq:ptum_lattice_phi"
+   ],
+   "latex": "\\begin{align} \\ddot\\psi+3H\\dot\\psi-\\frac{\\nabla^2\\psi}{a^2} +m_{\\rm eff}^2(\\Phi)\\psi+\\lambda_\\psi\\psi^3&=0, \\label{eq:ptum_lattice_psi}\\\\ \\ddot\\Phi+3H\\dot\\Phi+V_{{\\rm eff},\\Phi} +\\frac12\\partial_\\Phi m_{\\rm eff}^2(\\Phi) \\langle\\psi^2\\rangle_V&=0. \\label{eq:ptu",
+   "line": 5175,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0188",
+   "label": "eq:ptum_lattice_friedmann",
+   "labels": [
+    "eq:ptum_lattice_friedmann"
+   ],
+   "latex": "\\begin{equation} \\begin{aligned} 3M_{\\rm Pl}^2H^2 &=\\frac12\\dot\\Phi^2+V_{\\rm eff}(\\Phi)\\\\ &\\quad+\\left\\langle \\frac12\\dot\\psi^2+\\frac{|\\nabla\\psi|^2}{2a^2}\\right.\\\\ &\\qquad\\left.+\\frac12m_{\\rm eff}^2(\\Phi)\\psi^2 +\\frac{\\lambda_\\psi}{4}\\psi^4 \\right\\rangle_V. \\",
+   "line": 5184,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0189",
+   "label": "eq:ptum_lattice_pressure",
+   "labels": [
+    "eq:ptum_lattice_pressure"
+   ],
+   "latex": "\\begin{equation} \\begin{aligned} p_{\\rm tot} &=\\frac12\\dot\\Phi^2-V_{\\rm eff}(\\Phi)\\\\ &\\quad+\\left\\langle \\frac12\\dot\\psi^2-\\frac{|\\nabla\\psi|^2}{6a^2}\\right.\\\\ &\\qquad\\left.-\\frac12m_{\\rm eff}^2(\\Phi)\\psi^2 -\\frac{\\lambda_\\psi}{4}\\psi^4 \\right\\rangle_V. \\end{a",
+   "line": 5197,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0190",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} X_k''+\\Omega_k^2X_k&=0,\\\\ \\Omega_k^2&=\\frac{\\widehat{k}^{\\,2}}{a^2} +\\frac{m_{\\rm eff}^2(\\Phi)}{\\mu^2} -\\frac32 h'-\\frac94h^2,\\\\ \\widehat{k}^{\\,2}&=\\frac{4}{\\Delta x^2} \\sum_{i=1}^3\\sin^2\\!\\left(\\frac{k_i\\Delta x}{2}\\right). \\end{align}",
+   "line": 5222,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0191",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} u_k(\\tau)&=\\sqrt{\\frac{\\lambda_\\psi}{2\\Omega_k}}\\, e^{-i\\int^\\tau\\Omega_k\\,d\\tau'},\\\\ u_k'&=\\left(-i\\Omega_k-\\frac{\\Omega_k'}{2\\Omega_k}\\right)u_k . \\end{aligned} \\end{equation}",
+   "line": 5231,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0192",
+   "label": "eq:ptum_twofield_lattice_phi",
+   "labels": [
+    "eq:ptum_twofield_lattice_phi",
+    "eq:ptum_twofield_lattice_psi"
+   ],
+   "latex": "\\begin{align} \\ddot\\Phi+3H\\dot\\Phi-\\frac{\\nabla^2\\Phi}{a^2} +V_{{\\rm eff},\\Phi} +\\frac12\\partial_\\Phi m_{\\rm eff}^2(\\Phi)\\,\\psi^2&=0, \\label{eq:ptum_twofield_lattice_phi}\\\\ \\ddot\\psi+3H\\dot\\psi-\\frac{\\nabla^2\\psi}{a^2} +m_{\\rm eff}^2(\\Phi)\\psi+\\lambda_\\psi\\psi",
+   "line": 5273,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0193",
+   "label": "eq:ptum_twofield_lattice_friedmann",
+   "labels": [
+    "eq:ptum_twofield_lattice_friedmann",
+    "eq:ptum_twofield_lattice_pressure"
+   ],
+   "latex": "\\begin{align} 3M_{\\rm Pl}^2H^2 &=\\left\\langle \\frac12(\\dot\\Phi^2+\\dot\\psi^2) +\\frac{|\\nabla\\Phi|^2+|\\nabla\\psi|^2}{2a^2} \\right.\\nonumber\\\\ &\\qquad\\left. +V_{\\rm eff}(\\Phi) +\\frac12m_{\\rm eff}^2(\\Phi)\\psi^2 +\\frac{\\lambda_\\psi}{4}\\psi^4 \\right\\rangle_V, \\label",
+   "line": 5283,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0194",
+   "label": "eq:ptum_wkb_bare_variances",
+   "labels": [
+    "eq:ptum_wkb_bare_variances"
+   ],
+   "latex": "\\begin{align} \\sigma_s^2&=\\frac{1}{V_c}\\sum_{\\mathbf{k}}P_k, & \\sigma_v^2&=\\frac{1}{V_c}\\sum_{\\mathbf{k}} \\left(R_k+\\nu_k^2P_k\\right), \\\\ \\mathcal G_d&=\\frac{1}{V_c}\\sum_{\\mathbf{k}} \\widehat{k}^{\\,2}P_k, & \\eta&=\\frac{m_{\\rm eff}^2(\\Phi)}{\\mu^2}. \\label{eq:pt",
+   "line": 5383,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0195",
+   "label": "eq:ptum_wkb_bare_stress",
+   "labels": [
+    "eq:ptum_wkb_bare_stress"
+   ],
+   "latex": "\\begin{align} \\frac{\\rho_{\\psi,\\mathrm{bare}}}{\\mu^2\\psi_0^2} &=\\frac12\\left(\\sigma_v^2+\\mathcal G_d+\\eta\\sigma_s^2\\right) +\\frac34\\sigma_s^4, \\\\ \\frac{p_{\\psi,\\mathrm{bare}}}{\\mu^2\\psi_0^2} &=\\frac12\\sigma_v^2-\\frac16\\mathcal G_d -\\frac12\\eta\\sigma_s^2-\\frac3",
+   "line": 5398,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0196",
+   "label": "eq:ptum_wkb_bare_friedmann",
+   "labels": [
+    "eq:ptum_wkb_bare_friedmann"
+   ],
+   "latex": "\\begin{align} \\frac{H_{\\mathrm{bare}}}{\\mu} &=\\frac{1}{\\mu} \\sqrt{\\frac{\\rho_\\Phi+\\rho_{\\psi,\\mathrm{bare}}} {3M_{\\mathrm{Pl}}^2}}, \\\\ h'_{\\mathrm{bare}} &=-\\frac{\\dot\\Phi^2+\\mu^2\\psi_0^2 \\left(\\sigma_v^2+\\mathcal G_d/3\\right)} {2M_{\\mathrm{Pl}}^2\\mu^2}. \\labe",
+   "line": 5410,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0197",
+   "label": "eq:ptum_scalar_hessian",
+   "labels": [
+    "eq:ptum_scalar_hessian"
+   ],
+   "latex": "\\begin{align} V(\\Phi,\\psi) &=V_{\\rm eff}(\\Phi) +\\frac12m_{\\rm eff}^2(\\Phi)\\psi^2 +\\frac{\\lambda_\\psi}{4}\\psi^4,\\\\ c_\\psi&\\equiv\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2},\\\\ \\mathcal H_{IJ}\\equiv V_{,IJ} &= \\begin{pmatrix} V_{\\rm eff}''(\\Phi)+c_\\psi\\psi^2 &2c_\\psi\\Ph",
+   "line": 5480,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0198",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} V_{\\rm eff}''(\\Phi)= \\frac{2V_0\\lambda_\\Phi}{M_{\\rm Pl}^2} e^{-x}(1-2x),\\qquad x=\\frac{\\lambda_\\Phi\\Phi^2}{M_{\\rm Pl}^2}. \\end{equation}",
+   "line": 5499,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0199",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\mathcal D_E=-\\nabla_E^2\\mathbf 1+\\mathcal H+\\Xi R_E. \\end{equation}",
+   "line": 5509,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0200",
+   "label": "eq:ptum_scalar_heat_kernel_a2",
+   "labels": [
+    "eq:ptum_scalar_heat_kernel_a2"
+   ],
+   "latex": "\\begin{equation} \\begin{aligned} a_2^{\\rm bulk} &=\\frac12\\operatorname{tr}\\! \\left[ \\left(\\mathcal H+ \\left(\\Xi-\\frac16\\mathbf 1\\right)R_E\\right)^2 \\right]\\\\ &\\quad+\\frac{2}{180} \\left( R_{\\mu\\nu\\rho\\sigma}R^{\\mu\\nu\\rho\\sigma} -R_{\\mu\\nu}R^{\\mu\\nu} \\right). \\e",
+   "line": 5514,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0201",
+   "label": "eq:ptum_scalar_one_loop_pole",
+   "labels": [
+    "eq:ptum_scalar_one_loop_pole"
+   ],
+   "latex": "\\begin{align} \\frac{\\Gamma_{E,\\mathrm{div}}^{(1)}}{\\int d^4x\\sqrt{g_E}} &=-\\frac{a_2^{\\rm bulk}}{16\\pi^2\\epsilon},\\\\ \\mathcal L_{E,\\mathrm{ct}}^{(1)} &=+\\frac{a_2^{\\rm bulk}}{16\\pi^2\\epsilon}. \\label{eq:ptum_scalar_one_loop_pole} \\end{align}",
+   "line": 5534,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0202",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\mathcal A\\equiv\\mathcal H+ \\left(\\Xi-\\frac16\\mathbf1\\right)R_E. \\end{equation}",
+   "line": 5552,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0203",
+   "label": "eq:ptum_scalar_heat_kernel_field_derivatives",
+   "labels": [
+    "eq:ptum_scalar_heat_kernel_field_derivatives"
+   ],
+   "latex": "\\begin{align} \\partial_\\Phi\\mathcal H &= \\begin{pmatrix} V_{\\rm eff}'''(\\Phi)&2c_\\psi\\psi\\\\ 2c_\\psi\\psi&2c_\\psi\\Phi \\end{pmatrix}, & \\partial_\\psi\\mathcal H &= \\begin{pmatrix} 2c_\\psi\\psi&2c_\\psi\\Phi\\\\ 2c_\\psi\\Phi&6\\lambda_\\psi\\psi \\end{pmatrix}, \\nonumber\\\\ \\",
+   "line": 5557,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0204",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} V_{\\rm eff}'''(\\Phi)= \\frac{4V_0\\lambda_\\Phi^2\\Phi}{M_{\\rm Pl}^4} e^{-x}(2x-3). \\end{equation}",
+   "line": 5581,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0205",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} \\mathcal D_\\xi&\\equiv\\Xi-\\frac16\\mathbf1,\\qquad N=2,\\\\ G_{\\mu\\nu}^{E}&\\equiv R_{\\mu\\nu}-\\frac12g_{\\mu\\nu}R_E,\\\\ U_0&\\equiv\\frac12\\operatorname{tr}(\\mathcal H^2),\\qquad F\\equiv\\operatorname{tr}(\\mathcal D_\\xi\\mathcal H),\\\\ A&\\eq",
+   "line": 5597,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0206",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} a_2^{\\rm bulk} =U_0+F R_E+A R_E^2+B R_{\\mu\\nu}R^{\\mu\\nu} +\\frac{N}{180}\\mathcal E_4, \\end{equation}",
+   "line": 5609,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0207",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\mathcal E_4\\equiv R_{\\mu\\nu\\rho\\sigma}R^{\\mu\\nu\\rho\\sigma} -4R_{\\mu\\nu}R^{\\mu\\nu}+R_E^2 \\end{equation}",
+   "line": 5615,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0208",
+   "label": "eq:ptum_scalar_metric_variation_h1",
+   "labels": [
+    "eq:ptum_scalar_metric_variation_h1",
+    "eq:ptum_scalar_metric_variation_h2"
+   ],
+   "latex": "\\begin{align} \\mathcal H^{(1)}_{\\mu\\nu} &\\equiv 2R_E R_{\\mu\\nu} -\\frac12g_{\\mu\\nu}R_E^2 -2\\nabla_\\mu\\nabla_\\nu R_E +2g_{\\mu\\nu}\\Box_E R_E, \\label{eq:ptum_scalar_metric_variation_h1}\\\\ \\mathcal H^{(2)}_{\\mu\\nu} &\\equiv 2R_{\\mu\\alpha\\nu\\beta}R^{\\alpha\\beta} -\\fr",
+   "line": 5627,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0209",
+   "label": "eq:ptum_scalar_pole_metric_variation",
+   "labels": [
+    "eq:ptum_scalar_pole_metric_variation"
+   ],
+   "latex": "\\begin{align} \\mathcal E_{\\mu\\nu}^{(a_2)} &\\equiv \\frac{1}{\\sqrt{g_E}} \\frac{\\delta}{\\delta g_E^{\\mu\\nu}} \\int d^4x\\sqrt{g_E}\\,a_2^{\\rm bulk} \\nonumber\\\\ &= -\\frac12g_{\\mu\\nu}U_0 +F G_{\\mu\\nu}^{E} \\nonumber\\\\ &\\quad +\\left(g_{\\mu\\nu}\\Box_E-\\nabla_\\mu\\nabla_\\nu",
+   "line": 5647,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0210",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\frac{1}{\\sqrt{g_E}} \\frac{\\delta\\Gamma_{E,\\mathrm{div}}^{(1)}}{\\delta g_E^{\\mu\\nu}} =-\\frac{\\mathcal E_{\\mu\\nu}^{(a_2)}}{16\\pi^2\\epsilon}, \\qquad \\frac{1}{\\sqrt{g_E}} \\frac{\\delta S_{E,\\mathrm{ct}}^{(1)}}{\\delta g_E^{\\mu\\nu}} =+\\frac{\\mathcal",
+   "line": 5669,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0211",
+   "label": "eq:ptum_scalar_heat_kernel_decomposition",
+   "labels": [
+    "eq:ptum_scalar_heat_kernel_decomposition"
+   ],
+   "latex": "\\begin{align} a_2^{\\rm bulk} &=\\frac12U^2+\\frac12M^4 +\\psi^2\\left(cU+3\\lambda_\\psi M^2+4c^2\\Phi^2\\right) \\nonumber\\\\ &\\quad+\\frac12\\left(c^2+9\\lambda_\\psi^2\\right)\\psi^4 +R_E\\left(\\delta\\xi_\\Phi U+\\delta\\xi_\\psi M^2\\right) \\nonumber\\\\ &\\quad+R_E\\psi^2\\left(\\de",
+   "line": 5692,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0212",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\frac12M^4 =\\frac12m_\\psi^4 \\left( \\frac{\\alpha^2\\Phi^4}{E_{\\rm th}^4} -\\frac{2\\alpha\\Phi^2}{E_{\\rm th}^2}+1 \\right), \\end{equation}",
+   "line": 5710,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0213",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\delta\\xi_\\psi R_E M^2 =\\delta\\xi_\\psi m_\\psi^2R_E \\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right). \\end{equation}",
+   "line": 5719,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0214",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} V_{\\rm poly} &=\\rho_{\\rm vac} +\\frac12m_\\Phi^2\\Phi^2 +\\frac12m_\\psi^2\\psi^2\\\\ &\\quad+\\frac{\\lambda_{\\Phi,4}}4\\Phi^4 +\\frac{\\lambda_\\psi}4\\psi^4 +\\frac c2\\Phi^2\\psi^2 . \\end{aligned} \\end{equation}",
+   "line": 5766,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0215",
+   "label": "eq:ptum_scalar_quartic_beta_potential",
+   "labels": [
+    "eq:ptum_scalar_quartic_beta_potential"
+   ],
+   "latex": "\\begin{align} \\beta_{\\rho_{\\rm vac}} &=\\frac{m_\\Phi^4+m_\\psi^4}{32\\pi^2}, & \\beta_{m_\\Phi^2} &=\\frac{6\\lambda_{\\Phi,4}m_\\Phi^2+2cm_\\psi^2}{16\\pi^2}, \\nonumber\\\\ \\beta_{m_\\psi^2} &=\\frac{2cm_\\Phi^2+6\\lambda_\\psi m_\\psi^2}{16\\pi^2}, & \\beta_{\\lambda_{\\Phi,4}} &=",
+   "line": 5782,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0216",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\begin{aligned} \\mathcal L_E^{\\rm curv} &=\\zeta_E R_E +\\frac12\\xi_\\Phi R_E\\Phi^2 +\\frac12\\xi_\\psi R_E\\psi^2\\\\ &\\quad+\\alpha_E R_E^2 +\\beta_E R_{\\mu\\nu}R^{\\mu\\nu} +\\gamma_E\\mathcal E_4 . \\end{aligned} \\end{equation}",
+   "line": 5803,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0217",
+   "label": "eq:ptum_scalar_quartic_beta_curvature",
+   "labels": [
+    "eq:ptum_scalar_quartic_beta_curvature"
+   ],
+   "latex": "\\begin{align} \\beta_{\\xi_\\Phi} &=\\frac{6\\lambda_{\\Phi,4}\\delta\\xi_\\Phi +2c\\delta\\xi_\\psi}{16\\pi^2}, & \\beta_{\\xi_\\psi} &=\\frac{2c\\delta\\xi_\\Phi +6\\lambda_\\psi\\delta\\xi_\\psi}{16\\pi^2}, \\nonumber\\\\ \\beta_{\\zeta_E} &=\\frac{\\delta\\xi_\\Phi m_\\Phi^2 +\\delta\\xi_\\psi ",
+   "line": 5815,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0218",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} A=\\frac12(\\delta\\xi_\\Phi^2+\\delta\\xi_\\psi^2)-\\frac{N}{180}, \\qquad B=\\frac{N}{60}. \\end{equation}",
+   "line": 5839,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0219",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} v_k''+k^2v_k=0,\\qquad v_k(\\eta)=\\frac{e^{-ik\\eta}}{\\sqrt{2k}},\\qquad v_kv_k^{*'}-v_k'v_k^*=i . \\end{equation}",
+   "line": 5868,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0220",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} a_2^{\\rm bulk}=\\frac{1}{180} \\left(R_{\\mu\\nu\\rho\\sigma}R^{\\mu\\nu\\rho\\sigma} -R_{\\mu\\nu}R^{\\mu\\nu}\\right) =\\frac{H^4}{15}. \\end{equation}",
+   "line": 5876,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0221",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\langle T^\\mu{}_\\mu\\rangle_{\\rm ren} =\\frac{a_2^{\\rm bulk}}{16\\pi^2} =\\frac{H^4}{240\\pi^2}. \\end{equation}",
+   "line": 5883,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0222",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\rho_{\\rm ren}=\\frac{H^4}{960\\pi^2},\\qquad p_{\\rm ren}=\\frac{H^4}{576\\pi^2}. \\end{equation}",
+   "line": 5891,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0223",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} v_k''&+\\left[k^2+a^2M^2+(6\\xi-1)\\frac{a''}{a}\\right]v_k=0,\\\\ \\omega_k^2&=k^2+a^2M^2,\\qquad \\sigma=(6\\xi-1)\\frac{a''}{a}. \\end{align}",
+   "line": 5912,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0224",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} W_k^2&=\\omega_k^2+\\sigma-\\frac{W_k''}{2W_k}\\\\ &\\quad+\\frac{3(W_k')^2}{4W_k^2}, \\end{align}",
+   "line": 5918,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0225",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} W_k^{(2)} &=\\frac{\\sigma}{2\\omega_k} -\\frac{\\omega_k''}{4\\omega_k^2} +\\frac{3(\\omega_k')^2}{8\\omega_k^3},\\\\ W_k^{(4)} &=\\frac{1}{2\\omega_k}\\Biggl[ -\\frac12\\left( \\frac{W_k^{(2)''}}{\\omega_k} -\\frac{\\omega_k''W_k^{(2)}}{\\omega_k^2} \\right)\\\\ &\\qqu",
+   "line": 5923,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0226",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} \\rho_{k,\\mathrm{ad}}^{(0-4)} &=\\frac{1}{a^4}\\Biggl[ \\frac{W_k}{4} +\\frac{A_k^2+\\omega_k^2}{4W_k}\\\\ &\\qquad+3\\xi\\left(\\mathcal H S_k'-\\mathcal H^2S_k\\right) \\Biggr]_{0-4},\\\\ p_{k,\\mathrm{ad}}^{(0-4)} &=\\frac{1}{a^4}\\Biggl[ \\frac{W_k}{4} +\\frac{A_k",
+   "line": 5945,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0227",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\dot\\rho_\\psi+3H(\\rho_\\psi+p_\\psi) =\\frac12\\dot M^2\\,\\langle\\psi^2\\rangle . \\end{equation}",
+   "line": 5968,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0228",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\mathcal C_\\Phi^{\\rm band} =\\frac12 M^2_{,\\Phi} \\langle\\psi^2\\rangle_{\\rm band,sub} \\end{equation}",
+   "line": 5985,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "align",
+   "id": "EQ-0229",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{align} Q_\\psi^0 &=\\frac12\\dot M^2\\langle\\psi^2\\rangle_{\\rm band,sub}\\\\ &=\\dot\\Phi\\,\\mathcal C_\\Phi^{\\rm band},\\\\ Q_\\Phi^0&=-Q_\\psi^0,\\\\ \\dot M^2&=M^2_{,\\Phi}\\dot\\Phi . \\end{align}",
+   "line": 5991,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0230",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\Omega_k^2=k^2+a^2M^2-\\frac{a''}{a}=k^2,\\qquad v_k=\\frac{e^{-ik\\eta}}{\\sqrt{2k}}. \\end{equation}",
+   "line": 6021,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  },
+  {
+   "env": "equation",
+   "id": "EQ-0231",
+   "label": null,
+   "labels": [],
+   "latex": "\\begin{equation} \\rho_{k,\\mathrm{bare}}=\\frac{k}{2}+\\frac{3}{4k},\\qquad p_{k,\\mathrm{bare}}=\\frac{k}{6}-\\frac{1}{4k}. \\end{equation}",
+   "line": 6027,
+   "section": "Mathematical appendix: unit checks and symbol dictionary",
+   "status": "NOT TESTED",
+   "subsection": "Nonlinear lattice validation: current status",
+   "test_ids": [],
+   "tested": false
+  }
+ ],
+ "figures": [
+  {
+   "file": "figures/PTUM_F3_proxy_fluid_vs_free_streaming_dark_radiation.pdf",
+   "id": "FIG-01",
+   "line": 592
+  },
+  {
+   "file": "fig_ns_r_plane_exact.pdf",
+   "id": "FIG-02",
+   "line": 1646
+  },
+  {
+   "file": "fig_exact_vs_SR_all_lambda.pdf",
+   "id": "FIG-03",
+   "line": 1657
+  },
+  {
+   "file": "fig_PTUM_creation_scale.pdf",
+   "id": "FIG-04",
+   "line": 1682
+  },
+  {
+   "file": "fig_DE_viable_region.pdf",
+   "id": "FIG-05",
+   "line": 1777
+  },
+  {
+   "file": "fig_multi_dN_residuals_raw.pdf",
+   "id": "FIG-06",
+   "line": 3170
+  },
+  {
+   "file": "fig_lensing_potential_PTUM.pdf",
+   "id": "FIG-07",
+   "line": 3197
+  },
+  {
+   "file": "figures/PTUM_F4_CMB_phase_shift_diagnostic.pdf",
+   "id": "FIG-08",
+   "line": 3229
+  },
+  {
+   "file": "ptum_final_triangle.pdf",
+   "id": "FIG-09",
+   "line": 3388
+  },
+  {
+   "file": "fig_profile_likelihood_dN.pdf",
+   "id": "FIG-10",
+   "line": 3468
+  },
+  {
+   "file": "fig_forecast_PTUM.pdf",
+   "id": "FIG-11",
+   "line": 3899
+  }
+ ],
+ "hedge_sinyalleri": {
+  "ansatz": 2,
+  "assumed": 20,
+  "assumption": 20,
+  "conditional": 28,
+  "conjecture": 2,
+  "does not": 75,
+  "no evidence": 0,
+  "not claimed": 0,
+  "not computed": 0,
+  "not demonstrated": 1,
+  "not derived": 1,
+  "not independently": 7,
+  "not reproduced": 7,
+  "not yet": 17,
+  "pending": 10,
+  "phenomenological": 30,
+  "unresolved": 3,
+  "withdrawn": 6
+ },
+ "id_semasi": {
+  "CLM": "iddia",
+  "EQ": "denklem (sirayla)",
+  "ERR": "hata/eksiklik",
+  "GATE": "kabul kapisi",
+  "NEW": "yeni arastirma problemi",
+  "NUM": "numerik iddia",
+  "OBS": "gozlemsel iddia"
+ },
+ "n_equations": 231,
+ "n_labeled": 84,
+ "references": [
+  {
+   "id": "REF-01",
+   "key": "Abazajian2016"
+  },
+  {
+   "id": "REF-02",
+   "key": "Abazajian2019"
+  },
+  {
+   "id": "REF-03",
+   "key": "Alam2017"
+  },
+  {
+   "id": "REF-04",
+   "key": "Ashtekar2011"
+  },
+  {
+   "id": "REF-05",
+   "key": "BICEPKeck2021"
+  },
+  {
+   "id": "REF-06",
+   "key": "Bashinsky2004"
+  },
+  {
+   "id": "REF-07",
+   "key": "Baumann2016"
+  },
+  {
+   "id": "REF-08",
+   "key": "Bento2002"
+  },
+  {
+   "id": "REF-09",
+   "key": "Beutler2011"
+  },
+  {
+   "id": "REF-10",
+   "key": "BirrellDavies1982"
+  },
+  {
+   "id": "REF-11",
+   "key": "Blas2011"
+  },
+  {
+   "id": "REF-12",
+   "key": "Bojowald2001"
+  },
+  {
+   "id": "REF-13",
+   "key": "Brout2022"
+  },
+  {
+   "id": "REF-14",
+   "key": "Caldwell1998"
+  },
+  {
+   "id": "REF-15",
+   "key": "ColemanWeinberg"
+  },
+  {
+   "id": "REF-16",
+   "key": "Cyburt2016"
+  },
+  {
+   "id": "REF-17",
+   "key": "DESI2024"
+  },
+  {
+   "id": "REF-18",
+   "key": "Dvali1999"
+  },
+  {
+   "id": "REF-19",
+   "key": "Euclid2024"
+  },
+  {
+   "id": "REF-20",
+   "key": "Fields2020"
+  },
+  {
+   "id": "REF-21",
+   "key": "Follin2015"
+  },
+  {
+   "id": "REF-22",
+   "key": "KKLMMT2003"
+  },
+  {
+   "id": "REF-23",
+   "key": "Kamenshchik2001"
+  },
+  {
+   "id": "REF-24",
+   "key": "Lesgourgues2011"
+  },
+  {
+   "id": "REF-25",
+   "key": "Lewis2000"
+  },
+  {
+   "id": "REF-26",
+   "key": "MaBertschinger"
+  },
+  {
+   "id": "REF-27",
+   "key": "Maldacena2003"
+  },
+  {
+   "id": "REF-28",
+   "key": "Mangano2005"
+  },
+  {
+   "id": "REF-29",
+   "key": "MarkkanenTranberg2013"
+  },
+  {
+   "id": "REF-30",
+   "key": "ParkerFulling1974"
+  },
+  {
+   "id": "REF-31",
+   "key": "Planck2018params"
+  },
+  {
+   "id": "REF-32",
+   "key": "PlanckLike"
+  },
+  {
+   "id": "REF-33",
+   "key": "PlanckNG"
+  },
+  {
+   "id": "REF-34",
+   "key": "RatraPeebles"
+  },
+  {
+   "id": "REF-35",
+   "key": "Ross2015"
+  },
+  {
+   "id": "REF-36",
+   "key": "Sehgal2019"
+  },
+  {
+   "id": "REF-37",
+   "key": "Sen2002"
+  },
+  {
+   "id": "REF-38",
+   "key": "Torrado2021"
+  },
+  {
+   "id": "REF-39",
+   "key": "Turner1983"
+  },
+  {
+   "id": "REF-40",
+   "key": "Vassilevich2003"
+  }
+ ],
+ "schema": "ptum.q67/v1.0",
+ "sections": [
+  {
+   "line": 82,
+   "title": "Introduction"
+  },
+  {
+   "line": 1529,
+   "title": "Primordial consistency of the creation sector"
+  },
+  {
+   "line": 1749,
+   "title": "Late-time dark sector viability"
+  },
+  {
+   "line": 3005,
+   "title": "Perturbations and numerical implementation"
+  },
+  {
+   "line": 3160,
+   "title": "Cosmological signatures"
+  },
+  {
+   "line": 3351,
+   "title": "Bayesian constraints and model comparison"
+  },
+  {
+   "line": 3610,
+   "title": "Stability and consistency tests"
+  },
+  {
+   "line": 3895,
+   "title": "Observational forecasts"
+  },
+  {
+   "line": 4088,
+   "title": "Discussion"
+  },
+  {
+   "line": 4696,
+   "title": "Conclusion"
+  },
+  {
+   "line": 4819,
+   "title": "CLASS implementation details"
+  },
+  {
+   "line": 5032,
+   "title": "Mathematical appendix: unit checks and symbol dictionary"
+  }
+ ],
+ "subsections": [
+  {
+   "line": 214,
+   "title": "Conventions"
+  },
+  {
+   "line": 240,
+   "title": "Field content"
+  },
+  {
+   "line": 269,
+   "title": "PTUM Lagrangian"
+  },
+  {
+   "line": 407,
+   "title": "Equations of motion"
+  },
+  {
+   "line": 552,
+   "title": "Quartic regime (conditional) and the proxy-fluid sector"
+  },
+  {
+   "line": 611,
+   "title": "Tachyonic activation and the conditions for a quartic-fluid regime"
+  },
+  {
+   "line": 976,
+   "title": "Operational stability and observable closure of the discharge sector"
+  },
+  {
+   "line": 1076,
+   "title": "Symmetry structure"
+  },
+  {
+   "line": 1107,
+   "title": "UV perspective and effective field theory scope"
+  },
+  {
+   "line": 1540,
+   "title": "Slow-roll analysis"
+  },
+  {
+   "line": 1569,
+   "title": "Non-Gaussianity"
+  },
+  {
+   "line": 1587,
+   "title": "Exact-background consistency"
+  },
+  {
+   "line": 1668,
+   "title": "Primordial normalization and creation scale"
+  },
+  {
+   "line": 1696,
+   "title": "Mukhanov--Sasaki mode-by-mode integration"
+  },
+  {
+   "line": 1753,
+   "title": "Dark-energy sector"
+  },
+  {
+   "line": 1789,
+   "title": "Dark-sector evolution function"
+  },
+  {
+   "line": 1883,
+   "title": "\\(\\Lambda\\)CDM limit of the dark sector"
+  },
+  {
+   "line": 1915,
+   "title": "Post-creation energy partition"
+  },
+  {
+   "line": 1931,
+   "title": "Energy-momentum conservation and inter-sector transfer"
+  },
+  {
+   "line": 2993,
+   "title": "Proxy-fluid dark radiation"
+  },
+  {
+   "line": 3022,
+   "title": "Proxy-fluid dark radiation: origin of $\\sigma_\\psi=0$"
+  },
+  {
+   "line": 3164,
+   "title": "CMB residuals"
+  },
+  {
+   "line": 3181,
+   "title": "Lensing potential"
+  },
+  {
+   "line": 3208,
+   "title": "Fluid versus free-streaming dark radiation"
+  },
+  {
+   "line": 3310,
+   "title": "Decision-level observational tests"
+  },
+  {
+   "line": 3355,
+   "title": "Likelihood setup"
+  },
+  {
+   "line": 3367,
+   "title": "Posterior constraints"
+  },
+  {
+   "line": 3398,
+   "title": "Dataset-split analysis"
+  },
+  {
+   "line": 3441,
+   "title": "Binned maximum-posterior diagnostic"
+  },
+  {
+   "line": 3479,
+   "title": "Prior robustness"
+  },
+  {
+   "line": 3498,
+   "title": "Model comparison"
+  },
+  {
+   "line": 3599,
+   "title": "Cosmological tensions"
+  },
+  {
+   "line": 3614,
+   "title": "Linear perturbation stability"
+  },
+  {
+   "line": 3646,
+   "title": "Isocurvature constraints"
+  },
+  {
+   "line": 3755,
+   "title": "BBN consistency"
+  },
+  {
+   "line": 3766,
+   "title": "EFT validity"
+  },
+  {
+   "line": 4188,
+   "title": "Model summary and internal consistency"
+  },
+  {
+   "line": 4258,
+   "title": "Observational predictions and discriminators"
+  },
+  {
+   "line": 4288,
+   "title": "PTUM research programme: open questions and future directions"
+  },
+  {
+   "line": 4613,
+   "title": "Limitations and honest boundaries"
+  },
+  {
+   "line": 4661,
+   "title": "Final internal-consistency audit"
+  },
+  {
+   "line": 4827,
+   "title": "Background module"
+  },
+  {
+   "line": 4844,
+   "title": "Perturbation module"
+  },
+  {
+   "line": 4868,
+   "title": "State-vector layout"
+  },
+  {
+   "line": 4885,
+   "title": "Validation"
+  },
+  {
+   "line": 5038,
+   "title": "Unit conventions"
+  },
+  {
+   "line": 5047,
+   "title": "Unit checks for key equations"
+  },
+  {
+   "line": 5095,
+   "title": "Symbol dictionary"
+  },
+  {
+   "line": 5142,
+   "title": "Code availability and reproducibility"
+  },
+  {
+   "line": 5158,
+   "title": "Nonlinear lattice validation: current status"
+  }
+ ],
+ "tables": [
+  {
+   "id": "TAB-01",
+   "label": "tab:ptum_field_registry",
+   "line": 251
+  },
+  {
+   "id": "TAB-02",
+   "label": "tab:exactscan",
+   "line": 1612
+  },
+  {
+   "id": "TAB-03",
+   "label": "tab:phaseshift",
+   "line": 3263
+  },
+  {
+   "id": "TAB-04",
+   "label": "tab:decision_tests",
+   "line": 3320
+  },
+  {
+   "id": "TAB-05",
+   "label": "tab:datasplit",
+   "line": 3405
+  },
+  {
+   "id": "TAB-06",
+   "label": "tab:stability",
+   "line": 3626
+  },
+  {
+   "id": "TAB-07",
+   "label": "tab:ptum_final_audit",
+   "line": 4669
+  },
+  {
+   "id": "TAB-08",
+   "label": "tab:units",
+   "line": 5049
+  },
+  {
+   "id": "TAB-09",
+   "label": "tab:symbols",
+   "line": 5097
+  }
+ ],
+ "withdrawn_ifadeleri": [
+  {
+   "line": 2954,
+   "text": "claim of negligible expansion are withdrawn. In the threshold-matched benchmark, the potential-only"
+  },
+  {
+   "line": 3486,
+   "text": "0.31--0.39 under these priors is withdrawn. A crude extrapolation of"
+  },
+  {
+   "line": 3591,
+   "text": "\\([0,3]\\) are withdrawn. The 95\\% limit may depend weakly on"
+  },
+  {
+   "line": 4225,
+   "text": "and Bayes factor are withdrawn from the quantitative conclusions of"
+  },
+  {
+   "line": 4575,
+   "text": "that directly normalized \\(\\Omega_\\chi h^2\\) to 0.12 is withdrawn;"
+  },
+  {
+   "line": 5369,
+   "text": "with those outputs are withdrawn from the verified-results record"
+  }
+ ]
+}

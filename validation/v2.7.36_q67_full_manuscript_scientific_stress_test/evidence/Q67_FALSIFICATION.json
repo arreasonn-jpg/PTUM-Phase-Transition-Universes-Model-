@@ -1,0 +1,36 @@
+{
+ "cmb_s4_erisim": {
+  "r>1e-3": [
+   0.02,
+   0.05,
+   0.1,
+   0.2
+  ]
+ },
+ "schema": "ptum.q67/v1.0",
+ "serbest_parametreler": [
+  "lambda_Phi",
+  "V_0",
+  "alpha",
+  "m_psi",
+  "lambda_psi",
+  "kappa",
+  "lambda_res",
+  "Delta N_fluid",
+  "T_rh",
+  "f_res"
+ ],
+ "starobinsky": {
+  "en_yakin_fark": 0.006756054506945053,
+  "ns": 0.9666666666666667,
+  "r": 0.0033333333333333335
+ },
+ "withdrawn_satirlari": [
+  2954,
+  3486,
+  3591,
+  4225,
+  4575,
+  5369
+ ]
+}

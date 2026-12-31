@@ -1,0 +1,185 @@
+{
+ "dosyalar": [
+  {
+   "sha256": "239ed263db320efc2eb92efa4ec15a9b75e63e1a0a79c3d894eed4d9d47ec51e",
+   "yol": "README.md"
+  },
+  {
+   "sha256": "839742b0fb93c34ed1a0bb083517baadf7e45fa678a18ab2ea27000819b55e8d",
+   "yol": "SHA256SUMS"
+  },
+  {
+   "sha256": "0685faf37f9783c5b72ad1cc8aa04b0353aaa3613cb72be5fd5785941f51d514",
+   "yol": "TR-00_OZET.md"
+  },
+  {
+   "sha256": "263a5eb945aa29afeba4354975c13a0f306314fa94ff8fa4a3b8974ccd40843d",
+   "yol": "TR-01_PROVENANCE.md"
+  },
+  {
+   "sha256": "e15d0c56f5b94b68551542cc8980be012bfb09fc6a5f0532d5e0011a9b942ef4",
+   "yol": "TR-02_ENVANTER.md"
+  },
+  {
+   "sha256": "a42d0f635cf106e994a63fb87ed940070df93be8be58f1eab150cccc812a4504",
+   "yol": "TR-03_MATEMATIK.md"
+  },
+  {
+   "sha256": "e958daf179e2e3f9f69105bdd7f6b29fe38c6ea5a89ca1f2d5e13554d268a777",
+   "yol": "TR-04_ARKA_PLAN.md"
+  },
+  {
+   "sha256": "ad23f77d81a01c75f51501aae3881ff603c85fee45c936e72b4c8c6b9046725a",
+   "yol": "TR-05_YARI_KLASIK.md"
+  },
+  {
+   "sha256": "90de583529c2e35373584db5a442bada1ff0e909d0e3a3cae5cb49de4b85a300",
+   "yol": "TR-06_PERTURBASYON.md"
+  },
+  {
+   "sha256": "49b3332bdb0552e7956c9a8bc2041c457846c50dd574d1a259dda913451fb16b",
+   "yol": "TR-07_GOZLEM.md"
+  },
+  {
+   "sha256": "5a16ab2edc0f2eb6511bacec62643413cbd2772bc0baeb79ae9b7e11c4bf3565",
+   "yol": "TR-08_FALSIFIKASYON.md"
+  },
+  {
+   "sha256": "3c9e92e851dfaa3ffe80398c21fa9345aadc3a9255242e39d870e02d8686fa0d",
+   "yol": "TR-09_HATA_DEFTERI.md"
+  },
+  {
+   "sha256": "cf3c56c81ecc8ec9077ef51f8c4ba3b631d7609f2d79fda53162a5fe378a98b8",
+   "yol": "TR-10_OLGUNLUK.md"
+  },
+  {
+   "sha256": "8858295f7f01d314c31517553f483a8310ac67f3bcf5c1f8c7ec4921ab2ee1c4",
+   "yol": "TR-11_BAGIMLILIK.md"
+  },
+  {
+   "sha256": "8a7c7cc617113ce5c6c9f32d9481e729e9128a57deaaca5e36ffc99eefab4701",
+   "yol": "TR-12_YENI_PROBLEMLER.md"
+  },
+  {
+   "sha256": "94d5a5402fc57bf877b4bc61bb359b57347510c06486dca5d643299aa897724c",
+   "yol": "TR-13_YOL_HARITASI.md"
+  },
+  {
+   "sha256": "34edd54eb95ab0f8cf72597319326b4acd04146c525fcf8257c769e3cbec3736",
+   "yol": "TR-14_ONERI_DIFF.md"
+  },
+  {
+   "sha256": "a514580ce511110ccbbc7cdc1a34c5e2f63118279535de6cafa609824641a641",
+   "yol": "TR-15_KONTROL_TABLOSU.md"
+  },
+  {
+   "sha256": "77bd574e3c4e8b4d1a55da01ce3a7c43e04f0171451b5efe481c1a4f87cc86fc",
+   "yol": "code/make_reports.py"
+  },
+  {
+   "sha256": "c37328c69604ec54d71c32aad63db36435297893f055d1e995c1ff24edc8406b",
+   "yol": "code/ptum_q67_manuscript_audit.py"
+  },
+  {
+   "sha256": "3440678417508d6d0a04cd52b75a0a9189f5e95edcea86e48ba6ecc532ae1794",
+   "yol": "evidence/Q67_CHECKS.json"
+  },
+  {
+   "sha256": "2a5708344c691186f1848ba97e9433ab1b7181533fbbc8c236492d04fec0b83f",
+   "yol": "evidence/Q67_DEPENDENCY_GRAPH.json"
+  },
+  {
+   "sha256": "e40f70a5cb6f467afacc57cc601e6eb08b4c48e144e28f8d889f97b8784fd8e9",
+   "yol": "evidence/Q67_ERROR_REGISTER.json"
+  },
+  {
+   "sha256": "2f97010ad778a9491e7e0c0fe878d6d2a307c2af24a0a44ad97243be330606c2",
+   "yol": "evidence/Q67_FALSIFICATION.json"
+  },
+  {
+   "sha256": "2ae8dca21b44061ddeb04230fe60611a5aedf5b060902e0c34422644cd88e148",
+   "yol": "evidence/Q67_MANUSCRIPT_INVENTORY.json"
+  },
+  {
+   "sha256": "f91019de87c3b10bf4ecc525bc2ee8de0d5f56a02f552113330122d1ab627663",
+   "yol": "evidence/Q67_MATHEMATICAL_AUDIT.json"
+  },
+  {
+   "sha256": "72c328a04c9a9e75dd27397846a6a63a074a14fbd85992df6a6c4b8202803dfa",
+   "yol": "evidence/Q67_MATURITY_MATRIX.json"
+  },
+  {
+   "sha256": "d28c8c67925ad950410caf5e82aebd25aa9aba495b5bf1384f1683302b6d60d8",
+   "yol": "evidence/Q67_MUKHANOV_SAKSI.json"
+  },
+  {
+   "sha256": "4498521cccab52fec24bdddb0da4052c41e2a0b52200d0fefdd7a1d2d60d593a",
+   "yol": "evidence/Q67_NEW_PROBLEMS.json"
+  },
+  {
+   "sha256": "c0db98cf0f02a45248ca47cea18271afaf802d97a32a25955b23857f5f9bb620",
+   "yol": "evidence/Q67_OBSERVATIONAL.json"
+  },
+  {
+   "sha256": "afda3f7c346b22da618be9cc27c7c67753f77a0e729aefd1205701afc97479a1",
+   "yol": "evidence/Q67_PROPOSED_DIFF.json"
+  },
+  {
+   "sha256": "c13498f794f3f4cb9990df6a97c8ac3d878ecdc218864b3847adbede1949fead",
+   "yol": "evidence/Q67_PROPOSED_main.tex.diff"
+  },
+  {
+   "sha256": "59d1d2f2b75936eec743feeedb24d08627a9b648b1767d9c620c2fe039ef82d0",
+   "yol": "evidence/Q67_PROVENANCE.json"
+  },
+  {
+   "sha256": "7a4dd29df8bc6a6ae29309f5d451e00c3ca7a0c8dcb6d8d677db5d253fb965f5",
+   "yol": "evidence/Q67_ROADMAP.json"
+  },
+  {
+   "sha256": "9d74e686b1e0a1e3e3266303b2d7b39ce51b1b68c6e3d24156f5f86392742e32",
+   "yol": "evidence/Q67_SEMICLASSICAL_BACKREACTION.json"
+  },
+  {
+   "sha256": "fa280a1b54df54a6e0b9e81e4f4ee430109c3b6b0a8416faa4661b1bdb856fe9",
+   "yol": "evidence/Q67_SEMICLASSICAL_CLOSURE.json"
+  },
+  {
+   "sha256": "5c6b1e3f7196bffcd9efa0afb5142d75e7f5f74614dcbb6865743d6bf46b5457",
+   "yol": "evidence/Q67_SUMMARY.json"
+  }
+ ],
+ "guven": "YUKSEK (niceliksel cekirdek) / ORTA (makale duzeyi iddia)",
+ "hukum": "KISMI DOGRULAMA",
+ "kontroller": {
+  "basarisiz": 0,
+  "gecen": 82,
+  "toplam": 82
+ },
+ "olgunluk": {
+  "maksimum": 252,
+  "oran": 0.49603174603174605,
+  "puan": 125
+ },
+ "paket": "v2.7.36_q67_full_manuscript_scientific_stress_test",
+ "raporlar": [
+  "TR-00_OZET.md",
+  "TR-01_PROVENANCE.md",
+  "TR-02_ENVANTER.md",
+  "TR-03_MATEMATIK.md",
+  "TR-04_ARKA_PLAN.md",
+  "TR-05_YARI_KLASIK.md",
+  "TR-06_PERTURBASYON.md",
+  "TR-07_GOZLEM.md",
+  "TR-08_FALSIFIKASYON.md",
+  "TR-09_HATA_DEFTERI.md",
+  "TR-10_OLGUNLUK.md",
+  "TR-11_BAGIMLILIK.md",
+  "TR-12_YENI_PROBLEMLER.md",
+  "TR-13_YOL_HARITASI.md",
+  "TR-14_ONERI_DIFF.md",
+  "TR-15_KONTROL_TABLOSU.md",
+  "README.md"
+ ],
+ "schema": "ptum.q67.manifest/v1.0"
+}

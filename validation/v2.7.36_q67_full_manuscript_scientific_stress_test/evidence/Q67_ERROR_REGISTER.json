@@ -1,0 +1,89 @@
+{
+ "kayitlar": [
+  {
+   "bulgu": "tab:units: z=a*Phi_dot/H boyutu [GeV]^{-1/2} yazilmis; dogru [GeV]",
+   "id": "ERR-01",
+   "kanit": "Q67_M13",
+   "onem": "minor"
+  },
+  {
+   "bulgu": "eq:tbl_dNfluid katsayisi: metin ~0.33 Delta N, dogru ~0.188 Delta N (faktor 1.75)",
+   "id": "ERR-02",
+   "kanit": "Q67_M09",
+   "onem": "moderate"
+  },
+  {
+   "bulgu": "f_NL bandi ust ucu (n_s=0.961 -> 0.0163), metin 0.017-0.018 diyor",
+   "id": "ERR-03",
+   "kanit": "Q67_M14",
+   "onem": "minor"
+  },
+  {
+   "bulgu": "n_s bandi 0.957-0.961; hesaplanan SR alt kenari 0.9559 (5.6e-4 kayik)",
+   "id": "ERR-04",
+   "kanit": "Q67_S3p",
+   "onem": "minor"
+  },
+  {
+   "bulgu": "H_* bandi 1e12-1e13 GeV; A_s normalizasyonu lambda=0.02 icin 3.7e13 verir",
+   "id": "ERR-05",
+   "kanit": "Q67_S4b",
+   "onem": "minor"
+  },
+  {
+   "bulgu": "CW duzeltmesinin esigi degistirdigi ifadesi bir-halka duzeyinde desteklenmiyor",
+   "id": "ERR-06",
+   "kanit": "Q67_S4h",
+   "onem": "minor"
+  },
+  {
+   "bulgu": "Mukhanov-Sasaki ns_fit'i pencere merkezine karsilik gelir; pivot degeri ~1e-3 farkli",
+   "id": "ERR-07",
+   "kanit": "Q67_S5g",
+   "onem": "moderate"
+  },
+  {
+   "bulgu": "MS baslangic kosulu 1. mertebe (BD); tilt 1.6e-3 kayar, Q0 testi yakinsama testi degil",
+   "id": "ERR-08",
+   "kanit": "Q67_S5h",
+   "onem": "minor"
+  },
+  {
+   "bulgu": "3H_c/(2mu)=4.29 satirinin fazladan faktoru (rho_psi ~ 0.5 V(Phi_c)) metinde acik degil",
+   "id": "ERR-09",
+   "kanit": "Q67_S3g",
+   "onem": "minor"
+  },
+  {
+   "bulgu": "Sicaklik/entropi ve H_* araliklari 3 hane yuvarlanmis (H_BBN 1.115e-23 vs 1.11e-23)",
+   "id": "ERR-10",
+   "kanit": "Q67_S3a",
+   "onem": "minor"
+  },
+  {
+   "bulgu": "PR #37 basligi Q47-Q55 doneminden kalmis (govde Q66/Q67 ile uyumsuz)",
+   "id": "REP-01",
+   "kanit": "S0",
+   "onem": "repo"
+  },
+  {
+   "bulgu": "main.pdf tazeligi dogrulanmadi (main.tex sha sabit, PDF yeniden uretilmedi)",
+   "id": "REP-02",
+   "kanit": "S0",
+   "onem": "repo"
+  },
+  {
+   "bulgu": "Stage-5 KAPALI, G5/G6/G9 NOT MET, G8 PARTIAL: kapanis iddiasi bu kapilara bagli",
+   "id": "REP-03",
+   "kanit": "S0",
+   "onem": "gate"
+  }
+ ],
+ "onem_dagilimi": {
+  "gate": 1,
+  "minor": 8,
+  "moderate": 2,
+  "repo": 2
+ },
+ "schema": "ptum.q67/v1.0"
+}

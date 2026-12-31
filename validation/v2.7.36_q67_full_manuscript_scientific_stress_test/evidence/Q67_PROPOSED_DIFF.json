@@ -1,0 +1,28 @@
+{
+ "diff_dosyasi": "Q67_PROPOSED_main.tex.diff",
+ "hunk_sayisi": 5,
+ "main_tex_sha256_degismedi": true,
+ "notlar": [
+  [
+   "ERR-01 birim"
+  ],
+  [
+   "ERR-02 katsayi"
+  ],
+  [
+   "ERR-03 band"
+  ],
+  [
+   "ERR-04 band"
+  ],
+  [
+   "ERR-05 band"
+  ],
+  "# ERR-06 (L347): CW duzeltmesinin esigi degistirdigi cumlesine 'bir-halka duzeyinde kayma O(1/16pi^2)' eklenmeli.",
+  "# ERR-07 (L1720): ptum_ms_modes.py ns_fit'inin ln(k/k_piv) penceresi merkezine ait oldugu; pivot degerinin ~1e-3 farkli oldugu yazilmali.",
+  "# ERR-08 (L1720): baslangic kosulunun 1. mertebe oldugu; 2. mertebe WKB ile tiltin 1.6e-3 kaydigi not edilmeli.",
+  "# ERR-09 (L2955): 3H_c/(2mu)=4.29 satirinin rho_psi ~ 0.5 V(Phi_c) varsayimini gerektirdigi aciklanmali.",
+  "# REP-01: PR basligi guncellenmeli ; REP-02: main.pdf yeniden uretilip sha kaydedilmeli."
+ ],
+ "schema": "ptum.q67/v1.0"
+}

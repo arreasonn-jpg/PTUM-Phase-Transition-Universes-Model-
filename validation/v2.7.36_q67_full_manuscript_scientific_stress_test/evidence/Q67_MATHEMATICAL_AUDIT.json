@@ -1,0 +1,44 @@
+{
+ "As_normalizasyon": {
+  "H_star_1e64": 23710483334276.215,
+  "V0_1e64_eps": 0.0005718391114030294
+ },
+ "Vres_implicit_V0": {
+  "V0_implicit": 2.5733887633008e+61,
+  "V0_implicit_quarter": 2252300587271902.0,
+  "V_res_GeV4": 2.5733887633008e-47
+ },
+ "beta_eslemesi": {
+  "b_h": "0",
+  "b_lP": "0",
+  "b_lS": "0",
+  "b_mP2": "0",
+  "b_mS2": "0"
+ },
+ "birim_hatasi": {
+  "dogru": "[GeV]",
+  "eq": "tab:units",
+  "makale": "[GeV]^(-1/2)",
+  "nicelik": "z = a Phidot/H"
+ },
+ "deltaN_katsayilari": {
+  "dogru": 0.13427857099738694,
+  "makale_iddiasi": 0.328515111695138,
+  "oran": 2.446519271504095,
+  "rho_psi_over_rho_gamma_per_dN": 0.22710731766023895,
+  "rho_rad_over_rho_gamma": 1.6913146749577674
+ },
+ "schema": "ptum.q67/v1.0",
+ "sembolik_kontroller": {
+  "M01": "Phi EOM",
+  "M02": "psi EOM",
+  "M03": "esik kosulu",
+  "M04": "psi_0 ve kararlilik",
+  "M05": "quartik baskinlik",
+  "M06": "virial w=1/3",
+  "M07": "wall tension",
+  "M08": "Delta N iliskisi",
+  "M12": "beta eslemesi",
+  "M15": "otonom sistem"
+ }
+}

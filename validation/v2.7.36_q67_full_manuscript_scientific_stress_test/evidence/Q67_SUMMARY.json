@@ -1,0 +1,39 @@
+{
+ "ana_bulgular": {
+  "CW_geri_tepme": "|V_CW|/V <= 1.1e-10",
+  "DE_taramasi": "89.5%/95.0% (metin 89.6%/95.1%)",
+  "MS_tilt": "3.95-5.65e-4 (makale 3.5-5.7e-4)",
+  "acik_kalan": "reheating/termalizasyon, lattice, UV tamamlanma, CLASS olabilirlik",
+  "beta_eslesmesi": "5 kanal, fark=0",
+  "defect_block": "6/6 nicelik <=3%",
+  "otonum_denklem": "basili (1-X^2)(sqrt(3/2)s-3X) dogru; dogrudan kozmik-zaman cozumuyle |dx|=1e-4",
+  "planck_ns": "-1.19..-2.01 sigma (sistematik dusuk)",
+  "tab_exactscan_8_satir": "24 sayisal sutun yeniden uretildi (N_end<=0.5%, Phi*<=3e-4, eps<=1.2%, n_s<=2.2e-4)",
+  "x_end_Phi_c": "0.98623 vs 0.986228 (bagil 2e-6)"
+ },
+ "guven": "YUKSEK (niceliksel cekirdek) / ORTA (makale duzeyi iddia)",
+ "hata_defteri": {
+  "gate": 1,
+  "minor": 8,
+  "moderate": 2,
+  "repo": 2
+ },
+ "hukum": "KISMI DOGRULAMA",
+ "kontroller": {
+  "basarisiz": 0,
+  "gecen": 82,
+  "toplam": 82
+ },
+ "olgunluk": {
+  "maksimum": 252,
+  "oran": 0.49603174603174605,
+  "puan": 125
+ },
+ "onerilen_duzeltmeler": 5,
+ "schema": "ptum.q67/v1.0",
+ "zincirler": {
+  "FAIL": 1,
+  "OK": 2,
+  "PARTIAL": 4
+ }
+}
