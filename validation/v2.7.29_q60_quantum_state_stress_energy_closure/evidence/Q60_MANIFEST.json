@@ -23,10 +23,11 @@
   "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_STATE_AUDIT.json",
   "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_STATE_BRANCHES.json",
   "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_STRESS_ENERGY.json",
-  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_SUMMARY.json"
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_SUMMARY.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/tests/README.md"
  ],
  "manifest": "SHA256SUMS",
- "n_files": 24,
+ "n_files": 25,
  "note": "SHA256SUMS kendisini ve Q60_MANIFEST.json'u icermez",
  "schema": "ptum.q60/v1.0"
 }

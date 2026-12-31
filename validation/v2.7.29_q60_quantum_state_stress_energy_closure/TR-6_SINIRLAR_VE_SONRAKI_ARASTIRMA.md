@@ -67,4 +67,4 @@ pytest tests/test_ptum_q60_quantum_state_stress_energy.py -q
 
 Tüm sayılar `evidence/*.json` içinde, her biri tanım/birim/denklem/kaynak/
 başlangıç koşulu/çözücü/tolerans/kalıntı/durum alanlarıyla birlikte kayıtlıdır
-(`num()` kayıtları). Manifest: `SHA256SUMS` (24 satır: kod + 7 doküman + 15 kanıt json + test).
+(`num()` kayıtları). Manifest: `SHA256SUMS` (25 satır: kod + 7 doküman + 15 kanıt json + test + test yerleşim notu).
