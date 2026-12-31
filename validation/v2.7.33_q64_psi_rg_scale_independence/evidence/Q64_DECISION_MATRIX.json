@@ -1,0 +1,80 @@
+{
+  "genel_karar": "RG_CONDITIONALLY_CLOSED",
+  "kapanan_satir": 7,
+  "matris": [
+    {
+      "baslik": "Kaynak denetimi (10 girdi, main.tex)",
+      "durum": "KAPANDI",
+      "gerekce": "10/10 girdi konumlandi; 4 TANIMSIZ, 1 KAPSAM_DISI",
+      "id": "M01"
+    },
+    {
+      "baslik": "psi icin kanonik mu_R",
+      "durum": "EKSIK",
+      "gerekce": "Kanonik metin psi sektorune olcek atasamaz (R01)",
+      "id": "M02"
+    },
+    {
+      "baslik": "Dallanma karari (A3 + B)",
+      "durum": "KAPANDI",
+      "gerekce": "Dal A3 (olcek yalnizca Phi'de) + Dal B (R1/R2/R3, CONDITIONAL_SCHEME)",
+      "id": "M03"
+    },
+    {
+      "baslik": "beta-fonksiyonlari: tek-skaler sektor",
+      "durum": "KOSULLU_KAPANDI",
+      "gerekce": "Naif yol (beta'lar tam V'ye) mu_R'ye bagimli gorunur calisma verir -> Dal C->D; dogru kuantum sayimi ile MS-bar betalari CW RG denklemini makine hassasiyetinde dogrular (sema varsayimi altinda)",
+      "id": "M04"
+    },
+    {
+      "baslik": "beta-fonksiyonlari: Phi-psi karisik sektor",
+      "durum": "KISMI",
+      "gerekce": "Yalniz alpha*m_psi^2 kombinasyonu; tek parametreli RG degismezligi tutmuyor",
+      "id": "M05"
+    },
+    {
+      "baslik": "Olcek bagimsizligi: tek-skaler sektor",
+      "durum": "KOSULLU_KAPANDI",
+      "gerekce": "5 olcekte kayma < 1e-2 (b_m2,b_lam calistirilmis)",
+      "id": "M06"
+    },
+    {
+      "baslik": "Olcek bagimsizligi: karisik sektor",
+      "durum": "KAPANMADI",
+      "gerekce": "Ayni olcek ailesinde gozlenebilirler birlikte sabitlenemiyor",
+      "id": "M07"
+    },
+    {
+      "baslik": "Dal E/F karari",
+      "durum": "E",
+      "gerekce": ">=3 olcek, calistirilmis baglasimlar, kalinti, mertebe, gecerlilik penceresi",
+      "id": "M08"
+    },
+    {
+      "baslik": "Nokta-ayirma penceresi Lambda/Hcal >= 100",
+      "durum": "YENIDEN_TURETILDI_YOK",
+      "gerekce": "94.6 < 100 -> pencere YOK; 0.95 sinir oranidir",
+      "id": "M09"
+    },
+    {
+      "baslik": "Korunum ozdesligi (w=1/3 -> Q=0)",
+      "durum": "KAPANDI",
+      "gerekce": "Kimlik gecerli; sektor korunumu sonlu kosullara bagli",
+      "id": "M10"
+    },
+    {
+      "baslik": "Phi geri-tetikleme zinciri",
+      "durum": "KURULMADI",
+      "gerekce": "Halka 1 (psi <T_munu>) kapali degil; kucuk oran kanit sayilmadi",
+      "id": "M11"
+    },
+    {
+      "baslik": "Q63 bagimsiz yeniden uretim",
+      "durum": "KISMI",
+      "gerekce": "Ayni sayisal sema; sayisal degerler korundu, bagimsiz sema degil",
+      "id": "M12"
+    }
+  ],
+  "schema": "ptum.q64/v1.0",
+  "toplam": 12
+}

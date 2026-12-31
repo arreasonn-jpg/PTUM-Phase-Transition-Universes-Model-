@@ -1,0 +1,346 @@
+{
+ "kontroller": [
+  {
+   "desc": "Provenance kaydi (git head + dal)",
+   "detail": "45562b7e10e6 / arena/df1d29e2-ptum-phase-transition-universe",
+   "id": "Q64_C01",
+   "passed": true
+  },
+  {
+   "desc": "main.tex degismedi (0d326d5ed388a3bd)",
+   "detail": "0d326d5ed388a3bd536a5f8d9d88607e",
+   "id": "Q64_C02",
+   "passed": true
+  },
+  {
+   "desc": "Q63 paketi manifesti tam dogrulandi",
+   "detail": "{\"paket\": \"v2.7.32_q63_renormalization_conditions_semiclassical_closure\", \"ok\": 36, \"uyusmazlik\": 0, \"eksik\": 0}",
+   "id": "Q64_C03",
+   "passed": true
+  },
+  {
+   "desc": "Onceki 6 pakette uyusmazlik/eksik yok",
+   "detail": "ok=179 uyusmazlik=0 eksik=0 paket=6",
+   "id": "Q64_C04",
+   "passed": true
+  },
+  {
+   "desc": "Motor onceki hicbir motoru import etmiyor",
+   "detail": "[]",
+   "id": "Q64_C05",
+   "passed": true
+  },
+  {
+   "desc": "Q63 sozlesmesi donduruldu (19 anahtar)",
+   "detail": "anahtar=19",
+   "id": "Q64_C06",
+   "passed": true
+  },
+  {
+   "desc": "Kaynak denetimi 10 girdiyi kapsiyor",
+   "detail": "girdi=10",
+   "id": "Q64_C07",
+   "passed": true
+  },
+  {
+   "desc": "psi icin mu_R kanonik kaynakta yok (KAPSAM_DISI)",
+   "detail": "R01 main.tex satirlari: [300, 316, 319, 338]",
+   "id": "Q64_C08",
+   "passed": true
+  },
+  {
+   "desc": "lambda_psi operatoru var, degeri benchmark",
+   "detail": "R04: benchmark olarak isaretli",
+   "id": "Q64_C09",
+   "passed": true
+  },
+  {
+   "desc": "Sonlu kosullar icin kanonik girdi eksik (>=2 tanimsiz)",
+   "detail": "tanimsiz/kapsam-disi=4",
+   "id": "Q64_C10",
+   "passed": true
+  },
+  {
+   "desc": "Kesikli 1-loop RG denklemi TAM cozulebilir -> GORUNUR calisma",
+   "detail": "b_lam=-1.9978e-01 b_m2=-1.0000e+06 gamma=-5.0016e-01 (artik 8.5e-14)",
+   "id": "Q64_C11",
+   "passed": true
+  },
+  {
+   "desc": "Gorunur calisma mu_R'ye SIDDETLE bagimli (isaret+genlik) -> beta degil",
+   "detail": "b_m2: -1.00e+06 .. 2.77e+05 ; goreli yayilim=1.28 (isaret degisimi=True)",
+   "id": "Q64_C12",
+   "passed": true
+  },
+  {
+   "desc": "Kapali form dogrulandi: b_m2^app = m^2/(ln(m^2/mu_R^2) - 1)",
+   "detail": "en buyuk sapma=3.67e-14",
+   "id": "Q64_C13",
+   "passed": true
+  },
+  {
+   "desc": "Gorunur ve MS-bar beta'lar arasinda isaret celiskisi",
+   "detail": "gorunur b_lam=-1.9978e-01 (<0) vs MS-bar=1.8998e-04 (>0)",
+   "id": "Q64_C14",
+   "passed": true
+  },
+  {
+   "desc": "Leading-log ozdesligi d/dm2[cL(V)] = -M^2/(16 pi^2) (rel < 1e-8)",
+   "detail": "rel=1.65e-11",
+   "id": "Q64_C15",
+   "passed": true
+  },
+  {
+   "desc": "Dis MS-bar girdileri boyut/isaret/perturbatif gecerlilik testini geciyor",
+   "detail": "b_lam=1.8998e-04 b_m2=6.3326e+02 lambda_ref=0.10 < 10.53 (16pi^2/15)",
+   "id": "Q64_C16",
+   "passed": true
+  },
+  {
+   "desc": "Dal C -> Dal D gecisi gerekceli: gorunur cozum kanoniklestirilmedi",
+   "detail": "gorunur cozum isaret celiskisi -> beta'lar DIS_INPUT, sifir DOLDURULMADI",
+   "id": "Q64_C17",
+   "passed": true
+  },
+  {
+   "desc": "Dal D tablosu 7 eksik girdiyi siniflandiriyor (sifir doldurma yok)",
+   "detail": "girdi=7 hesaplanamaz=2",
+   "id": "Q64_C18",
+   "passed": true
+  },
+  {
+   "desc": "Karisik sektorde TEK calisma parametresi yetmiyor (artik > kesme duzeyi)",
+   "detail": "artik=2.980e-02 ; kesme duzeyi lam/16pi^2=1.900e-04",
+   "id": "Q64_K01",
+   "passed": true
+  },
+  {
+   "desc": "Karisik sektor 2 parametre ile 5x iyilesiyor ama TAM kapanmiyor",
+   "detail": "artik: 1-par=2.98e-02 -> 2-par=3.67e-03 ; b_alpha=6.1130e-06 (KOSUL, turetme degil)",
+   "id": "Q64_K02",
+   "passed": true
+  },
+  {
+   "desc": "Uc olcek ailesi (R1,R2,R3) tanimli ve CONDITIONAL_SCHEME etiketli",
+   "detail": "R1=H_ref R2=mu R3=grid(5)",
+   "id": "Q64_C20",
+   "passed": true
+  },
+  {
+   "desc": "Gozlenebilirler mu_R'ye bagimli (yayilim > 1e-3)",
+   "detail": "psi2=1.278e+00 rho=1.290e+00",
+   "id": "Q64_C21",
+   "passed": true
+  },
+  {
+   "desc": "mu_R secimi sonlu karsi-terimleri BELIRLEMEZ (ayni mu_R, farkli O)",
+   "detail": "ayni mu_R'de iki sonlu kosul arasindaki fark=1.893e-02",
+   "id": "Q64_C22",
+   "passed": true
+  },
+  {
+   "desc": "R3 grid'i R1/R2'yi kapsiyor",
+   "detail": "grid=['1.593e+01', '1.000e+06', '1.000e+10', '1.411e+12', '1.000e+16']",
+   "id": "Q64_C23",
+   "passed": true
+  },
+  {
+   "desc": "F(phi) ALANDAN BAGIMSIZ (rel < 1e-12) -> MS-bar betalari CW RG denklemini dogruluyor",
+   "detail": "en buyuk alan bagimliligi=2.00e-13 (5 phi x 5 mu_R)",
+   "id": "Q64_C24",
+   "passed": true
+  },
+  {
+   "desc": "Kalan terim tam olarak -m^4/(32 pi^2) SABITI (vakum karsi-terimi)",
+   "detail": "en buyuk sapma=0.00e+00 ; beta_V0 = m^4/(32 pi^2)",
+   "id": "Q64_C25",
+   "passed": true
+  },
+  {
+   "desc": "Alan-bagimli gozlenebilirler (d/dm2, d/dphi) icin olcek bagimsizligi TAM",
+   "detail": "sabit terim alan turevlerinde duser",
+   "id": "Q64_C26",
+   "passed": true
+  },
+  {
+   "desc": "Vakum enerjisi icin sonlu kosul kanonik metinde YOK -> sektor KOSULLU",
+   "detail": "beta_V0 gerekli; kanonik psi sektoru V0 karsi-terimini tanimlamiyor (S1 R08/R10)",
+   "id": "Q64_C27",
+   "passed": true
+  },
+  {
+   "desc": "Mertebe bagimliligi: alan-bagimli kalinti makine hassasiyetinde (lambda'dan bagimsiz)",
+   "detail": "uc lambda degerinde < 1e-12 ; oran=6.6",
+   "id": "Q64_C28",
+   "passed": true
+  },
+  {
+   "desc": "Gecerlilik penceresi hesaplandi (>= 8 dekad)",
+   "detail": "1e+00 .. 1e+30",
+   "id": "Q64_C29",
+   "passed": true
+  },
+  {
+   "desc": "Gereksinim Lambda/Hcal >= 100 yeniden turetildi",
+   "detail": "20/0.2 = 100.0",
+   "id": "Q64_C30",
+   "passed": true
+  },
+  {
+   "desc": "Olculen Lambda/Hcal = 94.6 < 100 -> pencere YOK",
+   "detail": "pencere_orani=0.9460 < 1",
+   "id": "Q64_C31",
+   "passed": true
+  },
+  {
+   "desc": "Q63'un 0.95 degeri pencere ORANIDIR (sinir orani), marj degil",
+   "detail": "Lambda/(100 Hcal)=0.9460 vs Q63 dinamik aralik=0.9459",
+   "id": "Q64_C32",
+   "passed": true
+  },
+  {
+   "desc": "Eksik oran nicelendi (5.40%)",
+   "detail": "0.0540",
+   "id": "Q64_C33",
+   "passed": true
+  },
+  {
+   "desc": "H2 hedefi Lambda/Hcal >= 1e3 -> pencere 10x genis",
+   "detail": "oran=10.00 ln=2.303",
+   "id": "Q64_C34",
+   "passed": true
+  },
+  {
+   "desc": "Iz kimligi: w=1/3 icin eps-3p=0 -> Q=0 (K_'den bagimsiz)",
+   "detail": "Q=0.000e+00",
+   "id": "Q64_C35",
+   "passed": true
+  },
+  {
+   "desc": "Kalinti serisi sinirli azaliyor (oran > 1)",
+   "detail": "oran=9.435 (25.869 -> 2.7418)",
+   "id": "Q64_C36",
+   "passed": true
+  },
+  {
+   "desc": "Ampirik yakinsama mertebesi pozitif ve O(1-4) (duzenli yakinsama)",
+   "detail": "p=3.2380",
+   "id": "Q64_C37",
+   "passed": true
+  },
+  {
+   "desc": "Richardson siniri sifirla TUTARLI ancak hata cubugu degerden buyuk",
+   "detail": "R=1.2000 +- 1.5418 -> kapanma KANITLANMADI",
+   "id": "Q64_C38",
+   "passed": true
+  },
+  {
+   "desc": "Q62 kalinti degeri (-0.095) yeniden uretilmedi",
+   "detail": "Q63 olcumu Q62 ile uyusmuyor; fark KORUNDU (ortalama alinmadi)",
+   "id": "Q64_C39",
+   "passed": true
+  },
+  {
+   "desc": "Geri-tetikleme zinciri 5 halka olarak belgelendi",
+   "detail": "halka=5 kapali=2 kosullu=1 acik=2",
+   "id": "Q64_C40",
+   "passed": true
+  },
+  {
+   "desc": "Kucuk oran kanit olarak KULLANILMADI (beyan edildi)",
+   "detail": "rho_psi/rho_Phi=1.58e-15 -> 'ihmal edilebilir' SONUCU CIKARILMADI",
+   "id": "Q64_C41",
+   "passed": true
+  },
+  {
+   "desc": "Zincir halka 1 (psi <T_munu>) kapali degil -> zincir TAM degil",
+   "detail": "halka 1 ve 5 KURULMADI",
+   "id": "Q64_C42",
+   "passed": true
+  },
+  {
+   "desc": "Bolum VII tablosu 24 satir ve yalnizca izinli etiketler",
+   "detail": "satir=24 etiketler=['CONDITIONALLY_FIXED', 'NOT_COMPUTABLE_FROM_CANONICAL_INPUTS', 'RG_DERIVED', 'SCHEME_DEPENDENT']",
+   "id": "Q64_C53",
+   "passed": true
+  },
+  {
+   "desc": "Beta'lar AILE-BAGIMSIZ (RG_DERIVED); sonlu parcalar aile-bagimli",
+   "detail": "RG_DERIVED=12 ; R3'te sceme-bagimli sonlu parca var",
+   "id": "Q64_C54",
+   "passed": true
+  },
+  {
+   "desc": "Vakum ve b_alpha hicbir ailede kanonik girdilerle hesaplanamaz",
+   "detail": "vakum_V0 ve b_alpha: 6/6 NOT_COMPUTABLE",
+   "id": "Q64_C55",
+   "passed": true
+  },
+  {
+   "desc": "Arka plan Q63 ile ayni (a_ref=2.718273, Hcal_ref=43.30180)",
+   "detail": "a_ref=2.718273 Hcal_ref=43.30180",
+   "id": "Q64_C43",
+   "passed": true
+  },
+  {
+   "desc": "ren8(rho) Q63 degeri yeniden uretildi (rel < 1e-6)",
+   "detail": "0.4414062500 vs 0.44140625",
+   "id": "Q64_C44",
+   "passed": true
+  },
+  {
+   "desc": "UV katsayilari c4, c2(psi2) analitik ongoruyle uyumlu (rel < 5e-3)",
+   "detail": "c4 rel=6.71e-04 c2 rel=2.29e-03",
+   "id": "Q64_C45",
+   "passed": true
+  },
+  {
+   "desc": "Log katsayisi cL(psi2) analitikten 3.21% sapmis (Q63 ile ayni)",
+   "detail": "fit=-65.43570 analitik=-67.60408",
+   "id": "Q64_C46",
+   "passed": true
+  },
+  {
+   "desc": "ren8 ussu (Lambda ladder) kucuk",
+   "detail": "e8=4.3829e-03",
+   "id": "Q64_C47",
+   "passed": true
+  },
+  {
+   "desc": "Sembolik: d/dm2[cL(V)] = -M^2/(16 pi^2) kesin dogrulandi",
+   "detail": "sympy: fark sifir",
+   "id": "Q64_C48",
+   "passed": true
+  },
+  {
+   "desc": "Sembolik: b_m2^app kapali formu ve mu_R bagimliligi (beta degil)",
+   "detail": "kapali form: b_m2 = m2/(log(m2/mu**2) - 1) ; mu bagimliligi=True ; en buyuk sapma=0.0e+00",
+   "id": "Q64_C49",
+   "passed": true
+  },
+  {
+   "desc": "Karar matrisi 12 satir",
+   "detail": "satir=12",
+   "id": "Q64_C50",
+   "passed": true
+  },
+  {
+   "desc": "Genel karar kanonik kapanis DEGIL (kosullu)",
+   "detail": "RG_CONDITIONALLY_CLOSED",
+   "id": "Q64_C51",
+   "passed": true
+  },
+  {
+   "desc": "Karisik sektor + geri-tetikleme acik -> tam kapanis iddia edilmedi",
+   "detail": "M05/M07/M11 acik",
+   "id": "Q64_C52",
+   "passed": true
+  }
+ ],
+ "ozet": {
+  "basarili": 56,
+  "basarisiz": 0,
+  "toplam": 56
+ },
+ "schema": "ptum.q64/v1.0"
+}

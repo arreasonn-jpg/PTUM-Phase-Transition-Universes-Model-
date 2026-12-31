@@ -1,0 +1,152 @@
+{
+  "ayrim": "mu_R secmek sonlu karsi-terimleri BELIRLEMEZ: beta'lar RG_DERIVED ve aile-bagimsizdir, sonlu parcalar ise aileye (R1/R2/R3) bagimlidir; vakum ve b_alpha kanonik girdilerle hesaplanamaz.",
+  "satir_sayisi": 24,
+  "satirlar": [
+    {
+      "ad": "<psi^2> sonlu parcasi",
+      "aile": "R1",
+      "etiket": "CONDITIONALLY_FIXED",
+      "nicelik": "psi2_sonlu"
+    },
+    {
+      "ad": "<psi^2> sonlu parcasi",
+      "aile": "R2",
+      "etiket": "CONDITIONALLY_FIXED",
+      "nicelik": "psi2_sonlu"
+    },
+    {
+      "ad": "<psi^2> sonlu parcasi",
+      "aile": "R3",
+      "etiket": "SCHEME_DEPENDENT",
+      "nicelik": "psi2_sonlu"
+    },
+    {
+      "ad": "rho - rho_vac (vakum cikarilmis)",
+      "aile": "R1",
+      "etiket": "CONDITIONALLY_FIXED",
+      "nicelik": "rho_sonlu"
+    },
+    {
+      "ad": "rho - rho_vac (vakum cikarilmis)",
+      "aile": "R2",
+      "etiket": "CONDITIONALLY_FIXED",
+      "nicelik": "rho_sonlu"
+    },
+    {
+      "ad": "rho - rho_vac (vakum cikarilmis)",
+      "aile": "R3",
+      "etiket": "SCHEME_DEPENDENT",
+      "nicelik": "rho_sonlu"
+    },
+    {
+      "ad": "vakum enerjisi V0 karsi-terimi",
+      "aile": "R1",
+      "etiket": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+      "nicelik": "vakum_V0"
+    },
+    {
+      "ad": "vakum enerjisi V0 karsi-terimi",
+      "aile": "R2",
+      "etiket": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+      "nicelik": "vakum_V0"
+    },
+    {
+      "ad": "vakum enerjisi V0 karsi-terimi",
+      "aile": "R3",
+      "etiket": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+      "nicelik": "vakum_V0"
+    },
+    {
+      "ad": "Phi-psi katsayisinin calismasi b_alpha",
+      "aile": "R1",
+      "etiket": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+      "nicelik": "b_alpha"
+    },
+    {
+      "ad": "Phi-psi katsayisinin calismasi b_alpha",
+      "aile": "R2",
+      "etiket": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+      "nicelik": "b_alpha"
+    },
+    {
+      "ad": "Phi-psi katsayisinin calismasi b_alpha",
+      "aile": "R3",
+      "etiket": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+      "nicelik": "b_alpha"
+    },
+    {
+      "ad": "beta_lambda_psi",
+      "aile": "R1",
+      "etiket": "RG_DERIVED",
+      "nicelik": "beta_lam"
+    },
+    {
+      "ad": "beta_lambda_psi",
+      "aile": "R2",
+      "etiket": "RG_DERIVED",
+      "nicelik": "beta_lam"
+    },
+    {
+      "ad": "beta_lambda_psi",
+      "aile": "R3",
+      "etiket": "RG_DERIVED",
+      "nicelik": "beta_lam"
+    },
+    {
+      "ad": "beta_m2_psi",
+      "aile": "R1",
+      "etiket": "RG_DERIVED",
+      "nicelik": "beta_m2"
+    },
+    {
+      "ad": "beta_m2_psi",
+      "aile": "R2",
+      "etiket": "RG_DERIVED",
+      "nicelik": "beta_m2"
+    },
+    {
+      "ad": "beta_m2_psi",
+      "aile": "R3",
+      "etiket": "RG_DERIVED",
+      "nicelik": "beta_m2"
+    },
+    {
+      "ad": "gamma_psi (alan anomal boyutu)",
+      "aile": "R1",
+      "etiket": "RG_DERIVED",
+      "nicelik": "gamma"
+    },
+    {
+      "ad": "gamma_psi (alan anomal boyutu)",
+      "aile": "R2",
+      "etiket": "RG_DERIVED",
+      "nicelik": "gamma"
+    },
+    {
+      "ad": "gamma_psi (alan anomal boyutu)",
+      "aile": "R3",
+      "etiket": "RG_DERIVED",
+      "nicelik": "gamma"
+    },
+    {
+      "ad": "leading-log katsayisi cL(<psi^2>)",
+      "aile": "R1",
+      "etiket": "RG_DERIVED",
+      "nicelik": "cL"
+    },
+    {
+      "ad": "leading-log katsayisi cL(<psi^2>)",
+      "aile": "R2",
+      "etiket": "RG_DERIVED",
+      "nicelik": "cL"
+    },
+    {
+      "ad": "leading-log katsayisi cL(<psi^2>)",
+      "aile": "R3",
+      "etiket": "RG_DERIVED",
+      "nicelik": "cL"
+    }
+  ],
+  "schema": "ptum.q64/v1.0",
+  "secenek": "VII_TABLO"
+}

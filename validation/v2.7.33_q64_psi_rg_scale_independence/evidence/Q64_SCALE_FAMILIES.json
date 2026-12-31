@@ -1,0 +1,127 @@
+{
+  "aileler": {
+    "R1": {
+      "etiket": "CONDITIONAL_SCHEME",
+      "mu": 15.92989,
+      "tanim": "mu_R = H_ref (sabit referans Hubble olcegi)"
+    },
+    "R2": {
+      "etiket": "CONDITIONAL_SCHEME",
+      "mu": 1410673597966.5894,
+      "tanim": "mu_R = mu (kanonik kutle olcegi, Q63)"
+    },
+    "R3": {
+      "etiket": "CONDITIONAL_SCHEME",
+      "grid": [
+        15.92989,
+        1000000.0,
+        10000000000.0,
+        1410673597966.5894,
+        1e+16
+      ],
+      "mu": null,
+      "tanim": "mu_R genel pozitif (grid)"
+    }
+  },
+  "ayni_mu_farkli_sonlu_kosul_farki": 0.018928345958407977,
+  "model": "1-loop CW tek-skaler modeli (m^2 = m_psi^2 = 1e26 GeV^2, lambda = 0.10 BENCHMARK). Bu model sonlu-kosul serbestliginin BUYUKLUGUNU olcer; Q63'un mod-toplami yayilimi (psi2 rel 1.63e6) farkli bir mekanizmadir (kip kesmesi) ve ayrica raporlanir.",
+  "satirlar": [
+    {
+      "aile": "R1",
+      "c_gerekli_rho_over_1_16pi2": -0.0,
+      "etiket": "CONDITIONAL_SCHEME",
+      "ln_oran": 0.0,
+      "mu_R": 15.92989,
+      "p": 8.379708013966111e+50,
+      "p_kaymasi_rel": 0.0,
+      "psi2": 3.3772135014970283e+25,
+      "psi2_kaymasi_rel": 0.0,
+      "rho": 8.363876579021995e+50,
+      "rho_kaymasi_rel": 0.0
+    },
+    {
+      "aile": "R2",
+      "c_gerekli_rho_over_1_16pi2": 150.68904340262532,
+      "etiket": "CONDITIONAL_SCHEME",
+      "ln_oran": 25.206891216608927,
+      "mu_R": 1410673597966.5894,
+      "p": 3.9848284518340723e+49,
+      "p_kaymasi_rel": -0.9524466909205819,
+      "psi2": 1.8472343398394732e+24,
+      "psi2_kaymasi_rel": -0.9453030038219188,
+      "rho": 3.8265141023929194e+49,
+      "rho_kaymasi_rel": -0.9542495149678505
+    },
+    {
+      "aile": "R3",
+      "c_gerekli_rho_over_1_16pi2": -0.0,
+      "etiket": "CONDITIONAL_SCHEME",
+      "ln_oran": 0.0,
+      "mu_R": 15.92989,
+      "p": 8.379708013966111e+50,
+      "p_kaymasi_rel": 0.0,
+      "psi2": 3.3772135014970283e+25,
+      "psi2_kaymasi_rel": 0.0,
+      "rho": 8.363876579021995e+50,
+      "rho_kaymasi_rel": 0.0
+    },
+    {
+      "aile": "R3",
+      "c_gerekli_rho_over_1_16pi2": 66.04182423605444,
+      "etiket": "CONDITIONAL_SCHEME",
+      "ln_oran": 11.047313339276453,
+      "mu_R": 1000000.0,
+      "p": 4.881811565205867e+50,
+      "p_kaymasi_rel": -0.41742462182816453,
+      "psi2": 1.9780549219929314e+25,
+      "psi2_kaymasi_rel": -0.4142937895054273,
+      "rho": 4.865980130261752e+50,
+      "rho_kaymasi_rel": -0.4182147375935166
+    },
+    {
+      "aile": "R3",
+      "c_gerekli_rho_over_1_16pi2": 121.1020602698887,
+      "etiket": "CONDITIONAL_SCHEME",
+      "ln_oran": 20.257653711252637,
+      "mu_R": 10000000000.0,
+      "p": 1.965553476963878e+50,
+      "p_kaymasi_rel": -0.7654389062616536,
+      "psi2": 8.115516866961356e+24,
+      "psi2_kaymasi_rel": -0.7596978436997257,
+      "rho": 1.9497220420197628e+50,
+      "rho_kaymasi_rel": -0.7668877555044281
+    },
+    {
+      "aile": "R3",
+      "c_gerekli_rho_over_1_16pi2": 150.68904340262532,
+      "etiket": "CONDITIONAL_SCHEME",
+      "ln_oran": 25.206891216608927,
+      "mu_R": 1410673597966.5894,
+      "p": 3.9848284518340723e+49,
+      "p_kaymasi_rel": -0.9524466909205819,
+      "psi2": 1.8472343398394732e+24,
+      "psi2_kaymasi_rel": -0.9453030038219188,
+      "rho": 3.8265141023929194e+49,
+      "rho_kaymasi_rel": -0.9542495149678505
+    },
+    {
+      "aile": "R3",
+      "c_gerekli_rho_over_1_16pi2": 203.69241432064007,
+      "etiket": "CONDITIONAL_SCHEME",
+      "ln_oran": 34.07316426921691,
+      "mu_R": 1e+16,
+      "p": -2.4088336553991057e+50,
+      "p_kaymasi_rel": -1.287460332911887,
+      "psi2": -9.382031662490579e+24,
+      "psi2_kaymasi_rel": -1.2778039249911732,
+      "rho": -2.424665090343221e+50,
+      "rho_kaymasi_rel": -1.2898972823707953
+    }
+  ],
+  "schema": "ptum.q64/v1.0",
+  "secenek": "B_A3_R1R2R3",
+  "yayilim_rel": {
+    "psi2": 1.2778039249911732,
+    "rho": 1.2898972823707953
+  }
+}

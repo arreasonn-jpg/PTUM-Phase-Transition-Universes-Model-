@@ -1,0 +1,42 @@
+{
+  "H2_ref": 5.6218701994499096e+26,
+  "dH_over_H": 6.661338147750939e-16,
+  "oran": 1.5831434944115278e-15,
+  "rho_Phi": 1e+64,
+  "rho_psi_vac": 1.5831434944115278e+49,
+  "schema": "ptum.q64/v1.0",
+  "secenek": "L_ZINCIR_EKSIK",
+  "uyari": "Kucuk enerji orani geri-tetiklemenin ihmal edilebilir oldugunun KANITI DEGILDIR (kullanici kisiti). Zincir halka 1'de (psi sektorunun <T_munu>) kopmaktadir; bu halka nokta-ayirma ile kurulmadan geri-tetikleme KAPANMIS SAYILMAZ.",
+  "zincir": [
+    {
+      "ad": "psi sektoru <T_munu>",
+      "durum": "KURULMADI",
+      "girdi": "sonlu kosullar (YOK)",
+      "halka": 1
+    },
+    {
+      "ad": "rho_psi, p_psi -> H^2",
+      "durum": "KOSULLU (rho_psi_ren Q63: KOSULLU_KAPANDI)",
+      "girdi": "rho_psi_ren",
+      "halka": 2
+    },
+    {
+      "ad": "H^2 -> Phi arka plani",
+      "durum": "KURULDU (arka plan)",
+      "girdi": "H(N) evolasyonu",
+      "halka": 3
+    },
+    {
+      "ad": "Phi -> m_eff^2(Phi) -> psi",
+      "durum": "KURULDU (analitik)",
+      "girdi": "alpha, m_psi",
+      "halka": 4
+    },
+    {
+      "ad": "geri besleme <T_munu>",
+      "durum": "KURULMADI (dongu halka 1'e bagli)",
+      "girdi": "halka 1",
+      "halka": 5
+    }
+  ]
+}

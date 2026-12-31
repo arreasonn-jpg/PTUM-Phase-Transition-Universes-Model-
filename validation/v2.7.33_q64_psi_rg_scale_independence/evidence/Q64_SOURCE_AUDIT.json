@@ -1,0 +1,252 @@
+{
+  "girdiler": [
+    {
+      "ad": "psi renormalizasyon olcegi mu_R",
+      "dogrulandi": true,
+      "durum": "KAPSAM_DISI",
+      "id": "R01",
+      "main_tex": [
+        {
+          "metin": "\\left[\\ln\\frac{m_{{\\rm eff},i}^2(\\Phi)}{\\mu_R^2}",
+          "satir": 300,
+          "token": "\\mu_R"
+        },
+        {
+          "metin": "\\left[\\ln\\frac{m_i^2(\\Phi)}{\\mu_R^2} - c_i\\right],",
+          "satir": 316,
+          "token": "\\mu_R"
+        },
+        {
+          "metin": "fermions), $\\mu_R$ is the renormalization scale, and $c_i$ is a",
+          "satir": 319,
+          "token": "\\mu_R"
+        },
+        {
+          "metin": "$\\mu_R$ is chosen to be of order the symmetry-breaking scale",
+          "satir": 338,
+          "token": "\\mu_R"
+        }
+      ],
+      "not": "mu_R yalnizca Phi sektorunun CW potansiyelinde gecer (S2'de dogrulanir); psi sektorunun kendi olcegi yok.",
+      "token": [
+        "\\mu_R"
+      ]
+    },
+    {
+      "ad": "psi alan normalizasyonu Z_psi",
+      "dogrulandi": false,
+      "durum": "KANONIK_SESSIZ",
+      "id": "R02",
+      "main_tex": [],
+      "not": "Kanuniki kinetik terim 1/2(dpsi)^2; karsi-terim/alan yeniden normalizasyonu metinde yok (Z=1 varsayimi).",
+      "token": [
+        "Z_\\psi",
+        "field renormalization"
+      ]
+    },
+    {
+      "ad": "psi kutlesi m_psi",
+      "dogrulandi": true,
+      "durum": "KANONIK",
+      "id": "R03",
+      "main_tex": [
+        {
+          "metin": "$m_\\psi=10^{13}\\,\\mathrm{GeV}$,",
+          "satir": 1242,
+          "token": "m_\\psi=10^{13}"
+        }
+      ],
+      "not": "m_psi = 1e13 GeV kanonik sabit listesinde.",
+      "token": [
+        "m_\\psi=10^{13}"
+      ]
+    },
+    {
+      "ad": "psi oz-etkilesimi lambda_psi",
+      "dogrulandi": true,
+      "durum": "OPERATOR_KANONIK_DEGER_BENCHMARK",
+      "id": "R04",
+      "main_tex": [
+        {
+          "metin": "-\\frac{\\lambda_\\psi}{4}\\psi^4,",
+          "satir": 358,
+          "token": "\\lambda_\\psi"
+        },
+        {
+          "metin": "+\\lambda_\\psi\\psi^3",
+          "satir": 420,
+          "token": "\\lambda_\\psi"
+        },
+        {
+          "metin": "+\\frac{\\lambda_\\psi}{4}\\psi^4\\). Its derivative is",
+          "satir": 490,
+          "token": "\\lambda_\\psi"
+        },
+        {
+          "metin": "+ \\frac{\\lambda_\\psi}{4}\\psi^4\\right] \\\\",
+          "satir": 495,
+          "token": "\\lambda_\\psi"
+        }
+      ],
+      "not": "Operator Lagrangiyen'de var (lambda_psi psi^4/4) ancak deger yalnizca 'quoted benchmark' olarak ~0.1; kanonik deger YOK.",
+      "token": [
+        "\\lambda_\\psi"
+      ]
+    },
+    {
+      "ad": "Phi-psi etkilesim katsayisi",
+      "dogrulandi": true,
+      "durum": "KANONIK",
+      "id": "R05",
+      "main_tex": [
+        {
+          "metin": "+\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}\\Phi\\psi^2",
+          "satir": 414,
+          "token": "\\alpha m_\\psi^2"
+        },
+        {
+          "metin": "+ \\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}\\Phi\\psi^2.",
+          "satir": 474,
+          "token": "\\alpha m_\\psi^2"
+        },
+        {
+          "metin": "+ \\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}\\Phi\\psi^2 = 0,",
+          "satir": 480,
+          "token": "\\alpha m_\\psi^2"
+        },
+        {
+          "metin": "=-\\alpha m_\\psi^2\\Phi\\psi^2/E_{\\rm th}^2\\).",
+          "satir": 486,
+          "token": "\\alpha m_\\psi^2"
+        }
+      ],
+      "not": "alpha = (E_th/Phi_c)^2 kanonik sabitlerle tanimli; Phi^2 psi^2 katsayisi alpha m_psi^2/(2 E_th^2).",
+      "token": [
+        "\\alpha m_\\psi^2",
+        "\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}"
+      ]
+    },
+    {
+      "ad": "psi-SM baglasimi",
+      "dogrulandi": true,
+      "durum": "YOK",
+      "id": "R06",
+      "main_tex": [
+        {
+          "metin": "The superscript \\((0)\\) denotes that the explicit Standard Model",
+          "satir": 280,
+          "token": "Standard Model"
+        },
+        {
+          "metin": "$\\Phi$, $\\psi$, $\\chi$, $\\Phi_{\\rm res}$ and the Standard Model",
+          "satir": 1937,
+          "token": "Standard Model"
+        },
+        {
+          "metin": "curved-spacetime chiral Standard Model action specified explicitly in",
+          "satir": 2075,
+          "token": "Standard Model"
+        },
+        {
+          "metin": "Assume $\\psi$ is a real Standard Model gauge singlet and $H$",
+          "satir": 2145,
+          "token": "Standard Model"
+        }
+      ],
+      "not": "Lagrangiyen'de psi'nin SM operatorlerine baglasimi tanimli degil.",
+      "token": [
+        "Standard Model",
+        "SM coupling",
+        "g_{\\rm SM}"
+      ]
+    },
+    {
+      "ad": "operator karisim matrisi",
+      "dogrulandi": false,
+      "durum": "TANIMSIZ",
+      "id": "R07",
+      "main_tex": [],
+      "not": "psi operator bazisi ve karisim matrisi hicbir kanonik metinde yok.",
+      "token": [
+        "mixing matrix",
+        "operator mixing"
+      ]
+    },
+    {
+      "ad": "karsi-terimler (psi)",
+      "dogrulandi": true,
+      "durum": "TANIMSIZ",
+      "id": "R08",
+      "main_tex": [
+        {
+          "metin": "counterterms, or continuum renormalization are applied, so evolving",
+          "satir": 5258,
+          "token": "counterterm"
+        },
+        {
+          "metin": "a Hadamard quantum state, vacuum subtraction, counterterms, continuum",
+          "satir": 5319,
+          "token": "counterterm"
+        },
+        {
+          "metin": "quartic term is an ensemble Wick expectation, not a counterterm.",
+          "satir": 5426,
+          "token": "counterterm"
+        },
+        {
+          "metin": "The bare WKB cutoff audit motivates deriving local ultraviolet counterterms",
+          "satir": 5472,
+          "token": "counterterm"
+        }
+      ],
+      "not": "psi sektoru icin karsi-terim listesi/tanimi yok.",
+      "token": [
+        "counterterm",
+        "counter-term"
+      ]
+    },
+    {
+      "ad": "renormalizasyon semasi",
+      "dogrulandi": true,
+      "durum": "KISMI",
+      "id": "R09",
+      "main_tex": [
+        {
+          "metin": "scheme-dependent constant ($c_i = 3/2$ for $\\overline{\\rm MS}$). In",
+          "satir": 320,
+          "token": "\\overline{\\rm MS}"
+        },
+        {
+          "metin": "$\\overline{\\rm MS}$ renormalization scheme.",
+          "satir": 341,
+          "token": "\\overline{\\rm MS}"
+        }
+      ],
+      "not": "MS-bar (c_i = 3/2) yalnizca Phi CW potansiyeli icin belirtilmis; psi sektorunun semasi tanimsiz.",
+      "token": [
+        "\\overline{\\rm MS}",
+        "scheme-dependent constant"
+      ]
+    },
+    {
+      "ad": "referans fiziksel gozlenebilir (psi)",
+      "dogrulandi": false,
+      "durum": "TANIMSIZ",
+      "id": "R10",
+      "main_tex": [],
+      "not": "psi kutlesini fiziksel olarak sabitleyen bir kosul (kutup kutlesi vb.) tanimli degil.",
+      "token": [
+        "pole mass",
+        "decay constant",
+        "physical observable"
+      ]
+    }
+  ],
+  "karar": "psi sektorunun kanonik mu_R'i ve sonlu kosullari yoktur. Dal A3 (olcek yalnizca Phi sektorune ait) ile Dal B (kosullu aileler) birlikte izlenir; sektorler arasi iliski S2'de aranir.",
+  "ozet": {
+    "benchmark": 1,
+    "secenek": "A3+B",
+    "tanimsiz_veya_kapsam_disi": 4
+  },
+  "schema": "ptum.q64/v1.0"
+}
