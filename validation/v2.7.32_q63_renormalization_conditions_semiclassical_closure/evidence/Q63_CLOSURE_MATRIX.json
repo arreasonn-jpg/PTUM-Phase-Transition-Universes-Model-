@@ -1,0 +1,91 @@
+{
+  "genel_karar": "PARTIALLY_CLOSED",
+  "gerekce": "UV yakinsamasi ve mertebe-8 adiyabatik renormalizasyon kapaniyor; ancak (i) psi sektorunun renormalizasyon olcegi kanonik kaynakta tanimli olmadigi icin sonlu degerler ve Phi kaynagi sema-bagimli, (ii) noktasal ayirmada sigma->0 limiti kurulamadi, (iii) korunum residuali bu cozunurlukte olculemedi. Bu nedenle ne CANONICALLY_CLOSED ne de CONDITIONALLY_CLOSED (Q62) ilan edilebilir; sonuc PARTIALLY_CLOSED.",
+  "izinli_degerler": [
+    "KAPANDI",
+    "KOSULLU_KAPANDI",
+    "KISMI",
+    "KURULMADI",
+    "HESAPLANAMAZ"
+  ],
+  "izinli_kararlar": [
+    "CANONICALLY_CLOSED",
+    "CONDITIONALLY_CLOSED",
+    "PARTIALLY_CLOSED",
+    "NOT_ESTABLISHED",
+    "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS"
+  ],
+  "kosullar": [
+    "psi sektoru icin mu_R kanonik kaynakta tanimsiz (K07); R1/R2/R3 aileleri arasindaki fark as-subtracted degeri baskin kil minor",
+    "T_munu noktasal ayrimi icin tam parametrix (Delta^{1/2}, V ust mertebe) kurulmadi",
+    "korunum residualinin Phi degisimi bileseni hesaplanmadi",
+    "Hadamard olmayan durumlarda standart renormalize T_munu tanimli degildir"
+  ],
+  "matris": [
+    {
+      "deger": "KOSULLU_KAPANDI",
+      "gerekce": "Kanonik kaynaklar psi sektorunun mu_R ve ayirma mertebesini sabitlemez (K07 KAPSAM_DISI, K06/K08 TANIMSIZ); Dal B izlendi, R1/R2/R3 aileleri tanimlandi.",
+      "kanit": "Q63_CANONICAL_CONDITIONS.json, Q63_SCHEME_FAMILIES.json",
+      "konu": "kanonik renormalizasyon kosullari",
+      "no": 1
+    },
+    {
+      "deger": "KISMI",
+      "gerekce": "Kosidans noktasi normalizasyonu birebir tutarli ve kosidans Lambda^2 katsayisi kanonik 1/(8 pi^2 a^2) ile uyusuyor. Ancak sigma->0 limiti kurulamadi (Lambda/Hcal=95 oraninda dinamik aralik faktor 0.95; yerel katsayilar kararsiz). T_munu icin tam parametrix (Delta^{1/2}, V) kurulmadi: TAM noktasal ayirma YOK.",
+      "kanit": "Q63_POINT_SPLIT.json",
+      "konu": "tam noktasal ayirma",
+      "no": 2
+    },
+    {
+      "deger": "KISMI",
+      "gerekce": "Kosidans noktasindaki Lambda^2 katsayisi iki yontemde de kanonik 1/(8 pi^2 a^2) degerini veriyor (Hadamard kosulu). Ancak r-uzayinda log katsayi kararsiz oldugu icin adiyabatik cL ile MUTLAK karsilastirma yapilamadi; rho kanalinda yalniz regulator testi var. Iki yontemin mutlak sonlu parcalari karsilastirilmadi.",
+      "kanit": "Q63_POINT_SPLIT.json, Q63_SCHEME_FAMILIES.json",
+      "konu": "adiyabatik / noktasal karsilastirma",
+      "no": 3
+    },
+    {
+      "deger": "KOSULLU_KAPANDI",
+      "gerekce": "Deger sonlu ve UV yakinsak, ancak mu_R ailesi arasinda degisim degerin kendisinden buyuk: sayisal deger sema kosuluna bagli.",
+      "kanit": "Q63_SCHEME_FAMILIES.json",
+      "konu": "<psi^2>_ren",
+      "no": 4
+    },
+    {
+      "deger": "KOSULLU_KAPANDI",
+      "gerekce": "Mertebe ailesi (6 vs 8) yakinsak, mu_R ailesi degil; deger sema kosuluna bagli.",
+      "kanit": "Q63_SCHEME_FAMILIES.json, Q63_OBSERVABLES.json",
+      "konu": "rho_ren",
+      "no": 5
+    },
+    {
+      "deger": "KISMI",
+      "gerekce": "Adiyabatik mertebe-8 ile hesaplandi ve N'e bagimli bulundu; noktasal ayirma ile bagimsiz dogrulamasi yok (kappa^4 / uzaysal turev kanali kurulmadi).",
+      "kanit": "Q63_OBSERVABLES.json",
+      "konu": "p_ren",
+      "no": 6
+    },
+    {
+      "deger": "KAPANDI",
+      "gerekce": "Ciplak us 4.00 (c4 analitik ile uyusur); cikarilmis ussu (mertebe 8, Lambda=8192) 0.0044; mertebe-4 ve mertebe-8 degerleri %2.7 icinde ortusur; Lambda merdiveni 2048/4096/8192 ile yakinsama; Q62 referans degeri bagimsiz yeniden uretildi (rel 1.4e-4).",
+      "kanit": "Q63_CORE_VERIFICATION.json, Q63_Q61_EXPONENT_STUDY.json",
+      "konu": "UV yakinsamasi",
+      "no": 7
+    },
+    {
+      "deger": "KISMI",
+      "gerekce": "Order-4 truncation baskin (abs(R4)/abs(R6) ~ 175); order-8 residuali bu cozunurlukte FD belirsizliginden ayrilamiyor ve Lambda olceklemesi ayirt edilemiyor: residual OLCULEMEDI. En olasi kaynak sonlu-mertebe kovaryant olmayan cikarmadir (teshis, kanit degil). Korunum KAPANMADI; Phi degisimi terimi hesaplanmadi.",
+      "kanit": "Q63_CONSERVATION.json",
+      "konu": "kovaryant korunum",
+      "no": 8
+    },
+    {
+      "deger": "KURULMADI",
+      "gerekce": "Kaynak <psi^2>_ren ile dogru orantili; sema aileleri arasindaki yayilim kaynagin kendisinden buyuk. Geri tepme kanonik olarak tanimli degil; 'kucuk oldugu icin ihmal' argumani kullanilmadi.",
+      "kanit": "Q63_BACKREACTION.json",
+      "konu": "Phi kuantum kaynagi ve yari-klasik geri tepme",
+      "no": 9
+    }
+  ],
+  "q62_karari": "CONDITIONALLY_CLOSED",
+  "schema": "ptum.q63/v1.0"
+}
