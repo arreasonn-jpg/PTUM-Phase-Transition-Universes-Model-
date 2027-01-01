@@ -2467,3 +2467,10 @@ plus a dimension-five chiral operator, distinct from an unspecified
 vector-like Dirac toy coupling. It is only an interface: no physical
 \(Y_f\), \(C_f\), Higgs thermal history, renormalization prescription,
 or bias result is supplied. Do not claim an SM-derived domain-wall bias.
+
+
+## 2026-12-31 exact-head full-scan evidence boundary
+
+Workflow [52938855062](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52938855062) on commit `277e798c40e8cc22673fde3835b0edc89cfb0b26` executed the requested 100-row homogeneous scan and paired convergence jobs. The scan has 100/100 successful integrations, 50 high-scale threshold-matched rows and 50 low-scale underdamped controls. Classification is 89 non-quartic, 6 insufficient-data and 5 quartic; all five quartic rows are in the low-scale classical control, none in the high-scale benchmark. Quantum-vacuum seeding is false for every row. The 500-run paired grid study completed all 400 comparisons and passed its declared output-grid/tolerance criteria, but the quadratic virial diagnostic remained unavailable in all rows. This is homogeneous ODE numerical evidence only.
+
+The same workflow's two-field lattice audit completed 31 unique classical integrations and 33 profile records with no integration failures, but five coarse adjacent spatial pairs remain above 2%; no continuum limit is demonstrated. No vacuum subtraction, counterterms, quantum-vacuum seed, metric perturbations, anisotropic-stress backreaction, SM sources, or physical ensemble convergence is present. Therefore these results do not close Gate 5 or Gate 7. The CLASS/Cobaya archive inventory was skipped because the archive was not tracked; Gate 9 remains NOT MET. Gate 10 remains PARTIAL despite 368 passed / 3 skipped Python tests and a successful 52-page LaTeX build, because Underfull hbox diagnostics and clean-room reproduction remain unresolved. Artifact hashes and detailed row accounting are recorded in `PTUM_10_OF_10_ACCEPTANCE.md`.
