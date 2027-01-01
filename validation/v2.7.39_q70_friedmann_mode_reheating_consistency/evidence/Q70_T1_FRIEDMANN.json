@@ -1,0 +1,33 @@
+{
+ "symbolic": {
+  "Phidot2_over2": "3*H**2*M_Pl**2*X**2",
+  "3Mp2H2_minus_kin_minus_3Mp2H2(1-X2)": "0",
+  "epsilon_H_at_X2eq1over3": "3*(1/3)=1; H^2=V/(3Mp^2(1-1/3))=V/(2Mp^2) sonlu"
+ },
+ "lam002_trajectory_ratios": [
+  {
+   "lam": 0.02,
+   "X_star": -0.021385669049298506,
+   "epsH_star": 0.0013720405220583722,
+   "Hwrong_over_Hcorrect_at_star": 1.0004578703785785,
+   "X_at_Nbend_minus_0.05": -0.5543091717092411,
+   "epsH_at_Nbend_minus_0.05": 0.9217759735229548,
+   "Hwrong_over_Hcorrect_at_Nbend-0.05": 2.975880378548976,
+   "max_ratio_scan_to_Nbend-0.001": 19.941219707380068,
+   "Hcorrect_at_endpoint_finite": "H^2=V/(2Mp^2) (eps_H=1)",
+   "Hwrong_at_endpoint": "1-3X^2->0+ irasama (sahte singularite)"
+  }
+ ],
+ "HJ_vs_cosmic_time": {
+  "max_rel_diff_H": 1.9173551635276453e-13,
+  "n_compare": 200,
+  "Nstar": 30.124860784155132,
+  "Nend_HJ": 85.12486078415513,
+  "note": "kosmik-zaman sistemi V0'dan bagimsiz boyutsuz formda; H(N) HJ splinedan dogrudan Friedmann ile"
+ },
+ "impact_summary": {
+  "at_pivot": "Hwrong/Hcorrect=1.00046 (epsH*=1.37e-03 kucuk oldugundan pivot etkisi <%0.1)",
+  "at_Nbend-0.05": "oran=2.976, epsH=0.922",
+  "endpoint": "Q69 formulunden H->sonsuz sahte irasamasi; mod siniflandirmasini ve aH/meff2H2 son degerlerini kirletir"
+ }
+}

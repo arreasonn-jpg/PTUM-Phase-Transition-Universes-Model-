@@ -1,0 +1,18 @@
+{
+  "pytest_collect_only_before_q70_tests": 3248,
+  "attribution": "Q69 tabani: 3247 passed + 1 skipped (3248 collected)",
+  "pytest_collected_after_q70_tests": 3264,
+  "q70_test_file": "tests/test_ptum_q70_friedmann_mode_reheating.py",
+  "q70_tests": "16 passed (evidence-driven + inline analytic recomputation)",
+  "full_regression": {
+    "command": ".venv_q68/bin/python -m pytest tests/ -q -p no:cacheprovider",
+    "result": "3263 passed, 1 skipped, 5 warnings in 459.21s",
+    "skipped": 1,
+    "regression_vs_q69_baseline": "none: 3247 + 16 (Q70) = 3263 passed; skipped unchanged; skipped != success"
+  },
+  "engine_checks_q70": "34/34 PASS (evidence/Q70_CHECKS.json)",
+  "engine_checks_q69_preserved": "26/26 PASS (read-only verified in Q70_T0)",
+  "ci_390f477_recorded": "check-runs: 8 success / 4 skipped (completed; skipped is not success)",
+  "canonical_As_independence": "tests hardcode A_s=2.1e-9 from main.tex:1456 and manuscript V0^1/4 table anchor; engine constant is not an expected value",
+  "side_effects": "full run writes v2.7.4 O42 JSON side effects (known); restored via git checkout, old packages unchanged"
+}

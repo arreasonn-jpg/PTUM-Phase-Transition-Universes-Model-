@@ -1,0 +1,176 @@
+{
+ "n": 34,
+ "n_pass": 34,
+ "checks": [
+  {
+   "id": "Q70_T0a",
+   "pass": true,
+   "detail": "Q69 390f477 -> HEAD ancestry=True"
+  },
+  {
+   "id": "Q70_T0b",
+   "pass": true,
+   "detail": "PR37={'headRefOid': '390f4776ed5d2da421772a2199374a11903b1e5d', 'isDraft': True, 'state': 'OPEN'}; PR36={'mergedAt': None, 'state': 'OPEN'}"
+  },
+  {
+   "id": "Q70_T0c",
+   "pass": true,
+   "detail": "CI 390f477 check-runs: {'skipped': 4, 'success': 8} (skipped != success)"
+  },
+  {
+   "id": "Q70_T0d",
+   "pass": true,
+   "detail": "Q69 paketi SHA 20 OK bad=0; manifestteki tek eksik girdi gecici __pycache__ .pyc (['./code/__pycache__/ptum_q69_engine.cpython-311.pyc']) -- icerik dosyalarinda degisiklik yok, Q69 salt-okunur"
+  },
+  {
+   "id": "Q70_T0e",
+   "pass": true,
+   "detail": "main.tex: epsilon_* tanim satiri YOK (gecerlilik=3 gecis), epsilon_V tanimli (1556) -> epsilon_* BELIRSIZ (baglam epsilon_V onerir)"
+  },
+  {
+   "id": "Q70_T0f",
+   "pass": true,
+   "detail": "repo scripti (1-X^2)+exactMS kullanir; Q69 motoru hatali satirlar: ['return math.sqrt(V0 * plateau(x, lam) / (3 * MPL**2) / (1 - 3 * X**2))', 'self.H_GeV = np.sqrt(Vreal / (3 * MPL**2) / np.maximum(1 - 3 * self.Xs**2, 1e-12))']"
+  },
+  {
+   "id": "Q70_T1a",
+   "pass": true,
+   "detail": "sembolik Friedmann ozdesligi: 3Mp^2H^2(1-X^2)=V"
+  },
+  {
+   "id": "Q70_T1b",
+   "pass": true,
+   "detail": "HJ vs kozmik-zaman H(N) max rel fark=1.92e-13 (n=200)"
+  },
+  {
+   "id": "Q70_T1c",
+   "pass": true,
+   "detail": "Hwrong/Hcorrect(Nend-0.05)=2.976 > 1.5 (Q69 sonlandirma noktasinda buyuk sapma)"
+  },
+  {
+   "id": "Q70_T1d",
+   "pass": true,
+   "detail": "pivot orani=1.00046; endpoint'te dogru H sonlu (V/2Mp^2), Q69 H->inf sahte"
+  },
+  {
+   "id": "Q70_T2a",
+   "pass": true,
+   "detail": "epsH normda PR/As: {0.02: 1.0292, 0.05: 1.0321, 0.1: 1.0326, 0.2: 1.0323, 0.5: 1.0317, 1.0: 1.0312, 2.0: 1.0308, 5.0: 1.0303}"
+  },
+  {
+   "id": "Q70_T2b",
+   "pass": true,
+   "detail": "epsV/epsH araligi sign-preserving: lam0.02=1.0131, lam0.2=1.0143 (tam seri JSON'da)"
+  },
+  {
+   "id": "Q70_T2c",
+   "pass": true,
+   "detail": "benchmark exactMS lam0.02: V0=2.6250e+64 V0q=1.2729e+16 H*/mpsi=3.6211 mPhi/mpsi=1.3307 meff/H*=2.9174"
+  },
+  {
+   "id": "Q70_T2d",
+   "pass": true,
+   "detail": "makale tablosu lam0.02 V0q=1.27e16'ya en yakin normalizasyon: exactMS (epsV=1.286e+16 epsH=1.282e+16 MS=1.273e+16)"
+  },
+  {
+   "id": "Q70_T3a",
+   "pass": true,
+   "detail": "lam0.02: x_end-XC=+8.29e-08 >0 (bitis esik oncesi); Phi_c gecisi tau_cross=3.250e-07 (H_* birimi)"
+  },
+  {
+   "id": "Q70_T3b",
+   "pass": true,
+   "detail": "lam0.02 Nb segmentinde kutle-takyonik sure >0 olan mod: 0 (hepsi 0; esik bitisten sonra geciliyor)"
+  },
+  {
+   "id": "Q70_T3c",
+   "pass": true,
+   "detail": "Q69 stop noktasinda dogru H ile omega^2<0 mod sayisi=15/25 (Q69 yanlis H ile 17 demisti); ornek tam kayit JSON'da"
+  },
+  {
+   "id": "Q70_T3d",
+   "pass": true,
+   "detail": "Q69 stop (Nb_end-0.05): tum modlarda m_eff^2/H^2>0 (esik oncesi) -- 'tachyonik' etiketi yanlisti"
+  },
+  {
+   "id": "Q70_T3e",
+   "pass": true,
+   "detail": "beta tum kosullarla tanimli mod: 4/25; wronskian suruklenmesi ornekleri: ['1.3e-10', '1.1e-10', '1.2e-10']"
+  },
+  {
+   "id": "Q70_T3f",
+   "pass": true,
+   "detail": "lam0.5 spot: Nb segmenti kutle-takyonik sureleri=['0.233', '0.228', '0.223', '0.224', '0.220'] (gercek ornek, esik bitisten once)"
+  },
+  {
+   "id": "Q70_T3g",
+   "pass": true,
+   "detail": "delta_psi buyume (post max) ornekleri kc=0.01..: ['7.59e+07', '1.06e+08', '1.76e+07', '9.81e-01']"
+  },
+  {
+   "id": "Q70_T4a",
+   "pass": true,
+   "detail": "s(x)*x -> -2 (sembolik limit -2)"
+  },
+  {
+   "id": "Q70_T4b",
+   "pass": true,
+   "detail": "sayo: x=0.001'de x*s=-2.0000 -> -2"
+  },
+  {
+   "id": "Q70_T4c",
+   "pass": true,
+   "detail": "yorunge-nullcline max sapma=2.81e-01 >0 (nullcline invariant degil)"
+  },
+  {
+   "id": "Q70_T4d",
+   "pass": true,
+   "detail": "IC yakinlama ilk 5 efold'da x10+ azalma: True (detay JSON); tam sapma davranisi raporlu"
+  },
+  {
+   "id": "Q70_T4e",
+   "pass": true,
+   "detail": "fiziksel |X|<=1 korunumu: 15/15 ornekte ihlal yok"
+  },
+  {
+   "id": "Q70_T5a",
+   "pass": true,
+   "detail": "Dalitz integrali I_D=0.02083 vs analitik 1/48=0.02083 (kappa1=1/(1536pi^3) dogrulandi)"
+  },
+  {
+   "id": "Q70_T5b",
+   "pass": true,
+   "detail": "Sigma_min(Mpl)=2.4845e-03 (~2.49e-3 kontrolu)"
+  },
+  {
+   "id": "Q70_T5c",
+   "pass": true,
+   "detail": "Q68 formulu yeniden: 7.9954e-18 = kayit 7.995e-18 (64pi mertebe tahmini + eski GBBN)"
+  },
+  {
+   "id": "Q70_T5d",
+   "pass": true,
+   "detail": "portal ayristirma: 64pi->8pi x2.828 x GBBN duzeltmesi x1.775 = 5.021; g_min=1.592e-18"
+  },
+  {
+   "id": "Q70_T5e",
+   "pass": true,
+   "detail": "Lam1e14 universal: unbroken (3-body) T_if_broken=5.044e+03 T_if_unbroken=8.223e+12 GeV"
+  },
+  {
+   "id": "Q70_T5f",
+   "pass": true,
+   "detail": "Yukawa kaymasi: |C_e|max(Lam=1e14)=9.17e-06, |C_t|max=3.13e+00 (iptal varsayimi yok; kosullu)"
+  },
+  {
+   "id": "Q70_T6a",
+   "pass": true,
+   "detail": "Lambda_max(1)=4.8852e+19, Sigma_min(Mpl)=2.4845e-03, yon dogru (<=)"
+  },
+  {
+   "id": "Q70_T7a",
+   "pass": true,
+   "detail": "collect-only=3248 (3248 = Q69 tabani; Q70 testleri henuz eklenmedi)"
+  }
+ ]
+}
