@@ -1,0 +1,44 @@
+{
+ "symbolic": {
+  "QB_minus_QA_minus_dUdt": "0",
+  "QB": "2*Phi*Phidot*c*psi**2",
+  "QA": "-2*Phi**2*c*psi*psidot"
+ },
+ "V0_corrected": 2.7015546885043376e+64,
+ "runs": [
+  {
+   "seed_frac": 0.0,
+   "ln_a": 35.07441298634822,
+   "Phi_fin_Mpl": 7.520967299769052,
+   "psi_fin": 0.0,
+   "intQB": 0.0,
+   "intQA": 0.0,
+   "etaB": 0.0,
+   "etaA": 0.0,
+   "ok": true
+  },
+  {
+   "seed_frac": 1.0,
+   "ln_a": 35.07441298637915,
+   "Phi_fin_Mpl": 7.520967299740304,
+   "psi_fin": 5.892845781553952e-10,
+   "intQB": -1.9686669026484233e+52,
+   "intQA": 5.6104955508012434e+54,
+   "etaB": -7.28716287338361e-13,
+   "etaA": 2.0767654916167487e-10,
+   "ok": true
+  },
+  {
+   "seed_frac": 200.0,
+   "ln_a": 35.07464835035971,
+   "Phi_fin_Mpl": 7.5209921199226635,
+   "psi_fin": 2.887751860478998e-07,
+   "intQB": -5.180411178779729e+56,
+   "intQA": 2.246892476745545e+59,
+   "etaB": -1.917566651833268e-08,
+   "etaA": 8.31703495141715e-06,
+   "ok": true
+  }
+ ],
+ "definitions": "B: rho_psi=psidot^2/2+Vact(meff); A: rho_psi=psidot^2/2+VpsiA, U ayri sektor. Toplam rho/p iki konvansiyonda ayni."
+}

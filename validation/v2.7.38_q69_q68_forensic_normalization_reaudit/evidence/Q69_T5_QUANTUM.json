@@ -1,0 +1,253 @@
+{
+ "Hstar_over_mpsi_corrected": 3.6752347782341865,
+ "modes": [
+  {
+   "kc": 0.001,
+   "khat": 2.093685486895779e+20,
+   "Nbi": 41.71484665511315,
+   "qp2_final": -1.0442337739059244,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.43858113404259297
+  },
+  {
+   "kc": 0.0015697602709590025,
+   "khat": 3.286584297212449e+20,
+   "Nbi": 42.17452090288792,
+   "qp2_final": -1.044233395689907,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.44628840538628484
+  },
+  {
+   "kc": 0.002464147308281281,
+   "khat": 5.1591494569218166e+20,
+   "Nbi": 42.63419515066268,
+   "qp2_final": -1.0442324637099254,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.4534772342328819
+  },
+  {
+   "kc": 0.003868120546330521,
+   "khat": 8.098627849415582e+20,
+   "Nbi": 43.09386939843745,
+   "qp2_final": -1.0442301671739624,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.4648912126559911
+  },
+  {
+   "kc": 0.006072021956909884,
+   "khat": 1.271290424729473e+21,
+   "Nbi": 43.556381141568835,
+   "qp2_final": -1.0442245081710513,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.44541449838138064
+  },
+  {
+   "kc": 0.009531618832347872,
+   "khat": 1.9956212015909228e+21,
+   "Nbi": 44.018892884700236,
+   "qp2_final": -1.0442105635542598,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.4418053019469047
+  },
+  {
+   "kc": 0.014962356560944336,
+   "khat": 3.1326468781408995e+21,
+   "Nbi": 44.48140462783164,
+   "qp2_final": -1.044176201964328,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.450341366100728
+  },
+  {
+   "kc": 0.02348731288929319,
+   "khat": 4.917504612249332e+21,
+   "Nbi": 44.94391637096304,
+   "qp2_final": -1.0440915299449893,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.46154934205193254
+  },
+  {
+   "kc": 0.03686945064519575,
+   "khat": 7.719303372566656e+21,
+   "Nbi": 45.40926560945107,
+   "qp2_final": -1.043882885616449,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.4622864054499866
+  },
+  {
+   "kc": 0.05787619883491206,
+   "khat": 1.2117455753734978e+22,
+   "Nbi": 45.8746148479391,
+   "qp2_final": -1.0433687552558886,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.45364592348577903
+  },
+  {
+   "kc": 0.09085175756516867,
+   "khat": 1.9021500627316745e+22,
+   "Nbi": 46.33996408642713,
+   "qp2_final": -1.0421018623118081,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.44509979244519293
+  },
+  {
+   "kc": 0.14261547957260085,
+   "khat": 2.985919597878358e+22,
+   "Nbi": 46.80815082027179,
+   "qp2_final": -1.0389800514737713,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.45382314040612587
+  },
+  {
+   "kc": 0.223872113856834,
+   "khat": 4.6871779570273275e+22,
+   "Nbi": 47.276337554116466,
+   "qp2_final": -1.0312874497002595,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.47303303918531503
+  },
+  {
+   "kc": 0.3514255501080684,
+   "khat": 7.357745739856282e+22,
+   "Nbi": 47.74736178331776,
+   "qp2_final": -1.012331745746381,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.49656951369149954
+  },
+  {
+   "kc": 0.5516538667595581,
+   "khat": 1.1549896946244245e+23,
+   "Nbi": 48.21838601251906,
+   "qp2_final": -0.9656220988718542,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.5124711769969118
+  },
+  {
+   "kc": 0.8659643233600653,
+   "khat": 1.8130569359884923e+23,
+   "Nbi": 48.692247737077,
+   "qp2_final": -0.85052264825522,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.5314900551063909
+  },
+  {
+   "kc": 1.3593563908785256,
+   "khat": 2.8460647471013943e+23,
+   "Nbi": 49.168946956991576,
+   "qp2_final": -0.5669006468335868,
+   "tachyonic_final": true,
+   "beta2_formal": null,
+   "max_growth_per_efold": 0.5767951269901422
+  },
+  {
+   "kc": 2.133863656475326,
+   "khat": 4.46763936857675e+23,
+   "Nbi": 49.64848367226277,
+   "qp2_final": 0.131985744538881,
+   "tachyonic_final": false,
+   "beta2_formal": 0.1490463233853016,
+   "max_growth_per_efold": 0.6835310994544501
+  },
+  {
+   "kc": 3.3496543915782757,
+   "khat": 7.013122785764147e+23,
+   "Nbi": 50.13085788289061,
+   "qp2_final": 1.8541447646337663,
+   "tachyonic_final": false,
+   "beta2_formal": 0.3731949343191379,
+   "max_growth_per_efold": 0.8755394949218254
+  },
+  {
+   "kc": 5.258154385342928,
+   "khat": 1.1008921524449883e+24,
+   "Nbi": 50.61606958887508,
+   "qp2_final": 6.097798278432906,
+   "tachyonic_final": false,
+   "beta2_formal": 0.457711643863983,
+   "max_growth_per_efold": 1.1550906112753905
+  },
+  {
+   "kc": 8.254041852680182,
+   "khat": 1.7281367635186844e+24,
+   "Nbi": 51.10695628557282,
+   "qp2_final": 16.55478566173946,
+   "tachyonic_final": false,
+   "beta2_formal": 0.5105465085602439,
+   "max_growth_per_efold": 1.5132918040583416
+  },
+  {
+   "kc": 12.95686697517019,
+   "khat": 2.712760434155304e+24,
+   "Nbi": 51.60635546834047,
+   "qp2_final": 42.322342975045615,
+   "tachyonic_final": false,
+   "beta2_formal": 0.5475042473655104,
+   "max_growth_per_efold": 1.9363785620529166
+  },
+  {
+   "kc": 20.33917501372293,
+   "khat": 4.2583835541664954e+24,
+   "Nbi": 52.11142964182139,
+   "qp2_final": 105.81739996961286,
+   "tachyonic_final": false,
+   "beta2_formal": 0.5736159691328861,
+   "max_growth_per_efold": 2.3956482089149786
+  },
+  {
+   "kc": 31.927628880624248,
+   "khat": 6.684641321835751e+24,
+   "Nbi": 52.6250163013722,
+   "qp2_final": 262.2785737519414,
+   "tachyonic_final": false,
+   "beta2_formal": 0.5889775056762325,
+   "max_growth_per_efold": 2.879714659798931
+  },
+  {
+   "kc": 50.11872336272722,
+   "khat": 1.049328437262864e+25,
+   "Nbi": 53.15562793306282,
+   "qp2_final": 647.8219539781976,
+   "tachyonic_final": false,
+   "beta2_formal": 0.5964889859158976,
+   "max_growth_per_efold": 3.3890591663331797
+  }
+ ],
+ "n_modes": 25,
+ "n_tachyonic_final": 17,
+ "n_beta_defined": 8,
+ "beta_range_formal": [
+  0.1490463233853016,
+  0.5964889859158976
+ ],
+ "max_growth_rate_tachyonic": 0.5767951269901422,
+ "psi2_bare_over_mpsi2_cutoffs": {
+  "0.5": 0.0026648375660805056,
+  "1": 0.013889046677155754,
+  "2": 0.06191294047962331,
+  "4": 0.26536179609801586,
+  "8": 1.1761104069712514,
+  "16": 5.400740459807947,
+  "32": 25.207788332472195
+ },
+ "hartree_bare_proxy_kc2": 0.018573882143886996,
+ "comparison_Q68": {
+  "n_tachyonic_Q68": 14,
+  "Hstar_over_mpsi_Q68": 1.1622
+ },
+ "note": "Tachyonik modda n_k TANIMSIZ (sifir degil); buyume hizi ve alan fonksiyonu ayrica raporlu. Varyans bare/kesme-bagimli."
+}

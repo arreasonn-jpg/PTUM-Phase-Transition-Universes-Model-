@@ -1,0 +1,50 @@
+{
+ "CW_rows": [
+  {
+   "lam": 0.02,
+   "VCW_over_V_star": 8.711892439946549e-11,
+   "meff_over_H_star": 2.874445423886836
+  },
+  {
+   "lam": 0.05,
+   "VCW_over_V_star": 1.0603889861409352e-10,
+   "meff_over_H_star": 3.975885439275098
+  },
+  {
+   "lam": 0.1,
+   "VCW_over_V_star": 1.112223229198748e-10,
+   "meff_over_H_star": 5.0255719277030995
+  },
+  {
+   "lam": 0.2,
+   "VCW_over_V_star": 1.0425981820445193e-10,
+   "meff_over_H_star": 6.1662319855083165
+  },
+  {
+   "lam": 0.5,
+   "VCW_over_V_star": 7.9900350789444e-11,
+   "meff_over_H_star": 7.645970452766408
+  },
+  {
+   "lam": 1.0,
+   "VCW_over_V_star": 5.6110635699703284e-11,
+   "meff_over_H_star": 8.587539296895823
+  },
+  {
+   "lam": 2.0,
+   "VCW_over_V_star": 3.26485766702184e-11,
+   "meff_over_H_star": 9.1387876120892
+  },
+  {
+   "lam": 5.0,
+   "VCW_over_V_star": 8.066803427055557e-12,
+   "meff_over_H_star": 8.268087464978098
+  }
+ ],
+ "CW_shift_lam002": {
+  "rel_dx_end": -1.0486413959398533e-09,
+  "dN_cross": 1.5087501026300743e-08
+ },
+ "naturalness_ratio": 1.6647493733711396e-12,
+ "note": "CW kucuklugu tam <Tmunu>_ren geri tepmesinin kaniti DEGILDIR."
+}

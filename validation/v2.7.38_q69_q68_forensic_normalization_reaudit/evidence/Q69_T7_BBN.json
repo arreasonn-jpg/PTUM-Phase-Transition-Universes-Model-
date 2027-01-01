@@ -1,0 +1,20 @@
+{
+ "Gamma_BBN_gstar10.75_GeV": 7.134341061432985e-24,
+ "Gamma_BBN_old_gstar106.75_GeV": 2.248192925834581e-23,
+ "ratio_old_new": 3.151227151149142,
+ "extA_dim5": {
+  "formula": "Gamma = v^2 m_osc/(16 pi Lambda^2) * Sigma, Sigma=sum_f Nc(|cS|^2+|cP|^2), m_osc=sqrt2 m_psi",
+  "Lambda_max_Sigma1": 4.8851819608352055e+19,
+  "Lambda_max_Sigma10": 1.5448301780606727e+20,
+  "Trh_Lambda1e14_Sigma1": 1100.7808894387551,
+  "Trh_Lambda1e15_Sigma1": 110.07808894387554,
+  "gstar_used_at_Trh": 106.75
+ },
+ "extB_portal": {
+  "single_particle_decay": "FORBIDDEN (psi^2 H^dag H Z2-even; tek psi -> HH yasak)",
+  "coherent_about_minimum_width": "Gamma = (g psi0)^2/(8 pi m_eta), 4 gercek skaler bilesen (H^dag H=sum phi_a^2/2)",
+  "g_min_BBN": 1.5924080426032333e-18,
+  "scattering_note": "plazmada psi psi -> HH scatiringi ayri hesap; decay width DEGILDIR"
+ },
+ "verdict": "Lambda/g_psiH/C_f kanonik degeri yok => T_rh NOT COMPUTABLE (Q68 hukmu korunur; esik degerleri duzeltildi)"
+}
