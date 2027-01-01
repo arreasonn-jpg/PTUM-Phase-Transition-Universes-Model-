@@ -1,0 +1,151 @@
+{
+  "cp_conditions": {
+    "coefficient_reality": "kutup katsayisi Re[...] -> GERCEK",
+    "consequence": "Kutbun gercek olmasi, CP(psi) tanimlanmadan yorumlanamaz; bu bir EKSIK GIRDI olarak kaydedilir, sonuc 'sifir' ilan edilmez.",
+    "cp_of_operator": "A1'in CP'si = CP(psi); CP(psi) TANIMLI DEGIL",
+    "dirac_structure": "gamma5 YOK (A1'de de yok) -> kutup skaler yapidir"
+  },
+  "dim3_channel": {
+    "note": "Kutup m_Q m_d ile orantilidir; boyut-3 operatorun katsayisi boyut 1 tasir. Bu kanal A1 DEGILDIR ve Q50.1'in lower_dimension_mixing kaydiyla ayni operatoru hedefler.",
+    "operator": "\\psi H^\\dagger H",
+    "operator_dimension": 3,
+    "pole_formula": "\\Gamma^{(1)}_{\\psi H^2}\\Big|_{1/\\varepsilon}\\propto \\frac{m_Q m_d}{\\Lambda}\\frac{1}{16\\pi^2\\varepsilon}\\left[2\\,\\mathrm{tr}(C_dY_d)-4\\,\\mathrm{tr}(C_dY_d^\\dagger)\\right]",
+    "role": "POZITIF_KONTROL",
+    "rows": [
+      {
+        "k2_coefficient": 0,
+        "lorentz_ok": true,
+        "mass_product_coefficient": 2,
+        "null_ok": true,
+        "pole_nonzero": true,
+        "pole_structure": "m^2 x (1/eps) (log kanal)",
+        "projections": "RR"
+      },
+      {
+        "k2_coefficient": 0,
+        "lorentz_ok": true,
+        "mass_product_coefficient": 2,
+        "null_ok": true,
+        "pole_nonzero": true,
+        "pole_structure": "m^2 x (1/eps) (log kanal)",
+        "projections": "LL"
+      },
+      {
+        "k2_coefficient": 2,
+        "lorentz_ok": true,
+        "mass_product_coefficient": 0,
+        "null_ok": true,
+        "pole_nonzero": true,
+        "pole_structure": "m^2/eps (kuadratik kanal)",
+        "projections": "RL"
+      },
+      {
+        "k2_coefficient": 2,
+        "lorentz_ok": true,
+        "mass_product_coefficient": 0,
+        "null_ok": true,
+        "pole_nonzero": true,
+        "pole_structure": "m^2/eps (kuadratik kanal)",
+        "projections": "LR"
+      }
+    ]
+  },
+  "dimension_analysis": {
+    "amplitude_dimension": -1,
+    "check": "psi(H^dag H)^2 bes-nokta fonksiyonu icin 4 - 5 = -1 ile tutarli",
+    "counting": "[1/Lambda] + 3[y] + [iz: 4] + [dongu olcusu: 4] - [4 propagator: 4x2] = -1 + 4 + 4 - 8 = -1",
+    "external_dimension": 5
+  },
+  "dirac_reduction": {
+    "identity": "P_R k_slash P_R = 0",
+    "massless_k4_rule": "k^4 katsayisi != 0 ancak ve ancak projektorler sirayla (alternating)",
+    "trace": "Tr[P_{s0} (k_slash+m) P_{s1} (k_slash+m) P_{s2} (k_slash+m) P_{s3} (k_slash+m)]"
+  },
+  "divergent_diagrams": [
+    {
+      "colour": 3,
+      "diagram": "R4-05",
+      "dirac_trace_k4": 2,
+      "flavour_trace": "tr[C_d^dagger Y_d Y_d^dagger Y_d]",
+      "insertion_orientation": "hc (C_d^dagger)",
+      "pole_16pi2_times_eps": 12,
+      "projections": "LRLR",
+      "su2": 2,
+      "total_local_factor": 12
+    },
+    {
+      "colour": 3,
+      "diagram": "R4-10",
+      "dirac_trace_k4": 2,
+      "flavour_trace": "tr[C_d Y_d^dagger Y_d Y_d^dagger]",
+      "insertion_orientation": "direct (C_d)",
+      "pole_16pi2_times_eps": 12,
+      "projections": "RLRL",
+      "su2": 2,
+      "total_local_factor": 12
+    }
+  ],
+  "divergent_pair": {
+    "combined": "tr[C_d Y_d^dagger Y_d Y_d^dagger] + h.c. = 2 Re tr[C_d Y_d^dagger Y_d Y_d^dagger] - GERCEK (real) bir yapi",
+    "direct": "tr[C_d Y_d^dagger Y_d Y_d^dagger] (R4-10, RLRL)",
+    "hc": "tr[C_d^dagger Y_d Y_d^dagger Y_d] (R4-05, LRLR)"
+  },
+  "external_fields": {
+    "H": 2,
+    "H_dagger": 2,
+    "fermion": 0,
+    "gauge": 0,
+    "psi": 1
+  },
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "group_factors": {
+    "colour": {
+      "origin": "kapali kuark halkasi: tr_c[1] = N_c = 3 (SU(3)_c, main.tex:2193)",
+      "value": 3
+    },
+    "combined_local_factor": {
+      "origin": "3 x 2 x 2 (Dirac izi) - yalnizca A1 kanali",
+      "value": 12
+    },
+    "flavour": {
+      "kind": "matrix_structure",
+      "origin": "tr[C_d Y_d^dagger Y_d Y_d^dagger] - DEGER ATANMAZ",
+      "value": null
+    },
+    "su2": {
+      "origin": "epsilon_{alpha beta} epsilon^{alpha beta} = 2 (iki Q bagi)",
+      "value": 2
+    }
+  },
+  "loop_order": 1,
+  "n_a1_compatible": 6,
+  "n_divergent": 2,
+  "n_propagators": 4,
+  "n_uv_finite": 4,
+  "n_vertices": 4,
+  "pole_formula": {
+    "is_numeric_coefficient_for_ptum": false,
+    "latex": "\\Gamma^{(1)}_{\\psi H^4}\\Big|_{1/\\varepsilon}= \\frac{1}{\\Lambda}\\frac{1}{16\\pi^2\\varepsilon}\\,12\\,\\mathrm{Re}\\,\\mathrm{tr}\\!\\left(C_dY_d^\\dagger Y_dY_d^\\dagger\\right)\\,\\psi(H^\\dagger H)^2",
+    "note": "12 = 2 (Dirac izi) x 3 (renk) x 2 (SU(2)). PTUM katsayisi DEGILDIR: C_d ve Y_d degerleri kanonik olarak verilmemistir.",
+    "numeric_coefficient_of_pole": 12
+  },
+  "purpose": "F_d eklemesinden A1 dis alan yapisina (psi + 2H + 2H^dagger) giden bir-ilmek 1PI genligin kutup montaji.",
+  "schema": "ptum.q53/v1.0",
+  "uv_ir_separation": {
+    "ir_regulator": "m_Q, m_d != 0 (varsayim AS5) veya off-shell dis momentum",
+    "massless_limit": "m -> 0 ile butun halka integralleri olcek-siz olur ve dim-reg'de SIFIR verir; bu UV diverjansinin yoklugu DEGILDIR.",
+    "statement": "UV kutbu ile IR kutbu ayri raporlanir; yalnizca UV kutbu karsiterim gerektirir.",
+    "uv_pole_after_separation": "12/(16 pi^2 eps) x [flavour] (A1 kanali); 0 DEGIL"
+  },
+  "vertices_used": [
+    "F_d eklemesi (psi/Lambda) Qbar_L C_d H d_R + h.c.",
+    "Yukawa Qbar_L Y_d H d_R + h.c. (uc kez)"
+  ],
+  "what_is_not_computed": [
+    "Z_psi, Z_H alan renormalizasyonlari",
+    "iki-ilmek ve uzeri katkilar",
+    "lambda_H iceren iki-ilmek kanallari",
+    "esik/matching duzeltmeleri",
+    "C_d ve Y_d sayisal degerleri"
+  ]
+}

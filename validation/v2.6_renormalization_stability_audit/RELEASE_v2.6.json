@@ -1,0 +1,63 @@
+{
+ "schema": "ptum.renormalization_stability_audit.release/v2.6",
+ "generated_utc": "2026-12-26T23:34:33Z",
+ "git_head_at_generation": "cdbbc96cd837f785fdd0f539d32e1bdca46cdc3b",
+ "phase": "v2.6 \u2014 renormalization stability, conservation and scheme dependence audit",
+ "verdict": "DEFINED_NOT_CERTIFIED",
+ "criteria_met": [
+  "8_state_identity_per_mode",
+  "10_finite_ambiguity_separated"
+ ],
+ "criteria_not_met": [
+  "1_window_threshold_stability",
+  "2_k_min_convergence",
+  "3_k_max_convergence",
+  "4_momentum_resolution",
+  "5_solver_tolerance",
+  "6_time_sampling",
+  "7_intermediate_epoch_order_agreement",
+  "9_conservation_residual_within_tolerance",
+  "11_independent_verification"
+ ],
+ "deliverables": [
+  "ptum_v26_lib.py",
+  "ptum_v26_recipe.py",
+  "ptum_v26_stability.py",
+  "ptum_v26_verify.py",
+  "ptum_v26_release.py",
+  "tests/test_ptum_v26_stability.py",
+  "validation/v2.6_renormalization_stability_audit/MATHEMATICAL_RECIPE_AND_LIMITS_v2.6.json",
+  "validation/v2.6_renormalization_stability_audit/STABILITY_MATRIX_v2.6.json",
+  "validation/v2.6_renormalization_stability_audit/CONSERVATION_AUDIT_v2.6.json",
+  "validation/v2.6_renormalization_stability_audit/INDEPENDENT_VERIFICATION_v2.6.json",
+  "validation/v2.6_renormalization_stability_audit/SCHEME_DEPENDENCE_TABLE_v2.6.json",
+  "validation/v2.6_renormalization_stability_audit/raw/provenance_v26.json",
+  "validation/v2.6_renormalization_stability_audit/raw/stability_matrix_v26.npz",
+  "validation/v2.6_renormalization_stability_audit/raw/time_scatter_v26.json",
+  "validation/v2.6_renormalization_stability_audit/RAPOR_v2.6.md"
+ ],
+ "manifest": "SHA256_MANIFEST_v2.6.json",
+ "immutability_all_ok": true,
+ "report": "validation/v2.6_renormalization_stability_audit/RAPOR_v2.6.md",
+ "report_sha256": "e52a2b6eeeeaa8f0e19768fa72748373bb1b78555137acd8e58f9bd2132dc27c",
+ "summary": {
+  "per_mode_identity_relative": 8.9e-14,
+  "conservation_residual_finite_difference": "\u22481 of the largest term, and a time-sampling artefact",
+  "conservation_residual_true": "1106x the largest term at the baseline, growing with the cutoff",
+  "time_scatter_std": 0.55047,
+  "time_scatter_mean_over_std": 0.18,
+  "quoted_terminal_value": 0.005866261450681836,
+  "time_scatter_reading": "the quoted density sits below the method's own epoch-to-epoch scatter, so it is not a physical density",
+  "cutoff_scaling_exponent": "4 (quartic)",
+  "scheme_spread_at_t_end": "\u22481e-3 relative",
+  "scheme_spread_at_t8": "\u226b1 relative: the intermediate epoch is not a prediction",
+  "static_limit": "4e-9 of the natural scale",
+  "second_route": "amplitude 1e-3, density unresolved (needs 2.4e-7 amplitude accuracy)"
+ },
+ "honest_limits": [
+  "the second route shares the background record, the definition of omega and the summation weights",
+  "the \u00a74 tolerance was declared before the measurement and it is not met",
+  "the intermediate-epoch spreads are large; they are reported, not excused",
+  "no independent implementation of the physical renormalised density exists in this chain"
+ ]
+}

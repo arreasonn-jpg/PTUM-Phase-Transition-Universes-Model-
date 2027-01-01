@@ -1,0 +1,42 @@
+{
+  "axes": [
+    {
+      "axis": "Yazilim ve kanit kokeni",
+      "basis": "12 onceki manifest (321 dosya) dogrulandi; Q57 dosyalari salt-okunur; ASCII-only tek dosya; SHA256 manifest + test dosyasi",
+      "gaps": [],
+      "status": "STRONG"
+    },
+    {
+      "axis": "Sayisal dogrulama",
+      "basis": "4 seed kosusu + 3 izgara + 3 cozucu; isaretli integraller kararli",
+      "gaps": [
+        "noktasal artiklar 1e-4 mertebesinde (sonlu fark/zgara duyarli)",
+        "psi sektorunun kendi enerjisi kucuk oldugu icin oranlar buyuk",
+        "kuantum mod dinemigi yok"
+      ],
+      "status": "MODERATE"
+    },
+    {
+      "axis": "Teorik/matematiksel kapanis",
+      "basis": "kaynak terimleri kapali formda, iki konvansiyon icin de bagimsiz turetildi; cebirsel ozdeslikler makine duyarliginda",
+      "gaps": [
+        "konvansiyon A icin analitik kapasite siniri turetilmedi",
+        "psi->SM akisi kanonik girdi yok"
+      ],
+      "status": "MODERATE_STRONG"
+    },
+    {
+      "axis": "Fiziksel dogrulama",
+      "basis": "denetim yalnizca matematiksel tutarlilik ve isaret/yon konvansiyonu hakkinda",
+      "gaps": [
+        "yeni fiziksel parametre yok",
+        "Stage-5/3B kampanyasi yok"
+      ],
+      "status": "NONE"
+    }
+  ],
+  "module": "S11 maturity",
+  "no_fake_percentages": true,
+  "policy": "yuzde yok; her boyut durum etiketi ve gerekceli eksik listesi ile verilir",
+  "schema": "ptum.q571/v1.0"
+}

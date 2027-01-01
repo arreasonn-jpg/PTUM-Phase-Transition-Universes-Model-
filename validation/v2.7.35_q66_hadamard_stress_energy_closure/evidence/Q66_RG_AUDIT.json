@@ -1,0 +1,70 @@
+{
+  "alan_boyutlari": {
+    "Phi": 1,
+    "psi": 1
+  },
+  "alpha_zincir_kurali": {
+    "Q64_ile_iliskisi": "Q64'un 6.1129e-06 degeri HICBIR okumada beta olamaz: 12 mertebe buyuk ve mu_R'ye bagimli.",
+    "kapanma_ihlali": 7.389423274661855e-13,
+    "karar": "Q65'in 'b_alpha KOSULSUZ beta' iddiasi GERI CEKILDI. b_alpha = 1.281321e-17 degeri, kanonik parametrizasyonun RG-KAPANMA IHLALININ olcusudur; temel bir baglasimin beta fonksiyonu DEGILDIR. Sayisal deger gecerlidir, YORUM duzeltilmistir.",
+    "okumalar": [
+      {
+        "anlam": "kanonik parametrizasyon RG-kapali DEGIL; alpha sabit kalamaz",
+        "okuma": "R1: E_th, Phi_c SABIT disal olcekler",
+        "sonuc": "beta_alpha = 0 (tam); kanonik h = 2 m_psi^2/Phi_c^2 iliskisi 1-loop'da 7.389e-13 bagil oraninda KIRILIR"
+      },
+      {
+        "anlam": "Q65'in hesapladigi nicelik; alpha KOSMAK ZORUNDA",
+        "okuma": "R2: h ve m_psi^2 bagimsiz (alpha turetilmis)",
+        "sonuc": "beta_alpha/alpha = b_h/h - b_mS2/mS2 = 7.389423e-13"
+      }
+    ],
+    "tanim": "alpha = (E_th/Phi_c)^2 ; h = alpha m_psi^2/(2 E_th^2)",
+    "zincir": "beta_alpha/alpha = 2(beta_Eth/E_th - beta_Phi_c/Phi_c)"
+  },
+  "baglasim_boyutlari": {
+    "E_th": 1,
+    "Phi_c": 1,
+    "alpha": 0,
+    "h": 0,
+    "lambda_Phi": 0,
+    "lambda_psi": 0,
+    "m_Phi^2": 2,
+    "m_psi^2": 2
+  },
+  "betas_lambda4bang": {
+    "b_h": "h*(4*h + lambda_Phi + lambda_psi)/(16*pi**2)",
+    "b_lP": "3*(h**2 + lambda_Phi**2)/(16*pi**2)",
+    "b_lS": "3*(h**2 + lambda_psi**2)/(16*pi**2)",
+    "b_mP2": "(h*mS2 + lambda_Phi*mP2)/(16*pi**2)",
+    "b_mS2": "(h*mP2 + lambda_psi*mS2)/(16*pi**2)"
+  },
+  "diyagram_simetri": {
+    "Phi^2 psi^2 kanali": "2 h^2 (t,u, Phi-psi ic) + h lP (Phi dongusu) + h lS (psi dongusu)",
+    "Phi^4 kanali": "3 kanal (s,t,u) x (lP^2 + h^2) [psi-dongulu balik] -> 3(lP^2+h^2)",
+    "durum": "YAPISAL dogrulama (katsayi oranlari); tam normalize edilmis bagimsiz diyagram integrali YAPILMADI",
+    "kutle kanallari": "h mS2 (D1), lS mS2 (D2), h mP2 (D3), lP mP2 (D4) - tadpole",
+    "not": "Simetri faktorleri: tek vertexli tadpole 1/2; iki farkli ic alanli balik 1; ozdes ic alanli balik 1/2. Q65'in (lambda/4) sayimi 6 lS -> lS eslemesiyle AYNI yapiyi verir.",
+    "psi^4 kanali": "3(lS^2 + h^2)"
+  },
+  "gamma": "gamma^(1) = 0 (yalnizca tadpole; bagimsiz arguman)",
+  "konvansiyon": "V = mP2 Phi^2/2 + lP Phi^4/4! + mS2 psi^2/2 + lS psi^4/4! + h Phi^2 psi^2/4 (Q66) ; Q65'te lambda/4 idi -> l = 6*l4",
+  "literatur_esleme": {
+    "durum": "donusumler acikca yazildi; sayisal literatur degeri iddia EDILMEDI",
+    "portal_konvansiyonu": "Literaturde L = -(lambda_hs/2) S^2 |H|^2 ; bizde L = -(h/4) Phi^2 psi^2 -> lambda_hs = h/2 (tek gercek bilesen icin). Bu nedenle literature sayisal katsayi karsilastirmasi YALNIZCA donusum sonrasi anlamlidir.",
+    "tek_alan_4": "beta_lambda = 18 lambda^2/(16 pi^2) = 9 lambda^2/(8 pi^2) [lambda/4]",
+    "tek_alan_4bang": "beta_lambda = 3 lambda^2/(16 pi^2) [lambda/4!]"
+  },
+  "q65_yeniden_uretim": {
+    "b_h": 1.3176770905585434e-13,
+    "b_m_Phi2": 22544579103758.13,
+    "b_m_psi2": 3.799544386735823e+23,
+    "rel_fark": {
+      "b_h": 4.2388470511411924e-10,
+      "b_m_Phi2": -3.975420570512256e-08,
+      "b_m_psi2": 1.0178479925571082e-07
+    }
+  },
+  "schema": "ptum.q66/v1.0",
+  "vakum": "(-mP2**2 - mS2**2)/(32*pi**2)"
+}

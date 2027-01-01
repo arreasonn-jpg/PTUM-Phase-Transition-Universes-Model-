@@ -1,0 +1,115 @@
+{
+ "decision": "Enerji aktarimi icin tek bir fiziksel PTUM katsayisi YOKTUR: (i) birincil kolde aktarim sifir ve oran tanimsiz, (ii) kontrol kolunda deger tohum ve pencereye bagli, isaret degistiren ve lineer tani bir buyukluktur. 'Net aktarim kucuktur' ifadesi fiziksel sonuc olarak geri cekilmis kalir.",
+ "definitions": {
+  "D": "3 H psi_dot^2  [GeV^5]",
+  "D_int": "∫ 3H psi_dot^2 dt  [GeV^4]",
+  "I_Q": "∫ Q dt  [GeV^4]",
+  "Q": "½ (d m_eff^2/dt) psi^2  [GeV^5]",
+  "R_Q": "I_Q / D_int (boyutsuz)",
+  "sign": "Q>0 => Phi'den psi'ye; dE_psi/dt = -3H psi_dot^2 + Q",
+  "units": "GeV; t in GeV^-1"
+ },
+ "generated_utc": "2026-12-29T10:56:42.299788+00:00",
+ "linear_tan_warning": "kuvartik/kuadratik oran T_c penceresinin SONUNDA 70, T_full'de ~1e116; §6'ya gore pencerenin ~%97'si dogrusal rejimin DISINDADIR. R_Q bu yuzden yalnizca bir LINEER TANI buyuklugudur — 'fiziksel enerji aktarimi' olarak okunamaz; yalnizca isaret yapisi ve mertebe lineer teshis icinde anlamlidir",
+ "no_physical_validation": true,
+ "primary_arm": {
+  "D": 0.0,
+  "Q": 0.0,
+  "R_Q": null,
+  "label": "MATHEMATICALLY_PROVEN",
+  "psi_0": 0.0,
+  "statement": "kanonik birincil kolda psi = 0 oldugu icin aktarim TAM OLARAK sifirdir (Q ≡ 0, D ≡ 0); R_Q ise 0/0 olarak TANIMSIZ kalir"
+ },
+ "purpose": "§6 — enerji aktarimi hakkinda nihai karar",
+ "schema": "o45.energy/1",
+ "sign_change": {
+  "I_Q_negative": -2.3630042978872115e+53,
+  "I_Q_net": 5.684756532612765e+52,
+  "I_Q_positive": 2.931479951148488e+53,
+  "Q_positive_fraction_T_c": 0.09822544363909022,
+  "Q_sign_rule": "sign Q = sign(Phi Phi_dot)",
+  "fraction_of_absolute": 0.10737129936023793,
+  "label": "NUMERICALLY_REPRODUCED",
+  "statement": "Q pencere icinde ISARET DEGISTIRIR; net deger iki bolgenin kismi iptalinden olusur ve mutlak toplamin yalnizca ~%11'i kadardir"
+ },
+ "three_initial_conditions": [
+  {
+   "R_Q_T_c": -0.3913702978175839,
+   "arm": "CONTROL",
+   "initial_condition": "rest kontrol tohumu (Phi_dot_0 = 0)",
+   "matches_o442": true,
+   "source": "O4.4.2 / O4.4.3"
+  },
+  {
+   "R_Q_T_c": 0.0485099559145719,
+   "arm": "CONTROL",
+   "initial_condition": "slow-roll kontrol tohumu (Phi_dot_0 = -V'/(3H))",
+   "matches_o442": true,
+   "source": "O4.4.2 / O4.4.3"
+  },
+  {
+   "R_Q_T_c": 0.006184314892897948,
+   "arm": "CONTROL",
+   "initial_condition": "kanonik P01 tohumu (state_at_field_value((1+0.01)Phi_c))",
+   "matches_o442": true,
+   "source": "O4.4.2 / O4.4.3"
+  }
+ ],
+ "universal_coefficient": {
+  "exists": false,
+  "label": "ANALYTICALLY_DERIVED",
+  "why": "Uc deger ayni pencere/tohum ailesinde farkli Phi ilk hizlariyla elde edilmistir ve ISARET DEGISTIRIR (-0.391370, +0.048510, +0.006184314893). Tek bir evrensel PTUM enerji aktarim katsayisina indirgenemez."
+ },
+ "virial": {
+  "applicable_to_ptum": false,
+  "formula": "R_Q = m2dot / (6 H omega^2)",
+  "label": "ANALYTICALLY_DERIVED",
+  "omega2_over_H2_at_t0": -1.029839437895769,
+  "periods_in_full_window": 0.0,
+  "statement": "virial yaklasimi PTUM'un enerji penceresinde UYGULANAMAZ; %1-4 uyum yalnizca sabit katsayili sentetik osilatorde elde edilmistir",
+  "synthetic_max_deviation": 0.00975946309599307,
+  "verdict": "UYGULANAMAZ"
+ },
+ "window_sensitivity": {
+  "label": "NUMERICALLY_REPRODUCED",
+  "reading": "ayni tohum ve ayni tanimla pencere %3.6 uzatilinca R_Q 5.73 kat artar; R_Q yakinsamis bir buyukluk degildir",
+  "same_seed_36pct_longer_window_ratio": 5.726999592443842,
+  "windows": [
+   {
+    "Q_positive_fraction": 0.0,
+    "R_Q": -7.471050580899028,
+    "T": 1.7523231775270458e-13,
+    "psi_amplitude_growth": 1.4589112485040903,
+    "window": "0.25 T_c"
+   },
+   {
+    "Q_positive_fraction": 0.0,
+    "R_Q": -1.0818292002099972,
+    "T": 3.5046463550540915e-13,
+    "psi_amplitude_growth": 4.021361234607494,
+    "window": "0.5 T_c"
+   },
+   {
+    "Q_positive_fraction": 0.09822544363909022,
+    "R_Q": 0.006184314892897948,
+    "T": 7.009292710108183e-13,
+    "psi_amplitude_growth": 83.5056680541151,
+    "window": "T_c"
+   },
+   {
+    "Q_positive_fraction": 0.12996750812296926,
+    "R_Q": 0.03541756887117093,
+    "T": 7.26531584382489e-13,
+    "psi_amplitude_growth": 105.93614402624738,
+    "window": "T_c (kanonik H_0)"
+   },
+   {
+    "Q_positive_fraction": 0.4641339665083729,
+    "R_Q": 0.013116667859064934,
+    "T": 1.4177624100166706e-11,
+    "psi_amplitude_growth": 1.368449677811849e+59,
+    "window": "T_full (20/mu)"
+   }
+  ]
+ }
+}

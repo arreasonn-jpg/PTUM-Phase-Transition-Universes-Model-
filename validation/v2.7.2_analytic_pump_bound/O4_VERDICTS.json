@@ -1,0 +1,59 @@
+{
+ "sub_results": {
+  "zero_seed_exact": {
+   "label": "ANALYTICALLY_DERIVED",
+   "what": "ψ≡0 invariance; pump energy identical zero for the zero-seed arm"
+  },
+  "growth_rate_and_bound": {
+   "label": "ANALYTICALLY_DERIVED",
+   "what": "λ = ½(−3H+√(9H²+4m_eff²)), G = ∫λdt ≤ λ_max T"
+  },
+  "criterion_collapse": {
+   "label": "ANALYTICALLY_DERIVED",
+   "what": "R = 1−1/Q, w = 1/(3−4/Q) ⇒ T1,T2,T3 are one criterion at Q≳10"
+  },
+  "no_parametric_resonance": {
+   "label": "ANALYTICALLY_DERIVED",
+   "what": "ω_ψ² is monotone in-window and detuned if periodic"
+  },
+  "seed_controlled_outcome": {
+   "label": "DERIVED_WITH_APPROXIMATIONS",
+   "what": "Q−1 ∝ ψ_min^{-3}; outcome set by ψ_seed/ψ_min(t₀)"
+  },
+  "physical_quantum_seeded_volume": {
+   "label": "NOT_APPLICABLE",
+   "what": "the homogeneous classical code declares quantum_vacuum_seeded = False; a quantum-seeded volume is outside its domain, not merely unmeasured"
+  },
+  "pump_bound_as_decision_threshold_T6": {
+   "label": "NOT_APPLICABLE",
+   "what": "T6 asks whether the pump fails where the grid is empty. The pump does not control the outcome anywhere in the volume, so T6 cannot separate FALSIFIED from NOT_FOUND and is not a decision threshold. It is not 'UNRESOLVED' in the sense of 'we lack the formula' — the formula exists; the threshold is aimed at the wrong quantity"
+  }
+ },
+ "overall": {
+  "label": "DERIVED_WITH_APPROXIMATIONS",
+  "exact_parts": [
+   "zero-seed theorem",
+   "growth-rate bound",
+   "criterion algebra"
+  ],
+  "approximate_parts": [
+   "seed→tail-amplitude map",
+   "de Sitter floor comparison",
+   "Φ(t) excursion"
+  ],
+  "not_derived": [
+   "a closed form for the nonlinear seed→Q map",
+   "any quantum-seeded prediction"
+  ]
+ },
+ "answers": {
+  "can_the_pump_bound_be_derived": "the growth bound: yes, exactly, and it is never binding. The pump bound as P01 defined it (the energy the transition delivers to ψ) is identically zero for the zero-seed arm — so the answer is 'derived, and equal to zero', which is a different statement from 'the pump is weak'. A bound that is exactly zero cannot discriminate a volume",
+  "mathematical_reason": "the ψ sector is homogeneous of degree one in ψ with no ψ-independent source. A bound on 'energy delivered by the pump' presupposes an inhomogeneous term; there is none, so the only derivable quantity is the amplification exponent of an initial condition, which is a property of the seed, not of the pump",
+  "uninterpretable_consequences": [
+   "O1 (per-row quartic classification) — in the zero-seed arm it is undefined (Q = 0/0), and in the seeded arm it measures the initial displacement, not a pump",
+   "O6 (volume map) — the 'volume' is a volume in seed space, not in theory space",
+   "O2 (energy delivered by the coupling) — identically zero by the theorem",
+   "T7's FALSIFIED branch — unreachable, because the exponent is above the requirement wherever the classical description holds"
+  ]
+ }
+}

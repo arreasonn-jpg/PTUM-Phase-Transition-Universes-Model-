@@ -1,0 +1,143 @@
+{
+  "counts_by_category": {
+    "CANONICAL_DEFINED": 1,
+    "CANONICAL_NUMERICALLY_SPECIFIED": 6,
+    "CONDITIONALLY_ASSUMED": 3,
+    "DERIVABLE_FROM_CANONICAL_SOURCE": 3,
+    "NOT_COMPUTABLE": 2,
+    "NOT_SPECIFIED": 2
+  },
+  "missing_parameters_named": [
+    "Gamma_psi (psi->SM)",
+    "Lambda (UV kesme/olcek)",
+    "g_psiH",
+    "C_f",
+    "psi sektoru renorm. semasi"
+  ],
+  "n_rows": 17,
+  "policy": "Kanonik kaynakta sayisal karsiligi olmayan parametreler icin benchmark URETILMEDI veya acikca CONDITIONALLY_ASSUMED etiketlendi; null degerler 0'a cevrilmedi.",
+  "rows": [
+    {
+      "category": "DERIVABLE_FROM_CANONICAL_SOURCE",
+      "name": "alpha",
+      "source": "main.tex:1478-1483: alpha=(E_th/Phi_c)^2, Phi_c=0.986228 M_Pl",
+      "unit": "boyutsuz",
+      "value": 1.7339929956594507e-05
+    },
+    {
+      "category": "CANONICAL_NUMERICALLY_SPECIFIED",
+      "name": "E_th",
+      "source": "main.tex:1481: E_th=1e15-1e16 GeV (benchmark ust ucu secildi)",
+      "unit": "GeV",
+      "value": 1e+16
+    },
+    {
+      "category": "CANONICAL_NUMERICALLY_SPECIFIED",
+      "name": "m_psi",
+      "source": "main.tex:840 benchmark |m_eff|~1e13 GeV",
+      "unit": "GeV",
+      "value": 10000000000000.0
+    },
+    {
+      "category": "CANONICAL_NUMERICALLY_SPECIFIED",
+      "name": "lambda_psi",
+      "source": "main.tex:841",
+      "unit": "boyutsuz",
+      "value": 0.1
+    },
+    {
+      "category": "CANONICAL_NUMERICALLY_SPECIFIED",
+      "name": "lambda_Phi",
+      "source": "main.tex:162",
+      "unit": "boyutsuz",
+      "value": 0.02
+    },
+    {
+      "category": "CANONICAL_NUMERICALLY_SPECIFIED",
+      "name": "V_0",
+      "source": "main.tex:950",
+      "unit": "GeV^4",
+      "value": 1e+64
+    },
+    {
+      "category": "DERIVABLE_FROM_CANONICAL_SOURCE",
+      "name": "Phi_c",
+      "source": "main.tex:1478 0.986228 M_Pl (epsilon_H=1 ucu)",
+      "unit": "GeV",
+      "value": 2.401465382399408e+18
+    },
+    {
+      "category": "CANONICAL_NUMERICALLY_SPECIFIED",
+      "name": "Phi arka plani",
+      "source": "main.tex:1622 Phi_i/M_Pl=10.715 (60 e-kat)",
+      "unit": "GeV",
+      "value": "bagimsiz cozuldu"
+    },
+    {
+      "category": "DERIVABLE_FROM_CANONICAL_SOURCE",
+      "name": "Hubble gecmisi",
+      "source": "3 M_Pl^2 H^2 = rho_Phi; H_c=4.03e12 GeV dogrulandi",
+      "unit": "GeV",
+      "value": "arka plandan turetildi"
+    },
+    {
+      "category": "CONDITIONALLY_ASSUMED",
+      "name": "baslangic zamani t_i",
+      "source": "main.tex:744-747 kriter verir, SAYI vermez",
+      "unit": "-",
+      "value": "kriter: Omega=r_start*H, r_start=100"
+    },
+    {
+      "category": "CONDITIONALLY_ASSUMED",
+      "name": "k araligi",
+      "source": "main.tex:777-787 boyutsuz degiskenler; aralik secimi bu calismaya ait",
+      "unit": "-",
+      "value": "kappa=(k/a_c)/mu in [1e-3,1e3]"
+    },
+    {
+      "category": "CANONICAL_DEFINED",
+      "name": "vakum secimi",
+      "note": "form kanonik; t_i ve esikler sayisal secim",
+      "source": "main.tex:744-760",
+      "unit": "-",
+      "value": "birinci mertebe WKB"
+    },
+    {
+      "category": "CONDITIONALLY_ASSUMED",
+      "name": "mu (|m_eff| probe)",
+      "source": "QFA/Q57/Q57.1 ile ayni probe Phi=0.99 Phi_c (BENCHMARK_CHOICE); kanonik metinde sayisal karsiligi YOK",
+      "unit": "GeV",
+      "value": 1410673597966.5894
+    },
+    {
+      "category": "NOT_SPECIFIED",
+      "name": "psi->SM aktarim hizi Gamma_psi",
+      "source": "kanonik metinde Lambda, g_psiH, C_f verilmemis",
+      "unit": "GeV",
+      "value": null
+    },
+    {
+      "category": "NOT_SPECIFIED",
+      "name": "renormalizasyon semasi/olcegi (psi sektoru)",
+      "source": "main.tex:330-346 yalnizca Phi tarafi; psi icin sema yok",
+      "unit": "-",
+      "value": null
+    },
+    {
+      "category": "NOT_COMPUTABLE",
+      "name": "geri tepme",
+      "source": "S9: 5 kosulun 0'i saglaniyor",
+      "unit": "-",
+      "value": null
+    },
+    {
+      "category": "NOT_COMPUTABLE",
+      "name": "parcacik sayisi n_k (tachyonic band)",
+      "source": "S8: Omega_f^2<0 -> kanonik kabul kriteri reddediyor",
+      "unit": "-",
+      "value": null
+    }
+  ],
+  "schema": "ptum.q58/v1.0",
+  "title": "Kanonik girdi envanteri"
+}

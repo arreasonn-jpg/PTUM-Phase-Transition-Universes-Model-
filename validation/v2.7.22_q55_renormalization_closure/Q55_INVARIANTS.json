@@ -1,0 +1,83 @@
+{
+  "benchmark_values_are_ptum_values": false,
+  "benchmark_verdict": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO",
+  "canonical_verdict": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+  "gate_status": {
+    "Gate 5": "NOT MET",
+    "Gate 6": "NOT MET",
+    "Gate 8": "PARTIAL",
+    "Gate 9": "NOT MET"
+  },
+  "merge_performed": false,
+  "module": "S12 invariants",
+  "note": "Q55 yeni bir pakettir; Q47-Q54 dosyalarina dokunmadi. Benchmark degerleri PTUM degeri DEGILDIR; kanonik Z/gamma/beta hesaplanmadi.",
+  "numeric_assignment_audit": {
+    "C_f degerleri": {
+      "assigned": false,
+      "value": null
+    },
+    "Lambda": {
+      "assigned": false,
+      "value": null
+    },
+    "Wilson katsayilari": {
+      "assigned": false,
+      "value": null
+    },
+    "Y_f degerleri": {
+      "assigned": false,
+      "value": null
+    },
+    "Z elemanlari": {
+      "assigned": false,
+      "value": null
+    },
+    "beta fonksiyonlari": {
+      "assigned": false,
+      "value": null
+    },
+    "gamma": {
+      "assigned": false,
+      "value": null
+    },
+    "kutleler": {
+      "assigned": false,
+      "value": null
+    },
+    "mu": {
+      "assigned": false,
+      "value": null
+    }
+  },
+  "numeric_assignments_for_ptum": 0,
+  "p01": "NOT STARTED",
+  "physics_completion_pct": 0.0,
+  "pr_state_declared": {
+    "#36": "OPEN",
+    "#37": "DRAFT"
+  },
+  "q47_verdict_changed": false,
+  "q48_verdict_updated": false,
+  "q49_verdict_updated": false,
+  "q501_verdict_updated": false,
+  "q50_verdict_updated": false,
+  "q51_verdict_updated": false,
+  "q52_verdict_updated": false,
+  "q53_package_modified": false,
+  "q53_verdict_updated": false,
+  "q54_package_modified": false,
+  "q54_verdict_updated": false,
+  "read_only_packages": [
+    "q47",
+    "q48",
+    "q49",
+    "q50",
+    "q501",
+    "q51",
+    "q52",
+    "q53",
+    "q54"
+  ],
+  "schema": "ptum.q55/v1.0",
+  "stage_5": "CLOSED"
+}

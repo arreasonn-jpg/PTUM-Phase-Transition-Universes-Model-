@@ -1,0 +1,54 @@
+{
+ "tab_units": {
+  "correct": "[GeV]",
+  "impact": "METINSEL: z yalniz u/z oranlarinda; sayisal sonuc bagli degil"
+ },
+ "dNfluid_eq": {
+  "impact": "SAYISAL: DeltaN eslemesi 2.446x (rad) / 1.447x (gamma) degisir; bagli DeltaN sinirlari yeniden yazilmali"
+ },
+ "fNL_band": {
+  "values": {
+   "0.9559": 0.018375000000000013,
+   "0.9564": 0.018166666666666657,
+   "0.9599": 0.016708333333333346,
+   "0.9602": 0.01658333333333331,
+   "0.961": 0.016250000000000014
+  },
+  "impact": "Cogu metinsel; alt kenar 0.0173->0.0163 (ns=0.9559)"
+ },
+ "ns_band": {
+  "HF": [
+   0.9564426133993855,
+   0.9596918884116319
+  ],
+  "SR": [
+   0.9558626371649561,
+   0.9591696490785262
+  ],
+  "MS_4rows": [
+   0.9570335780776152,
+   0.959706428938515
+  ],
+  "impact": "SAYISAL-KUCUK: SR alt 0.9559; MS pivot HF+~5e-4; Planck sigma ~0.1 sigma oynar"
+ },
+ "Hstar_band": {
+  "computed": [
+   354077112874.97876,
+   11622112853209.494
+  ],
+  "impact": "SAYISAL-KUCUK: ust kenar ~3.7e13; H/Mpl<1e-4 saglam"
+ },
+ "CW_sentence": {
+  "rel_dxend": -1.0289973317867407e-09,
+  "impact": "DESTEKSIZ (1-ilmek buyukluk): metinsel sinirlama gerekli"
+ },
+ "MS_window": {
+  "window_minus_pivot": {
+   "0.02": 0.0005846242065046248,
+   "0.1": 0.0006524893849704227,
+   "0.5": 0.0006387103979883513,
+   "2.0": 0.000618450066560583
+  },
+  "impact": "SAYISAL-ORTA: ~1e-3 konvansiyon kaymasi aciklanmali"
+ }
+}

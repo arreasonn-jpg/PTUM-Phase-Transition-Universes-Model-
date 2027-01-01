@@ -1,0 +1,100 @@
+{
+ "closure_summary": {
+  "dim4_fermionic": "CLOSED",
+  "dim5_physical": "NOT_CLOSED",
+  "eom_derivative": "BASIS_NOT_REDUCED",
+  "lower_dim": "NOT_APPLICABLE",
+  "yukawa_block": "MANDATORY_MIXING_STRUCTURAL"
+ },
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "key_statement": "Karismin MUMKUN olmasi ile katsayinin SIFIRDAN FARKLI olmasi farkli iddialardir: burada yalnizca bazis kapanisi incelenmistir.",
+ "levels": [
+  {
+   "argument": "Renk yapisi delta_{ij} (singlet); gluon degisimi T^A T^A = C_F 1 ile AYNI yapiyi verir (N1). Zayif yapi epsilon_{alpha beta}; W degisimi Sigma_I t^I t^I epsilon = -3/4 epsilon ile AYNI yapiyi verir (N2). Lorentz yapisi {1, gamma5} ile sinirli (N7). Dolayisiyla tek-ilmek karsiterimi, ayni operatorlerin dogrusal kombinasyonudur.",
+   "basis": "grup teorisi (N0, N1, N2)",
+   "caveat": "Bu bir KATSAYI sonucu degildir; yalnizca yapi korunumu.",
+   "id": "CL1",
+   "scope": "dim-4 fermiyonik sinif (tek operator eklemesi)",
+   "verdict": "CLOSED"
+  },
+  {
+   "argument": "O_i ile U_{SM,Y} ayni alan icerigine sahiptir; fiziksel olarak yalnizca toplam katsayi gorunur (Q48 M04). Z_Oi katsayisi hesaplanmadi.",
+   "basis": "ayni monom yapisi",
+   "caveat": "katsayi YOK",
+   "id": "CL2",
+   "scope": "Yukawa blogu ile karisim (A01)",
+   "verdict": "MANDATORY_MIXING_STRUCTURAL"
+  },
+  {
+   "argument": "bu siniflar bazdan dusulmedigi surece Z matrisi minimal degildir",
+   "basis": "metinde sistematik secim yok",
+   "caveat": "baz boyutu belirsiz",
+   "id": "CL3",
+   "scope": "EOM-redundant ve toplam turev (A02, A03)",
+   "verdict": "BASIS_NOT_REDUCED"
+  },
+  {
+   "argument": "(i) iki fermiyon + Higgs ile kurulabilecek dim<4 gauge-singlet operator YOK (psiH^dagger H dim 3'tur ama psi-CIFT, operator psi-TEK); (ii) tek ekleme mertebesinde tum ilmekler psi-cift alanlardan gectigi icin psi-paritesi blogu korunur.",
+   "basis": "kuantum sayilari + psi-paritesi",
+   "caveat": "psi-paritesi Z2'nin TAM simetri oldugu iddia EDILMEZ; yalnizca tek-ekleme mertebesinde blok-kosegenlik kullanilir",
+   "id": "CL4",
+   "scope": "alt-boyutlu operatorler (A04)",
+   "verdict": "NOT_APPLICABLE"
+  },
+  {
+   "argument": "psi-TEK, gauge-singlet, dim-5 operator sinifi 6 bozonik sinif icerir; Z2 psi O_SM tarafindan kirildigi icin (main.tex:2181) bu siniflar yasakli degildir ve karsiterim olarak gereklidir. Metin bunlari ICERMEZ.",
+   "basis": "boyut analizi + gauge/psi-paritesi",
+   "caveat": "katsayi hesaplanmadi; iddia yalnizca BAZISIN bu siniflari icermesi gerektigidir",
+   "id": "CL5",
+   "scope": "fiziksel boyut-5 operator psi*O_SM (eylem terimi U_Y = psi*O_SM/Lambda, dim 4)",
+   "verdict": "NOT_CLOSED"
+  }
+ ],
+ "missing_operator_classes": [
+  {
+   "dimension": 5,
+   "id": "MOC-1",
+   "in_manuscript": false,
+   "operator": "psi (H^dagger H)^2",
+   "psi_parity": "odd"
+  },
+  {
+   "dimension": 5,
+   "id": "MOC-2",
+   "in_manuscript": false,
+   "operator": "psi G^A_{mu nu} G^{A mu nu}",
+   "psi_parity": "odd"
+  },
+  {
+   "dimension": 5,
+   "id": "MOC-3",
+   "in_manuscript": false,
+   "operator": "psi G^A_{mu nu} Gtilde^{A mu nu}",
+   "psi_parity": "odd"
+  },
+  {
+   "dimension": 5,
+   "id": "MOC-4",
+   "in_manuscript": false,
+   "operator": "psi W^I_{mu nu} W^{I mu nu}",
+   "psi_parity": "odd"
+  },
+  {
+   "dimension": 5,
+   "id": "MOC-5",
+   "in_manuscript": false,
+   "operator": "psi B_{mu nu} B^{mu nu}",
+   "psi_parity": "odd"
+  },
+  {
+   "dimension": 5,
+   "id": "MOC-6",
+   "in_manuscript": false,
+   "operator": "psi B_{mu nu} W^{I mu nu}",
+   "psi_parity": "odd"
+  }
+ ],
+ "n_missing_operator_classes": 6,
+ "purpose": "operator bazisinin tek-ilmek altinda kapanisi (duzey: yapisal + grup teorisi)",
+ "schema": "ptum.q49/v1.0"
+}

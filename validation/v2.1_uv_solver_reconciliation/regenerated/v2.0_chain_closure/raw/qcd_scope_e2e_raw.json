@@ -1,0 +1,329 @@
+{
+ "schema": "ptum.qcd_scope_e2e_raw/v2",
+ "head": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "crossover_sensitivity": {
+  "hot": {
+   "gamma_gev": 1e-16,
+   "t_reh_base_gev": 6.724162443843356,
+   "n_at_h_equals_gamma": 24.650000000000002,
+   "entropy_drift_base": 3.6463260686076047e-07,
+   "variants": {
+    "crossover_width_x0.5": {
+     "t_at_h_equals_gamma_gev": 6.724162443843356,
+     "n_at_h_equals_gamma": 24.650000000000002,
+     "n_at_radiation_domination": 24.8,
+     "entropy_drift": 3.6463260629615573e-07,
+     "rel_t_reh_vs_base": 0.0,
+     "rel_n_rd_vs_base": 0.0,
+     "rel_entropy_drift_vs_base": 1.5484208743944029e-09
+    },
+    "crossover_width_x2.0": {
+     "t_at_h_equals_gamma_gev": 6.7241624461349305,
+     "n_at_h_equals_gamma": 24.650000000000002,
+     "n_at_radiation_domination": 24.8,
+     "entropy_drift": 3.6463282065817585e-07,
+     "rel_t_reh_vs_base": 3.407970804052752e-10,
+     "rel_n_rd_vs_base": 0.0,
+     "rel_entropy_drift_vs_base": 5.863361805746969e-07
+    }
+   },
+   "max_rel_t_reh": 3.407970804052752e-10
+  },
+  "cold": {
+   "gamma_gev": 1e-23,
+   "t_reh_base_gev": 0.0036769142494755434,
+   "n_at_h_equals_gamma": 32.7,
+   "entropy_drift_base": 3.9519108603110326e-07,
+   "variants": {
+    "crossover_width_x0.5": {
+     "t_at_h_equals_gamma_gev": 0.003676914166377506,
+     "n_at_h_equals_gamma": 32.7,
+     "n_at_radiation_domination": 32.85,
+     "entropy_drift": 3.95190977266779e-07,
+     "rel_t_reh_vs_base": 2.2599938950832448e-08,
+     "rel_n_rd_vs_base": 0.0,
+     "rel_entropy_drift_vs_base": 2.7521957888729597e-07
+    },
+    "crossover_width_x2.0": {
+     "t_at_h_equals_gamma_gev": 0.0036769149801980073,
+     "n_at_h_equals_gamma": 32.7,
+     "n_at_radiation_domination": 32.85,
+     "entropy_drift": 3.9519204890338075e-07,
+     "rel_t_reh_vs_base": 1.9873248846101047e-07,
+     "rel_n_rd_vs_base": 0.0,
+     "rel_entropy_drift_vs_base": 2.4364667258898862e-06
+    }
+   },
+   "max_rel_t_reh": 1.9873248846101047e-07
+  }
+ },
+ "qcd_checks": {
+  "Q1_scored_anchors_within_2pct": {
+   "pass": true,
+   "detail": {
+    "scored": [
+     {
+      "T_gev": 100000.0,
+      "g_star_model": 106.74999999911782,
+      "g_star_s_model": 106.7499999991178,
+      "g_star_reference": 106.75,
+      "g_star_s_reference": 106.75,
+      "rel_error_g": 8.26399474482726e-12,
+      "rel_error_gs": 8.264127867588058e-12,
+      "reference": "SM high-temperature limit (all SM states)"
+     },
+     {
+      "T_gev": 1000.0,
+      "g_star_model": 106.74216663302101,
+      "g_star_s_model": 106.742166633021,
+      "g_star_reference": 106.75,
+      "g_star_s_reference": 106.75,
+      "rel_error_g": 7.338048692258195e-05,
+      "rel_error_gs": 7.338048692271507e-05,
+      "reference": "SM high-temperature limit (all SM states)"
+     },
+     {
+      "T_gev": 0.01,
+      "g_star_model": 10.750000008940656,
+      "g_star_s_model": 10.750000011132617,
+      "g_star_reference": 10.75,
+      "g_star_s_reference": 10.75,
+      "rel_error_g": 8.316889495755173e-10,
+      "rel_error_gs": 1.0355922413783716e-09,
+      "reference": "photons + e+- + 3 neutrinos"
+     },
+     {
+      "T_gev": 0.0001,
+      "g_star_model": 3.3678234549485033,
+      "g_star_s_model": 3.9134669358741996,
+      "g_star_reference": 3.363,
+      "g_star_s_reference": 3.909,
+      "rel_error_g": 0.0014322172801000017,
+      "rel_error_gs": 0.0011414267572448364,
+      "reference": "post-neutrino-decoupling (weak decoupling)"
+     }
+    ],
+    "unscored": [
+     {
+      "T_gev": 100.0,
+      "g_star_model": 99.50507644236839,
+      "g_star_s_model": 99.50507644236838,
+      "g_star_reference": null,
+      "g_star_s_reference": null,
+      "rel_error_g": null,
+      "rel_error_gs": null,
+      "reference": "EW/QCD transition region - no single reference value used"
+     },
+     {
+      "T_gev": 1.0,
+      "g_star_model": 69.60386001490541,
+      "g_star_s_model": 69.60386001490541,
+      "g_star_reference": null,
+      "g_star_s_reference": null,
+      "rel_error_g": null,
+      "rel_error_gs": null,
+      "reference": "hadron-resonance region - no single reference value used"
+     },
+     {
+      "T_gev": 0.1,
+      "g_star_model": 10.912409957521955,
+      "g_star_s_model": 10.91240995752196,
+      "g_star_reference": null,
+      "g_star_s_reference": null,
+      "rel_error_g": null,
+      "rel_error_gs": null,
+      "reference": "below the QCD crossover - no single reference value used"
+     }
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "Q2_crossover_sensitivity_quantified": {
+   "pass": true,
+   "detail": {
+    "hot": {
+     "crossover_width_x0.5": {
+      "t_at_h_equals_gamma_gev": 6.724162443843356,
+      "n_at_h_equals_gamma": 24.650000000000002,
+      "n_at_radiation_domination": 24.8,
+      "entropy_drift": 3.6463260629615573e-07,
+      "rel_t_reh_vs_base": 0.0,
+      "rel_n_rd_vs_base": 0.0,
+      "rel_entropy_drift_vs_base": 1.5484208743944029e-09
+     },
+     "crossover_width_x2.0": {
+      "t_at_h_equals_gamma_gev": 6.7241624461349305,
+      "n_at_h_equals_gamma": 24.650000000000002,
+      "n_at_radiation_domination": 24.8,
+      "entropy_drift": 3.6463282065817585e-07,
+      "rel_t_reh_vs_base": 3.407970804052752e-10,
+      "rel_n_rd_vs_base": 0.0,
+      "rel_entropy_drift_vs_base": 5.863361805746969e-07
+     }
+    },
+    "cold": {
+     "crossover_width_x0.5": {
+      "t_at_h_equals_gamma_gev": 0.003676914166377506,
+      "n_at_h_equals_gamma": 32.7,
+      "n_at_radiation_domination": 32.85,
+      "entropy_drift": 3.95190977266779e-07,
+      "rel_t_reh_vs_base": 2.2599938950832448e-08,
+      "rel_n_rd_vs_base": 0.0,
+      "rel_entropy_drift_vs_base": 2.7521957888729597e-07
+     },
+     "crossover_width_x2.0": {
+      "t_at_h_equals_gamma_gev": 0.0036769149801980073,
+      "n_at_h_equals_gamma": 32.7,
+      "n_at_radiation_domination": 32.85,
+      "entropy_drift": 3.9519204890338075e-07,
+      "rel_t_reh_vs_base": 1.9873248846101047e-07,
+      "rel_n_rd_vs_base": 0.0,
+      "rel_entropy_drift_vs_base": 2.4364667258898862e-06
+     }
+    },
+    "max_rel_t_reh": 1.9873248846101047e-07
+   },
+   "independence_class": "SIMC"
+  },
+  "Q3_missing_inputs_registered": {
+   "pass": true,
+   "detail": {
+    "items": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "Q5",
+     "Q6",
+     "Q7"
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "Q4_no_invented_lattice_table": {
+   "pass": true,
+   "detail": {
+    "statement": "the model keeps its analytic tanh table; no lattice numbers were fabricated to fill the gap."
+   },
+   "independence_class": "SAME_IMPL"
+  }
+ },
+ "e2e_checks": {
+  "E1_chain_segments_explicit": {
+   "pass": true,
+   "detail": {
+    "statuses": {
+     "S1": "PASS",
+     "S2": "PARTIAL",
+     "S3": "PARTIAL",
+     "S4": "FAIL",
+     "S5": "PASS",
+     "S6": "PASS"
+    }
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "E2_at_least_one_independent_recomputation": {
+   "pass": true,
+   "detail": {
+    "where": "bridge independent second arithmetic route (B3) and §5 S1-S5"
+   },
+   "independence_class": "IN"
+  },
+  "E3_units_preserved_end_to_end": {
+   "pass": true,
+   "detail": {
+    "g6_total_at_end_gev4": 1.2901540264754274e+39,
+    "g8_initial_total_gev4": 1.2901540264754274e+39,
+    "rel_difference": 0.0,
+    "note": "the G8 initial condition is built from the G6 energy budget, so the total is identical by construction; the non-trivial part is the split between condensate and bath, which is an assumption.",
+    "split": {
+     "condensate_fraction": 0.9550696066034159,
+     "bath_fraction": 0.044930393396584015
+    }
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "E4_missing_physics_not_marked_pass": {
+   "pass": true,
+   "detail": {
+    "failed": [
+     "S4"
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  }
+ },
+ "anchor_rows": [
+  {
+   "T_gev": 100000.0,
+   "g_star_model": 106.74999999911782,
+   "g_star_s_model": 106.7499999991178,
+   "g_star_reference": 106.75,
+   "g_star_s_reference": 106.75,
+   "rel_error_g": 8.26399474482726e-12,
+   "rel_error_gs": 8.264127867588058e-12,
+   "reference": "SM high-temperature limit (all SM states)"
+  },
+  {
+   "T_gev": 1000.0,
+   "g_star_model": 106.74216663302101,
+   "g_star_s_model": 106.742166633021,
+   "g_star_reference": 106.75,
+   "g_star_s_reference": 106.75,
+   "rel_error_g": 7.338048692258195e-05,
+   "rel_error_gs": 7.338048692271507e-05,
+   "reference": "SM high-temperature limit (all SM states)"
+  },
+  {
+   "T_gev": 100.0,
+   "g_star_model": 99.50507644236839,
+   "g_star_s_model": 99.50507644236838,
+   "g_star_reference": null,
+   "g_star_s_reference": null,
+   "rel_error_g": null,
+   "rel_error_gs": null,
+   "reference": "EW/QCD transition region - no single reference value used"
+  },
+  {
+   "T_gev": 1.0,
+   "g_star_model": 69.60386001490541,
+   "g_star_s_model": 69.60386001490541,
+   "g_star_reference": null,
+   "g_star_s_reference": null,
+   "rel_error_g": null,
+   "rel_error_gs": null,
+   "reference": "hadron-resonance region - no single reference value used"
+  },
+  {
+   "T_gev": 0.1,
+   "g_star_model": 10.912409957521955,
+   "g_star_s_model": 10.91240995752196,
+   "g_star_reference": null,
+   "g_star_s_reference": null,
+   "rel_error_g": null,
+   "rel_error_gs": null,
+   "reference": "below the QCD crossover - no single reference value used"
+  },
+  {
+   "T_gev": 0.01,
+   "g_star_model": 10.750000008940656,
+   "g_star_s_model": 10.750000011132617,
+   "g_star_reference": 10.75,
+   "g_star_s_reference": 10.75,
+   "rel_error_g": 8.316889495755173e-10,
+   "rel_error_gs": 1.0355922413783716e-09,
+   "reference": "photons + e+- + 3 neutrinos"
+  },
+  {
+   "T_gev": 0.0001,
+   "g_star_model": 3.3678234549485033,
+   "g_star_s_model": 3.9134669358741996,
+   "g_star_reference": 3.363,
+   "g_star_s_reference": 3.909,
+   "rel_error_g": 0.0014322172801000017,
+   "rel_error_gs": 0.0011414267572448364,
+   "reference": "post-neutrino-decoupling (weak decoupling)"
+  }
+ ]
+}

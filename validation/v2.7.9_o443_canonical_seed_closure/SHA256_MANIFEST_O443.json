@@ -1,0 +1,170 @@
+{
+  "algorithm": "sha256",
+  "file_count": 32,
+  "files": [
+    {
+      "bytes": 8248,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/BIRLESIK_DEFTER_O443.md",
+      "sha256": "c53c6ec9f14d4dbf493b4696d0496a0ebad535744a792379cbf38f178c109acf"
+    },
+    {
+      "bytes": 4418,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/DOGRUSAL_OLMAYAN_SINIR_O443.md",
+      "sha256": "9402d38320c446b08d68d96d8df46e337afdf7542f0c13627932e533e84ca4f0"
+    },
+    {
+      "bytes": 4992,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/ENERJI_AKTARIMI_KANONIK_O443.md",
+      "sha256": "d6bdd7f0210b222510a74d19165869ff0c0bac29fb9fa3a5ca42a7897b3ff6b8"
+    },
+    {
+      "bytes": 4844,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/KANONIK_TOHUM_O443.md",
+      "sha256": "0620242db093da17645f33376dcf3dcd64acdb7a10c83db93b8273b0c6b15911"
+    },
+    {
+      "bytes": 4538,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/O443_ANSWERS.json",
+      "sha256": "be7cb1c951cf95c99ca1a711bc00e91e935e47e18f85dc819a79d338261e7f2b"
+    },
+    {
+      "bytes": 26558,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/O443_AXES.json",
+      "sha256": "843c23d3438ff2fd112fc2979e31cf4153ef1a06ec51973c6bd409d1b5a915d2"
+    },
+    {
+      "bytes": 9307,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/O443_ENERGY.json",
+      "sha256": "2a8d9b81ff86473cec4a4e855a152aa9aa7155834c917ba4bf589691db205b91"
+    },
+    {
+      "bytes": 8135,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/O443_FROZEN_INPUTS.json",
+      "sha256": "5c4b3d8c0735ab3869ad115f337605e3cf99b38e862af8e860c710a90f76cc33"
+    },
+    {
+      "bytes": 1646,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/O443_INVARIANCE.json",
+      "sha256": "fd5cbc4b539ccb566b8e8d941d6ce0bb028036957de5257db94afe6755d1c643"
+    },
+    {
+      "bytes": 24087,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/O443_LEDGER.json",
+      "sha256": "f7161b73eef3da1b369da386e12e4d24048ec7acf49258a909d3a46797f20bd8"
+    },
+    {
+      "bytes": 1303,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/O443_MAIN.json",
+      "sha256": "cd31c1135979c2f0d1aa088ed2b402bdec6c91c5679a237bf31c9fb906dbba13"
+    },
+    {
+      "bytes": 14605,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/O443_NONLINEAR.json",
+      "sha256": "e39a7a6b9fe904110c7e2da4be821bab00911c91b44116aafee232bb53a266f9"
+    },
+    {
+      "bytes": 25112,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/O443_SEED.json",
+      "sha256": "8af2287a7d4e75e2609861f5ec913518b90f7be1389675a76fb20e8c21040577"
+    },
+    {
+      "bytes": 4135,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/O443_VIRIAL.json",
+      "sha256": "c17f4755a2a26b2fb1b8c65966cb03b7e16f849ad590d3327958729cfd04f240"
+    },
+    {
+      "bytes": 6266,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/RAPOR_O443_KANONIK_TOHUM_KAPANISI.md",
+      "sha256": "420545a0522ac3708f2abf8d71d80c337a1da4021d7a411f30b0311f20717cba"
+    },
+    {
+      "bytes": 4486,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/SORULAR_VE_YANITLAR_O443.md",
+      "sha256": "912bf831d68075eb4a9a627ba6a9f4c790632c5d9bc79ef537b97b4d9fbca044"
+    },
+    {
+      "bytes": 5638,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/UC_EKSEN_TABLOSU_O443.md",
+      "sha256": "c23e1ec1c08bb5cac32576cab17b308309230c104a2c4b04edde7adefabb98ad"
+    },
+    {
+      "bytes": 3848,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/VARSAYIMLAR_VE_GECERLILIK_O443.md",
+      "sha256": "375900a72c24cfd651528ec5ac960e40194ff2f48e37f742c17fbdc27034261f"
+    },
+    {
+      "bytes": 2790,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/VIRIAL_GECERLILIK_O443.md",
+      "sha256": "6e8bcea64d11055675d8cd5b72c00cfeca7687c7dc4ef6c22deb6f524849d455"
+    },
+    {
+      "bytes": 85315,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/code/ptum_o443_canonical.py",
+      "sha256": "e3da8fc7bbdbcae260e6983fd0974a2c5894a8cc7fd96f10e46e4c84ef5e229c"
+    },
+    {
+      "bytes": 19947,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O43_CLAIMS.json",
+      "sha256": "b9aa88878aba45ff2b20938278f758594e83208c3fe491c31a7275b1e4258fbc"
+    },
+    {
+      "bytes": 8340,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O441_CLAIMS.json",
+      "sha256": "c8bf3d900a98fb21d405b5e30b0b3505acfd172c2d884d00b310d7e881acba84"
+    },
+    {
+      "bytes": 13268,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O441_ENERGY.json",
+      "sha256": "2a237c4a873162754a0fb354d9fcd693dbedbf68fc9b71005a51178bd249615d"
+    },
+    {
+      "bytes": 10077,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O441_NONLINEAR.json",
+      "sha256": "40f1ea9b2b6e72ff19501e7c9a35eaf3ec8f4a05e8d48052955223b2abe09af4"
+    },
+    {
+      "bytes": 48200,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O441_ROWS.json",
+      "sha256": "4811c2923879d2abcce4212767233c18461dd71788d47fc1bb31fd5767b12340"
+    },
+    {
+      "bytes": 37506,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O442_BACKREACTION.json",
+      "sha256": "56f5ba08f3bc44e1bb0d535f0345287b2e525d22bfbeb01b758191e94a998e4b"
+    },
+    {
+      "bytes": 7318,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O442_CLAIMS.json",
+      "sha256": "1887beeac64ddf47c1fac0dbc9e74638b298770a62f088122910c76c1e2f6e8c"
+    },
+    {
+      "bytes": 19357,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O442_ENERGY_TRANSFER.json",
+      "sha256": "565001692dc4bdb34b84fa53fa727cb96113124bc5d11f384f2977e56f7463cf"
+    },
+    {
+      "bytes": 6331,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O442_GRONWALL_SETS.json",
+      "sha256": "0a4b86a1fdfd42e24bf5db7960273abbbdf3b6385e9089c8a5fa63635fe0b6e8"
+    },
+    {
+      "bytes": 5770,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O44_CLAIMS.json",
+      "sha256": "cc2d55b952b0774189c9651e5f152d43ec1ebe23c75937f05a89b49e8cc4275f"
+    },
+    {
+      "bytes": 4432,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O44_ENERGY.json",
+      "sha256": "5d17eb85100b2e2b616b6fc843f4debc865d8c1ee45976c2e8145048ecc28846"
+    },
+    {
+      "bytes": 41181,
+      "path": "validation/v2.7.9_o443_canonical_seed_closure/raw/readonly_input/O44_ROWS.json",
+      "sha256": "d9ae17810b8ef9dd3925456e4c1b8a112066bdb66b40e1730f1ace2ec8e53205"
+    }
+  ],
+  "generated_utc": "2026-12-29T09:49:41.464874+00:00",
+  "note": "MD'ler yazildiktan SONRA yeniden uretilmelidir",
+  "package_root": "validation/v2.7.9_o443_canonical_seed_closure",
+  "schema": "o443.manifest/1"
+}

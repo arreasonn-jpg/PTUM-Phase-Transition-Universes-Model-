@@ -1,0 +1,210 @@
+{
+ "schema": "ptum.local_quantum_observables.decision/v2.5",
+ "section_7_the_ladder": {
+  "1_out_state": {
+   "status": "NOT_AVAILABLE",
+   "reason": "v2.4 §5 decided that no asymptotic out-region exists in the current background; nothing in v2.5 creates one"
+  },
+  "2_instantaneous_particle_number": {
+   "status": "BASIS_DEPENDENT_ONLY",
+   "definition": "n_k(t) = |beta_k(t)|^2 with respect to an instantaneous adiabatic basis",
+   "why_not_promoted": "the number depends on which instantaneous basis is chosen, and the choice is a convention. It is not an observable in the sense of §5"
+  },
+  "3_state_dependent_particle_interpretation": {
+   "status": "STATE_DEPENDENT",
+   "why_not_promoted": "two admissible states give two different n_k. Without an out-state there is nothing to select one"
+  },
+  "4_local_energy_density": {
+   "status": "COMPUTED_SCHEME_DEPENDENT",
+   "value": {
+    "rho_ren_sub0": 0.005872172469886046,
+    "rho_ren_sub4": 0.005866261450681836,
+    "p_ren_sub4": 0.004198192097708556,
+    "chi2_ren_sub4": 0.0005549893107074247
+   }
+  },
+  "5_renormalised_stress_energy": {
+   "status": "DEFINED_NOT_CERTIFIED"
+  },
+  "6_late_time_cosmological_energy_transfer": {
+   "status": "NOT_CLOSED",
+   "why": "the transfer of §6 is measured inside a 0 < t < 16 window; there is no statement about its late-time limit, and the Hartree error is unbounded"
+  },
+  "7_real_relic_density": {
+   "status": "NOT_AVAILABLE",
+   "why": "it needs 5 and 6 to be closed and an out-state to compare with. None of the three holds"
+  },
+  "the_rule": "a finite local observable does not generate a particle number, and a particle number does not generate a relic density. Each step needs its own justification and none is taken automatically"
+ },
+ "section_7_rule": "kept apart deliberately: instantaneous particle number, state-dependent particle interpretation, local energy density, renormalised stress-energy, late-time cosmological energy transfer, real relic density",
+ "section_9_six_decisions": {
+  "1_hadamard_initial_state_constructed": {
+   "decision": "CONFIRMED_AS_A_MATHEMATICAL_CONSTRUCTION_ONLY",
+   "mathematical": "HADAMARD_CONFIRMED (mathematical construction, conditional on the standard criterion; verified at 40 digits in the model)",
+   "physical_background": "the *numerical realisation* on the physical background is order-4-plus and is NOT Hadamard; it is labelled HADAMARD_TO_NUMERICAL_ORDER and used only for numbers",
+   "evidence": "HADAMARD_STATE_CONSTRUCTION_v2.5.json",
+   "checks_passed": [
+    "H1_the_optimal_truncation_deficit_is_exponentially_small",
+    "H2_the_effective_power_grows_so_the_deficit_beats_every_power",
+    "H3_the_series_stays_asymptotic",
+    "H4_the_constructed_states_are_wronskian_normalised_and_positive",
+    "H5_the_background_record_carries_four_derivatives",
+    "H6_no_finite_mode_test_is_presented_as_a_proof"
+   ]
+  },
+  "2_renormalized_stress_energy_defined": {
+   "decision": "DEFINED_NOT_CERTIFIED",
+   "why": "three independent spreads are measured and none of them is small compared with the value everywhere: the window spread, the state spread and the conservation residual. A number that moves by a factor of order unity when the window moves is not certified",
+   "evidence": "RENORMALIZED_STRESS_ENERGY_AUDIT_v2.5.json"
+  },
+  "3_energy_density_numerically_independently_verified": {
+   "decision": "NO",
+   "why": [
+    "the point-split density is a difference of two mode sums whose condition number is 0.005889863873156637 at t = 16",
+    "a one-decade change of the solver tolerance moves it by 4.0e-03 relative",
+    "the subtraction-order ladder disagrees by orders of magnitude at the intermediate epoch",
+    "no genuinely independent code path reproduces the number: the closed-form de Sitter model validates the state construction, not the physical density"
+   ],
+   "evidence": "RENORMALIZED_STRESS_ENERGY_AUDIT_v2.5.json, LOCAL_QUANTUM_OBSERVABLES_v2.5.json"
+  },
+  "4_backreaction_controlled": {
+   "decision": "PARTIAL",
+   "why": "the test-field conditions hold at the percent level, and the Hartree closure is the only approximation used. But the size of the terms Hartree drops is not bounded, so 'controlled' cannot be claimed in the sense that matters for a cosmological statement",
+   "evidence": "BACKREACTION_VALIDITY_AUDIT_v2.5.json"
+  },
+  "5_cosmological_energy_transfer_physically_closed": {
+   "decision": "NO",
+   "why": [
+    "the transfer identity closes algebraically (§6.2) and that is bookkeeping",
+    "the source term is scheme dependent: <chi^2> with the order-4 subtraction differs from the order-0 one by a factor of order unity at the end of the window",
+    "the Hartree closure is not bounded",
+    "no late-time limit exists in this background"
+   ],
+   "evidence": "QUANTUM_ENERGY_TRANSFER_AUDIT_v2.5.json"
+  },
+  "6_relic_density_definable": {
+   "decision": "NO",
+   "why": "it needs decisions 2, 3 and 5, and none of them is MET",
+   "evidence": "G6_G8_PHYSICAL_DECISION_v2.5.json (this file)"
+  }
+ },
+ "gate_status": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "g6_relic_prediction": "NOT_AVAILABLE",
+  "g8_physical_chain": "OPEN",
+  "what_would_change_gate6": "a relic density computed from a closed transfer with a controlled backreaction and an out-state. v2.5 supplies none of the three",
+  "what_would_change_gate8": "the same, plus the inference chain of v2.2-v2.4 intact",
+  "not_moved_by_this_phase": "a successful local energy density does not make gate 6 MET"
+ },
+ "maturity": {
+  "value": "87.5 %",
+  "status": "HOLD",
+  "delta": 0.0,
+  "note": "the phase adds evidence and removes three implicit assumptions; it does not add a physical result, so the maturity does not move and no automatic E4 credit is taken. The test count does not enter the maturity"
+ },
+ "checks": {
+  "D1_every_section_artifact_certifies": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "BOOKKEEPING",
+   "detail": {
+    "artifacts": {
+     "HADAMARD_STATE_CONSTRUCTION_v2.5.json": true,
+     "RENORMALIZED_STRESS_ENERGY_AUDIT_v2.5.json": true,
+     "LOCAL_QUANTUM_OBSERVABLES_v2.5.json": true,
+     "QUANTUM_ENERGY_TRANSFER_AUDIT_v2.5.json": true,
+     "BACKREACTION_VALIDITY_AUDIT_v2.5.json": true
+    }
+   }
+  },
+  "D2_no_relic_density_and_no_particle_number_was_produced": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "BOOKKEEPING",
+   "detail": {
+    "rule": "the phase is not aimed at a relic density; a key would have to be justified, not appear"
+   }
+  },
+  "D3_the_six_decisions_are_separate": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "BOOKKEEPING",
+   "detail": {
+    "decisions": {
+     "1_hadamard_initial_state_constructed": "CONFIRMED_AS_A_MATHEMATICAL_CONSTRUCTION_ONLY",
+     "2_renormalized_stress_energy_defined": "DEFINED_NOT_CERTIFIED",
+     "3_energy_density_numerically_independently_verified": "NO",
+     "4_backreaction_controlled": "PARTIAL",
+     "5_cosmological_energy_transfer_physically_closed": "NO",
+     "6_relic_density_definable": "NO"
+    },
+    "reading": "a success in one decision does not carry to the next. Only decision 1 is a positive, and only in its mathematical part"
+   }
+  },
+  "D4_the_ladder_keeps_seven_distinct_rungs": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "BOOKKEEPING",
+   "detail": {
+    "rungs": [
+     "1_out_state",
+     "2_instantaneous_particle_number",
+     "3_state_dependent_particle_interpretation",
+     "4_local_energy_density",
+     "5_renormalised_stress_energy",
+     "6_late_time_cosmological_energy_transfer",
+     "7_real_relic_density"
+    ]
+   }
+  },
+  "D5_the_gates_are_unchanged": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "BOOKKEEPING",
+   "detail": {
+    "boundaries": {
+     "gate5": "NOT MET",
+     "stage5": "CLOSED",
+     "gate6": "NOT MET",
+     "gate8": "PARTIAL",
+     "pr36": "OPEN",
+     "pr36_merged": false
+    },
+    "reading": "a local quantum observable framework does not move a gate. Gate 6 needs a relic prediction and gate 8 needs the physical chain closed"
+   }
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [],
+ "generated_utc": "2026-12-26T21:58:45Z",
+ "git_head_at_generation": "55668f07e88dc146673e8d9e011117c0bd94ac4b",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "inputs": {
+  "HADAMARD_STATE_CONSTRUCTION_v2.5.json": {
+   "sha256": "20ca2fd2beaa404b7ca42282458e38388a85be140f5e1e7383c30731bea05547"
+  },
+  "RENORMALIZED_STRESS_ENERGY_AUDIT_v2.5.json": {
+   "sha256": "a6f3d0b00babdb2d481b218415655b573099f1b7b777feba0b65b5b219eec101"
+  },
+  "LOCAL_QUANTUM_OBSERVABLES_v2.5.json": {
+   "sha256": "cad335bf3c587acfee6943d0bc6be2faa1129751458905e9855a879c4e1754de"
+  },
+  "QUANTUM_ENERGY_TRANSFER_AUDIT_v2.5.json": {
+   "sha256": "9cff08e00f36f402480e6c536a7c8f1705319b8c34987f5814be1f01792c0abe"
+  },
+  "BACKREACTION_VALIDITY_AUDIT_v2.5.json": {
+   "sha256": "80624bf8ffff9198497f564243222a1dbceca0c7afdbd3224d61eb414931c6e6"
+  }
+ }
+}

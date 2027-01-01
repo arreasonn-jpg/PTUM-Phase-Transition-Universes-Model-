@@ -1,0 +1,205 @@
+{
+  "frozen_constants": {
+    "E_th": 1e+16,
+    "M_Pl": 2.435e+18,
+    "Phi_c": 2.401465382399408e+18,
+    "alpha": 1.7339929956594507e-05,
+    "lambda_phi": 0.02,
+    "representative_row": {
+      "V0": 1e+63,
+      "lambda_psi": 0.01,
+      "m_psi": 10000000000000.0
+    },
+    "rho_norm": 0.99,
+    "window_mu_inverse": 20.0
+  },
+  "generated_utc": "2026-12-29T07:35:15.619503+00:00",
+  "no_import_statement": "O4–O4.4.1 modüllerinden, ptum_task1_simulation'dan ve ptum_inflation_background'dan hiçbir import yoktur",
+  "preregistration_cross_check": {
+    "E_th": true,
+    "M_Pl": true,
+    "lambda_phi": true,
+    "phi_c_is_epsH_endpoint": true,
+    "phi_initial_uses_state_at_field_value": true,
+    "phi_offset_values": true,
+    "window_20": true
+  },
+  "readonly_inputs": {
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_A_DAMPING.json": {
+      "bytes": 3350,
+      "sha256": "071450ab5ac07a203839d82aadd4058aff49944a423ed9ef6c4c6012a48d0080"
+    },
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_CLAIMS.json": {
+      "bytes": 5770,
+      "sha256": "cc2d55b952b0774189c9651e5f152d43ec1ebe23c75937f05a89b49e8cc4275f"
+    },
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_ENERGY.json": {
+      "bytes": 4432,
+      "sha256": "5d17eb85100b2e2b616b6fc843f4debc865d8c1ee45976c2e8145048ecc28846"
+    },
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_METHODS.json": {
+      "bytes": 22761,
+      "sha256": "1284b3fa5e86a501ca5bd6161c6ee3137216d5e634ac68dff04457c3146874aa"
+    },
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_ROWS.json": {
+      "bytes": 41181,
+      "sha256": "d9ae17810b8ef9dd3925456e4c1b8a112066bdb66b40e1730f1ace2ec8e53205"
+    },
+    "v2.7.7_o441_background_consistency/O441_BRANCHES.json": {
+      "bytes": 9089,
+      "sha256": "e0d8db64fc8683cb71375a16233e9a19d56d85307076d0b9ebc46c500de87cdb"
+    },
+    "v2.7.7_o441_background_consistency/O441_CLAIMS.json": {
+      "bytes": 8340,
+      "sha256": "c8bf3d900a98fb21d405b5e30b0b3505acfd172c2d884d00b310d7e881acba84"
+    },
+    "v2.7.7_o441_background_consistency/O441_ENERGY.json": {
+      "bytes": 13268,
+      "sha256": "2a237c4a873162754a0fb354d9fcd693dbedbf68fc9b71005a51178bd249615d"
+    },
+    "v2.7.7_o441_background_consistency/O441_GRONWALL.json": {
+      "bytes": 4520,
+      "sha256": "474fd1bef5b4066746eaa11af8c3aff83513d7ac982f221cc433040b1b971b50"
+    },
+    "v2.7.7_o441_background_consistency/O441_ROWS.json": {
+      "bytes": 48200,
+      "sha256": "4811c2923879d2abcce4212767233c18461dd71788d47fc1bb31fd5767b12340"
+    }
+  },
+  "schema": "o442.frozen_inputs/1",
+  "sources": {
+    "P01_PREREGISTRATION_v1.0.json": {
+      "fixed_parameters": {
+        "E_th_GeV": 1e+16,
+        "M_Pl_GeV": 2.435e+18,
+        "Phi_c": "0.9862280831209068 M_Pl (exact epsilon_H = 1 endpoint of the single-field trajectory)",
+        "V0_GeV4": "scanned, see below",
+        "alpha": "(E_th/Phi_c)^2, i.e. fixed by the threshold condition m_eff^2(Phi_c) = 0",
+        "lambda_phi": 0.02,
+        "lambda_psi": "scanned, see below",
+        "m_psi_GeV": "scanned, see below"
+      },
+      "initial_conditions": {
+        "control_arm_seeded": {
+          "psi_dot_over_mu_psi0": [
+            0.0,
+            0.5,
+            1.0,
+            2.0,
+            5.0
+          ],
+          "psi_over_psi0": [
+            0.0,
+            0.5,
+            1.0,
+            2.0,
+            5.0
+          ],
+          "why": "the published grid; it is reused unchanged so that the positive control (a quartic row that already exists) stays inside the campaign"
+        },
+        "phi_initial": "state_at_field_value((1 + phi_offset) Phi_c) along the integrated inflationary trajectory, i.e. the same initialization as ptum_task1_scan",
+        "primary_arm_zero_seed": {
+          "psi": 0.0,
+          "psi_dot": 0.0,
+          "why": "this is the hypothesis: the invariant point, no hand-imposed seed"
+        },
+        "seed_policy": "no random seed is used anywhere in the primary arm: the homogeneous problem is deterministic. The seeded control arm is a 5x5 grid, enumerated, not sampled. Any future stochastic extension must record the RNG, its seed and the draw count"
+      },
+      "sha256": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d"
+    },
+    "ptum_inflation_background.py": {
+      "sha256": "ba5cd14a9b9fe945905961928dfa1d4dee4fd9fc1ef86bfa6070860d075e8b56",
+      "spans": {
+        "background_rhs": {
+          "end_lineno": 63,
+          "file": "ptum_inflation_background.py",
+          "lineno": 56,
+          "snippet_sha256": "f981d14f2c5ab6022b655c4469e7366e83fc7ba3fe225d70ab1cd0f455bfd0ae"
+        },
+        "epsilon_potential": {
+          "end_lineno": 45,
+          "file": "ptum_inflation_background.py",
+          "lineno": 40,
+          "snippet_sha256": "2e00f1af02017cbe2a4f152a2030a522476f9bacc4888c9c65985d7114bc2a93"
+        },
+        "find_initial_field": {
+          "end_lineno": 144,
+          "file": "ptum_inflation_background.py",
+          "lineno": 100,
+          "snippet_sha256": "c544ef0bb10a8d92eb705e4f18eca09b29af4023ee0afb74701e2e1692fa8df4"
+        },
+        "logarithmic_slope": {
+          "end_lineno": 37,
+          "file": "ptum_inflation_background.py",
+          "lineno": 31,
+          "snippet_sha256": "d12a5145aa1354f5f631e76532a77effea4f9149706a9ac18cef336fbed8bfd0"
+        },
+        "potential_fraction": {
+          "end_lineno": 28,
+          "file": "ptum_inflation_background.py",
+          "lineno": 24,
+          "snippet_sha256": "da5dd73b64ab838b7d5a8f69ce6f69675d345b57d81bc66929d41a2dd32c42df"
+        },
+        "state_at_field_value": {
+          "end_lineno": 282,
+          "file": "ptum_inflation_background.py",
+          "lineno": 221,
+          "snippet_sha256": "18e6182ee71695ea8ade41500a4cfdb7ab87944fec3137130aa8ea1f64be3db2"
+        }
+      }
+    },
+    "ptum_task1_simulation.py": {
+      "sha256": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9",
+      "spans": {
+        "PTUMParameters": {
+          "end_lineno": 143,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 76,
+          "snippet_sha256": "463acc5d8be06806162009dd936a7ae0dc9991085a32c83039ac3679c4eb1dc0"
+        },
+        "background_equations": {
+          "end_lineno": 344,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 323,
+          "snippet_sha256": "12109dab957acf119f1e073c40c250ae8bbe11d0d3bbd45d84069da53356ce9e"
+        },
+        "create_initial_conditions": {
+          "end_lineno": 1107,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 1067,
+          "snippet_sha256": "ecec8bd2f51af49c34abd2b20065e785edac5fa6f3d6bc1bc10f2a7fbbabc331"
+        },
+        "dveff_dphi": {
+          "end_lineno": 193,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 189,
+          "snippet_sha256": "b2ae726e950efd2a080f3936621755e09d82b48e67bfbeed6958e0890e9b0563"
+        },
+        "hubble_rate": {
+          "end_lineno": 320,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 307,
+          "snippet_sha256": "ead7facfba0c3bd9b33ac834689b4bd3bb45003c409eec6c69ace94ad487afe2"
+        },
+        "meff_sq_psi": {
+          "end_lineno": 198,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 196,
+          "snippet_sha256": "4c19224c46a1284ac8ee5bf4da5bce863a8e0c7359ed9351aa9716544444090d"
+        },
+        "rho_psi": {
+          "end_lineno": 220,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 217,
+          "snippet_sha256": "a957c1056e05b628a2d8499003b3b66cd4ed7ccbfeb3de23ee6bdc19a7baefce"
+        },
+        "veff_phi": {
+          "end_lineno": 186,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 178,
+          "snippet_sha256": "dec062fdd12f7c093043e68e50175787b578cd5f611d10250a72ba1c42d00f4c"
+        }
+      }
+    }
+  }
+}

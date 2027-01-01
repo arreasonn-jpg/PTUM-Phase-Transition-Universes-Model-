@@ -1,0 +1,35 @@
+{
+  "definition": "Surtunmeli: psi''+3h psi'+omega^2 psi=0 ; surtunmesiz kontrol: psi''+omega^2 psi=0 (ayni omega^2(t), ayni IC normu).",
+  "rows": [
+    {
+      "Gcal_with_friction": 519.5721093147902,
+      "Gcal_without_friction": 535.6226783517244,
+      "friction_suppression_factor": 1.0308918988321019,
+      "gamma_max_with_friction": 802.6724109144084,
+      "gamma_max_without_friction": 804.1733042015346,
+      "kappa": 1.0,
+      "note": "Surtunmesiz kontrol AYNI omega_k^2(t) fonksiyonunu kullanir; yalnizca 3H psi' terimi kaldirilir (tanisal kontrol)."
+    },
+    {
+      "Gcal_with_friction": 518.0200701382608,
+      "Gcal_without_friction": 530.448011032846,
+      "friction_suppression_factor": 1.0239912343382143,
+      "gamma_max_with_friction": 802.2262846315673,
+      "gamma_max_without_friction": 803.7271780492357,
+      "kappa": 10.0,
+      "note": "Surtunmesiz kontrol AYNI omega_k^2(t) fonksiyonunu kullanir; yalnizca 3H psi' terimi kaldirilir (tanisal kontrol)."
+    },
+    {
+      "Gcal_with_friction": 348.48315963241697,
+      "Gcal_without_friction": 356.8831111501069,
+      "friction_suppression_factor": 1.024104325519059,
+      "gamma_max_with_friction": 756.2848335578461,
+      "gamma_max_without_friction": 757.7857393282007,
+      "kappa": 100.0,
+      "note": "Surtunmesiz kontrol AYNI omega_k^2(t) fonksiyonunu kullanir; yalnizca 3H psi' terimi kaldirilir (tanisal kontrol)."
+    }
+  ],
+  "schema": "ptum.q59/v1.0",
+  "statement": "Hubble surtunmesi birikimli buyume ussunu kappa=1 icin 535.6 -> 519.6 e-kat seviyesine indirir (baskilama faktoru 1.03). Surtunme buyumeyi AZALTIR ama ORTADAN KALDIRMAZ: tum test edilen modlarda Gcal > 0.",
+  "title": "Hubble surtunmesinin buyumeye etkisi"
+}

@@ -1,0 +1,177 @@
+{
+ "schema": "ptum.o42.wq/v1.0",
+ "git_head_at_generation": "55eecba91554cb057907bb0e4b7dc0e9b739ca21",
+ "normalisations": {
+  "Q": "λ_ψ⟨ψ⁴⟩/⟨|m_eff²|ψ²⟩ = ⟨ψ⁴⟩/(ψ_min²⟨ψ²⟩)",
+  "q": "¼⟨s⁴⟩/(½|η|⟨s²⟩) = Q/2 exactly",
+  "lambda_cancellation": "ψ_min² = |m_eff²|/λ_ψ, so λ_ψ cancels out of Q, R and w"
+ },
+ "w_formula": {
+  "code_convention": "w = (Qy − 1)/(3Qy − 4y + 1)",
+  "O4_convention": "w = 1/(3 − 4/Q)  (the y → ∞ limit)",
+  "R": "R = 1 − 1/Q  (no constant term, hence exact and y-free)"
+ },
+ "second_argument": {
+  "definition": "y = ⟨ψ²⟩/ψ_min²,  ψ_min² = |m_eff²|/λ_ψ",
+  "equivalent_forms": [
+   "y = ⟨ψ²⟩/ψ_min²",
+   "x = 1/(Qy) = ψ_min⁴/⟨ψ⁴⟩",
+   "y = ⟨ψ⁴⟩/(Q ψ_min⁴ · ⟨ψ²⟩/⟨ψ⁴⟩·...) — use the definition directly"
+  ],
+  "orbit_model": "for an oscillation about the well bottom with amplitude a: ψ ≈ ψ_min + a cos, so ⟨ψ²⟩ = ψ_min² + a²/2 ⇒ y = 1 + a²/(2ψ_min²), and ⟨ψ⁴⟩ = ψ_min⁴ + 3ψ_min²a² + 3a⁴/8 ⇒ x = ψ_min⁴/⟨ψ⁴⟩",
+  "what_it_depends_on": "only the amplitude-to-well-depth ratio a/ψ_min: a growing seed and a deepening well both move it. It is not a constant of the grid and it is not reported by P01",
+  "small_amplitude_limit": "y → 1 (w → 1/3 for every Q: the criterion degenerates)",
+  "large_amplitude_limit": "y → ∞ (w → 1/(3−4/Q): O4's one-argument formula)",
+  "published_row_check": {
+   "Q": 10.651062185683749,
+   "w": 0.373626740327475,
+   "y_implied": 6.635742994310369,
+   "amplitude_over_psi_min_from_y": 3.357303380485704,
+   "x_implied": 0.014148732066742418,
+   "x_from_orbit_model": 0.012127554227497646,
+   "relative_difference_in_x": 0.1428522237689193,
+   "w_reproduced_from_y_to": 5.551115123125783e-17,
+   "note": "the harmonic orbit model predicts x to within ~15 % of the value inverted from the row, which is the expected accuracy for a large-amplitude anharmonic orbit"
+  }
+ },
+ "published_rows": [
+  {
+   "V0_GeV4": 1e+64,
+   "seed_over_psi_0": 0.001,
+   "Q": 1.0022872364042696,
+   "w_published": -0.0009422626624142599,
+   "R_published": 0.00229355185819335,
+   "R_from_Q": 0.002282016892158789,
+   "w_from_Q_alone": -1.0092121567579748,
+   "y_implied": 0.9977093936786834,
+   "w_from_y": -0.0009422626623995762,
+   "x_implied": 1.0000086091493297
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "seed_over_psi_0": 0.1,
+   "Q": 1.0007350240993171,
+   "w_published": -0.0003329699056534721,
+   "R_published": 0.0007412696327625148,
+   "R_from_Q": 0.0007344842357033254,
+   "w_from_Q_alone": -1.00294659384974,
+   "y_implied": 0.999264537913577,
+   "w_from_y": -0.0003329699056555494,
+   "x_implied": 1.0000009785704211
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "seed_over_psi_0": 1.0,
+   "Q": 1.000185221718546,
+   "w_published": -0.00011393924176397523,
+   "R_published": 0.00018848800992939002,
+   "R_from_Q": 0.00018518741781425874,
+   "w_from_Q_alone": -1.0007412987880906,
+   "y_implied": 0.9998147281877511,
+   "w_from_y": -0.00011393924162268076,
+   "x_implied": 1.0000000844100734
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "seed_over_psi_0": 5.0,
+   "Q": 1.000035503682884,
+   "w_published": -0.00039278826414949864,
+   "R_published": 4.281580213071452e-05,
+   "R_from_Q": 3.5502422417343915e-05,
+   "w_from_Q_alone": -1.0001420298592856,
+   "y_implied": 0.9999644417779092,
+   "w_from_y": -0.00039278826344079596,
+   "x_implied": 1.0000000558016577
+  },
+  {
+   "V0_GeV4": 1e+56,
+   "seed_over_psi_0": 0.001,
+   "Q": 1.1842301063012894,
+   "w_published": -0.10088622915241957,
+   "R_published": 0.155476168377018,
+   "R_from_Q": 0.1555695175464641,
+   "w_from_Q_alone": -2.6474502036247816,
+   "y_implied": 0.789317552845918,
+   "w_from_y": -0.10088622915241938,
+   "x_implied": 1.069823519582082
+  },
+  {
+   "V0_GeV4": 1e+56,
+   "seed_over_psi_0": 0.1,
+   "Q": 1.1391130007663837,
+   "w_published": -0.06773542181141529,
+   "R_published": 0.12206644132127246,
+   "R_from_Q": 0.12212396897655442,
+   "w_from_Q_alone": -1.9550184502845842,
+   "y_implied": 0.8477859221892468,
+   "w_from_y": -0.06773542181141523,
+   "x_implied": 1.0354925790186476
+  },
+  {
+   "V0_GeV4": 1e+56,
+   "seed_over_psi_0": 1.0,
+   "Q": 1.000119389233793,
+   "w_published": -0.0933024929974543,
+   "R_published": 0.00012277877591570987,
+   "R_from_Q": 0.00011937498170533356,
+   "w_from_Q_alone": -1.0004777280419264,
+   "y_implied": 0.9998314968072965,
+   "w_from_y": -0.09330249299734608,
+   "x_implied": 1.0000491364906536
+  },
+  {
+   "V0_GeV4": 1e+56,
+   "seed_over_psi_0": 5.0,
+   "Q": 10.651062185683749,
+   "w_published": 0.373626740327475,
+   "R_published": 0.9060744323949296,
+   "R_from_Q": 0.9061126503097395,
+   "w_from_Q_alone": 0.3810321289826972,
+   "y_implied": 6.635742994310369,
+   "w_from_y": 0.37362674032747495,
+   "x_implied": 0.014148732066742418
+  }
+ ],
+ "thresholds": {
+  "T1_quartic_dominance": {
+   "code_reading": "Q > 2",
+   "text_reading": "Q > 4",
+   "why_two": "0.5*Q_final > 1.0 in classify_outcome vs V4 > 2|V2| in the pre-registration text"
+  },
+  "T2_w_band": {
+   "condition": "|w − 1/3| < 0.05",
+   "requires": "Q > Q*(y)",
+   "Q_star_at_y_inf": 10.222222222212999,
+   "Q_star_at_published_y": 8.832442324156624
+  },
+  "T3_virial_band": {
+   "condition": "|R − 1| < 0.10",
+   "requires": "Q > 10 exactly"
+  }
+ },
+ "claims": {
+  "equivalence": {
+   "verdict": "FALSE",
+   "why": "T2 and T3 are not equivalent: T3 is a function of Q alone, T2 is a function of (Q, y). They coincide only in the limit y → ∞, where Q* → 10.22 ≠ 10 — so even the limit does not make them the same condition"
+  },
+  "nesting": {
+   "verdict": "TRUE for the published regime",
+   "chain": "T1 ⊂ T3 ⊂ T2",
+   "why": "T3 is Q > 10; T2 is Q > Q*(y) with Q*(y) < 10 whenever y < 18.2, and the published rows imply y ≈ 6.6, so T3 ⇒ T2. T1 follows from both under either reading",
+   "what_would_reverse_it": "a row with y > 18.2 (an orbit much wider than the well)"
+  },
+  "independence": {
+   "verdict": "FALSE",
+   "why": "all three are thresholds on the same statistic Q (plus a hidden second argument in T2). The independent content of the three criteria together is exactly one number",
+   "independent_statistic_count": 1
+  },
+  "why_they_are_three_and_not_one": "they test different moments of the same orbit — ⟨ψ⁴⟩ vs ⟨ψ²⟩ vs ⟨ψ̇²⟩ — so they are not algebraically identical, but the virial identity collapses all three onto Q"
+ },
+ "convention_inconsistency": {
+  "finding": "the code uses two different ψ potential conventions: rho_psi / pressure_psi use the raw potential ½m_eff²ψ² + ¼λ_ψψ⁴ (which enters H and Einstein's equations), while psi_excitation_potential uses the minimum-subtracted form ¼λ_ψ(ψ² − ψ_min²)² (which enters w). w_exc is therefore the equation of state of the *excitation above the well bottom*, not the equation of state of the ψ sector",
+  "consequence": "T2 tests a diagnostic that does not appear in the Friedmann equation. It can still be a useful regularity indicator for the orbit, but no cosmological statement can be read off it directly",
+  "does_it_alter_the_thresholds": "no — it explains why T2 needs a second argument while T3 does not"
+ },
+ "preregistration_untouched": true,
+ "label": "MATHEMATICALLY_PROVEN"
+}

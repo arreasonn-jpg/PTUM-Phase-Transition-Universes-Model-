@@ -1,0 +1,86 @@
+{
+ "analytic_bounds": {
+  "capacity_over_needed": 100.50251256281504,
+  "excitation_energy_for_quartic_boundary_GeV4": 9.900249999999806e+48,
+  "excitation_energy_formula": "U(sqrt2 psi_0) = lambda_psi psi_0^4/4 = mu^4/(4 lambda_psi)",
+  "needed_over_rho_phi": 3.426001496618922e-14,
+  "rho_phi_at_threshold_GeV4": 2.889738959475131e+62,
+  "transfer_capacity_formula": "|int Q_psi^0 dt| = C_A psi^2 |Delta(Phi^2)|/2 (tek yonlu, |psi| sabit)",
+  "transfer_capacity_hilbert_GeV4": 9.949999999999901e+50
+ },
+ "conservative_nature": {
+  "check": "sum_i Q_i^0 = 0 [main.tex:2668-2672]",
+  "statement": "Q_Phi^0 + Q_psi^0 = 0 ayni sekilde saglanir; aktarim KORUNUMLU bir kutle-karisim akimidir, dissipatif bir bozunma degildir."
+ },
+ "definitions": {
+  "continuity": "rho_dot_i + 3H(rho_i+p_i) = Q_i^0, sum_i Q_i^0 = 0",
+  "p_phi": "p_Phi = Phi_dot^2/2 - V_eff(Phi)",
+  "p_psi": "p_psi = psi_dot^2/2 - [1/2 m_eff^2 psi^2 + lambda_psi/4 psi^4]",
+  "rho_phi": "rho_Phi = Phi_dot^2/2 + V_eff(Phi)",
+  "rho_psi": "rho_psi = psi_dot^2/2 + 1/2 m_eff^2(Phi) psi^2 + lambda_psi/4 psi^4 (Hilbert sektoru)",
+  "rho_psi_exc": "rho_psi_exc = psi_dot^2/2 + U(psi), U = V_act - V_min(Phi)  [main.tex:691]",
+  "sign_convention": "(-,+,+,+); nabla^0 phi = -phi_dot  [main.tex:2603]"
+ },
+ "derived_currents": {
+  "Q_Phi_0": "-(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot",
+  "Q_psi_0": "+(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot",
+  "Q_psi_exc_0": "Q_psi^0 - dV_min/dt = C_A Phi Phi_dot (psi^2 + m_eff^2/lambda_psi)",
+  "Q_psi_exc_0_zero_condition": "psi^2 = |m_eff^2|/lambda_psi = psi_0,loc^2 (anlik minimumu izliyorsa sifir)",
+  "Q_psi_nu": "-alpha m_psi^2 (Phi/E_th^2) psi^2 d^nu Phi"
+ },
+ "dimensions": {
+  "computed": {
+   "Q_0": 5,
+   "Q_nu": 5,
+   "U_Phi_psi": 4,
+   "m_eff^2": 2
+  },
+  "expected": {
+   "Q_0": 5,
+   "Q_nu": 5,
+   "U_Phi_psi": 4,
+   "m_eff^2": 2
+  }
+ },
+ "identity_residuals": {
+  "contravariant_to_time_max_rel": 0.0,
+  "excitation_current_closed_form_max_rel": 8.205594857159237e-16,
+  "phi_continuity_max_rel": 9.74066531217354e-16,
+  "psi_continuity_max_rel": 4.166219878664652e-16,
+  "total_conservation_max_rel_fd": 2.550243249811524e-08
+ },
+ "invariant_submanifold": {
+  "phi_backreaction_at_psi_zero": [
+   -0.0,
+   -0.0
+  ],
+  "q_at_psi_zero": [
+   0.0,
+   0.0
+  ],
+  "source": "main.tex:720 (sifir-alan tam cozum)",
+  "statement": "psi = 0 => dV_act/dpsi = 0 => psi_ddot = 0 => psi(t) = 0 => Q_psi^0 = 0",
+  "verified": true
+ },
+ "module": "S3 energy transfer derivation",
+ "no_decay_channel": {
+  "evidence": [
+   "main.tex:2481 (Phi^2 psi^2)",
+   "main.tex:2138",
+   "main.tex:2140"
+  ],
+  "statement": "Kanonik lagrangian psi'de TEK kuvvet iceren (tek psi'li) hicbir terim tasimaz: U_Phi_psi cift psi icerir, psi-SM operatorleri ayri sektore aittir. Dolayisiyla Phi -> psi psi bozunmasi (gercek dissipatif aktarim) KANONIK OLARAK YOKTUR."
+ },
+ "schema": "ptum.q57/v1.0",
+ "sign_rule": {
+  "canonical_roll_direction": "Phi_dot < 0 => Q_psi^0 < 0 => psi sektoru enerji KAYBEDER",
+  "source_warning": "main.tex:2688-2691",
+  "statement": "psi != 0 icin sign(Q_psi^0) = sign(Phi Phi_dot); kanonik yokus (Phi>0, Phi_dot<0) icin Q_psi^0 < 0",
+  "verified": true
+ },
+ "threshold_check": {
+  "m_eff2_at_0.9Phi_c": -1.9000000000000017e+25,
+  "m_eff2_at_1.1Phi_c": 2.100000000000002e+25,
+  "tachyonic_below_Phi_c": true
+ }
+}

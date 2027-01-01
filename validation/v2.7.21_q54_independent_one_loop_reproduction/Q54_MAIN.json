@@ -1,0 +1,38 @@
+{
+  "benchmark_is_ptum_result": false,
+  "module": "S18 main",
+  "next_question": "Q55-EXPLICIT_TWO_LOOP_AND_ANOMALOUS_DIMENSION",
+  "next_question_note": "iki-ilmek hesabina ancak Q53'un bir-ilmek katsayisi bagimsiz olarak dogrulandiktan sonra gecilmelidir (Q54 bunu yapti).",
+  "numeric_coefficients_for_ptum": 0,
+  "q53_package_modified": false,
+  "read_only_prior_packages": true,
+  "schema": "ptum.q54/v1.0",
+  "sections": {
+    "benchmark_verdict": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO",
+    "canonical_verdict": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+    "checks_passed": true,
+    "decomposition": {
+      "after_operator_normalization": 12,
+      "colour": 3,
+      "dirac_a": 2,
+      "hc_conjugate_pair": 2,
+      "operator_normalization": 2,
+      "product": 24,
+      "su2_index_contraction": 1
+    },
+    "engineering_maturity_pct": 96.0,
+    "flavour_structure": "Re tr[C_d Y_d^dag Y_d Y_d^dag]",
+    "independent_of_q53": true,
+    "n_a1_compatible": 6,
+    "n_checks": 35,
+    "n_chiarity_patterns": 16,
+    "n_log_divergent": 2,
+    "n_unresolved_findings": 2,
+    "n_uv_finite": 14,
+    "operator_coefficient_sample0": "552",
+    "physics_completion_pct": 0.0,
+    "pole_coefficient": 12,
+    "|gamma|": 24
+  },
+  "title": "Q54 bagimsiz bir-ilmek yeniden uretim ve karsiterim denetimi"
+}

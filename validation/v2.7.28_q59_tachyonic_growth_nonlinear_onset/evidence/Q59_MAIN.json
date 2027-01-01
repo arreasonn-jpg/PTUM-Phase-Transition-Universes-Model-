@@ -1,0 +1,348 @@
+{
+  "checks": {
+    "all_passed": true,
+    "checks": [
+      {
+        "desc": "14 onceki manifest dogrulandi (0 uyusmazlik)",
+        "detail": "379 dosya, kirik: []",
+        "id": "N1",
+        "passed": true
+      },
+      {
+        "desc": "main.tex sha beklenen",
+        "detail": "0d326d5ed388a3bd",
+        "id": "N2",
+        "passed": true
+      },
+      {
+        "desc": "Q58 motoru import edilmedi",
+        "detail": "bagimsiz motor",
+        "id": "N3",
+        "passed": true
+      },
+      {
+        "desc": "arka plan cozumu basarili",
+        "detail": "nfev=600032",
+        "id": "N4",
+        "passed": true
+      },
+      {
+        "desc": "H_i/mu kanonik deger (15.9397)",
+        "detail": "15.939736",
+        "id": "N5",
+        "passed": true
+      },
+      {
+        "desc": "arka plan periyodik DEGIL (Floquet onkosulu yok)",
+        "detail": "NON_PERIODIC",
+        "id": "N6",
+        "passed": true
+      },
+      {
+        "desc": "m_eff^2 esik sonrasi tek isaret degisimi (zarf)",
+        "detail": "n=1, max|phi|/phi_c=1.0017",
+        "id": "N7",
+        "passed": true
+      },
+      {
+        "desc": "163.67 metrigi siniflandirildi (birikimli DEGIL)",
+        "detail": "TRUNCATED_LOCAL_INSTANTANEOUS_RATE",
+        "id": "N8",
+        "passed": true
+      },
+      {
+        "desc": "Q58 m_eff^2 uclari bagimsiz yeniden uretildi",
+        "detail": "5881.413 / -50.2513",
+        "id": "N9",
+        "passed": true
+      },
+      {
+        "desc": "Q58 tek isaret degisimi yeniden uretildi",
+        "detail": "1",
+        "id": "N10",
+        "passed": true
+      },
+      {
+        "desc": "Q58 163.67 (kappa=100) ayni metrikle yeniden uretildi",
+        "detail": "q59=162.68 q58=163.67",
+        "id": "N11",
+        "passed": true
+      },
+      {
+        "desc": "n_k 0/21 kriter denetimi",
+        "detail": "0/21",
+        "id": "N12",
+        "passed": true
+      },
+      {
+        "desc": "tachyonic bant kappa_crit ile sinirli",
+        "detail": "kappa_crit=298.926, bant modu=19",
+        "id": "N13",
+        "passed": true
+      },
+      {
+        "desc": "band modlarinda omega^2 negatife iner",
+        "detail": "",
+        "id": "N14",
+        "passed": true
+      },
+      {
+        "desc": "birikimli buyume ussu hesaplandi (mod basina)",
+        "detail": "Gcal 348.48..520.83",
+        "id": "N15",
+        "passed": true
+      },
+      {
+        "desc": "genlik faktoru Gcal ile tutarli (exp)",
+        "detail": "exp(Gcal) kontrolu",
+        "id": "N16",
+        "passed": true
+      },
+      {
+        "desc": "surtunme buyumeyi azaltir ama sifirlamaz",
+        "detail": "faktor=1.03",
+        "id": "N17",
+        "passed": true
+      },
+      {
+        "desc": "olcek eslestirme tanimli (oranlar)",
+        "detail": "k/(aH)_kappa100=35.0",
+        "id": "N18",
+        "passed": true
+      },
+      {
+        "desc": "periyodiklik testi: Floquet onkosulu saglanmiyor",
+        "detail": "NON_PERIODIC",
+        "id": "N19",
+        "passed": true
+      },
+      {
+        "desc": "bant disi modlarda adiabatik ustu buyume yok",
+        "detail": "{300.0: -0.131, 1000.0: -0.0}",
+        "id": "N20",
+        "passed": true
+      },
+      {
+        "desc": "monodromi matrisleri periyottan periyoda degisiyor",
+        "detail": "{1.0: 0.0377, 300.0: 0.808}",
+        "id": "N21",
+        "passed": true
+      },
+      {
+        "desc": "potansiyel kuartik formu kanonik kaynakla uyumlu",
+        "detail": "d2=2.00e-07 d4=3.23e-05 m_eff2=8.48e-15",
+        "id": "N22",
+        "passed": true
+      },
+      {
+        "desc": "psi_nl profili hesaplandi (esik civari haric)",
+        "detail": "min=1.665e+13",
+        "id": "N23",
+        "passed": true
+      },
+      {
+        "desc": "kanonik baslangic genligi NOT_SPECIFIED olarak isaretlendi",
+        "detail": "INITIAL_AMPLITUDE_NOT_SPECIFIED",
+        "id": "N24",
+        "passed": true
+      },
+      {
+        "desc": "kosullu esik analizi uretildi (fiziksel IC iddia edilmedi)",
+        "detail": "8 vaka",
+        "id": "N25",
+        "passed": true
+      },
+      {
+        "desc": "toy ODE KOSULLU tanisal + iki kosu da tamamlandi",
+        "detail": "CONDITIONAL_DIAGNOSTIC_NOT_CANONICAL, oran=0.0010293959696442562",
+        "id": "N26",
+        "passed": true
+      },
+      {
+        "desc": "psi_nl'de kuartik/kuadratik oran analitik 0.5",
+        "detail": "oran=0.500000",
+        "id": "N46",
+        "passed": true
+      },
+      {
+        "desc": "kuadratik terim psi^2 (4x), kuartik terim psi^4 (16x) olceklenir",
+        "detail": "quad=4.000000 quart=16.000000",
+        "id": "N47",
+        "passed": true
+      },
+      {
+        "desc": "esik genliginde psi enerjisi arka planin altinda",
+        "detail": "max oran=4.98e-06",
+        "id": "N48",
+        "passed": true
+      },
+      {
+        "desc": "enerji envanteri 7 terim + korunum iddia edilmedi",
+        "detail": "7 terim",
+        "id": "N49",
+        "passed": true
+      },
+      {
+        "desc": "kuantum uretim hala hesaplanamaz",
+        "detail": "n_defined=0",
+        "id": "N27",
+        "passed": true
+      },
+      {
+        "desc": "geri tepme hala 0/5",
+        "detail": "n_met=0",
+        "id": "N28",
+        "passed": true
+      },
+      {
+        "desc": "sabit negatif m^2 (analitik us)",
+        "detail": "1.5999999999998764",
+        "id": "C_C1",
+        "passed": true
+      },
+      {
+        "desc": "sabit pozitif m^2 (sonum zarf -3h/2)",
+        "detail": "-0.45002717204311754",
+        "id": "C_C2",
+        "passed": true
+      },
+      {
+        "desc": "surtunmesiz (h=0) us = sqrt(|m^2|)",
+        "detail": "1.999999999999847",
+        "id": "C_C3",
+        "passed": true
+      },
+      {
+        "desc": "surtunmeli kontrol (H=0.7, |m^2|=49)",
+        "detail": "6.028311945654372",
+        "id": "C_C4",
+        "passed": true
+      },
+      {
+        "desc": "buyume ussu = int gamma dN",
+        "detail": "int=519.572076 Gcal=519.572109 rel=6.46e-08",
+        "id": "C_C5",
+        "passed": true
+      },
+      {
+        "desc": "DOP853 vs RK45",
+        "detail": "1.6560120021760214e-09",
+        "id": "C_C6",
+        "passed": true
+      },
+      {
+        "desc": "rtol yakinsamasi (1e-8..1e-11)",
+        "detail": "[np.float64(518.020070187176), np.float64(518.0200701382608), np.float64(518.0200696391058)]",
+        "id": "C_C7",
+        "passed": true
+      },
+      {
+        "desc": "kappa +-%1 dalga sayisi yakinsamasi",
+        "detail": "Gcal(0.99/1.0/1.01)=[np.float64(350.735), np.float64(348.4832), np.float64(346.2319)]",
+        "id": "C_C8",
+        "passed": true
+      },
+      {
+        "desc": "boyut/birim kontrolu (m_eff^2(mu^2), kappa, psi GeV)",
+        "detail": "2.857219347737845",
+        "id": "C_C9",
+        "passed": true
+      },
+      {
+        "desc": "R_nl ~ psi^2 olceklemesi",
+        "detail": "4.0",
+        "id": "C_C10",
+        "passed": true
+      },
+      {
+        "desc": "psi(t0)=0 korunur (linearite)",
+        "detail": "0.0",
+        "id": "C_C11",
+        "passed": true
+      },
+      {
+        "desc": "analitik vs sayisal buyume faktoru",
+        "detail": "7.0269876576391965",
+        "id": "C_C12",
+        "passed": true
+      },
+      {
+        "desc": "kanit defteri >=20 iddia ve >=4 statu",
+        "detail": "21 iddia, {'PROVISIONAL': 5, 'VALIDATED': 12, 'DIAGNOSTIC': 2, 'CONDITIONAL': 2}",
+        "id": "N30",
+        "passed": true
+      },
+      {
+        "desc": "envanter: NOT_SPECIFIED girdiler null olarak listelendi",
+        "detail": "",
+        "id": "N31",
+        "passed": true
+      },
+      {
+        "desc": "Gate 5/6/9 NOT MET, Gate 8 PARTIAL, Stage-5 CLOSED, P01 NOT STARTED",
+        "detail": "",
+        "id": "N32",
+        "passed": true
+      },
+      {
+        "desc": "yeni kampanya baslatilmadi",
+        "detail": "{'stage_5': False, '3d_lattice': False, 'waterfall': False, 'quantum_seed': False}",
+        "id": "N33",
+        "passed": true
+      },
+      {
+        "desc": "null -> 0 donusumu yok",
+        "detail": "",
+        "id": "N34",
+        "passed": true
+      },
+      {
+        "desc": "kararlar kanitla destekli (7 statu)",
+        "detail": "8",
+        "id": "N35",
+        "passed": true
+      }
+    ],
+    "n_checks": 50,
+    "n_passed": 50
+  },
+  "key_numbers": {
+    "Gcal_canonical_window_max": 382.37192883919624,
+    "Gcal_canonical_window_min": 219.83009072302565,
+    "Gcal_max_band": 520.831841473623,
+    "Gcal_min_band": 348.48315963241697,
+    "gamma_max_point_over_modes": 802.6769159734318,
+    "kappa_crit": 298.92578125,
+    "n_band_modes": 19,
+    "n_controls_passed": "12/12",
+    "n_initial_amplitude_reaches": 8,
+    "parametric_decision": "PARAMETRIC_RESONANCE_NOT_ESTABLISHED",
+    "periodicity": "NON_PERIODIC",
+    "psi_nl_GeV_at_max_meff": 3602632090855.094,
+    "rate_kappa_100_q58": 163.66630406823617,
+    "rate_kappa_100_q59": 162.6838571912976
+  },
+  "maturity": {
+    "Fiziksel dogrulama": "NONE",
+    "Sayisal dogrulama": "MODERATE",
+    "Teorik kapanis": "MODERATE",
+    "Yazilim ve kanit kokeni": "STRONG"
+  },
+  "primary_decision": {
+    "label": "TACHYONIC_GROWTH_REPRODUCED",
+    "meaning": "Q58'in lineer tachyonic kararsizligi bagimsiz motorla yeniden uretildi ve birikimli buyume ussu nicelestirildi."
+  },
+  "qfa_retained": "QFA_RESULT_UNCHANGED",
+  "schema": "ptum.q59/v1.0",
+  "statuses": [
+    "TACHYONIC_GROWTH_REPRODUCED",
+    "FINITE_TIME_AMPLIFICATION_QUANTIFIED",
+    "PARAMETRIC_RESONANCE_NOT_ESTABLISHED",
+    "INITIAL_AMPLITUDE_NOT_SPECIFIED",
+    "QUANTUM_PRODUCTION_NOT_COMPUTABLE",
+    "BACKREACTION_NOT_COMPUTABLE",
+    "INSUFFICIENT_CANONICAL_INPUTS",
+    "NONLINEAR_THRESHOLD_CONDITIONALLY_REACHED"
+  ],
+  "title": "Q59 ozet"
+}

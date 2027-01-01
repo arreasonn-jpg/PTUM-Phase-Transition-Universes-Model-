@@ -1,0 +1,125 @@
+{
+  "R1_R2_R3_farklari": "S3'te (Q64_SCALE_FAMILIES.json) raporlandi",
+  "analitik": {
+    "c2": 0.0017140519492974409,
+    "c4": 0.00011598656783408137,
+    "cL_psi2": -67.60407735387898
+  },
+  "arka_plan": {
+    "Hcal_ref": 43.301804928059106,
+    "R_ref": 3043.5311647844687,
+    "a_ref": 2.718273452193742,
+    "e0": 0.0,
+    "e1": 0.039663213276629056,
+    "g_ref": 39441.09009157434,
+    "m2_ref": 5845.05918919818
+  },
+  "bare_psi2": [
+    369.42895058245585,
+    1673.4085540584001,
+    7019.253793054508,
+    28540.353489324767,
+    114764.60211497666
+  ],
+  "bare_rho": [
+    9195485.532491524,
+    132798229.55704826,
+    2062102696.7645578,
+    32734668322.47886,
+    522707446242.77875
+  ],
+  "cL_fit": {
+    "psi2": {
+      "artik_rel": 0.003084934912837319,
+      "c0": 328.8923069251587,
+      "c2": -4.250037023223355e-08,
+      "cL": -65.43570355953904
+    },
+    "psi2_analitik": -67.60407735387898,
+    "rho": {
+      "artik_rel": 1.893481984242947e-06,
+      "c0": 461053.29014433036,
+      "c2": 5.227277588180263,
+      "cL": -97131.60765264866
+    }
+  },
+  "karsilastirma": [
+    {
+      "Q63": 0.44140625,
+      "benim": 0.44140625,
+      "kaynak": "Q63 Lam=8192",
+      "nicelik": "ren8_rho",
+      "rel_fark": 0.0,
+      "yeniden_uretim": true
+    },
+    {
+      "Q63": 0.4414673,
+      "benim": 0.44140625,
+      "kaynak": "Q62 yakinsak",
+      "nicelik": "ren8_rho_Q62",
+      "rel_fark": 0.0001382888381540326,
+      "yeniden_uretim": false
+    },
+    {
+      "Q63": 0.00011606436839234985,
+      "benim": 0.00011606436839234985,
+      "kaynak": "Q63",
+      "nicelik": "c4_olculen",
+      "rel_fark": 0.0,
+      "yeniden_uretim": true
+    },
+    {
+      "Q63": 0.0017101258354630569,
+      "benim": 0.0017101258354630569,
+      "kaynak": "Q63",
+      "nicelik": "c2psi2_olculen",
+      "rel_fark": 0.0,
+      "yeniden_uretim": true
+    },
+    {
+      "Q63": -65.43570355953904,
+      "benim": -65.43570355953904,
+      "kaynak": "Q63 fit",
+      "nicelik": "cL_psi2_fit",
+      "rel_fark": 0.0,
+      "yeniden_uretim": true
+    },
+    {
+      "Q63": -67.60407735387898,
+      "benim": -67.60407735387898,
+      "kaynak": "Q63 analitik",
+      "nicelik": "cL_psi2_analitik",
+      "rel_fark": 0.0,
+      "yeniden_uretim": true
+    }
+  ],
+  "korunum_kalintisi": "S6'da (Q64_CONSERVATION.json)",
+  "ladder": [
+    512.0,
+    1024.0,
+    2048.0,
+    4096.0,
+    8192.0
+  ],
+  "nokta_ayirma_penceresi": "S5'te (Q64_POINT_SPLITTING_WINDOW.json)",
+  "ren8_psi2_ladder": [
+    0.0002768235714825096,
+    0.0002775703924271511,
+    0.0002775711209324072,
+    0.00027757186398957856,
+    0.00027756985218729824
+  ],
+  "ren8_rho_ladder": [
+    0.4429520294070244,
+    0.43972305953502655,
+    0.4399995803833008,
+    0.4400672912597656,
+    0.44140625
+  ],
+  "ren8_usleri": [
+    0.00022199709824439478,
+    0.004382912316233953
+  ],
+  "schema": "ptum.q64/v1.0",
+  "uyari": "Bu bir BAGIMSIZ CALISTIRMADIR; motor Q63 cekirdeginin yeniden turetilmis halidir ve ayni sayisal semayi kullanir. Bagimsiz sayisal sema degildir."
+}

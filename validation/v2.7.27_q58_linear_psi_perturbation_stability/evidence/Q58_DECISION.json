@@ -1,0 +1,36 @@
+{
+  "answers": {
+    "10_q59_icin_kalan_bosluklar": "(i) psi sektoru icin renormalizasyon semasi ve vakum cikarmasi; (ii) lineer rejim bittikten sonraki nonlineer/3B evolusyon (yeni kampanya GEREKIR, bu pakette BASLATILMADI); (iii) psi->SM baglasma sabitleri; (iv) tam lineer sistemde metrik perturbasyonlari uzerinden Phi-psi baglasmasinin nicelestirilmesi; (v) sonlu zamanli arka planda vakum seciminin fiziksel olarak sabitlenmesi.",
+    "1_psi0_lineer_klasik_kararlilik_gosterildi_mi": "HAYIR. psi=0 cozumu esik USTUNDE (Phi>Phi_c) lineer olarak kararlidir: m_eff^2>0 ve en kucuk dalga boylu test modunda (kappa=1e3) tanisal (formal) |beta|^2=4.3e-04, yani kisa pencere icinde olculebilir bir uyarilma yoktur; bu deger parcacik sayisi DEGILDIR. Ancak esik ALTINDA (Phi<Phi_c) m_eff^2<0 olur ve psi=0 LINEER OLARAK KARARSIZDIR. Bu nedenle 'psi=0 kararlidir' iddiasi kanonik parametrelerde DOGRULANMADI.",
+    "2_tachyonic_buyume_var_mi": "EVET. Esikte |m_eff|/H=0.71 (|m_eff|/mu=1.97) iken esikten 3 e-kat sonra |m_eff|/H=275'e cikar; kappa<=100.0 bandinda yerel buyume hizi 163.67 e-kat^-1 degerine ulasir (kappa=1 icin son e-kat hizi 40.48). Buyume esik gecisinden ~1 e-kat sonra baskin hale gelir.",
+    "3_parametrik_rezonans_var_mi": "YAPISAL OLARAK EVET, KLASIK REZONANS BANDI OLARAK AYRISTIRILAMADI. Esik sonrasi m_eff^2(t) 0.92 derinlikte ve m_Phi~m_psi frekansinda module olur (m_psi/m_Phi=1.22), yani modulasyon adiyabatik DEGILDIR; buyume hizinin kappa'ya gore degisimi bu modulasyonu yansitir. Ancak hizli buyume basladiktan sonra lineer rejim yalnizca ~0.10 e-kat surdugu icin Floquet bantlari sayisal olarak ayrilamaz.",
+    "4_fiziksel_baslangic_vakumu_kanonik_kaynakta_tanimli_mi": "KISMEN. Form (birinci mertebe WKB) ve normalizasyon (Wronskian=i) kanonik olarak TANIMLI (main.tex:744-760); ancak baslangic zamani t_i ve kabul esikleri sayisal secimlerdir. Vakum bu nedenle CANONICAL_DEFINED_UP_TO_NUMERICAL_THRESHOLDS dur.",
+    "5_parcacik_uretim_hesaplanabildi_mi": "HAYIR. Test edilen 21 modun 21'inde kanonik kabul kosullari (Omega_f^2>0, son adiyabatiklik<0.1, Wronskian drift<1e-7, olculen pencere>=0.5 e-kat) birlikte saglanmiyor (19: Omega_f^2<=0, tachyonic/buyuyen band; 2: pencere <0.5 e-kat; 0: son adiyabatiklik>=0.1; 0: Wronskian olculemedi). Bu nedenle tanimli mod sayisi 0, tanimsiz mod sayisi 21 ve n_k bu modlarda null'dur. Formal |beta|^2 degerleri (0.000431 - 0.0794) yalnizca tani amaciyla kaydedildi; parcacik sayisi DEGILDIR.",
+    "6_renormalize_kuantum_enerji_yogunlugu_hesaplanabildi_mi": "HAYIR. UV davranisi ~Lambda^4.00 olarak olculdu; cikarma semasi yok. Q48-Q55 renormalizasyon girdileri tamamlanmis gibi gosterilmedi.",
+    "7_geri_tepme_hesaplanabildi_mi": "HAYIR. 5 kosulun 0'i saglaniyor (NOT_COMPUTABLE_FROM_CANONICAL_INPUTS).",
+    "8_psi_sm_aktarim_hizi_hesaplanabildi_mi": "HAYIR. Lambda, g_psiH, C_f kanonik kaynakta YOK (NOT_SPECIFIED_IN_CANONICAL_SOURCE).",
+    "9_q58_ne_dogruladi_ne_kosullu": "DOGRULANAN: mod denkleminin turetimi (iki yol), m_eff^2(t) yapisi ve isaret gecisi, psi=0'in esik altinda kararsizligi, kanonik arka planin birebir yeniden uretimi (V/V0, K/V0, eps_H, 3H_c/2mu), Wronskian normalizasyonu. KOSULLU: parametrik karakter, buyume hizlari (r_start ve pencere secimine bagli), adiyabatik modlarda n_k. HESAPLANAMAYAN: buyuyen bandda n_k, renormalize enerji, geri tepme, psi->SM."
+  },
+  "not_claimed": [
+    "kuartik rejimin (w=1/3) elde edildigi",
+    "kuantum parcacik uretiminin hesaplandigi",
+    "geri tepmenin hesaplandigi",
+    "psi->SM aktarim hizinin hesaplandigi",
+    "Gate 5/6/9'un MET oldugu veya Stage-5'in acildigi",
+    "yeni bir simulasyon kampanyasinin baslatildigi"
+  ],
+  "primary_decision": {
+    "label": "LINEAR_INSTABILITY_FOUND",
+    "meaning": "Kanonik psi=0 cozumu esik altinda lineer olarak kararsizdir; buyume hizi ve bandi nicelestirildi."
+  },
+  "q571_consistency_retained": "QFA_RESULT_UNCHANGED",
+  "schema": "ptum.q58/v1.0",
+  "scope_warning": "Bu paket yalnizca psi=0 arka plani etrafindaki LINEER modlari inceler. Sonuclar tum parametre uzayinda degil, test edilen kanonik nokta (lambda_Phi=0.02, m_psi=1e13 GeV, E_th=1e16 GeV, V0=1e64 GeV^4) icin gecerlidir.",
+  "statuses": [
+    "LINEAR_INSTABILITY_FOUND",
+    "QUANTUM_PRODUCTION_NOT_COMPUTABLE",
+    "BACKREACTION_NOT_COMPUTABLE",
+    "INSUFFICIENT_CANONICAL_INPUTS"
+  ],
+  "title": "Q58 nihai karar"
+}

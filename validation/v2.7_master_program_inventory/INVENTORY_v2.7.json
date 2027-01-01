@@ -1,0 +1,2560 @@
+{
+ "schema": "ptum.master_program.inventory/v2.7",
+ "generated_utc": "2026-12-27T10:06:12Z",
+ "git_head_at_generation": "d534766fc7b9aa1fae0ce1accd652600c1747023",
+ "boundaries": {
+  "audit_only": true,
+  "new_physical_claim": false,
+  "gate_promotion": false,
+  "relic_or_observational_estimate": false,
+  "what_this_phase_is": "a measured inventory of the program, with every statement carrying a resolvable pointer, and an authored dependency-ordered problem list",
+  "what_this_phase_is_not": "a new result, a certification, or a claim that any gate has moved"
+ },
+ "program": {
+  "name": "PTUM Research Master Program 1.0",
+  "sections_understood": "§1-§15 (standing scientific constitution) + §16-§20 (inventory first, then dependency-ordered branches)",
+  "first_deliverable": "this inventory",
+  "rule_restated": "no branch's physical results are passed up before that branch's own criteria are complete"
+ },
+ "safe_start": {
+  "git_head": "d534766fc7b9aa1fae0ce1accd652600c1747023",
+  "branch": "arena/df1d29e2-ptum-phase-transition-universe",
+  "pinned_requirements_present": true,
+  "pinned": {
+   "iniconfig": "2.3.1",
+   "numpy": "2.4.6",
+   "packaging": "26.3",
+   "pip": "26.3",
+   "pluggy": "1.7.0",
+   "Pygments": "2.21.0",
+   "pytest": "9.2.0",
+   "scipy": "1.17.1",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0"
+  },
+  "installed": {
+   "python": "3.11.2",
+   "numpy": "2.4.6",
+   "scipy": "1.17.1",
+   "pytest": "9.2.0"
+  },
+  "installed_matches_pins": {
+   "numpy": true,
+   "pytest": true,
+   "scipy": true
+  },
+  "all_present_pins_match": true,
+  "working_tree_clean_at_generation": false,
+  "note": "the pinned environment in requirements-ci.txt is what the CI runner uses; the numbers in this package were produced with exactly those pins, which is checked above rather than asserted"
+ },
+ "A_what_ptum_is_today": {
+  "statement": "an effective phenomenological cosmological framework in which a threshold-triggered discharge is parametrized, with candidate dark-matter, residual-dark-energy-like and proxy-fluid dark-radiation sectors; the homogeneous numerics evolve the Phi-psi subsystem, and the quantum layer is a validated oracle chain, not a renormalized simulation",
+  "evidence": [
+   {
+    "path": "PTUM_CLAIM_BOUNDARY.md",
+    "anchor": "PTUM is an effective phenomenological cosmological framework"
+   },
+   {
+    "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+    "anchor": "It does not yet establish the microscopic production"
+   }
+  ]
+ },
+ "B_claims_supported": {
+  "summary": {
+   "source": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+   "columns": [
+    "PROVEN",
+    "PHENOMENOLOGICAL",
+    "ASSUMED",
+    "UNRESOLVED"
+   ],
+   "rows": [
+    {
+     "category": "Creation sector",
+     "PROVEN": 2,
+     "PHENOMENOLOGICAL": 0,
+     "ASSUMED": 3,
+     "UNRESOLVED": 0
+    },
+    {
+     "category": "Tachyonic-to-quartic",
+     "PROVEN": 4,
+     "PHENOMENOLOGICAL": 1,
+     "ASSUMED": 5,
+     "UNRESOLVED": 0
+    },
+    {
+     "category": "Sound speed",
+     "PROVEN": 3,
+     "PHENOMENOLOGICAL": 1,
+     "ASSUMED": 0,
+     "UNRESOLVED": 0
+    },
+    {
+     "category": "Energy-momentum",
+     "PROVEN": 4,
+     "PHENOMENOLOGICAL": 0,
+     "ASSUMED": 2,
+     "UNRESOLVED": 0
+    },
+    {
+     "category": "Dark matter",
+     "PROVEN": 3,
+     "PHENOMENOLOGICAL": 1,
+     "ASSUMED": 5,
+     "UNRESOLVED": 0
+    },
+    {
+     "category": "Reheating",
+     "PROVEN": 0,
+     "PHENOMENOLOGICAL": 0,
+     "ASSUMED": 4,
+     "UNRESOLVED": 0
+    },
+    {
+     "category": "EFT hierarchy",
+     "PROVEN": 4,
+     "PHENOMENOLOGICAL": 0,
+     "ASSUMED": 0,
+     "UNRESOLVED": 0
+    },
+    {
+     "category": "Observational",
+     "PROVEN": 6,
+     "PHENOMENOLOGICAL": 0,
+     "ASSUMED": 0,
+     "UNRESOLVED": 0
+    },
+    {
+     "category": "Open problems",
+     "PROVEN": 0,
+     "PHENOMENOLOGICAL": 0,
+     "ASSUMED": 0,
+     "UNRESOLVED": 7
+    }
+   ],
+   "totals": {
+    "PROVEN": 26,
+    "PHENOMENOLOGICAL": 3,
+    "ASSUMED": 19,
+    "UNRESOLVED": 7
+   },
+   "items": 55,
+   "proven_fraction": 0.4727272727272727
+  },
+  "v2x_labels": {
+   "PROVEN": 2,
+   "DERIVED": 4,
+   "NUMERICALLY_SUPPORTED": 1,
+   "UNRESOLVED": 1,
+   "FAILED": 0
+  },
+  "hard_support_examples": [
+   {
+    "claim": "action and conventions",
+    "support": "Gate 1 MET for the classical tree-level EFT"
+   },
+   {
+    "claim": "homogeneous post-threshold background",
+    "support": "Gate 4 MET for its stated domain"
+   },
+   {
+    "claim": "classical Hilbert tensors and current cancellation",
+    "support": "5-sector cancellation max_rel 4.62e-18"
+   },
+   {
+    "claim": "finite-order adiabatic subtraction is well defined",
+    "support": "v2.6 claims E and F, both PROVEN, window limits exactly 0.0"
+   },
+   {
+    "claim": "per-mode conservation identity",
+    "support": "v2.6 measured 8.9e-14 with an analytic derivative"
+   }
+  ]
+ },
+ "C_claims_assumed": {
+  "counts": {
+   "PROVEN": 26,
+   "PHENOMENOLOGICAL": 3,
+   "ASSUMED": 19,
+   "UNRESOLVED": 7
+  },
+  "the_three_that_matter_most": [
+   {
+    "assumption": "the discharge reaches quartic dominance at the benchmark scales",
+    "why_it_matters": "the proxy-fluid, relic and reheating lines all inherit it",
+    "evidence": [
+     {
+      "path": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+      "anchor": "Quartic regime ONLY achieved when H"
+     }
+    ]
+   },
+   {
+    "assumption": "the Z2 bias is declared rather than derived",
+    "why_it_matters": "the wall-annihilation conclusion is conditional on it",
+    "evidence": [
+     {
+      "path": "PTUM_PHYSICS_DECISIONS_2026-12-10.md",
+      "anchor": "10.7 dex portal"
+     }
+    ]
+   },
+   {
+    "assumption": "Omega_chi h^2 ~ 0.12 is a target, not an output",
+    "why_it_matters": "Gate 6 cannot be MET by construction",
+    "evidence": [
+     {
+      "path": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+      "anchor": "Ω_χh² ~ 0.12 is a *target benchmark*"
+     }
+    ]
+   }
+  ]
+ },
+ "D_missing_derivations": [
+  {
+   "missing": "the local counterterm divergence that would conserve the subtracted stress tensor",
+   "evidence": [
+    {
+     "path": "validation/v2.6_renormalization_stability_audit/RAPOR_v2.6.md",
+     "anchor": "kuartik ıraksaktır"
+    }
+   ],
+   "branch": "B3"
+  },
+  {
+   "missing": "one-loop in-in backreaction of the renormalized stress on Phi (R2)",
+   "evidence": [
+    {
+     "path": "PTUM_QUANTUM_RENORMALIZATION_GATE.md",
+     "anchor": "R2. Interacting one-loop backreaction"
+    }
+   ],
+   "branch": "B3"
+  },
+  {
+   "missing": "an origin for the metastable pre-discharge background",
+   "evidence": [
+    {
+     "path": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+     "anchor": "Metastable background not derived from first principles"
+    }
+   ],
+   "branch": "B11"
+  },
+  {
+   "missing": "a UV completion and an EFT cutoff the discharge respects",
+   "evidence": [
+    {
+     "path": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+     "anchor": "No concrete UV completion"
+    }
+   ],
+   "branch": "B11"
+  },
+  {
+   "missing": "Gamma_psi from PTUM operators, i.e. Wilson coefficients and channels",
+   "evidence": [
+    {
+     "path": "PTUM_PHYSICS_DECISIONS_2026-12-10.md",
+     "anchor": "D2.1"
+    }
+   ],
+   "branch": "B7"
+  },
+  {
+   "missing": "the coupling of non-equilibrium resonance to Boltzmann evolution",
+   "evidence": [
+    {
+     "path": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+     "anchor": "Full self-consistent coupling of non-equilibrium resonance"
+    }
+   ],
+   "branch": "B5"
+  },
+  {
+   "missing": "a microscopic derivation of the proxy-fluid closure (w, c_s^2, sigma)",
+   "evidence": [
+    {
+     "path": "PTUM_CLAIM_BOUNDARY.md",
+     "anchor": "a microscopic derivation of the proxy-fluid closure"
+    }
+   ],
+   "branch": "B6"
+  }
+ ],
+ "E_code_not_physically_verified": {
+  "modules": [
+   {
+    "module": "ptum_adiabatic_band_audit",
+    "bytes": 8182,
+    "docstring_first_line": "Finite-band momentum convergence oracle for a free squeezed Minkowski scalar.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_adiabatic_stress",
+    "bytes": 23567,
+    "docstring_first_line": "Fourth-order adiabatic stress-tensor subtraction controls for a real scalar.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_adiabatic_subtraction",
+    "bytes": 11115,
+    "docstring_first_line": "Second-order adiabatic subtraction controls for scalar-field variance.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_bdf_tolerance_remediation_v2",
+    "bytes": 25259,
+    "docstring_first_line": "G6/G8 BDF absolute-tolerance remediation audit (v2.0, closure report §4).",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_bias_rge",
+    "bytes": 10456,
+    "docstring_first_line": "One-loop running of the declared bias, and what it cannot change.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_bias_scan",
+    "bytes": 10276,
+    "docstring_first_line": "Turn the measured wall-network bound into a requirement on the Z2 breaking.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_class_cobaya_archive_audit",
+    "bytes": 13235,
+    "docstring_first_line": "Inventory a bundled CLASS/Cobaya archive without extracting untrusted paths.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_covariant_action",
+    "bytes": 22779,
+    "docstring_first_line": "Machine-checkable field, operator, and discrete-charge audits for PTUM+SM.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_covariant_connection_check",
+    "bytes": 6373,
+    "docstring_first_line": "Numerical checks of the Sec. 3.5.3 conventions (numpy only).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_de_scan_reconstruction",
+    "bytes": 1409,
+    "docstring_first_line": "Reconstruction (NOT the authors' script) of the DE viable-region shares of main.tex Sec. 'Dark-energy sector'.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_defects",
+    "bytes": 18718,
+    "docstring_first_line": "Analytic real-scalar Z2 domain-wall diagnostics for the PTUM waterfall.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_dense_output_audit",
+    "bytes": 31887,
+    "docstring_first_line": "Analytic derivative audits for SciPy solve_ivp dense interpolants.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_domain_wall_bias",
+    "bytes": 4052,
+    "docstring_first_line": "Conditional thin-wall estimates for an explicitly biased real-scalar Z2 sector.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_entropy_thermo_audit_v2",
+    "bytes": 36441,
+    "docstring_first_line": "G8 entropy / thermodynamics audit (v2.0, closure report §5).",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_explicit_breaking",
+    "bytes": 16967,
+    "docstring_first_line": "The declared Z2 breaking: ``V_bias = -epsilon_psi psi`` as a PTUM input.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_fermion_cw",
+    "bytes": 3266,
+    "docstring_first_line": "MS-bar one-loop fermion determinant for supplied Dirac mass matrices.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_fermion_kinetic_check",
+    "bytes": 3525,
+    "docstring_first_line": "Fermion kinetic term check, convention of main.tex.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_fisher_forecast",
+    "bytes": 3467,
+    "docstring_first_line": "Fisher forecast helpers for the PTUM Delta_N_fluid check.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_floquet",
+    "bytes": 18066,
+    "docstring_first_line": "Frozen-background Floquet diagnostics for the PTUM chi mode.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_free_field_renormalization",
+    "bytes": 10744,
+    "docstring_first_line": "Exact free conformal-scalar benchmarks for curved-FRW renormalization.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_full_grid_convergence",
+    "bytes": 11192,
+    "docstring_first_line": "Run a chunked 100-row DOP853 scan at a refined output grid.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_full_grid_convergence_study",
+    "bytes": 41551,
+    "docstring_first_line": "Paired full-grid output-sampling and solver-tolerance convergence study.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_g6_g8_bridge",
+    "bytes": 18639,
+    "docstring_first_line": "G6 -> G8 automated, unit-protected data bridge (v2.0, closure report §7).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_g6_g8_transfer_v2",
+    "bytes": 12304,
+    "docstring_first_line": "G6 -> G8 automated transfer audit (v2.0, closure report §7).",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_g6_uv_closure_v21",
+    "bytes": 35702,
+    "docstring_first_line": "v2.1 §4 — real G6 UV convergence: grid/cutoff separation, pre-registered criteria,",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_g6_uv_convergence_v2",
+    "bytes": 31153,
+    "docstring_first_line": "G6 UV convergence audit v2.0 (PR #36 follow-up, §2 of the closure package).",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_gate2_prethreshold_audit",
+    "bytes": 8843,
+    "docstring_first_line": "Coupled pre-threshold inflation-to-waterfall backreaction audit (Gate 2).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_gate3_conservation_audit",
+    "bytes": 8288,
+    "docstring_first_line": "Multi-sector current cancellation & conservation convergence audit (Gate 3).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_gate5_closure",
+    "bytes": 20941,
+    "docstring_first_line": "The Gate 5 verdict as one object, with a vocabulary that separates claims.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_gate5_continuum_bias",
+    "bytes": 8375,
+    "docstring_first_line": "Gate 5 continuum bias & 2D Kibble-Zurek scaling diagnostics.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_gate6_preheating_3d",
+    "bytes": 8683,
+    "docstring_first_line": "Gate 6 PTUM-matched Hartree relic contour & 3D nonlinear preheating comparison.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_gate7_nogo_audit",
+    "bytes": 4564,
+    "docstring_first_line": "Gate 7 excitation-EOS audit & structural double-well bound.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_gate9_evidence_inventory",
+    "bytes": 8736,
+    "docstring_first_line": "Inventory the artifacts Gate 9 requires, without ever declaring it satisfied.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_hilbert_tensor_check",
+    "bytes": 1651,
+    "docstring_first_line": "Minisuperspace check of the gauge and Higgs parts of main.tex Eq. (sm_hilbert_tensor).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_inflation_background",
+    "bytes": 10405,
+    "docstring_first_line": "Reproducible single-field PTUM inflationary background scan.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_lattice_ensemble",
+    "bytes": 7919,
+    "docstring_first_line": "Seed the two-field lattice with the quantum vacuum ensemble (Gate 5, D1.4).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_lattice_subtraction",
+    "bytes": 27044,
+    "docstring_first_line": "Vacuum subtraction and cutoff convergence for the ensemble-averaged stress.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_lattice_uv_audit",
+    "bytes": 15097,
+    "docstring_first_line": "Quantify the finite-cutoff stress carried by bare adiabatic-WKB samples.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_lattice_waterfall",
+    "bytes": 34375,
+    "docstring_first_line": "Nonlinear 3-D classical lattice evolution of the real PTUM waterfall field.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_mcmc_convergence",
+    "bytes": 9358,
+    "docstring_first_line": "MCMC convergence and posterior-reproduction verifier (Gate 9).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_mode_occupation",
+    "bytes": 24534,
+    "docstring_first_line": "Track the mode occupation through the tachyonic crossing (Gate 5, D1.4).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_ms_modes",
+    "bytes": 3311,
+    "docstring_first_line": "",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_network_diagnostics",
+    "bytes": 28012,
+    "docstring_first_line": "Separate coarsening from dilution and wall motion: 3D topology diagnostics.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_network_scale_audit",
+    "bytes": 9115,
+    "docstring_first_line": "Why this box cannot watch a cosmological network disappear, as a measurement.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_postspinodal_occupation",
+    "bytes": 20713,
+    "docstring_first_line": "Post-spinodal background and the occupation it produces (Gate 5, step 4).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_prethreshold_convergence_audit",
+    "bytes": 3063,
+    "docstring_first_line": "Finite-band sampled-time-grid convergence audit for the PTUM pre-threshold phase.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_provenance_wilson_v2",
+    "bytes": 27861,
+    "docstring_first_line": "G6 raw-evidence provenance (closure report §3) + Wilson/decay derivation",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_proxy_fluid",
+    "bytes": 15681,
+    "docstring_first_line": "Proxy-fluid equation-of-state, sound-speed, and anisotropic-stress tools (Gate 7).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_qcd_scope_e2e_v2",
+    "bytes": 22237,
+    "docstring_first_line": "QCD/thermal scope audit (closure report §8) + end-to-end chain reproduction",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_quartic_counterterm",
+    "bytes": 10286,
+    "docstring_first_line": "Normal ordering removes the quartic divergence that paired subtraction leaves.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_reheating",
+    "bytes": 10417,
+    "docstring_first_line": "Conditional perturbative reheating widths for the PTUM dimension-five EFT.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_reheating_history",
+    "bytes": 22432,
+    "docstring_first_line": "Conditional continuous perturbative reheating in a two-fluid FRW model.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_renormalization",
+    "bytes": 57732,
+    "docstring_first_line": "Local one-loop UV coefficient for the coupled PTUM scalar sector.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_renormalization_scheme",
+    "bytes": 16404,
+    "docstring_first_line": "Finite-scheme renormalization and reference-vacuum checks (Gate 5, §5.2).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_resonance_relic",
+    "bytes": 17852,
+    "docstring_first_line": "Backreacting expanding-FRW resonance and relic-budget tools (Gate 6).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_scan_convergence",
+    "bytes": 18227,
+    "docstring_first_line": "Run targeted DOP853 tolerance and output-grid convergence diagnostics.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_sector_currents",
+    "bytes": 4194,
+    "docstring_first_line": "Action-derived sector-transfer currents for the specified classical PTUM EFT.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_sm_charge_check",
+    "bytes": 2223,
+    "docstring_first_line": "Arithmetic consistency checks of the SM quantum numbers in main.tex Eq. (sm_representations).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_stress_tensor_check",
+    "bytes": 5729,
+    "docstring_first_line": "Hilbert stress tensor check at a point (main.tex).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_table3_asymptotic_check",
+    "bytes": 1284,
+    "docstring_first_line": "Arithmetic comparison of Table 3 with an asymptotic formula.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_task1_scan",
+    "bytes": 10642,
+    "docstring_first_line": "Run high-resolution PTUM waterfall scans at two energy scales.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_task1_simulation",
+    "bytes": 72973,
+    "docstring_first_line": "PTUM Task 1: Tachyonic-to-Quartic Transition Numerical Simulation",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_thermal_history",
+    "bytes": 17588,
+    "docstring_first_line": "Temperature-dependent g_*(T)/g_{*s}(T) thermal history and BBN scan (Gate 8).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_twofield_lattice",
+    "bytes": 21343,
+    "docstring_first_line": "Two-field inhomogeneous classical PTUM lattice on a volume-averaged FRW metric.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_twofield_lattice_convergence",
+    "bytes": 27996,
+    "docstring_first_line": "Numerical-method convergence audit for the classical two-field PTUM lattice.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_twofield_lattice_smoke",
+    "bytes": 6429,
+    "docstring_first_line": "Deterministic strict-JSON smoke test for the two-inhomogeneous-field lattice.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_v21_audit_chain",
+    "bytes": 25695,
+    "docstring_first_line": "v2.1 §6, §7, §8, §9 — dimensional+physical audit, decay-channel completeness, minimal",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v21_bdf_robustness",
+    "bytes": 19776,
+    "docstring_first_line": "v2.1 §5 — robustness of the scale-aware absolute-tolerance repair over parameter space.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v21_manifest",
+    "bytes": 1455,
+    "docstring_first_line": "v2.1 SHA256 manifest for ``validation/v2.1_uv_solver_reconciliation/``.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v21_provenance",
+    "bytes": 20068,
+    "docstring_first_line": "v2.1 §1 safe start + §2 provenance reconciliation.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v21_regen_v20",
+    "bytes": 2442,
+    "docstring_first_line": "Regenerate the v2.0 evidence artifacts that were never version-controlled.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v21_test_recon",
+    "bytes": 13118,
+    "docstring_first_line": "v2.1 §3 regression-test reconciliation: 687/3 (PR #36) vs 513/3 (head).",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v22_asymptotic",
+    "bytes": 16599,
+    "docstring_first_line": "v2.2 §2 and §4 — analytic asymptotic support and the regularity-order experiment.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v22_background",
+    "bytes": 17267,
+    "docstring_first_line": "v2.2 §4 — background regularity, interaction switching, and the two-channel decomposition of",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v22_classify",
+    "bytes": 18019,
+    "docstring_first_line": "v2.2 §7/§8 — classification and the G6/G8 physical decision.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v22_estimators",
+    "bytes": 21544,
+    "docstring_first_line": "v2.2 §5/§6 — the three distinct objects and the independent estimators.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v22_jets",
+    "bytes": 4134,
+    "docstring_first_line": "Truncated power-series (\"jet\") arithmetic to order 4.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v22_lib",
+    "bytes": 20103,
+    "docstring_first_line": "Shared machinery for the v2.2 UV-divergence attribution package.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_v22_manifest",
+    "bytes": 3242,
+    "docstring_first_line": "v2.2 §9 — SHA256 manifest for the package.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v22_reproduce",
+    "bytes": 14763,
+    "docstring_first_line": "v2.2 §1 — reproduce the v2.1 UV results before attributing anything.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v22_state",
+    "bytes": 13115,
+    "docstring_first_line": "v2.2 §3 — initial-state dependence of the UV tail.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v23_decision",
+    "bytes": 10507,
+    "docstring_first_line": "v2.3 §8 — the branch decision, and the G6/G8 consequence.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v23_hadamard",
+    "bytes": 29765,
+    "docstring_first_line": "v2.3 §2 and §3 — is the initial state Hadamard, and what do Hadamard states look like?",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v23_jets",
+    "bytes": 7796,
+    "docstring_first_line": "v2.3 Taylor algebra — corrected Leibniz product.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_v23_lib",
+    "bytes": 25845,
+    "docstring_first_line": "v2.3 shared machinery — Hadamard structure, adiabatic orders of arbitrary order, regimes.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_v23_manifest",
+    "bytes": 4384,
+    "docstring_first_line": "v2.3 §9 — SHA256 manifest for the package, plus the integrity of the sealed packages.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v23_observables",
+    "bytes": 27657,
+    "docstring_first_line": "v2.3 §4, §5, §6, §7 — out-state search, endpoint independence, five quantities, method comparison.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v23_report",
+    "bytes": 19014,
+    "docstring_first_line": "v2.3 — markdown reporters for the two audits.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v23_reproduce",
+    "bytes": 20179,
+    "docstring_first_line": "v2.3 §1 — reproduce the v2.2 results from v2.2's own raw evidence, and audit its tooling.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v24_channels",
+    "bytes": 27364,
+    "docstring_first_line": "v2.4 §4 and §6 — the renormalised energy channel and the endpoint/production split.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v24_lib",
+    "bytes": 9040,
+    "docstring_first_line": "v2.4 shared library — package I/O, truncated series, high-order adiabatic recursion, symbols.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_v24_parametrix",
+    "bytes": 36759,
+    "docstring_first_line": "v2.4 §2/§3 — mathematical certification of the Hadamard condition and of the initial states.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v24_release",
+    "bytes": 29506,
+    "docstring_first_line": "v2.4 §9 — the two documents, the SHA256 manifest and the integrity of the sealed packages.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v24_scope",
+    "bytes": 25902,
+    "docstring_first_line": "v2.4 §5, §7 and §8 — the scope of the asymptotic-out-state statement, method independence, and the",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v24_taylor",
+    "bytes": 33816,
+    "docstring_first_line": "v2.4 §1 — blast radius of the v2.2 Taylor-algebra defect (D1).",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v25_decision",
+    "bytes": 10998,
+    "docstring_first_line": "v2.5 §7 and §9 — the six separate decisions, and the ladder that keeps them apart.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v25_lib",
+    "bytes": 17234,
+    "docstring_first_line": "v2.5 — local quantum observables on a time-dependent background.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_v25_observables",
+    "bytes": 29156,
+    "docstring_first_line": "v2.5 §4, §5 and §8 — the renormalised stress tensor, the local observables, and their verification.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v25_release",
+    "bytes": 34582,
+    "docstring_first_line": "v2.5 §1, §9 and §10 — the manifest re-verification, the report document and the SHA256 manifest.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v25_state",
+    "bytes": 24300,
+    "docstring_first_line": "v2.5 §2-§3 — construction of a Hadamard initial state.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v25_transfer",
+    "bytes": 13707,
+    "docstring_first_line": "v2.5 §6 — background/field energy transfer, and the validity of the test-field approximation.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v26_lib",
+    "bytes": 23319,
+    "docstring_first_line": "v2.6 — renormalisation stability, conservation and scheme dependence.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_v26_recipe",
+    "bytes": 14551,
+    "docstring_first_line": "v2.6 §2 — the mathematical audit of the subtraction recipe, claim by claim.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v26_release",
+    "bytes": 10841,
+    "docstring_first_line": "v2.6 §8 — the release: manifest, immutability report, and the invariance check.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v26_stability",
+    "bytes": 30993,
+    "docstring_first_line": "v2.6 §3–§6 — the stability matrix, the conservation audit, independent routes and the verdict.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v26_verify",
+    "bytes": 9759,
+    "docstring_first_line": "v2.6 §1 — safe start: provenance, manifests, tracking, and the recipe actually in the code.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v27_analysis",
+    "bytes": 33659,
+    "docstring_first_line": "v2.7 — authored analysis for the master-program inventory: branches, problems, dependencies.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_v27_inventory",
+    "bytes": 32115,
+    "docstring_first_line": "v2.7 — PTUM Research Master Program 1.0, step 1: safe start and the complete scientific inventory.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": true,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_v2_common",
+    "bytes": 5168,
+    "docstring_first_line": "Shared provenance / hashing / schema helpers for the PTUM v2.0 chain-closure phase.",
+    "has_test": false,
+    "has_artifact_reference": true,
+    "has_doc_reference": false,
+    "has_schema_string": false,
+    "coverage": "artifact"
+   },
+   {
+    "module": "ptum_vacuum_ensemble",
+    "bytes": 16488,
+    "docstring_first_line": "Gaussian vacuum ensemble for a real scalar field (Gate 5, decision D1.4).",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_wall_annihilation",
+    "bytes": 23237,
+    "docstring_first_line": "Wall resolution pinning, scaling-window entry, and bias-switched annihilation.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": true,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_wall_network",
+    "bytes": 12547,
+    "docstring_first_line": "Three-dimensional Z2 wall network: formation, coarsening, bias requirement.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   },
+   {
+    "module": "ptum_waterfall_modes",
+    "bytes": 29092,
+    "docstring_first_line": "Linear tachyonic waterfall modes on the exact single-field FRW background.",
+    "has_test": true,
+    "has_artifact_reference": true,
+    "has_doc_reference": true,
+    "has_schema_string": false,
+    "coverage": "test+artifact"
+   }
+  ],
+  "count": 113,
+  "coverage_counts": {
+   "test+artifact": 69,
+   "artifact": 44
+  },
+  "with_test": 69,
+  "with_artifact_reference": 113,
+  "with_schema_string": 65,
+  "orphans": [],
+  "reading": "`has_artifact_reference` means the module name appears inside an evidence artifact, test or report. That is *not* physical verification: it means the module is connected to something inspectable. The orphans are the modules for which no such connection exists in the repository text"
+ },
+ "F_gates_and_why": {
+  "source": "PTUM_10_OF_10_ACCEPTANCE.md",
+  "rows": [
+   {
+    "gate": 1,
+    "title": "Complete action and conventions",
+    "status": "MET",
+    "scope": "classical tree-level EFT",
+    "bold_token": "**MET (classical tree-level EFT)**",
+    "rows_scanned": 3638
+   },
+   {
+    "gate": 2,
+    "title": "Inflation-to-waterfall connection",
+    "status": "PARTIAL",
+    "scope": null,
+    "bold_token": "**PARTIAL**",
+    "rows_scanned": 3638
+   },
+   {
+    "gate": 3,
+    "title": "Hilbert tensors and conservation",
+    "status": "PARTIAL",
+    "scope": null,
+    "bold_token": "**PARTIAL**",
+    "rows_scanned": 3638
+   },
+   {
+    "gate": 4,
+    "title": "Background numerical solution",
+    "status": "MET",
+    "scope": "the homogeneous two-field post-threshold background domain",
+    "bold_token": "**MET for the homogeneous two-field post-threshold background domain**",
+    "rows_scanned": 3638
+   },
+   {
+    "gate": 5,
+    "title": "Waterfall/tachyonic dynamics",
+    "status": "NOT MET",
+    "scope": null,
+    "bold_token": "**NOT MET**",
+    "rows_scanned": 3638
+   },
+   {
+    "gate": 6,
+    "title": "Resonance and relic abundance",
+    "status": "NOT MET",
+    "scope": null,
+    "bold_token": "**NOT MET**",
+    "rows_scanned": 3638
+   },
+   {
+    "gate": 7,
+    "title": "Proxy-fluid realization",
+    "status": "NOT MET",
+    "scope": null,
+    "bold_token": "**NOT MET**",
+    "rows_scanned": 3638
+   },
+   {
+    "gate": 8,
+    "title": "Reheating and entropy",
+    "status": "PARTIAL",
+    "scope": null,
+    "bold_token": "**PARTIAL**",
+    "rows_scanned": 3638
+   },
+   {
+    "gate": 9,
+    "title": "Observational reproducibility",
+    "status": "NOT MET",
+    "scope": null,
+    "bold_token": "**NOT MET**",
+    "rows_scanned": 3638
+   },
+   {
+    "gate": 10,
+    "title": "Software and manuscript reproducibility",
+    "status": "PARTIAL",
+    "scope": null,
+    "bold_token": "**PARTIAL**",
+    "rows_scanned": 3638
+   }
+  ],
+  "counts": {
+   "MET": 2,
+   "PARTIAL": 4,
+   "NOT MET": 4,
+   "UNPARSED": 0
+  },
+  "corroboration": {
+   "checks": [
+    {
+     "source": "validation/v2.5_local_quantum_observables/G6_G8_PHYSICAL_DECISION_v2.5.json",
+     "key": "gate5",
+     "value": "NOT MET",
+     "gate": 5
+    },
+    {
+     "source": "validation/v2.5_local_quantum_observables/G6_G8_PHYSICAL_DECISION_v2.5.json",
+     "key": "gate6",
+     "value": "NOT MET",
+     "gate": 6
+    },
+    {
+     "source": "validation/v2.5_local_quantum_observables/G6_G8_PHYSICAL_DECISION_v2.5.json",
+     "key": "gate8",
+     "value": "PARTIAL",
+     "gate": 8
+    },
+    {
+     "source": "validation/v2.6_renormalization_stability_audit/SCHEME_DEPENDENCE_TABLE_v2.6.json",
+     "key": "verdict",
+     "value": "DEFINED_NOT_CERTIFIED",
+     "gate": null
+    }
+   ],
+   "contradictions": [],
+   "v2.6_invariance_gates": {
+    "gate_5": "NOT MET",
+    "gate_6": "NOT MET",
+    "gate_8": "PARTIAL",
+    "G6_relic": "NOT_AVAILABLE",
+    "G8": "OPEN"
+   },
+   "reading": "the artifacts agree with the matrix where they overlap. Where a document and an artifact disagree, the artifact wins and the disagreement is listed, not averaged"
+  },
+  "generated_utc": "2026-12-27T10:06:12Z",
+  "git_head": "d534766fc7b9aa1fae0ce1accd652600c1747023"
+ },
+ "G_branch_dependencies": {
+  "branches": {
+   "B1_homogeneous_background": {
+    "title": "Homogeneous background, inflation and the exact endpoint",
+    "gate": "Gate 4 (MET for its domain), Gate 1",
+    "status": "MET_FOR_DOMAIN",
+    "delivers": "a converged homogeneous post-threshold two-field background and the exact epsilon_H=1 endpoint used to place the threshold",
+    "feeds": [
+     "B2",
+     "B4",
+     "B7"
+    ],
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "MET for the homogeneous two-field post-threshold background domain"
+     ]
+    ]
+   },
+   "B2_threshold_and_linear_modes": {
+    "title": "Threshold crossing and linear mode evolution",
+    "gate": "Gate 2",
+    "status": "PARTIAL",
+    "delivers": "a coupled crossing with linear psi_k modes, an adiabatic initial state and a Wronskian check",
+    "feeds": [
+     "B3",
+     "B5"
+    ],
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "continuum Hadamard UV renormalization"
+     ]
+    ]
+   },
+   "B3_quantum_renormalization": {
+    "title": "Quantum renormalization of the waterfall sector (R0-R2)",
+    "gate": "Gate 5 support",
+    "status": "PARTIAL_ORACLE_ONLY",
+    "delivers": "a renormalized stress tensor, a renormalized force on Phi, a closed Friedmann constraint and a conservation law that survives cutoff variation",
+    "feeds": [
+     "B4",
+     "B5"
+    ],
+    "evidence": [
+     [
+      "PTUM_QUANTUM_RENORMALIZATION_GATE.md",
+      "The quantum waterfall gate remains **NOT MET** until"
+     ]
+    ]
+   },
+   "B4_lattice_defects": {
+    "title": "Nonlinear lattice waterfall, defect network and annihilation",
+    "gate": "Gate 5",
+    "status": "NOT_MET",
+    "delivers": "converged 3D nonlinear evolution with a measured wall-area scaling and a bias-driven annihilation history",
+    "feeds": [
+     "B5",
+     "B6",
+     "B7"
+    ],
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "`network_coarsens` (**FAIL**)"
+     ]
+    ]
+   },
+   "B5_resonance_and_relic": {
+    "title": "Parametric resonance and the dark-matter relic",
+    "gate": "Gate 6",
+    "status": "NOT_MET",
+    "delivers": "a converged monodromy/Floquet growth on the expanding background, a momentum integral with backreaction, and a relic abundance that is an output rather than a target",
+    "feeds": [
+     "B7",
+     "B8"
+    ],
+    "evidence": [
+     [
+      "validation/v2.5_local_quantum_observables/G6_G8_PHYSICAL_DECISION_v2.5.json",
+      "\"g6_relic_prediction\": \"NOT_AVAILABLE\""
+     ]
+    ]
+   },
+   "B6_proxy_fluid": {
+    "title": "Proxy-fluid realization: w, c_s^2 and anisotropic stress from dynamics",
+    "gate": "Gate 7",
+    "status": "NOT_MET",
+    "delivers": "a stable parameter region whose averaged w, c_s^2 and sigma are measured outputs of the condensate, plus inhomogeneous stability",
+    "feeds": [
+     "B8"
+    ],
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "narrow classical control, not a quantum-seeded attractor"
+     ]
+    ]
+   },
+   "B7_reheating_and_entropy": {
+    "title": "Reheating and entropy history",
+    "gate": "Gate 8",
+    "status": "PARTIAL",
+    "delivers": "Gamma from PTUM operators, a temperature-dependent g_*(T), a computed T_reh and a BBN-compatible thermal history",
+    "feeds": [
+     "B8"
+    ],
+    "evidence": [
+     [
+      "PTUM_PHYSICS_DECISIONS_2026-12-10.md",
+      "D2.1"
+     ]
+    ]
+   },
+   "B8_observational_pipeline": {
+    "title": "Observational reproducibility (CLASS + Cobaya + chains)",
+    "gate": "Gate 9",
+    "status": "NOT_MET",
+    "delivers": "a public patch, pinned configs, likelihoods, chains and an independent posterior rerun",
+    "feeds": [],
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "What remains absent is the observational chain (`4/9` missing)"
+     ]
+    ]
+   },
+   "B9_software_and_manuscript": {
+    "title": "Software, manuscript and evidence hygiene",
+    "gate": "Gate 10",
+    "status": "PARTIAL",
+    "delivers": "a pinned environment, strict schemas, a clean build and a machine-readable claim boundary",
+    "feeds": [],
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "Remains **PARTIAL** because `pdflatex`/`latexmk` are unavailable in this sandbox"
+     ]
+    ]
+   },
+   "B10_hilbert_and_conservation": {
+    "title": "Hilbert tensors, sector currents and numerical conservation",
+    "gate": "Gate 3",
+    "status": "PARTIAL",
+    "delivers": "action-derived tensors for every sector with a conservation residual that converges independently of solver tolerance and time step, with the SM fields actually evolved",
+    "feeds": [
+     "B4",
+     "B6"
+    ],
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "Remains **PARTIAL** because SM gauge/Higgs/fermion dynamical fields"
+     ]
+    ]
+   },
+   "B11_uv_completion": {
+    "title": "UV completion, the metastable background and the hierarchy",
+    "gate": null,
+    "status": "UNRESOLVED",
+    "delivers": "a first-principles origin for the metastable pre-discharge background and a stated EFT cutoff that the whole construction respects",
+    "feeds": [],
+    "evidence": [
+     [
+      "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+      "No concrete UV completion"
+     ]
+    ]
+   }
+  },
+  "edges_between_branches": [
+   [
+    "B1",
+    "B2"
+   ],
+   [
+    "B2",
+    "B3"
+   ],
+   [
+    "B3",
+    "B4"
+   ],
+   [
+    "B1",
+    "B4"
+   ],
+   [
+    "B10",
+    "B4"
+   ],
+   [
+    "B2",
+    "B5"
+   ],
+   [
+    "B3",
+    "B5"
+   ],
+   [
+    "B4",
+    "B5"
+   ],
+   [
+    "B4",
+    "B6"
+   ],
+   [
+    "B10",
+    "B6"
+   ],
+   [
+    "B4",
+    "B7"
+   ],
+   [
+    "B5",
+    "B7"
+   ],
+   [
+    "B5",
+    "B8"
+   ],
+   [
+    "B6",
+    "B8"
+   ],
+   [
+    "B7",
+    "B8"
+   ]
+  ],
+  "reading": "a branch may publish its own audit at any time; it may not lend a physical number to a branch above it until its own criteria are complete"
+ },
+ "H_top20_and_order": {
+  "problems": [
+   {
+    "id": "P01",
+    "title": "Tachyonic-to-quartic transition: is the central dynamical claim realized at the scales the benchmark uses?",
+    "branch": "B4/B6",
+    "gates": [
+     "Gate 5",
+     "Gate 7"
+    ],
+    "kind": "numerical",
+    "why": "The model's central claim is a threshold-triggered discharge that lands in a quartic regime. The test matrix shows the quartic regime only when H << mu, and the threshold-matched high-scale rows never reach it.",
+    "evidence": [
+     [
+      "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+      "Quartic regime ONLY achieved when H"
+     ],
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "none of the 50 high-scale threshold-matched trajectories passes"
+     ]
+    ],
+    "depends_on": [],
+    "work": {
+     "analytic": "integrate the m_eff^2(Phi(t)) entry as a time-dependent pump and derive the parametric pump amplitude in terms of the roll speed at crossing",
+     "theoretical": "state which of the two regimes (overdamped vs underdamped) the EFT is supposed to occupy, and why that is not a choice",
+     "numerical": "map the (V0, alpha, lambda_psi, psi_seed) volume with the existing homogeneous integrator plus the coupled crossing, and report the quartic volume fraction",
+     "observational": "none directly; it sets whether the proxy-fluid target is reachable at all"
+    },
+    "closes_if": "a pre-registered volume scan reports a non-empty quartic-dominance region at threshold-matched scales, with the three independent diagnostics (w, Q, virial) agreeing"
+   },
+   {
+    "id": "P02",
+    "title": "Energy transfer Phi -> psi from the action, without imposed seeds",
+    "branch": "B4/B10",
+    "gates": [
+     "Gate 5",
+     "Gate 3"
+    ],
+    "kind": "theoretical",
+    "why": "The quartic regime needs energy that the zero-velocity initial state does not supply. The transfer must come from the coupling term, with a current derived from the same action, not from a hand-set psi_init.",
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "positive excitation-energy split about the instantaneous real-psi minimum"
+     ],
+     [
+      "PTUM_PHYSICS_DECISIONS_2026-12-10.md",
+      "D1.2 The Z"
+     ]
+    ],
+    "depends_on": [
+     "P01"
+    ],
+    "work": {
+     "analytic": "derive Q_psi^0 and Q_Phi^0 from the declared split and show the sum vanishes off-shell only through the field equations",
+     "theoretical": "separate 'transfer' from 're-splitting of one energy': the excitation split is a bookkeeping choice, the current is not",
+     "numerical": "measure the transfer integral along the coupled trajectory and check it against the change in the excitation energy, with a negative control that removes the coupling",
+     "observational": "none"
+    },
+    "closes_if": "the transfer measured from the trajectory equals the action-derived current within a declared tolerance, and the quartic regime is reached with psi_init = 0"
+   },
+   {
+    "id": "P03",
+    "title": "Origin of the Z2 bias after the dimensional portal failed",
+    "branch": "B4",
+    "gates": [
+     "Gate 5"
+    ],
+    "kind": "theoretical",
+    "why": "The SM-derived bias route failed by 10.7 and 18.0 dex, so the bias is currently DECLARED. A declared breaking is legitimate as a phenomenological input, but it makes the defect-annihilation conclusion conditional on it.",
+    "evidence": [
+     [
+      "PTUM_PHYSICS_DECISIONS_2026-12-10.md",
+      "10.7 dex (dimension-3"
+     ]
+    ],
+    "depends_on": [
+     "P02"
+    ],
+    "work": {
+     "analytic": "enumerate the operators that can bias a real Z2 scalar and compute their sizes at the relevant temperature",
+     "theoretical": "state explicitly whether the bias is a UV input or an emergent thermal effect",
+     "numerical": "show that the annihilation history is not sensitive to the bias value over the allowed decade",
+     "observational": "wall-tension bounds would constrain the bias indirectly; not claimed here"
+    },
+    "closes_if": "either a derived bias within 2 decades of the required size, or a demonstrated insensitivity of the annihilation history to the declared value"
+   },
+   {
+    "id": "P04",
+    "title": "Defect-network scaling and annihilation under bias",
+    "branch": "B4",
+    "gates": [
+     "Gate 5"
+    ],
+    "kind": "numerical",
+    "why": "Gate 5's two active blockers are `network_coarsens` (FAIL) and `wall_annihilation_under_bias` (NOT_VALIDATED). Without them there is no wall abundance and no annihilation history.",
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "`wall_annihilation_under_bias` (**NOT_VALIDATED**)"
+     ]
+    ],
+    "depends_on": [
+     "P03"
+    ],
+    "work": {
+     "analytic": "scaling ansatz for A(t) with bias; state the exponent the simulation must reproduce",
+     "theoretical": "decide whether the superhorizon frozen network is a physical statement or a box artefact before interpreting it",
+     "numerical": "extend the spatial ladder so that the coarse pairs also fall under the pre-declared 2% criterion; add a bias sweep with per-seed error bars",
+     "observational": "none"
+    },
+    "closes_if": "the full spatial ladder is converged (not only the fine pairs) and the annihilation history is measured, with the frozen-box reading retracted or explained"
+   },
+   {
+    "id": "P05",
+    "title": "Quantum state of the waterfall: a renormalized stress tensor that survives cutoff variation",
+    "branch": "B3",
+    "gates": [
+     "Gate 5"
+    ],
+    "kind": "theoretical",
+    "why": "The lattice's own audit reports bare-stress growth of 16664x over the lattice ladder and a log-log slope 3.88 against the UV cutoff: the lattice is a finite-cutoff prototype, not a quantum initial state.",
+    "evidence": [
+     [
+      "PTUM_QUANTUM_RENORMALIZATION_GATE.md",
+      "increases monotonically by a factor (16664.2325)"
+     ]
+    ],
+    "depends_on": [],
+    "work": {
+     "analytic": "derive the Hadamard short-distance form for the field-dependent mass and the counterterm basis it forces",
+     "theoretical": "fix the renormalization conditions at a stated scale and state what the residual finite ambiguity is",
+     "numerical": "v2.1-v2.6 chain: free-field oracle, exact de Sitter and radiation-FRW controls, v2.6 stability and scheme-dependence audit",
+     "observational": "none"
+    },
+    "closes_if": "the renormalized stress is cutoff-independent across a decade of k_max at fixed physical volume, and the residual ambiguity is quoted as a number"
+   },
+   {
+    "id": "P06",
+    "title": "The conservation defect of the subtracted stress tensor (local counterterm divergence)",
+    "branch": "B3",
+    "gates": [
+     "Gate 5",
+     "Gate 3"
+    ],
+    "kind": "theoretical",
+    "why": "v2.6 measured the renormalized residual to be exactly the reference's own defect, growing like k_max^4 (exponents 4.84, 4.22, 4.05): per-mode adiabatic subtraction does not produce a conserved tensor because the counterterm's divergence is never added back.",
+    "evidence": [
+     [
+      "validation/v2.6_renormalization_stability_audit/RAPOR_v2.6.md",
+      "kuartik ıraksaktır"
+     ]
+    ],
+    "depends_on": [
+     "P05"
+    ],
+    "work": {
+     "analytic": "compute the divergence of the local counterterm L g_{mu nu} and show it cancels the reference defect identically",
+     "theoretical": "decide between adding the local term explicitly and moving to a point-splitting subtraction where locality is structural",
+     "numerical": "re-run the v2.6 conservation audit against the corrected construction; the target is a residual that does not grow with the cutoff",
+     "observational": "none"
+    },
+    "closes_if": "the measured residual stops scaling with k_max and lands inside the pre-declared 5% tolerance at three cutoffs"
+   },
+   {
+    "id": "P07",
+    "title": "One-loop backreaction: renormalized <psi^2> and rho_psi driving Phi",
+    "branch": "B3",
+    "gates": [
+     "Gate 5"
+    ],
+    "kind": "theoretical",
+    "why": "R2 is the step that makes the quantum layer a dynamical statement rather than an oracle. Without it the waterfall runs on a classical background with a quantum label.",
+    "evidence": [
+     [
+      "PTUM_QUANTUM_RENORMALIZATION_GATE.md",
+      "Demonstrate conservation of the combined"
+     ]
+    ],
+    "depends_on": [
+     "P06"
+    ],
+    "work": {
+     "analytic": "in-in self-energy at one loop with the field-dependent mass; the Phi^2 and Phi^4 pieces induced by m_eff^4(Phi)",
+     "theoretical": "state the truncation and what it drops",
+     "numerical": "evolve the coupled (Phi, renormalized stress) system and check the Friedmann constraint closes as the cutoff varies",
+     "observational": "none"
+    },
+    "closes_if": "the combined Phi+psi system conserves to a measured budget and the constraint closes under cutoff refinement"
+   },
+   {
+    "id": "P08",
+    "title": "Parametric resonance on the expanding background: converged Floquet/monodromy growth",
+    "branch": "B5",
+    "gates": [
+     "Gate 6"
+    ],
+    "kind": "numerical",
+    "why": "Gate 6 needs a converged growth exponent. A frozen-background Floquet exponent is explicitly not a relic abundance, and the expanding-background spectrum is unconverged.",
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "the actual PTUM expanding-background spectrum remains unconverged"
+     ]
+    ],
+    "depends_on": [
+     "P01"
+    ],
+    "work": {
+     "analytic": "Mathieu/Whittaker reduction in the adiabatic-amplitude limit; the width of the unstable band as a function of the pump amplitude",
+     "theoretical": "separate the resonance from the discharge dynamics that sets the pump",
+     "numerical": "k- and time-convergence of the growth exponent on the expanding background, with the free-field oracle as the negative control",
+     "observational": "none"
+    },
+    "closes_if": "the growth exponent converges under k-grid, time-step and box refinement, and the unstable band is non-empty for the declared benchmark"
+   },
+   {
+    "id": "P09",
+    "title": "Relic abundance as an output: momentum integral, backreaction, thermalization",
+    "branch": "B5",
+    "gates": [
+     "Gate 6"
+    ],
+    "kind": "numerical",
+    "why": "Omega_chi h^2 ~ 0.12 is currently a target. Three ingredients are missing and each one can change the number by orders of magnitude.",
+    "evidence": [
+     [
+      "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+      "Ω_χh² ~ 0.12 is a *target benchmark*"
+     ]
+    ],
+    "depends_on": [
+     "P08"
+    ],
+    "work": {
+     "analytic": "phase-space integral with the measured growth; the occupation number at the end of the tachyonic interval",
+     "theoretical": "state which dark-matter candidate is being counted (psi quanta, chi, or the resonantly amplified mode)",
+     "numerical": "coupled mode + Boltzmann evolution with backreaction, and a convergence ladder in k_max and time step",
+     "observational": "the resulting abundance is compared to Omega_DM, not fitted to it"
+    },
+    "closes_if": "the abundance converges under refinement and is reported with an error budget, produced without targeting 0.12"
+   },
+   {
+    "id": "P10",
+    "title": "Coupling non-equilibrium resonance to the post-discharge Boltzmann evolution",
+    "branch": "B5/B7",
+    "gates": [
+     "Gate 6",
+     "Gate 8"
+    ],
+    "kind": "theoretical",
+    "why": "The resonance is a coherent, non-equilibrium process; the thermal history assumes equilibrium distributions. The interface between them is where entropy and dilution enter.",
+    "evidence": [
+     [
+      "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+      "Full self-consistent coupling of non-equilibrium resonance"
+     ]
+    ],
+    "depends_on": [
+     "P09"
+    ],
+    "work": {
+     "analytic": "matching condition between the coherent occupation and the thermal distribution",
+     "theoretical": "define the thermalization time and what 'thermalized' means operationally",
+     "numerical": "Boltzmann/kinetic integration stitched to the mode solution, with entropy conservation as the check",
+     "observational": "N_eff bounds constrain the dark-radiation share"
+    },
+    "closes_if": "entropy is conserved across the stitching, and N_eff is predicted rather than bounded"
+   },
+   {
+    "id": "P11",
+    "title": "Proxy fluid realized: w = 1/3, c_s^2 = 1/3 and sigma = 0 as measured outputs",
+    "branch": "B6",
+    "gates": [
+     "Gate 7"
+    ],
+    "kind": "numerical",
+    "why": "D3 declares these three as measurement targets of the quartic condensate. Gate 7 records the opposite: 5/100 rows are quartic, all in the manually seeded low-scale control.",
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "Sound speed, anisotropic stress, inhomogeneous stability and robust parameter-volume evidence remain absent"
+     ]
+    ],
+    "depends_on": [
+     "P01",
+     "P04"
+    ],
+    "work": {
+     "analytic": "averaged w and c_s^2 of a quartic condensate including the excitation split; the anisotropic-stress tensor of the same condensate",
+     "theoretical": "state the conditions under which a condensate may be treated as a perfect fluid",
+     "numerical": "measure w, Q, virial and c_s^2 on the quartic rows with an error budget; extend to a parameter volume rather than one seed",
+     "observational": "the measured w and c_s^2 are what the CLASS patch must be run with"
+    },
+    "closes_if": "the three quantities are measured with error bars on a quartic region that is not the manually seeded control"
+   },
+   {
+    "id": "P12",
+    "title": "Perturbative stability of the proxy fluid in the presence of the condensate",
+    "branch": "B6",
+    "gates": [
+     "Gate 7"
+    ],
+    "kind": "theoretical",
+    "why": "A background with w = 1/3 says nothing about its perturbations. Gradient instabilities and tachyonic sound speeds are the standard failure modes of effective fluid closures.",
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "convergence and perturbative stability"
+     ]
+    ],
+    "depends_on": [
+     "P11"
+    ],
+    "work": {
+     "analytic": "quadratic action for condensate perturbations; the effective sound speed and the stability window",
+     "theoretical": "relation between the condensate's c_s^2 and the fluid's, and why they may differ",
+     "numerical": "perturbation evolution on the quartic background, with a grid-refinement ladder",
+     "observational": "a stable window is a precondition for any CMB statement"
+    },
+    "closes_if": "a non-empty parameter window has c_s^2 > 0 with bounded growth of all perturbation modes"
+   },
+   {
+    "id": "P13",
+    "title": "Gamma_psi from PTUM operators (Wilson coefficients and decay channels)",
+    "branch": "B7",
+    "gates": [
+     "Gate 8"
+    ],
+    "kind": "theoretical",
+    "why": "D2.1 requires the decay rate to come from the operators. The repository has conditional broken-phase and chiral three-body widths with no PTUM Wilson coefficients behind them.",
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "Wilson matrices, cutoff, lattice-QCD EoS, quasiparticle mass history"
+     ]
+    ],
+    "depends_on": [],
+    "work": {
+     "analytic": "match the PTUM Lagrangian to the operators that mediate psi decay; compute the coefficients at the EFT cutoff",
+     "theoretical": "state the truncation and the renormalization scale",
+     "numerical": "implement the matched widths and re-run the existing width regressions",
+     "observational": "BBN and N_eff bound the allowed Gamma range"
+    },
+    "closes_if": "the widths used in the thermal history are functions of the PTUM couplings, with the matching scale stated"
+   },
+   {
+    "id": "P14",
+    "title": "Temperature-dependent g_*(T) and T_reh as a result, not a choice",
+    "branch": "B7",
+    "gates": [
+     "Gate 8"
+    ],
+    "kind": "numerical",
+    "why": "The thermal integrator has variable g_*(T) and a computed T_reh path, but D2.4 says T_reh is not a free parameter; the current chain still has too many declared inputs.",
+    "evidence": [
+     [
+      "PTUM_PHYSICS_DECISIONS_2026-12-10.md",
+      "D2.4 T_reh is not a free parameter"
+     ]
+    ],
+    "depends_on": [
+     "P13"
+    ],
+    "work": {
+     "analytic": "entropy conservation with g_*(T), g_{*s}(T) and the condensate source term",
+     "theoretical": "state the thermalization assumption explicitly and what it costs",
+     "numerical": "solve the coupled condensate-radiation system with lattice-QCD EoS inputs and a convergence ladder in the stiffness parameter",
+     "observational": "T_reh and N_eff are compared to BBN/CMB bounds"
+    },
+    "closes_if": "T_reh is computed from the trajectory with no tuned thermalization efficiency, and the result is stable under EoS and rate variations"
+   },
+   {
+    "id": "P15",
+    "title": "BBN-compatible thermal history for the whole discharge",
+    "branch": "B7",
+    "gates": [
+     "Gate 8"
+    ],
+    "kind": "numerical",
+    "why": "A reheating history that produces too much entropy or too many relativistic species is excluded regardless of the dark-sector story.",
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "BBN-compatible thermal history"
+     ]
+    ],
+    "depends_on": [
+     "P14"
+    ],
+    "work": {
+     "analytic": "the standard BBN sensitivity to Delta N_eff and to the expansion rate at T ~ 1 MeV",
+     "theoretical": "which sector carries the extra radiation and when it decouples",
+     "numerical": "propagate the computed history to T = 1 MeV and evaluate Delta N_eff",
+     "observational": "compare with the published N_eff and light-element bounds"
+    },
+    "closes_if": "the predicted Delta N_eff and the light-element yields sit inside the published bounds, with the dominant uncertainty identified"
+   },
+   {
+    "id": "P16",
+    "title": "Observational chain: public configs, likelihoods, chains and an independent rerun",
+    "branch": "B8",
+    "gates": [
+     "Gate 9"
+    ],
+    "kind": "observational",
+    "why": "The CLASS patch is verified in-tree (5/9 items present) but the Cobaya configs, likelihoods and chains are missing, so every posterior in the manuscript is author-reported.",
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "Reported posteriors therefore remain author-reported"
+     ]
+    ],
+    "depends_on": [
+     "P11"
+    ],
+    "work": {
+     "analytic": "none beyond the model definition already published",
+     "theoretical": "state which parameters are sampled and which are fixed by the discharge",
+     "numerical": "publish configs, likelihood versions and chain summaries with hashes",
+     "observational": "an independent rerun reproduces the posteriors and the model comparison"
+    },
+    "closes_if": "a third party, from a clean checkout and the published inputs, reproduces Delta chi^2 and the Delta N_fluid bound"
+   },
+   {
+    "id": "P17",
+    "title": "Observational discriminators: phase shift, isocurvature and the sign of the evidence",
+    "branch": "B8",
+    "gates": [
+     "Gate 9"
+    ],
+    "kind": "observational",
+    "why": "The manuscript's own numbers (Delta chi^2 = +0.26, Delta AIC = +2.26) weakly favour LambdaCDM. An honest inventory has to state that the model is not favoured by its own analysis.",
+    "evidence": [
+     [
+      "PTUM_CLAIM_BOUNDARY.md",
+      "weakly favor the simpler"
+     ]
+    ],
+    "depends_on": [
+     "P16"
+    ],
+    "work": {
+     "analytic": "the shape of the phase shift as a function of Delta N_fluid and the fluid's c_s^2",
+     "theoretical": "which observable could distinguish the condensate from free-streaming radiation",
+     "numerical": "forecast the discriminating power for a next-generation survey",
+     "observational": "state the current evidence sign explicitly, without spin"
+    },
+    "closes_if": "a pre-registered forecast identifies an observable with detectable separation, or the inventory records that none was found"
+   },
+   {
+    "id": "P18",
+    "title": "Standard-Model fields actually evolved in the solver (Gate 3's remaining gap)",
+    "branch": "B10",
+    "gates": [
+     "Gate 3"
+    ],
+    "kind": "numerical",
+    "why": "The sector currents cancel to 4.6e-18 analytically and the FRW conservation residual converges, but the SM gauge/Higgs/fermion fields are not evolved, so the numerical statement covers a truncated system.",
+    "evidence": [
+     [
+      "PTUM_10_OF_10_ACCEPTANCE.md",
+      "SM gauge/Higgs/fermion dynamical fields are still not evolved"
+     ]
+    ],
+    "depends_on": [],
+    "work": {
+     "analytic": "the SM stress tensor and source terms already written; state which are dynamical",
+     "theoretical": "decide the truncation (fluid vs field) and its error",
+     "numerical": "evolve at least the Higgs and one gauge sector with the PTUM fields; measure the conservation residual of the enlarged system",
+     "observational": "none"
+    },
+    "closes_if": "the conservation residual of the enlarged system converges with tolerance and time step as it does in the truncated one"
+   },
+   {
+    "id": "P19",
+    "title": "UV completion, metastable background and the hierarchy",
+    "branch": "B11",
+    "gates": [],
+    "kind": "theoretical",
+    "why": "The inventory names it: no concrete UV completion, the metastable background is not derived, and V_res/V0 ~ 1e-108 reparameterizes the cosmological-constant problem. No gate depends on it, which is exactly why it must be stated rather than implied.",
+    "evidence": [
+     [
+      "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+      "Cosmological constant problem: V_res/V₀ ~ 10⁻¹⁰⁸"
+     ]
+    ],
+    "depends_on": [],
+    "work": {
+     "analytic": "state the EFT cutoff and the operator truncation; show the discharge scales sit below it",
+     "theoretical": "a candidate origin for the metastable background, or an explicit statement that the framework is phenomenological at this level",
+     "numerical": "none that changes a gate",
+     "observational": "none"
+    },
+    "closes_if": "either a completion is exhibited, or the framework is labelled phenomenological at the background level in every document that quotes a discharge scale"
+   },
+   {
+    "id": "P20",
+    "title": "Evidence hygiene: one machine-readable status source instead of a chronological log",
+    "branch": "B9",
+    "gates": [
+     "Gate 10"
+    ],
+    "kind": "numerical",
+    "why": "The claim boundary is an append-only log of 2476 lines and the acceptance matrix has 3638 lines of superseding updates; the current status of a gate can only be established by reading to the end. That is a reproducibility hazard, not a stylistic one.",
+    "evidence": [
+     [
+      "PTUM_CLAIM_BOUNDARY.md",
+      "## 9. Historical results that must not be reused"
+     ]
+    ],
+    "depends_on": [],
+    "work": {
+     "analytic": "define the status schema: one record per gate, with an evidence pointer and a date",
+     "theoretical": "decide what 'MET' means per gate so that it cannot be redefined later",
+     "numerical": "generate the status file from the artifacts (this inventory is the first step), and make the tests fail if a document contradicts it",
+     "observational": "none"
+    },
+    "closes_if": "every gate status in the repository is produced by a script from artifacts, and no document can contradict it without failing CI"
+   }
+  ],
+  "graph": {
+   "problems": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20"
+   ],
+   "edges": [
+    [
+     "P01",
+     "P02"
+    ],
+    [
+     "P02",
+     "P03"
+    ],
+    [
+     "P03",
+     "P04"
+    ],
+    [
+     "P01",
+     "P08"
+    ],
+    [
+     "P08",
+     "P09"
+    ],
+    [
+     "P09",
+     "P10"
+    ],
+    [
+     "P05",
+     "P06"
+    ],
+    [
+     "P06",
+     "P07"
+    ],
+    [
+     "P01",
+     "P11"
+    ],
+    [
+     "P04",
+     "P11"
+    ],
+    [
+     "P11",
+     "P12"
+    ],
+    [
+     "P11",
+     "P16"
+    ],
+    [
+     "P16",
+     "P17"
+    ],
+    [
+     "P13",
+     "P14"
+    ],
+    [
+     "P14",
+     "P15"
+    ],
+    [
+     "P09",
+     "P10"
+    ],
+    [
+     "P11",
+     "P16"
+    ]
+   ],
+   "acyclic": true,
+   "topological_order": [
+    "P01",
+    "P02",
+    "P05",
+    "P06",
+    "P03",
+    "P04",
+    "P07",
+    "P08",
+    "P11",
+    "P09",
+    "P10",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20"
+   ],
+   "priority": {
+    "P01": 1,
+    "P02": 2,
+    "P05": 3,
+    "P06": 4,
+    "P03": 5,
+    "P04": 6,
+    "P07": 7,
+    "P08": 8,
+    "P11": 9,
+    "P09": 10,
+    "P10": 11,
+    "P12": 12,
+    "P13": 13,
+    "P14": 14,
+    "P15": 15,
+    "P16": 16,
+    "P17": 17,
+    "P18": 18,
+    "P19": 19,
+    "P20": 20
+   },
+   "reading": "an edge a->b means b cannot be closed before a. The order is a topological order with the declared priority as the tie-break among ready problems, so publishing it twice gives the same list"
+  },
+  "evidence_check": {
+   "checked": 33,
+   "resolved": 33,
+   "unresolved": [],
+   "all_resolved": true,
+   "reading": "a pointer is a file plus a verbatim anchor string; if a claim drifts away from its evidence the anchor stops matching and the build fails"
+  }
+ },
+ "maturity": {
+  "engineering": {
+   "tests_collected": 636,
+   "test_files": 54,
+   "modules": 113,
+   "modules_with_test": 69,
+   "modules_with_artifact_reference": 113,
+   "modules_with_schema_string": 65,
+   "orphan_modules": 0,
+   "evidence_packages": 8,
+   "pinned_environment": true,
+   "reading": "engineering maturity is high and measurable: dozens of test files, over six hundred collected tests, a pinned environment, schema strings and hashes on the evidence packages. It is the part of the project that a machine can grade"
+  },
+  "scientific": {
+   "gates_met": 2,
+   "gates_partial": 4,
+   "gates_not_met": 4,
+   "gates_total": 10,
+   "claims_proven_of_total": "26/55",
+   "claims_assumed": 19,
+   "claims_unresolved": 7,
+   "reading": "scientific maturity is low and also measurable, in the only units the project accepts: two gates MET for stated domains, four PARTIAL, four NOT MET"
+  },
+  "single_percentage_refused": true,
+  "why_refused": "PTUM_10_OF_10_ACCEPTANCE.md forbids assigning an inflated percentage, and the two axes move independently: a phase can raise the engineering numbers without moving a single gate. Collapsing them into one number is exactly the failure mode the programme is written against",
+  "what_would_move_scientific_maturity": "a gate MET, with its own acceptance test passing on an independent route — not a green suite and not a new report"
+ },
+ "tests": {
+  "test_files": 54,
+  "collected": 636,
+  "pytest_tail": "636 tests collected in 1.10s",
+  "files": [
+   "test_dense_output_audit.py",
+   "test_dense_startup_interval_audit.py",
+   "test_hc_ratio_arithmetic.py",
+   "test_inflation_slowroll_gap.py",
+   "test_ptum_bias_rge.py",
+   "test_ptum_bias_scan.py",
+   "test_ptum_consistency.py",
+   "test_ptum_de_scan_reconstruction.py",
+   "test_ptum_discrete_symmetry.py",
+   "test_ptum_domain_wall_bias.py",
+   "test_ptum_explicit_breaking.py",
+   "test_ptum_fermion_cw.py",
+   "test_ptum_fisher_forecast.py",
+   "test_ptum_g6_g8_closure_v2.py",
+   "test_ptum_gate2_gate3_audits.py",
+   "test_ptum_gate5_closure.py",
+   "test_ptum_gate5_continuum_bias.py",
+   "test_ptum_gate6_preheating_3d.py",
+   "test_ptum_gate7_nogo_audit.py",
+   "test_ptum_gate9_evidence_inventory.py",
+   "test_ptum_hilbert_tensor_check.py",
+   "test_ptum_lattice_convergence.py",
+   "test_ptum_lattice_ensemble.py",
+   "test_ptum_lattice_subtraction.py",
+   "test_ptum_mcmc_convergence.py",
+   "test_ptum_mode_occupation.py",
+   "test_ptum_network_diagnostics.py",
+   "test_ptum_network_scale_audit.py",
+   "test_ptum_postspinodal_occupation.py",
+   "test_ptum_proxy_fluid.py",
+   "test_ptum_quartic_counterterm.py",
+   "test_ptum_renormalization_scheme.py",
+   "test_ptum_resonance_relic.py",
+   "test_ptum_sm_charge_check.py",
+   "test_ptum_spin_connection_check.py",
+   "test_ptum_thermal_history.py",
+   "test_ptum_twofield_lattice_dispersion.py",
+   "test_ptum_twofield_lattice_homogeneous_limit.py",
+   "test_ptum_twofield_lattice_tachyonic_bridge.py",
+   "test_ptum_v21_closure.py",
+   "test_ptum_v22_attribution.py",
+   "test_ptum_v23_hadamard.py",
+   "test_ptum_v24_hadamard.py",
+   "test_ptum_v25_hadamard_state.py",
+   "test_ptum_v26_stability.py",
+   "test_ptum_v27_inventory.py",
+   "test_ptum_vacuum_ensemble.py",
+   "test_ptum_wall_annihilation.py",
+   "test_ptum_wall_area_coarea.py",
+   "test_ptum_wall_network.py",
+   "test_ptum_x13_x14_checks.py",
+   "test_ptum_x16_fermion_check.py",
+   "test_ptum_x17_stress_tensor.py",
+   "test_time_normalization_and_work_packages.py"
+  ]
+ },
+ "honest_limits": [
+  "the gate statuses are read from the acceptance matrix, which is itself an append-only log; the machine-readable version of that matrix is problem P20",
+  "the code coverage counts say a module is connected to an inspectable artifact, not that the artifact verifies the physics",
+  "the top-twenty list and the branch edges are judgement. Only their internal consistency, their topological order and their evidence pointers are mechanical",
+  "no physical number is produced, re-derived or promoted in this phase"
+ ]
+}

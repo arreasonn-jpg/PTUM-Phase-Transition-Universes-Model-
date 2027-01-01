@@ -1,0 +1,87 @@
+{
+  "canonical_variable": {
+    "Omega^2": "Omega_k^2=k^2/a^2+m_eff^2-3 Hdot/2-9H^2/4",
+    "X": "X_k=a^{3/2} d psi_k",
+    "note": "Omega^2 isareti fiziksel tachyonic kosulu (k^2/a^2+m_eff^2<0) ile ayni DEGILDIR (main.tex:739-742).",
+    "numeric_residuals": [
+      1.0229254776561447e-08,
+      2.6100451133714842e-11,
+      1.6408609804230423e-08,
+      7.798968804095807e-12,
+      1.7998049606227084e-08,
+      6.520771644868973e-12
+    ]
+  },
+  "conclusion": "Iki yol ayni operatoru verir; k^2/a^2 terimi uzaysal gradyandan gelir ve (+) isaretlidir; Hubble surtunme katsayisi tam olarak 3H'dir.",
+  "dimensions": {
+    "3H psi_dot": 3,
+    "k^2/a^2": 2,
+    "m_eff^2": 2,
+    "omega_k^2": 2,
+    "psi_ddot": 3
+  },
+  "equivalence_test": {
+    "max_rel_diff_A_vs_B": 3.1666324138445606e-07,
+    "samples": [
+      3.1666324138445606e-07,
+      2.885552848455226e-07,
+      3.1027534193536744e-09,
+      1.2133589215526416e-07
+    ]
+  },
+  "path_A": {
+    "linearisation": "psi=0+d psi, V_,psi=m_eff^2 d psi+lambda d psi^3 -> O(d psi): d psi_ddot+3H d psi_dot+m_eff^2(t) d psi=0; uzaysal: -grad^2 d psi -> +k^2/a^2 d psi",
+    "name": "kozmik zaman, Euler-Lagrange (kovaryant)",
+    "result": "d psi_ddot_k+3H d psi_dot_k+(k^2/a^2+m_eff^2(t)) d psi_k=0",
+    "steps": [
+      "L=-1/2 g^{munu} d_mu psi d_nu psi - V(Phi,psi), (-+++)",
+      "d_mu(sqrt(-g) g^{munu} d_nu psi) = sqrt(-g) V_,psi",
+      "sqrt(-g)=a^3, g^{00}=-1 => -a^3(ddot psi+3H dot psi) = a^3 V_,psi",
+      "=> ddot psi+3H dot psi+V_,psi=0   (main.tex:412-420, 503-504 ile ayni)"
+    ]
+  },
+  "path_B": {
+    "fourier_convention": "int d^3k/(2pi)^3, e^{i k x}; k es-hareketli (comoving), fiziksel dalga sayisi k_phys=k/a",
+    "name": "konformal zaman, ikinci varyasyon (mod eylemi)",
+    "steps": [
+      "psi(eta,x)=psi_bar+int d^3k/(2pi)^3 d psi_k(eta) e^{i k x}",
+      "S2=int d eta d^3k [1/2|d psi_k'|^2-1/2(k^2+a^2 m_eff^2)|d psi_k|^2]",
+      "E-L: d psi_k''+2Hconf d psi_k'+(k^2+a^2 m_eff^2) d psi_k=0",
+      "eta->t (d/d eta = a d/dt) ile bolerek: d psi_ddot+3H d psi_dot+(k^2/a^2+m_eff^2) d psi=0"
+    ]
+  },
+  "schema": "ptum.q58/v1.0",
+  "title": "Lineer mod denkleminin iki bagimsiz turetmesi",
+  "variational_check": {
+    "description": "ayrik S2 fonksiyonelinin bir dugumde fonksiyonel turevi, ayni semanin EOM artigini vermeli",
+    "discrete_eom_residual_times_deta": -0.0555123749783035,
+    "numeric_functional_derivative": -0.055512375141120174,
+    "rel_diff": 2.9329798336606276e-09
+  },
+  "wronskian": {
+    "numeric": [
+      {
+        "W_X_imag": 1.0,
+        "W_X_real": 0.0,
+        "W_u_times_a3_imag": 1.0,
+        "W_u_times_a3_real": 0.0,
+        "t": 0.0
+      },
+      {
+        "W_X_imag": 1.0000000000000002,
+        "W_X_real": 0.0,
+        "W_u_times_a3_imag": 1.0000000000000004,
+        "W_u_times_a3_real": 0.0,
+        "t": 0.7
+      },
+      {
+        "W_X_imag": 1.0000000000000002,
+        "W_X_real": 0.0,
+        "W_u_times_a3_imag": 1.0000000000000004,
+        "W_u_times_a3_real": 0.0,
+        "t": 1.5
+      }
+    ],
+    "relation": "u=d psi: u udot^* - udot u^* = i/a^3 ; X: X Xdot^* - Xdot X^* = i"
+  }
+}

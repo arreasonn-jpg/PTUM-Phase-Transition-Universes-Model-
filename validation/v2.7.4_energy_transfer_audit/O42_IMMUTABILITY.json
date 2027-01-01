@@ -1,0 +1,71 @@
+{
+ "schema": "ptum.o42.immutability/v1.0",
+ "git_head_at_generation": "55eecba91554cb057907bb0e4b7dc0e9b739ca21",
+ "packages": {
+  "v2.1": {
+   "manifest": "validation/v2.1_uv_solver_reconciliation/SHA256_MANIFEST_v2.1.txt",
+   "present": true,
+   "ok": true,
+   "files": 36,
+   "mismatches": []
+  },
+  "v2.2": {
+   "manifest": "validation/v2.2_uv_divergence_attribution/SHA256_MANIFEST_v2.2.json",
+   "present": true,
+   "ok": true,
+   "files": 16,
+   "mismatches": []
+  },
+  "v2.3": {
+   "manifest": "validation/v2.3_hadamard_asymptotic_observable/SHA256_MANIFEST_v2.3.json",
+   "present": true,
+   "ok": true,
+   "files": 10,
+   "mismatches": []
+  },
+  "v2.4": {
+   "manifest": "validation/v2.4_hadamard_taylor_certification/SHA256_MANIFEST_v2.4.json",
+   "present": true,
+   "ok": true,
+   "files": 14,
+   "mismatches": []
+  },
+  "v2.5": {
+   "manifest": "validation/v2.5_local_quantum_observables/SHA256_MANIFEST_v2.5.json",
+   "present": true,
+   "ok": true,
+   "files": 12,
+   "mismatches": []
+  },
+  "v2.6": {
+   "manifest": "validation/v2.6_renormalization_stability_audit/SHA256_MANIFEST_v2.6.json",
+   "present": true,
+   "ok": true,
+   "files": 15,
+   "mismatches": []
+  },
+  "v2.7": {
+   "manifest": "validation/v2.7_master_program_inventory/SHA256_MANIFEST_v2.7.json",
+   "present": true,
+   "ok": true,
+   "files": 11,
+   "mismatches": []
+  },
+  "v2.7.1": {
+   "manifest": "validation/v2.7.1_inventory_audit/SHA256_MANIFEST_v2.7.1.json",
+   "present": true,
+   "ok": true,
+   "files": 22,
+   "mismatches": []
+  }
+ },
+ "immutable_manifests_ok": true,
+ "o4_package_files_unchanged": true,
+ "o4_package_files_checked": 24,
+ "o4_mismatches": [],
+ "o41_package_files_unchanged": true,
+ "o41_package_files_checked": 20,
+ "o41_mismatches": [],
+ "all_ok": true,
+ "note": "O4 and O4.1 are audited subjects: O4.2 reads them and must not alter either"
+}

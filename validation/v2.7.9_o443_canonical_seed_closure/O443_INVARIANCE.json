@@ -1,0 +1,28 @@
+{
+  "generated_utc": "2026-12-29T09:49:39.329649+00:00",
+  "no_import_of_previous_modules": true,
+  "numpy": "2.4.6",
+  "prereg_sha256_now": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+  "prereg_unchanged": true,
+  "python": "3.11.2",
+  "readonly_inputs_match_frozen": true,
+  "readonly_inputs_untouched": {
+    "O43_CLAIMS.json": "b9aa88878aba45ff2b20938278f758594e83208c3fe491c31a7275b1e4258fbc",
+    "O441_CLAIMS.json": "c8bf3d900a98fb21d405b5e30b0b3505acfd172c2d884d00b310d7e881acba84",
+    "O441_ENERGY.json": "2a237c4a873162754a0fb354d9fcd693dbedbf68fc9b71005a51178bd249615d",
+    "O441_NONLINEAR.json": "40f1ea9b2b6e72ff19501e7c9a35eaf3ec8f4a05e8d48052955223b2abe09af4",
+    "O441_ROWS.json": "4811c2923879d2abcce4212767233c18461dd71788d47fc1bb31fd5767b12340",
+    "O442_BACKREACTION.json": "56f5ba08f3bc44e1bb0d535f0345287b2e525d22bfbeb01b758191e94a998e4b",
+    "O442_CLAIMS.json": "1887beeac64ddf47c1fac0dbc9e74638b298770a62f088122910c76c1e2f6e8c",
+    "O442_ENERGY_TRANSFER.json": "565001692dc4bdb34b84fa53fa727cb96113124bc5d11f384f2977e56f7463cf",
+    "O442_GRONWALL_SETS.json": "0a4b86a1fdfd42e24bf5db7960273abbbdf3b6385e9089c8a5fa63635fe0b6e8",
+    "O44_CLAIMS.json": "cc2d55b952b0774189c9651e5f152d43ec1ebe23c75937f05a89b49e8cc4275f",
+    "O44_ENERGY.json": "5d17eb85100b2e2b616b6fc843f4debc865d8c1ee45976c2e8145048ecc28846",
+    "O44_ROWS.json": "d9ae17810b8ef9dd3925456e4c1b8a112066bdb66b40e1730f1ace2ec8e53205"
+  },
+  "schema": "o443.invariance/1",
+  "scipy": "1.17.1",
+  "sim_sha256_now": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9",
+  "sim_unchanged": true,
+  "sympy": "1.14.0"
+}

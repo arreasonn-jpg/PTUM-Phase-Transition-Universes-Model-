@@ -1,0 +1,423 @@
+{
+  "completeness": "8 fermiyon bacagi (her vertexte 1 Q ve 1 d bacagi) vardir. 4 Q bacagi 3 farkli sekilde eslesir, 4 d bacagi 3 farkli sekilde; toplam 3 x 3 = 9 kapanis. Tek 4-dongu verenler: Q eslesmesi (3 secenek) x d eslesmesinin FARKLI olmasi (2 secenek) = 6.",
+  "d_matchings": 3,
+  "module": "S4 fermion line enumeration",
+  "n_candidates": 9,
+  "n_fermion_legs": 8,
+  "n_orientations": 2,
+  "n_rejected": 3,
+  "n_single_loop": 6,
+  "orientations": [
+    {
+      "description": "halka saat yonunde: v1 ->Q-> v2 ->d-> v3 ->Q-> v4 ->d-> v1",
+      "id": "O+"
+    },
+    {
+      "description": "ters yon (h.c. eslenik): ayni genligin kompleks eslenigi",
+      "id": "O-"
+    }
+  ],
+  "q_matchings": 3,
+  "rejected": [
+    {
+      "connected": false,
+      "d_edges": [
+        "1-2",
+        "3-4"
+      ],
+      "degrees": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "edges": [
+        [
+          1,
+          2,
+          "Q"
+        ],
+        [
+          3,
+          4,
+          "Q"
+        ],
+        [
+          1,
+          2,
+          "d"
+        ],
+        [
+          3,
+          4,
+          "d"
+        ]
+      ],
+      "loops": 1,
+      "multi_edge": true,
+      "propagators": 4,
+      "q_edges": [
+        "1-2",
+        "3-4"
+      ],
+      "reason": "ayni iki vertex iki kez bagli (2-dongu / tadpole): halka 4 vertexin tamamindan gecmez",
+      "single_loop": false
+    },
+    {
+      "connected": false,
+      "d_edges": [
+        "1-3",
+        "2-4"
+      ],
+      "degrees": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "edges": [
+        [
+          1,
+          3,
+          "Q"
+        ],
+        [
+          2,
+          4,
+          "Q"
+        ],
+        [
+          1,
+          3,
+          "d"
+        ],
+        [
+          2,
+          4,
+          "d"
+        ]
+      ],
+      "loops": 1,
+      "multi_edge": true,
+      "propagators": 4,
+      "q_edges": [
+        "1-3",
+        "2-4"
+      ],
+      "reason": "ayni iki vertex iki kez bagli (2-dongu / tadpole): halka 4 vertexin tamamindan gecmez",
+      "single_loop": false
+    },
+    {
+      "connected": false,
+      "d_edges": [
+        "1-4",
+        "2-3"
+      ],
+      "degrees": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "edges": [
+        [
+          1,
+          4,
+          "Q"
+        ],
+        [
+          2,
+          3,
+          "Q"
+        ],
+        [
+          1,
+          4,
+          "d"
+        ],
+        [
+          2,
+          3,
+          "d"
+        ]
+      ],
+      "loops": 1,
+      "multi_edge": true,
+      "propagators": 4,
+      "q_edges": [
+        "1-4",
+        "2-3"
+      ],
+      "reason": "ayni iki vertex iki kez bagli (2-dongu / tadpole): halka 4 vertexin tamamindan gecmez",
+      "single_loop": false
+    }
+  ],
+  "schema": "ptum.q54/v1.0",
+  "sign": {
+    "fermion_loop_sign": -1,
+    "symmetry_factor": 1,
+    "why": "kapali fermiyon halkasi (-1); acilim -1/4 Tr[(S V)^4] ile ayni isaret",
+    "why_symmetry_factor": "4 vertex ayirt edilebilir (momentum ve dis alan etiketli); 1/n acilimi ile n=4 dongu simetrisi birbirini goturur -> S=1"
+  },
+  "two_loop_upgrade": "5. vertex (lambda_H kuartik veya ek Yukawa) eklenirse L=2 olur; Q54 kapsami disinda (Q55 onerisi).",
+  "valid": [
+    {
+      "connected": true,
+      "d_edges": [
+        "1-3",
+        "2-4"
+      ],
+      "degrees": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "edges": [
+        [
+          1,
+          2,
+          "Q"
+        ],
+        [
+          3,
+          4,
+          "Q"
+        ],
+        [
+          1,
+          3,
+          "d"
+        ],
+        [
+          2,
+          4,
+          "d"
+        ]
+      ],
+      "loops": 1,
+      "multi_edge": false,
+      "propagators": 4,
+      "q_edges": [
+        "1-2",
+        "3-4"
+      ],
+      "single_loop": true
+    },
+    {
+      "connected": true,
+      "d_edges": [
+        "1-4",
+        "2-3"
+      ],
+      "degrees": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "edges": [
+        [
+          1,
+          2,
+          "Q"
+        ],
+        [
+          3,
+          4,
+          "Q"
+        ],
+        [
+          1,
+          4,
+          "d"
+        ],
+        [
+          2,
+          3,
+          "d"
+        ]
+      ],
+      "loops": 1,
+      "multi_edge": false,
+      "propagators": 4,
+      "q_edges": [
+        "1-2",
+        "3-4"
+      ],
+      "single_loop": true
+    },
+    {
+      "connected": true,
+      "d_edges": [
+        "1-2",
+        "3-4"
+      ],
+      "degrees": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "edges": [
+        [
+          1,
+          3,
+          "Q"
+        ],
+        [
+          2,
+          4,
+          "Q"
+        ],
+        [
+          1,
+          2,
+          "d"
+        ],
+        [
+          3,
+          4,
+          "d"
+        ]
+      ],
+      "loops": 1,
+      "multi_edge": false,
+      "propagators": 4,
+      "q_edges": [
+        "1-3",
+        "2-4"
+      ],
+      "single_loop": true
+    },
+    {
+      "connected": true,
+      "d_edges": [
+        "1-4",
+        "2-3"
+      ],
+      "degrees": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "edges": [
+        [
+          1,
+          3,
+          "Q"
+        ],
+        [
+          2,
+          4,
+          "Q"
+        ],
+        [
+          1,
+          4,
+          "d"
+        ],
+        [
+          2,
+          3,
+          "d"
+        ]
+      ],
+      "loops": 1,
+      "multi_edge": false,
+      "propagators": 4,
+      "q_edges": [
+        "1-3",
+        "2-4"
+      ],
+      "single_loop": true
+    },
+    {
+      "connected": true,
+      "d_edges": [
+        "1-2",
+        "3-4"
+      ],
+      "degrees": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "edges": [
+        [
+          1,
+          4,
+          "Q"
+        ],
+        [
+          2,
+          3,
+          "Q"
+        ],
+        [
+          1,
+          2,
+          "d"
+        ],
+        [
+          3,
+          4,
+          "d"
+        ]
+      ],
+      "loops": 1,
+      "multi_edge": false,
+      "propagators": 4,
+      "q_edges": [
+        "1-4",
+        "2-3"
+      ],
+      "single_loop": true
+    },
+    {
+      "connected": true,
+      "d_edges": [
+        "1-3",
+        "2-4"
+      ],
+      "degrees": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "edges": [
+        [
+          1,
+          4,
+          "Q"
+        ],
+        [
+          2,
+          3,
+          "Q"
+        ],
+        [
+          1,
+          3,
+          "d"
+        ],
+        [
+          2,
+          4,
+          "d"
+        ]
+      ],
+      "loops": 1,
+      "multi_edge": false,
+      "propagators": 4,
+      "q_edges": [
+        "1-4",
+        "2-3"
+      ],
+      "single_loop": true
+    }
+  ]
+}

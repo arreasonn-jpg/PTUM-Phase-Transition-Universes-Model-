@@ -1,0 +1,370 @@
+{
+ "all_tokens_ok": true,
+ "entries": [
+  {
+   "file": "main.tex",
+   "id": "O47-S01",
+   "kind": "reheating_lagrangian",
+   "line": 2140,
+   "required_tokens": [
+    "\\mathcal{L}_{\\rm rh}",
+    "-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}",
+    "-\\frac{1}{2}g_{\\psi H}\\psi^2 H^\\dagger H"
+   ],
+   "span": [
+    2140,
+    2142
+   ],
+   "span_note": "Sektor ayrismasi: boyut-5 fermiyon operatoru ve Higgs portali",
+   "text": "\\mathcal{L}_{\\rm rh} &= -\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}\n-\\frac{1}{2}g_{\\psi H}\\psi^2 H^\\dagger H,\n\\end{align}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S02",
+   "kind": "operator_definition",
+   "line": 2149,
+   "required_tokens": [
+    "\\bar Q_L C_d H d_R",
+    "\\bar Q_L C_u\\widetilde H u_R",
+    "\\bar L_L C_e H e_R",
+    "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}",
+    "-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}"
+   ],
+   "span": [
+    2149,
+    2156
+   ],
+   "span_note": "Operatorun tam tanimi ve L^(5)",
+   "text": "\\mathcal{O}_{\\rm SM}={}&\n\\bar Q_L C_d H d_R\n+\\bar Q_L C_u\\widetilde H u_R\n+\\bar L_L C_e H e_R+\\mathrm{h.c.},\n\\\\\n\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}\n={}&-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM},\n\\end{align}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S03",
+   "kind": "wilson_coefficients",
+   "line": 2157,
+   "required_tokens": [
+    "$C_{u,d,e}$",
+    "dimensionless flavour matrices",
+    "\\widetilde H=i\\sigma_2H^*"
+   ],
+   "span": [
+    2157,
+    2158
+   ],
+   "span_note": "Wilson katsayilarinin boyutu",
+   "text": "where $C_{u,d,e}$ are dimensionless flavour matrices and\n$\\widetilde H=i\\sigma_2H^*$. After electroweak symmetry breaking,",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S04",
+   "kind": "broken_phase_form",
+   "line": 2166,
+   "required_tokens": [
+    "y^S_{\\psi f}",
+    "y^P_{\\psi f}",
+    "\\frac{c^S_{fi}v}{\\sqrt{2}\\Lambda}",
+    "\\gamma_5"
+   ],
+   "span": [
+    2162,
+    2168
+   ],
+   "span_note": "EWSB sonrasi tek-flavor bicimi",
+   "text": "\\begin{aligned}\n\\mathcal{L}_{\\psi f}\n&=-\\psi\\bar f\\left(y^S_{\\psi f}\n+i y^P_{\\psi f}\\gamma_5\\right)f,\\\\\ny^S_{\\psi f}&=\\frac{c^S_{fi}v}{\\sqrt{2}\\Lambda},\\\\\ny^P_{\\psi f}&=\\frac{c^P_{fi}v}{\\sqrt{2}\\Lambda}.\n\\end{aligned}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S05",
+   "kind": "pseudoscalar_vanishing",
+   "line": 2171,
+   "required_tokens": [
+    "$\\langle\\bar f i\\gamma_5 f\\rangle_T$ vanishes",
+    "$y^S_{\\psi f}$"
+   ],
+   "span": [
+    2171,
+    2175
+   ],
+   "span_note": "CP-even toplulukta pseudoskalar bir-nokta fonksiyonu",
+   "text": "In a CP-even equilibrium ensemble the pseudoscalar one-point function\n$\\langle\\bar f i\\gamma_5 f\\rangle_T$ vanishes, so the ideal-gas\nlinear thermal bias uses only $y^S_{\\psi f}$. The shorthand\n$-y_\\psi\\psi\\bar f f$ retains only this CP-even scalar component;\nit is not a renormalizable chiral-SM interaction.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S06",
+   "kind": "z2_breaking_operator",
+   "line": 2181,
+   "required_tokens": [
+    "dimension-five fermion operator is odd",
+    "breaks that",
+    "even",
+    "odd"
+   ],
+   "span": [
+    2180,
+    2184
+   ],
+   "span_note": "Operatorun psi-paritesi ve Z2 kirilmasi",
+   "text": "$\\psi\\mapsto-\\psi$ symmetry forbids a single-$\\psi$ decay. The\ndimension-five fermion operator is odd in $\\psi$ and breaks that\nsymmetry for generation-universal SM charges: the ordinary Yukawa\nterms require each shared fermion-Higgs monomial to be even, whereas\nthe $\\psi$-dressed copy is odd. A generation-dependent assignment",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S07",
+   "kind": "bias_not_assumed",
+   "line": 2187,
+   "required_tokens": [
+    "must therefore be",
+    "calculated rather than assumed"
+   ],
+   "span": [
+    2186,
+    2188
+   ],
+   "span_note": "Bias'in hesaplanmasi gerektigi beyani",
+   "text": "mixing constraints are unspecified. The operator's contribution to\nthe two-vacuum bias and domain-wall evolution must therefore be\ncalculated rather than assumed.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S08",
+   "kind": "not_renormalizable",
+   "line": 2175,
+   "required_tokens": [
+    "not a renormalizable chiral-SM interaction"
+   ],
+   "span": [
+    2175,
+    2175
+   ],
+   "span_note": "Operatorun renormalize edilemez oldugu beyani",
+   "text": "it is not a renormalizable chiral-SM interaction.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S09",
+   "kind": "z2_symmetry_structure",
+   "line": 1087,
+   "required_tokens": [
+    "\\mathbb{Z}_2",
+    "\\psi\\to-\\psi",
+    "C_f\\ne0"
+   ],
+   "span": [
+    1085,
+    1089
+   ],
+   "span_note": "Simetri yapisi: skaler kesimde tam, tam EFT'de kirilmis",
+   "text": "      \\(\\chi\\) excitation when no additional \\(\\chi\\)-odd operator is added.\n\\item The real-\\(\\psi\\) scalar truncation has a \\(\\mathbb{Z}_2\\)\n      symmetry \\(\\psi\\to-\\psi\\). In the full EFT it is explicitly broken when any\n      \\(C_f\\ne0\\) and the SM fields and fixed couplings are untransformed.\n      A generation-universal \\(\\mathbb{Z}_2\\) assignment cannot preserve",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S10",
+   "kind": "defect_sector_breaking",
+   "line": 1146,
+   "required_tokens": [
+    "explicitly breaks the",
+    "$\\psi$ reflection"
+   ],
+   "span": [
+    1144,
+    1149
+   ],
+   "span_note": "Defekt sektoru baglaminda acik kirilma",
+   "text": "so the scalar potential by itself has a $Z_2$ domain-wall\nproblem in a spatially inhomogeneous waterfall. The dimension-five\nfermion-Higgs operator introduced below explicitly breaks the\n$\\psi$ reflection when the SM fields and fixed couplings are\nuntransformed. The generation-universal charge audit finds no\n$\\mathbb Z_2$ assignment that preserves both the ordinary SM Yukawa",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S11",
+   "kind": "bias_undetermined",
+   "line": 1153,
+   "required_tokens": [
+    "renormalized vacuum bias and wall lifetime are not determined"
+   ],
+   "span": [
+    1153,
+    1153
+   ],
+   "span_note": "Renormalize vakum bias'inin belirlenmemis oldugu beyani",
+   "text": "The renormalized vacuum bias and wall lifetime are not determined by",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S12",
+   "kind": "thermal_bias_not_prediction",
+   "line": 1335,
+   "required_tokens": [
+    "not a prediction of the PTUM bias"
+   ],
+   "span": [
+    1333,
+    1335
+   ],
+   "span_note": "Termal bias tahmin degildir",
+   "text": "finite chemical potentials, non-equilibrium production, the\nelectroweak crossover, and the renormalized zero-temperature\ncondensate. It is therefore not a prediction of the PTUM bias or",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S13",
+   "kind": "sm_source_neglected",
+   "line": 720,
+   "required_tokens": [
+    "SM source operator",
+    "neglected",
+    "zero-field solution remains an exact classical solution"
+   ],
+   "span": [
+    718,
+    722
+   ],
+   "span_note": "psi=0 cozumunun gecerlilik kosulu: SM kaynagi ihmal edilir",
+   "text": "For the homogeneous \\(\\bar\\psi=0\\) background used in the linear mode\ncalculation, and with the expectation value of the SM source operator\nneglected, the zero-field solution remains an exact classical solution\neven after the effective mass changes sign. The instability is then\ncarried by Fourier fluctuations rather than represented by an arbitrary",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S14",
+   "kind": "coefficients_not_fixed",
+   "line": 2827,
+   "required_tokens": [
+    "$C_f$",
+    "$\\Lambda$",
+    "$g_{\\psi H}$",
+    "not fixed",
+    "no PTUM benchmark value is assigned"
+   ],
+   "span": [
+    2826,
+    2830
+   ],
+   "span_note": "C_f, Lambda ve g_psiH sabitlenmemistir",
+   "text": "the intervening thermal evolution must be treated. The Wilson\ncoefficients $C_f$, cutoff $\\Lambda$, Higgs-portal coupling\n$g_{\\psi H}$, condensate history, and competing non-perturbative\nchannels are not fixed, so no PTUM benchmark value is assigned.\n",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S15",
+   "kind": "homogeneous_code_scope",
+   "line": 2131,
+   "required_tokens": [
+    "do",
+    "not imply",
+    "homogeneous code evolves the Higgs or"
+   ],
+   "span": [
+    2130,
+    2132
+   ],
+   "span_note": "Homojen kodun Higgs/fermiyon alanlarini evrilmedigi",
+   "text": "which sources enter once the reheating operators are active; they do\nnot imply that the present homogeneous code evolves the Higgs or\nfermion fields. Gauge-field equations likewise follow from variation",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S16",
+   "kind": "cross_interaction_even",
+   "line": 2138,
+   "required_tokens": [
+    "\\mathcal{L}_{\\rm int}^{\\psi\\Phi}",
+    "\\Phi^2",
+    "\\psi^2"
+   ],
+   "span": [
+    2137,
+    2139
+   ],
+   "span_note": "psi-Phi capraz etkilesimi psi'de cift",
+   "text": "\\begin{align}\n\\mathcal{L}_{\\rm int}^{\\psi\\Phi} &= -\\frac{1}{2}\\alpha m_\\psi^2 \\frac{\\Phi^2}{E_{\\rm th}^2} \\psi^2, \\\\\n\\mathcal{L}_{\\rm int}^{\\chi\\Phi_{\\rm res}} &= -g_{\\rm DM} \\chi^2 \\Phi_{\\rm res}^2, \\\\",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S17",
+   "kind": "higgs_portal_even",
+   "line": 2177,
+   "required_tokens": [
+    "-\\tfrac12g_{\\psi H}\\psi^2H^\\dagger H",
+    "forbids a single",
+    "$\\psi\\mapsto-\\psi$"
+   ],
+   "span": [
+    2177,
+    2180
+   ],
+   "span_note": "Higgs portali psi'de cift",
+   "text": "The scalar portal is specified as the gauge-invariant operator\n$-\\tfrac12g_{\\psi H}\\psi^2H^\\dagger H$. It allows Higgs-pair\nproduction and coherent Higgs-mode excitation; by itself, an exact\n$\\psi\\mapsto-\\psi$ symmetry forbids a single-$\\psi$ decay. The",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S18",
+   "kind": "bias_parameterization",
+   "line": 1197,
+   "required_tokens": [
+    "V_{\\rm bias}=-\\epsilon_{\\rm bias}\\psi",
+    "\\epsilon_{\\rm crit}"
+   ],
+   "span": [
+    1188,
+    1197
+   ],
+   "span_note": "V_bias = -eps psi parametrelendirmesi",
+   "text": "To parameterize a possible explicit bias, consider the low-energy\ntilt $V_{\\rm bias}=-\\epsilon_{\\rm bias}\\psi$, where\n$[\\epsilon_{\\rm bias}]=3$. The stationary points obey\n\\begin{equation}\n\\lambda_\\psi\\psi^3-\\mu_{\\rm eff}^2\\psi\n-\\epsilon_{\\rm bias}=0,\n\\qquad\n|\\epsilon_{\\rm bias}|<\n\\epsilon_{\\rm crit}\n=\\frac{2\\mu_{\\rm eff}^3}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O47-S19",
+   "kind": "interaction_inventory",
+   "line": 2136,
+   "required_tokens": [
+    "interaction terms already included",
+    "\\mathcal{L}_{\\rm full}"
+   ],
+   "span": [
+    2136,
+    2137
+   ],
+   "span_note": "Etkilesim terimlerinin envanteri (ikinci kez eklenmez)",
+   "text": "The following lines identify the interaction terms already included in the scalar-sector Lagrangians and the additional reheating interactions; they are not to be added a second time to \\(\\mathcal{L}_{\\rm full}\\):\n\\begin{align}",
+   "tokens_ok": true
+  }
+ ],
+ "generated_utc": "2026-12-29T13:50:22Z",
+ "key_lines": {
+  "bias_not_assumed": 2187,
+  "bias_parameterization": 1197,
+  "bias_undetermined": 1153,
+  "broken_phase_form": 2166,
+  "coefficients_not_fixed": 2827,
+  "cross_interaction_even": 2138,
+  "defect_sector_breaking": 1146,
+  "higgs_portal_even": 2177,
+  "homogeneous_code_scope": 2131,
+  "interaction_inventory": 2136,
+  "not_renormalizable": 2175,
+  "operator_definition": 2149,
+  "pseudoscalar_vanishing": 2171,
+  "reheating_lagrangian": 2140,
+  "sm_source_neglected": 720,
+  "thermal_bias_not_prediction": 1335,
+  "wilson_coefficients": 2157,
+  "z2_breaking_operator": 2181,
+  "z2_symmetry_structure": 1087
+ },
+ "missing_tokens": [],
+ "n_entries": 19,
+ "purpose": "boyut-5 operatorun ve Z2 beyanlarinin satir numarali kaynak haritasi",
+ "schema": "ptum.o47/v1.0",
+ "tex_lines": 6319,
+ "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}

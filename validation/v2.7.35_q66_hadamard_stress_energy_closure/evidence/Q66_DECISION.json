@@ -1,0 +1,458 @@
+{
+  "checks": [
+    {
+      "desc": "Provenance: HEAD + dal kayitli",
+      "detail": "b08bf628b47f / arena/df1d29e2-ptum-phase-transition-universe",
+      "id": "Q66_C01",
+      "passed": true
+    },
+    {
+      "desc": "main.tex bit-bit ayni (0d326d5ed388a3bd)",
+      "detail": "0d326d5ed388a3bd536a5f8d9d88607e",
+      "id": "Q66_C02",
+      "passed": true
+    },
+    {
+      "desc": "Onceki 8 paketin manifesti tam dogrulandi",
+      "detail": "ok=249 uyus=0 eksik=0 paket=8",
+      "id": "Q66_C03",
+      "passed": true
+    },
+    {
+      "desc": "Motor onceki hicbir motoru import etmiyor",
+      "detail": "[]",
+      "id": "Q66_C04",
+      "passed": true
+    },
+    {
+      "desc": "Tek-alan limiti (lambda/4!): b_l = 3 l^2/(16 pi^2)",
+      "detail": "fark 0",
+      "id": "Q66_C05",
+      "passed": true
+    },
+    {
+      "desc": "Tek-alan kutle betasi: b_m2 = l m^2/(16 pi^2)",
+      "detail": "fark 0",
+      "id": "Q66_C06",
+      "passed": true
+    },
+    {
+      "desc": "Q65 (lambda/4) sonucu ile BIREBIR esleme: 6*(h^2+36 l4^2)/(32 pi^2)",
+      "detail": "esleme farki 0",
+      "id": "Q66_C07",
+      "passed": true
+    },
+    {
+      "desc": "b_h (lambda/4!): 4h^2 + h(lP+lS) - Q65'in 4h^2+6h(l4P+l4S) ile ayni",
+      "detail": "h*(4*h + lambda_Phi + lambda_psi)/(16*pi**2)",
+      "id": "Q66_C08",
+      "passed": true
+    },
+    {
+      "desc": "gamma^(1)=0 yeniden turetildi (1-loop 2-nokta tadpole-tipi, p^2 kanali yok)",
+      "detail": "yalnizca momentumdan bagimsiz tadpole -> Z yok",
+      "id": "Q66_C09",
+      "passed": true
+    },
+    {
+      "desc": "Q65 sayisallari BAGIMSIZ kod + farkli konvansiyonla yeniden uretildi",
+      "detail": "rel farklar: {'b_m_Phi2': '-4.0e-08', 'b_m_psi2': '1.0e-07', 'b_h': '4.2e-10'}",
+      "id": "Q66_C10",
+      "passed": true
+    },
+    {
+      "desc": "Zincir kurali: alpha tanimi uzerinden iki okuma ayristirildi",
+      "detail": "beta_a/a = 2(b_Eth/E_th - b_Phi/Phi) ; sabit disal olcek -> 0",
+      "id": "Q66_C11",
+      "passed": true
+    },
+    {
+      "desc": "Kanonik kapanma kosulu SAGLANMIYOR: b_h/h - b_mS2/mS2 = 7.389e-13 != 0",
+      "detail": "kapanma ihlali 7.389423e-13",
+      "id": "Q66_C12",
+      "passed": true
+    },
+    {
+      "desc": "main.tex'te E_th/Phi_c icin kosan (RG) ifade YOK",
+      "detail": "RG-running satiri=0 ; beta_f/beta_iso disinda beta=16 ; E_th-Phi_c ile ayni satirda running/beta=0 ; mu_R 3 yerde GECER (MS-bar olcek) ama E_th/Phi_c kosmaz",
+      "id": "Q66_C13",
+      "passed": true
+    },
+    {
+      "desc": "Duz uzay (sabit kutle): V0 = m^2/2 Hadamard/Ostrogradski turetimi",
+      "detail": "m2/2",
+      "id": "Q66_C14",
+      "passed": true
+    },
+    {
+      "desc": "Duz uzay: V1 = m^4/8 (a2 katsayisi ile tutarli yapi)",
+      "detail": "m2**2/8",
+      "id": "Q66_C14b",
+      "passed": true
+    },
+    {
+      "desc": "Egri uzay V0 = -a1/2 = [m^2 + (xi-1/6)R]/2",
+      "detail": "R*(6*xi - 1)/12 + m2/2",
+      "id": "Q66_C15",
+      "passed": true
+    },
+    {
+      "desc": "dS anomali izi = a2/(16 pi^2) = (Riem^2-Rm^2)/(2880 pi^2) = -H^4/(240 pi^2)",
+      "detail": "-H**4/(240*pi**2)",
+      "id": "Q66_C16",
+      "passed": true
+    },
+    {
+      "desc": "dS: Riem^2 - Rm^2 = 24H^4 - 36H^4 = -12H^4",
+      "detail": "-12H^4",
+      "id": "Q66_C17",
+      "passed": true
+    },
+    {
+      "desc": "Zaman bagimli kutlede eszamanli V0 degismez; V1 turev terimleri alir",
+      "detail": "m_eff^2(t) zamanla degistiginde V0(x,x) = [m^2+(xi-1/6)R]/2 ",
+      "id": "Q66_C18",
+      "passed": true
+    },
+    {
+      "desc": "SABIT kutlede iyilestirilmis EMT korunumu TAM (rhodot+3H(rho+p)=0)",
+      "detail": "kalinti=0",
+      "id": "Q66_C19",
+      "passed": true
+    },
+    {
+      "desc": "Zaman bagimli kutle: kalinti = aktarim kaynagi (sifir DEGIL, beklenen)",
+      "detail": "phi(t)**2*Derivative(m2(t), t)/2",
+      "id": "Q66_C19b",
+      "passed": true
+    },
+    {
+      "desc": "Konformal limit (m=0, xi=1/6): iz SIFIR (EOM ile)",
+      "detail": "0",
+      "id": "Q66_C20",
+      "passed": true
+    },
+    {
+      "desc": "Iz kimligi: T = (6xi-1)[-phidot^2 + xi R phi^2] + (6xi-2) m^2 phi^2",
+      "detail": "fark 0 (duz uzay xi=0: T = phidot^2 - 2 m^2 phi^2)",
+      "id": "Q66_C21",
+      "passed": true
+    },
+    {
+      "desc": "dS anomali izi -H^4/(240 pi^2) iki yoldan AYNI",
+      "detail": "-4.221716e-04 H^4",
+      "id": "Q66_C22",
+      "passed": true
+    },
+    {
+      "desc": "dS: <T_munu> = rho g_munu, rho = iz/4 = -H^4/(960 pi^2)",
+      "detail": "-1.055429e-04 H^4",
+      "id": "Q66_C23",
+      "passed": true
+    },
+    {
+      "desc": "D_munu' operatoru tanimlandi (kutle + iyilestirme dahil)",
+      "detail": "D_munu' = (1/2)(nabla_mu nabla'_nu + nabla_nu nabla'_mu) - (1/2)",
+      "id": "Q66_C24",
+      "passed": true
+    },
+    {
+      "desc": "Q65 pencere orani yeniden uretildi: 4096/43.30180 = 94.5919 < 100",
+      "detail": "94.591911",
+      "id": "Q66_C25",
+      "passed": true
+    },
+    {
+      "desc": "Adyabatik w2 = (1/(2w))[3/4 (wdot/w)^2 - 1/2 (wddot/w)]",
+      "detail": "(-2*d2w*w + 3*ddw**2)/(8*w**3)",
+      "id": "Q66_C26",
+      "passed": true
+    },
+    {
+      "desc": "Adyabatik w4 = -(w2)^2/(2w) (jet turetimi; 6. mertebe kalinti)",
+      "detail": "(-4*d2w**2*w**2 + 12*d2w*ddw**2*w - 9*ddw**4)/(128*w**7)",
+      "id": "Q66_C27",
+      "passed": true
+    },
+    {
+      "desc": "Cikarilmamis rho ~ Lambda^4 (olcek ussu ~ 4)",
+      "detail": "ussu: ['3.98', '3.99', '4.00']",
+      "id": "Q66_C28",
+      "passed": true
+    },
+    {
+      "desc": "4. mertebe cikarma sonrasi rho_ren merdiven uzunlugundan BAGIMSIZ",
+      "detail": "yayilim=2.401e-10 (degerler ['-2.27e-13', '-2.73e-12', '-7.28e-12', '2.33e-10'])",
+      "id": "Q66_C29",
+      "passed": true
+    },
+    {
+      "desc": "<psi^2>_ren merdiven uzunlugundan bagimsiz (yayilim < %5)",
+      "detail": "yayilim=0.023 ; degerler ['5.646e-10', '5.514e-10', '5.535e-10', '5.619e-10']",
+      "id": "Q66_C30",
+      "passed": true
+    },
+    {
+      "desc": "Cikarilmamis <psi^2> ~ Lambda^2 (olcek ussu ~ 2)",
+      "detail": "ussu: ['2.02', '2.01', '2.00']",
+      "id": "Q66_C31",
+      "passed": true
+    },
+    {
+      "desc": "Durum (ii) ile (i) arasinda olculebilir fark var ama IKISI DE kararli",
+      "detail": "Delta<psi^2>=8.654e-12",
+      "id": "Q66_C32",
+      "passed": true
+    },
+    {
+      "desc": "Hadamard OLMAYAN (sikistirilmis) durum: rho_ren merdivene BAGIMLI -> reddedildi",
+      "detail": "1024->2048 goreli degisim=14.978",
+      "id": "Q66_C33",
+      "passed": true
+    },
+    {
+      "desc": "Hadamard durumlar (i,ii) merdivene bagimsiz; sikistirilmis durum DEGIL",
+      "detail": "Hadamard olmayan durum fiziksel vakum kabul EDILMEDI",
+      "id": "Q66_C34",
+      "passed": true
+    },
+    {
+      "desc": "KLASIK (ham) aktarim kimligi: drho/dt = (1/2) mdot^2 <psi^2> (rel < 1%)",
+      "detail": "rel sapmalar: ['1.54e-04', '3.04e-04', '3.73e-04']",
+      "id": "Q66_C35",
+      "passed": true
+    },
+    {
+      "desc": "RENORMALIZE sektorde aktarim yutulur: |drho_ren/dt|/|drho_ham/dt| < %1",
+      "detail": "oranlar: ['4.18e-11', '9.71e-11', '2.48e-10']",
+      "id": "Q66_C35b",
+      "passed": true
+    },
+    {
+      "desc": "NAIF kimlik (kaynak=(1/2)mdot^2<psi2>_ren) TEST EDILEMEZ: oran sabit degil",
+      "detail": "oranlar: ['0.83', '-1.05', '4.31'] (yayilim carpani 5.2) -> renormalize seviyede hem drho_ren/dt hem kaynak gurultu tabaninda; karsi-terim akisi olmadan kimlik ifade edilemez",
+      "id": "Q66_C35c",
+      "passed": true
+    },
+    {
+      "desc": "Iz kimligi: iz_ren = <psidot^2> - <(grad)^2> - 2m^2<psi^2> (tanim geregi)",
+      "detail": "iz_ren ve <psi2>_ren farkli buyuklukte: 9.81e-08 vs 1.18e-08",
+      "id": "Q66_C36",
+      "passed": true
+    },
+    {
+      "desc": "Phi geri tepmesi (kanonik MS-bar/CW): |V_cw|/V_0 < 1e-10, Phi in [1,3] Phi_c",
+      "detail": "oranlar: ['0.0e+00', '8.0e-15', '3.7e-14', '2.0e-13', '1.3e-12']",
+      "id": "Q66_C37",
+      "passed": true
+    },
+    {
+      "desc": "Kritik esik bir-ilmekte KORUNUR: lim_{m_eff->0} dV_cw/dPhi = 0",
+      "detail": "d/dm^2[m^4(ln-3/2)] * m^2 -> 0 ; dolayisiyla Phi_c bir-ilmekte kaymaz (dPhi_c/Phi_c=0)",
+      "id": "Q66_C38",
+      "passed": true
+    },
+    {
+      "desc": "Sema bandi: adyabatik-Hadamard ~ 0 iken kanonik CW/MS O(m^4) != 0",
+      "detail": "rho_adiab=2.33e-10 m_psi^4 ; rho_CW=2.03e+51 GeV^4 ; oran=8.7e+08 -> 'sifir enerji yogunlugu' SEMA SECIMIDIR, sonuc degil",
+      "id": "Q66_C39",
+      "passed": true
+    },
+    {
+      "desc": "Geri tepme GECERLI ARALIK: |V_cw'|/|V'| < 0.1 (Phi <= 3 Phi_c, 1-ilmek, adiabatik)",
+      "detail": "egim oranlari: ['1.5e-12', '3.1e-12', '7.2e-12', '2.0e-11']",
+      "id": "Q66_C40",
+      "passed": true
+    },
+    {
+      "desc": "Sema-bagimsizlik: <psi2>_ren semalar arasi 2.4e+08 x ve TERS ISARETLI",
+      "detail": "P1=+5.619e-10 ; P2=-1.367e-01 -> 'renormalize <psi^2>' tek basina tanimli DEGIL",
+      "id": "Q66_C42",
+      "passed": true
+    },
+    {
+      "desc": "Sema-bagimsizlik: rho_ren icin de ayni (2.3e+08 x)",
+      "detail": "P1=+2.328e-10 ; P2=+5.294e-02",
+      "id": "Q66_C42b",
+      "passed": true
+    },
+    {
+      "desc": "RG-olcek: d rho_CW/dln mu_R = m^4/(32 pi^2) (LOKAL, CC karsi-terimiyle yutulur)",
+      "detail": "m2s**2/(32*pi**2)",
+      "id": "Q66_C41",
+      "passed": true
+    },
+    {
+      "desc": "Iki-ilmek hazirlik: HAZIR=4, YOK=7 -> verdict PARTIAL",
+      "detail": "1-ilmek girdileri hazir; 2-ilmek katsayilarinin HICBIRI turetilmedi (uydurma yok)",
+      "id": "Q66_C43",
+      "passed": true
+    },
+    {
+      "desc": "Karar 1: Q65 RG sonuclarinin bagimsiz denetimi -> DOGRULANDI",
+      "detail": "5 beta + gamma^(1)=0 bagimsiz turetildi; Q65 sayilari <=1e-6 ile yeniden uretildi",
+      "id": "Q66_D01",
+      "passed": true
+    },
+    {
+      "desc": "Karar 2: Hadamard parametresi ve 2-nokta fonksiyonu -> DOGRULANDI",
+      "detail": "V0, V1, a2, anomali; U/V0/V1 geometrik, W (kuyruk) tek durum-bagimli parca",
+      "id": "Q66_D02",
+      "passed": true
+    },
+    {
+      "desc": "Karar 3: Renormalize stres-enerji (rho, p, iz ayri) -> KISMI",
+      "detail": "rho/p/iz ayri hesaplandi; sonlu parca sema-bagimli (S8)",
+      "id": "Q66_D03",
+      "passed": true
+    },
+    {
+      "desc": "Karar 4: UV merdiveni bagimsizligi (A vs B) -> DOGRULANDI (Hadamard durumlar icin)",
+      "detail": "rho_ren yayilim 2.4e-10, <psi2>_ren %2.3; merdiven tek basina YETERSIZ (Lambda^4/ Lambda^2)",
+      "id": "Q66_D04",
+      "passed": true
+    },
+    {
+      "desc": "Karar 5: Kuantum durum bagimliligi -> DOGRULANDI (sinirli)",
+      "detail": "iki Hadamard durum merdiven-bagimsiz ve farkli; sikistirilmis durum REDDEDILDI",
+      "id": "Q66_D05",
+      "passed": true
+    },
+    {
+      "desc": "Karar 6: Kovaryant korunum / aktarim -> KISMI",
+      "detail": "klasik kimlik %1.5e-4 ile dogrulandi; renormalize seviyede karsi-terim akisi gerekir; Q62/Q63/Q64/Q65 artiklari AYRI raporlandi",
+      "id": "Q66_D06",
+      "passed": true
+    },
+    {
+      "desc": "Karar 7: Phi geri tepmesi -> KISMI (aralik-kosullu)",
+      "detail": "|V_cw|/V_0 <= 1e-10 ve Phi_c bir-ilmekte korunur; yalnizca test edilen aralikta",
+      "id": "Q66_D07",
+      "passed": true
+    },
+    {
+      "desc": "Karar 8: Sonlu renormalizasyon kosulu -> BULUNAMADI",
+      "detail": "R1/R2/R3 aileleri; gozlemlenebilir basina sema bagimliligi ayri; RG-olcek ayri yargi",
+      "id": "Q66_D08",
+      "passed": true
+    },
+    {
+      "desc": "Karar 9: Iki-ilmek hazirligi -> PARTIAL",
+      "detail": "1-ilmek girdiler hazir, 2-ilmek katsayilar YOK; sayisal 2-ilmek iddiasi NOT_READY",
+      "id": "Q66_D09",
+      "passed": true
+    },
+    {
+      "desc": "Karar 10: Bagimsiz motor + kanit + rapor + testler -> DOGRULANDI",
+      "detail": "motor bagimsiz (C04), JSON kanit, SHA256 manifest (rapor betigi), testler",
+      "id": "Q66_D10",
+      "passed": true
+    }
+  ],
+  "genel_hukuk": "GENEL HUKUM: KISMI. Hadamard yerel yapisi ve UV-merdiven bagimsizligi DOGRULANDI; sonlu renormalizasyon kosulu BULUNAMADI; iki-ilmek HAZIR DEGIL; Phi geri tepmesi yalnizca test edilen aralikta kucuk.",
+  "kapanmayan_bosluklar": [
+    "sonlu renormalizasyon kosulu yok -> rho_psi'nin isaret/buyuklugu sema-bagimli",
+    "renormalize seviyede aktarim kimligi karsi-terim akisi olmadan ifade edilemez",
+    "2-ilmek katsayilarinin hicbiri turetilmedi",
+    "Phi geri tepmesinin gozlemlenebilir etkisi (n_s, r) hesaplanmadi",
+    "sikistirilmis/Hadamard olmayan durumlar icin fiziksel yorum yok",
+    "Q62/Q63/Q64/Q65 artiklari ortalanmadi; her biri ayri raporlandi"
+  ],
+  "kapilar": {
+    "Gate 5": "NOT MET (degismedi)",
+    "Gate 6": "NOT MET (degismedi)",
+    "Gate 8": "PARTIAL (degismedi)",
+    "Gate 9": "NOT MET (degismedi)",
+    "P01": "NOT STARTED (degismedi)",
+    "Stage-5": "CLOSED (degismedi)"
+  },
+  "kararlar": [
+    {
+      "bagimli": [],
+      "dayanak": "5 beta + gamma^(1)=0 bagimsiz turetildi; Q65 sayilari <=1e-6 ile yeniden uretildi",
+      "kanit": "C05-C10",
+      "karar": "DOGRULANDI",
+      "konu": "Q65 RG sonuclarinin bagimsiz denetimi",
+      "no": "1"
+    },
+    {
+      "bagimli": [],
+      "dayanak": "V0, V1, a2, anomali; U/V0/V1 geometrik, W (kuyruk) tek durum-bagimli parca",
+      "kanit": "C14-C18",
+      "karar": "DOGRULANDI",
+      "konu": "Hadamard parametresi ve 2-nokta fonksiyonu",
+      "no": "2"
+    },
+    {
+      "bagimli": [
+        "S8"
+      ],
+      "dayanak": "rho/p/iz ayri hesaplandi; sonlu parca sema-bagimli (S8)",
+      "kanit": "C19-C24, C29-C30",
+      "karar": "KISMI",
+      "konu": "Renormalize stres-enerji (rho, p, iz ayri)",
+      "no": "3"
+    },
+    {
+      "bagimli": [],
+      "dayanak": "rho_ren yayilim 2.4e-10, <psi2>_ren %2.3; merdiven tek basina YETERSIZ (Lambda^4/ Lambda^2)",
+      "kanit": "C28-C34",
+      "karar": "DOGRULANDI (Hadamard durumlar icin)",
+      "konu": "UV merdiveni bagimsizligi (A vs B)",
+      "no": "4"
+    },
+    {
+      "bagimli": [],
+      "dayanak": "iki Hadamard durum merdiven-bagimsiz ve farkli; sikistirilmis durum REDDEDILDI",
+      "kanit": "C32-C34",
+      "karar": "DOGRULANDI (sinirli)",
+      "konu": "Kuantum durum bagimliligi",
+      "no": "5"
+    },
+    {
+      "bagimli": [
+        "S8"
+      ],
+      "dayanak": "klasik kimlik %1.5e-4 ile dogrulandi; renormalize seviyede karsi-terim akisi gerekir; Q62/Q63/Q64/Q65 artiklari AYRI raporlandi",
+      "kanit": "C35-C36, C19-C19b",
+      "karar": "KISMI",
+      "konu": "Kovaryant korunum / aktarim",
+      "no": "6"
+    },
+    {
+      "bagimli": [
+        "S7"
+      ],
+      "dayanak": "|V_cw|/V_0 <= 1e-10 ve Phi_c bir-ilmekte korunur; yalnizca test edilen aralikta",
+      "kanit": "C37-C40",
+      "karar": "KISMI (aralik-kosullu)",
+      "konu": "Phi geri tepmesi",
+      "no": "7"
+    },
+    {
+      "bagimli": [],
+      "dayanak": "R1/R2/R3 aileleri; gozlemlenebilir basina sema bagimliligi ayri; RG-olcek ayri yargi",
+      "kanit": "C41-C42",
+      "karar": "BULUNAMADI",
+      "konu": "Sonlu renormalizasyon kosulu",
+      "no": "8"
+    },
+    {
+      "bagimli": [],
+      "dayanak": "1-ilmek girdiler hazir, 2-ilmek katsayilar YOK; sayisal 2-ilmek iddiasi NOT_READY",
+      "kanit": "C43",
+      "karar": "PARTIAL",
+      "konu": "Iki-ilmek hazirligi",
+      "no": "9"
+    },
+    {
+      "bagimli": [],
+      "dayanak": "motor bagimsiz (C04), JSON kanit, SHA256 manifest (rapor betigi), testler",
+      "kanit": "C01-C04",
+      "karar": "DOGRULANDI",
+      "konu": "Bagimsiz motor + kanit + rapor + testler",
+      "no": "10"
+    }
+  ],
+  "schema": "ptum.q66/v1.0"
+}

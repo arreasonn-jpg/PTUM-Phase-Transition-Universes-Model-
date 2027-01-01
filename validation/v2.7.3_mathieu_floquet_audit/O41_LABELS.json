@@ -1,0 +1,45 @@
+{
+ "vocabulary": [
+  "MATHEMATICALLY_PROVEN",
+  "ANALYTICALLY_DERIVED",
+  "DERIVED_WITH_APPROXIMATIONS",
+  "NUMERICALLY_SUPPORTED_ONLY",
+  "NOT_INDEPENDENTLY_VERIFIED",
+  "UNRESOLVED"
+ ],
+ "sub_results": {
+  "zero_seed_invariance": "MATHEMATICALLY_PROVEN",
+  "psi_equation_reconstruction": "MATHEMATICALLY_PROVEN",
+  "linear_operator_and_eigenvalues": "MATHEMATICALLY_PROVEN",
+  "three_concepts_separation": "MATHEMATICALLY_PROVEN",
+  "mathieu_reduction_form": "ANALYTICALLY_DERIVED",
+  "floquet_exponents": "NUMERICALLY_SUPPORTED_ONLY",
+  "floquet_equals_adiabatic": "DERIVED_WITH_APPROXIMATIONS",
+  "periodic_approximation_validity": "DERIVED_WITH_APPROXIMATIONS",
+  "G_upper_bound": "ANALYTICALLY_DERIVED",
+  "G_margin_recomputed": "ANALYTICALLY_DERIVED",
+  "criterion_nesting": "MATHEMATICALLY_PROVEN",
+  "criterion_identities": "ANALYTICALLY_DERIVED",
+  "identity_validity_regions": "DERIVED_WITH_APPROXIMATIONS",
+  "published_row_reproduction": "ANALYTICALLY_DERIVED",
+  "w_convention_resolution": "MATHEMATICALLY_PROVEN",
+  "criterion_second_argument_y": "MATHEMATICALLY_PROVEN",
+  "pump_sufficiency_upper_bound": "ANALYTICALLY_DERIVED",
+  "pump_sufficiency_overdamped_corner": "UNRESOLVED",
+  "requirement_recomputation": "NUMERICALLY_SUPPORTED_ONLY",
+  "quantum_seeded_growth": "UNRESOLVED",
+  "physical_volume_claim": "NOT_INDEPENDENTLY_VERIFIED"
+ },
+ "o4_label_mapping": {
+  "O4 ANALYTICALLY_DERIVED": "MATHEMATICALLY_PROVEN where the argument is an identity or a sign theorem (zero-seed invariance, criterion nesting); ANALYTICALLY_DERIVED where it relies on a physical model (growth bound, identities)",
+  "O4 DERIVED_WITH_APPROXIMATIONS": "unchanged",
+  "O4 NOT_APPLICABLE (T6 as decision threshold)": "no counterpart in this vocabulary. Restated as: MATHEMATICALLY_PROVEN that the margin is > 0, and UNRESOLVED as a decision rule, because no value of the threshold separates the two outcomes",
+  "O4 NUMERICALLY_SUPPORTED_ONLY": "unchanged (synthetic checks only)",
+  "O4 did not use": [
+   "NOT_INDEPENDENTLY_VERIFIED",
+   "UNRESOLVED"
+  ]
+ },
+ "rule": "the overall label is not used to hide either end: the weakest sub-result is UNRESOLVED — now two of them, quantum-seeded growth and pump sufficiency in the overdamped corner — and the strongest is MATHEMATICALLY_PROVEN (several sub-results)",
+ "overall": "DERIVED_WITH_APPROXIMATIONS"
+}

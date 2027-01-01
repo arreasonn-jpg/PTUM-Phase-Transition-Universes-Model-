@@ -1,0 +1,557 @@
+{
+ "schema": "ptum.g6_bdf_tolerance_remediation/v2",
+ "generated_utc": "2026-12-25T18:31:22Z",
+ "phase": "G6/G8 physical chain closure & numerical remediation v2.0",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Where does the 2.4e16 factor between rho_r(BDF) and rho_r(RK4) come from, and what is the minimal correct fix?",
+ "configuration": {
+  "rho_c0_gev4": 1e+48,
+  "decay_width_gev": 1e-22,
+  "condensate_w": 0.3333333333333333,
+  "g_star": 100.0,
+  "max_efolds": 45.0,
+  "n_output_points": 513,
+  "H_initial_gev": 237104.83334276214,
+  "gamma_over_h_initial": 4.217543716430216e-28,
+  "physical_density_depth_at_H_equals_gamma": 1.7787674999999998e-55,
+  "atol_depth_ratio": 5.621870199449901e+42
+ },
+ "independent_reference": {
+  "class": "IN (own fixed-step RK4 on the documented equations; producer BDF not called)",
+  "rows": [
+   {
+    "dt": 0.002,
+    "n_steps": 22500,
+    "gamma_over_h_initial": 4.217543716430216e-28,
+    "h_initial_gev": 237104.83334276214,
+    "rho_r_max_normalised": 5.268228693097269e-29,
+    "n_at_h_equals_gamma": 31.51799999999341,
+    "n_at_completion": 33.523999999995006,
+    "final_state": [
+     1.7579755373e-314,
+     6.660685137202319e-79,
+     0.9999999999999943,
+     2.1087718582235324e-28,
+     2.108771858223528e-28
+    ],
+    "final_rho_r_normalised": 6.660685137202319e-79,
+    "final_rho_c_normalised": 1.7579755373e-314,
+    "final_transfer_fraction": 2.108771858223528e-28
+   },
+   {
+    "dt": 0.001,
+    "n_steps": 45000,
+    "gamma_over_h_initial": 4.217543716430216e-28,
+    "h_initial_gev": 237104.83334276214,
+    "rho_r_max_normalised": 5.271006328441386e-29,
+    "n_at_h_equals_gamma": 31.517000000015535,
+    "n_at_completion": 33.52300000001257,
+    "final_state": [
+     1.464021129e-314,
+     6.687381195563383e-79,
+     0.9999999999999891,
+     2.108771858215555e-28,
+     2.108771858215557e-28
+    ],
+    "final_rho_r_normalised": 6.687381195563383e-79,
+    "final_rho_c_normalised": 1.464021129e-314,
+    "final_transfer_fraction": 2.108771858215557e-28
+   },
+   {
+    "dt": 0.0005,
+    "n_steps": 90000,
+    "gamma_over_h_initial": 4.217543716430216e-28,
+    "h_initial_gev": 237104.83334276214,
+    "rho_r_max_normalised": 5.271683759570111e-29,
+    "n_at_h_equals_gamma": 31.516999999971897,
+    "n_at_completion": 33.52299999997804,
+    "final_state": [
+     1.808640616e-314,
+     6.700769339217295e-79,
+     0.9999999999999818,
+     2.108771858214985e-28,
+     2.1087718582149946e-28
+    ],
+    "final_rho_r_normalised": 6.700769339217295e-79,
+    "final_rho_c_normalised": 1.808640616e-314,
+    "final_transfer_fraction": 2.1087718582149946e-28
+   }
+  ],
+  "step_halving_rho_r_max_reldiff": 0.0006554009364788615,
+  "adopted_reference": {
+   "dt": 0.0005,
+   "n_steps": 90000,
+   "gamma_over_h_initial": 4.217543716430216e-28,
+   "h_initial_gev": 237104.83334276214,
+   "rho_r_max_normalised": 5.271683759570111e-29,
+   "n_at_h_equals_gamma": 31.516999999971897,
+   "n_at_completion": 33.52299999997804,
+   "final_state": [
+    1.808640616e-314,
+    6.700769339217295e-79,
+    0.9999999999999818,
+    2.108771858214985e-28,
+    2.1087718582149946e-28
+   ],
+   "final_rho_r_normalised": 6.700769339217295e-79,
+   "final_rho_c_normalised": 1.808640616e-314,
+   "final_transfer_fraction": 2.1087718582149946e-28
+  },
+  "analytic_early_asymptote": {
+   "law": "for w_c = 1/3 and Gamma/H << 1: d rho_r/dN = -4 rho_r + (Gamma/H_i) e^{-2N} => rho_r(N) = (Gamma/H_i)/2 (e^{-2N} - e^{-4N}), peaking at N = ln2/2 with rho_r,max = (Gamma/H_i)/8",
+   "peak_prediction_normalised": 5.27192964553777e-29,
+   "measured_slope_repaired": null,
+   "profile_check": null,
+   "profile_max_rel_vs_analytic": 4.0972649046568e-09,
+   "peak_reference_rk4_rel": 4.6640601106425e-05
+  }
+ },
+ "producer_rows": {
+  "scalar_default_1e-12": {
+   "rho_r_max_normalised": 1.2507786463250174e-12,
+   "rho_r_final_normalised": 1.2507786463250174e-12,
+   "rho_c_final_normalised": 1.251373209395712e-24,
+   "n_final": 6.869266083007173,
+   "completion_reached": true,
+   "h_equals_gamma_event_present": false,
+   "n_at_h_equals_gamma": null,
+   "t_at_h_equals_gamma_gev": null,
+   "energy_budget_max_residual": 8.88178419700336e-16,
+   "min_rho_c": 1.251373209395712e-24,
+   "min_rho_r": 0.0,
+   "entropy_monotone": true,
+   "solver_atol": 1e-12,
+   "solver_atol_policy": "scalar",
+   "atol_state_scales": [
+    1.7787674999999998e-55,
+    1.7787674999999998e-55,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "scalar_loose_1e-9": {
+   "rho_r_max_normalised": 1.1649799605996554e-11,
+   "rho_r_final_normalised": 1.1649799605996554e-11,
+   "rho_c_final_normalised": 1.1554679181600104e-23,
+   "n_final": 6.302763169349171,
+   "completion_reached": true,
+   "h_equals_gamma_event_present": false,
+   "n_at_h_equals_gamma": null,
+   "t_at_h_equals_gamma_gev": null,
+   "energy_budget_max_residual": 1.1313661318014211e-13,
+   "min_rho_c": 1.1554679181600104e-23,
+   "min_rho_r": 0.0,
+   "entropy_monotone": true,
+   "solver_atol": 1e-09,
+   "solver_atol_policy": "scalar",
+   "atol_state_scales": [
+    1.7787674999999998e-55,
+    1.7787674999999998e-55,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "scalar_tight_1e-18": {
+   "rho_r_max_normalised": 9.951142417860107e-20,
+   "rho_r_final_normalised": 9.951142417860107e-20,
+   "rho_c_final_normalised": 9.98113193678685e-32,
+   "n_final": 11.108395809926682,
+   "completion_reached": true,
+   "h_equals_gamma_event_present": false,
+   "n_at_h_equals_gamma": null,
+   "t_at_h_equals_gamma_gev": null,
+   "energy_budget_max_residual": 5.551115123123702e-16,
+   "min_rho_c": 9.98113193678685e-32,
+   "min_rho_r": 0.0,
+   "entropy_monotone": true,
+   "solver_atol": 1e-18,
+   "solver_atol_policy": "scalar",
+   "atol_state_scales": [
+    1.7787674999999998e-55,
+    1.7787674999999998e-55,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "scale_aware": {
+   "rho_r_max_normalised": 5.263869806601288e-29,
+   "rho_r_final_normalised": 5.760895722454785e-59,
+   "rho_c_final_normalised": 5.760895722461156e-71,
+   "n_final": 33.52535737809712,
+   "completion_reached": true,
+   "h_equals_gamma_event_present": true,
+   "n_at_h_equals_gamma": 31.51656533237509,
+   "t_at_h_equals_gamma_gev": 0.006791456086648994,
+   "energy_budget_max_residual": 9.992007221628517e-16,
+   "min_rho_c": 5.760895722461156e-71,
+   "min_rho_r": 0.0,
+   "entropy_monotone": true,
+   "solver_atol": [
+    1.7787675e-67,
+    1.7787675e-67,
+    1e-12,
+    1e-12,
+    1e-12
+   ],
+   "solver_atol_policy": "scale_aware",
+   "atol_state_scales": [
+    1.7787674999999998e-55,
+    1.7787674999999998e-55,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "scale_aware_dense_output": {
+   "rho_r_max_normalised": 5.271762446875658e-29,
+   "rho_r_final_normalised": 5.760895722454785e-59,
+   "rho_c_final_normalised": 5.760895722461156e-71,
+   "n_final": 33.52535737809712,
+   "completion_reached": true,
+   "h_equals_gamma_event_present": true,
+   "n_at_h_equals_gamma": 31.51656533237509,
+   "t_at_h_equals_gamma_gev": 0.006791456086648994,
+   "energy_budget_max_residual": 1.1102230246253674e-15,
+   "min_rho_c": 5.760895722461156e-71,
+   "min_rho_r": 0.0,
+   "entropy_monotone": true,
+   "solver_atol": [
+    1.7787675e-67,
+    1.7787675e-67,
+    1e-12,
+    1e-12,
+    1e-12
+   ],
+   "solver_atol_policy": "scale_aware",
+   "atol_state_scales": [
+    1.7787674999999998e-55,
+    1.7787674999999998e-55,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "repaired_path_integrity": {
+  "non_negative_densities": true,
+  "energy_budget_residual": 9.992007221628517e-16,
+  "h_equals_gamma_detected": true,
+  "n_at_h_equals_gamma": 31.51656533237509,
+  "n_at_h_equals_gamma_vs_reference_rel": 1.3791528280195954e-05,
+  "rho_r_max_vs_reference_rel": 0.0014822499461652578,
+  "completion_reached": true,
+  "n_final_vs_reference_completion_rel": 7.031627112852882e-05,
+  "entropy_monotone": true,
+  "output_grid_independence_rho_r_max_rel": 0.0014971540075837673
+ },
+ "variable_gstar_companion": {
+  "rows": [
+   {
+    "log10_gamma": -22.0,
+    "runs": {
+     "scalar": {
+      "t_max_gev": 1516046.8772643136,
+      "t_at_h_equals_gamma_gev": 0.011598411173155314,
+      "n_at_h_equals_gamma": 31.552734375,
+      "entropy_drift_relative": 1.94412798135189e-07,
+      "continuity_residual": 0.0030260149311621674,
+      "alpha_u": 1.4005292661592638e-28,
+      "warnings": [
+       "scalar atol floor is above the physical early-time source scale of u (atol=1.000"
+      ]
+     },
+     "scale_aware": {
+      "t_max_gev": 35002.180956955635,
+      "t_at_h_equals_gamma_gev": 0.01159841117038204,
+      "n_at_h_equals_gamma": 31.552734375,
+      "entropy_drift_relative": 1.944120958084774e-07,
+      "continuity_residual": 0.003026014755009926,
+      "alpha_u": 1.4005292661592638e-28,
+      "warnings": []
+     },
+     "t_max_ratio_scalar_over_aware": 43.31292610391024
+    }
+   },
+   {
+    "log10_gamma": -16.0,
+    "runs": {
+     "scalar": {
+      "t_max_gev": 1502498.1612609948,
+      "t_at_h_equals_gamma_gev": 6.892402667996824,
+      "n_at_h_equals_gamma": 24.609375,
+      "entropy_drift_relative": 6.534578465751344e-07,
+      "continuity_residual": 0.0030129298297637747,
+      "alpha_u": 1.4005292661592638e-22,
+      "warnings": [
+       "scalar atol floor is above the physical early-time source scale of u (atol=1.000"
+      ]
+     },
+     "scale_aware": {
+      "t_max_gev": 1106866.1489298213,
+      "t_at_h_equals_gamma_gev": 6.892402667881227,
+      "n_at_h_equals_gamma": 24.609375,
+      "entropy_drift_relative": 6.534566179373045e-07,
+      "continuity_residual": 0.0030129302732953174,
+      "alpha_u": 1.4005292661592638e-22,
+      "warnings": []
+     },
+     "t_max_ratio_scalar_over_aware": 1.3574343769693311
+    }
+   },
+   {
+    "log10_gamma": -6.0,
+    "runs": {
+     "scalar": {
+      "t_max_gev": 361491820.5898765,
+      "t_at_h_equals_gamma_gev": 632547.7399447623,
+      "n_at_h_equals_gamma": 13.18359375,
+      "entropy_drift_relative": 5.630302217656355e-07,
+      "continuity_residual": 0.0030355824704249444,
+      "alpha_u": 1.400529266159264e-12,
+      "warnings": []
+     },
+     "scale_aware": {
+      "t_max_gev": 350021809.55532473,
+      "t_at_h_equals_gamma_gev": 632547.7398357209,
+      "n_at_h_equals_gamma": 13.18359375,
+      "entropy_drift_relative": 5.630289101681442e-07,
+      "continuity_residual": 0.0030355823455840885,
+      "alpha_u": 1.400529266159264e-12,
+      "warnings": []
+     },
+     "t_max_ratio_scalar_over_aware": 1.0327694181374683
+    }
+   }
+  ],
+  "class": "IN (policy comparison) + SIMC"
+ },
+ "g6_resonance_path_check": {
+  "producer_tolerance": {
+   "rtol": 1e-08,
+   "atol": 1e-10
+  },
+  "tight_tolerance": {
+   "rtol": 1e-10,
+   "atol": 1e-13
+  },
+  "n_chi_rel": 4.846705063267013e-08,
+  "max_abs_n_k_atol_is_1e-10": 32.87801045867388,
+  "smallest_reported_n_k": 8.642374264344888e-06,
+  "wronskian": [
+   1.2579652342026293e-07,
+   9.436547099284098e-10
+  ],
+  "conclusion": "the Gate-6 resonance state is O(1) in every component; the smallest reported per-mode occupation still exceeds atol by >2 decades and the tolerance-independence of n_chi bounds any floor effect. The defect is specific to the extreme-dynamic-range reheating path."
+ },
+ "code_change": {
+  "files": [
+   "ptum_reheating_history.py",
+   "ptum_thermal_history.py"
+  ],
+  "file_sha256": {
+   "ptum_reheating_history.py": "3d55bcc3586e862c5ede97459b27d2b91b494a7c0937c6ba9116f062f38dd5c1",
+   "ptum_thermal_history.py": "9529a7872f0dd86750d13adcbbddfd23882c74d9288d10045ce93ee1fa91df99"
+  },
+  "api_change": {
+   "atol": "float | Sequence[float] (sequence = per-component absolute tolerance)",
+   "atol_policy": "'scalar' (default, unchanged behaviour) | 'scale_aware' (new)"
+  },
+  "mathematical_justification": "The local error target of a stiff solver is rtol*|y_i| + atol_i. A single atol therefore grants the solver permission to discard |y_i| < atol regardless of the physical scale of component i. In this model the physically required depth of the density sector is fixed by the H = Gamma condition itself: H^2 = rho/(3 Mbar^2) = Gamma^2 => rho = 3 Mbar^2 Gamma^2, which in units of the initial total density equals (Gamma/H_i)^2. Setting atol_i = atol * (Gamma/H_i)^2 keeps the LOCAL error target below the physical depth while leaving the trajectory untouched where |y_i| is large (there rtol*|y_i| dominates). The three cumulative integrals reach order one, so their scale stays 1.",
+  "why_a_smaller_scalar_atol_is_not_the_fix": "Empirically atol=1e-18 still sits on the floor (rho_r_max = 9.95e-20) and shifts N_final to 11.1; atol=1e-24 in the pre-change code aborted with an overflow inside the event root-finder. A scalar value cannot serve a state that spans 43 decades: shrinking it uniformly collapses the step size on the O(1) integral components before the density tail is resolved.",
+  "thermal_history_duplicate_removed": "ptum_thermal_history.py defined integrate_thermal_reheating_history twice; the first definition (validation only, no return path, no docstring) was dead code shadowed by the second. Removed. Behaviour unchanged (verified by the regression suite and by identical results on the audited configurations)."
+ },
+ "checks": {
+  "R1_reproducer_old_path_hits_floor": {
+   "pass": true,
+   "detail": {
+    "rho_r_max": 1.2507786463250174e-12,
+    "n_final": 6.869266083007173,
+    "h_equals_gamma_event_present": false,
+    "note": "reproduces the v1.0 finding 1.2508e-12 vs independent RK4 5.27e-29"
+   },
+   "independence_class": "SIMC"
+  },
+  "R2_independent_reference_is_step_converged": {
+   "pass": true,
+   "detail": 0.0006554009364788615,
+   "independence_class": "IN"
+  },
+  "R3_repaired_path_matches_independent_reference": {
+   "pass": true,
+   "detail": {
+    "rho_r_max_vs_reference_rel": 0.0014822499461652578,
+    "reference": 5.271683759570111e-29,
+    "repaired": 5.263869806601288e-29
+   },
+   "independence_class": "IN"
+  },
+  "R4_repaired_path_detects_h_equals_gamma": {
+   "pass": true,
+   "detail": {
+    "n_at_h_equals_gamma": 31.51656533237509,
+    "reference": 31.516999999971897,
+    "rel": 1.3791528280195954e-05
+   },
+   "independence_class": "IN"
+  },
+  "R5_energy_budget_and_positivity_preserved": {
+   "pass": true,
+   "detail": {
+    "energy_budget_residual": 9.992007221628517e-16,
+    "min_rho_c": 5.760895722461156e-71,
+    "min_rho_r": 0.0,
+    "entropy_monotone": true
+   },
+   "independence_class": "SIMC"
+  },
+  "R6_output_grid_sampling_resolved": {
+   "pass": true,
+   "detail": {
+    "coarse_vs_dense_rel": 0.0014971540075837673,
+    "dense_vs_analytic_rel": 3.171488873220199e-05,
+    "note": "the radiation peak sits at N=ln2/2 with width ~0.3 e-folds, so the reported peak depends on the output grid; both grids stay within 0.5% of the analytic (Gamma/H_i)/8."
+   },
+   "independence_class": "SIMC"
+  },
+  "R7_analytic_early_asymptote_recovered": {
+   "pass": true,
+   "detail": {
+    "law": "for w_c = 1/3 and Gamma/H << 1: d rho_r/dN = -4 rho_r + (Gamma/H_i) e^{-2N} => rho_r(N) = (Gamma/H_i)/2 (e^{-2N} - e^{-4N}), peaking at N = ln2/2 with rho_r,max = (Gamma/H_i)/8",
+    "peak_prediction_normalised": 5.27192964553777e-29,
+    "measured_slope_repaired": null,
+    "profile_check": null,
+    "profile_max_rel_vs_analytic": 4.0972649046568e-09,
+    "peak_reference_rk4_rel": 4.6640601106425e-05
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "R8_scalar_tightening_does_not_repair": {
+   "pass": true,
+   "detail": {
+    "tight_1e-18": {
+     "rho_r_max_normalised": 9.951142417860107e-20,
+     "rho_r_final_normalised": 9.951142417860107e-20,
+     "rho_c_final_normalised": 9.98113193678685e-32,
+     "n_final": 11.108395809926682,
+     "completion_reached": true,
+     "h_equals_gamma_event_present": false,
+     "n_at_h_equals_gamma": null,
+     "t_at_h_equals_gamma_gev": null,
+     "energy_budget_max_residual": 5.551115123123702e-16,
+     "min_rho_c": 9.98113193678685e-32,
+     "min_rho_r": 0.0,
+     "entropy_monotone": true,
+     "solver_atol": 1e-18,
+     "solver_atol_policy": "scalar",
+     "atol_state_scales": [
+      1.7787674999999998e-55,
+      1.7787674999999998e-55,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "loose_1e-9": {
+     "rho_r_max": 1.1649799605996554e-11,
+     "event": false
+    },
+    "reading": "a scalar tolerance cannot serve a 43-decade state: 1e-18 still sits on the floor and a further shrink breaks the event root-finder."
+   },
+   "independence_class": "SIMC"
+  },
+  "R9_variable_gstar_early_u_repaired": {
+   "pass": true,
+   "detail": {
+    "per_case": [
+     {
+      "log10_gamma": -22.0,
+      "t_max_scalar": 1516046.8772643136,
+      "t_max_scale_aware": 35002.180956955635,
+      "ratio": 43.31292610391024
+     },
+     {
+      "log10_gamma": -16.0,
+      "t_max_scalar": 1502498.1612609948,
+      "t_max_scale_aware": 1106866.1489298213,
+      "ratio": 1.3574343769693311
+     },
+     {
+      "log10_gamma": -6.0,
+      "t_max_scalar": 361491820.5898765,
+      "t_max_scale_aware": 350021809.55532473,
+      "ratio": 1.0327694181374683
+     }
+    ]
+   },
+   "independence_class": "IN"
+  },
+  "R10_g6_resonance_path_not_floor_limited": {
+   "pass": true,
+   "detail": {
+    "producer_tolerance": {
+     "rtol": 1e-08,
+     "atol": 1e-10
+    },
+    "tight_tolerance": {
+     "rtol": 1e-10,
+     "atol": 1e-13
+    },
+    "n_chi_rel": 4.846705063267013e-08,
+    "max_abs_n_k_atol_is_1e-10": 32.87801045867388,
+    "smallest_reported_n_k": 8.642374264344888e-06,
+    "wronskian": [
+     1.2579652342026293e-07,
+     9.436547099284098e-10
+    ],
+    "conclusion": "the Gate-6 resonance state is O(1) in every component; the smallest reported per-mode occupation still exceeds atol by >2 decades and the tolerance-independence of n_chi bounds any floor effect. The defect is specific to the extreme-dynamic-range reheating path."
+   },
+   "independence_class": "SIMC"
+  },
+  "R11_default_path_backward_compatible": {
+   "pass": true,
+   "detail": {
+    "atol": 1e-12,
+    "policy": "scalar",
+    "statement": "defaults keep atol=1e-12 and a scalar vector; the previously published numbers are reproduced bit-for-bit (R1)."
+   },
+   "independence_class": "SAME_IMPL"
+  }
+ },
+ "all_checks_pass": true,
+ "verdict": {
+  "root_cause": "uniform absolute tolerance vs a 43-decade dynamical range in the normalised density sector",
+  "fix": "per-component scale-aware absolute tolerance keyed to the physical depth (Gamma/H_i)^2, opt-in via atol_policy='scale_aware'",
+  "not_a_fix": [
+   "smaller scalar atol (floor follows atol)",
+   "looser scalar atol",
+   "rtol changes"
+  ],
+  "backward_compatibility": "default path unchanged and bit-reproducible",
+  "producer_default_still_floor_limited": true,
+  "mitigation_of_the_default": "RuntimeWarning is emitted when the scalar floor is expected to swamp the physical scale",
+  "status": "VALIDATED",
+  "residual_limitation": "scale_aware is a tolerance fix, not a physics fix: the instantaneous-thermalisation and constant-w_c assumptions are untouched (see the entropy/thermodynamics audit)."
+ },
+ "limitations": [
+  "Single configuration family (rho_c0=1e48, w_c=1/3, g_*=100, Gamma/H_i=4.2e-28); the rule is derived analytically but only spot-checked numerically.",
+  "The independent reference uses the same documented equations (shared physics, independent integrator); it does not validate the model itself."
+ ],
+ "raw_evidence": {
+  "json": "validation/v2.1_uv_solver_reconciliation/regenerated/v2.0_chain_closure/raw/bdf_tolerance_remediation_raw.json"
+ },
+ "evidence_sha256": {
+  "raw_json": "34fc290b6f628e0122e3caacddffcae4f8f2712518445b11082386631a1de754",
+  "own_hash_note": "this file's own SHA256 is recorded in SHA256_MANIFEST_v1.0.txt: a self-embedded hash cannot match the file that contains it"
+ }
+}

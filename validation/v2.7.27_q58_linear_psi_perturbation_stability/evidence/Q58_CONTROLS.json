@@ -1,0 +1,136 @@
+{
+  "n_passed": 8,
+  "n_rows": 8,
+  "rows": [
+    {
+      "analytic": "e^{-imt}/sqrt(2m)",
+      "case": "Minkowski, sabit m>0",
+      "dimension_check": "m t boyutsuz",
+      "id": "C1",
+      "numeric": [
+        -0.5933131681105259,
+        0.38468101661851273
+      ],
+      "passed": true,
+      "rel_err": 1.8310267194088954e-15,
+      "tol": 1e-08
+    },
+    {
+      "analytic": "X=sqrt(-eta) H_nu^(1)(-k eta), nu=sqrt(9/4-m^2/H^2)",
+      "case": "de Sitter, sabit H, m=0.5H (Bessel)",
+      "dimension_check": "k eta, nu boyutsuz",
+      "id": "C2",
+      "nu": 1.4142135623730951,
+      "numeric": [
+        0.512093693970559,
+        -0.35158560207405787
+      ],
+      "passed": true,
+      "rel_err": 4.065075868865798e-11,
+      "tol": 1e-06
+    },
+    {
+      "analytic": "cosh(mu t)/sqrt(2mu)",
+      "case": "Minkowski, sabit m^2<0 (tachyonic)",
+      "dimension_check": "mu t boyutsuz",
+      "growth_analytic": 332.5715682417774,
+      "growth_factor": 332.571568241778,
+      "id": "C3",
+      "numeric": 206.25213099392877,
+      "passed": true,
+      "rel_err": 1.7092086121890976e-15,
+      "tol": 1e-08
+    },
+    {
+      "analytic": "m_eff^2=-m_psi^2 (Phi bagimsiz, sabit)",
+      "case": "sifir etkilesim siniri (alpha=0)",
+      "dimension_check": "[m_eff^2]=2",
+      "id": "C4",
+      "numeric": [
+        -1e+26,
+        -1e+26,
+        -1e+26
+      ],
+      "passed": true,
+      "rel_err": 0.0,
+      "tol": 1e-06
+    },
+    {
+      "analytic": "k=0 ile k/(aH)=1e-8 ayni (fark O(k^2))",
+      "case": "k->0 uzun dalga boyu siniri",
+      "dimension_check": "q=k/(aH) boyutsuz",
+      "id": "C5",
+      "numeric": [
+        0.003417281324855288,
+        0.003417281324855288
+      ],
+      "passed": true,
+      "rel_err": 0.0,
+      "tol": 1e-06,
+      "wronskian_times_a3": [
+        1.0000000000000022,
+        1.0000000000000022
+      ]
+    },
+    {
+      "analytic": "adiyabatik: |beta|^2 -> 0 (WKB kalintisi mertebesinde); genlik orani tanisal olarak kaydedilir",
+      "case": "buyuk k limiti (kappa=1e4)",
+      "dimension_check": "kappa=k/(a_c mu) boyutsuz",
+      "id": "C6",
+      "numeric": [
+        3.6337383066237693e-06,
+        0.9761207456642681
+      ],
+      "passed": true,
+      "rel_err": 3.6337383066237693e-06,
+      "tol": 1e-05,
+      "wronskian_drift": 7.83546560967352e-11
+    },
+    {
+      "analytic": "ayni denklem -> ayni sonuc",
+      "case": "integrator karsilastirmasi (DOP853/RK45/LSODA)",
+      "dimension_check": "boyutsuz",
+      "id": "C7",
+      "numeric": {
+        "DOP853": 4.03956765864128,
+        "LSODA": 4.039567658594766,
+        "RK45": 4.0395676586793545
+      },
+      "passed": true,
+      "rel_err": 2.0939947905973378e-11,
+      "tol": 0.0001
+    },
+    {
+      "analytic": "yakinsayan seri -> art arda farklar kuculur",
+      "case": "tolerans/zaman cozunurlugu yakinsamasi",
+      "dimension_check": "boyutsuz",
+      "id": "C8",
+      "numeric": [
+        {
+          "growth_adiabatic_invariant": 2.2033873814972942e-136,
+          "max_step": 0.00024506438967557254,
+          "rate_per_efold": 4.367063277849207,
+          "rtol": 1e-08
+        },
+        {
+          "growth_adiabatic_invariant": 2.2033873814972984e-136,
+          "max_step": 0.00024506438967557254,
+          "rate_per_efold": 4.367063277628806,
+          "rtol": 1e-10
+        },
+        {
+          "growth_adiabatic_invariant": 2.203387381497291e-136,
+          "max_step": 0.00024506438967557254,
+          "rate_per_efold": 4.367063277672566,
+          "rtol": 1e-12
+        }
+      ],
+      "passed": true,
+      "rel_err": 5.046883286259924e-11,
+      "tol": 0.001
+    }
+  ],
+  "schema": "ptum.q58/v1.0",
+  "title": "Analitik kontrol durumlari (motorun matematiksel dogrulugu)",
+  "warning": "Bu kontroller MOTORUN dogrulugunu test eder; fiziksel mekanizmayi kanitlamaz (kuantum uretim ayri degerlendirilir)."
+}

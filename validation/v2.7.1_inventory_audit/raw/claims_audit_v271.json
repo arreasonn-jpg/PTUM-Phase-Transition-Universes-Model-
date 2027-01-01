@@ -1,0 +1,101 @@
+{
+ "schema": "ptum.master_program.claims_audit/v2.7.1",
+ "generated_utc": "2026-12-27T11:30:22Z",
+ "git_head_at_generation": "2a230145c5424822f2b80e66711e983b0565cfdd",
+ "remeasured": {
+  "table_rows": [
+   {
+    "category": "Creation sector",
+    "PROVEN": 2,
+    "PHENOMENOLOGICAL": 0,
+    "ASSUMED": 3,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Tachyonic-to-quartic",
+    "PROVEN": 4,
+    "PHENOMENOLOGICAL": 1,
+    "ASSUMED": 5,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Sound speed",
+    "PROVEN": 3,
+    "PHENOMENOLOGICAL": 1,
+    "ASSUMED": 0,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Energy-momentum",
+    "PROVEN": 4,
+    "PHENOMENOLOGICAL": 0,
+    "ASSUMED": 2,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Dark matter",
+    "PROVEN": 3,
+    "PHENOMENOLOGICAL": 1,
+    "ASSUMED": 5,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Reheating",
+    "PROVEN": 0,
+    "PHENOMENOLOGICAL": 0,
+    "ASSUMED": 4,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "EFT hierarchy",
+    "PROVEN": 4,
+    "PHENOMENOLOGICAL": 0,
+    "ASSUMED": 0,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Observational",
+    "PROVEN": 6,
+    "PHENOMENOLOGICAL": 0,
+    "ASSUMED": 0,
+    "UNRESOLVED": 0
+   },
+   {
+    "category": "Open problems",
+    "PROVEN": 0,
+    "PHENOMENOLOGICAL": 0,
+    "ASSUMED": 0,
+    "UNRESOLVED": 7
+   }
+  ],
+  "table_totals": [
+   26,
+   3,
+   19,
+   7
+  ],
+  "table_total_sum": 55,
+  "enumerated_per_block": {
+   "### ✅ PROVEN (Derived from Lagrangian + validated numerically)": 12,
+   "### ⚠️ PHENOMENOLOGICAL CLOSURES (Conditional, not derived)": 3,
+   "### ❌ ASSUMED (Not derived, not validated)": 14,
+   "### ❓ UNRESOLVED (Explicitly acknowledged limitations)": 7
+  },
+  "enumerated_total": 36,
+  "items_without_item_level_listing": 19,
+  "reproduces_v27_totals": true,
+  "finding": "the four class totals are reproducible by summing the category table. The document enumerates only 36 items, so 19 of 55 classifications have no item-level listing"
+ },
+ "v27_reported_totals": {
+  "PROVEN": 26,
+  "PHENOMENOLOGICAL": 3,
+  "ASSUMED": 19,
+  "UNRESOLVED": 7
+ },
+ "agrees_with_v27_totals": true,
+ "label_legends": {
+  "theoretical_inventory_PROVEN": "derived from Lagrangian + validated numerically",
+  "v2.6_PROVEN": "algebraic identity / elementary argument, checked numerically",
+  "conflict": "the same token means two different things in the same programme"
+ }
+}

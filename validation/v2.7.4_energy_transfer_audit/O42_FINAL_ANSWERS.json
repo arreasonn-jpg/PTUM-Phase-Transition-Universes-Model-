@@ -1,0 +1,38 @@
+{
+ "schema": "ptum.o42.final_answers/v1.0",
+ "Q1_when_is_there_linear_instability": {
+  "answer": "exactly when m_eff²(Φ) < 0, i.e. |Φ| < Φ_c, and then everywhere and always",
+  "detail": "every grid row has m_eff² < 0 at all times because the post-transition amplitude is A_Φ = 0.9952 Φ_c < Φ_c; the two eigenvalues are then one positive and one negative, so the growing mode exists with γ = ½(−3H + √(9H²+4|m_eff²|)). There is no parameter point in the grid where the instability is absent, and no condition other than the sign of the effective mass",
+  "label": "MATHEMATICALLY_PROVEN"
+ },
+ "Q2_how_much_growth_is_guaranteed": {
+  "answer": "between the two rigorous bounds: G_lower ≤ G ≤ G_upper, with G_lower ≥ the requirement in 29 of 38 classically valid rows",
+  "detail": "G_upper ∈ [1.44, 141.78] and G_lower ∈ [0.01, 13.94] e-folds. Guaranteed sufficient in 29 rows, unresolved in 9, and in none of them is the pump proven insufficient. The undecided rows are the ones where the bracket straddles the requirement",
+  "label": "ANALYTICALLY_DERIVED"
+ },
+ "Q3_how_much_energy_does_that_correspond_to": {
+  "answer": "in the zero-seed arm, exactly zero; in the seeded arm, Δρ = ρ_δ(0)(e^{2G}−1), capped by the well depth |V_min|",
+  "detail": "the exchange term is Q = ½(dm_eff²/dt)ψ², quadratic in the seed, so no exponent can move energy without one. The ceiling is |V_min| ≤ m_ψ⁴/(4λ_ψ), and in 17 of 45 rows that ceiling exceeds ρ_Φ, which invalidates the fixed-background approximation there",
+  "label": "MATHEMATICALLY_PROVEN"
+ },
+ "Q4_parametric_contribution": {
+  "answer": "negative and of order q²: μ = A − q²/(4A(1+A²)); measured fraction from modulation ≤ 6.01e-02 of the exponent",
+  "detail": "the whole exponent comes from the background's negative effective mass. Parametric modulation reduces it, strictly, at every grid row — the enhancement mechanism does not exist here, and the O(q²) sign theorem upgrades O4.1's numerical observation",
+  "label": "ANALYTICALLY_DERIVED"
+ },
+ "Q5_can_the_overdamped_region_be_closed_analytically": {
+  "answer": "the form closes, the value does not",
+  "detail": "the analytic form closes: in the overdamped corner the exponent is the adiabatic integral (m_ψ²/3H)∫(1−Φ²/Φ_c²)dt, so the *structure* is known exactly. The *value* needs Φ(t): the window contains between 5.861 and 1853.338 Φ-periods in this corner, so the coefficient is neither constant nor averaged, and the bracket [G_min, G_max] spans a factor 103.5. Closing it therefore requires integrating the background, which is a P01 campaign and is forbidden here. Status: UNRESOLVED, not unavailable",
+  "label": "UNRESOLVED"
+ },
+ "Q6_physical_scope_without_a_quantum_seed": {
+  "answer": "statements about a classical amplifier only: no particle production, no reheating temperature, no relic abundance, no observational prediction",
+  "detail": "the code carries no quantum-vacuum initial condition; every energy statement needs a seed and the only seed available is classical. Nothing in O4.2 may be read as a physical energy transfer",
+  "label": "NOT_INDEPENDENTLY_VERIFIED"
+ },
+ "Q7_what_p01_v1_can_and_cannot_test": {
+  "answer": "can: reproduce the published rows and detect defects in the seeded control arm. cannot: test H1, discriminate its three criteria, or measure a transfer",
+  "detail": "the zero-seed primary arm is analytically empty, the three criteria are one statistic plus a hidden second argument, and the seeded arm's backreaction is uncontrolled in the rows where the well depth exceeds ρ_Φ. P01 v1.0 is a regression test, not an experiment",
+  "label": "ANALYTICALLY_DERIVED"
+ }
+}

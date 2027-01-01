@@ -1,0 +1,31 @@
+{
+  "D_operatoru": "D_munu' = (1/2)(nabla_mu nabla'_nu + nabla_nu nabla'_mu) - (1/2) g_munu' (nabla_alpha nabla'^alpha + m^2) + xi (g_munu' Box - nabla_mu nabla_nu + G_munu)",
+  "anomali": {
+    "dS_iz": "-H^4/(240 pi^2)",
+    "dS_rho": "-H^4/(960 pi^2)",
+    "katsayi": "a2/(16 pi^2)",
+    "sema": "SEMA-BAGIMSIZ"
+  },
+  "emt": {
+    "iz_EOM_ile": "36*xi**2*phi(t)**2*Derivative(a(t), (t, 2))/a(t) + 36*xi**2*phi(t)**2*Derivative(a(t), t)**2/a(t)**2 + 6*xi*m2(t)*phi(t)**2 - 6*xi*Derivative(phi(t), t)**2 - 6*xi*phi(t)**2*Derivative(a(t), (t, 2))/a(t) - 6*xi*phi(t)**2*Derivative(a(t), t)**2/a(t)**2 - 2*m2(t)*phi(t)**2 + Derivative(phi(t), t)**2",
+    "iz_kimligi": "T = (6xi-1)[-phidot^2 + xi R phi^2] + (6xi-2) m^2 phi^2",
+    "konformal_limit": "m=0, xi=1/6 -> iz = 0 (DOGRULANDI)",
+    "p": "(-2*xi*((2*a(t)*Derivative(a(t), (t, 2)) + Derivative(a(t), t)**2)*phi(t)**2 + 2*(phi(t)*Derivative(phi(t), (t, 2)) + Derivative(phi(t), t)**2)*a(t)**2 + 4*a(t)*phi(t)*Derivative(a(t), t)*Derivative(phi(t), t)) + (-m2(t)*phi(t)**2 + Derivative(phi(t), t)**2)*a(t)**2)/(2*a(t)**2)",
+    "rho": "(6*xi*(2*a(t)*Derivative(phi(t), t) + phi(t)*Derivative(a(t), t))*phi(t)*Derivative(a(t), t) + (m2(t)*phi(t)**2 + Derivative(phi(t), t)**2)*a(t)**2)/(2*a(t)**2)"
+  },
+  "karsi_terim_sinifi": {
+    "Lambda^2 G_munu": "Newton sabiti; sonlu parca SEMAYA BAGLI",
+    "Lambda^4 g_munu": "kozmoloji sabiti; sonlu parca SEMAYA BAGLI",
+    "ln Lambda * a1": "R g_munu / G_munu; iz anomali ile FIXLENIR",
+    "ln Lambda * a2": "Weyl^2 / Euler / BoxR; anomali katsayilari (SEMA-BAGIMSIZ)",
+    "m^2 ln Lambda g_munu": "kutle karsi-terimi; <psi^2>_ren ile iliskili"
+  },
+  "korunum": {
+    "sabit_kutle": "rhodot + 3H(rho+p) = 0 TAM saglandi (C19)",
+    "yorum": "Sabit kutlede korunum, EMT'nin varyasyondan dogru turetildiginin KANITIDIR. Zaman bagimli kutlede kalan terim Phi-psi aktarim kaynagidir (S6).",
+    "zaman_bagimli_kutle": "kalinti = phi(t)**2*Derivative(m2(t), t)/2"
+  },
+  "nabla_i_nabla_i_uyari": "nabla_i nabla_i phi^2 = -2 a^2 H phi phidot (baglanti terimi); sifir alinirsa korunum BOZULUR.",
+  "schema": "ptum.q66/v1.0",
+  "uyari": "Yerel Hadamard katsayilarinin dogrulanmasi TAM stres-enerji hesabi DEGILDIR: W (kuyruk) ve karsi-terimlerin sonlu parcalari olmadan <T_munu>_ren belirlenemez."
+}

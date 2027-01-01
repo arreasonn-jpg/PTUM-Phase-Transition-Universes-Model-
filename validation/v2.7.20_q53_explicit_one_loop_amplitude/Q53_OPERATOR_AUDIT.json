@@ -1,0 +1,155 @@
+{
+  "A1": {
+    "canonical_source": "main.tex'te YOK. Kanonik kaynak: Q50.1 physically_independent listesi (validation/v2.7.17_.../Q50_1_REDUCTION.json)",
+    "chirality": "fermiyon icermez: kirallik yapisi tanimsiz",
+    "coefficient_stated": false,
+    "cp_structure": "(H^dag H)^2 CP-cift; operatorun CP'si tamamen CP(psi)'ye baglidir. CP(psi) metinde TANIMLI DEGIL -> eksik girdi.",
+    "dimension_lagrangian_term": 4,
+    "dimension_note": "Yapi boyutu 5; 1/Lambda ile Lagrangian terimi boyut 4. Kanonik Lagrangian'da 4-Higgs psi operatoru YOKTUR; en yakin terim lambda_H (H^dag H)^2 (main.tex:2250) ve g_{psiH} psi^2 H^dag H (main.tex:2141).",
+    "dimension_source": "Q50.1 Q50_1_OPERATOR_SPACE.json dim5_candidates[0].dimension = 5",
+    "dimension_structure": 5,
+    "fields": [
+      "psi",
+      "H",
+      "H^dagger",
+      "H",
+      "H^dagger"
+    ],
+    "flavour": {
+      "conditional": false,
+      "matrix": "yok (flavour-singlet)",
+      "shape_stated": false,
+      "texture_stated": false,
+      "values_stated": false
+    },
+    "gauge_representation": {
+      "psi": "SM gauge singlet",
+      "su2": [
+        "(H^\\dagger H)^2 = ((H^\\dagger H))^2 singlet",
+        "singlet"
+      ],
+      "su3": [
+        "Higgs ve psi renksiz -> 1",
+        "singlet"
+      ],
+      "u1": [
+        "Y(H)+Y(H^dagger)=0, iki kez -> 0",
+        "singlet"
+      ]
+    },
+    "hermitian_conjugate": "kendisi (gercek katsayi varsayimiyla Hermitik)",
+    "id": "A1",
+    "is_in_canonical_lagrangian": false,
+    "latex_full": "\\frac{c_{A1}}{\\Lambda}\\,\\psi\\,(H^\\dagger H)^2",
+    "latex_structure": "\\psi\\,(H^\\dagger H)^2",
+    "lorentz_structure": "skaler; turev YOK; gamma yapisi YOK",
+    "n_fermion_fields": 0,
+    "n_psi": 1,
+    "psi_parity": "odd (Q50.1 z2_parity = odd)",
+    "vertex_matrix_direct": null,
+    "vertex_matrix_hc": null,
+    "z2_odd": true
+  },
+  "F_d": {
+    "canonical_source": "main.tex:2149-2155 (O_SM tanimi ve L_psiSM^(5) = -(psi/Lambda) O_SM)",
+    "chirality": "sol-elli Q_L (P_L alan) ve sag-elli d_R; Qbar_L = Qbar P_R oldugu icin vertex matrisi P_R'dir. Qbar_L gamma5 d_R = 0 -> dim-5 seviyesinde pseudoskalar bilesen YOKTUR.",
+    "cp_structure": "C_d karmasik flavour matrisi; c^S/c^P ayrimi YALNIZCA vev sonrasi L ve R elli terimler birlesince ortaya cikar (main.tex:2160-2173).",
+    "dimension_lagrangian_term": 4,
+    "dimension_note": "'Boyut-5' etiketi psi O_SM yapisinin boyutudur; LAGRANGIAN terimi 1/Lambda ile boyut 4'tur. Iki ifade de kanonik metinle uyumludur.",
+    "dimension_source": "main.tex:2345-2360: [psi]=1, [O_SM]=4, [Lambda]=1 -> [U_Y]=4",
+    "dimension_structure": 5,
+    "fields": [
+      "psi",
+      "Qbar_L",
+      "H",
+      "d_R"
+    ],
+    "flavour": {
+      "conditional": true,
+      "matrix": "C_d",
+      "shape_inferred_from": "Y_d 3x3 karmasik (main.tex:2260) - yapisal benzerlik",
+      "shape_stated": false,
+      "texture_stated": false,
+      "values_stated": false
+    },
+    "gauge_representation": {
+      "psi": "SM gauge singlet (main.tex:2146)",
+      "su2": [
+        "Q_L: 2, H: 2 -> epsilon_{alpha beta} Qbar_L^alpha H^beta = 1",
+        "singlet"
+      ],
+      "su3": [
+        "Q_L: 3, d_R: 3bar -> 3bar x 3 = 1 (delta^{a}{}_{b})",
+        "singlet"
+      ],
+      "u1": [
+        "Y(Q_L)=1/6, Y(H)=1/2, Y(d_R)=-1/3: -1/6+1/2-1/3 = 0",
+        "singlet"
+      ]
+    },
+    "hermitian_conjugate": "\\frac{\\psi}{\\Lambda}\\,\\bar d_R H^\\dagger C_d^\\dagger Q_L",
+    "id": "F_d",
+    "is_in_canonical_lagrangian": true,
+    "latex_full": "-\\frac{\\psi}{\\Lambda}\\left(\\bar Q_L C_d H d_R\\right)+\\mathrm{h.c.}",
+    "latex_structure": "\\psi\\,\\bar Q_L C_d H d_R",
+    "lorentz_structure": "skaler: Qbar_L (P_R) ... (P_R) d_R; turev YOK",
+    "n_fermion_fields": 2,
+    "n_psi": 1,
+    "psi_parity": "odd (main.tex:2181-2184)",
+    "vertex_matrix_direct": "P_R",
+    "vertex_matrix_hc": "P_L",
+    "z2_odd": true
+  },
+  "canonical_status_difference": {
+    "A1_is_canonical": false,
+    "F_d_is_canonical": true,
+    "statement": "F_d kanonik Lagrangian'da VARDIR (U_Y); A1 YOKTUR - Q50.1'in fiziksel bazindan gelen aday bir operatorudur. A1'in katsayisi kanonik olarak SIFIR DEGIL, TANIMSIZDIR."
+  },
+  "chirality_check": {
+    "A1": "fermiyon yok",
+    "F_d": "iki fermiyon alani (P_R matrisi); gamma5 YOK",
+    "chirality_mismatch": true,
+    "consequence": "F_d'nin iki fermiyon bacagi kapatilmadan A1'in 4-Higgs dis alan yapisina ulasilamaz; kapatma icin Yukawa vertex'leri gerekir."
+  },
+  "dimension_check": {
+    "equal_lagrangian_dimension": true,
+    "equal_structure_dimension": true,
+    "lagrangian_dims": [
+      4,
+      4
+    ],
+    "note": "Ikisi de yapi olarak boyut 5, Lagrangian terimi olarak boyut 4. Q51'in 'dim 5 / dim_no_psi 4' kaydi bu konvansiyonla tutarlidir.",
+    "structure_dims": [
+      5,
+      5
+    ]
+  },
+  "evidence_level": "CANONICAL_SOURCE_ANCHORED",
+  "gauge_check": {
+    "A1_singlet": true,
+    "F_d_singlet": true,
+    "both_singlets": true,
+    "explicit_indices": {
+      "su2": "\\epsilon_{\\alpha\\beta}\\bar Q_L^{\\alpha}H^{\\beta}:\\ \\epsilon_{12}=+1",
+      "su3": "\\bar q^{a}(T)_{ab}q^{b}:\\ \\delta^{a}{}_{b} izi -> 1",
+      "u1": "-1/6+1/2-1/3=0"
+    }
+  },
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "lorentz_check": {
+    "A1": "skaler",
+    "F_d": "skaler",
+    "both_scalar": true,
+    "note": "Iki operator de turev ve gamma yapisi tasimaz."
+  },
+  "open_inputs": [
+    "C_f boyutu/flavour yapisi",
+    "C_f/Y_f degerleri",
+    "CP(psi)",
+    "psi-paritesinin tam/kirik olmasi",
+    "Lambda degeri",
+    "operator renormalizasyon recetesi"
+  ],
+  "purpose": "Iki operatorun kaynaklardan bagimsiz dogrulanmasi: alan icerigi, boyut, gauge indisleri, Lorentz/kirallik yapisi, flavour ve CP.",
+  "schema": "ptum.q53/v1.0"
+}

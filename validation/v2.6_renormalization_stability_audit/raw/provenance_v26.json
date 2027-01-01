@@ -1,0 +1,164 @@
+{
+ "schema": "ptum.renormalization_stability_audit.provenance/v2.6",
+ "generated_utc": "2026-12-26T22:24:41Z",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "git": {
+  "head": "cdbbc96cd837f785fdd0f539d32e1bdca46cdc3b",
+  "remote_head": "cdbbc96cd837f785fdd0f539d32e1bdca46cdc3b",
+  "branch": "arena/df1d29e2-ptum-phase-transition-universe",
+  "head_matches_remote": true,
+  "working_tree_clean": false,
+  "dirty_paths": [
+   "?? ptum_v26_lib.py",
+   "?? ptum_v26_verify.py"
+  ],
+  "checkout_disagreement_detected": false,
+  "note": "the canonical history is the remote branch. When the two differ, the workspace is backed up and reset to the remote tip before any scientific file is touched"
+ },
+ "pull_requests": {
+  "pr37": {
+   "headRefOid": "cdbbc96cd837f785fdd0f539d32e1bdca46cdc3b",
+   "isDraft": true,
+   "number": 37,
+   "state": "OPEN",
+   "title": "UV convergence closure, solver robustness & evidence reconciliation v2.1 (no gate status change)"
+  },
+  "pr36": {
+   "headRefOid": "2ee8bcc10726df1ca7d98490ab3c70c626f434b1",
+   "isDraft": false,
+   "number": 36,
+   "state": "OPEN",
+   "title": "Gate-5 Stage-3 executed (45/45) + Stage-2 regeneration verified equivalent"
+  },
+  "pr37_head_matches_checkout": true,
+  "pr36_state": "OPEN",
+  "pr37_state": "OPEN",
+  "pr37_draft": true
+ },
+ "ci": {
+  "runs": [
+   {
+    "conclusion": "success",
+    "createdAt": "2026-12-26T22:07:33Z",
+    "databaseId": 52015763856,
+    "headSha": "cdbbc96cd837f785fdd0f539d32e1bdca46cdc3b",
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "createdAt": "2026-12-26T00:14:39Z",
+    "databaseId": 51869380950,
+    "headSha": "081fadcd3570c6c04e190236e53a8d4b2482ad96",
+    "status": "completed"
+   },
+   {
+    "conclusion": "failure",
+    "createdAt": "2026-12-25T23:58:15Z",
+    "databaseId": 51867562858,
+    "headSha": "5d280e835784b92436505cabaa14d5d136a11d96",
+    "status": "completed"
+   }
+  ],
+  "latest_on_head": {
+   "conclusion": "success",
+   "createdAt": "2026-12-26T22:07:33Z",
+   "databaseId": 52015763856,
+   "headSha": "cdbbc96cd837f785fdd0f539d32e1bdca46cdc3b",
+   "status": "completed"
+  },
+  "latest_head_matches_checkout": true
+ },
+ "package_integrity": {
+  "v2.1": {
+   "package": "v2.1",
+   "root": "validation/v2.1_uv_solver_reconciliation",
+   "manifest": "SHA256_MANIFEST_v2.1.txt",
+   "manifest_present": true,
+   "files_checked": 36,
+   "mismatches": [],
+   "manifest_digest_of_hashes": null,
+   "digest_prefix_ok": null,
+   "untouched": true
+  },
+  "v2.2": {
+   "package": "v2.2",
+   "root": "validation/v2.2_uv_divergence_attribution",
+   "manifest": "SHA256_MANIFEST_v2.2.json",
+   "manifest_present": true,
+   "files_checked": 16,
+   "mismatches": [],
+   "manifest_digest_of_hashes": "8680509ecdcd1c017b7c33d0742d9d10b2267b31217fac974988cc111739f376",
+   "digest_prefix_ok": true,
+   "untouched": true,
+   "declared_file_count": 16
+  },
+  "v2.3": {
+   "package": "v2.3",
+   "root": "validation/v2.3_hadamard_asymptotic_observable",
+   "manifest": "SHA256_MANIFEST_v2.3.json",
+   "manifest_present": true,
+   "files_checked": 10,
+   "mismatches": [],
+   "manifest_digest_of_hashes": "9231e299d48ef5febbb437c13bdd1eb118105a06cd80ba8f3c31c84022d7331b",
+   "digest_prefix_ok": true,
+   "untouched": true,
+   "declared_file_count": 10
+  },
+  "v2.4": {
+   "package": "v2.4",
+   "root": "validation/v2.4_hadamard_taylor_certification",
+   "manifest": "SHA256_MANIFEST_v2.4.json",
+   "manifest_present": true,
+   "files_checked": 14,
+   "mismatches": [],
+   "manifest_digest_of_hashes": "a5cd4bc56c0ac67a3bb1953d4063a882a49cdbafab995dda1434074b66a799a2",
+   "digest_prefix_ok": true,
+   "untouched": true,
+   "declared_file_count": 14
+  },
+  "v2.5": {
+   "package": "v2.5",
+   "root": "validation/v2.5_local_quantum_observables",
+   "manifest": "SHA256_MANIFEST_v2.5.json",
+   "manifest_present": true,
+   "files_checked": 12,
+   "mismatches": [],
+   "manifest_digest_of_hashes": "d0fdeb95bf15e0ac66a9784d88ba952a72a6a702b922dbf9eecfd5fa8ca65006",
+   "digest_prefix_ok": true,
+   "untouched": true,
+   "declared_file_count": 12
+  }
+ },
+ "all_packages_untouched": true,
+ "v25_tracking": {
+  "declared_files": 12,
+  "tracked": 13,
+  "missing_from_git": [],
+  "extra_in_git": [],
+  "all_tracked": true
+ },
+ "recipe": {
+  "source_checks": {
+   "order0_subtracted_everywhere": true,
+   "higher_order_only_inside_the_window": true,
+   "threshold_applied_per_mode": true,
+   "window_documented_in_the_caller": true,
+   "v26_reimplements_the_recipe_independently": true
+  },
+  "test_coverage": {
+   "test_of_the_switch_shape": true,
+   "test_that_mode_data_applies_the_switch": false,
+   "test_that_the_order0_piece_is_subtracted_at_all_k": false
+  },
+  "recipe_matches_documentation": true,
+  "gap_found": true,
+  "gap_reading": "the recipe is in the source and every v2.5 caller uses it, but no v2.5 test asserts that the window is applied inside `mode_data`. A reader who only ran the suite could not tell. v2.6 adds that test in its own module and does not touch v2.5"
+ }
+}

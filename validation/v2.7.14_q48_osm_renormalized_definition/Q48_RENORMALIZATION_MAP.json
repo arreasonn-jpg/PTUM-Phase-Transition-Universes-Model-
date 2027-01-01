@@ -1,0 +1,164 @@
+{
+ "anomalous_dimension": {
+  "status": "MISSING_INPUT",
+  "symbol": "gamma_O",
+  "why": "hicbir ilmek hesabi metinde yok (main.tex:2448)"
+ },
+ "canonical_dimension": 4,
+ "conclusion": "Formal operator tanimi (Level A) tamdir; RENORMALIZE operator tanimi (Level B) EKSIKTIR: Z_O, Z_Oi, gamma_O, sema ve mu O_SM icin tanimli degildir.",
+ "generated_utc": "2026-12-29T14:35:17Z",
+ "level": "B",
+ "level_B_status": "EKSIK",
+ "n_missing": 9,
+ "n_requirements": 12,
+ "n_satisfied": 3,
+ "operator_basis_counting": {
+  "additional_basis_elements": [
+   "toplam turevler",
+   "EOM ile yok olan (redundant) kombinasyonlar",
+   "U_{SM,Y} (ayni monom yapisi, farkli katsayi)"
+  ],
+  "assumptions": [
+   "3 fermiyon nesli (main.tex:2196)",
+   "sag-elli notrino yok",
+   "C matrisinin boyutu VARSAYILMADI (flavor-duzeyi sayim)"
+  ],
+  "computed_in_text": false,
+  "n_complex_flavor_operators": 27,
+  "statement": "boyut-4, gauge-singlet, fermiyon-bilineer x Higgs yapisindaki operatorler: 3 nesil icin 3 tur x 3x3 flavor = 27 karmasik operator (h.c. Hermitiklik ile dahil)"
+ },
+ "purpose": "kuantum bilesik operator O_SM'in renormalizasyon haritasi",
+ "renormalization_formula": {
+  "general_form": "[O_SM]_R(mu) = Z_O(mu) O_SM^bare + sum_i Z_Oi(mu) O_i^bare",
+  "no_numeric_assignment": {
+   "Z_O": false,
+   "Z_Oi": false,
+   "gamma_O": false
+  },
+  "requires": [
+   "operator bazisi (boyut 4, ayni kuantum sayilari)",
+   "karisim matrisi Z_Oi",
+   "anormal boyut gamma_O",
+   "sema ve mu secimi",
+   "EOM-redundant operatorlerin bazdan cikarilmasi"
+  ],
+  "usable_in_this_package": false,
+  "why": "uygun operator bazisi, karisim yapisi ve Z katsayilari metinde YOKTUR; ifade bu nedenle YALNIZCA formal bir gereksinim olarak yazilir, sayisal/analitik olarak DOLDURULMAZ"
+ },
+ "requirements": [
+  {
+   "consequence": "boyut-4 bilesik operator; ayni boyut ve ayni kuantum sayilarina sahip tum operatorlerle karisabilir (boyut-5 DEGIL)",
+   "id": "R01",
+   "item": "kanonik boyut",
+   "missing": false,
+   "source": "main.tex:2356",
+   "status": "BELIRLENMIS",
+   "value": "[O_SM] = 4"
+  },
+  {
+   "consequence": "O_SM icin mu tanimi YOK",
+   "id": "R02",
+   "item": "renormalizasyon olcegi mu",
+   "missing": true,
+   "source": "main.tex:341",
+   "status": "KISMI",
+   "value": "yalnizca skaler CW potansiyeli icin mu_R = O(E_th) secilir"
+  },
+  {
+   "consequence": "fermiyonik bilesik operator icin sema beyani YOK",
+   "id": "R03",
+   "item": "sema secimi",
+   "missing": true,
+   "source": "main.tex:341",
+   "status": "KISMI",
+   "value": "MS-bar (c_i = 3/2) YALNIZCA skaler CW potansiyelinde kullanilir"
+  },
+  {
+   "consequence": "Z_O carpani bu faktorlerden etkilenir; hicbiri verilmemistir",
+   "id": "R04",
+   "item": "dalga fonksiyonu renormalizasyonu (fermiyon, Higgs, psi)",
+   "missing": true,
+   "source": "main.tex:2448, 5757",
+   "status": "YOK",
+   "value": "Z_psi, Z_H, Z_f hesaplanmamis"
+  },
+  {
+   "consequence": "Y_f ve C_f ayni monomial yapisini paylastigi icin birlikte kosmasi gerekir",
+   "id": "R05",
+   "item": "Yukawa parametresi renormalizasyonu",
+   "missing": true,
+   "source": "main.tex:2255",
+   "status": "YOK",
+   "value": "Y_f kosmasi verilmemis"
+  },
+  {
+   "consequence": "renormalize operator [O_SM]_R tanimlanamaz",
+   "id": "R06",
+   "item": "Z_O (carpan) ve Z_Oi (karisim) matrisi",
+   "missing": true,
+   "source": "main.tex:1288",
+   "status": "YOK",
+   "value": "TANIMSIZ"
+  },
+  {
+   "consequence": "mu bagimliligi (kosma) bilinmiyor",
+   "id": "R07",
+   "item": "anormal boyut gamma_O",
+   "missing": true,
+   "source": "main.tex:5757",
+   "status": "YOK",
+   "value": "hesaplanmamis"
+  },
+  {
+   "consequence": "EOM ile iliskili operatorlerin bazdan dusulmesi icin sistematik bir aciklama YOKTUR; karisim hesabinda bu baz secimi gerekir",
+   "id": "R08",
+   "item": "EOM-redundant operatorler",
+   "missing": true,
+   "source": "main.tex:2444",
+   "status": "KISMI",
+   "value": "metin YALNIZCA bir yerde EOM indirgemesine deginir (off-shell iz; -g^{mu nu} U_SM,Y yeniden eklenmez)"
+  },
+  {
+   "consequence": "Hermitik bazda Z matrisi Hermitik kisitla baglidir",
+   "id": "R09",
+   "item": "Hermitiklik",
+   "missing": false,
+   "source": "main.tex:2149",
+   "status": "BELIRLENMIS",
+   "value": "O_SM h.c. dahil -> Hermitik"
+  },
+  {
+   "consequence": "karisim yalnizca gauge-singlet operatorlerle olabilir",
+   "id": "R10",
+   "item": "gauge-invariance",
+   "missing": false,
+   "source": "main.tex:2145, 2201",
+   "status": "BELIRLENMIS",
+   "value": "her monomial SM gauge singleti; psi singlet"
+  },
+  {
+   "consequence": "tek-ilmek dahi hesaplanmamis",
+   "id": "R11",
+   "item": "sayac-terim (counterterm) yapisi",
+   "missing": true,
+   "source": "main.tex:5757",
+   "status": "YOK",
+   "value": "Z_O = 1 + delta Z_O ifadesi ve delta Z_O yok"
+  },
+  {
+   "consequence": "operatorun kendisi icin subtraction kurali tanimli degil",
+   "id": "R12",
+   "item": "vakuum (sabit) cikarmasi",
+   "missing": true,
+   "source": "main.tex:1299",
+   "status": "KISMI",
+   "value": "termal ifadede 'Subtracting the zero-temperature vacuum condensate'"
+  }
+ ],
+ "schema": "ptum.q48/v1.0",
+ "scheme": {
+  "for_O_SM": "MISSING_INPUT",
+  "source": "main.tex:341",
+  "used_in_text": "MS-bar (yalnizca skaler CW)"
+ }
+}

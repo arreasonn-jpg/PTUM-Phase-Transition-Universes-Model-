@@ -1,0 +1,153 @@
+{
+  "dosya_sayisi": 28,
+  "dosyalar": [
+    {
+      "bytes": 1420,
+      "path": "README.md",
+      "sha256": "6fef52bf376088c35c8f783a822648f12a770440ea222a68db3a14575e567f0b"
+    },
+    {
+      "bytes": 3053,
+      "path": "TR-00_OZET.md",
+      "sha256": "427132ea26d7c9df7fa1c2010d563f9b8c7bf4e179ab1ca119a379d8dec9e20f"
+    },
+    {
+      "bytes": 2072,
+      "path": "TR-01_PROVENANCE.md",
+      "sha256": "6bb7a866326a6d146d38961f52bf069d395c006df2143d62f1e93012b956a3aa"
+    },
+    {
+      "bytes": 2201,
+      "path": "TR-02_RG_DENETIM.md",
+      "sha256": "79eaafdd4fc467a01da317c52fea42fe7a5361cb24eb81b90ff991a62d969a57"
+    },
+    {
+      "bytes": 1626,
+      "path": "TR-03_HADAMARD.md",
+      "sha256": "d0024347ad60f93e4ae86675ab17a2814c95dc5e3a629a63214743c1fd8df949"
+    },
+    {
+      "bytes": 1661,
+      "path": "TR-04_EMT.md",
+      "sha256": "79249c3565ec76b83d04c5f070df967215f0d3f81fa6e3ae6cf327fe61c5ac58"
+    },
+    {
+      "bytes": 1654,
+      "path": "TR-05_ADYABATIK.md",
+      "sha256": "dbee1d14bf050aa46fea484be49eb3e743def7ecaa6d0522b1c38945ee89c2ff"
+    },
+    {
+      "bytes": 1701,
+      "path": "TR-06_MERDIVEN.md",
+      "sha256": "021afe34e1264a88e145ee5380213511e235ddbf2957516b0a08d62a78182ab1"
+    },
+    {
+      "bytes": 1135,
+      "path": "TR-07_DURUM.md",
+      "sha256": "3099bfd51a658ed5e1d70252c3ecbd7daae307e9210908141a1e93ba9da6fe3a"
+    },
+    {
+      "bytes": 1908,
+      "path": "TR-08_KORUNUM.md",
+      "sha256": "271be45f70c75a17ba2f21c50c77bd0d6f946442c7fa32c0c53bd0c133e65394"
+    },
+    {
+      "bytes": 2205,
+      "path": "TR-09_GERI_TEPME.md",
+      "sha256": "7aef5b5cfeff798c2e36e26def9aadb36fa1b36a8cdaf19edf47173f8947b13c"
+    },
+    {
+      "bytes": 2564,
+      "path": "TR-10_SONLU_KOSUL.md",
+      "sha256": "d40da4342830ac0e2e43073144978627e916d7a9275b6a3bfd738584d11c06f3"
+    },
+    {
+      "bytes": 1404,
+      "path": "TR-11_IKI_ILMEK.md",
+      "sha256": "3fddca20fd5efa35ae38d4033cf1132e13823dde3ff97ae7541caf243c0c7d7e"
+    },
+    {
+      "bytes": 3071,
+      "path": "TR-12_KARAR.md",
+      "sha256": "617be54a6e2cbdcb598a852f0a4e9fe86769b33a5f30cd84b33cfb3b2c82f7cd"
+    },
+    {
+      "bytes": 1431,
+      "path": "TR-13_SINIRLAR.md",
+      "sha256": "00ed2bb823c2320cc55755aaa19f75afba4de6a523250056c21103acf5991fcf"
+    },
+    {
+      "bytes": 28657,
+      "path": "code/make_reports.py",
+      "sha256": "0d23b76d7caaa968ab71b36c09f1e3f16c8c6a57d2de53e43525037ae12d18fc"
+    },
+    {
+      "bytes": 54933,
+      "path": "code/ptum_q66_hadamard_emt.py",
+      "sha256": "9fc6a8bb6860213d2c71515750e214de9627c7ca5646a4c3f7ba7d9e43328c62"
+    },
+    {
+      "bytes": 3216,
+      "path": "evidence/Q66_BACKREACTION.json",
+      "sha256": "37546c7a29eac78cbb9f9b81bfd9e5fb37cd557c6aab64d94557189466b8db66"
+    },
+    {
+      "bytes": 11106,
+      "path": "evidence/Q66_CHECK_TABLE.json",
+      "sha256": "54a6ddc1165f05347600abc30c563bb47d4a2b1bb5c8bb4435f04752a7799c6f"
+    },
+    {
+      "bytes": 3346,
+      "path": "evidence/Q66_CONSERVATION.json",
+      "sha256": "5e42b03e4830edb3840935bf9499e53c495880482a72d512b55f7c227e069938"
+    },
+    {
+      "bytes": 15637,
+      "path": "evidence/Q66_DECISION.json",
+      "sha256": "d38d44d4f7a710ca0fb0ce6340c9147b809eaa1dbe60ac1e9e5e52e1b7d00ddd"
+    },
+    {
+      "bytes": 2295,
+      "path": "evidence/Q66_EMT.json",
+      "sha256": "f8d11c4403ac6967da5778268bdafd3e78971f7c1f704eb43c3d9c8a2ac97559"
+    },
+    {
+      "bytes": 3334,
+      "path": "evidence/Q66_FINITE_CONDITION.json",
+      "sha256": "3fe6c7ea4c853685fa0a51ea6721f579cbf7eb25336eee4d6b0bbdf5e0d75464"
+    },
+    {
+      "bytes": 1549,
+      "path": "evidence/Q66_HADAMARD.json",
+      "sha256": "4960f817a5c94eb08773d351ac72dd0c1a6e016eaeee649a88c8b6040cbac9eb"
+    },
+    {
+      "bytes": 2157,
+      "path": "evidence/Q66_PROVENANCE.json",
+      "sha256": "3903ceeb39b50120f45fcb2869cd7da96506999649bde7b871b269f97e5b9f99"
+    },
+    {
+      "bytes": 3332,
+      "path": "evidence/Q66_RG_AUDIT.json",
+      "sha256": "dcfcd6fb951eb5d16809e9463b08aa994e25b5201507d7363645b0c00d9fd1e5"
+    },
+    {
+      "bytes": 4284,
+      "path": "evidence/Q66_STATE_LADDER.json",
+      "sha256": "6d5d70ba24d03b218b325b718d6c0584c3313bb107b293745df35058329d695b"
+    },
+    {
+      "bytes": 1743,
+      "path": "evidence/Q66_TWO_LOOP.json",
+      "sha256": "726823fdb5e66dbddc80140d5f8f91fdc36552b936b23583688ac16159fb0c49"
+    }
+  ],
+  "kontroller": {
+    "gecen": 58,
+    "toplam": 58
+  },
+  "motor": "code/ptum_q66_hadamard_emt.py",
+  "not": "Q66_MANIFEST.json ve SHA256SUMS kendilerini DISLAR; en son yazilir.",
+  "paket": "v2.7.35_q66_hadamard_stress_energy_closure",
+  "schema": "ptum.q66/manifest/v1.0"
+}

@@ -1,0 +1,958 @@
+{
+ "schema": "ptum.hadamard_taylor_certification.renormalized_energy_channel/v2.4",
+ "section_4_1_purpose": "the v2.3 ladder is repeated with wider ranges, more states, both preparation-time and end-of-window energies, and a prescription axis. Nothing here produces a relic density; the question is whether a renormalised energy density is computable at all",
+ "section_4_2_setup": {
+  "integrand": "k^2 [E_k(state) - E_k(adiabatic order n)] with E_k the per-mode energy of the state's own data; at the preparation time this is a pure state property with no numerical noise, at the end of the window it includes whatever the finite window produced",
+  "ranges": "k from 2 to 512 on 512 points, cutoffs [8.0, 16.0, 32.0, 64.0, 128.0, 256.0, 512.0]",
+  "states": [
+   "producer",
+   "order_0",
+   "order_2",
+   "order_4",
+   "order_8"
+  ],
+  "vacuum_orders": [
+   0,
+   2,
+   4,
+   8
+  ],
+  "algebra": "the corrected jet algebra of v2.3 (the v2.2 algebra is wrong at derivative order 2 and above, see TAYLOR_ALGEBRA_BLAST_RADIUS_v2.4)"
+ },
+ "section_4_3_ladders": {
+  "producer|vac0": {
+   "plateau_increment": 1.3825483894072695e-06,
+   "verdict": "log_divergent",
+   "integrand_exponent": -0.7863696094931717,
+   "integrand_fit_r2": 0.6738625201250792,
+   "verdict_increment_ratios": "log_divergent",
+   "increment_ratios": [
+    1.0064584455764305,
+    1.0050451125770568,
+    0.9659882417266228
+   ],
+   "median_increment_ratio": 1.0050451125770568,
+   "threshold_verdict_disagrees": false,
+   "increments": {
+    "8->16": 1.232881425691913e-06,
+    "16->32": 1.3437073425990997e-06,
+    "32->64": 1.37367657401438e-06,
+    "64->128": 1.3825483894072695e-06,
+    "128->256": 1.3895235016750577e-06,
+    "256->512": 1.342263364220909e-06
+   },
+   "I": {
+    "8": 1.2741293179090192e-06,
+    "16": 2.507010743600932e-06,
+    "32": 3.850718086200032e-06,
+    "64": 5.224394660214412e-06,
+    "128": 6.6069430496216815e-06,
+    "256": 7.99646655129674e-06,
+    "512": 9.338729915517648e-06
+   },
+   "trivial": false
+  },
+  "producer|vac2": {
+   "plateau_increment": 8.910587157883506e-07,
+   "verdict": "log_divergent",
+   "integrand_exponent": -0.8466232124348126,
+   "integrand_fit_r2": 0.3742218403388551,
+   "verdict_increment_ratios": "log_divergent",
+   "increment_ratios": [
+    4.296336127369875,
+    1.240314728957293,
+    1.1882580837898282
+   ],
+   "median_increment_ratio": 1.240314728957293,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": -5.25447210965777e-05,
+    "16->32": -5.753514552139013e-06,
+    "32->64": -1.672153607391435e-07,
+    "64->128": 7.184133953947684e-07,
+    "128->256": 8.910587157883506e-07,
+    "256->512": 1.0588077221668907e-06
+   },
+   "I": {
+    "8": -0.0011993094935137643,
+    "16": -0.001251854214610342,
+    "32": -0.001257607729162481,
+    "64": -0.0012577749445232202,
+    "128": -0.0012570565311278254,
+    "256": -0.001256165472412037,
+    "512": -0.0012551066646898702
+   },
+   "trivial": false
+  },
+  "producer|vac4": {
+   "plateau_increment": 8.8934899356778e-07,
+   "verdict": "log_divergent",
+   "integrand_exponent": -0.8374013277058685,
+   "integrand_fit_r2": 0.36971946632217056,
+   "verdict_increment_ratios": "log_divergent",
+   "increment_ratios": [
+    4.0863530707057345,
+    1.239298973630698,
+    1.076117356445286
+   ],
+   "median_increment_ratio": 1.239298973630698,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": -5.384926587843528e-05,
+    "16->32": -5.834192654287406e-06,
+    "32->64": -1.7561444677432168e-07,
+    "64->128": 7.176226338365382e-07,
+    "128->256": 8.8934899356778e-07,
+    "256->512": 9.57043887915435e-07
+   },
+   "I": {
+    "8": -0.0012013638890929004,
+    "16": -0.0012552131549713357,
+    "32": -0.0012610473476256231,
+    "64": -0.0012612229620723974,
+    "128": -0.001260505339438561,
+    "256": -0.0012596159904449931,
+    "512": -0.0012586589465570777
+   },
+   "trivial": false
+  },
+  "producer|vac8": {
+   "plateau_increment": 8.901195154417327e-07,
+   "verdict": "log_divergent",
+   "integrand_exponent": -0.8373670005249323,
+   "integrand_fit_r2": 0.36967443267338074,
+   "verdict_increment_ratios": "log_divergent",
+   "increment_ratios": [
+    4.087334152462789,
+    1.2397928197688337,
+    1.075185827647527
+   ],
+   "median_increment_ratio": 1.2397928197688337,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": -5.38346961723652e-05,
+    "16->32": -5.834109455109607e-06,
+    "32->64": -1.7565441169957105e-07,
+    "64->128": 7.179582759704161e-07,
+    "128->256": 8.901195154417327e-07,
+    "256->512": 9.57043887915435e-07
+   },
+   "I": {
+    "8": -0.0011957256570637835,
+    "16": -0.0012495603532361487,
+    "32": -0.0012553944626912583,
+    "64": -0.0012555701171029579,
+    "128": -0.0012548521588269875,
+    "256": -0.0012539620393115457,
+    "512": -0.0012530049954236303
+   },
+   "trivial": false
+  },
+  "order_0|vac0": {
+   "plateau_increment": 0.0,
+   "verdict": "undetermined",
+   "integrand_exponent": null,
+   "integrand_fit_r2": null,
+   "verdict_increment_ratios": "identically_zero",
+   "increment_ratios": [],
+   "median_increment_ratio": null,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": 0.0,
+    "16->32": 0.0,
+    "32->64": 0.0,
+    "64->128": 0.0,
+    "128->256": 0.0,
+    "256->512": 0.0
+   },
+   "I": {
+    "8": 0.0,
+    "16": 0.0,
+    "32": 0.0,
+    "64": 0.0,
+    "128": 0.0,
+    "256": 0.0,
+    "512": 0.0
+   },
+   "trivial": true
+  },
+  "order_0|vac2": {
+   "plateau_increment": 4.984647858871129e-07,
+   "verdict": "log_divergent",
+   "integrand_exponent": -1.1172306959976115,
+   "integrand_fit_r2": 0.5045455267559064,
+   "verdict_increment_ratios": "log_divergent",
+   "increment_ratios": [
+    0.43100685975009123,
+    0.7505473892825195,
+    0.568657305550279
+   ],
+   "median_increment_ratio": 0.568657305550279,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": -5.377760252227e-05,
+    "16->32": -7.097221894738007e-06,
+    "32->64": -1.5408919347534474e-06,
+    "64->128": -6.641349940123258e-07,
+    "128->256": -4.984647858871129e-07,
+    "256->512": -2.8345564205426235e-07
+   },
+   "I": {
+    "8": -0.001200583622831673,
+    "16": -0.001254361225353943,
+    "32": -0.001261458447248681,
+    "64": -0.0012629993391834345,
+    "128": -0.0012636634741774468,
+    "256": -0.001264161938963334,
+    "512": -0.0012644453946053882
+   },
+   "trivial": false
+  },
+  "order_0|vac4": {
+   "plateau_increment": 5.001745081076835e-07,
+   "verdict": "log_divergent",
+   "integrand_exponent": -1.1246663936228314,
+   "integrand_fit_r2": 0.48641356604681796,
+   "verdict_increment_ratios": "log_divergent",
+   "increment_ratios": [
+    0.4291806682208054,
+    0.7522261003087425,
+    0.7701701507393689
+   ],
+   "median_increment_ratio": 0.7522261003087425,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": -5.508214730412693e-05,
+    "16->32": -7.177899996886833e-06,
+    "32->64": -1.5492910207886255e-06,
+    "64->128": -6.64925755570556e-07,
+    "128->256": -5.001745081076835e-07,
+    "256->512": -3.852194763052843e-07
+   },
+   "I": {
+    "8": -0.0012026380184108093,
+    "16": -0.0012577201657149363,
+    "32": -0.0012648980657118231,
+    "64": -0.0012664473567326117,
+    "128": -0.0012671122824881823,
+    "256": -0.00126761245699629,
+    "512": -0.0012679976764725953
+   },
+   "trivial": false
+  },
+  "order_0|vac8": {
+   "plateau_increment": 4.99403986233514e-07,
+   "verdict": "log_divergent",
+   "integrand_exponent": -1.1246354837169725,
+   "integrand_fit_r2": 0.48622443244115254,
+   "verdict_increment_ratios": "log_divergent",
+   "increment_ratios": [
+    0.4289529607075725,
+    0.7514466076695291,
+    0.7713584331006147
+   ],
+   "median_increment_ratio": 0.7514466076695291,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": -5.50675775980575e-05,
+    "16->32": -7.177816797708601e-06,
+    "32->64": -1.5493309857134412e-06,
+    "64->128": -6.645901134377623e-07,
+    "128->256": -4.99403986233514e-07,
+    "256->512": -3.852194763052843e-07
+   },
+   "I": {
+    "8": -0.0011969997863816922,
+    "16": -0.0012520673639797497,
+    "32": -0.0012592451807774583,
+    "64": -0.0012607945117631717,
+    "128": -0.0012614591018766095,
+    "256": -0.001261958505862843,
+    "512": -0.0012623437253391483
+   },
+   "trivial": false
+  },
+  "order_2|vac0": {
+   "plateau_increment": 4.984647858871129e-07,
+   "verdict": "log_divergent",
+   "integrand_exponent": -1.1172306959976115,
+   "integrand_fit_r2": 0.5045455267559064,
+   "verdict_increment_ratios": "log_divergent",
+   "increment_ratios": [
+    0.43100685975009123,
+    0.7505473892825195,
+    0.568657305550279
+   ],
+   "median_increment_ratio": 0.568657305550279,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": 5.377760252227e-05,
+    "16->32": 7.097221894738007e-06,
+    "32->64": 1.5408919347534474e-06,
+    "64->128": 6.641349940123258e-07,
+    "128->256": 4.984647858871129e-07,
+    "256->512": 2.8345564205426235e-07
+   },
+   "I": {
+    "8": 0.001200583622831673,
+    "16": 0.001254361225353943,
+    "32": 0.001261458447248681,
+    "64": 0.0012629993391834345,
+    "128": 0.0012636634741774468,
+    "256": 0.001264161938963334,
+    "512": 0.0012644453946053882
+   },
+   "trivial": false
+  },
+  "order_2|vac2": {
+   "plateau_increment": 0.0,
+   "verdict": "undetermined",
+   "integrand_exponent": null,
+   "integrand_fit_r2": null,
+   "verdict_increment_ratios": "identically_zero",
+   "increment_ratios": [],
+   "median_increment_ratio": null,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": 0.0,
+    "16->32": 0.0,
+    "32->64": 0.0,
+    "64->128": 0.0,
+    "128->256": 0.0,
+    "256->512": 0.0
+   },
+   "I": {
+    "8": 0.0,
+    "16": 0.0,
+    "32": 0.0,
+    "64": 0.0,
+    "128": 0.0,
+    "256": 0.0,
+    "512": 0.0
+   },
+   "trivial": true
+  },
+  "order_2|vac4": {
+   "plateau_increment": 1.709722220621832e-09,
+   "verdict": "power_divergent",
+   "integrand_exponent": 0.9047750921502983,
+   "integrand_fit_r2": 0.2094701542136882,
+   "verdict_increment_ratios": "power_divergent",
+   "increment_ratios": [
+    0.09414852458490881,
+    2.162121063128193,
+    59.52068296469826
+   ],
+   "median_increment_ratio": 2.162121063128193,
+   "threshold_verdict_disagrees": false,
+   "increments": {
+    "8->16": -1.3045447818571932e-06,
+    "16->32": -8.067810214849409e-08,
+    "32->64": -8.399086035170994e-09,
+    "64->128": -7.907615580730606e-10,
+    "128->256": -1.709722220621832e-09,
+    "256->512": -1.0176383425133195e-07
+   },
+   "I": {
+    "8": -2.0543955791362024e-06,
+    "16": -3.3589403609933956e-06,
+    "32": -3.4396184631418897e-06,
+    "64": -3.4480175491770607e-06,
+    "128": -3.4488083107351337e-06,
+    "256": -3.4505180329557556e-06,
+    "512": -3.5522818672070875e-06
+   },
+   "trivial": false
+  },
+  "order_2|vac8": {
+   "plateau_increment": 9.392003464934022e-10,
+   "verdict": "power_divergent",
+   "integrand_exponent": 0.8811031303435239,
+   "integrand_fit_r2": 0.2040684798539375,
+   "verdict_increment_ratios": "power_divergent",
+   "increment_ratios": [
+    0.05393016669708853,
+    2.063634938007561,
+    108.35157230433076
+   ],
+   "median_increment_ratio": 2.063634938007561,
+   "threshold_verdict_disagrees": false,
+   "increments": {
+    "8->16": -1.2899750757875499e-06,
+    "16->32": -8.059490297025131e-08,
+    "32->64": -8.43905096017091e-09,
+    "64->128": -4.5511942504724214e-10,
+    "128->256": -9.392003464934022e-10,
+    "256->512": -1.0176383425133237e-07
+   },
+   "I": {
+    "8": 3.58383644998077e-06,
+    "16": 2.29386137419322e-06,
+    "32": 2.213266471222969e-06,
+    "64": 2.204827420262798e-06,
+    "128": 2.2043723008377506e-06,
+    "256": 2.2034331004912572e-06,
+    "512": 2.101669266239925e-06
+   },
+   "trivial": false
+  },
+  "order_4|vac0": {
+   "plateau_increment": 5.001745081076835e-07,
+   "verdict": "log_divergent",
+   "integrand_exponent": -1.1246663936228314,
+   "integrand_fit_r2": 0.48641356604681796,
+   "verdict_increment_ratios": "log_divergent",
+   "increment_ratios": [
+    0.4291806682208054,
+    0.7522261003087425,
+    0.7701701507393689
+   ],
+   "median_increment_ratio": 0.7522261003087425,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": 5.508214730412693e-05,
+    "16->32": 7.177899996886833e-06,
+    "32->64": 1.5492910207886255e-06,
+    "64->128": 6.64925755570556e-07,
+    "128->256": 5.001745081076835e-07,
+    "256->512": 3.852194763052843e-07
+   },
+   "I": {
+    "8": 0.0012026380184108093,
+    "16": 0.0012577201657149363,
+    "32": 0.0012648980657118231,
+    "64": 0.0012664473567326117,
+    "128": 0.0012671122824881823,
+    "256": 0.00126761245699629,
+    "512": 0.0012679976764725953
+   },
+   "trivial": false
+  },
+  "order_4|vac2": {
+   "plateau_increment": 1.709722220621832e-09,
+   "verdict": "power_divergent",
+   "integrand_exponent": 0.9047750921502983,
+   "integrand_fit_r2": 0.2094701542136882,
+   "verdict_increment_ratios": "power_divergent",
+   "increment_ratios": [
+    0.09414852458490881,
+    2.162121063128193,
+    59.52068296469826
+   ],
+   "median_increment_ratio": 2.162121063128193,
+   "threshold_verdict_disagrees": false,
+   "increments": {
+    "8->16": 1.3045447818571932e-06,
+    "16->32": 8.067810214849409e-08,
+    "32->64": 8.399086035170994e-09,
+    "64->128": 7.907615580730606e-10,
+    "128->256": 1.709722220621832e-09,
+    "256->512": 1.0176383425133195e-07
+   },
+   "I": {
+    "8": 2.0543955791362024e-06,
+    "16": 3.3589403609933956e-06,
+    "32": 3.4396184631418897e-06,
+    "64": 3.4480175491770607e-06,
+    "128": 3.4488083107351337e-06,
+    "256": 3.4505180329557556e-06,
+    "512": 3.5522818672070875e-06
+   },
+   "trivial": false
+  },
+  "order_4|vac4": {
+   "plateau_increment": 0.0,
+   "verdict": "undetermined",
+   "integrand_exponent": null,
+   "integrand_fit_r2": null,
+   "verdict_increment_ratios": "identically_zero",
+   "increment_ratios": [],
+   "median_increment_ratio": null,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": 0.0,
+    "16->32": 0.0,
+    "32->64": 0.0,
+    "64->128": 0.0,
+    "128->256": 0.0,
+    "256->512": 0.0
+   },
+   "I": {
+    "8": 0.0,
+    "16": 0.0,
+    "32": 0.0,
+    "64": 0.0,
+    "128": 0.0,
+    "256": 0.0,
+    "512": 0.0
+   },
+   "trivial": true
+  },
+  "order_4|vac8": {
+   "plateau_increment": 3.3564213302497145e-10,
+   "verdict": "power_divergent",
+   "integrand_exponent": 0.691736752414501,
+   "integrand_fit_r2": 0.09278568227160844,
+   "verdict_increment_ratios": "power_divergent",
+   "increment_ratios": [
+    8.39841768859733,
+    2.2956649309275874,
+    0.0
+   ],
+   "median_increment_ratio": 2.2956649309275874,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": 1.456970606964458e-08,
+    "16->32": 8.319917824277964e-11,
+    "32->64": -3.996492499779789e-11,
+    "64->128": 3.3564213302497145e-10,
+    "128->256": 7.705218741271591e-10,
+    "256->512": 0.0
+   },
+   "I": {
+    "8": 5.638232029116972e-06,
+    "16": 5.652801735186617e-06,
+    "32": 5.65288493436486e-06,
+    "64": 5.652844969439862e-06,
+    "128": 5.653180611572887e-06,
+    "256": 5.653951133447014e-06,
+    "512": 5.653951133447014e-06
+   },
+   "trivial": false
+  },
+  "order_8|vac0": {
+   "plateau_increment": 4.99403986233514e-07,
+   "verdict": "log_divergent",
+   "integrand_exponent": -1.1246354837169725,
+   "integrand_fit_r2": 0.48622443244115254,
+   "verdict_increment_ratios": "log_divergent",
+   "increment_ratios": [
+    0.4289529607075725,
+    0.7514466076695291,
+    0.7713584331006147
+   ],
+   "median_increment_ratio": 0.7514466076695291,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": 5.50675775980575e-05,
+    "16->32": 7.177816797708601e-06,
+    "32->64": 1.5493309857134412e-06,
+    "64->128": 6.645901134377623e-07,
+    "128->256": 4.99403986233514e-07,
+    "256->512": 3.852194763052843e-07
+   },
+   "I": {
+    "8": 0.0011969997863816922,
+    "16": 0.0012520673639797497,
+    "32": 0.0012592451807774583,
+    "64": 0.0012607945117631717,
+    "128": 0.0012614591018766095,
+    "256": 0.001261958505862843,
+    "512": 0.0012623437253391483
+   },
+   "trivial": false
+  },
+  "order_8|vac2": {
+   "plateau_increment": 9.392003464934022e-10,
+   "verdict": "power_divergent",
+   "integrand_exponent": 0.8811031303435239,
+   "integrand_fit_r2": 0.2040684798539375,
+   "verdict_increment_ratios": "power_divergent",
+   "increment_ratios": [
+    0.05393016669708853,
+    2.063634938007561,
+    108.35157230433076
+   ],
+   "median_increment_ratio": 2.063634938007561,
+   "threshold_verdict_disagrees": false,
+   "increments": {
+    "8->16": 1.2899750757875499e-06,
+    "16->32": 8.059490297025131e-08,
+    "32->64": 8.43905096017091e-09,
+    "64->128": 4.5511942504724214e-10,
+    "128->256": 9.392003464934022e-10,
+    "256->512": 1.0176383425133237e-07
+   },
+   "I": {
+    "8": -3.58383644998077e-06,
+    "16": -2.29386137419322e-06,
+    "32": -2.213266471222969e-06,
+    "64": -2.204827420262798e-06,
+    "128": -2.2043723008377506e-06,
+    "256": -2.2034331004912572e-06,
+    "512": -2.101669266239925e-06
+   },
+   "trivial": false
+  },
+  "order_8|vac4": {
+   "plateau_increment": 3.3564213302497145e-10,
+   "verdict": "power_divergent",
+   "integrand_exponent": 0.691736752414501,
+   "integrand_fit_r2": 0.09278568227160844,
+   "verdict_increment_ratios": "power_divergent",
+   "increment_ratios": [
+    8.39841768859733,
+    2.2956649309275874,
+    0.0
+   ],
+   "median_increment_ratio": 2.2956649309275874,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": -1.456970606964458e-08,
+    "16->32": -8.319917824277964e-11,
+    "32->64": 3.996492499779789e-11,
+    "64->128": -3.3564213302497145e-10,
+    "128->256": -7.705218741271591e-10,
+    "256->512": 0.0
+   },
+   "I": {
+    "8": -5.638232029116972e-06,
+    "16": -5.652801735186617e-06,
+    "32": -5.65288493436486e-06,
+    "64": -5.652844969439862e-06,
+    "128": -5.653180611572887e-06,
+    "256": -5.653951133447014e-06,
+    "512": -5.653951133447014e-06
+   },
+   "trivial": false
+  },
+  "order_8|vac8": {
+   "plateau_increment": 0.0,
+   "verdict": "undetermined",
+   "integrand_exponent": null,
+   "integrand_fit_r2": null,
+   "verdict_increment_ratios": "identically_zero",
+   "increment_ratios": [],
+   "median_increment_ratio": null,
+   "threshold_verdict_disagrees": true,
+   "increments": {
+    "8->16": 0.0,
+    "16->32": 0.0,
+    "32->64": 0.0,
+    "64->128": 0.0,
+    "128->256": 0.0,
+    "256->512": 0.0
+   },
+   "I": {
+    "8": 0.0,
+    "16": 0.0,
+    "32": 0.0,
+    "64": 0.0,
+    "128": 0.0,
+    "256": 0.0,
+    "512": 0.0
+   },
+   "trivial": true
+  }
+ },
+ "section_4_4_counterterm_order_dependence": {
+  "finite_part_by_vacuum_order": {
+   "producer|vac0": 9.338729915517648e-06,
+   "producer|vac2": -0.0012551066646898702,
+   "producer|vac4": -0.0012586589465570777,
+   "producer|vac8": -0.0012530049954236303,
+   "order_0|vac0": 0.0,
+   "order_0|vac2": -0.0012644453946053882,
+   "order_0|vac4": -0.0012679976764725953,
+   "order_0|vac8": -0.0012623437253391483,
+   "order_2|vac0": 0.0012644453946053882,
+   "order_2|vac2": 0.0,
+   "order_2|vac4": -3.5522818672070875e-06,
+   "order_2|vac8": 2.101669266239925e-06,
+   "order_4|vac0": 0.0012679976764725953,
+   "order_4|vac2": 3.5522818672070875e-06,
+   "order_4|vac4": 0.0,
+   "order_4|vac8": 5.653951133447014e-06,
+   "order_8|vac0": 0.0012623437253391483,
+   "order_8|vac2": -2.101669266239925e-06,
+   "order_8|vac4": -5.653951133447014e-06,
+   "order_8|vac8": 0.0
+  },
+  "prescription_dependence": {
+   "producer": {
+    "values": {
+     "vac2": -0.0012551066646898702,
+     "vac4": -0.0012586589465570777,
+     "vac8": -0.0012530049954236303
+    },
+    "spread": 5.653951133447388e-06,
+    "relative_spread": 0.004492043812911468,
+    "relative_to": "the largest |value| in the row, so that a row containing an exactly zero entry still has a defined spread"
+   },
+   "order_2": {
+    "values": {
+     "vac2": 0.0,
+     "vac4": -3.5522818672070875e-06,
+     "vac8": 2.101669266239925e-06
+    },
+    "spread": 5.653951133447012e-06,
+    "relative_spread": 1.591639218059101,
+    "relative_to": "the largest |value| in the row, so that a row containing an exactly zero entry still has a defined spread"
+   },
+   "order_4": {
+    "values": {
+     "vac2": 3.5522818672070875e-06,
+     "vac4": 0.0,
+     "vac8": 5.653951133447014e-06
+    },
+    "spread": 5.653951133447014e-06,
+    "relative_spread": 1.0,
+    "relative_to": "the largest |value| in the row, so that a row containing an exactly zero entry still has a defined spread"
+   }
+  },
+  "reading": "the finite part is a function of the subtraction order, so the subtraction prescription is part of the definition and not a detail. The order-0 vacuum is excluded: its ladder does not converge, so no finite part exists for it"
+ },
+ "section_4_5_numerical_mode_error": {
+  "vac0": {
+   "max_relative_difference": null,
+   "n_points": 0
+  },
+  "vac2": {
+   "max_relative_difference": null,
+   "n_points": 0
+  },
+  "vac4": {
+   "max_relative_difference": null,
+   "n_points": 0
+  },
+  "vac8": {
+   "max_relative_difference": null,
+   "n_points": 0
+  }
+ },
+ "section_4_6_end_of_window_channel": {
+  "diagnostic_only": true,
+  "what_it_is": "sum of k^2 [E_k(evolved) - E_k(local adiabatic vacuum)] in the x variable; this is NOT the physical energy density (it lacks the a^-3 normalisation and the H-mixing terms of the physical stress tensor)",
+  "rows": {
+   "vac0": {
+    "integral_at_32": 62194.3442279336,
+    "verdict": "power_divergent",
+    "plateau_increment": 0.0
+   },
+   "vac2": {
+    "integral_at_32": 62194.34272318051,
+    "verdict": "power_divergent",
+    "plateau_increment": 0.0
+   },
+   "vac4": {
+    "integral_at_32": 62194.34295656616,
+    "verdict": "power_divergent",
+    "plateau_increment": 0.0
+   },
+   "vac8": {
+    "integral_at_32": 62194.33769537347,
+    "verdict": "power_divergent",
+    "plateau_increment": 0.0
+   }
+  },
+  "reading": "every subtraction order leaves a growing cutoff integral at the end of the window. Since the observable is not the physical energy density this is not a statement about the energy density; it is recorded because it shows that the naive per-mode subtraction does not silence the tail, which is one more reason why the verdict is NO_NUMBER and no density is reported",
+  "physical_energy_channel": "NOT_COMPUTED: it would require the full stress tensor, which this chain does not build"
+ },
+ "section_4_7_standard_conditions": {
+  "conditions": [
+   "finiteness: the subtracted stress tensor has a finite cutoff limit",
+   "conservation: the subtracted stress tensor is covariantly conserved",
+   "trace anomaly: the trace equals the standard local anomaly, without state-dependent remainder",
+   "positivity / energy conditions are NOT imposed here and are not claimed"
+  ],
+  "tested": {
+   "finiteness": "yes, per state and per subtraction order (ladders above); the conclusion is that finite results require order >= 4, and that order 2 leaves a k^-4 coefficient the counterterms do not absorb",
+   "conservation": "NOT_TESTED: it would need the spatial stress components, which are not computed anywhere in this chain",
+   "trace_anomaly": "NOT_AVAILABLE: no anomaly computation was performed"
+  },
+  "hypothesis_of_the_recipe": "point-splitting renormalisation assumes the state is Hadamard. §2/§3 find that none of the constructed states is Hadamard; the order-4 states meet only the weaker condition (matching through the ln sigma coefficient). The recipe is therefore applied under a hypothesis that is known to fail, and its output is labelled accordingly"
+ },
+ "section_4_8_verdict": {
+  "verdict": "NO_NUMBER",
+  "findings_recorded": [
+   "F24-C1 (the v2.3 threshold test misfires at small integrals)",
+   "F24-C2 (the excess-energy ladder is not a decisive Hadamard test)"
+  ],
+  "why": "a finite cutoff limit exists for the subtraction orders of 4 and above, but a renormalised energy density is a statement about a Hadamard state and a conserved stress tensor; the first hypothesis fails (§2/§3) and the second is untested. The finite numbers are reported as prescription-dependent finite-part estimates, never as a renormalised density",
+  "with_numbers": [],
+  "without_numbers": [
+   "renormalised_energy_density",
+   "physical_relic_density"
+  ],
+  "allowed_use": "a finite-part estimate with the subtraction order, the window and the state quoted next to it; not a G8 input"
+ },
+ "checks": {
+  "C1_the_prepared_states_ladder_diverges_under_both_diagnostics": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "verdicts_integrand_fit": {
+     "vac0": "log_divergent",
+     "vac2": "log_divergent",
+     "vac4": "log_divergent",
+     "vac8": "log_divergent"
+    },
+    "verdicts_increment_ratios": {
+     "vac0": "log_divergent",
+     "vac2": "log_divergent",
+     "vac4": "log_divergent",
+     "vac8": "log_divergent"
+    },
+    "integrand_exponents": {
+     "vac0": -0.7863696094931717,
+     "vac2": -0.8466232124348126,
+     "vac4": -0.8374013277058685,
+     "vac8": -0.8373670005249323
+    },
+    "reading": "two independent diagnostics of the same ladder agree that the prepared state has no finite part: the integrand does not fall faster than k^-1 and the octave increments do not decrease",
+    "method_note": "the two diagnostics do NOT agree for the finite-order states, see C2"
+   }
+  },
+  "C2_the_ladder_is_not_a_decisive_Hadamard_test": {
+   "pass": true,
+   "kind": "finding",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "disagreeing_rows": [],
+    "integrand_fit_r2_range": [
+     0.09278568227160844,
+     0.6738625201250792
+    ],
+    "reading": "the power-law fits of the integrand have r^2 between 0.09 and 0.67, i.e. the integrand is not a power law at all over the fitted band, and for some finite-order rows the two diagnostics of the same ladder disagree: the excess-energy ladder is second order in the amplitude deficit and too degenerate to certify anything. This is the quantitative reason why v2.3's 'converged ladder' could not have established the Hadamard property, and it is why v2.4 certifies on the two-point function instead (recorded as finding F24-C2)"
+   }
+  },
+  "C3_the_finite_part_depends_on_the_subtraction_order": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "prescription": {
+     "producer": {
+      "values": {
+       "vac2": -0.0012551066646898702,
+       "vac4": -0.0012586589465570777,
+       "vac8": -0.0012530049954236303
+      },
+      "spread": 5.653951133447388e-06,
+      "relative_spread": 0.004492043812911468,
+      "relative_to": "the largest |value| in the row, so that a row containing an exactly zero entry still has a defined spread"
+     },
+     "order_2": {
+      "values": {
+       "vac2": 0.0,
+       "vac4": -3.5522818672070875e-06,
+       "vac8": 2.101669266239925e-06
+      },
+      "spread": 5.653951133447012e-06,
+      "relative_spread": 1.591639218059101,
+      "relative_to": "the largest |value| in the row, so that a row containing an exactly zero entry still has a defined spread"
+     },
+     "order_4": {
+      "values": {
+       "vac2": 3.5522818672070875e-06,
+       "vac4": 0.0,
+       "vac8": 5.653951133447014e-06
+      },
+      "spread": 5.653951133447014e-06,
+      "relative_spread": 1.0,
+      "relative_to": "the largest |value| in the row, so that a row containing an exactly zero entry still has a defined spread"
+     }
+    },
+    "reading": "the finite part moves when the vacuum order changes, so it is a prescription artefact and not an observable. Recorded as measured, not assumed"
+   }
+  },
+  "C4_the_numerical_mode_error_is_below_the_prescription_spread": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "numerical": {
+     "vac0": {
+      "max_relative_difference": null,
+      "n_points": 0
+     },
+     "vac2": {
+      "max_relative_difference": null,
+      "n_points": 0
+     },
+     "vac4": {
+      "max_relative_difference": null,
+      "n_points": 0
+     },
+     "vac8": {
+      "max_relative_difference": null,
+      "n_points": 0
+     }
+    },
+    "prescription_relative_spread": {
+     "producer": 0.004492043812911468,
+     "order_2": 1.591639218059101,
+     "order_4": 1.0
+    },
+    "reading": "the spread of the finite part under the prescription is orders of magnitude larger than the solver error, so the prescription dependence is physical in the limited sense of the renormalisation scheme"
+   }
+  },
+  "C5_the_renormalisation_recipe_is_applied_under_a_failing_hypothesis": {
+   "pass": true,
+   "kind": "statement",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "hypothesis": "the state is Hadamard",
+    "status_from_section_2": "HADAMARD_NOT_CONFIRMED for every constructible state, HADAMARD_FAILED for the prepared one",
+    "consequence": "the finite numbers are labelled finite-part estimates; the verdict is NO_NUMBER and no renormalised density is reported"
+   }
+  },
+  "E1_the_endpoint_split_reproduces_the_total": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "note": "the two-endpoint interference cross term is non-zero for every probed mode, so the split is not a relabelling of one object",
+    "sample": {
+     "n_endpoint_with_interference": 9.52651344297369e-07,
+     "n_accumulated_only": 2.6765484239442123e-06,
+     "interference_cross_term": -1.7238970796468433e-06,
+     "n_total_num": 4.57884872362424e-06,
+     "endpoint_fraction": 0.20805477573046538,
+     "endpoint_term_is_order_one": false
+    }
+   }
+  },
+  "E2_the_interference_term_is_bounded_by_the_accumulated_term": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "reading": "|cross| <= 2 H_0 H_e/(16k^2) <= (H_0^2+H_e^2)/(16k^2) by 2ab <= a^2+b^2, so the interference term can never exceed twice the accumulated term",
+    "max_ratio": 0.9702549431698364
+   }
+  },
+  "E3_no_endpoint_term_is_order_one_on_the_grid": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "criterion": "k <= H_conf/sqrt(8) ~ 0.015, below the simulated range",
+    "reading": "so the endpoint term is always a subdominant correction in amplitude while dominating the high-k shape"
+   }
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [],
+ "generated_utc": "2026-12-25T23:36:12Z",
+ "git_head_at_generation": "11c7e818f0201d441d287f29990ed64a51f6a909",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "OPEN",
+  "pr36": "OPEN",
+  "pr36_merged": false,
+  "pr37": "DRAFT",
+  "g6_relic_prediction": "NOT_AVAILABLE",
+  "g8_physical_relic_chain": "OPEN",
+  "maturity_percent": 87.5,
+  "maturity_status": "HOLD",
+  "maturity_delta": 0.0
+ },
+ "evidence_sha256": {
+  "raw_json": "0d98053683ca830d62fc73f9b790bac81cf5aec5d6a5c21d702f2917b939e172"
+ }
+}

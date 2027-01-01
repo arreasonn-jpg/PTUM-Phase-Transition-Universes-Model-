@@ -1,0 +1,534 @@
+{
+ "absence_all_zero": true,
+ "absence_note": "main.tex'te 'fermion number', 'Noether', 'Grassmann', 'anomalous dimension', 'operator mixing', 'mixing matrix', 'Z_{ij}' ve 'CP' komutu HIC gecmiyor. Q50.1/Q51'in dayandigi 'fermiyon sayisi mod 2' ifadesi kanonik metinde BULUNMAZ; bu, R7 denetiminin gerekcesini olusturur.",
+ "absence_scan": [
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "fermion number"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "lepton number"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "baryon number"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "Noether"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "Grassmann"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "anomalous dimension"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "evanescent"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "NDR"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "Feynman gauge"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "gauge fixing"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "Z_{ij}"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "operator mixing"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "mixing matrix"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "naive dimensional"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\mathrm{CP}"
+  }
+ ],
+ "all_tokens_ok": true,
+ "decisive_anchor": {
+  "kind": "psi_equation_of_motion",
+  "line": 2096,
+  "why": "psi denklemi -O_SM/Lambda terimini icerir: fermiyonik operator psi'yi kaynaklar, yani iki sektor DINAMIK OLARAK BAGIMSIZ DEGILDIR. Bu bir EOM/esik ilisksidir, ADM elemani degildir."
+ },
+ "entries": [
+  {
+   "file": "main.tex",
+   "id": "Q52-S01",
+   "kind": "gauge_group",
+   "line": 2193,
+   "required_tokens": [
+    "SU(3)_c\\times SU(2)_L\\times U(1)_Y",
+    "Q_{\\rm em}=T_3+Y"
+   ],
+   "span": [
+    2193,
+    2196
+   ],
+   "text": "We take the gauge group to be\n\\(\\mathcal G_{\\rm SM}=SU(3)_c\\times SU(2)_L\\times U(1)_Y\\),\nwith electric charge normalized as \\(Q_{\\rm em}=T_3+Y\\), three\nfermion generations, and no right-handed neutrino in the minimal",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S02",
+   "kind": "three_generations",
+   "line": 2196,
+   "required_tokens": [
+    "three",
+    "fermion generations"
+   ],
+   "span": [
+    2195,
+    2197
+   ],
+   "text": "with electric charge normalized as \\(Q_{\\rm em}=T_3+Y\\), three\nfermion generations, and no right-handed neutrino in the minimal\nfield content. The representations are",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S03",
+   "kind": "fermion_representations",
+   "line": 2201,
+   "required_tokens": [
+    "L_L & \\mathbf 1 & \\mathbf 2 & -1/2",
+    "e_R & \\mathbf 1 & \\mathbf 1 & -1"
+   ],
+   "span": [
+    2201,
+    2209
+   ],
+   "text": "Q_L & \\mathbf 3 & \\mathbf 2 & 1/6\\\\\nu_R & \\mathbf 3 & \\mathbf 1 & 2/3\\\\\nd_R & \\mathbf 3 & \\mathbf 1 & -1/3\\\\\nL_L & \\mathbf 1 & \\mathbf 2 & -1/2\\\\\ne_R & \\mathbf 1 & \\mathbf 1 & -1\\\\\nH   & \\mathbf 1 & \\mathbf 2 & 1/2\n\\end{array}\n\\label{eq:sm_representations}\n\\end{equation}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S04",
+   "kind": "psi_equation_of_motion",
+   "line": 2096,
+   "required_tokens": [
+    "m_\\psi^2",
+    "\\lambda_\\psi\\psi^3",
+    "g_{\\psi H}\\psi H^\\dagger H",
+    "\\frac{\\mathcal O_{\\rm SM}}{\\Lambda}=0"
+   ],
+   "span": [
+    2094,
+    2104
+   ],
+   "text": "\\(U_{\\rm tot,Y}=U_{{\\rm SM},Y}+U_Y\\), the \\(\\psi\\) equation is\n\\begin{equation}\n\\Box\\psi\n-m_\\psi^2\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi\n-\\lambda_\\psi\\psi^3\n-g_{\\psi H}\\psi H^\\dagger H\n-\\frac{\\mathcal O_{\\rm SM}}{\\Lambda}=0.\n\\label{eq:psi_full_reheating_eom}\n\\end{equation}\nThe Higgs equation, treating \\(H\\) and \\(H^\\dagger\\) as independent\nvariables, is",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S05",
+   "kind": "higgs_equation",
+   "line": 2103,
+   "required_tokens": [
+    "independent",
+    "H^\\dagger"
+   ],
+   "span": [
+    2102,
+    2111
+   ],
+   "text": "\\end{equation}\nThe Higgs equation, treating \\(H\\) and \\(H^\\dagger\\) as independent\nvariables, is\n\\begin{equation}\nD_\\mu D^\\mu H\n-\\frac{\\partial}{\\partial H^\\dagger}\n\\left(V_H+U_{{\\rm SM},Y}+U_Y+U_{\\psi H}\\right)=0,\n\\label{eq:higgs_full_reheating_eom}\n\\end{equation}\nor, for the displayed Higgs potential,",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S06",
+   "kind": "psi_sm_operator",
+   "line": 2149,
+   "required_tokens": [
+    "\\bar Q_L C_d H d_R",
+    "\\bar Q_L C_u\\widetilde H u_R",
+    "\\bar L_L C_e H e_R",
+    "\\mathrm{h.c.}"
+   ],
+   "span": [
+    2149,
+    2154
+   ],
+   "text": "\\mathcal{O}_{\\rm SM}={}&\n\\bar Q_L C_d H d_R\n+\\bar Q_L C_u\\widetilde H u_R\n+\\bar L_L C_e H e_R+\\mathrm{h.c.},\n\\\\\n\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S07",
+   "kind": "psi_sm_lagrangian",
+   "line": 2154,
+   "required_tokens": [
+    "\\psi",
+    "\\Lambda"
+   ],
+   "span": [
+    2154,
+    2157
+   ],
+   "text": "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}\n={}&-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM},\n\\end{align}\nwhere $C_{u,d,e}$ are dimensionless flavour matrices and",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S08",
+   "kind": "flavour_matrices_C",
+   "line": 2157,
+   "required_tokens": [
+    "dimensionless",
+    "flavour matrices"
+   ],
+   "span": [
+    2157,
+    2159
+   ],
+   "text": "where $C_{u,d,e}$ are dimensionless flavour matrices and\n$\\widetilde H=i\\sigma_2H^*$. After electroweak symmetry breaking,\nin a single-flavour mass basis and for a diagonal coefficient",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S09",
+   "kind": "diagonal_coefficient",
+   "line": 2160,
+   "required_tokens": [
+    "single-flavour mass basis",
+    "diagonal"
+   ],
+   "span": [
+    2158,
+    2164
+   ],
+   "text": "$\\widetilde H=i\\sigma_2H^*$. After electroweak symmetry breaking,\nin a single-flavour mass basis and for a diagonal coefficient\n$C_{f,ii}=c^S_{fi}+i c^P_{fi}$, the interaction is\n\\begin{equation}\n\\begin{aligned}\n\\mathcal{L}_{\\psi f}\n&=-\\psi\\bar f\\left(y^S_{\\psi f}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S10",
+   "kind": "psi_ff_yukawa",
+   "line": 2166,
+   "required_tokens": [
+    "y^P_{\\psi f}",
+    "\\gamma_5"
+   ],
+   "span": [
+    2165,
+    2167
+   ],
+   "text": "+i y^P_{\\psi f}\\gamma_5\\right)f,\\\\\ny^S_{\\psi f}&=\\frac{c^S_{fi}v}{\\sqrt{2}\\Lambda},\\\\\ny^P_{\\psi f}&=\\frac{c^P_{fi}v}{\\sqrt{2}\\Lambda}.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S11",
+   "kind": "cp_even_ensemble",
+   "line": 2171,
+   "required_tokens": [
+    "\\langle\\bar f i\\gamma_5 f\\rangle_T",
+    "ideal-gas"
+   ],
+   "span": [
+    2171,
+    2173
+   ],
+   "text": "In a CP-even equilibrium ensemble the pseudoscalar one-point function\n$\\langle\\bar f i\\gamma_5 f\\rangle_T$ vanishes, so the ideal-gas\nlinear thermal bias uses only $y^S_{\\psi f}$. The shorthand",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S12",
+   "kind": "fermion_operator_odd_in_psi",
+   "line": 2181,
+   "required_tokens": [
+    "generation-universal",
+    "Yukawa",
+    "odd"
+   ],
+   "span": [
+    2181,
+    2184
+   ],
+   "text": "dimension-five fermion operator is odd in $\\psi$ and breaks that\nsymmetry for generation-universal SM charges: the ordinary Yukawa\nterms require each shared fermion-Higgs monomial to be even, whereas\nthe $\\psi$-dressed copy is odd. A generation-dependent assignment",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S13",
+   "kind": "flavour_textures_unspecified",
+   "line": 2185,
+   "required_tokens": [
+    "mixing constraints",
+    "unspecified"
+   ],
+   "span": [
+    2185,
+    2187
+   ],
+   "text": "has not been demonstrated because the flavour matrices and their\nmixing constraints are unspecified. The operator's contribution to\nthe two-vacuum bias and domain-wall evolution must therefore be",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S14",
+   "kind": "z2_explicit_breaking",
+   "line": 1086,
+   "required_tokens": [
+    "\\mathbb{Z}_2",
+    "\\psi\\to-\\psi",
+    "explicitly broken"
+   ],
+   "span": [
+    1086,
+    1090
+   ],
+   "text": "\\item The real-\\(\\psi\\) scalar truncation has a \\(\\mathbb{Z}_2\\)\n      symmetry \\(\\psi\\to-\\psi\\). In the full EFT it is explicitly broken when any\n      \\(C_f\\ne0\\) and the SM fields and fixed couplings are untransformed.\n      A generation-universal \\(\\mathbb{Z}_2\\) assignment cannot preserve\n      both the ordinary SM Yukawa monomials and their \\(\\psi\\)-dressed",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S15",
+   "kind": "z2_spontaneous",
+   "line": 1142,
+   "required_tokens": [
+    "domain-wall",
+    "Z_2"
+   ],
+   "span": [
+    1136,
+    1144
+   ],
+   "text": "\nThere is also a field-content issue that must be kept explicit.\nIn the present truncation $\\psi$ is a real scalar with an even\npotential. When $m_{\\rm eff}^2<0$, its potential has two degenerate\nminima,\n\\[\n\\psi_{\\rm min}=\\pm\\sqrt{-m_{\\rm eff}^2/\\lambda_\\psi},\n\\]\nso the scalar potential by itself has a $Z_2$ domain-wall",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S16",
+   "kind": "dimension_table",
+   "line": 2356,
+   "required_tokens": [
+    "[C_f]",
+    "dimension-five EFT interaction"
+   ],
+   "span": [
+    2348,
+    2358
+   ],
+   "text": "\\([U_Y]=[\\psi]+[\\mathcal O_{\\rm SM}]-[\\Lambda]=4\\).\nThe portal \\(U_{\\psi H}\\), the \\(\\Phi^2\\psi^2\\) interaction,\nand the \\(\\chi^2\\Phi_{\\rm res}^2\\) interaction also have dimension\nfour. The independent parameter dimensions are\n\\([m_\\psi]=[m_\\chi]=[E_{\\rm th}]=[\\Lambda]=[M_{\\rm Pl}]\n=[\\mu_H]=[\\Lambda_{\\rm NP}]=[f_{\\rm res}]=1\\),\n\\([V_0]=[W_0]=4\\),\n\\([\\alpha]=[\\lambda_\\Phi]=[\\lambda_\\psi]=[g_{\\rm DM}]\n=[g_{\\psi H}]=[\\lambda_H]=[Y_f]=[C_f]=[g_s]=[g]=[g']=0\\), and\n\\([\\kappa]=[\\lambda_{\\rm res}]=-2\\), while \\(S_E\\) is dimensionless.\nThus the chiral operator is a dimension-five EFT interaction with",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S17",
+   "kind": "sm_yukawa_potential",
+   "line": 2256,
+   "required_tokens": [
+    "\\bar Q_LY_u\\widetilde H u_R",
+    "\\bar L_LY_eHe_R",
+    "\\mathrm{h.c.}"
+   ],
+   "span": [
+    2256,
+    2261
+   ],
+   "text": "\\bar Q_LY_dHd_R+\\bar Q_LY_u\\widetilde H u_R\n+\\bar L_LY_eHe_R+\\mathrm{h.c.},\n\\label{eq:sm_yukawa_potential}\n\\end{equation}\nwhere \\(Y_{u,d,e}\\) are dimensionless complex \\(3\\times3\\)\nflavour matrices. The curved-spacetime SM matter Lagrangian is",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S18",
+   "kind": "yukawa_3x3",
+   "line": 2260,
+   "required_tokens": [
+    "3\\times3",
+    "flavour matrices"
+   ],
+   "span": [
+    2260,
+    2262
+   ],
+   "text": "where \\(Y_{u,d,e}\\) are dimensionless complex \\(3\\times3\\)\nflavour matrices. The curved-spacetime SM matter Lagrangian is\n\\begin{align}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S19",
+   "kind": "covariant_field_equations",
+   "line": 2092,
+   "required_tokens": [
+    "\\Box\\psi",
+    "U_{\\rm tot,Y}",
+    "U_{{\\rm SM},Y}",
+    "U_Y"
+   ],
+   "span": [
+    2092,
+    2098
+   ],
+   "text": "The corresponding covariant field equations follow by varying the\nsame full action. With\n\\(U_{\\rm tot,Y}=U_{{\\rm SM},Y}+U_Y\\), the \\(\\psi\\) equation is\n\\begin{equation}\n\\Box\\psi\n-m_\\psi^2\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi\n-\\lambda_\\psi\\psi^3",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S20",
+   "kind": "fermion_equation",
+   "line": 2407,
+   "required_tokens": [
+    "\\frac{\\partial U_{\\rm tot,Y}}{\\partial\\bar f}",
+    "independent fermions"
+   ],
+   "span": [
+    2407,
+    2415
+   ],
+   "text": "i\\gamma^\\mu\\mathscr D_\\mu f\n=\\frac{\\partial U_{\\rm tot,Y}}{\\partial\\bar f},\n\\qquad\n-i(\\mathscr D_\\mu\\bar f)\\gamma^\\mu\n=\\frac{\\partial U_{\\rm tot,Y}}{\\partial f}.\n\\end{equation}\nMultiplying these equations by the corresponding chiral fields\nand summing over all independent fermions gives\n\\begin{align}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S21",
+   "kind": "ptum_operator_active",
+   "line": 2402,
+   "required_tokens": [
+    "U_Y=\\psi\\mathcal O_{\\rm SM}/\\Lambda",
+    "full"
+   ],
+   "span": [
+    2402,
+    2406
+   ],
+   "text": "\\(U_{\\rm tot,Y}=U_{{\\rm SM},Y}+U_Y\\). Since the PTUM operator\n\\(U_Y=\\psi\\mathcal O_{\\rm SM}/\\Lambda\\) is active in the full\naction, the fermion equations are those of \\(U_{\\rm tot,Y}\\), not\nof the SM-only action:\n\\begin{equation}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S22",
+   "kind": "higgs_potential",
+   "line": 2250,
+   "required_tokens": [
+    "(H^\\dagger H)^2",
+    "\\lambda_H>0"
+   ],
+   "span": [
+    2250,
+    2252
+   ],
+   "text": "V_H(H)=-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2,\n\\end{equation}\nwith \\(\\mu_H^2>0\\) and \\(\\lambda_H>0\\), and the ordinary SM",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S23",
+   "kind": "curvature_scope",
+   "line": 2212,
+   "required_tokens": [
+    "\\xi_\\varphi",
+    "\\xi_H"
+   ],
+   "span": [
+    2212,
+    2213
+   ],
+   "text": "a complex doublet. We use minimal curvature coupling: no\n\\(\\xi_\\varphi\\varphi^2R\\) or \\(\\xi_H H^\\dagger H R\\) terms are included.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S24",
+   "kind": "scheme_vocab_cw",
+   "line": 318,
+   "required_tokens": [
+    "renormalization scale",
+    "scheme-dependent constant",
+    "\\overline{\\rm MS}"
+   ],
+   "span": [
+    318,
+    323
+   ],
+   "text": "where $n_i$ counts the degrees of freedom (with a minus sign for\nfermions), $\\mu_R$ is the renormalization scale, and $c_i$ is a\nscheme-dependent constant ($c_i = 3/2$ for $\\overline{\\rm MS}$). In\nPTUM, the field-dependent masses arise from the couplings of the fuel\nfield $\\Phi$ to the other sectors:\n",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q52-S25",
+   "kind": "no_eft_inputs_selected",
+   "line": 5857,
+   "required_tokens": [
+    "finite matching conditions",
+    "fermion loops",
+    "selected here"
+   ],
+   "span": [
+    5856,
+    5860
+   ],
+   "text": "$R_E V_{\\rm eff}''(\\Phi)$; replacing those by a finite quartic\ntruncation is not justified by this check. No EFT cutoff, renormalized\nboundary values, finite matching conditions, SM/gauge/fermion loops,\nboundary terms or real-time CTP finite part are selected here.\n",
+   "tokens_ok": true
+  }
+ ],
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "key_lines": {
+  "covariant_field_equations": 2092,
+  "cp_even_ensemble": 2171,
+  "curvature_scope": 2212,
+  "diagonal_coefficient": 2160,
+  "dimension_table": 2356,
+  "fermion_equation": 2407,
+  "fermion_operator_odd_in_psi": 2181,
+  "fermion_representations": 2201,
+  "flavour_matrices_C": 2157,
+  "flavour_textures_unspecified": 2185,
+  "gauge_group": 2193,
+  "higgs_equation": 2103,
+  "higgs_potential": 2250,
+  "no_eft_inputs_selected": 5857,
+  "psi_equation_of_motion": 2096,
+  "psi_ff_yukawa": 2166,
+  "psi_sm_lagrangian": 2154,
+  "psi_sm_operator": 2149,
+  "ptum_operator_active": 2402,
+  "scheme_vocab_cw": 318,
+  "sm_yukawa_potential": 2256,
+  "three_generations": 2196,
+  "yukawa_3x3": 2260,
+  "z2_explicit_breaking": 1086,
+  "z2_spontaneous": 1142
+ },
+ "missing_tokens": [],
+ "n_entries": 25,
+ "purpose": "Q52 kaynak haritasi: psi hareket denklemi (-O_SM/Lambda terimi dahil), Higgs denklemi, O_SM ve C_f, c^S/c^P, psi-paritesi, Z2 dallari, boyut tablosu, sema sozcugunun kapsami",
+ "schema": "ptum.q52/v1.0",
+ "tex_lines": 6319,
+ "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}

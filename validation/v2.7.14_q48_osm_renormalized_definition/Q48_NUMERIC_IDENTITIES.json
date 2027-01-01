@@ -1,0 +1,76 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "id": "N0",
+   "max_abs_diff": 0.0,
+   "name": "gamma5^2 = 1",
+   "tolerance": 1e-12
+  },
+  {
+   "id": "N1",
+   "max_abs_diff": 1.7798229048217483e-15,
+   "name": "(ubar_L C v_R)^dagger = vbar_R C^dagger u_L",
+   "tolerance": 1e-12
+  },
+  {
+   "id": "N2",
+   "max_abs_diff": 2.5121479338940403e-15,
+   "name": "fbar_L C f_R + h.c. = Re C fbar f + i Im C fbar g5 f",
+   "note": "fazladan 2 carpani YOKTUR; normalizasyon metinle tutarli",
+   "tolerance": 1e-12
+  },
+  {
+   "id": "N3",
+   "max_abs_diff": 2.673949165430957e-16,
+   "max_rel_diff": 4.890395597031227e-15,
+   "name": "L_psi f formulu ile C_f = c^S + i c^P ayrisiminin uyumu",
+   "note": "fazla 2 carpani yok; metnin normalizasyonu kendi icinde tutarli",
+   "tolerance": 1e-10,
+   "yP": "c^P v/(sqrt2 Lambda)",
+   "yS": "c^S v/(sqrt2 Lambda)"
+  },
+  {
+   "F_values": {
+    "1": 0.542873833236,
+    "10": 0.018648479308,
+    "2": 1.072293184413,
+    "20": 4.706446e-06,
+    "40": 0.0,
+    "5": 0.504415339765
+   },
+   "id": "N4",
+   "limit_zero_at_z40": true,
+   "name": "Delta_T<fbar f> ~ T^2 * F(m/T); T -> 0 limitinde sifira gider",
+   "note": "vakum (sabit) terimin cikarilmasi T-bagimsiz iraksakligi kaldirir",
+   "peak_z": 2,
+   "tail_decreasing": true,
+   "tolerance": 1e-10,
+   "z_trend": {
+    "1": 0.542873833236,
+    "10": 0.018648479308,
+    "2": 1.072293184413,
+    "20": 4.706446e-06,
+    "40": 0.0,
+    "5": 0.504415339765
+   }
+  },
+  {
+   "U_Y_dim": 4,
+   "coefficient_dim": -1,
+   "expected_U_Y_dim": 4,
+   "expected_coefficient_dim": -1,
+   "id": "N5",
+   "name": "boyut muhasebesi",
+   "note": "C_f boyutsuz oldugu icin katsayi C_f/Lambda boyutu -1",
+   "ok": true
+  }
+ ],
+ "deterministic_seed": 20261225,
+ "failing": [],
+ "generated_utc": "2026-12-29T14:35:17Z",
+ "n_checks": 6,
+ "no_physics_input": "Hicbir kontrol PTUM parametresi, C_f, Lambda veya <O_SM> degeri kullanmaz; yalnizca rastgele spinor/matris kimlikleri ve boyut aritmetigi.",
+ "purpose": "numerik kimlik dogrulamalari (yalnizca matematik; fiziksel parametre icermez)",
+ "schema": "ptum.q48/v1.0"
+}

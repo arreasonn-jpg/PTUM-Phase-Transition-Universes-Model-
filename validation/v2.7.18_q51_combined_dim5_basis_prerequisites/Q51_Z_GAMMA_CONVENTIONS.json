@@ -1,0 +1,61 @@
+{
+ "conventions": {
+  "alternative_consequence": "gamma_alt = -gamma oldugunda RG denklemi dC/dln mu = -(gamma_alt^T C) olarak yazilir; isaret konvansiyona baglidir, fiziksel icerik aynidir",
+  "alternative_convention": "\\gamma_{alt}=-Z^{-1}\\mu dZ/d\\mu",
+  "bare_vs_ren": "O_i^{\\rm bare}=Z_{ij}O_j^{\\rm ren}",
+  "gamma_definition": "\\gamma=Z^{-1}\\mu\\frac{dZ}{d\\mu}",
+  "gamma_index_order": "gamma_ij: i = 'giren' (bare) operator, j = 'cikan' (ren) operator",
+  "rg_equation": "\\frac{dC_j}{d\\ln\\mu}=C_k\\gamma_{kj}=(\\gamma^{T}C)_j",
+  "sign_note": "Iki konvansiyon da kendi icinde tutarlidir; KARISTIRILMAMALIDIR. Bu paket gamma = Z^{-1} mu dZ/dmu konvansiyonunu benimser ve RG denklemini dC/dln mu = gamma^T C olarak yazar.",
+  "wilson_relation": "C_j^{ren}=C_i^{bare}Z_{ij}"
+ },
+ "entries_total_symbolic": {
+  "bosonic": 81,
+  "fermionic": 0,
+  "note": "27x27 = 729 sembolik yuva; hicbiri doldurulmadi"
+ },
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "identity_check": {
+  "max_abs_dev_gamma": 6.413780617720022e-11,
+  "note": "Z(mu)=1+A alpha ln(mu/mu0) icin gamma = A alpha (fizik-disi test)",
+  "ok": true,
+  "tolerance": 1e-06
+ },
+ "no_numeric_assignment": true,
+ "purpose": "Z ve anormal boyut konvansiyonu: tanim, isaret, indeks sirasi ve RG denklemi. Hicbir fiziksel sayi atanmaz; yalnizca sema/konvansiyon matematigi dogrulanir.",
+ "rg_sign_check": {
+  "alternative_max_abs_dev": 4.551248267148367e-11,
+  "alternative_ok": true,
+  "max_abs_dev": 4.551248267148367e-11,
+  "note": "dC/dln mu = gamma^T C ile uyumlu; alternatif isaretli denklem de kendi icinde tutarli -> isaret konvansiyona baglidir",
+  "ok": true,
+  "tolerance": 1e-06
+ },
+ "schema": "ptum.q51/v1.0",
+ "separations": {
+  "composite_operator_anomalous_dimensions": {
+   "computed": false,
+   "entries_computed": 0,
+   "matrix_shape_symbolic": "9x9 (bosonik) + 27x27 (fermiyonik, kosullu)",
+   "symbol": "\\gamma_{ij}"
+  },
+  "field_anomalous_dimensions": {
+   "computed": false,
+   "note": "alan Z'leri tanimli degil",
+   "symbol": "\\gamma_H, \\gamma_\\psi, \\gamma_f"
+  },
+  "lambda_flow": {
+   "computed": false,
+   "note": "Lambda EFT kesme olcegi olarak sabit mi, akiyor mu belirtilmemis",
+   "symbol": "\\mu d\\Lambda/d\\mu"
+  },
+  "renormalized_physical_source": {
+   "computed": false,
+   "note": "Q47 OPERATOR_NOT_PHYSICALLY_SPECIFIED korunur"
+  },
+  "wilson_beta_functions": {
+   "computed": false,
+   "symbol": "\\beta_{C_i}=\\mu dC_i/d\\mu"
+  }
+ }
+}

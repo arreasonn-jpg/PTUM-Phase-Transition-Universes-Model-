@@ -1,0 +1,348 @@
+{
+ "bare": [
+  {
+   "Lambda_over_mu": 2.0,
+   "n_modes": 601,
+   "p_bare": 4.681814471941308e-06,
+   "psq_bare": 0.0009267801010144504,
+   "rho_bare": 5.452264911988424
+  },
+  {
+   "Lambda_over_mu": 4.0,
+   "n_modes": 601,
+   "p_bare": 0.015922125883145885,
+   "psq_bare": 0.007409260108244884,
+   "rho_bare": 43.64026520352314
+  },
+  {
+   "Lambda_over_mu": 8.0,
+   "n_modes": 601,
+   "p_bare": 0.6342314242244177,
+   "psq_bare": 0.05911477616033974,
+   "rho_bare": 349.8252741020499
+  },
+  {
+   "Lambda_over_mu": 16.0,
+   "n_modes": 601,
+   "p_bare": 21.10805008337294,
+   "psq_bare": 0.46793239005963677,
+   "rho_bare": 2821.0098158226965
+  },
+  {
+   "Lambda_over_mu": 32.0,
+   "n_modes": 601,
+   "p_bare": 659.6157660859934,
+   "psq_bare": 3.5975222414743406,
+   "rho_bare": 23277.270839067256
+  },
+  {
+   "Lambda_over_mu": 64.0,
+   "n_modes": 601,
+   "p_bare": 18725.711370650562,
+   "psq_bare": 25.307132469022914,
+   "rho_bare": 207721.91962414267
+  },
+  {
+   "Lambda_over_mu": 128.0,
+   "n_modes": 601,
+   "p_bare": 438865.4310816079,
+   "psq_bare": 149.38898868889012,
+   "rho_bare": 2225108.4922245033
+  },
+  {
+   "Lambda_over_mu": 256.0,
+   "n_modes": 601,
+   "p_bare": 8360843.437598325,
+   "psq_bare": 730.5536950223113,
+   "rho_bare": 29574221.13621727
+  }
+ ],
+ "bare_local_exponent_top": 3.576771450581404,
+ "evaluation_time": "t_i",
+ "expected_structure": "c4 Lambda^4 + c2 Lambda^2 + c_ln ln Lambda + c0",
+ "fd_relative_spread": 0.024676490339978898,
+ "fd_step_study_order2_Lambda64": [
+  {
+   "rho_ren_normalized": -34.89803472661879,
+   "step_scale": 1.0
+  },
+  {
+   "rho_ren_normalized": -35.18862384816748,
+   "step_scale": 2.0
+  },
+  {
+   "rho_ren_normalized": -35.78098382841563,
+   "step_scale": 4.0
+  }
+ ],
+ "fit_bare": {
+  "c0": 10794.573068066911,
+  "c2": 32.6460750739381,
+  "c4": 0.006395862327221989,
+  "c_ln": -8286.520969708852,
+  "max_rel_residual": 0.00032572519126180714
+ },
+ "fit_residual_order0": {
+  "c0": -5.24629710262893e-11,
+  "c2": -4.5623873425323624e-14,
+  "c4": 6.609202545717065e-19,
+  "c_ln": 3.657967720214157e-11,
+  "max_rel_residual": 0.16346506800261817
+ },
+ "fit_residual_order2": {
+  "c0": 4.647052751732497,
+  "c2": -0.004520895090046376,
+  "c4": 7.148613800596686e-08,
+  "c_ln": -2.8335034124709035,
+  "max_rel_residual": 0.17046128518931095
+ },
+ "interpretation_note": "2. mertebe cikarma terimi dA2/dtau sonlu farkla hesaplanir; Lambda >= 128 degerlerinde temsil hatasi buyur (bkz. fd_step_study). Yalnizca Lambda <= 64 yorumlanmalidir; bu raporda da oyle yapilmistir.",
+ "lambda_grid": [
+  2.0,
+  4.0,
+  8.0,
+  16.0,
+  32.0,
+  64.0,
+  128.0,
+  256.0
+ ],
+ "measure": "rho = (1/4pi^2) int dp p^2 [|Xdot-1.5hX|^2 + omega^2|X|^2]",
+ "mode_set": "p/mu in [1e-3, Lambda], 601 log-uniform nokta",
+ "order2_suppression_factor": [
+  {
+   "Lambda_over_mu": 2.0,
+   "ratio": 1.4282873320123768e-06
+  },
+  {
+   "Lambda_over_mu": 4.0,
+   "ratio": 5.462490344537232e-06
+  },
+  {
+   "Lambda_over_mu": 8.0,
+   "ratio": 2.0945137781204957e-05
+  },
+  {
+   "Lambda_over_mu": 16.0,
+   "ratio": 7.346529895080782e-05
+  },
+  {
+   "Lambda_over_mu": 32.0,
+   "ratio": 0.00018235764031489918
+  },
+  {
+   "Lambda_over_mu": 64.0,
+   "ratio": 0.00016800362133069144
+  },
+  {
+   "Lambda_over_mu": 128.0,
+   "ratio": 2.7531694851777947e-05
+  },
+  {
+   "Lambda_over_mu": 256.0,
+   "ratio": 1.5103144441723714e-08
+  }
+ ],
+ "residual_order2_local_exponent_top": -3.1439064311716707,
+ "schema": "ptum.q60/v1.0",
+ "status": "DIVERGENCE_STRUCTURE_MEASURED",
+ "subtraction_order0": [
+  {
+   "Lambda_over_mu": 2.0,
+   "n_modes": 601,
+   "p_bare": 4.681814471941308e-06,
+   "p_ren_normalized": -2.2521759034544592e-17,
+   "p_subtracted": 4.68181447196383e-06,
+   "psq_bare": 0.0009267801010144504,
+   "rho_bare": 5.452264911988424,
+   "rho_ren_normalized": 0.0,
+   "rho_subtracted": 5.452264911988424,
+   "subtraction_order": 0
+  },
+  {
+   "Lambda_over_mu": 4.0,
+   "n_modes": 601,
+   "p_bare": 0.015922125883145885,
+   "p_ren_normalized": 4.3368086899420177e-16,
+   "p_subtracted": 0.01592212588314545,
+   "psq_bare": 0.007409260108244884,
+   "rho_bare": 43.64026520352314,
+   "rho_ren_normalized": 0.0,
+   "rho_subtracted": 43.64026520352314,
+   "subtraction_order": 0
+  },
+  {
+   "Lambda_over_mu": 8.0,
+   "n_modes": 601,
+   "p_bare": 0.6342314242244177,
+   "p_ren_normalized": 2.55351295663786e-15,
+   "p_subtracted": 0.6342314242244151,
+   "psq_bare": 0.05911477616033974,
+   "rho_bare": 349.8252741020499,
+   "rho_ren_normalized": 0.0,
+   "rho_subtracted": 349.8252741020499,
+   "subtraction_order": 0
+  },
+  {
+   "Lambda_over_mu": 16.0,
+   "n_modes": 601,
+   "p_bare": 21.10805008337294,
+   "p_ren_normalized": 3.907985046680551e-14,
+   "p_subtracted": 21.108050083372902,
+   "psq_bare": 0.46793239005963677,
+   "rho_bare": 2821.0098158226965,
+   "rho_ren_normalized": 0.0,
+   "rho_subtracted": 2821.0098158226965,
+   "subtraction_order": 0
+  },
+  {
+   "Lambda_over_mu": 32.0,
+   "n_modes": 601,
+   "p_bare": 659.6157660859934,
+   "p_ren_normalized": 0.0,
+   "p_subtracted": 659.6157660859934,
+   "psq_bare": 3.5975222414743406,
+   "rho_bare": 23277.270839067256,
+   "rho_ren_normalized": 0.0,
+   "rho_subtracted": 23277.270839067256,
+   "subtraction_order": 0
+  },
+  {
+   "Lambda_over_mu": 64.0,
+   "n_modes": 601,
+   "p_bare": 18725.711370650562,
+   "p_ren_normalized": -7.275957614183426e-12,
+   "p_subtracted": 18725.71137065057,
+   "psq_bare": 25.307132469022914,
+   "rho_bare": 207721.91962414267,
+   "rho_ren_normalized": 0.0,
+   "rho_subtracted": 207721.91962414267,
+   "subtraction_order": 0
+  },
+  {
+   "Lambda_over_mu": 128.0,
+   "n_modes": 601,
+   "p_bare": 438865.4310816079,
+   "p_ren_normalized": 0.0,
+   "p_subtracted": 438865.4310816079,
+   "psq_bare": 149.38898868889012,
+   "rho_bare": 2225108.4922245033,
+   "rho_ren_normalized": -4.656612873077393e-10,
+   "rho_subtracted": 2225108.492224504,
+   "subtraction_order": 0
+  },
+  {
+   "Lambda_over_mu": 256.0,
+   "n_modes": 601,
+   "p_bare": 8360843.437598325,
+   "p_ren_normalized": 0.0,
+   "p_subtracted": 8360843.437598325,
+   "psq_bare": 730.5536950223113,
+   "rho_bare": 29574221.13621727,
+   "rho_ren_normalized": 0.0,
+   "rho_subtracted": 29574221.13621727,
+   "subtraction_order": 0
+  }
+ ],
+ "subtraction_order2": [
+  {
+   "Lambda_over_mu": 2.0,
+   "n_modes": 601,
+   "p_bare": 4.681814471941308e-06,
+   "p_ren_normalized": 4.8457184128193975e-05,
+   "p_subtracted": -4.377536965625266e-05,
+   "psq_bare": 0.0009267801010144504,
+   "rho_bare": 5.452264911988424,
+   "rho_ren_normalized": -7.787400904568642e-06,
+   "rho_subtracted": 5.4522726993893285,
+   "subtraction_order": 2
+  },
+  {
+   "Lambda_over_mu": 4.0,
+   "n_modes": 601,
+   "p_bare": 0.015922125883145885,
+   "p_ren_normalized": 0.001599193650357168,
+   "p_subtracted": 0.014322932232788717,
+   "psq_bare": 0.007409260108244884,
+   "rho_bare": 43.64026520352314,
+   "rho_ren_normalized": -0.00023838452730728932,
+   "rho_subtracted": 43.64050358805045,
+   "subtraction_order": 2
+  },
+  {
+   "Lambda_over_mu": 8.0,
+   "n_modes": 601,
+   "p_bare": 0.6342314242244177,
+   "p_ren_normalized": 0.05067618025147791,
+   "p_subtracted": 0.5835552439729398,
+   "psq_bare": 0.05911477616033974,
+   "rho_bare": 349.8252741020499,
+   "rho_ren_normalized": -0.0073271385654152255,
+   "rho_subtracted": 349.8326012406153,
+   "subtraction_order": 2
+  },
+  {
+   "Lambda_over_mu": 16.0,
+   "n_modes": 601,
+   "p_bare": 21.10805008337294,
+   "p_ren_normalized": 1.5113172395116834,
+   "p_subtracted": 19.596732843861258,
+   "psq_bare": 0.46793239005963677,
+   "rho_bare": 2821.0098158226965,
+   "rho_ren_normalized": -0.2072463294625777,
+   "rho_subtracted": 2821.217062152159,
+   "subtraction_order": 2
+  },
+  {
+   "Lambda_over_mu": 32.0,
+   "n_modes": 601,
+   "p_bare": 659.6157660859934,
+   "p_ren_normalized": 36.872940715587674,
+   "p_subtracted": 622.7428253704057,
+   "psq_bare": 3.5975222414743406,
+   "rho_bare": 23277.270839067256,
+   "rho_ren_normalized": -4.244788183183118,
+   "rho_subtracted": 23281.51562725044,
+   "subtraction_order": 2
+  },
+  {
+   "Lambda_over_mu": 64.0,
+   "n_modes": 601,
+   "p_bare": 18725.711370650562,
+   "p_ren_normalized": 494.3114227021797,
+   "p_subtracted": 18231.399947948383,
+   "psq_bare": 25.307132469022914,
+   "rho_bare": 207721.91962414267,
+   "rho_ren_normalized": -34.89803472661879,
+   "rho_subtracted": 207756.8176588693,
+   "subtraction_order": 2
+  },
+  {
+   "Lambda_over_mu": 128.0,
+   "n_modes": 601,
+   "p_bare": 438865.4310816079,
+   "p_ren_normalized": 1968.2643928555772,
+   "p_subtracted": 436897.1666887523,
+   "psq_bare": 149.38898868889012,
+   "rho_bare": 2225108.4922245033,
+   "rho_ren_normalized": -61.26100802002475,
+   "rho_subtracted": 2225169.7532325233,
+   "subtraction_order": 2
+  },
+  {
+   "Lambda_over_mu": 256.0,
+   "n_modes": 601,
+   "p_bare": 8360843.437598325,
+   "p_ren_normalized": -2342.916607742198,
+   "p_subtracted": 8363186.3542060675,
+   "psq_bare": 730.5536950223113,
+   "rho_bare": 29574221.13621727,
+   "rho_ren_normalized": -0.4466637335717678,
+   "rho_subtracted": 29574221.582881004,
+   "subtraction_order": 2
+  }
+ ],
+ "tau_i": 0.0,
+ "title": "Ciplak stres-enerji ve UV iraksama yapisi",
+ "units": "mu^4"
+}

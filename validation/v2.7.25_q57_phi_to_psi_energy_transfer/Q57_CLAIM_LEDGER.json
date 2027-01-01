@@ -1,0 +1,251 @@
+{
+ "claims": [
+  {
+   "claim": "Kanonik lagrangian psi'de tek kuvvet iceren terim tasimaz",
+   "evidence": "main.tex:2481, 2138",
+   "id": "L01",
+   "section": "S2/S3",
+   "status": "EP"
+  },
+  {
+   "claim": "Phi-psi arasinda TEK dogrudan operator U_Phi_psi ~ Phi^2 psi^2'dir",
+   "evidence": "A08, A18",
+   "id": "L02",
+   "section": "S1/S2",
+   "status": "EP"
+  },
+  {
+   "claim": "Aktarim akimi Q_psi^0 = -Q_Phi^0 = +(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot",
+   "evidence": "main.tex:2584-2586 + bagimsiz turetim",
+   "id": "L03",
+   "section": "S3",
+   "status": "EP"
+  },
+  {
+   "claim": "Q toplami sifirdir: aktarim korunumludur, diss ipatif degildir",
+   "evidence": "N14/N15",
+   "id": "L04",
+   "section": "S3",
+   "status": "EP"
+  },
+  {
+   "claim": "Isaret kurali: kanonik yokus boyunca Q_psi^0 < 0 (psi -> Phi)",
+   "evidence": "N21, main.tex:2688",
+   "id": "L05",
+   "section": "S3",
+   "status": "EP"
+  },
+  {
+   "claim": "psi=0 degismez alt-manifolddur; kanal tam sifir",
+   "evidence": "N20, N33, main.tex:720",
+   "id": "L06",
+   "section": "S3/S7",
+   "status": "EP"
+  },
+  {
+   "claim": "Kontravaryant -> zaman bileseni gecisi nabla^0=-d/dt",
+   "evidence": "N18, main.tex:2603",
+   "id": "L07",
+   "section": "S3",
+   "status": "EP"
+  },
+  {
+   "claim": "Uyarma kaynagi psi anlik minimumu izlerken sifirdir",
+   "evidence": "N17, main.tex:2547-2549",
+   "id": "L08",
+   "section": "S3",
+   "status": "EP"
+  },
+  {
+   "claim": "Boyutlar: [U_Phi_psi]=4, [m_eff^2]=2, [Q^0]=5",
+   "evidence": "N22, main.tex:2350",
+   "id": "L09",
+   "section": "S3",
+   "status": "EP"
+  },
+  {
+   "claim": "QFA sonum orani 3H_c/(2mu)=4.2858 bagimsiz yeniden uretildi",
+   "evidence": "N28",
+   "id": "L10",
+   "section": "S5",
+   "status": "EP"
+  },
+  {
+   "claim": "QFA dogal IC'de R4 = 1/2 (strict kriter saglanmiyor)",
+   "evidence": "N29",
+   "id": "L11",
+   "section": "S5",
+   "status": "EP"
+  },
+  {
+   "claim": "3 cozucu (solver) ve 3 tolerans ayni teshisi veriyor",
+   "evidence": "N36, N37",
+   "id": "L12",
+   "section": "S7",
+   "status": "EP"
+  },
+  {
+   "claim": "Izgara inceldikce FD enerji artigi monoton kuculuyor",
+   "evidence": "N35, N35b",
+   "id": "L13",
+   "section": "S7",
+   "status": "EP"
+  },
+  {
+   "claim": "Phi geri tepkimesi < 1e-9 (kanal fuel dinamigini degistirmez)",
+   "evidence": "N38",
+   "id": "L14",
+   "section": "S7",
+   "status": "EP"
+  },
+  {
+   "claim": "Kanonik olcekli seedlerde kuartik aday yok (R4_tail ~ 0.33, w ~ 0)",
+   "evidence": "N39",
+   "id": "L15",
+   "section": "S7",
+   "status": "EP"
+  },
+  {
+   "claim": "Kuartik salinim ancak |psi_init| >= ~200 psi_0 ile gorulur (kanonik degil)",
+   "evidence": "N40",
+   "id": "L16",
+   "section": "S7",
+   "status": "EP"
+  },
+  {
+   "claim": "Kapasite/gereksinim ~ 1e-3 (kanal yetersiz)",
+   "evidence": "N41, N46",
+   "id": "L17",
+   "section": "S6",
+   "status": "EP"
+  },
+  {
+   "claim": "Isaretli verim eta < 0 ve |eta| ~ 1e-11",
+   "evidence": "N44",
+   "id": "L18",
+   "section": "S6",
+   "status": "EP"
+  },
+  {
+   "claim": "Iki-alan kesiti gec zamanlarda H^2<=0 patolojisine girer",
+   "evidence": "N42b",
+   "id": "L19",
+   "section": "S7",
+   "status": "EP"
+  },
+  {
+   "claim": "Kanalin H uzerindeki etkisi ihmal edilebilir; QFA karari kanaldan bagimsiz",
+   "evidence": "q_over_H_rho_phi ~ 1e-8",
+   "id": "L20",
+   "section": "S5",
+   "status": "EP"
+  },
+  {
+   "claim": "psi -> SM aktarimi yon olarak psi'yi BOSALTIR",
+   "evidence": "M5, main.tex:2702",
+   "id": "L21",
+   "section": "S4",
+   "status": "EP"
+  },
+  {
+   "claim": "Parametrik/rezonans Phi->psi kanali kanonik degildir",
+   "evidence": "M4",
+   "id": "L22",
+   "section": "S4",
+   "status": "MP"
+  },
+  {
+   "claim": "Kuantum seed genligi kanonik olarak HESAPLANMAMISTIR",
+   "evidence": "C1",
+   "id": "L23",
+   "section": "S5/S8",
+   "status": "MP"
+  },
+  {
+   "claim": "Lambda, g_psiH, C_f, E_th nokta degeri kanonik kaynakta YOK",
+   "evidence": "I19, I20, C2",
+   "id": "L24",
+   "section": "S2/S8",
+   "status": "MP"
+  },
+  {
+   "claim": "psi'nin proxy olarak tanimlandigi yerler bagimsiz fiziksel alan gibi ele alinmadi",
+   "evidence": "proxy_note",
+   "id": "L25",
+   "section": "S2",
+   "status": "MP"
+  },
+  {
+   "claim": "Kuartik etkinlesme bu pakette IDDIA EDILMEMISTIR",
+   "evidence": "quartic_activation_claimed = False",
+   "id": "L26",
+   "section": "S9",
+   "status": "EP"
+  },
+  {
+   "claim": "Kanalin varligi ile kuartik etkinlesme ayri iddialardir",
+   "evidence": "quartic_activation_separate",
+   "id": "L27",
+   "section": "S9",
+   "status": "EP"
+  },
+  {
+   "claim": "Kuresel enerji korunumu varsayilmadi; yerel korunum kullanildi",
+   "evidence": "definition.justification",
+   "id": "L28",
+   "section": "S6",
+   "status": "EP"
+  },
+  {
+   "claim": "Sonuc 'tum parametre uzayinda imkansiz' anlamina gelmez",
+   "evidence": "scope_warning",
+   "id": "L29",
+   "section": "S9",
+   "status": "EP"
+  },
+  {
+   "claim": "Uzantilar (xi R, trilinear, rescattering) kanonik sonuc olarak sunulmadi",
+   "evidence": "category_A/B",
+   "id": "L30",
+   "section": "S8",
+   "status": "EP"
+  },
+  {
+   "claim": "Gate/PR/Stage-5 degismedi; yeni kampanya baslatilmadi",
+   "evidence": "invariants",
+   "id": "L31",
+   "section": "S13",
+   "status": "EP"
+  },
+  {
+   "claim": "Eksik parametreler sifir olarak kodlanmadi",
+   "evidence": "null_zero_policy",
+   "id": "L32",
+   "section": "S2",
+   "status": "EP"
+  },
+  {
+   "claim": "Q57, QFA'nin 'aktarim kanali modellenmedi' ifadesini keskinlestirdi",
+   "evidence": "qfa_consistency",
+   "id": "L33",
+   "section": "S8",
+   "status": "EP"
+  },
+  {
+   "claim": "Oneri: sonraki tek gorev kuantum seed genligi hesabidir",
+   "evidence": "next_single_task",
+   "id": "L34",
+   "section": "S9",
+   "status": "MP"
+  }
+ ],
+ "module": "S11 claim ledger",
+ "n_claims": 34,
+ "n_evidence": 29,
+ "n_partial": 5,
+ "schema": "ptum.q57/v1.0",
+ "status_legend": {
+  "EP": "EVIDENCE (kanit var)",
+  "MP": "PARTIAL_OR_NOT_CLAIMED"
+ }
+}

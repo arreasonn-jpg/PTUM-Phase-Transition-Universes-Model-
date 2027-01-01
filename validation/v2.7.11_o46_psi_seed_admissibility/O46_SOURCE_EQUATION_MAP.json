@@ -1,0 +1,808 @@
+{
+ "all_tokens_ok": true,
+ "entries": [
+  {
+   "file": "main.tex",
+   "id": "O46-S01",
+   "kind": "action",
+   "line": 446,
+   "required_tokens": [
+    "S = \\int d^4x",
+    "\\mathcal{L}_{\\rm PTUM}^{(0)}"
+   ],
+   "span": [
+    445,
+    446
+   ],
+   "span_note": "kanonik eylemin tanimi",
+   "text": "\\begin{equation}\nS = \\int d^4x\\,\\sqrt{-g}\\,\\mathcal{L}_{\\rm PTUM}^{(0)},",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S02",
+   "kind": "action_decomposition",
+   "line": 441,
+   "required_tokens": [
+    "\\mathcal{L}_{\\rm PTUM}^{(0)}",
+    "\\mathcal{L}_{\\rm fuel}",
+    "\\mathcal{L}_{\\rm activation}"
+   ],
+   "span": [
+    439,
+    443
+   ],
+   "span_note": "L_PTUM^(0) sektor ayrisimi",
+   "text": "For completeness and internal consistency, we re-derive all\nequations of motion from the conservative scalar-sector Lagrangian\n\\(\\mathcal{L}_{\\rm PTUM}^{(0)} = \\mathcal{L}_{\\rm fuel} +\n\\mathcal{L}_{\\rm activation} + \\mathcal{L}_{\\rm DM} +\n\\mathcal{L}_{\\rm DE}\\) using the Euler--Lagrange equations in a",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S03",
+   "kind": "euler_lagrange_general",
+   "line": 454,
+   "required_tokens": [
+    "\\partial_\\nu\\phi",
+    "\\frac{\\partial V}{\\partial\\phi}"
+   ],
+   "span": [
+    453,
+    454
+   ],
+   "span_note": "genel Euler-Lagrange denklemi",
+   "text": "\\frac{1}{\\sqrt{-g}}\\partial_\\mu\\left(\\sqrt{-g}\\,g^{\\mu\\nu}\n\\partial_\\nu\\phi\\right) - \\frac{\\partial V}{\\partial\\phi} = 0.",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S04",
+   "kind": "lagrangian_activation",
+   "line": 359,
+   "required_tokens": [
+    "\\mathcal{L}_{\\rm activation}",
+    "\\partial_\\mu\\psi\\partial_\\nu\\psi",
+    "\\lambda_\\psi",
+    "\\psi^4"
+   ],
+   "span": [
+    355,
+    359
+   ],
+   "span_note": "aktivasyon sektoru Lagranjiyeni",
+   "text": "\\mathcal{L}_{\\rm activation}\n=-\\tfrac{1}{2}g^{\\mu\\nu}\\partial_\\mu\\psi\\partial_\\nu\\psi\n-\\frac{m_\\psi^2}{2}\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\n-\\frac{\\lambda_\\psi}{4}\\psi^4,\n\\label{eq:lact}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S05",
+   "kind": "effective_mass",
+   "line": 364,
+   "required_tokens": [
+    "m_{\\rm eff}^2(\\Phi)",
+    "\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}"
+   ],
+   "span": [
+    363,
+    364
+   ],
+   "span_note": "Phi-bagimli etkin kutle karesi",
+   "text": "m_{\\rm eff}^2(\\Phi)\n=m_\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right).",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S06",
+   "kind": "eom_Phi_homogeneous",
+   "line": 416,
+   "math_body": "\\ddot\\Phi+3H\\dot\\Phi +\\frac{\\partial V_{\\rm eff}}{\\partial\\Phi} +\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}\\Phi\\psi^2",
+   "required_tokens": [
+    "\\ddot\\Phi",
+    "\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}\\Phi\\psi^2"
+   ],
+   "span": [
+    412,
+    416
+   ],
+   "span_note": "homojen Phi denklemi (capraz terim dahil)",
+   "term_audit": {
+    "all_psi_terms_even": true,
+    "all_psi_terms_odd": false,
+    "expected": "phi_even_in_psi",
+    "has_mixed_parity_term": false,
+    "n_terms": 4,
+    "n_terms_with_field": 1,
+    "n_terms_without_field": 3,
+    "pass": true,
+    "terms": [
+     {
+      "field_exponents": [],
+      "parity": "none",
+      "term": "\\ddot\\Phi"
+     },
+     {
+      "field_exponents": [],
+      "parity": "none",
+      "term": "3H\\dot\\Phi"
+     },
+     {
+      "field_exponents": [],
+      "parity": "none",
+      "term": "\\frac{\\partial V_{\\rm eff}}{\\partial\\Phi}"
+     },
+     {
+      "field_exponents": [
+       2
+      ],
+      "parity": "even",
+      "term": "\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}\\Phi\\psi^2"
+     }
+    ],
+    "terms_with_field": [
+     "\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}\\Phi\\psi^2"
+    ],
+    "terms_without_field": [
+     "\\ddot\\Phi",
+     "3H\\dot\\Phi",
+     "\\frac{\\partial V_{\\rm eff}}{\\partial\\Phi}"
+    ],
+    "vanishes_at_psi_zero": true
+   },
+   "text": "\\ddot\\Phi+3H\\dot\\Phi\n+\\frac{\\partial V_{\\rm eff}}{\\partial\\Phi}\n+\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}\\Phi\\psi^2\n&=0,\n\\label{eq:frw1}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S07",
+   "kind": "eom_psi_homogeneous",
+   "line": 422,
+   "math_body": "\\ddot\\psi+3H\\dot\\psi +m_\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi +\\lambda_\\psi\\psi^3",
+   "required_tokens": [
+    "\\ddot\\psi",
+    "3H\\dot\\psi",
+    "m_\\psi^2",
+    "\\lambda_\\psi\\psi^3"
+   ],
+   "span": [
+    418,
+    422
+   ],
+   "span_note": "homojen psi denklemi",
+   "term_audit": {
+    "all_psi_terms_even": false,
+    "all_psi_terms_odd": true,
+    "expected": "psi_odd",
+    "has_mixed_parity_term": false,
+    "n_terms": 4,
+    "n_terms_with_field": 4,
+    "n_terms_without_field": 0,
+    "pass": true,
+    "terms": [
+     {
+      "field_exponents": [
+       1
+      ],
+      "parity": "odd",
+      "term": "\\ddot\\psi"
+     },
+     {
+      "field_exponents": [
+       1
+      ],
+      "parity": "odd",
+      "term": "3H\\dot\\psi"
+     },
+     {
+      "field_exponents": [
+       1
+      ],
+      "parity": "odd",
+      "term": "m_\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi"
+     },
+     {
+      "field_exponents": [
+       3
+      ],
+      "parity": "odd",
+      "term": "\\lambda_\\psi\\psi^3"
+     }
+    ],
+    "terms_with_field": [
+     "\\ddot\\psi",
+     "3H\\dot\\psi",
+     "m_\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi",
+     "\\lambda_\\psi\\psi^3"
+    ],
+    "terms_without_field": [],
+    "vanishes_at_psi_zero": true
+   },
+   "text": "\\ddot\\psi+3H\\dot\\psi\n+m_\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi\n+\\lambda_\\psi\\psi^3\n&=0,\n\\label{eq:frw2}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S08",
+   "kind": "potential_activation",
+   "line": 619,
+   "required_tokens": [
+    "V_{\\rm act}(\\psi)",
+    "m_{\\rm eff}^2\\psi^2",
+    "\\lambda_\\psi"
+   ],
+   "span": [
+    615,
+    619
+   ],
+   "span_note": "aktivasyon potansiyeli (cift kuyu)",
+   "text": "\\begin{equation}\nV_{\\rm act}(\\psi)=\\frac{1}{2}m_{\\rm eff}^2\\psi^2\n+\\frac{\\lambda_\\psi}{4}\\psi^4,\\qquad\nm_{\\rm eff}^2<0,\\quad \\lambda_\\psi>0.\n\\label{eq:V_double_well_corrected}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S09",
+   "kind": "eom_psi_double_well",
+   "line": 640,
+   "math_body": "\\ddot\\psi+3H\\dot\\psi-\\mu^2\\psi+\\lambda_\\psi\\psi^3",
+   "required_tokens": [
+    "\\ddot\\psi",
+    "3H\\dot\\psi",
+    "-\\mu^2\\psi",
+    "\\lambda_\\psi\\psi^3"
+   ],
+   "span": [
+    638,
+    640
+   ],
+   "span_note": "homojen psi denklemi (mu cinsinden)",
+   "term_audit": {
+    "all_psi_terms_even": false,
+    "all_psi_terms_odd": true,
+    "expected": "psi_odd",
+    "has_mixed_parity_term": false,
+    "n_terms": 4,
+    "n_terms_with_field": 4,
+    "n_terms_without_field": 0,
+    "pass": true,
+    "terms": [
+     {
+      "field_exponents": [
+       1
+      ],
+      "parity": "odd",
+      "term": "\\ddot\\psi"
+     },
+     {
+      "field_exponents": [
+       1
+      ],
+      "parity": "odd",
+      "term": "3H\\dot\\psi"
+     },
+     {
+      "field_exponents": [
+       1
+      ],
+      "parity": "odd",
+      "term": "-\\mu^2\\psi"
+     },
+     {
+      "field_exponents": [
+       3
+      ],
+      "parity": "odd",
+      "term": "\\lambda_\\psi\\psi^3"
+     }
+    ],
+    "terms_with_field": [
+     "\\ddot\\psi",
+     "3H\\dot\\psi",
+     "-\\mu^2\\psi",
+     "\\lambda_\\psi\\psi^3"
+    ],
+    "terms_without_field": [],
+    "vanishes_at_psi_zero": true
+   },
+   "text": "\\begin{equation}\n\\ddot\\psi+3H\\dot\\psi-\\mu^2\\psi+\\lambda_\\psi\\psi^3=0.\n\\label{eq:psi_eom_full}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S10",
+   "kind": "tachyonic_band",
+   "line": 645,
+   "required_tokens": [
+    "k/a<\\mu",
+    "tachyonic amplification of fluctuations"
+   ],
+   "span": [
+    644,
+    647
+   ],
+   "span_note": "tachyonic bant ve buyume orani",
+   "text": "linearised equation has a growing solution. For a Fourier mode this\ninstability is restricted to physical momenta $k/a<\\mu$; its local growth\nrate in the regime $H\\ll\\sqrt{\\mu^2-k^2/a^2}$ is approximately\n$\\sqrt{\\mu^2-k^2/a^2}$. This is a tachyonic amplification of fluctuations,",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S11",
+   "kind": "zero_field_exact_solution",
+   "line": 720,
+   "required_tokens": [
+    "\\bar\\psi=0",
+    "exact classical solution",
+    "Fourier fluctuations"
+   ],
+   "span": [
+    718,
+    722
+   ],
+   "span_note": "psi=0'in tam klasik cozum oldugu beyani",
+   "text": "For the homogeneous \\(\\bar\\psi=0\\) background used in the linear mode\ncalculation, and with the expectation value of the SM source operator\nneglected, the zero-field solution remains an exact classical solution\neven after the effective mass changes sign. The instability is then\ncarried by Fourier fluctuations rather than represented by an arbitrary",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S12",
+   "kind": "mode_equation",
+   "line": 731,
+   "required_tokens": [
+    "\\delta\\ddot\\psi_k",
+    "\\frac{k^2}{a^2}",
+    "m_{\\rm eff}^2(\\Phi(t))"
+   ],
+   "span": [
+    724,
+    731
+   ],
+   "span_note": "lineer perturbasyon modu denklemi (gradyan dahil)",
+   "text": "\\begin{align}\n\\delta\\ddot\\psi_k+3H\\delta\\dot\\psi_k\n&+\\left(\\frac{k^2}{a^2}+m_{\\rm eff}^2(\\Phi(t))\\right)\\delta\\psi_k\n=0,\\nonumber\\\\\nm_{\\rm eff}^2(\\Phi)\n&=m_\\psi^2\n\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right).\n\\label{eq:waterfall_mode_eom}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S13",
+   "kind": "canonical_frequency",
+   "line": 738,
+   "required_tokens": [
+    "X_k",
+    "\\Omega_k^2",
+    "\\frac{k^2}{a^2}+m_{\\rm eff}^2"
+   ],
+   "span": [
+    734,
+    738
+   ],
+   "span_note": "kanonik degisken ve frekans",
+   "text": "\\begin{equation}\n\\ddot X_k+\\Omega_k^2 X_k=0,\\qquad\n\\Omega_k^2=\\frac{k^2}{a^2}+m_{\\rm eff}^2\n-\\frac{3}{2}\\dot H-\\frac{9}{4}H^2.\n\\label{eq:waterfall_canonical_frequency}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S14",
+   "kind": "wkb_vacuum",
+   "line": 755,
+   "required_tokens": [
+    "\\frac{1}{\\sqrt{2\\Omega_{k,i}}}",
+    "WKB",
+    "\\dot X_k(t_i)"
+   ],
+   "span": [
+    745,
+    755
+   ],
+   "span_note": "birinci mertebe WKB vakum baslangic kosulu",
+   "text": "for which \\(\\Omega_{k,i}^2>0\\) and the first-order adiabaticity measure\n\\(|\\dot\\Omega_{k,i}/\\Omega_{k,i}^2|\\) is below the chosen numerical\nacceptance threshold. The first-order WKB vacuum is\n\\begin{equation}\n\\begin{aligned}\nX_k(t_i)&=\\frac{1}{\\sqrt{2\\Omega_{k,i}}},\\\\\n\\dot X_k(t_i)&=\n\\left(-i\\Omega_{k,i}\n-\\frac{\\dot\\Omega_{k,i}}{2\\Omega_{k,i}}\\right)X_k(t_i).\n\\end{aligned}\n\\label{eq:waterfall_wkb_initial}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S15",
+   "kind": "wronskian",
+   "line": 760,
+   "required_tokens": [
+    "X_k\\dot X_k^*",
+    "=i"
+   ],
+   "span": [
+    759,
+    760
+   ],
+   "span_note": "kanonik Wronskian",
+   "text": "X_k\\dot X_k^*-\\dot X_kX_k^*=i.\n\\label{eq:waterfall_wronskian}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S16",
+   "kind": "Z2_symmetry",
+   "line": 1087,
+   "required_tokens": [
+    "\\mathbb{Z}_2",
+    "\\psi\\to-\\psi"
+   ],
+   "span": [
+    1085,
+    1087
+   ],
+   "span_note": "psi -> -psi simetrisi",
+   "text": "      \\(\\chi\\) excitation when no additional \\(\\chi\\)-odd operator is added.\n\\item The real-\\(\\psi\\) scalar truncation has a \\(\\mathbb{Z}_2\\)\n      symmetry \\(\\psi\\to-\\psi\\). In the full EFT it is explicitly broken when any",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S17",
+   "kind": "Z2_breaking_operator",
+   "line": 1087,
+   "required_tokens": [
+    "C_f\\ne0",
+    "dimension-five"
+   ],
+   "span": [
+    1085,
+    1091
+   ],
+   "span_note": "Z2'yi acikca kiran boyut-5 operator",
+   "text": "      \\(\\chi\\) excitation when no additional \\(\\chi\\)-odd operator is added.\n\\item The real-\\(\\psi\\) scalar truncation has a \\(\\mathbb{Z}_2\\)\n      symmetry \\(\\psi\\to-\\psi\\). In the full EFT it is explicitly broken when any\n      \\(C_f\\ne0\\) and the SM fields and fixed couplings are untransformed.\n      A generation-universal \\(\\mathbb{Z}_2\\) assignment cannot preserve\n      both the ordinary SM Yukawa monomials and their \\(\\psi\\)-dressed\n      dimension-five copies: ordinary Yukawa invariance makes each",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S18",
+   "kind": "explicit_bias",
+   "line": 1197,
+   "required_tokens": [
+    "V_{\\rm bias}=-\\epsilon_{\\rm bias}\\psi",
+    "\\epsilon_{\\rm crit}",
+    "\\lambda_\\psi\\psi^3"
+   ],
+   "span": [
+    1188,
+    1197
+   ],
+   "span_note": "acik lineer bias parametrelendirmesi",
+   "text": "To parameterize a possible explicit bias, consider the low-energy\ntilt $V_{\\rm bias}=-\\epsilon_{\\rm bias}\\psi$, where\n$[\\epsilon_{\\rm bias}]=3$. The stationary points obey\n\\begin{equation}\n\\lambda_\\psi\\psi^3-\\mu_{\\rm eff}^2\\psi\n-\\epsilon_{\\rm bias}=0,\n\\qquad\n|\\epsilon_{\\rm bias}|<\n\\epsilon_{\\rm crit}\n=\\frac{2\\mu_{\\rm eff}^3}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S19",
+   "kind": "thermal_fermion_condensate",
+   "line": 1304,
+   "required_tokens": [
+    "\\Delta_T\\langle\\bar f f\\rangle",
+    "e^{E_f(x)}"
+   ],
+   "span": [
+    1294,
+    1304
+   ],
+   "span_note": "termal fermiyon kondensati (kosullu)",
+   "text": "interactions beyond the ideal Dirac gas are neglected. Subtracting\nthe zero-temperature vacuum condensate, a free Dirac species gives\n\\begin{equation}\n\\begin{aligned}\n\\Delta_T\\langle\\bar f f\\rangle\n&=\\frac{2N_c m_f T^2}{\\pi^2}\n\\int_0^\\infty dx\\,\\frac{x^2}{E_f(x)}\\\\\n&\\qquad\\times\\frac{1}{e^{E_f(x)}+1},\n\\qquad E_f(x)=\\sqrt{x^2+(m_f/T)^2}.\n\\end{aligned}\n\\label{eq:ptum_thermal_fermion_condensate}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S20",
+   "kind": "thermal_linear_source",
+   "line": 1318,
+   "required_tokens": [
+    "\\Delta V_T(\\psi)",
+    "y_{\\psi f}^{\\rm eff}",
+    "\\Delta_T\\langle\\bar f f\\rangle\\,\\psi"
+   ],
+   "span": [
+    1315,
+    1321
+   ],
+   "span_note": "termal lineer psi terimi (kosullu)",
+   "text": "thermal free energy is\n\\begin{equation}\n\\begin{aligned}\n\\Delta V_T(\\psi)\n&\\supset \\sum_f y_{\\psi f}^{\\rm eff}\n\\Delta_T\\langle\\bar f f\\rangle\\,\\psi .\n\\end{aligned}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S21",
+   "kind": "thermal_bias_not_prediction",
+   "line": 1335,
+   "required_tokens": [
+    "not a prediction of the PTUM bias"
+   ],
+   "span": [
+    1333,
+    1335
+   ],
+   "span_note": "termal bias'in tahmin olmadigi beyani",
+   "text": "finite chemical potentials, non-equilibrium production, the\nelectroweak crossover, and the renormalized zero-temperature\ncondensate. It is therefore not a prediction of the PTUM bias or",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S22",
+   "kind": "quantum_fluctuation_scope",
+   "line": 1522,
+   "required_tokens": [
+    "omits $\\psi$",
+    "backreaction"
+   ],
+   "span": [
+    1520,
+    1522
+   ],
+   "span_note": "kuantum dalgalanma kapsam disi beyani",
+   "text": "\nThe single-field inflation module still omits $\\psi$ and does not\ncalculate the growth of its quantum fluctuations or their backreaction",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S23",
+   "kind": "lattice_psi_eom",
+   "line": 5178,
+   "math_body": "\\ddot\\psi+3H\\dot\\psi-\\frac{\\nabla^2\\psi}{a^2} +m_{\\rm eff}^2(\\Phi)\\psi+\\lambda_\\psi\\psi^3",
+   "required_tokens": [
+    "-\\frac{\\nabla^2\\psi}{a^2}",
+    "m_{\\rm eff}^2(\\Phi)\\psi",
+    "\\lambda_\\psi\\psi^3"
+   ],
+   "span": [
+    5175,
+    5178
+   ],
+   "span_note": "uzaysal (lattice) psi denklemi",
+   "term_audit": {
+    "all_psi_terms_even": false,
+    "all_psi_terms_odd": true,
+    "expected": "psi_odd",
+    "has_mixed_parity_term": false,
+    "n_terms": 5,
+    "n_terms_with_field": 5,
+    "n_terms_without_field": 0,
+    "pass": true,
+    "terms": [
+     {
+      "field_exponents": [
+       1
+      ],
+      "parity": "odd",
+      "term": "\\ddot\\psi"
+     },
+     {
+      "field_exponents": [
+       1
+      ],
+      "parity": "odd",
+      "term": "3H\\dot\\psi"
+     },
+     {
+      "field_exponents": [
+       1
+      ],
+      "parity": "odd",
+      "term": "-\\frac{\\nabla^2\\psi}{a^2}"
+     },
+     {
+      "field_exponents": [
+       1
+      ],
+      "parity": "odd",
+      "term": "m_{\\rm eff}^2(\\Phi)\\psi"
+     },
+     {
+      "field_exponents": [
+       3
+      ],
+      "parity": "odd",
+      "term": "\\lambda_\\psi\\psi^3"
+     }
+    ],
+    "terms_with_field": [
+     "\\ddot\\psi",
+     "3H\\dot\\psi",
+     "-\\frac{\\nabla^2\\psi}{a^2}",
+     "m_{\\rm eff}^2(\\Phi)\\psi",
+     "\\lambda_\\psi\\psi^3"
+    ],
+    "terms_without_field": [],
+    "vanishes_at_psi_zero": true
+   },
+   "text": "\\begin{align}\n\\ddot\\psi+3H\\dot\\psi-\\frac{\\nabla^2\\psi}{a^2}\n+m_{\\rm eff}^2(\\Phi)\\psi+\\lambda_\\psi\\psi^3&=0,\n\\label{eq:ptum_lattice_psi}\\\\",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S24",
+   "kind": "lattice_Phi_eom",
+   "line": 5182,
+   "math_body": "\\ddot\\Phi+3H\\dot\\Phi+V_{{\\rm eff},\\Phi} +\\frac12\\partial_\\Phi m_{\\rm eff}^2(\\Phi) \\langle\\psi^2\\rangle_V.",
+   "required_tokens": [
+    "\\ddot\\Phi",
+    "\\langle\\psi^2\\rangle_V"
+   ],
+   "span": [
+    5179,
+    5182
+   ],
+   "span_note": "lattice Phi denklemi (psi^2 geri tepmesi)",
+   "term_audit": {
+    "all_psi_terms_even": true,
+    "all_psi_terms_odd": false,
+    "expected": "phi_even_in_psi",
+    "has_mixed_parity_term": false,
+    "n_terms": 4,
+    "n_terms_with_field": 1,
+    "n_terms_without_field": 3,
+    "pass": true,
+    "terms": [
+     {
+      "field_exponents": [],
+      "parity": "none",
+      "term": "\\ddot\\Phi"
+     },
+     {
+      "field_exponents": [],
+      "parity": "none",
+      "term": "3H\\dot\\Phi"
+     },
+     {
+      "field_exponents": [],
+      "parity": "none",
+      "term": "V_{{\\rm eff},\\Phi}"
+     },
+     {
+      "field_exponents": [
+       2
+      ],
+      "parity": "even",
+      "term": "\\frac12\\partial_\\Phi m_{\\rm eff}^2(\\Phi) \\langle\\psi^2\\rangle_V."
+     }
+    ],
+    "terms_with_field": [
+     "\\frac12\\partial_\\Phi m_{\\rm eff}^2(\\Phi) \\langle\\psi^2\\rangle_V."
+    ],
+    "terms_without_field": [
+     "\\ddot\\Phi",
+     "3H\\dot\\Phi",
+     "V_{{\\rm eff},\\Phi}"
+    ],
+    "vanishes_at_psi_zero": true
+   },
+   "text": "\\ddot\\Phi+3H\\dot\\Phi+V_{{\\rm eff},\\Phi}\n+\\frac12\\partial_\\Phi m_{\\rm eff}^2(\\Phi)\n\\langle\\psi^2\\rangle_V&=0.\n\\label{eq:ptum_lattice_phi}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S25",
+   "kind": "bare_wkb_samples",
+   "line": 5260,
+   "required_tokens": [
+    "bare first-order adiabatic-WKB",
+    "quantum commutators",
+    "No vacuum subtraction"
+   ],
+   "span": [
+    5251,
+    5260
+   ],
+   "span_note": "lattice baslaticisinin kapsam beyani",
+   "text": "\nThese are bare first-order adiabatic-WKB Gaussian samples, not a\nrenormalized quantum-seeded waterfall. They are real classical\nstatistical field configurations that reproduce a free-field\nsymmetrized covariance at the initial time; they do not implement\nquantum commutators, entanglement, or nonlinear quantum evolution.\nThe zero-point energy is retained. No vacuum subtraction,\ncounterterms, or continuum renormalization are applied, so evolving\nthese samples with the classical nonlinear solver retains UV-cutoff\ndependence and is not a physical quantum prediction. The helper",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S26",
+   "kind": "quantum_vacuum_seeded_false",
+   "line": 880,
+   "required_tokens": [
+    "quantum\\_vacuum\\_seeded=false",
+    "classical invariant controls"
+   ],
+   "span": [
+    877,
+    882
+   ],
+   "span_note": "artifact bayragi: vakum tohumlamasi yok",
+   "text": "$\\mathrm{rtol}=10^{-9}$ and $\\mathrm{atol}=10^{-12}$, and fuel\nvelocities from the integrated single-field FRW trajectory.\nThe artifact explicitly records\n\\texttt{quantum\\_vacuum\\_seeded=false}; zero-seed rows are exact\nclassical invariant controls, not vacuum-fluctuation realizations.\n",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S27",
+   "kind": "no_quantum_backreaction_scope",
+   "line": 956,
+   "required_tokens": [
+    "No quantum mode backreaction",
+    "nonlinear rescattering"
+   ],
+   "span": [
+    954,
+    956
+   ],
+   "span_note": "kuantum mod geri tepmesi kapsam disi",
+   "text": "      $\\Phi$ field into $\\psi$ could in principle maintain oscillations\n      after barrier crossing even when the bare damping is large.\n      No quantum mode backreaction, nonlinear rescattering, or",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "O46-S28",
+   "kind": "manual_seed_control",
+   "line": 899,
+   "required_tokens": [
+    "narrow manually seeded classical control",
+    "not evidence for a quantum-seeded attractor"
+   ],
+   "span": [
+    897,
+    902
+   ],
+   "span_note": "elle tohumlanmis kontrol satirlari",
+   "text": "half-cycles. Thus the current baseline has 89 non-quartic, 6\ninsufficient-oscillation, and 5 quartic-classifier rows overall.\nThese five rows are a narrow manually seeded classical control;\nthey are not evidence for a quantum-seeded attractor, the\nCMB-normalized high-scale benchmark, a spatially inhomogeneous\nfluid, or a microscopic realization of the CLASS proxy-fluid.",
+   "tokens_ok": true
+  }
+ ],
+ "equation_kinds_present": [
+  "Z2_breaking_operator",
+  "Z2_symmetry",
+  "action",
+  "action_decomposition",
+  "bare_wkb_samples",
+  "canonical_frequency",
+  "effective_mass",
+  "eom_Phi_homogeneous",
+  "eom_psi_double_well",
+  "eom_psi_homogeneous",
+  "euler_lagrange_general",
+  "explicit_bias",
+  "lagrangian_activation",
+  "lattice_Phi_eom",
+  "lattice_psi_eom",
+  "manual_seed_control",
+  "mode_equation",
+  "no_quantum_backreaction_scope",
+  "potential_activation",
+  "quantum_fluctuation_scope",
+  "quantum_vacuum_seeded_false",
+  "tachyonic_band",
+  "thermal_bias_not_prediction",
+  "thermal_fermion_condensate",
+  "thermal_linear_source",
+  "wkb_vacuum",
+  "wronskian",
+  "zero_field_exact_solution"
+ ],
+ "generated_utc": "2026-12-29T13:18:01Z",
+ "key_lines": {
+  "Z2_breaking_operator": 1087,
+  "Z2_symmetry": 1087,
+  "action": 446,
+  "action_decomposition": 441,
+  "bare_wkb_samples": 5260,
+  "canonical_frequency": 738,
+  "effective_mass": 364,
+  "eom_Phi_homogeneous": 416,
+  "eom_psi_double_well": 640,
+  "eom_psi_homogeneous": 422,
+  "euler_lagrange_general": 454,
+  "explicit_bias": 1197,
+  "lagrangian_activation": 359,
+  "lattice_Phi_eom": 5182,
+  "lattice_psi_eom": 5178,
+  "manual_seed_control": 899,
+  "mode_equation": 731,
+  "no_quantum_backreaction_scope": 956,
+  "potential_activation": 619,
+  "quantum_fluctuation_scope": 1522,
+  "quantum_vacuum_seeded_false": 880,
+  "tachyonic_band": 645,
+  "thermal_bias_not_prediction": 1335,
+  "thermal_fermion_condensate": 1304,
+  "thermal_linear_source": 1318,
+  "wkb_vacuum": 755,
+  "wronskian": 760,
+  "zero_field_exact_solution": 720
+ },
+ "missing_tokens": [],
+ "n_entries": 28,
+ "note": "Her giris, capa deseninin main.tex icinde TEK kez bulundugunu ve zorunlu tokenlarin iddia edilen satir araliginda gectigini calisma aninda dogrular.",
+ "purpose": "kanonik kaynak denklemlerinin satir numarali haritasi (dogrulanmis capalar)",
+ "schema": "ptum.o46/v1.0",
+ "tex_file": "main.tex",
+ "tex_lines": 6319,
+ "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}

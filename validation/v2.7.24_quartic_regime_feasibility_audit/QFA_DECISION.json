@@ -1,0 +1,71 @@
+{
+ "canonical_high_scale": {
+  "basis": "3H_c/(2mu)=4.286 (analitik), h=2.857, dogal IC e=1 -> R4=1/2; taramada yuksek olcekte 0 quartik satir",
+  "is_canonical_result": true,
+  "label": "THRESHOLD_DYNAMICS_SUPPRESSES_QUARTIC_ACTIVATION",
+  "numerically_resolved": true,
+  "quartic_rows": 0,
+  "secondary_label": "NO_QUARTIC_WINDOW_IN_TESTED_CANONICAL_DOMAIN"
+ },
+ "canonical_window_identified": false,
+ "gate_impact": {
+  "Gate 5": "NOT MET (degismedi)",
+  "Gate 6": "NOT MET (degismedi)",
+  "Gate 8": "PARTIAL (degismedi)",
+  "Gate 9": "NOT MET (degismedi)",
+  "P01": "NOT STARTED (degismedi)",
+  "Stage-5": "CLOSED (degismedi)"
+ },
+ "insufficient_canonical_inputs": {
+  "applies": true,
+  "scope": "lambda_psi, m_psi, E_th yalnizca mertebe/sembolik; bu nedenle 'tum kanonik parametre uzayinda pencere yok' iddia EDILEMEZ"
+ },
+ "labels_not_used": [
+  "CANONICAL_QUARTIC_WINDOW_IDENTIFIED",
+  "NUMERICALLY_UNRESOLVED"
+ ],
+ "labels_used": [
+  "THRESHOLD_DYNAMICS_SUPPRESSES_QUARTIC_ACTIVATION",
+  "NO_QUARTIC_WINDOW_IN_TESTED_CANONICAL_DOMAIN",
+  "CONDITIONAL_BENCHMARK_WINDOW_ONLY",
+  "INSUFFICIENT_CANONICAL_INPUTS"
+ ],
+ "low_scale_control": {
+  "is_canonical_result": false,
+  "label": "CONDITIONAL_BENCHMARK_WINDOW_ONLY",
+  "quartic_rows": 13,
+  "requires_non_canonical_seed": true,
+  "warning": "V0=1e56 kontrolu kozmolojik olarak gecersiz bir degerdir ve seed elle konur; PTUM fiziginin kaniti degildir."
+ },
+ "module": "S10 decision",
+ "no_impossibility_claim": "NO_QUARTIC_WINDOW_IN_TESTED_CANONICAL_DOMAIN yalnizca taranan aralik icindir; 'tum parametre uzayinda imkansiz' iddiasi DEGILDIR.",
+ "numerically_unresolved": false,
+ "q56_gate_advice": {
+  "precondition_met": [
+   "quartic penceresi kanonik yuksek olcekte YOK (taranan aralik)"
+  ],
+  "precondition_missing": [
+   "lambda_psi, m_psi, E_th icin kanonik sayisal degerler",
+   "kuantum vakum seed'i ve inhomojen buyume",
+   "Phi->psi enerji aktarim kanalinin modellenmesi"
+  ],
+  "recommendation": "Q56 ERTELENMELI"
+ },
+ "schema": "ptum.qfa/v1.0",
+ "tested_domain_scope": {
+  "V0_range_GeV4": [
+   1e+56,
+   1e+64
+  ],
+  "note": "bu ARALIK disinda bir sonuc iddia EDILMEZ",
+  "tau_end_mu_inverse": 40.0,
+  "v0_range_mu_psi0": [
+   0.0,
+   8.0
+  ],
+  "x0_range_psi0": [
+   0.0,
+   5.0
+  ]
+ }
+}

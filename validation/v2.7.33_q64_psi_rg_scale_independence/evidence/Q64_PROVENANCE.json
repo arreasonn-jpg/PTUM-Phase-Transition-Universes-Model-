@@ -1,0 +1,83 @@
+{
+  "branch": "arena/df1d29e2-ptum-phase-transition-universe",
+  "git_head": "45562b7e10e69fce2517d65bd16b4b9c3f4e73e5",
+  "main_tex_beklenen_prefix": "0d326d5ed388a3bd",
+  "main_tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+  "main_tex_sha256_prefix": "0d326d5ed388a3bd",
+  "manifest_denetimi": [
+    {
+      "eksik": 0,
+      "ok": 28,
+      "paket": "v2.7.27_q58_linear_psi_perturbation_stability",
+      "uyusmazlik": 0
+    },
+    {
+      "eksik": 0,
+      "ok": 35,
+      "paket": "v2.7.28_q59_tachyonic_growth_nonlinear_onset",
+      "uyusmazlik": 0
+    },
+    {
+      "eksik": 0,
+      "ok": 25,
+      "paket": "v2.7.29_q60_quantum_state_stress_energy_closure",
+      "uyusmazlik": 0
+    },
+    {
+      "eksik": 0,
+      "ok": 23,
+      "paket": "v2.7.30_q61_quantum_renormalization_backreaction_campaign",
+      "uyusmazlik": 0
+    },
+    {
+      "eksik": 0,
+      "ok": 32,
+      "paket": "v2.7.31_q62_covariant_hadamard_uv_closure",
+      "uyusmazlik": 0
+    },
+    {
+      "eksik": 0,
+      "ok": 36,
+      "paket": "v2.7.32_q63_renormalization_conditions_semiclassical_closure",
+      "uyusmazlik": 0
+    }
+  ],
+  "manifest_ozet": {
+    "eksik": 0,
+    "ok": 179,
+    "paket_sayisi": 6,
+    "uyusmazlik": 0
+  },
+  "q63_commit": "45562b7",
+  "q63_manifest_satiri": [
+    {
+      "eksik": 0,
+      "ok": 36,
+      "paket": "v2.7.32_q63_renormalization_conditions_semiclassical_closure",
+      "uyusmazlik": 0
+    }
+  ],
+  "q63_onceki_commit": "6d91291",
+  "q63_sozlesmesi": {
+    "Lambda_over_Hcal": 94.6,
+    "Q61_faz_cozunurluk_ussu": -0.0020524900899487287,
+    "Q61_ussu": 1.7943307602844807,
+    "_kaynak": "Q63 (commit 45562b7) yayimlanmis degerleri; REFERANS olarak donduruldu",
+    "c2_psi2_olculen": 0.0017101258354630569,
+    "c4_olculen": 0.00011606436839234985,
+    "cL_psi2_analitik": -67.60407735387898,
+    "cL_psi2_fit": -65.43570355953904,
+    "dinamik_aralik": 0.9459189996363953,
+    "genel_karar": "PARTIALLY_CLOSED",
+    "korunum_fd_belirsizlik": 1.5418293681030562,
+    "korunum_residual_richardson": 1.19997972180865,
+    "lambda2_orani_B0": 1.000009014862955,
+    "lambda2_orani_B4": 0.4982,
+    "mu_R_psi": "MISSING",
+    "ren8_rho": 0.44140625,
+    "ren8_rho_Q62": 0.4414673,
+    "sema_yayilimi_psi2_rel": 1628468.737,
+    "sema_yayilimi_rho_rel": 1520054.089
+  },
+  "schema": "ptum.q64/v1.0"
+}

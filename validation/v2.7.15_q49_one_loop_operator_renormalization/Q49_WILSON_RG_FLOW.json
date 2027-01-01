@@ -1,0 +1,49 @@
+{
+ "algebraic_check": {
+  "matrix_size": 3,
+  "max_residual": 2.275957200481571e-15,
+  "note": "3x3 karmasik RASTGELE matrislerle (komut etmeyen) dogrulandi; bu bir FIZIK hesabi degil, konvansiyonun cebirsel tutarliligidir.",
+  "passed": true,
+  "tolerance": 1e-10
+ },
+ "computed": false,
+ "consistency_argument": "C Z = sabit (mu-bagimsiz) ve dZ/dt = -gamma Z ise dC/dt = C gamma. Kanit: d(CZ)/dt = Cdot Z + C Zdot = 0 -> Cdot Z = C gamma Z -> Cdot = C gamma (Z tersinir).",
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "lambda_note": {
+  "statement": "Lambda'nin kosmadigi iddiasi EFT bookkeeping duzeyindedir; metin Lambda'yi cutoff olarak kullanir (main.tex:2827) ve degerini vermez."
+ },
+ "no_numeric_assignment": true,
+ "operator_basis_size_flavour_level": 27,
+ "purpose": "Wilson katsayisi RG akisi: sembolik denklemler + cebirsel dogrulama",
+ "schema": "ptum.q49/v1.0",
+ "scheme_dependence": {
+  "note": "fiziksel kaynak katsayisi sema-bagimsizdir; ancak HESAPLANMAMISTIR",
+  "scheme_dependent_intermediate": [
+   "Z_O",
+   "Z_Oi",
+   "gamma_O",
+   "C_f(mu)",
+   "mu_R"
+  ],
+  "scheme_independent_physical": [
+   "(C_f/Lambda) x <O_SM>_R toplami (RG-degismez)"
+  ]
+ },
+ "symbolic_equations": {
+  "lambda_role": "mu d/dmu Lambda = 0  (EFT icinde Lambda bookkeeping; UV degeri fiziksel girdi)",
+  "renormalized_operator": "[O_SM]_R(mu) = Z_O(mu) O_SM + sum_i Z_Oi(mu) O_i",
+  "required_beta_functions": [
+   "gamma_O (bilesik operator)",
+   "beta(C_f) (Wilson)",
+   "gamma_f, gamma_H (alan)",
+   "beta(Y_f) (Yukawa)"
+  ],
+  "source_invariance": "mu d/dmu [ (C_f(mu)/Lambda) <[O_SM]_R(mu)> ] = 0",
+  "wilson_flow": "mu d/dmu C_f(mu) = C_f(mu) gamma_O(mu)   (matris notasyonu, transpozesiz)"
+ },
+ "values_assigned": {
+  "C_f": null,
+  "Lambda": null,
+  "gamma_O": null
+ }
+}

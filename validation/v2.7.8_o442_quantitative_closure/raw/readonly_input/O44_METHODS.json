@@ -1,0 +1,415 @@
+{
+ "rows": [
+  {
+   "V0": 1e+55,
+   "m_psi": 100000000000.0,
+   "window": 1.4177624100166706e-09,
+   "m_Phi": 259735331.43066773,
+   "period_2pi_over_m_Phi": 2.4190722427213503e-08,
+   "periods_in_window": 0.058607692030798964,
+   "first_quarter_period": null,
+   "window_over_period": 0.058607692030798964,
+   "dlnH_over_one_period": 0.013982738134421264,
+   "eps_adiabatic": 0.6107166441631678,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "sub-period (window shorter than one background oscillation): coefficients effectively frozen",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+55,
+   "m_psi": 10000000000000.0,
+   "window": 1.4177624100166706e-11,
+   "m_Phi": 259735331.43066773,
+   "period_2pi_over_m_Phi": 2.4190722427213503e-08,
+   "periods_in_window": 0.0005860769203079896,
+   "first_quarter_period": null,
+   "window_over_period": 0.0005860769203079896,
+   "dlnH_over_one_period": 1.954721026384785e-08,
+   "eps_adiabatic": 0.00018326491910253346,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "sub-period (window shorter than one background oscillation): coefficients effectively frozen",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+55,
+   "m_psi": 1000000000000000.0,
+   "window": 1.4177624100166705e-13,
+   "m_Phi": 259735331.43066773,
+   "period_2pi_over_m_Phi": 2.4190722427213503e-08,
+   "periods_in_window": 5.860769203079896e-06,
+   "first_quarter_period": null,
+   "window_over_period": 5.860769203079896e-06,
+   "dlnH_over_one_period": 1.942890293094043e-14,
+   "eps_adiabatic": 1.8320318348839378e-06,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "sub-period (window shorter than one background oscillation): coefficients effectively frozen",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+58,
+   "m_psi": 100000000000.0,
+   "window": 1.4177624100166706e-09,
+   "m_Phi": 8213552361.396303,
+   "period_2pi_over_m_Phi": 7.649778111491147e-10,
+   "periods_in_window": 1.853337952230239,
+   "first_quarter_period": 2.8567912561835915e-10,
+   "window_over_period": 1.853337952230239,
+   "dlnH_over_one_period": 1.61085451200966,
+   "eps_adiabatic": 3.1986596074197347,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "general non-autonomous",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+58,
+   "m_psi": 10000000000000.0,
+   "window": 1.4177624100166706e-11,
+   "m_Phi": 8213552361.396303,
+   "period_2pi_over_m_Phi": 7.649778111491147e-10,
+   "periods_in_window": 0.018533379522302388,
+   "first_quarter_period": null,
+   "window_over_period": 0.018533379522302388,
+   "dlnH_over_one_period": 0.0005573410701707044,
+   "eps_adiabatic": 0.009672860486292517,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "sub-period (window shorter than one background oscillation): coefficients effectively frozen",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+58,
+   "m_psi": 1000000000000000.0,
+   "window": 1.4177624100166705e-13,
+   "m_Phi": 8213552361.396303,
+   "period_2pi_over_m_Phi": 7.649778111491147e-10,
+   "periods_in_window": 0.00018533379522302386,
+   "first_quarter_period": null,
+   "window_over_period": 0.00018533379522302386,
+   "dlnH_over_one_period": 6.195560733034072e-10,
+   "eps_adiabatic": 5.79358850425664e-05,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "sub-period (window shorter than one background oscillation): coefficients effectively frozen",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+61,
+   "m_psi": 100000000000.0,
+   "window": 1.4177624100166706e-09,
+   "m_Phi": 259735331430.6677,
+   "period_2pi_over_m_Phi": 2.4190722427213508e-11,
+   "periods_in_window": 58.60769203079895,
+   "first_quarter_period": 8.506574460100024e-12,
+   "window_over_period": 58.60769203079895,
+   "dlnH_over_one_period": 1.6082963833499289,
+   "eps_adiabatic": 3.940965653527964,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "general non-autonomous",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+61,
+   "m_psi": 10000000000000.0,
+   "window": 1.4177624100166706e-11,
+   "m_Phi": 259735331430.6677,
+   "period_2pi_over_m_Phi": 2.4190722427213508e-11,
+   "periods_in_window": 0.5860769203079895,
+   "first_quarter_period": 9.031146551806192e-12,
+   "window_over_period": 0.5860769203079895,
+   "dlnH_over_one_period": 1.158949763673083,
+   "eps_adiabatic": 5.302332190337843,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "sub-period (window shorter than one background oscillation): coefficients effectively frozen",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+61,
+   "m_psi": 1000000000000000.0,
+   "window": 1.4177624100166705e-13,
+   "m_Phi": 259735331430.6677,
+   "period_2pi_over_m_Phi": 2.4190722427213508e-11,
+   "periods_in_window": 0.005860769203079895,
+   "first_quarter_period": null,
+   "window_over_period": 0.005860769203079895,
+   "dlnH_over_one_period": 1.8964184576549516e-05,
+   "eps_adiabatic": 0.0018961091116111773,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "sub-period (window shorter than one background oscillation): coefficients effectively frozen",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+63,
+   "m_psi": 100000000000.0,
+   "window": 1.4177624100166706e-09,
+   "m_Phi": 2597353314306.6772,
+   "period_2pi_over_m_Phi": 2.4190722427213504e-12,
+   "periods_in_window": 586.0769203079897,
+   "first_quarter_period": 7.088812050083354e-13,
+   "window_over_period": 586.0769203079897,
+   "dlnH_over_one_period": 1.4502995730640704,
+   "eps_adiabatic": 55.70541440524542,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "general non-autonomous",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+63,
+   "m_psi": 10000000000000.0,
+   "window": 1.4177624100166706e-11,
+   "m_Phi": 2597353314306.6772,
+   "period_2pi_over_m_Phi": 2.4190722427213504e-12,
+   "periods_in_window": 5.860769203079896,
+   "first_quarter_period": 9.002791303605858e-13,
+   "window_over_period": 5.860769203079896,
+   "dlnH_over_one_period": 1.6104210763094648,
+   "eps_adiabatic": 3.7672186348506,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "general non-autonomous",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+63,
+   "m_psi": 1000000000000000.0,
+   "window": 1.4177624100166705e-13,
+   "m_Phi": 2597353314306.6772,
+   "period_2pi_over_m_Phi": 2.4190722427213504e-12,
+   "periods_in_window": 0.05860769203079896,
+   "first_quarter_period": null,
+   "window_over_period": 0.05860769203079896,
+   "dlnH_over_one_period": 0.0139827381344216,
+   "eps_adiabatic": 0.6107166449578664,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "sub-period (window shorter than one background oscillation): coefficients effectively frozen",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+64,
+   "m_psi": 100000000000.0,
+   "window": 1.4177624100166706e-09,
+   "m_Phi": 8213552361396.304,
+   "period_2pi_over_m_Phi": 7.649778111491147e-13,
+   "periods_in_window": 1853.337952230239,
+   "first_quarter_period": 7.088812050083354e-13,
+   "window_over_period": 1853.337952230239,
+   "dlnH_over_one_period": 1.5294015620625256,
+   "eps_adiabatic": 344.05511871302537,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "general non-autonomous",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+64,
+   "m_psi": 10000000000000.0,
+   "window": 1.4177624100166706e-11,
+   "m_Phi": 8213552361396.304,
+   "period_2pi_over_m_Phi": 7.649778111491147e-13,
+   "periods_in_window": 18.53337952230239,
+   "first_quarter_period": 2.835524820033341e-13,
+   "window_over_period": 18.53337952230239,
+   "dlnH_over_one_period": 1.6046101045073273,
+   "eps_adiabatic": 1.718497830627049,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "general non-autonomous",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  },
+  {
+   "V0": 1e+64,
+   "m_psi": 1000000000000000.0,
+   "window": 1.4177624100166705e-13,
+   "m_Phi": 8213552361396.304,
+   "period_2pi_over_m_Phi": 7.649778111491147e-13,
+   "periods_in_window": 0.18533379522302387,
+   "first_quarter_period": null,
+   "window_over_period": 0.18533379522302387,
+   "dlnH_over_one_period": 0.2289907784896107,
+   "eps_adiabatic": 1.0756221799747216,
+   "eps_adiabatic_definition": "max over the window of m_Phi/|Omega| with Omega^2 = omega2_chi: the rate at which the coefficients change divided by the local frequency; values above 0.2 mean the adiabatic (local Floquet) reading is not admissible",
+   "exact_periodic_admissible": false,
+   "why_not_periodic": "H(t) is strictly decreasing along the trajectory (Hdot = -Phi_dot^2/(2M^2) <= 0), so m_eff^2 and H are not periodic: Floquet theory is not applicable to the PTUM background, only its local/adiabatic approximation is",
+   "regime": "sub-period (window shorter than one background oscillation): coefficients effectively frozen",
+   "admissible_methods": [
+    "log-norm Grönwall bound (no periodicity needed)",
+    "fundamental matrix / singular values (exact finite-time)",
+    "Sturm comparison lower bound where omega2 < 0",
+    "adiabatic integral of gamma (estimate only)"
+   ],
+   "inadmissible_methods": [
+    "Floquet exponent (no exact periodicity)",
+    "closed-form constant-coefficient rate as the campaign growth",
+    "instantaneous instability rate read as a net transfer"
+   ]
+  }
+ ],
+ "method_table": {
+  "exact periodic": "Floquet / monodromy; strict: needs m^2(t+T)=m^2(t) and H(t+T)=H(t)",
+  "slowly varying": "adiabatic (local Floquet): exponent = int gamma(H(t),|m^2(t)|) dt, error O(eps_adiab)",
+  "general non-autonomous": "log-norm Grönwall upper bound + fundamental matrix numerically; never equate a local Floquet exponent to the campaign growth"
+ },
+ "decision": "beyond the first e-fold the PTUM background is in the general non-autonomous class, so the audit uses the Grönwall bound as the rigorous statement and the fundamental matrix as the exact finite-time computation; the adiabatic integral is reported only as an estimate"
+}

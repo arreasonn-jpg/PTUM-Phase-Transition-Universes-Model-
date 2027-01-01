@@ -1,0 +1,12 @@
+{
+ "schema": "ptum.o43.reconciliation/v1.0",
+ "note": "this block only compares counts with O4.2's own record. It is *not* part of the derivation and the audits above never read it",
+ "O42_counts": {
+  "proven_sufficient": 29,
+  "proven_insufficient": 0,
+  "unresolved": 9,
+  "classically_invalid": 7
+ },
+ "O42_label": "ANALYTICALLY_DERIVED",
+ "O42_Q1_answer": "exactly when m_eff²(Φ) < 0, i.e. |Φ| < Φ_c, and then everywhere and always"
+}

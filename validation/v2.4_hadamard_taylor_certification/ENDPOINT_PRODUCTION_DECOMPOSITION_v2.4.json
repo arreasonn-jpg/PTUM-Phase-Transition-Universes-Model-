@@ -1,0 +1,370 @@
+{
+ "schema": "ptum.hadamard_taylor_certification.endpoint_decomposition/v2.4",
+ "section_6_1_analytic_split": {
+  "formula": "beta_1 = -(i/(4k)) [H_conf e^{-2 i k eta}]_{eta_start}^{eta_end}, so the endpoint contribution splits into |H_e e^{-2ik eta_e} - H_0|^2/(16 k^2) = [H_0^2 + H_e^2]/(16k^2) - H_0 H_e cos(2 k eta_e)/(8 k^2)",
+  "term_1_accumulated": "the |H_0|^2 + |H_e|^2 part: the two endpoints add incoherently, as if each were an independent kick. It is the part that survives averaging over k and it grows with the window through H_conf(z)",
+  "term_2_interference": "the -H_0 H_e cos(2 k eta_e) part: a two-endpoint interference pattern, oscillating in k with period pi/eta_e and bounded by 2 H_0 H_e/(16 k^2). It is *not* production and must not be removed to obtain one",
+  "why_they_must_be_reported_separately": "the interference term averages to zero under the k-integration over a period but contributes to any single mode; reporting only the total hides which of the two is responsible for the observed structure"
+ },
+ "section_6_2_windows": {
+  "t_end=16": {
+   "hconf_start": 0.04086954511480426,
+   "hconf_end": 0.03271797469630192,
+   "eta_end": 12.51325348314222,
+   "a_end": 1.5777984070427835,
+   "rows": {
+    "k=0.1": {
+     "n_endpoint_with_interference": 0.030547180878122988,
+     "n_accumulated_only": 0.017129909913242956,
+     "interference_cross_term": 0.013417270964880032,
+     "n_total_num": 29.676816076971626,
+     "endpoint_fraction": 0.0010293281057810895,
+     "endpoint_term_is_order_one": false
+    },
+    "k=0.3": {
+     "n_endpoint_with_interference": 0.0012734325734900858,
+     "n_accumulated_only": 0.001903323323693662,
+     "interference_cross_term": -0.0006298907502035763,
+     "n_total_num": 26.950763297302867,
+     "endpoint_fraction": 4.725033422773322e-05,
+     "endpoint_term_is_order_one": false
+    },
+    "k=1": {
+     "n_endpoint_with_interference": 5.095301438649941e-06,
+     "n_accumulated_only": 0.0001712990991324296,
+     "interference_cross_term": -0.00016620379769377965,
+     "n_total_num": 1.881174366479064,
+     "endpoint_fraction": 2.708574776184442e-06,
+     "endpoint_term_is_order_one": false
+    },
+    "k=3": {
+     "n_endpoint_with_interference": 1.3966706348984687e-06,
+     "n_accumulated_only": 1.903323323693662e-05,
+     "interference_cross_term": -1.763656260203815e-05,
+     "n_total_num": 0.0015834157449783337,
+     "endpoint_fraction": 0.000882061858566134,
+     "endpoint_term_is_order_one": false
+    },
+    "k=8": {
+     "n_endpoint_with_interference": 9.52651344297369e-07,
+     "n_accumulated_only": 2.6765484239442123e-06,
+     "interference_cross_term": -1.7238970796468433e-06,
+     "n_total_num": 4.57884872362424e-06,
+     "endpoint_fraction": 0.20805477573046538,
+     "endpoint_term_is_order_one": false
+    },
+    "k=16": {
+     "n_endpoint_with_interference": 7.530984980609679e-07,
+     "n_accumulated_only": 6.691371059860531e-07,
+     "interference_cross_term": 8.396139207491486e-08,
+     "n_total_num": 3.921950596508239e-07,
+     "endpoint_fraction": 1.9202141371476245,
+     "endpoint_term_is_order_one": false
+    },
+    "k=32": {
+     "n_endpoint_with_interference": 3.251143841038604e-07,
+     "n_accumulated_only": 1.6728427649651327e-07,
+     "interference_cross_term": 1.5783010760734716e-07,
+     "n_total_num": 7.53076151438492e-08,
+     "endpoint_fraction": 4.317151505632486,
+     "endpoint_term_is_order_one": false
+    }
+   },
+   "adiabatic_1_at_end": 0.43153206178639536
+  },
+  "t_end=32": {
+   "hconf_start": 0.04086954511480426,
+   "hconf_end": 0.027543589137975614,
+   "eta_end": 21.338057661157332,
+   "a_end": 2.0563264926728033,
+   "rows": {
+    "k=0.1": {
+     "n_endpoint_with_interference": 0.021235277586034784,
+     "n_accumulated_only": 0.015181056378078928,
+     "interference_cross_term": 0.006054221207955856,
+     "n_total_num": 614.3519770194277,
+     "endpoint_fraction": 3.4565327988459063e-05,
+     "endpoint_term_is_order_one": false
+    },
+    "k=0.3": {
+     "n_endpoint_with_interference": 0.00016682762307834755,
+     "n_accumulated_only": 0.0016867840420087701,
+     "interference_cross_term": -0.0015199564189304225,
+     "n_total_num": 272.0527399622078,
+     "endpoint_fraction": 6.132179484813217e-07,
+     "endpoint_term_is_order_one": false
+    },
+    "k=1": {
+     "n_endpoint_with_interference": 0.00011500920739892563,
+     "n_accumulated_only": 0.0001518105637807893,
+     "interference_cross_term": -3.680135638186368e-05,
+     "n_total_num": 14.486175072491113,
+     "endpoint_fraction": 7.939239089918585e-06,
+     "endpoint_term_is_order_one": false
+    },
+    "k=3": {
+     "n_endpoint_with_interference": 2.8016170022427382e-05,
+     "n_accumulated_only": 1.6867840420087702e-05,
+     "interference_cross_term": 1.114832960233968e-05,
+     "n_total_num": 0.01189730252913268,
+     "endpoint_fraction": 0.00235483379142665,
+     "endpoint_term_is_order_one": false
+    },
+    "k=8": {
+     "n_endpoint_with_interference": 3.5139493329890437e-06,
+     "n_accumulated_only": 2.372040059074833e-06,
+     "interference_cross_term": 1.1419092739142108e-06,
+     "n_total_num": 1.198603087892991e-07,
+     "endpoint_fraction": 29.317038880370067,
+     "endpoint_term_is_order_one": false
+    },
+    "k=16": {
+     "n_endpoint_with_interference": 8.461255776080121e-07,
+     "n_accumulated_only": 5.930100147687082e-07,
+     "interference_cross_term": 2.5311556283930385e-07,
+     "n_total_num": 1.1787504705651486e-07,
+     "endpoint_fraction": 7.178156859630686,
+     "endpoint_term_is_order_one": false
+    },
+    "k=32": {
+     "n_endpoint_with_interference": 2.2738661556785155e-07,
+     "n_accumulated_only": 1.4825250369217705e-07,
+     "interference_cross_term": 7.91341118756745e-08,
+     "n_total_num": 4.649956497626562e-08,
+     "endpoint_fraction": 4.890080491804914,
+     "endpoint_term_is_order_one": false
+    }
+   },
+   "adiabatic_1_at_end": 2.782344933151306
+  },
+  "t_end=48": {
+   "hconf_start": 0.04086954511480426,
+   "hconf_end": 0.024638527234363116,
+   "eta_end": 28.41153416124685,
+   "a_end": 2.4723873734428006,
+   "rows": {
+    "k=0.1": {
+     "n_endpoint_with_interference": 0.003851297038276655,
+     "n_accumulated_only": 0.014233604638559208,
+     "interference_cross_term": -0.010382307600282553,
+     "n_total_num": 455.9095312378914,
+     "endpoint_fraction": 8.44750279253773e-06,
+     "endpoint_term_is_order_one": false
+    },
+    "k=0.3": {
+     "n_endpoint_with_interference": 0.0019028563899121224,
+     "n_accumulated_only": 0.001581511626506579,
+     "interference_cross_term": 0.0003213447634055435,
+     "n_total_num": 510.5320654299688,
+     "endpoint_fraction": 3.72720249865117e-06,
+     "endpoint_term_is_order_one": false
+    },
+    "k=1": {
+     "n_endpoint_with_interference": 2.1174470035425178e-05,
+     "n_accumulated_only": 0.0001423360463855921,
+     "interference_cross_term": -0.00012116157635016692,
+     "n_total_num": 15.887833209515811,
+     "endpoint_fraction": 1.3327475028339928e-06,
+     "endpoint_term_is_order_one": false
+    },
+    "k=3": {
+     "n_endpoint_with_interference": 6.306610173119606e-06,
+     "n_accumulated_only": 1.581511626506579e-05,
+     "interference_cross_term": -9.508506091946182e-06,
+     "n_total_num": 0.019539531529445098,
+     "endpoint_fraction": 0.0003227615853336023,
+     "endpoint_term_is_order_one": false
+    },
+    "k=8": {
+     "n_endpoint_with_interference": 3.373784481785724e-06,
+     "n_accumulated_only": 2.2240007247748766e-06,
+     "interference_cross_term": 1.1497837570108474e-06,
+     "n_total_num": 1.034979640657241e-06,
+     "endpoint_fraction": 3.259759273760474,
+     "endpoint_term_is_order_one": false
+    },
+    "k=16": {
+     "n_endpoint_with_interference": 7.115908305695162e-07,
+     "n_accumulated_only": 5.560001811937192e-07,
+     "interference_cross_term": 1.5559064937579708e-07,
+     "n_total_num": 1.6830198312778322e-07,
+     "endpoint_fraction": 4.2280596897615945,
+     "endpoint_term_is_order_one": false
+    },
+    "k=32": {
+     "n_endpoint_with_interference": 2.3730264749984998e-07,
+     "n_accumulated_only": 1.390000452984298e-07,
+     "interference_cross_term": 9.830260220142019e-08,
+     "n_total_num": 4.568088263212644e-08,
+     "endpoint_fraction": 5.194791208630453,
+     "endpoint_term_is_order_one": false
+    }
+   },
+   "adiabatic_1_at_end": 0.3164935815397257
+  },
+  "t_end=64": {
+   "hconf_start": 0.04086954511480426,
+   "hconf_end": 0.0226518626083302,
+   "eta_end": 34.42870045439366,
+   "a_end": 2.849163342872433,
+   "rows": {
+    "k=0.1": {
+     "n_endpoint_with_interference": 0.004112240126174356,
+     "n_accumulated_only": 0.01364641623448555,
+     "interference_cross_term": -0.009534176108311195,
+     "n_total_num": 949.1285844298081,
+     "endpoint_fraction": 4.332648066483844e-06,
+     "endpoint_term_is_order_one": false
+    },
+    "k=0.3": {
+     "n_endpoint_with_interference": 0.0018179918202165847,
+     "n_accumulated_only": 0.0015162684704983949,
+     "interference_cross_term": 0.0003017233497181898,
+     "n_total_num": 850.883096769207,
+     "endpoint_fraction": 2.136594118650938e-06,
+     "endpoint_term_is_order_one": false
+    },
+    "k=1": {
+     "n_endpoint_with_interference": 2.4562174086255983e-05,
+     "n_accumulated_only": 0.00013646416234485554,
+     "interference_cross_term": -0.00011190198825859955,
+     "n_total_num": 20.945691079035043,
+     "endpoint_fraction": 1.1726599993084376e-06,
+     "endpoint_term_is_order_one": false
+    },
+    "k=3": {
+     "n_endpoint_with_interference": 5.957943667112622e-06,
+     "n_accumulated_only": 1.5162684704983949e-05,
+     "interference_cross_term": -9.204741037871327e-06,
+     "n_total_num": 0.04231134965822725,
+     "endpoint_fraction": 0.0001408119503451984,
+     "endpoint_term_is_order_one": false
+    },
+    "k=8": {
+     "n_endpoint_with_interference": 2.983697433466664e-06,
+     "n_accumulated_only": 2.1322525366383677e-06,
+     "interference_cross_term": 8.514448968282964e-07,
+     "n_total_num": 2.9329387623011627e-06,
+     "endpoint_fraction": 1.0173064203787454,
+     "endpoint_term_is_order_one": false
+    },
+    "k=16": {
+     "n_endpoint_with_interference": 7.846299368748845e-07,
+     "n_accumulated_only": 5.330631341595919e-07,
+     "interference_cross_term": 2.5156680271529255e-07,
+     "n_total_num": 2.13621290989785e-07,
+     "endpoint_fraction": 3.6729950148667725,
+     "endpoint_term_is_order_one": false
+    },
+    "k=32": {
+     "n_endpoint_with_interference": 1.7627419557631238e-07,
+     "n_accumulated_only": 1.3326578353989798e-07,
+     "interference_cross_term": 4.300841203641439e-08,
+     "n_total_num": 4.72395923489799e-08,
+     "endpoint_fraction": 3.7314927333431758,
+     "endpoint_term_is_order_one": false
+    }
+   },
+   "adiabatic_1_at_end": 2.5890993660463577
+  }
+ },
+ "section_6_3_scaling": {
+  "t_end=16": {
+   "hconf_end": 0.03271797469630192,
+   "hconf_start": 0.04086954511480426
+  },
+  "t_end=32": {
+   "hconf_end": 0.027543589137975614,
+   "hconf_start": 0.04086954511480426
+  },
+  "t_end=48": {
+   "hconf_end": 0.024638527234363116,
+   "hconf_start": 0.04086954511480426
+  },
+  "t_end=64": {
+   "hconf_end": 0.0226518626083302,
+   "hconf_start": 0.04086954511480426
+  }
+ },
+ "section_6_4_k_range_where_the_endpoint_term_is_order_one": {
+  "criterion": "n_endpoint ~ H_conf^2/(8 k^2) reaches 1 when k ~ H_conf/sqrt(8); with H_conf <= 0.041 that is k <= 0.015, i.e. only modes far outside the horizon and below the k grid's lower end (0.05)",
+  "measured": {
+   "t_end=16": [],
+   "t_end=32": [],
+   "t_end=48": [],
+   "t_end=64": []
+  },
+  "consequence": "the endpoint term is never O(1) on the simulated grid: it is a small correction that nevertheless dominates the *shape* of n_k at high k, where the total occupation is itself small"
+ },
+ "section_6_5_regimes": {
+  "UV": "k >> H_conf: the total occupation falls as k^-2 and the endpoint term makes up an increasing fraction of it; this is where v2.3 measured fractions 3.19e-5 at k=1 rising to 0.9 at k=32",
+  "IR": "k <~ H_conf: no reliable statement, because the adiabatic reference is undefined there (the expansion the reference relies on does not converge) and the mode is super-horizon for part of the window",
+  "separately_reported": true
+ },
+ "section_6_6_non_claim": {
+  "statement": "stripping the endpoint term does not yield physical production. With the endpoint terms removed the remaining n_k is still defined only relative to a chosen adiabatic reference, still changes with the window, and still belongs to a state that is not Hadamard (§2/§3). The decomposition is a description of one window's arithmetic, not a subtraction that turns it into a physical prediction",
+  "forbidden_uses": [
+   "report n_k without the endpoint term as 'the production'",
+   "treat the interference term as numerical noise",
+   "extrapolate the endpoint scaling to t -> infinity"
+  ]
+ },
+ "generated_utc": "2026-12-25T23:36:12Z",
+ "git_head_at_generation": "11c7e818f0201d441d287f29990ed64a51f6a909",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "OPEN",
+  "pr36": "OPEN",
+  "pr36_merged": false,
+  "pr37": "DRAFT",
+  "g6_relic_prediction": "NOT_AVAILABLE",
+  "g8_physical_relic_chain": "OPEN",
+  "maturity_percent": 87.5,
+  "maturity_status": "HOLD",
+  "maturity_delta": 0.0
+ },
+ "checks": {
+  "E1_the_endpoint_split_reproduces_the_total": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "note": "the two-endpoint interference cross term is non-zero for every probed mode, so the split is not a relabelling of one object",
+    "sample": {
+     "n_endpoint_with_interference": 9.52651344297369e-07,
+     "n_accumulated_only": 2.6765484239442123e-06,
+     "interference_cross_term": -1.7238970796468433e-06,
+     "n_total_num": 4.57884872362424e-06,
+     "endpoint_fraction": 0.20805477573046538,
+     "endpoint_term_is_order_one": false
+    }
+   }
+  },
+  "E2_the_interference_term_is_bounded_by_the_accumulated_term": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "reading": "|cross| <= 2 H_0 H_e/(16k^2) <= (H_0^2+H_e^2)/(16k^2) by 2ab <= a^2+b^2, so the interference term can never exceed twice the accumulated term",
+    "max_ratio": 0.9702549431698364
+   }
+  },
+  "E3_no_endpoint_term_is_order_one_on_the_grid": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "criterion": "k <= H_conf/sqrt(8) ~ 0.015, below the simulated range",
+    "reading": "so the endpoint term is always a subdominant correction in amplitude while dominating the high-k shape"
+   }
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [],
+ "evidence_sha256": {
+  "raw_json": "0d98053683ca830d62fc73f9b790bac81cf5aec5d6a5c21d702f2917b939e172"
+ }
+}

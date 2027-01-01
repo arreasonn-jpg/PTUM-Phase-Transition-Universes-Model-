@@ -1,0 +1,93 @@
+{
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "in_scope_false_all": true,
+ "items": [
+  {
+   "dimension": 4,
+   "examples": [
+    "\\xi_\\varphi\\varphi^2 R",
+    "\\xi_H H^\\dagger H R"
+   ],
+   "id": "C1",
+   "in_scope": false,
+   "item": "egrilik operatorleri",
+   "reason": "main.tex:2212 minimal egrilik ciftlemesi secilmis; bu terimler YOK",
+   "sensitivity": "STRUCTURAL",
+   "would_change": "egrilik sektoru acilirsa dim-5 bazina yeni psi-turev yapilari girer"
+  },
+  {
+   "dimension": 7,
+   "examples": [
+    "\\psi (H^\\dagger\\tau^I H) B_{\\mu\\nu}W^{I\\mu\\nu}",
+    "\\psi (H^\\dagger\\tau^I H) B_{\\mu\\nu}\\widetilde W^{I\\mu\\nu}"
+   ],
+   "id": "C2",
+   "in_scope": false,
+   "item": "boyut-7 Higgs-gauge karisik",
+   "reason": "Q50.1 dim-7 defterine kaydetti; dim-5 degil",
+   "sensitivity": "HIGH",
+   "would_change": "dim-7 tamamlanmasi bosonik blogun genislemesini gerektirir"
+  },
+  {
+   "dimension": 5,
+   "examples": [
+    "\\Phi(H^\\dagger H)^2",
+    "\\chi(H^\\dagger H)^2",
+    "\\Phi_{\\rm res}(H^\\dagger H)^2"
+   ],
+   "id": "C3",
+   "in_scope": false,
+   "item": "diger PTUM skalerleri",
+   "reason": "Q50/Q50.1 kapsami yalnizca psi; main.tex:2210 dort skaler tanimlar",
+   "sensitivity": "HIGH",
+   "would_change": "her ek skaler 9'lik bosonik bloga 9 arketip daha ekler (psi -> Phi vb.)"
+  },
+  {
+   "dimension": 7,
+   "examples": [
+    "\\psi\\,\\partial_\\mu(H^\\dagger H)\\partial^\\mu(H^\\dagger H)"
+   ],
+   "id": "C4",
+   "in_scope": false,
+   "item": "ek dim-5 turev yapilari",
+   "reason": "boyut 7; dim-5 turev yapilari Q50.1'de (C1-C4) tuketilmistir",
+   "sensitivity": "LOW",
+   "would_change": "dim-5 kapsaminda degisiklik yok"
+  },
+  {
+   "dimension": 6,
+   "examples": [
+    "(\\bar Q_L\\gamma^\\mu Q_L)(\\bar Q_L\\gamma_\\mu Q_L)"
+   ],
+   "id": "C5",
+   "in_scope": false,
+   "item": "dort-fermiyon operatorleri",
+   "reason": "dim-6; bu paket dim-5 ile sinirli",
+   "sensitivity": "HIGH",
+   "would_change": "4-fermiyon sektoru hem psi'li hem psi'siz yeni bloklar acar"
+  },
+  {
+   "dimension": 6,
+   "examples": [
+    "(\\psi^2/\\Lambda^2)\\bar Q_L C_d H d_R"
+   ],
+   "id": "C6",
+   "in_scope": false,
+   "item": "psi^2 ile giydirilmis Yukawa",
+   "reason": "dim-6",
+   "sensitivity": "MEDIUM",
+   "would_change": "Z2 cift psi yapilari; kapsam disi"
+  }
+ ],
+ "n_items": 6,
+ "purpose": "C kumesi: kapsam disi fakat KARAR DUYARLILIGI tasiyan yapilar. Kapsam disi olmak 'yok' demek degildir; her kalem icin kapsama alinirsa ne olacagi kayitli.",
+ "schema": "ptum.q51/v1.0",
+ "sensitivity_counts": {
+  "HIGH": 3,
+  "LOW": 1,
+  "MEDIUM": 1,
+  "STRUCTURAL": 1
+ },
+ "source_set": "C_out_of_scope",
+ "statement": "Bu alti kalem birlesmis bazin DISINDADIR. Karar bunlara baglidir: C2, C3 ve C5 kapsama alinirsa 'birlesmis baz kapali' iddiasi gecersiz olur."
+}

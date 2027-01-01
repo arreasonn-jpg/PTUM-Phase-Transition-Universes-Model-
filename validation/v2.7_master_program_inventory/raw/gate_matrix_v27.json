@@ -1,0 +1,130 @@
+{
+ "source": "PTUM_10_OF_10_ACCEPTANCE.md",
+ "rows": [
+  {
+   "gate": 1,
+   "title": "Complete action and conventions",
+   "status": "MET",
+   "scope": "classical tree-level EFT",
+   "bold_token": "**MET (classical tree-level EFT)**",
+   "rows_scanned": 3638
+  },
+  {
+   "gate": 2,
+   "title": "Inflation-to-waterfall connection",
+   "status": "PARTIAL",
+   "scope": null,
+   "bold_token": "**PARTIAL**",
+   "rows_scanned": 3638
+  },
+  {
+   "gate": 3,
+   "title": "Hilbert tensors and conservation",
+   "status": "PARTIAL",
+   "scope": null,
+   "bold_token": "**PARTIAL**",
+   "rows_scanned": 3638
+  },
+  {
+   "gate": 4,
+   "title": "Background numerical solution",
+   "status": "MET",
+   "scope": "the homogeneous two-field post-threshold background domain",
+   "bold_token": "**MET for the homogeneous two-field post-threshold background domain**",
+   "rows_scanned": 3638
+  },
+  {
+   "gate": 5,
+   "title": "Waterfall/tachyonic dynamics",
+   "status": "NOT MET",
+   "scope": null,
+   "bold_token": "**NOT MET**",
+   "rows_scanned": 3638
+  },
+  {
+   "gate": 6,
+   "title": "Resonance and relic abundance",
+   "status": "NOT MET",
+   "scope": null,
+   "bold_token": "**NOT MET**",
+   "rows_scanned": 3638
+  },
+  {
+   "gate": 7,
+   "title": "Proxy-fluid realization",
+   "status": "NOT MET",
+   "scope": null,
+   "bold_token": "**NOT MET**",
+   "rows_scanned": 3638
+  },
+  {
+   "gate": 8,
+   "title": "Reheating and entropy",
+   "status": "PARTIAL",
+   "scope": null,
+   "bold_token": "**PARTIAL**",
+   "rows_scanned": 3638
+  },
+  {
+   "gate": 9,
+   "title": "Observational reproducibility",
+   "status": "NOT MET",
+   "scope": null,
+   "bold_token": "**NOT MET**",
+   "rows_scanned": 3638
+  },
+  {
+   "gate": 10,
+   "title": "Software and manuscript reproducibility",
+   "status": "PARTIAL",
+   "scope": null,
+   "bold_token": "**PARTIAL**",
+   "rows_scanned": 3638
+  }
+ ],
+ "counts": {
+  "MET": 2,
+  "PARTIAL": 4,
+  "NOT MET": 4,
+  "UNPARSED": 0
+ },
+ "corroboration": {
+  "checks": [
+   {
+    "source": "validation/v2.5_local_quantum_observables/G6_G8_PHYSICAL_DECISION_v2.5.json",
+    "key": "gate5",
+    "value": "NOT MET",
+    "gate": 5
+   },
+   {
+    "source": "validation/v2.5_local_quantum_observables/G6_G8_PHYSICAL_DECISION_v2.5.json",
+    "key": "gate6",
+    "value": "NOT MET",
+    "gate": 6
+   },
+   {
+    "source": "validation/v2.5_local_quantum_observables/G6_G8_PHYSICAL_DECISION_v2.5.json",
+    "key": "gate8",
+    "value": "PARTIAL",
+    "gate": 8
+   },
+   {
+    "source": "validation/v2.6_renormalization_stability_audit/SCHEME_DEPENDENCE_TABLE_v2.6.json",
+    "key": "verdict",
+    "value": "DEFINED_NOT_CERTIFIED",
+    "gate": null
+   }
+  ],
+  "contradictions": [],
+  "v2.6_invariance_gates": {
+   "gate_5": "NOT MET",
+   "gate_6": "NOT MET",
+   "gate_8": "PARTIAL",
+   "G6_relic": "NOT_AVAILABLE",
+   "G8": "OPEN"
+  },
+  "reading": "the artifacts agree with the matrix where they overlap. Where a document and an artifact disagree, the artifact wins and the disagreement is listed, not averaged"
+ },
+ "generated_utc": "2026-12-27T10:06:12Z",
+ "git_head": "d534766fc7b9aa1fae0ce1accd652600c1747023"
+}

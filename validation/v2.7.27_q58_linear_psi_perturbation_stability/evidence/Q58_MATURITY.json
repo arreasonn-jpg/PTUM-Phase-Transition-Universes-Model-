@@ -1,0 +1,35 @@
+{
+  "axes": [
+    {
+      "axis": "Yazilim ve kanit kokeni",
+      "gaps": [
+        "motor bagimsiz; 13 manifest dogrulandi; 8 analitik kontrol"
+      ],
+      "status": "STRONG"
+    },
+    {
+      "axis": "Sayisal dogrulama",
+      "gaps": [
+        "kontroller gecer ama lineer rejim penceresi ~0.10 e-kat"
+      ],
+      "status": "MODERATE"
+    },
+    {
+      "axis": "Teorik/matematiksel kapanis",
+      "gaps": [
+        "mod denklemi iki yoldan dogrulandi; kuantum renormalizasyonu YOK"
+      ],
+      "status": "MODERATE"
+    },
+    {
+      "axis": "Fiziksel dogrulama",
+      "gaps": [
+        "gozlemsel karsilik yok; nonlineer evrim yok"
+      ],
+      "status": "NONE"
+    }
+  ],
+  "no_fake_percentages": true,
+  "schema": "ptum.q58/v1.0",
+  "title": "Q58 olgunluk (yuzde yok, etiket var)"
+}

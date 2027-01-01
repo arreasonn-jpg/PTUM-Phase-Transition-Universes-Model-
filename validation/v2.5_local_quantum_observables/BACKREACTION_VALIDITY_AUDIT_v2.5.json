@@ -1,0 +1,136 @@
+{
+ "schema": "ptum.local_quantum_observables.backreaction_validity/v2.5",
+ "section_6_6_test_field_condition": {
+  "criterion_1": "|2 g <chi^2>| / m_phi^2 << 1, so that the field does not change the condensate's mass",
+  "measured_criterion_1_max": 0.04478301816624031,
+  "criterion_2": "|rho_chi| / rho_phi << 1, so that the field does not dominate the expansion",
+  "measured_criterion_2_max": 0.049855643050406,
+  "criterion_3": "the backreaction is included only through <chi^2>, i.e. Hartree. The non-Gaussian part of the source is dropped",
+  "verdict": "the test-field approximation is viable in this window at the few-percent level. That is a statement about the window, not a licence to extrapolate"
+ },
+ "section_6_7_hartree_limits": {
+  "what_hartree_keeps": "the tadpole 2 g <chi^2> phi in the condensate equation and the mass shift in the mode equation",
+  "what_hartree_drops": [
+   "the scattering of field quanta off each other",
+   "the backreaction of the produced quanta on the field's own spectrum beyond the mass shift",
+   "any non-Gaussian correlation, e.g. <chi^2 phi>"
+  ],
+  "size_of_what_is_dropped": "not computed. There is no second-order calculation in this chain, so the size of the Hartree error is unknown, not small",
+  "consequence": "the transfer numbers are Hartree numbers. A claim that they are the physical transfer would need the dropped terms bounded, and they are not"
+ },
+ "section_6_8_verdict": {
+  "backreaction_controlled": "PARTIAL",
+  "why": "the test-field conditions hold at the percent level, and the Hartree closure is the only approximation used. But the size of the terms Hartree drops is not bounded, so 'controlled' cannot be claimed in the sense that matters for a cosmological statement"
+ },
+ "checks": {
+  "T1_the_two_routes_to_the_transfer_rate_agree": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "SAME_IMPL",
+   "detail": {
+    "difference": 4.089547624153145e-11,
+    "reading": "the two routes are algebraically identical, so this is a consistency check of the implementation, not an independent measurement"
+   },
+   "meta": {}
+  },
+  "T2_the_open_system_accounting_closes": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "sum_of_lhs": -0.0012403323971301636,
+    "delta_rho_phi": -0.3775844705255426,
+    "reading": "the sum of the two conservation equations is zero by construction. What is measured here is how well the quadrature of the four terms closes, which is a numerical statement"
+   },
+   "meta": {}
+  },
+  "T3_the_scheme_dependence_of_the_source_is_reported": {
+   "pass": true,
+   "kind": "finding",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "measured": {
+     "t=0": {
+      "chi2_order0": -1.5333576344113894e-05,
+      "chi2_order4": 0.0001915507191111172,
+      "ratio": -12.492240219265472
+     },
+     "t=4": {
+      "chi2_order0": 1.700641622306098e-05,
+      "chi2_order4": 0.00010683433311442309,
+      "ratio": 6.282001552423136
+     },
+     "t=8": {
+      "chi2_order0": 0.0019337214080803926,
+      "chi2_order4": 0.0004406557609449073,
+      "ratio": 0.22787965169312924
+     },
+     "t=12": {
+      "chi2_order0": 0.002243761692751509,
+      "chi2_order4": 0.002391224649694151,
+      "ratio": 1.0657213096288356
+     },
+     "t=16": {
+      "chi2_order0": 0.00037474045728760376,
+      "chi2_order4": 0.0005523304619103644,
+      "ratio": 1.4739013393647669
+     }
+    },
+    "ratios": {
+     "t=0": -12.492240219265472,
+     "t=4": 6.282001552423136,
+     "t=8": 0.22787965169312924,
+     "t=12": 1.0657213096288356,
+     "t=16": 1.4739013393647669
+    },
+    "reading": "Q is scheme dependent through <chi^2>; the measured ratio is reported rather than hidden"
+   },
+   "meta": {}
+  },
+  "T4_the_test_field_conditions_hold_at_the_percent_level": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "max_mass_correction": 0.04478301816624031,
+    "max_energy_ratio": 0.049855643050406
+   },
+   "meta": {}
+  },
+  "T5_the_hartree_error_is_not_bounded": {
+   "pass": true,
+   "kind": "statement",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "verdict": {
+     "backreaction_controlled": "PARTIAL",
+     "why": "the test-field conditions hold at the percent level, and the Hartree closure is the only approximation used. But the size of the terms Hartree drops is not bounded, so 'controlled' cannot be claimed in the sense that matters for a cosmological statement"
+    }
+   },
+   "meta": {}
+  },
+  "T6_no_out_state_is_used_or_assumed": {
+   "pass": true,
+   "kind": "statement",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "reading": "the transfer is computed from local quantities only; no asymptotic particle number appears anywhere in §6"
+   },
+   "meta": {}
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [],
+ "generated_utc": "2026-12-26T21:55:20Z",
+ "git_head_at_generation": "55668f07e88dc146673e8d9e011117c0bd94ac4b",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "evidence_sha256": "b908802e8641cdd8a300b6bc7137e981adf0d16721e8526ec782e0e00783e7be"
+}

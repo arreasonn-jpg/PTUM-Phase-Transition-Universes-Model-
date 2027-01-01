@@ -1,0 +1,88 @@
+{
+ "answer": "Ayri bloklar DOGRUDUR (karisim hicbir ciftte mumkun degil), ancak Q50.1'in mod-2 parite gerekcesi YANLIS ATFEDILMISTIR; dogru kural harici fermiyon bacagi sayisidir. Birlesmis bazin kendisi KAPALI DEGILDIR.",
+ "consistency": {
+  "cross_diagrams": 0,
+  "missing_input_items": 14,
+  "n_checks": 20,
+  "numeric_all_passed": true
+ },
+ "deferred": [
+  "Q52-CROSS-BLOCK-DIAGRAM-PROOF",
+  "Q52-EVANESCENT-BASIS",
+  "Q52-DIM7-COMPLETION",
+  "Q52-OTHER-SCALAR-COMBINED-BASIS"
+ ],
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "next_question": "Q52-CROSS-BLOCK-DIAGRAM-PROOF",
+ "no_numeric_assignment": {
+  "anomalous_dimensions": false,
+  "cf_values": false,
+  "coefficients": false,
+  "lambda": false,
+  "mu": false,
+  "yukawa_values": false,
+  "z_matrix_entries": false
+ },
+ "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+ "q47_verdict_updated": false,
+ "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+ "q48_verdict_updated": false,
+ "q49_verdict": "SYMBOLIC_STRUCTURE_ONLY",
+ "q49_verdict_updated": false,
+ "q501_verdict": "Q50_BASIS_CORRECTED",
+ "q501_verdict_updated": false,
+ "q50_verdict": "COMPLETE_BOSONIC_DIM5_BASIS",
+ "q50_verdict_updated": false,
+ "research_question": "Fermiyonik ve bosonik boyut-5 operatorleri gercekten ayri renormalizasyon bloklari olusturuyor mu, yoksa aralarinda bir-ilmek karisimi mumkun mu?",
+ "schema": "ptum.q51/v1.0",
+ "scope_of_verdict": "Yalnizca dim-5 operator uzayinin blok yapisi ve karisim siniflandirmasi. Katsayi, anormal boyut, renormalizasyon iddiasi YOKTUR.",
+ "sub_decisions": {
+  "block_diagonality": {
+   "decision": "CONFIRMED_REASON_CORRECTED",
+   "q501_reason_status": "INSUFFICIENT_MISATTRIBUTED",
+   "rule": "R7",
+   "why": "Blok-kosegen yapi DOGRUDUR, fakat Q50.1'in gerekcesi (mod-2 fermiyon paritesi) YETERSIZDIR: iki blok da parite-+1'dir. Dogru gerekce R7 (harici fermiyon bacak sayisi 2 != 0) ve bu TAM bir simetri degil KINEMATIK bir secim kuralidir."
+  },
+  "bosonic_block": {
+   "decision": "INHERITED_FROM_Q501",
+   "n_operators": 9
+  },
+  "combined_basis_size": {
+   "declared": null,
+   "naive_sum": 36,
+   "why": "kosullu fermiyonik sayim + tanimsiz genisletilmis uzay"
+  },
+  "cross_sector_mixing": {
+   "computed_pairs": 0,
+   "decision": "FORBIDDEN_ALL_PAIRINGS",
+   "labels": {
+    "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS": 9
+   },
+   "possible_pairs": 0,
+   "vocabulary_extended": true
+  },
+  "fermionic_block": {
+   "decision": "CONDITIONAL_FLAVOUR",
+   "n_complex_entries": 27,
+   "n_real_parameters": 54,
+   "n_species": 3,
+   "why": "C_f icin 3x3 boyutu ve texture metinde belirtilmemis (main.tex:2157, 2184-2186)"
+  },
+  "renormalization": {
+   "decision": "NOT_COMPUTED",
+   "entries_computed": 0,
+   "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+   "q49_verdict": "SYMBOLIC_STRUCTURE_ONLY",
+   "why": "14 kalemin 0'i tam belirtilmis; sema/duzenleyici/mu yok"
+  }
+ },
+ "verdict": "COMBINED_BASIS_PARTIAL",
+ "verdict_options": [
+  "COMBINED_BASIS_CLOSED",
+  "COMBINED_BASIS_PARTIAL",
+  "CROSS_SECTOR_MIXING_POSSIBLE",
+  "CROSS_SECTOR_MIXING_COMPUTED",
+  "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS"
+ ],
+ "why_this_label": "Birlesmis baz KAPALI degildir: (i) fermiyonik 27 KOSULLUDUR, (ii) fiziksel bagimsizlik flavour indirgemesiyle KANITLANMAMISTIR, (iii) genisletilmis uzay (L5) TANIMSIZDIR ve (iv) C kumesi kapsam disidir. Ayni zamanda capraz blok karisimi HICBIR ciftte mumkun degildir (R7), bu yuzden CROSS_SECTOR_MIXING_POSSIBLE de secilemez; hesaplama da yapilmadigi icin CROSS_SECTOR_MIXING_COMPUTED hicbir sekilde secilemez."
+}

@@ -1,0 +1,69 @@
+{
+  "envanter": [
+    {
+      "durum": "HAZIR",
+      "kalem": "1-ilmek beta fonksiyonlari (5 baglanti)",
+      "kaynak": "Q66 S1 (bagimsiz)"
+    },
+    {
+      "durum": "HAZIR (gamma^(1)=0, C09)",
+      "kalem": "1-ilmek gamma (alan anomalisi boyutu)",
+      "kaynak": "Q66 S1"
+    },
+    {
+      "durum": "HAZIR (kesin)",
+      "kalem": "Hadamard a1, a2 katsayilari / anomali",
+      "kaynak": "Q66 S2/S3"
+    },
+    {
+      "durum": "HAZIR",
+      "kalem": "4. mertebe adyabatik cikarma operatoru",
+      "kaynak": "Q66 S4 (w2,w4)"
+    },
+    {
+      "durum": "YOK",
+      "kalem": "2-ilmek beta fonksiyonlari",
+      "kaynak": "-"
+    },
+    {
+      "durum": "YOK",
+      "kalem": "2-ilmek CW potansiyeli (cok-olcekli)",
+      "kaynak": "-"
+    },
+    {
+      "durum": "YOK",
+      "kalem": "2-ilmek gamma^(2)",
+      "kaynak": "-"
+    },
+    {
+      "durum": "YOK",
+      "kalem": "2-ilmek Lambda (CC) beta",
+      "kaynak": "-"
+    },
+    {
+      "durum": "YOK",
+      "kalem": "6. mertebe (a3) cikarma / 2-ilmek UV",
+      "kaynak": "-"
+    },
+    {
+      "durum": "YOK",
+      "kalem": "R^2 sektorunun 2-ilmek beta'lari",
+      "kaynak": "-"
+    },
+    {
+      "durum": "KISMI (tek-olcekli mod toplami)",
+      "kalem": "cok-olcekli sayisal altyapi",
+      "kaynak": "Q66 S4 motoru"
+    },
+    {
+      "durum": "YOK",
+      "kalem": "bagimsiz 2-ilmek dogrulama verisi",
+      "kaynak": "-"
+    }
+  ],
+  "kural": "Hicbir 2-ilmek katsayisi UYDURULMADI; 2-ilmek sayisal iddia YOK.",
+  "sayisal_2ilmek_iddiasi": "NOT_READY",
+  "schema": "ptum.q66/v1.0",
+  "verdict": "PARTIAL",
+  "verdict_gerekce": "1-ilmek kesin girdiler (beta, gamma^(1)=0, a1/a2, 4. mertebe cikarma) mevcut; 2-ilmek katsayilari, 2-ilmek CW, cok-olcekli altyapi YOK."
+}

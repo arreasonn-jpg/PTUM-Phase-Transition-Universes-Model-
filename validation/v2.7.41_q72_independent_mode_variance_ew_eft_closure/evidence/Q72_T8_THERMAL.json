@@ -1,0 +1,42 @@
+{
+ "collected_before_Q72_tests": 3288,
+ "gstar_anchors_with_ranges": {
+  "4MeV": {
+   "gstar": 10.75,
+   "note": "e+e- annihilated; range 10.75 exact in SM"
+  },
+  "100MeV": {
+   "gstar": 17.25,
+   "note": "muons+pions; QCD crossover region, range ~15-19"
+  },
+  "0.3GeV": {
+   "gstar": "~30",
+   "note": "hadronic crossover, broad range 20-40"
+  },
+  "1GeV": {
+   "gstar": 61.75,
+   "note": "partonic approx"
+  },
+  "5GeV": {
+   "gstar": 86.25,
+   "note": ""
+  },
+  "50GeV": {
+   "gstar": 96.5,
+   "note": "below EW crossover, Higgs/W/Z partial"
+  },
+  ">=160GeV": {
+   "gstar": 106.75,
+   "note": "full SM"
+  }
+ },
+ "thermalization": {
+  "verdict": "NOT COMPUTABLE",
+  "reasons": [
+   "Gamma=H is the T_rh DEFINITION, not kinetic/chemical equilibrium proof",
+   "no canonical g_psiH value in main.tex -> portal scattering rate unevaluable",
+   "unbroken-phase Gamma3 is vacuum width: thermal masses/Bose-Pauli/finite-T cross sections missing inputs (flagged, not zero-filled)",
+   "g_*s(T) differs from g_*(T) across annihilations; anchors are g_* with stated ranges"
+  ]
+ }
+}

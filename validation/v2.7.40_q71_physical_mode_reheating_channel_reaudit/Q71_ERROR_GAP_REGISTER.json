@@ -1,0 +1,41 @@
+{
+ "schema": "ptum.q71_error_gap_register/v1.0",
+ "errors_found_in_Q70": [
+  {
+   "id": "ERR-Q71-01",
+   "title": "Q70 mode variable at=exp(Nb)*h is aH/(a_*H_*), not a",
+   "evidence": "Q71_T1_VARIABLE.json (symbolic identity u/at = dpsi_true/h = 0 residual); Q71_T2_MODES.json modes[0] (value ratio 0.1803 = h_e, deriv ratio 0.2329)",
+   "detail": "Q70 divided u by at=aH/(a_*H_*) as if it were the scale factor and converted d/dNb with (1-eps) instead of 1. Endpoint: value error x5.545 (=1/h_e), derivative conversion drops the -u term at eps=1. Second conflation: kc grid is endpoint-normalized (a_phys(end)=1) while dpsi used a_pivot=1, missing NF=exp(1.5 Nb_end)=6.75e35 in absolute amplitudes.",
+   "affected": "Q70 post-endpoint growth factors (7.6e7-1e8), beta^2 values (4/25 modes), absolute dpsi amplitudes, and the quantitative form of Q70's 'linear theory self-consumed' claim. All SUPERSEDED by Q71 true-variable values. Qualitative conclusion (strong post-endpoint growth) survives: true growth vs amp_ref at tau=80 is 2.7e7 (kc=0.001)."
+  },
+  {
+   "id": "ERR-Q71-02",
+   "title": "Q70 coherent interference |Cd-Cu*|^2 terms vanish in the massless limit",
+   "evidence": "Q71_T5_CHANNELS.json trace_tests (massless cross max 1.8e-15; massive cross = +4 m1 m2 Re(Cd Cu), measured == predicted)",
+   "detail": "Charged channels carry Cd and Cu* amplitudes with opposite chirality projectors; Tr[p1slash PR p2slash PR]=0, so the interference is exactly zero for massless fermions and +4 m1 m2 Re(Cd Cu) (suppressed by m1 m2/mosc^2 ~ 1e-21) for massive ones. Q70's coherent sums are wrong.",
+   "affected": "Q70 unbroken-phase widths: universal W=16 -> correct W=84 (with 3-generation traces); T_rh(unbroken, universal, Lambda=1e14) 8.22e12 -> 1.88e13 GeV. All Q70 Gamma3/T_rh(unbroken) numbers SUPERSEDED."
+  },
+  {
+   "id": "ERR-Q71-03",
+   "title": "Q70 single-flavour benchmark used Sigma=1 for Cd=1 (Nc dropped in 2-body width)",
+   "evidence": "Q71_T6_BENCHMARKS.json single_down_d (Sigma=3, W=12); Q70_T5_REHEATING.json Lam1e14 single benchmark (T_broken=1100.78)",
+   "detail": "Sigma = sum_f Nc(|c^S|^2+|c^P|^2); a single down entry Cd=1 gives Sigma = Nc = 3. Q70's single benchmark effectively used Sigma=1, underestimating Gamma2 by 3 and T_broken by sqrt(3). Its W=12 was accidentally correct.",
+   "affected": "Q70 single-benchmark Gamma2/T_rh(broken): 1101 -> 1910 GeV at Lambda=1e14. Universal-benchmark Gamma2 (Sigma=21) was correct in both."
+  },
+  {
+   "id": "ERR-Q71-04",
+   "title": "Q70 beta^2 presented as particle number for 4/25 modes; no asymptotic out-basis exists",
+   "evidence": "Q71_T2_MODES.json finite_time_nk_all_modes + long_time_subset; omega2_tau(tau=320) -> -(mpsi/H*)^2 = -0.07626",
+   "detail": "After Phi->0, m_eff^2 -> -mpsi^2 and k_phys redshifts, so omega2_tau -> -(mpsi/H*)^2 < 0 for every fixed comoving k: no asymptotic out vacuum. Q70's beta values were additionally computed in the wrong variable (ERR-01). Finite-time adiabatic occupation numbers are definable only where omega2>0 (8/41 Q71 modes at tau=80) and still drift at tau=320.",
+   "affected": "Q70 production/reheating interpretation of beta^2 (kc=12.96..50.12: 8.8e-4..2.1e-5) SUPERSEDED by Q71 finite-time values (5.4e-5..4.3e-6 at tau=80), labelled finite-time only."
+  }
+ ],
+ "gaps_open": [
+  {"id": "GAP-Q71-01", "title": "Renormalized variance NOT COMPUTABLE", "detail": "No justified finite renormalization condition (open since Q66/Q68); Q71 reports cutoff-labelled bare variance only. Bare exceedance of psi_min at tau>=40 is a limited diagnostic, not a renormalized result."},
+  {"id": "GAP-Q71-02", "title": "Full thermalization NOT COMPUTABLE", "detail": "No canonical g_psiH value; Gamma=H defines T_rh, it is not an equilibrium proof. Portal scattering rate not evaluated (no canonical coupling)."},
+  {"id": "GAP-Q71-03", "title": "Canonical reheating NOT COMPUTABLE (carried)", "detail": "Lambda, C_f have no canonical numerical values in main.tex. Pattern-level T_rh values are conditional; Yukawa-acceptable patterns identified (single-top, hierarchical-saturating) but not selected by the canonical model."},
+  {"id": "GAP-Q71-04", "title": "No nonlinear completion after linear-diagnostic exceedance", "detail": "Bare-variance diagnostic exceeds psi_min between tau=20 and 40 (ratio 8 at tau=40, 1.25e5 at tau=80, kc<=2). What replaces linear evolution there is NOT modelled and NOT claimed."},
+  {"id": "GAP-Q71-05", "title": "Finite-temperature corrections to Gamma3 not computed", "detail": "Unbroken-phase Gamma3 is the vacuum width; thermal masses, Bose/Pauli factors, finite-T cross sections are missing inputs, flagged not zero-filled."},
+  {"id": "GAP-Q71-06", "title": "Tau=80 post Wronskian numerically unresolvable for grown modes", "detail": "kappa80 up to ~1e19 (analytic); computed W at tau=80 is dominated by double-precision cancellation (drift max 4.4e3, inside the kappa*eps envelope). Validation rests on Nb segment (drift 2.5e-11) and tau<=40 (drift 1.3e-6)."}
+ ]
+}

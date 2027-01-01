@@ -1,0 +1,48 @@
+{
+  "Q63_kalinti": {
+    "ampirik_mertebe": 3.2380290428441403,
+    "ince": 2.7418,
+    "kaba": 25.869,
+    "oran": 9.435042672696769,
+    "richardson": 1.19997972180865,
+    "richardson_hata": 1.5418293681030562,
+    "richardson_kontrol": 4.440892098500626e-16
+  },
+  "ayrisim": {
+    "discretizasyon": "ampirik mertebe ~0 -> kalinti ayrisim hatasi DEGIL",
+    "kesme": "modal kesme (Lambda/Hcal=94.6)",
+    "sema_sonlu_kosul": "psi sektorunun sonlu kosullari tanimsiz -> kalintinin bir kismi sozlesme bagimli olabilir; KANITLANMADI"
+  },
+  "kimlik": [
+    {
+      "Q_K1": 0.0,
+      "eps_minus_3p_over_eps": 0.0,
+      "w": 0.3333333333333333
+    },
+    {
+      "Q_K1": 1.0,
+      "eps_minus_3p_over_eps": 1.0,
+      "w": 0.0
+    },
+    {
+      "Q_K1": 4.0,
+      "eps_minus_3p_over_eps": 4.0,
+      "w": -1.0
+    },
+    {
+      "Q_K1": 0.25,
+      "eps_minus_3p_over_eps": 0.25,
+      "w": 0.25
+    }
+  ],
+  "ozdeslik": {
+    "Phi": "Phi_ddot + 3H Phi_dot + V_,Phi = +Q",
+    "Q57_1_A": "Q psi defterinde (psi kaynak, Phi eksi isaretli)",
+    "Q57_1_B": "Q Phi defterinde; toplam ayni, sektor dagilimi farkli",
+    "psi": "eps_dot + 3H(eps+p) = -Q",
+    "toplam": "(eps+p)_tot_dot + 3H(eps+p)_tot = 0"
+  },
+  "schema": "ptum.q64/v1.0",
+  "secenek": "I_KISMI",
+  "sonuc": "Toplam korunum ozdesligi gecerlidir; psi sektorunun tek basina korunumu sonlu kosullara bagli oldugu icin KAPANMAMISTIR. Kalinti sifir-mertebe (p~0) davranis gosterir; bu ayrisim hatasi degil, sistematik bir farkdir. Q62 ile uyusmazlik korunmustur."
+}

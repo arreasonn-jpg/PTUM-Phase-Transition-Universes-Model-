@@ -1,0 +1,33 @@
+{
+  "R1": {
+    "ad": "rho-koordinati",
+    "etki": "rho_psi(mu) = rho_1loop(mu) - rho_1loop(mu_0); rho ve p birlikte oynar; <psi^2> serbest kalir",
+    "kosul": "rho_psi(mu_0) = 0"
+  },
+  "R2": {
+    "ad": "<psi^2>-koordinati",
+    "etki": "<psi^2> belirlenir; rho sabiti yeniden serbestlesir",
+    "kosul": "<psi^2>_psi(mu_0) = 0"
+  },
+  "R3": {
+    "ad": "p-koordinati",
+    "etki": "p = -rho oldugundan R1'in ters isaretli esdegeri",
+    "kosul": "p_psi(mu_0) = 0"
+  },
+  "cevap_1": "HAYIR -> FINITE_CONDITION_NOT_SPECIFIED",
+  "cevap_2": "Kosullu olarak, EK varsayimlarla: (i) psi'nin arka plan degeri sifirsa (psi = 0) ve (ii) psi dongusunun katkisi Phi_c'de ihmal edilebilirse, V_1'(Phi_c)=0 korunur, ancak rho_psi icin HICBIR bilgi vermez.",
+  "cevap_2_ek": "Aktarim icin gereken ek varsayim: 'psi vakum enerjisi bilinen bir olcekte sifira normalize edilmistir'. Bu kanonik metinde YOK.",
+  "kanit": "Kanonik metin yalnizca V_1'(Phi_c) = 0 turunden TUREV kosulu verir (etkin potansiyel minimumu, alan-bagimli). Bu kosul psi-vakum enerjisinin alan-bagimsiz sabitini (rho_psi) FIXLEMEZ.",
+  "karar": "FINITE_CONDITION_NOT_SPECIFIED",
+  "olcek_etkisi": {
+    "basinc_ve_rho_ZIT_isaretli_oynar": true,
+    "p_ailesi_genisligi": -7.290645220604973e+49,
+    "psi2_ailesi_genisligi": 2.9162580882419895e+24,
+    "rho_ailesi_genisligi": 7.290645220604973e+49,
+    "rho_psi_uzerinden_rho_Phi": 7.290645220604973e-15,
+    "yorum": "Aile genisligi, geri tepme oranindan (rho_psi/rho_Phi ~ 1.6e-15) DAHA KUCUK veya ayni mertebeden degil: 7.291e-15. Bu nedenle kosulun belirtilmemis olmasi FIZIKSEL sonuclari degistirmez, ancak FORMEL olarak kapanis YOKTUR."
+  },
+  "schema": "ptum.q65/v1.0",
+  "soru_1": "Kanonik kaynak psi sektoru icin sonlu (finite) vakum kosulu belirtiyor mu?",
+  "soru_2": "CW kosulu psi'ye AKTARILABILIR mi?"
+}

@@ -1,0 +1,36 @@
+{
+ "schema": "ptum.o41.evidence_ledger/v1.0",
+ "git_head_at_generation": "2a47c642f320233e59641a5a270d9e5d0bea32b9",
+ "packages": [
+  {
+   "package": "validation/v2.7.3_mathieu_floquet_audit",
+   "establishes": "O4.1: psi-equation scope, linear stability, Floquet audit, G recomputation, criterion nesting",
+   "used_here_for": "this task"
+  },
+  {
+   "package": "validation/v2.7.2_analytic_pump_bound",
+   "establishes": "O4: pump bound, zero-seed theorem, criterion algebra",
+   "used_here_for": "the audited subject; unchanged (verified)"
+  },
+  {
+   "package": "validation/v2.7.1_inventory_audit",
+   "establishes": "inventory audit + P01 pre-registration v1.0 (frozen)",
+   "used_here_for": "grid and thresholds, read-only"
+  },
+  {
+   "package": "reports/ptum_work_package_verification_2026-12-10.json",
+   "establishes": "published per-row Q, R_vir, w",
+   "used_here_for": "reproduction of the identity checks"
+  },
+  {
+   "package": "validation/v2.7_master_program_inventory",
+   "establishes": "gates, claims, code census",
+   "used_here_for": "context only"
+  }
+ ],
+ "verdicts": {
+  "strongest": "MATHEMATICALLY_PROVEN — zero-seed invariance, ψ-equation reconstruction, the linear operator and its eigenvalues, the three-concept separation, criterion nesting, the w-convention resolution and the second argument y",
+  "weakest": "UNRESOLVED — quantum-seeded growth; pump sufficiency in the overdamped corner",
+  "overall_not_used_to_hide": true
+ }
+}

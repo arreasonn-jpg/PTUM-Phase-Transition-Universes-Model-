@@ -1,0 +1,107 @@
+{
+  "components": [
+    {
+      "component": "provenans ve salt-okunurluk",
+      "note": "8 paket manifesti dogrulandi",
+      "score": 1.0,
+      "weight": 0.07
+    },
+    {
+      "component": "kaynak capalari",
+      "note": "16 capa, 9 ifade yokluk taramasi",
+      "score": 1.0,
+      "weight": 0.06
+    },
+    {
+      "component": "vertex envanteri",
+      "note": "4 vertex, acik indis yapilari",
+      "score": 1.0,
+      "weight": 0.05
+    },
+    {
+      "component": "fermiyon hatti numaralandirmasi",
+      "note": "9 kapanis, 6 tek dongu",
+      "score": 1.0,
+      "weight": 0.07
+    },
+    {
+      "component": "kiralite desenlerinin eksiksizligi",
+      "note": "2^4=16, C(4,2)=6",
+      "score": 1.0,
+      "weight": 0.06
+    },
+    {
+      "component": "Dirac izleri (3 bagimsiz motor)",
+      "note": "16 desen, kesirli aritmetik",
+      "score": 1.0,
+      "weight": 0.11
+    },
+    {
+      "component": "gauge/SU(2)/flavour kontraksiyonlari",
+      "note": "acik indis toplami",
+      "score": 1.0,
+      "weight": 0.11
+    },
+    {
+      "component": "kombinatorik montaj ve operator normalizasyonu",
+      "note": "12 = 2x3x1x2 /2",
+      "score": 1.0,
+      "weight": 0.11
+    },
+    {
+      "component": "dongu integralleri ve UV/IR",
+      "note": "Feynman parametresi, eps konvansiyonlari",
+      "score": 1.0,
+      "weight": 0.07
+    },
+    {
+      "component": "karsiterim / Z / gamma isaret zinciri",
+      "note": "iki tutarli konvansiyon",
+      "score": 1.0,
+      "weight": 0.07
+    },
+    {
+      "component": "Q53 karsilastirmasi",
+      "note": "16 satir, 2 cozulmemis bulgu",
+      "score": 1.0,
+      "weight": 0.05
+    },
+    {
+      "component": "kanonik girdi denetimi",
+      "note": "16 kalem",
+      "score": 1.0,
+      "weight": 0.05
+    },
+    {
+      "component": "benchmark ayrimi",
+      "note": "10 varsayim",
+      "score": 1.0,
+      "weight": 0.04
+    },
+    {
+      "component": "test dosyasi ve manifest",
+      "note": "tests/ + manifest",
+      "score": 1.0,
+      "weight": 0.04
+    },
+    {
+      "component": "KANONIK Z/gamma/beta sayisal hesabi",
+      "note": "hesaplanmadi (C_f, Lambda, mu yok)",
+      "score": 0.0,
+      "weight": 0.03
+    },
+    {
+      "component": "iki-ilmek kanallari",
+      "note": "kapsam disi (Q55)",
+      "score": 0.0,
+      "weight": 0.01
+    }
+  ],
+  "engineering_maturity_pct": 96.0,
+  "module": "S17 completion",
+  "physics_completion_canonical_pct": 0.0,
+  "physics_note": "kanonik Z, gamma, beta ve Wilson katsayisi HESAPLANMADIGI icin fiziksel tamamlanma %0.0'dir; benchmark katsayisi (12) PTUM katsayisi degildir.",
+  "schema": "ptum.q54/v1.0",
+  "warning": "Muhendislik yuzdesi yalnizca test/provenans/kapsam/hesap-motoru kalitesini olcer; FIZIKSEL HESABIN YAPILMADIGINI gizlemez (bkz. physics_completion).",
+  "weight_sum": 1.0000000000000002
+}

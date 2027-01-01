@@ -1,0 +1,139 @@
+{
+ "branches": [
+  {
+   "definition": "X(t_i)=1/sqrt(2 Omega_i), Xdot=(-i Omega_i - Omegadot_i/(2 Omega_i))X",
+   "id": "B0_CANONICAL_1ST_ORDER",
+   "note": "kanonik kaynagin actigi tek dal; birinci mertebe adiyabatik",
+   "status": "CANONICALLY_SPECIFIED"
+  },
+  {
+   "definition": "X(t_i)=1/sqrt(2 Omega_i), Xdot=-i Omega_i X (Omega_dot terimi YOK)",
+   "id": "B1_ZEROTH_ORDER_WKB",
+   "note": "kanonik DEGIL; adiyabatik siparisin etkisini olcmek icin",
+   "status": "CONDITIONAL_BENCHMARK"
+  },
+  {
+   "definition": "W_2 = Omega - Omegaddot/(4 Omega^2) + 3 Omegadot^2/(8 Omega^3); X=(2W_2)^{-1/2} exp(-i int W_2 dt)",
+   "id": "B2_SECOND_ORDER_ADIABATIC",
+   "note": "Hadamard-tutarli adiyabatik durum; kanonik kaynakta SECILMEMIS",
+   "status": "CONDITIONAL_BENCHMARK"
+  },
+  {
+   "definition": "keyfi Gaussian: |u_k|, arg(u_k) ve u_kdot serbest (Wronskian W=i kisasiyor)",
+   "id": "B3_GENERAL_GAUSSIAN",
+   "note": "3 gercek serbestlik - 1 Wronskian = 2 serbest fonksiyon (k basina); kanonik kaynak bunlari SABITLEMEZ",
+   "status": "CONDITIONAL_BENCHMARK"
+  },
+  {
+   "definition": "UV'de adiyabatik acilimdan daha yavas yaklasan durumlar (or. |beta_k|^2 ~ O(1))",
+   "id": "B4_NON_HADAMARD_REJECTED",
+   "note": "bu durumlarda <T_munu> icin sonlu bir cikarma tanimlanamaz; bkz. S7 sayisal kaniti",
+   "status": "REJECTED_FOR_PHYSICAL_RENORMALIZATION"
+  }
+ ],
+ "canonical_anchor": "main.tex:735-772 (eq:waterfall_canonical_frequency, eq:waterfall_wkb_initial, eq:waterfall_wronskian)",
+ "conclusion": {
+  "reasoning": "Kanonik kaynak birinci mertebe adiyabatik IC'yi ve Wronskian'i ACIKCA verir (CANONICALLY_SPECIFIED), ancak (i) Hadamard/UV kosulu, (ii) adiyabatik siparisin Hadamard icin yeterliligi, (iii) t_i'nin fiziksel secimi ve t_i-bagimsizligi BELIRTILMEMISTIR. Bu nedenle tek bir fiziksel n_k spektrumu ilan edilemez; yalnizca 'kanonik IC ile tanimli dal' raporlanir.",
+  "single_physical_state_declared": false,
+  "status": "QUANTUM_INITIAL_STATE_PARTIALLY_SPECIFIED"
+ },
+ "counts_by_status": {
+  "CANONICALLY_SPECIFIED": 6,
+  "NOT_SPECIFIED": 3,
+  "PARTIALLY_SPECIFIED": 3
+ },
+ "inputs": [
+  {
+   "id": "baslangic_modu_uk_t0",
+   "note": "X_k(t_i)=1/sqrt(2 Omega_ki) olarak acikca verilmis",
+   "quantity": "u_k(t_0)",
+   "source": "main.tex:751-757 (eq:waterfall_wkb_initial)",
+   "status": "CANONICALLY_SPECIFIED"
+  },
+  {
+   "id": "baslangic_turevi",
+   "note": "dX/dt = (-i Omega - Omega_dot/(2 Omega)) X",
+   "quantity": "du_k/dt (t_0)",
+   "source": "main.tex:754-757",
+   "status": "CANONICALLY_SPECIFIED"
+  },
+  {
+   "id": "vakum_tanimi",
+   "note": "birinci mertebe WKB/adiyabatik vakum; Bunch-Davies ADI GECMIYOR, tekillik/benzersizlik kaniti yok",
+   "quantity": "hangi durum 'vakum'",
+   "source": "main.tex:745-750",
+   "status": "PARTIALLY_SPECIFIED"
+  },
+  {
+   "id": "adiyabatik_mertebe",
+   "note": "acikca BIRINCI mertebe; Omega_i^2>0 ve |Omega_dot_i/Omega_i^2| < 0.1 varsayilan esik",
+   "quantity": "adyabatik siparis",
+   "source": "main.tex:744-750",
+   "status": "CANONICALLY_SPECIFIED"
+  },
+  {
+   "id": "baslangic_zamani",
+   "note": "kural verilmis (karsilikli zaman yok, tercih edilen hiperyuzey yok); sayisal t_i SECIMDIR ve gozlenebilirlerin t_i-bagimsizligi gosterilmemis",
+   "quantity": "t_i ve baslangic hiperyuzeyi",
+   "source": "main.tex:744-750",
+   "status": "PARTIALLY_SPECIFIED"
+  },
+  {
+   "id": "mod_normalizasyonu",
+   "note": "|X|^2 = 1/(2 Omega) (kanonik Wronskian ile tutarli tek olcek)",
+   "quantity": "|u_k| olcegi",
+   "source": "main.tex:751-757",
+   "status": "CANONICALLY_SPECIFIED"
+  },
+  {
+   "id": "wronskian",
+   "note": "W = i olarak verilmis",
+   "quantity": "W = X Xdot^* - Xdot X^*",
+   "source": "main.tex:758-761",
+   "status": "CANONICALLY_SPECIFIED"
+  },
+  {
+   "id": "uv_hadamard",
+   "note": "psi sektoru icin Hadamard kosulu, UV davranisi veya iki-nokta fonksiyonunun singuler yapisi hakkinda hicbir ifade YOK",
+   "quantity": "UV/Hadamard kosulu",
+   "source": "main.tex (yok)",
+   "status": "NOT_SPECIFIED"
+  },
+  {
+   "id": "sonlu_ti_etkisi",
+   "note": "fiziksel gozlenebilirlerin t_i'den bagimsiz oldugu gosterilmemis",
+   "quantity": "t_i seciminin etkisi",
+   "source": "main.tex (yok)",
+   "status": "NOT_SPECIFIED"
+  },
+  {
+   "id": "geometri_uyumu",
+   "note": "IC'ler onceden verilmis arka plan uzerinde dayatilir; kendine-tutar geometri ve metrik perturbasyonlari yok",
+   "quantity": "durum ile arka plan geometrisi uyumu",
+   "source": "main.tex:773-780",
+   "status": "PARTIALLY_SPECIFIED"
+  },
+  {
+   "id": "yuksek_mertebe_adiyabatik",
+   "note": "2. ve 4. mertebe adiyabatik vakum tanimlanmamis; Hadamard icin gerekli olan mertebe kanonik kaynakta SECILMEMIS",
+   "quantity": "2./4. mertebe adiyabatik durum",
+   "source": "main.tex (yok)",
+   "status": "NOT_SPECIFIED"
+  },
+  {
+   "id": "isgal_sayisi_kurali",
+   "note": "Omega_f^2>0, |Omega_dot_f/Omega_f^2|<0.1 ve Wronskian drift < 1e-7 birlikte saglanmazsa n_k VERILMEZ (sayisal guvenilirlik kurali)",
+   "quantity": "n_k raporlama kosulu",
+   "source": "main.tex:763-772",
+   "status": "CANONICALLY_SPECIFIED"
+  }
+ ],
+ "not_claimed": [
+  "Bunch-Davies vakumunun PTUM tarafindan ongoruldugu",
+  "yuksek mertebe adiyabatik vakumun kanonik oldugu",
+  "baslangic durumunun tek oldugu veya benzersiz oldugu",
+  "n_k'nin fiziksel (tek) bir spektrum oldugu"
+ ],
+ "schema": "ptum.q60/v1.0",
+ "title": "Kanonik kuantum baslangic durumu denetimi"
+}

@@ -1,0 +1,84 @@
+{
+ "cases": [
+  {
+   "definition": "C_f = 0 veya operator etkin eylemde bulunmuyor (yalnizca L_PTUM^(0) skaler sektoru)",
+   "effect_on_o46": "O4.6 karari AYNEN GECERLI (NOT_ADMISSIBLE_IN_CURRENT_MODEL)",
+   "full_classical_invariance": "KORUNUR (denklem duzeyi; PDE iyi-konululuk kosullari saglanirsa)",
+   "homogeneous_invariance": "KORUNUR",
+   "id": "M0",
+   "is_canonical_o46_scope": true,
+   "name": "Kanonik etkin operator yok",
+   "physical_seed_production": "YOK",
+   "source_at_psi_zero": "YOK (derece-0 terim yok)",
+   "textual_basis": "main.tex:2136-2142 (L_rh dislanir), 418-422, 5175-5182",
+   "z2_status": "Skaler kesimde TAM (psi -> -psi)"
+  },
+  {
+   "definition": "C_f != 0 ve operator eylemde; <O_SM> != 0 (kirilmis faz / Higgs kondensati)",
+   "effect_on_o46": "O4.6'nin degismez-altuzay iddiasi L_PTUM^(0) ile sinirlanmalidir; karar bu durumda 'kosullu' hale gelir",
+   "full_classical_invariance": "KAYBOLUR: psi=0 cozum degildir; minimum psi_* != 0",
+   "homogeneous_invariance": "KAYBOLUR (tadpole homojendir)",
+   "id": "M1",
+   "is_canonical_o46_scope": false,
+   "name": "Boyut-5 operator etkin",
+   "physical_seed_production": "VAR (klasik, deterministik): psi_* = -<O_SM>/(Lambda m_eff^2) + kuvartik duzeltme; buyuklugu C_f, Lambda ve <O_SM>'a bagli",
+   "source_at_psi_zero": "<O_SM>/Lambda  != 0",
+   "textual_basis": "main.tex:2154-2155, 2181-2184, 1189",
+   "z2_status": "KIRILMIS (psi^1 terimi)"
+  },
+  {
+   "definition": "Metin C_f, Lambda ve <O_SM>'in degereini vermiyor (fiilen yazili durum)",
+   "effect_on_o46": "Kesin fiziksel hukum VERILMEZ; karar 'kosullu' olarak kaydedilir",
+   "full_classical_invariance": "BELIRSIZ",
+   "homogeneous_invariance": "BELIRSIZ",
+   "id": "M2",
+   "is_canonical_o46_scope": false,
+   "missing_inputs": [
+    {
+     "id": "MI-1",
+     "item": "C_{u,d,e} Wilson katsayilari (deger ve flavor yapisi)",
+     "status": "MISSING_INPUT"
+    },
+    {
+     "id": "MI-2",
+     "item": "Lambda cutoff degeri",
+     "status": "MISSING_INPUT"
+    },
+    {
+     "id": "MI-3",
+     "item": "<O_SM> renormalize beklentisi ve faz (EW kirilmis/simetrik)",
+     "status": "MISSING_INPUT"
+    },
+    {
+     "id": "MI-4",
+     "item": "g_psiH Higgs-portal katsayisi",
+     "status": "MISSING_INPUT"
+    },
+    {
+     "id": "MI-5",
+     "item": "ilgili devirdeki termal gecmis (kirilmis faz mi?)",
+     "status": "MISSING_INPUT"
+    }
+   ],
+   "name": "Katsayi veya kapsam belirsiz",
+   "physical_seed_production": "HESAPLANAMAZ",
+   "source_at_psi_zero": "BELIRSIZ: <O_SM>/Lambda (deger hesaplanamaz)",
+   "textual_basis": "main.tex:2827-2830 ('not fixed', 'no PTUM benchmark value is assigned'), 1153",
+   "z2_status": "BELIRSIZ: terim yazili (psi^1) ama C_f = 0 olup olmadigi bilinmiyor"
+  }
+ ],
+ "columns": [
+  "z2_status",
+  "source_at_psi_zero",
+  "homogeneous_invariance",
+  "full_classical_invariance",
+  "physical_seed_production",
+  "effect_on_o46"
+ ],
+ "generated_utc": "2026-12-29T13:50:22Z",
+ "n_cases": 3,
+ "note": "M0 ve M1 ayni eylemin iki farkli kapsamidir; M2 bunlarin hangisinin gecerli oldugunun metinden belirlenemedigi durumdur.",
+ "present_day_status": "Yazili modelin durumu M2'dir: operator EFT'de yazili, katsayilar sabitlenmemis. O4.6'nin denetledigi kanonik skaler sektor ise M0'dir.",
+ "purpose": "uc model durumunun alti kolonda karsilastirilmasi",
+ "schema": "ptum.o47/v1.0"
+}

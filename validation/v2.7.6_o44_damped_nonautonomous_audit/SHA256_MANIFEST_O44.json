@@ -1,0 +1,82 @@
+{
+ "schema": "ptum.o44.manifest/v1.0",
+ "generated_at_utc": "2026-12-27T16:31:43+00:00",
+ "files": {
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/ENERJI_EVRIMI_O44.md": {
+   "sha256": "d968102133b96ae1987f17381a9bea9515d31aaf72e534a9e86b4ee1f6ee91bb",
+   "bytes": 7257
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/KANIT_SINIFLANDIRMASI_O44.md": {
+   "sha256": "8ae18aabb92771823f5396213e975db551e1f7aa7c9728fe8bc69d574d07a014",
+   "bytes": 6013
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/O44_A_DAMPING.json": {
+   "sha256": "071450ab5ac07a203839d82aadd4058aff49944a423ed9ef6c4c6012a48d0080",
+   "bytes": 3350
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/O44_CLAIMS.json": {
+   "sha256": "cc2d55b952b0774189c9651e5f152d43ec1ebe23c75937f05a89b49e8cc4275f",
+   "bytes": 5770
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/O44_ENERGY.json": {
+   "sha256": "5d17eb85100b2e2b616b6fc843f4debc865d8c1ee45976c2e8145048ecc28846",
+   "bytes": 4432
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/O44_HEADER.json": {
+   "sha256": "2102fe9511c91bd197fd9fff40f1351b086d274b4e3ae69763b3ff28d6ecda48",
+   "bytes": 1732
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/O44_IMMUTABILITY.json": {
+   "sha256": "aa6b5fcd4f5700d448dba4b2219fd72dc453bc66ac90415b8f5c55afebe32365",
+   "bytes": 960
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/O44_INVARIANCE.json": {
+   "sha256": "5672117bdc1b6ae98e7ce32fa3ab0c31f365b0c15e46eb9eebf9ba1f4c7fcf10",
+   "bytes": 1108
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/O44_METHODS.json": {
+   "sha256": "1284b3fa5e86a501ca5bd6161c6ee3137216d5e634ac68dff04457c3146874aa",
+   "bytes": 22761
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/O44_ROWS.json": {
+   "sha256": "d9ae17810b8ef9dd3925456e4c1b8a112066bdb66b40e1730f1ace2ec8e53205",
+   "bytes": 41181
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/O44_SYNTHETIC.json": {
+   "sha256": "46bf564619bc3f11ba17f975864d26af8377c03274f5d252def8f769dd531ee7",
+   "bytes": 9615
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/O44_VERDICTS.json": {
+   "sha256": "388e8bb35547400ed6ebd0e20d26b3090e40e4f30b7b154898dd9bb8316c9cb1",
+   "bytes": 1090
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/PERIYODIK_VE_NONAUTONOMOUS_O44.md": {
+   "sha256": "e68d39ba16df92e933c2b690c659acf32378b7e11613de1b870ee6ad6d12c11c",
+   "bytes": 7458
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/RAPOR_O44_SONUMLU_BUYUME.md": {
+   "sha256": "2388f6bd801bdaec9c07df691635660797751501306b1329197349a76097743b",
+   "bytes": 21385
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/SENTETIK_KONTROLLER_O44.md": {
+   "sha256": "624601764df717cfba7360d97ed3a293fac1bb91df821574724aa1e069742d12",
+   "bytes": 7969
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/SONUM_KALDIRMA_O44.md": {
+   "sha256": "d960e4e3478abbee3d50955eb6f114fd91f1a521f0e02d0a53417927e38f619b",
+   "bytes": 5984
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/UNRESOLVED_SATIRLAR_O44.md": {
+   "sha256": "38e06b864082f9c8348d695793615f8b2d71b173f43fcc377d263dbe0768b898",
+   "bytes": 14670
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/VARSAYIMLAR_VE_GECERLILIK_O44.md": {
+   "sha256": "3217a5d480bfff98b383db33cf7bc028dd6267dee407d0086c98580edfa1debb",
+   "bytes": 9894
+  },
+  "validation/v2.7.6_o44_damped_nonautonomous_audit/code/ptum_o44_damped.py": {
+   "sha256": "18f130294047e91715aaf5e7e3a4885277a74524dc4e5346afe7ac66939a90b8",
+   "bytes": 78475
+  }
+ }
+}

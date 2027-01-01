@@ -1,0 +1,133 @@
+{
+  "claims": [
+    {
+      "claim": "U_Phi_psi = c Phi^2 psi^2, c = alpha m_psi^2/(2 E_th^2) boyutsuz",
+      "evidence": "main.tex:2481, 355-360; S1 turev kontrolu",
+      "id": "L01",
+      "status": "EP"
+    },
+    {
+      "claim": "dU/dPhi = 2c Phi psi^2 ve dU/dpsi = 2c Phi^2 psi",
+      "evidence": "S1 sayisal turev (rel<1e-8)",
+      "id": "L02",
+      "status": "EP"
+    },
+    {
+      "claim": "Q_Phi = -dU/dPhi Phi_dot (konvansiyondan bagimsiz)",
+      "evidence": "S3 random-state kimlikleri",
+      "id": "L03",
+      "status": "EP"
+    },
+    {
+      "claim": "Q_psi^B = +2c Phi psi^2 Phi_dot = -Q_Phi (konvansiyon B)",
+      "evidence": "S3, S5",
+      "id": "L04",
+      "status": "EP"
+    },
+    {
+      "claim": "Q_psi^A = -2c Phi^2 psi psi_dot (konvansiyon A)",
+      "evidence": "S3, S5",
+      "id": "L05",
+      "status": "EP"
+    },
+    {
+      "claim": "Q_psi^B - Q_psi^A = dU/dt",
+      "evidence": "S2 cebir + S5 sayisal kimlik",
+      "id": "L06",
+      "status": "EP"
+    },
+    {
+      "claim": "Iki konvansiyon AYNI toplam enerji ve basinci verir",
+      "evidence": "S2 (rel<1e-12)",
+      "id": "L07",
+      "status": "EP"
+    },
+    {
+      "claim": "Toplam enerji korunumu (U dahil) her iki konvansiyonda saglanir",
+      "evidence": "S3, S5",
+      "id": "L08",
+      "status": "EP"
+    },
+    {
+      "claim": "Kovaryant Q_psi^nu = -2c Phi psi^2 d^nu Phi ve d^0 Phi = -Phi_dot",
+      "evidence": "S3 isaret zinciri",
+      "id": "L09",
+      "status": "EP"
+    },
+    {
+      "claim": "psi=0 degismez alt-manifold; tum kaynaklar tam sifir",
+      "evidence": "S4 + S5 (SEED_0 kosusu)",
+      "id": "L10",
+      "status": "EP"
+    },
+    {
+      "claim": "Kanonik yokusta Q_Phi>0, Q_psi^B<0 (psi -> Phi)",
+      "evidence": "S4",
+      "id": "L11",
+      "status": "EP"
+    },
+    {
+      "claim": "Yon iddiasi konvansiyona baglidir (buyuk seed'de isaret celiskisi)",
+      "evidence": "S5 SEED_200: A ve B zit isaret",
+      "id": "L12",
+      "status": "EP"
+    },
+    {
+      "claim": "Q57'nin eta degerleri konvansiyon B degerleridir ve yeniden uretildi",
+      "evidence": "S6",
+      "id": "L13",
+      "status": "EP"
+    },
+    {
+      "claim": "Eta'nin A degeri farklidir (yeni hesap)",
+      "evidence": "S6",
+      "id": "L14",
+      "status": "EP"
+    },
+    {
+      "claim": "Gereken uyarma enerjisi konvansiyondan bagimsizdir",
+      "evidence": "S6",
+      "id": "L15",
+      "status": "EP"
+    },
+    {
+      "claim": "QFA damping/dogal IC/tarama sonuclari degismedi",
+      "evidence": "S7",
+      "id": "L16",
+      "status": "EP"
+    },
+    {
+      "claim": "'Kucuk H etkisi' psi aktariminin kucuk oldugunu kanitlamaz",
+      "evidence": "S6 ayrim bolumu",
+      "id": "L17",
+      "status": "EP"
+    },
+    {
+      "claim": "Kuantum seed genligi ve psi->SM hizi kanonik olarak hesaplanamaz",
+      "evidence": "Q57 S8 + S6 null kayitlari",
+      "id": "L18",
+      "status": "MP"
+    },
+    {
+      "claim": "Konvansiyon A icin analitik kapasite siniri turetilmedi",
+      "evidence": "S6 (null)",
+      "id": "L19",
+      "status": "MP"
+    },
+    {
+      "claim": "Q57'nin birincil karari degismedi",
+      "evidence": "S9",
+      "id": "L20",
+      "status": "EP"
+    }
+  ],
+  "module": "S10 claim ledger",
+  "n_claims": 20,
+  "n_evidence": 18,
+  "n_partial": 2,
+  "schema": "ptum.q571/v1.0",
+  "status_legend": {
+    "EP": "EVIDENCE (kanit var)",
+    "MP": "PARTIAL_OR_NOT_CLAIMED"
+  }
+}

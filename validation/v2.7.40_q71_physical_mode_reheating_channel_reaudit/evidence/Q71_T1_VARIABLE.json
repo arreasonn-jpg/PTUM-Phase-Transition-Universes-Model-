@@ -1,0 +1,12 @@
+{
+ "symbolic_d_true_dNb": "(-u(Nb) + Derivative(u(Nb), Nb))*exp(-Nb)",
+ "symbolic_d_q70_dNb_epsSub": "(epsilon*u(Nb) - u(Nb) + Derivative(u(Nb), Nb))*exp(-Nb)/h(Nb)",
+ "identity_u_over_at_minus_dpsi_over_h": "0",
+ "endpoint": {
+  "h_end": 0.18033930232687698,
+  "eps_end": 0.9999998569699015,
+  "value_ratio_true_over_q70": 5.545102964784867,
+  "note": "dpsi_Q70 = dpsi_true/h; Q70 d/dNb used (1-eps) [=dln(at)/dNb] instead of 1 [=dln a/dNb]; at eps=1 Q70 derivative drops the -u term entirely"
+ },
+ "derivation": "at=exp(Nb)*h=a_tilde*h => u/at = (u/a_tilde)/h = dpsi_true/h. dpsi_true'=(u'-u)/a_tilde. Q70: (u/at)'=(u'-u*(1-eps))/at."
+}

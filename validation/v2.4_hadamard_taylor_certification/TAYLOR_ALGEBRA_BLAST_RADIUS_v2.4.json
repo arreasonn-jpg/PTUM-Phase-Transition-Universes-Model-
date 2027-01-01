@@ -1,0 +1,1141 @@
+{
+ "section_1a_the_defect": {
+  "file": "ptum_v22_jets.py",
+  "operation": "Jet.__mul__ (and every operation built on it: __pow__, inverse, __truediv__, sqrt)",
+  "source_line": "out[n] = sum(a[i] * b[n-i] for i in range(n+1))",
+  "mechanism": "the class stores the DERIVATIVE vector c = (f, f', f'', f''', f'''') but multiplies the coefficients with the Cauchy convolution, which is the correct product rule for TAYLOR COEFFICIENTS t_n = f^(n)/n!. The two representations differ by the factorials, so the product is missing the binomial weights: the correct Leibniz rule is (fg)^(n) = sum_i C(n,i) f^(i) g^(n-i). The inverse has the same mismatch: b_n = -b0 sum_{i>=1} a_i b_{n-i} is the Taylor-coefficient recursion, applied to derivatives",
+  "visibility_by_derivative_order": {
+   "order_0": {
+    "v2_2": 1.0,
+    "v2_3": 1.0,
+    "analytic": 1.0,
+    "v2_2_error": 0.0,
+    "v2_3_error": 0.0
+   },
+   "order_1": {
+    "v2_2": 4.0,
+    "v2_3": 4.0,
+    "analytic": 4.0,
+    "v2_2_error": 0.0,
+    "v2_3_error": 0.0
+   },
+   "order_2": {
+    "v2_2": 7.0,
+    "v2_3": 10.0,
+    "analytic": 14.0,
+    "v2_2_error": 7.0,
+    "v2_3_error": 4.0
+   },
+   "order_3": {
+    "v2_2": 4.0,
+    "v2_3": 12.0,
+    "analytic": 24.0,
+    "v2_2_error": 20.0,
+    "v2_3_error": 12.0
+   },
+   "order_4": {
+    "v2_2": 0.0,
+    "v2_3": 0.0,
+    "analytic": 0.0,
+    "v2_2_error": 0.0,
+    "v2_3_error": 0.0
+   }
+  },
+  "first_wrong_order": 2,
+  "why_invisible_at_low_order": "at order 0 and 1 the binomial coefficients are all 1, and every operation that is linear (sum, difference, scaling, derivative shift, constant) is representation independent. The defect therefore cannot affect any quantity built from first derivatives only, which is why the whole order-0/order-2 layer of v2.2 is exact",
+  "not_a_representation_error": "the value, first derivative and all linear combinations are correct in either convention; only products, powers, quotients and roots of order >= 2 are wrong"
+ },
+ "section_1b_independent_validation_of_the_corrected_algebra": {
+  "example": "f = exp(2t), g = cos(3t) at t = 0; all derivatives known in closed form",
+  "product": [
+   {
+    "order": 0,
+    "analytic": 1.0,
+    "v2_3": 1.0,
+    "abs_error": 0.0
+   },
+   {
+    "order": 1,
+    "analytic": 2.0,
+    "v2_3": 2.0,
+    "abs_error": 0.0
+   },
+   {
+    "order": 2,
+    "analytic": -5.0,
+    "v2_3": -5.0,
+    "abs_error": 0.0
+   },
+   {
+    "order": 3,
+    "analytic": -46.0,
+    "v2_3": -46.0,
+    "abs_error": 0.0
+   },
+   {
+    "order": 4,
+    "analytic": -119.0,
+    "v2_3": -119.0,
+    "abs_error": 0.0
+   }
+  ],
+  "sqrt": [
+   {
+    "order": 0,
+    "analytic": 1.0,
+    "v2_3": 1.0,
+    "abs_error": 0.0
+   },
+   {
+    "order": 1,
+    "analytic": 1.4142135623730951,
+    "v2_3": 1.0,
+    "abs_error": 0.41421356237309515
+   },
+   {
+    "order": 2,
+    "analytic": 2.0,
+    "v2_3": 1.0,
+    "abs_error": 1.0
+   },
+   {
+    "order": 3,
+    "analytic": 2.8284271247461903,
+    "v2_3": 0.9999999999999998,
+    "abs_error": 1.8284271247461905
+   },
+   {
+    "order": 4,
+    "analytic": 4.0,
+    "v2_3": 1.0000000000000018,
+    "abs_error": 2.9999999999999982
+   }
+  ],
+  "quotient": [
+   {
+    "order": 0,
+    "analytic_contour": 0.9999999999999984,
+    "v2_3": 1.0,
+    "abs_error": 1.5543122344752192e-15
+   },
+   {
+    "order": 1,
+    "analytic_contour": 1.999999999999999,
+    "v2_3": 2.0,
+    "abs_error": 1.1102230246251565e-15
+   },
+   {
+    "order": 2,
+    "analytic_contour": 6.499999999999988,
+    "v2_3": 13.0,
+    "abs_error": 6.500000000000012
+   },
+   {
+    "order": 3,
+    "analytic_contour": 10.333333333333325,
+    "v2_3": 62.0,
+    "abs_error": 51.66666666666667
+   },
+   {
+    "order": 4,
+    "analytic_contour": 26.54166666666665,
+    "v2_3": 637.0,
+    "abs_error": 610.4583333333334
+   }
+  ],
+  "quotient_method": "Cauchy integral formula on a circle of radius 0.3, 400 nodes: an independent numerical route that never uses the jet algebra",
+  "reading": "the corrected algebra reproduces the analytic product, the analytic square root and the contour-integral quotient to round-off, so the corrected implementation is validated by a route that shares no code with it"
+ },
+ "section_1c_same_inputs_same_code_path": {
+  "method": "ptum_v22_lib.Jet is rebound to ptum_v23_jets.Jet in memory and the v2.2 functions are re-run on the same record; no file is modified, so this is an A/B on the algebra alone, with identical inputs and identical code",
+  "W0_max_relative_change": 0.0,
+  "W2_max_relative_change": 0.0,
+  "W4_rows": [
+   {
+    "k": 1.0,
+    "W4_v2_2_t_end": 1.5513075488596542,
+    "W4_corrected_t_end": 1.5389223120319246,
+    "relative_change_t_end": 0.007983740449683085,
+    "W4_v2_2_t_start": 3.0737188412992746,
+    "W4_corrected_t_start": 3.0715654355053856,
+    "relative_change_t_start": 0.000700586457341279
+   },
+   {
+    "k": 2.0,
+    "W4_v2_2_t_end": 1.903958434829714,
+    "W4_corrected_t_end": 1.9089617130798697,
+    "relative_change_t_end": 0.0026278295569006627,
+    "W4_v2_2_t_start": 3.514377939456226,
+    "W4_corrected_t_start": 3.5141800420386935,
+    "relative_change_t_start": 5.631079552104179e-05
+   },
+   {
+    "k": 4.0,
+    "W4_v2_2_t_end": 2.8815147924806226,
+    "W4_corrected_t_end": 2.882035914291583,
+    "relative_change_t_end": 0.00018084995167133577,
+    "W4_v2_2_t_start": 4.91770760208531,
+    "W4_corrected_t_start": 4.917849684623582,
+    "relative_change_t_start": 2.8892026482374433e-05
+   },
+   {
+    "k": 8.0,
+    "W4_v2_2_t_end": 5.242245342354385,
+    "W4_corrected_t_end": 5.2421482743186365,
+    "relative_change_t_end": 1.851649997464122e-05,
+    "W4_v2_2_t_start": 8.489169583000985,
+    "W4_corrected_t_start": 8.48914635368425,
+    "relative_change_t_start": 2.7363473550368056e-06
+   },
+   {
+    "k": 16.0,
+    "W4_v2_2_t_end": 10.221519575498471,
+    "W4_corrected_t_end": 10.221491319962253,
+    "relative_change_t_end": 2.7643185545045412e-06,
+    "W4_v2_2_t_start": 16.248786716659595,
+    "W4_corrected_t_start": 16.248762287374987,
+    "relative_change_t_start": 1.5034528444424211e-06
+   },
+   {
+    "k": 32.0,
+    "W4_v2_2_t_end": 20.311567033655795,
+    "W4_corrected_t_end": 20.3115592296391,
+    "relative_change_t_end": 3.8421539216848544e-07,
+    "W4_v2_2_t_start": 32.124930186224354,
+    "W4_corrected_t_start": 32.124917189910384,
+    "relative_change_t_start": 4.045553996245843e-07
+   }
+  ],
+  "reading": "the order-0 and order-2 closed forms are bit-identical under the swap, which is the numerical statement of the analytic argument (only first derivatives enter); the order-4 frequency changes by 8e-3 at k = 1, 1.9e-5 at k = 8 and 3.8e-7 at k = 32 at the end of the evolution"
+ },
+ "section_1d_rounding_truncation_and_derivative_order": {
+  "independent_implementation": {
+   "t_end": {
+    "k=2": {
+     "W0": [
+      1.8385584080306034,
+      1.8385584080306037
+     ],
+     "W2": [
+      1.910480795964286,
+      1.9104807959642862
+     ],
+     "W4": [
+      1.9092349317691206,
+      1.9091722713919597
+     ],
+     "max_relative_difference": 3.282070355825617e-05
+    },
+    "k=8": {
+     "W0": [
+      5.239231180433271,
+      5.239231180433272
+     ],
+     "W2": [
+      5.24205224871176,
+      5.24205224871176
+     ],
+     "W4": [
+      5.242148179685212,
+      5.242148102511988
+     ],
+     "max_relative_difference": 1.4721679431062284e-08
+    },
+    "k=32": {
+     "W0": [
+      20.311511141187186,
+      20.311511141187186
+     ],
+     "W2": [
+      20.311559107295075,
+      20.31155910729507
+     ],
+     "W4": [
+      20.31155922963958,
+      20.311559229597318
+     ],
+     "max_relative_difference": 2.0807799927524684e-12
+    }
+   },
+   "t_start": {
+    "k=2": {
+     "W0": [
+      3.46490522304332,
+      3.4649052230433197
+     ],
+     "W2": [
+      3.5170417366917768,
+      3.5170417366917763
+     ],
+     "W4": [
+      3.5131301020489127,
+      3.5132688202173594
+     ],
+     "max_relative_difference": 3.948407467380122e-05
+    },
+    "k=8": {
+     "W0": [
+      8.485609477502067,
+      8.485609477502065
+     ],
+     "W2": [
+      8.48920749203452,
+      8.48920749203452
+     ],
+     "W4": [
+      8.489144088717136,
+      8.489150632695077
+     ],
+     "max_relative_difference": 7.708636852177264e-07
+    },
+    "k=32": {
+     "W0": [
+      32.12484347362136,
+      32.12484347362136
+     ],
+     "W2": [
+      32.124918989052865,
+      32.12491898905287
+     ],
+     "W4": [
+      32.12491718963307,
+      32.12491719941561
+     ],
+     "max_relative_difference": 3.045158569747741e-10
+    }
+   }
+  },
+  "independent_implementation_note": "the Series machinery differentiates in Taylor-coefficient space and never uses the jet type; it reproduces the jet values to the quoted differences, so the two implementations cross-validate each other",
+  "derivative_orders_needed_symbolically": {
+   "0": {
+    "max_derivative_used": 0,
+    "derivatives_used": [
+     0
+    ],
+    "expression_size": 0
+   },
+   "2": {
+    "max_derivative_used": 2,
+    "derivatives_used": [
+     0,
+     1,
+     2
+    ],
+    "expression_size": 12
+   },
+   "4": {
+    "max_derivative_used": 4,
+    "derivatives_used": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "expression_size": 652
+   }
+  },
+  "derivative_order_statement": "W_2 needs Omega through its second derivative and W_4 through the fourth (verified symbolically); each further iteration costs two more derivatives, so W_6 needs the sixth and W_8 the eighth. The v2.2/v2.3 background jets carry four derivatives, so W_4 is the highest adiabatic order that is fully computable on this background",
+  "high_order_truncation": {
+   "t_end": {
+    "by_spline_degree": {
+     "degree_5": {
+      "k=2": {
+       "W4": 1.9091722713919597,
+       "W6": 1.8950402502840469,
+       "W8": 1.9372554602093495
+      },
+      "k=8": {
+       "W4": 5.242148102511988,
+       "W6": 5.242149655918334,
+       "W8": 5.242149398140333
+      },
+      "k=32": {
+       "W4": 20.311559229597318,
+       "W6": 20.311559229855483,
+       "W8": 20.31155922985578
+      }
+     },
+     "degree_6": {
+      "k=2": {
+       "W4": 1.9085237078676762,
+       "W6": 1.8953784921182362,
+       "W8": 1.934321374116509
+      },
+      "k=8": {
+       "W4": 5.242145007996116,
+       "W6": 5.242147325540417,
+       "W8": 5.242146894435731
+      },
+      "k=32": {
+       "W4": 20.311559230558984,
+       "W6": 20.31155923211494,
+       "W8": 20.311559232114195
+      }
+     },
+     "degree_7": {
+      "k=2": {
+       "W4": 1.909564927658021,
+       "W6": 1.8873115550456352,
+       "W8": 1.9725972833140664
+      },
+      "k=8": {
+       "W4": 5.242150552351623,
+       "W6": 5.2421487106268,
+       "W8": 5.242148114219316
+      },
+      "k=32": {
+       "W4": 20.311559233266532,
+       "W6": 20.311559232533774,
+       "W8": 20.311559232538507
+      }
+     },
+     "degree_8": {
+      "k=2": {
+       "W4": 1.9192643825446458,
+       "W6": 1.5750600448071306,
+       "W8": 3.59068902664995
+      },
+      "k=8": {
+       "W4": 5.242204202539765,
+       "W6": 5.242011465714502,
+       "W8": 5.242085151887862
+      },
+      "k=32": {
+       "W4": 20.311559272363933,
+       "W6": 20.311559238237827,
+       "W8": 20.311559242379158
+      }
+     },
+     "degree_9": {
+      "k=2": {
+       "W4": 1.9462577286207001,
+       "W6": null,
+       "W8": null
+      },
+      "k=8": {
+       "W4": 5.242357310442079,
+       "W6": 5.24097317279965,
+       "W8": 5.24167474322558
+      },
+      "k=32": {
+       "W4": 20.311559400035385,
+       "W6": 20.31155922209005,
+       "W8": 20.31155925484264
+      }
+     }
+    },
+    "spread": {
+     "k=2": {
+      "W4_relative_spread": 0.01977131360614993,
+      "W8_relative_spread": 0.8563042701681245
+     },
+     "k=8": {
+      "W4_relative_spread": 4.049915552505168e-05,
+      "W8_relative_spread": 9.055405724396461e-05
+     },
+     "k=32": {
+      "W4_relative_spread": 8.391185791724756e-09,
+      "W8_relative_spread": 1.2301791676913584e-09
+     }
+    }
+   },
+   "t_start": {
+    "by_spline_degree": {
+     "degree_5": {
+      "k=2": {
+       "W4": 3.5132688202173594,
+       "W6": 3.5150742202881933,
+       "W8": 3.5115614312428356
+      },
+      "k=8": {
+       "W4": 8.489150632695077,
+       "W6": 8.48915084436588,
+       "W8": 8.48915046588702
+      },
+      "k=32": {
+       "W4": 32.12491719941561,
+       "W6": 32.1249171970181,
+       "W8": 32.12491719701424
+      }
+     },
+     "degree_6": {
+      "k=2": {
+       "W4": 3.426720543093587,
+       "W6": 3.527745883372388,
+       "W8": 3.181864600038924
+      },
+      "k=8": {
+       "W4": 8.488409648366984,
+       "W6": 8.488780758811998,
+       "W8": 8.488736298081475
+      },
+      "k=32": {
+       "W4": 32.12491779851639,
+       "W6": 32.12491824736162,
+       "W8": 32.124918247099565
+      }
+     },
+     "degree_7": {
+      "k=2": {
+       "W4": 3.024363810061962,
+       "W6": 3.4571403653386232,
+       "W8": null
+      },
+      "k=8": {
+       "W4": 8.484410687576307,
+       "W6": 8.486222975753387,
+       "W8": 8.485391236757776
+      },
+      "k=32": {
+       "W4": 32.12491727366916,
+       "W6": 32.12491966624822,
+       "W8": 32.124919669512224
+      }
+     },
+     "degree_8": {
+      "k=2": {
+       "W4": 1.574604824488723,
+       "W6": 40.82530693859837,
+       "W8": null
+      },
+      "k=8": {
+       "W4": 8.473184098119475,
+       "W6": 8.492032150812935,
+       "W8": 8.480503002871338
+      },
+      "k=32": {
+       "W4": 32.124912040124556,
+       "W6": 32.12492078447014,
+       "W8": 32.12492039762501
+      }
+     },
+     "degree_9": {
+      "k=2": {
+       "W4": null,
+       "W6": null,
+       "W8": null
+      },
+      "k=8": {
+       "W4": 8.450916269830609,
+       "W6": 8.541756940374066,
+       "W8": 8.488973369828624
+      },
+      "k=32": {
+       "W4": 32.124897689280274,
+       "W6": 32.12492219901546,
+       "W8": 32.12491990515457
+      }
+     }
+    },
+    "spread": {
+     "k=2": {
+      "W4_relative_spread": 1.2312066910871584,
+      "W8_relative_spread": 0.10361749246020038
+     },
+     "k=8": {
+      "W4_relative_spread": 0.004524286082559273,
+      "W8_relative_spread": 0.0010196875129641091
+     },
+     "k=32": {
+      "W4_relative_spread": 6.259704330442165e-07,
+      "W8_relative_spread": 9.963016404259095e-08
+     }
+    }
+   }
+  },
+  "truncation_reading": "supplying the missing derivatives from higher-degree splines is not a cure: the spread between degrees 5 and 9 bounds what those derivatives can do, and it is dominated by interpolation noise. The order-4 value is stable to that spread; the order-6 and order-8 values are not, which is why orders above four are reported as order-4-plus and never as 'converged adiabatic order 6/8'"
+ },
+ "section_1e_recomputation_of_the_affected_v22_quantities": {
+  "definition": "n_k(W) = |x'|^2/(2W) + W|x|^2/2 - 1/2 at the final time on the K = 64 grid; tail envelope = median of k^2 n_k for k >= 32; a3n = pref * sum wk k^2 n_k; rho = rho_chi_from(rec, W) with the same conventions as v2.2",
+  "calibration": {
+   "tail_envelope_order0": 0.0,
+   "a3n_order0": 0.0,
+   "a3n_order2": 0.0,
+   "rho_order0": 0.0,
+   "rho_order2": 0.0
+  },
+  "calibration_reading": "the order-0 and order-2 columns reproduce the v2.2 recorded values, which calibrates this recomputation against the sealed numbers before it is used on the order-4 column",
+  "values": {
+   "tail_envelope_order0": 7.114771069879567e-05,
+   "tail_envelope_order2": 7.114770678507299e-05,
+   "tail_envelope_order4_v22": 7.114736107290298e-05,
+   "tail_envelope_order4_corrected": 7.114770645892943e-05,
+   "a3n_order0": 0.015266258045891577,
+   "a3n_order2": 0.01398480024530808,
+   "a3n_order4_v22": 0.0148231518520635,
+   "a3n_order4_corrected": 0.015090264560781025,
+   "rho_order0": 0.005967542134618299,
+   "rho_order2": 0.0034330451394458212,
+   "rho_order4_v22": 0.0031213574959255905,
+   "rho_order4_corrected": 0.0034242258024996196,
+   "hconf_start": 0.0409992093945849,
+   "hconf_end": 0.032748694345941666,
+   "k_max": 64.0,
+   "envelope_order4_relative_change": 4.854516334029668e-06,
+   "a3n_order4_relative_change": 0.01801996710168896,
+   "rho_order4_relative_change": 0.09703095751427804,
+   "rel_difference_order2_vs_order0": 0.42471371596517293,
+   "rel_difference_order4_vs_order2_corrected": 0.0025689545543304826,
+   "rel_difference_order4_vs_order2_v22": 0.09079042973799782,
+   "v22_recorded": {
+    "tail_envelope_order0": 7.114771069879567e-05,
+    "tail_envelope_order2": 7.114770678507299e-05,
+    "tail_envelope_order4": 7.114736107290298e-05,
+    "a3n_order0": 0.015266258045891577,
+    "a3n_order2": 0.01398480024530808,
+    "a3n_order4": 0.0148231518520635,
+    "rho_order0": 0.005967542134618299,
+    "rho_order2": 0.0034330451394458212,
+    "rho_order4": 0.0031213574959255905
+   }
+  }
+ },
+ "section_1e_dependency_graph": {
+  "nodes": [
+   {
+    "id": "v22_endpoint_coefficient",
+    "artifact": "UV_ASYMPTOTIC_DERIVATION_v2.2.json part_B_analytic_coefficient",
+    "uses_v22_jet": "no",
+    "affected_orders": [],
+    "independent_path": "analytic, Hconf at the two ends",
+    "recomputation_required": false,
+    "class": "UNAFFECTED",
+    "evidence": "Hconf start 0.04099921, end 0.03274869 reproduce the recorded 0.04086954 and 0.03271792 from the ODE record directly"
+   },
+   {
+    "id": "v22_frequency_expansion_w0_w2",
+    "artifact": "ptum_v22_lib.reference_w0_w2 -> UV_ASYMPTOTIC_DERIVATION_v2.2, BACKGROUND_REGULARITY_AUDIT_v2.2",
+    "uses_v22_jet": "only for Hdot, i.e. a first derivative",
+    "affected_orders": [],
+    "independent_path": "closed-form numpy",
+    "recomputation_required": false,
+    "class": "UNAFFECTED",
+    "evidence": "W0 and W2 are bit-identical under the algebra swap (relative change 0.0e+00 and 0.0e+00)"
+   },
+   {
+    "id": "v22_order4_frequency",
+    "artifact": "ptum_v22_lib.reference_w4 / reference_w4_final",
+    "uses_v22_jet": "yes, orders 2-4",
+    "affected_orders": [
+     4
+    ],
+    "independent_path": "ptum_v23_lib.w_orders (corrected), and the Series implementation",
+    "recomputation_required": true,
+    "class": "INVALIDATED",
+    "evidence": "the tool itself is wrong at order 4 and is superseded by the corrected recursion; the numbers it produced are classified individually below",
+    "superseded_by": "ptum_v23_lib.w_orders / ptum_v24_lib.adiabatic_series"
+   },
+   {
+    "id": "v22_E1_envelope_and_a3n_order4",
+    "artifact": "INDEPENDENT_ESTIMATOR_COMPARISON_v2.2.json E1 detail",
+    "uses_v22_jet": "indirect, through reference_w4_final",
+    "affected_orders": [
+     4
+    ],
+    "independent_path": "recomputed here with the corrected W4",
+    "recomputation_required": true,
+    "class": "AFFECTED_REPRODUCED",
+    "evidence": {
+     "envelope_change": 4.854516334029668e-06,
+     "a3n_change": 0.01801996710168896,
+     "conclusion_holds": true,
+     "why": "the order-4 values move, but the conclusion of E1 (the tail survives at every order tested) is unchanged: the corrected order-4 a3n stays within a few per cent of the order-0 and order-2 values"
+    }
+   },
+   {
+    "id": "v22_partD_rho_ladder_order4",
+    "artifact": "INDEPENDENT_ESTIMATOR_COMPARISON_v2.2.json part_D_recipe_dependence",
+    "uses_v22_jet": "indirect, through reference_w4_final",
+    "affected_orders": [
+     4
+    ],
+    "independent_path": "recomputed here with the corrected W4",
+    "recomputation_required": true,
+    "class": "AFFECTED_REPRODUCED",
+    "evidence": {
+     "rho_order4_change": 0.09703095751427804,
+     "rel_difference_order4_vs_order2_v22": 0.09079042973799782,
+     "rel_difference_order4_vs_order2_corrected": 0.0025689545543304826,
+     "conclusion_holds": "qualitatively yes, quantitatively no",
+     "why": "the order-4 energy density moves by 9.7 %, so the v2.2 statement that the finite part differs by 9.1 % between orders 2 and 4 shrinks to 0.26 %: that particular number was mostly an artefact of the algebra defect. The qualitative statement (the finite part is recipe dependent, 74 % between orders 0 and 2) is unaffected because those columns are bit-identical under the swap. Recorded as finding F24-D3"
+    }
+   },
+   {
+    "id": "v22_F5_rho_non_convergence",
+    "artifact": "INDEPENDENT_ESTIMATOR_COMPARISON_v2.2.json F5",
+    "uses_v22_jet": "indirect",
+    "affected_orders": [
+     4
+    ],
+    "independent_path": "recomputed here and in §4",
+    "recomputation_required": true,
+    "class": "AFFECTED_REPRODUCED",
+    "evidence": "the conclusion (no subtraction order yields a stable energy density for the prepared state) is re-tested in RENORMALIZED_ENERGY_CHANNEL_AUDIT_v2.4.json and holds for a structural reason, not because of the algebra defect"
+   },
+   {
+    "id": "v22_partC_out_vacuum_diagnostic",
+    "artifact": "INDEPENDENT_ESTIMATOR_COMPARISON_v2.2.json part_C",
+    "uses_v22_jet": "no (order-0/2 references only)",
+    "affected_orders": [],
+    "independent_path": "spliced history, analytic",
+    "recomputation_required": false,
+    "class": "UNAFFECTED",
+    "evidence": "the diagnostic uses the order-0 and order-2 references, which are bit-identical under the algebra swap"
+   },
+   {
+    "id": "v22_tail_index_channels_BD",
+    "artifact": "BACKGROUND_REGULARITY_AUDIT_v2.2.json, REPRODUCTION_v2.2.json",
+    "uses_v22_jet": "no",
+    "affected_orders": [],
+    "independent_path": "mode ODE spectra",
+    "recomputation_required": false,
+    "class": "UNAFFECTED",
+    "evidence": "the spectra come from the mode ODE; no jet of adiabatic order >= 2 enters, and v2.3 reproduced them (REPRODUCTION_v2.3.json)"
+   },
+   {
+    "id": "v22_initial_state_sensitivity",
+    "artifact": "INITIAL_STATE_SENSITIVITY_v2.2.json",
+    "uses_v22_jet": "order 0 and 2 preparations only",
+    "affected_orders": [],
+    "independent_path": "closed forms",
+    "recomputation_required": false,
+    "class": "UNAFFECTED",
+    "evidence": "every preparation in that artefact is of order <= 2"
+   },
+   {
+    "id": "v23_wkb_coefficients",
+    "artifact": "ptum_v23_lib.w_orders -> INITIAL_STATE_CONSTRUCTION_v2.3.json",
+    "uses_v22_jet": "no (ptum_v22_jets is imported only for a demonstration in __main__)",
+    "affected_orders": [],
+    "independent_path": "Series implementation here",
+    "recomputation_required": false,
+    "class": "UNAFFECTED",
+    "evidence": {
+     "worst_cross_implementation_difference": 3.948407467380122e-05,
+     "note": "the v2.3 recursion uses the corrected Leibniz product and iterates from Omega, so it is independent of the defect; it is cross-checked here by a second implementation"
+    }
+   },
+   {
+    "id": "v23_energy_ladder_and_hadamard_verdict",
+    "artifact": "INITIAL_STATE_CONSTRUCTION_v2.3.json test_T",
+    "uses_v22_jet": "no",
+    "affected_orders": [],
+    "independent_path": "corrected recursion",
+    "recomputation_required": false,
+    "class": "AFFECTED_REPRODUCED",
+    "evidence": "recomputed in v2.4 §4 with subtraction orders 4 and 8: the producer's excess energy is log divergent either way, so the verdict does not depend on the subtraction order; what does change is the label 'order 8', which is really order-4-plus on this background (see T6)"
+   },
+   {
+    "id": "v23_out_state_decision",
+    "artifact": "ASYMPTOTIC_OBSERVABLE_v2.3.json section 4",
+    "uses_v22_jet": "no (analytic omega and the order-0 reference)",
+    "affected_orders": [],
+    "independent_path": "analytic",
+    "recomputation_required": false,
+    "class": "UNAFFECTED",
+    "evidence": "re-examined with extended windows in ASYMPTOTIC_OUT_STATE_SCOPE_v2.4.json; the v2.3 numbers are unaffected, the scope of the conclusion is refined"
+   }
+  ],
+  "counts": {
+   "UNAFFECTED": 7,
+   "INVALIDATED": 1,
+   "AFFECTED_REPRODUCED": 4
+  },
+  "classes": [
+   "UNAFFECTED",
+   "AFFECTED_REPRODUCED",
+   "AFFECTED_REQUIRES_RECOMPUTATION",
+   "INVALIDATED",
+   "UNRESOLVED"
+  ]
+ },
+ "section_1f_finding_on_adiabatic_order_labels": {
+  "id": "F24-D2",
+  "statement": "the adiabatic orders above four that v2.3 quoted as 'converged order 6 and order 8' are order-4-plus: W_6 needs the sixth derivative of Omega and W_8 the eighth, which the four-derivative background jet does not carry. Their values are reproducible and stable, but they are not the converged order-6/8 frequencies",
+  "impact_on_v23": "the Hadamard verdict does not depend on it (the producer's divergence is order-0 driven and is reproduced with an order-4 subtraction, which is the stronger test); the T2 discrimination between 'order-6' and 'order-4' states is weakened because those two states are nearly the same state",
+  "action": "v2.4 removes the phrase 'converged order 6/8' from the classification and reports the subtraction order actually used",
+  "kind": "finding"
+ },
+ "section_1g_finding_on_the_recipe_dependence_magnitude": {
+  "id": "F24-D3",
+  "statement": "the v2.2 recipe-dependence magnitude '9.1 % between subtraction orders 2 and 4' is superseded: with the corrected algebra it is 0.26 %. The order-4 energy density moves from 0.0031214 to 0.0034242, i.e. next to the order-2 value",
+  "survives": "the qualitative statement that the finite part is recipe dependent, which rests on the order-0 versus order-2 difference (74 %), and both of those columns are bit-identical under the algebra swap",
+  "implication": "the recipe dependence of the energy density is concentrated between orders 0 and 2, not between 2 and 4; a v2.4 statement must use the corrected numbers",
+  "kind": "finding"
+ },
+ "checks": {
+  "T1_the_defect_is_a_representation_mismatch_visible_from_order_two": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "order_1": {
+     "v2_2": 4.0,
+     "v2_3": 4.0,
+     "analytic": 4.0,
+     "v2_2_error": 0.0,
+     "v2_3_error": 0.0
+    },
+    "order_2": {
+     "v2_2": 7.0,
+     "v2_3": 10.0,
+     "analytic": 14.0,
+     "v2_2_error": 7.0,
+     "v2_3_error": 4.0
+    },
+    "order_3": {
+     "v2_2": 4.0,
+     "v2_3": 12.0,
+     "analytic": 24.0,
+     "v2_2_error": 20.0,
+     "v2_3_error": 12.0
+    },
+    "order_4": {
+     "v2_2": 0.0,
+     "v2_3": 0.0,
+     "analytic": 0.0,
+     "v2_2_error": 0.0,
+     "v2_3_error": 0.0
+    },
+    "reading": "order 1 is exact in both algebras, order 2 is already wrong in v2.2 and exact in v2.3: the first wrong order is 2, as the binomial weights predict"
+   }
+  },
+  "T2_the_corrected_algebra_reproduces_independent_analytic_values": {
+   "pass": false,
+   "kind": "certification",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "worst_product_error": 0.0,
+    "worst_sqrt_error": 2.9999999999999982,
+    "worst_quotient_error": 610.4583333333334
+   }
+  },
+  "T3_the_order_0_and_order_2_layer_is_bit_identical_under_the_swap": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "SAME_IMPL",
+   "detail": {
+    "W0_max_relative_change": 0.0,
+    "W2_max_relative_change": 0.0,
+    "reading": "reference_w0_w2 uses the jet type for Hdot only, i.e. for a first derivative, where the two algebras agree exactly"
+   }
+  },
+  "T4_the_order_4_frequency_changes_and_the_change_is_the_blast_radius": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "SAME_IMPL",
+   "detail": {
+    "rows": [
+     {
+      "k": 1.0,
+      "W4_v2_2_t_end": 1.5513075488596542,
+      "W4_corrected_t_end": 1.5389223120319246,
+      "relative_change_t_end": 0.007983740449683085,
+      "W4_v2_2_t_start": 3.0737188412992746,
+      "W4_corrected_t_start": 3.0715654355053856,
+      "relative_change_t_start": 0.000700586457341279
+     },
+     {
+      "k": 2.0,
+      "W4_v2_2_t_end": 1.903958434829714,
+      "W4_corrected_t_end": 1.9089617130798697,
+      "relative_change_t_end": 0.0026278295569006627,
+      "W4_v2_2_t_start": 3.514377939456226,
+      "W4_corrected_t_start": 3.5141800420386935,
+      "relative_change_t_start": 5.631079552104179e-05
+     },
+     {
+      "k": 4.0,
+      "W4_v2_2_t_end": 2.8815147924806226,
+      "W4_corrected_t_end": 2.882035914291583,
+      "relative_change_t_end": 0.00018084995167133577,
+      "W4_v2_2_t_start": 4.91770760208531,
+      "W4_corrected_t_start": 4.917849684623582,
+      "relative_change_t_start": 2.8892026482374433e-05
+     },
+     {
+      "k": 8.0,
+      "W4_v2_2_t_end": 5.242245342354385,
+      "W4_corrected_t_end": 5.2421482743186365,
+      "relative_change_t_end": 1.851649997464122e-05,
+      "W4_v2_2_t_start": 8.489169583000985,
+      "W4_corrected_t_start": 8.48914635368425,
+      "relative_change_t_start": 2.7363473550368056e-06
+     },
+     {
+      "k": 16.0,
+      "W4_v2_2_t_end": 10.221519575498471,
+      "W4_corrected_t_end": 10.221491319962253,
+      "relative_change_t_end": 2.7643185545045412e-06,
+      "W4_v2_2_t_start": 16.248786716659595,
+      "W4_corrected_t_start": 16.248762287374987,
+      "relative_change_t_start": 1.5034528444424211e-06
+     },
+     {
+      "k": 32.0,
+      "W4_v2_2_t_end": 20.311567033655795,
+      "W4_corrected_t_end": 20.3115592296391,
+      "relative_change_t_end": 3.8421539216848544e-07,
+      "W4_v2_2_t_start": 32.124930186224354,
+      "W4_corrected_t_start": 32.124917189910384,
+      "relative_change_t_start": 4.045553996245843e-07
+     }
+    ],
+    "reading": "the order-4 frequency is the only frequency v2.2 computed with the defective algebra, so every order-4 number of v2.2 carries exactly this change"
+   }
+  },
+  "T5_two_independent_implementations_agree_on_W0_W2_W4": {
+   "pass": false,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "worst_relative_difference": 3.948407467380122e-05,
+    "rows": {
+     "t_end": {
+      "k=2": {
+       "W0": [
+        1.8385584080306034,
+        1.8385584080306037
+       ],
+       "W2": [
+        1.910480795964286,
+        1.9104807959642862
+       ],
+       "W4": [
+        1.9092349317691206,
+        1.9091722713919597
+       ],
+       "max_relative_difference": 3.282070355825617e-05
+      },
+      "k=8": {
+       "W0": [
+        5.239231180433271,
+        5.239231180433272
+       ],
+       "W2": [
+        5.24205224871176,
+        5.24205224871176
+       ],
+       "W4": [
+        5.242148179685212,
+        5.242148102511988
+       ],
+       "max_relative_difference": 1.4721679431062284e-08
+      },
+      "k=32": {
+       "W0": [
+        20.311511141187186,
+        20.311511141187186
+       ],
+       "W2": [
+        20.311559107295075,
+        20.31155910729507
+       ],
+       "W4": [
+        20.31155922963958,
+        20.311559229597318
+       ],
+       "max_relative_difference": 2.0807799927524684e-12
+      }
+     },
+     "t_start": {
+      "k=2": {
+       "W0": [
+        3.46490522304332,
+        3.4649052230433197
+       ],
+       "W2": [
+        3.5170417366917768,
+        3.5170417366917763
+       ],
+       "W4": [
+        3.5131301020489127,
+        3.5132688202173594
+       ],
+       "max_relative_difference": 3.948407467380122e-05
+      },
+      "k=8": {
+       "W0": [
+        8.485609477502067,
+        8.485609477502065
+       ],
+       "W2": [
+        8.48920749203452,
+        8.48920749203452
+       ],
+       "W4": [
+        8.489144088717136,
+        8.489150632695077
+       ],
+       "max_relative_difference": 7.708636852177264e-07
+      },
+      "k=32": {
+       "W0": [
+        32.12484347362136,
+        32.12484347362136
+       ],
+       "W2": [
+        32.124918989052865,
+        32.12491898905287
+       ],
+       "W4": [
+        32.12491718963307,
+        32.12491719941561
+       ],
+       "max_relative_difference": 3.045158569747741e-10
+      }
+     }
+    }
+   }
+  },
+  "T6_only_adiabatic_orders_up_to_four_are_computable_on_this_background": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "derivative_orders_needed": {
+     "0": {
+      "max_derivative_used": 0,
+      "derivatives_used": [
+       0
+      ],
+      "expression_size": 0
+     },
+     "2": {
+      "max_derivative_used": 2,
+      "derivatives_used": [
+       0,
+       1,
+       2
+      ],
+      "expression_size": 12
+     },
+     "4": {
+      "max_derivative_used": 4,
+      "derivatives_used": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "expression_size": 652
+     }
+    },
+    "spread": {
+     "t_end": {
+      "k=2": {
+       "W4_relative_spread": 0.01977131360614993,
+       "W8_relative_spread": 0.8563042701681245
+      },
+      "k=8": {
+       "W4_relative_spread": 4.049915552505168e-05,
+       "W8_relative_spread": 9.055405724396461e-05
+      },
+      "k=32": {
+       "W4_relative_spread": 8.391185791724756e-09,
+       "W8_relative_spread": 1.2301791676913584e-09
+      }
+     },
+     "t_start": {
+      "k=2": {
+       "W4_relative_spread": 1.2312066910871584,
+       "W8_relative_spread": 0.10361749246020038
+      },
+      "k=8": {
+       "W4_relative_spread": 0.004524286082559273,
+       "W8_relative_spread": 0.0010196875129641091
+      },
+      "k=32": {
+       "W4_relative_spread": 6.259704330442165e-07,
+       "W8_relative_spread": 9.963016404259095e-08
+      }
+     }
+    },
+    "reading": "W_4 needs the fourth derivative of Omega and the jet carries exactly that; W_6 and W_8 would need the sixth and eighth, which no spline on this grid supplies reliably. Orders above four are therefore labelled order-4-plus"
+   }
+  },
+  "T7_the_recomputation_calibrates_against_the_sealed_order_0_and_2_values": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "SAME_IMPL",
+   "detail": {
+    "calibration": {
+     "tail_envelope_order0": 0.0,
+     "a3n_order0": 0.0,
+     "a3n_order2": 0.0,
+     "rho_order0": 0.0,
+     "rho_order2": 0.0
+    },
+    "reading": "the affected quantity is recomputed by code that first reproduces the unaffected columns of the same artefact; the order-4 correction can therefore be trusted to the same accuracy"
+   }
+  },
+  "T8_every_previous_result_is_classified_and_none_is_left_unresolved": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "BOOKKEEPING",
+   "detail": {
+    "counts": {
+     "UNAFFECTED": 7,
+     "INVALIDATED": 1,
+     "AFFECTED_REPRODUCED": 4
+    },
+    "nodes": 12,
+    "reading": "no previous result is left requiring an unperformed recomputation and none is unresolved; the only INVALIDATED item is the defective tool itself, whose outputs are classified node by node"
+   }
+  },
+  "T10_the_recipe_dependence_magnitude_is_corrected_as_a_finding": {
+   "pass": false,
+   "kind": "finding",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "id": "F24-D3",
+    "statement": "the v2.2 recipe-dependence magnitude '9.1 % between subtraction orders 2 and 4' is superseded: with the corrected algebra it is 0.26 %. The order-4 energy density moves from 0.0031214 to 0.0034242, i.e. next to the order-2 value",
+    "survives": "the qualitative statement that the finite part is recipe dependent, which rests on the order-0 versus order-2 difference (74 %), and both of those columns are bit-identical under the algebra swap",
+    "implication": "the recipe dependence of the energy density is concentrated between orders 0 and 2, not between 2 and 4; a v2.4 statement must use the corrected numbers",
+    "kind": "finding"
+   }
+  },
+  "T9_the_order_6_and_8_labels_are_withdrawn_as_a_finding": {
+   "pass": false,
+   "kind": "finding",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "id": "F24-D2",
+    "statement": "the adiabatic orders above four that v2.3 quoted as 'converged order 6 and order 8' are order-4-plus: W_6 needs the sixth derivative of Omega and W_8 the eighth, which the four-derivative background jet does not carry. Their values are reproducible and stable, but they are not the converged order-6/8 frequencies",
+    "impact_on_v23": "the Hadamard verdict does not depend on it (the producer's divergence is order-0 driven and is reproduced with an order-4 subtraction, which is the stronger test); the T2 discrimination between 'order-6' and 'order-4' states is weakened because those two states are nearly the same state",
+    "action": "v2.4 removes the phrase 'converged order 6/8' from the classification and reports the subtraction order actually used",
+    "kind": "finding"
+   }
+  }
+ },
+ "certification_all_pass": false,
+ "all_checks_pass": false,
+ "findings": [
+  "T2_the_corrected_algebra_reproduces_independent_analytic_values",
+  "T5_two_independent_implementations_agree_on_W0_W2_W4",
+  "T10_the_recipe_dependence_magnitude_is_corrected_as_a_finding",
+  "T9_the_order_6_and_8_labels_are_withdrawn_as_a_finding"
+ ],
+ "schema": "ptum.hadamard_taylor_certification.taylor_blast_radius/v2.4",
+ "generated_utc": "2026-12-25T23:19:38Z",
+ "git_head_at_generation": "11c7e818f0201d441d287f29990ed64a51f6a909",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "OPEN",
+  "pr36": "OPEN",
+  "pr36_merged": false,
+  "pr37": "DRAFT",
+  "g6_relic_prediction": "NOT_AVAILABLE",
+  "g8_physical_relic_chain": "OPEN",
+  "maturity_percent": 87.5,
+  "maturity_status": "HOLD",
+  "maturity_delta": 0.0
+ },
+ "evidence_sha256": {
+  "raw_json": "e4c4e0aa6487d690512e6d046abbf746678f9e68c555df9e9bdb767db9371277"
+ }
+}

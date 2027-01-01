@@ -1,0 +1,339 @@
+{
+ "claims": [
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L01",
+   "mathematical_expression": "\\psi \\text{ is a real } SU(3)\\times SU(2)\\times U(1) \\text{ singlet scalar}",
+   "physical_scope": "gauge sektoru",
+   "renormalization_assumption": "yok",
+   "source": "main.tex:2210 (S08)",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L02",
+   "mathematical_expression": "[\\psi]=[H]=[\\Lambda]=1,\\ [F_{\\mu\\nu}]=2,\\ [D]=1",
+   "physical_scope": "boyut muhasebesi",
+   "renormalization_assumption": "yok",
+   "source": "main.tex:2350-2357 (S16)",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L03",
+   "mathematical_expression": "[\\mathcal O_i^{(5)}]=5 \\text{ for all 11 basis elements}",
+   "physical_scope": "operator uzayi",
+   "renormalization_assumption": "yok",
+   "source": "Q50 N0",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L04",
+   "mathematical_expression": "\\text{raw candidate count} = 15\\ (1 A + 8 B + 4 C + 2 M)",
+   "physical_scope": "operator uzayi",
+   "renormalization_assumption": "yok",
+   "source": "Q50_OPERATOR_SPACE",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L05",
+   "mathematical_expression": "\\Box(H^\\dagger H)=\\partial^2(H^\\dagger H)\\Rightarrow C4 \\equiv -C2 \\ (\\mathrm{mod\\ TD})",
+   "physical_scope": "operator uzayi",
+   "renormalization_assumption": "IBP + yuzey terimi",
+   "source": "Q50 RED-IBP-1 / N8",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L06",
+   "mathematical_expression": "(D^\\mu H)^\\dagger H=\\tfrac12\\partial^\\mu(H^\\dagger H)+\\tfrac{i}{2}J^\\mu",
+   "physical_scope": "operator uzayi",
+   "renormalization_assumption": "J gercek",
+   "source": "Q50 RED-CUR-1 / N6",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L07",
+   "mathematical_expression": "\\psi(DH)^2 = TD - \\tfrac12 C2 + \\tfrac{i}{2} C3 - \\psi H^\\dagger D^2H",
+   "physical_scope": "operator uzayi",
+   "renormalization_assumption": "Leibniz + yuzey terimi",
+   "source": "Q50 RED-IBP-2 / N8",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L08",
+   "mathematical_expression": "D^2H=\\mu_H^2H-2\\lambda_H(H^\\dagger H)H \\Rightarrow \\psi H^\\dagger D^2H \\to A1 + LD2",
+   "physical_scope": "operator uzayi",
+   "renormalization_assumption": "H kinetik terimi kanonik",
+   "source": "main.tex:2250 + Q50 RED-EOM-1",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L09",
+   "mathematical_expression": "\\partial_\\mu J^\\mu = i[H^\\dagger D^2H-(D^2H)^\\dagger H] = 0 \\ (\\mathrm{EOM})",
+   "physical_scope": "operator uzayi",
+   "renormalization_assumption": "H EOM",
+   "source": "Q50 RED-EOM-2 / N7",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L10",
+   "mathematical_expression": "\\text{EOM-reduced in-scope basis size} = 11",
+   "physical_scope": "operator uzayi",
+   "renormalization_assumption": "LD2 ayri tutulur",
+   "source": "Q50_REDUCTION",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L11",
+   "mathematical_expression": "\\text{CP-even} = 7,\\ \\text{CP-odd} = 4 \\text{ among the 11}",
+   "physical_scope": "operator uzayi",
+   "renormalization_assumption": "yok",
+   "source": "Q50_SYMMETRY_CP / N5",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L12",
+   "mathematical_expression": "F\\tilde{}.G\\tilde{} = F.G,\\quad F\\tilde{}.G = F.G\\tilde{}",
+   "physical_scope": "operator uzayi",
+   "renormalization_assumption": "yok",
+   "source": "Q50 N3",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L13",
+   "mathematical_expression": "\\text{mixed gauge sector: } \\psi W\\tilde{}B = \\psi WB\\tilde{} \\Rightarrow \\text{exactly 2 independent operators}",
+   "physical_scope": "operator uzayi",
+   "renormalization_assumption": "yok",
+   "source": "Q50 N4",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L14",
+   "mathematical_expression": "\\psi W^IB^I \\text{ is invariant only through the adjoint contraction}",
+   "physical_scope": "gauge yapisi",
+   "renormalization_assumption": "yok",
+   "source": "Q50 N11",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L15",
+   "mathematical_expression": "\\text{all 11 operators are } \\psi\\text{-odd}",
+   "physical_scope": "simetri",
+   "renormalization_assumption": "yok",
+   "source": "Q50 N10",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "ABSENCE_EVIDENCE",
+   "decision_label_code": "AF",
+   "evidence_type": "ABSENCE_EVIDENCE",
+   "id": "Q50-L16",
+   "mathematical_expression": "\\text{PTUM writes no bosonic dim-5 operator: } 0/11 \\text{ explicitly present}",
+   "physical_scope": "Lagrangian kapsami",
+   "renormalization_assumption": "yok",
+   "source": "Q50_CLOSURE_AUDIT + absence scan (15 items, all 0)",
+   "uncertainty": "yokluk taramasi (metin tabanli)"
+  },
+  {
+   "decision_label": "CONDITIONAL_STATEMENT",
+   "decision_label_code": "CS",
+   "evidence_type": "CONDITIONAL_STATEMENT",
+   "id": "Q50-L17",
+   "mathematical_expression": "\\text{all 11 are ALLOWED\\_BUT\\_ABSENT in the } C_f\\neq0 \\text{ branch}",
+   "physical_scope": "Lagrangian kapsami",
+   "renormalization_assumption": "psi->-psi acikca kirilmis (main.tex:2181)",
+   "source": "Q50_CLOSURE_AUDIT",
+   "uncertainty": "C_f = 0 dalinda FORBIDDEN"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L18",
+   "mathematical_expression": "\\text{Q49's 27x27 matrix covers only the fermionic dim-4 sector}",
+   "physical_scope": "Q49 baglantisi",
+   "renormalization_assumption": "flavour matris boyutu 3x3 varsayimi",
+   "source": "Q49_Z_MATRIX.json + Q50_Q49_LINK",
+   "uncertainty": "varsayim isaretli"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L19",
+   "mathematical_expression": "\\text{Q49's MOC-1..6 list was incomplete; Q50 adds MOC-7..MOC-11}",
+   "physical_scope": "Q49 baglantisi",
+   "renormalization_assumption": "yok",
+   "source": "Q50_CLOSURE_AUDIT.q49_moc_comparison",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L20",
+   "mathematical_expression": "Z_{\\rm fermionic}(27\\times27) \\oplus Z_{\\rm bosonic}(11\\times11),\\ \\text{no cross block}",
+   "physical_scope": "Q49 baglantisi",
+   "renormalization_assumption": "fermiyon sayisi mod 2",
+   "source": "Q50_Q49_LINK",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L21",
+   "mathematical_expression": "\\text{no coefficient } c_i \\text{ is computed or assigned}",
+   "physical_scope": "katsayilar",
+   "renormalization_assumption": "yok",
+   "source": "Q50_INVARIANTS",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "ASSUMPTION_DEPENDENT",
+   "decision_label_code": "AD",
+   "evidence_type": "ASSUMPTION_DEPENDENT",
+   "id": "Q50-L22",
+   "mathematical_expression": "\\text{curvature sector is NOT classifiable from the canonical text}",
+   "physical_scope": "kapsam",
+   "renormalization_assumption": "sabit metrik varsayimi",
+   "source": "main.tex:5802-5809 (S20) + S09",
+   "uncertainty": "egrilik dahil edilirse PARTIAL"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L23",
+   "mathematical_expression": "\\text{removing LD2 would destroy the independence of the 11}",
+   "physical_scope": "baz kosulu",
+   "renormalization_assumption": "LD2 bazda tutulur",
+   "source": "Q50 RED-EOM-1",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L24",
+   "mathematical_expression": "\\text{moving an operator by EOM does not make its effect zero}",
+   "physical_scope": "yorum",
+   "renormalization_assumption": "yok",
+   "source": "Q50_REDUCTION.warning",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L25",
+   "mathematical_expression": "\\text{no counterterm and no anomalous dimension is computed in Q50}",
+   "physical_scope": "kapsam",
+   "renormalization_assumption": "yok",
+   "source": "Q50_VERDICT",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L26",
+   "mathematical_expression": "\\text{the 11 operators carry no flavour indices; the } 27 \\text{ does}",
+   "physical_scope": "Q49 baglantisi",
+   "renormalization_assumption": "yok",
+   "source": "Q50 vs Q49",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L27",
+   "mathematical_expression": "\\text{symmetry/CP classification does not imply physical realisation}",
+   "physical_scope": "yorum",
+   "renormalization_assumption": "yok",
+   "source": "Q50_SYMMETRY_CP",
+   "uncertainty": "yok"
+  },
+  {
+   "decision_label": "MATHEMATICALLY_PROVEN",
+   "decision_label_code": "MP",
+   "evidence_type": "MATHEMATICALLY_PROVEN",
+   "id": "Q50-L28",
+   "mathematical_expression": "\\text{Q47, Q48 and Q49 verdicts are unchanged}",
+   "physical_scope": "kararlar",
+   "renormalization_assumption": "yok",
+   "source": "Q50_INVARIANTS",
+   "uncertainty": "yok"
+  }
+ ],
+ "generated_utc": "2026-12-29T15:49:04Z",
+ "ids_unique": true,
+ "label_counts": {
+  "ABSENCE_EVIDENCE": 1,
+  "ASSUMPTION_DEPENDENT": 1,
+  "CONDITIONAL_STATEMENT": 1,
+  "MATHEMATICALLY_PROVEN": 25
+ },
+ "legend": {
+  "AD": "ASSUMPTION_DEPENDENT",
+  "AF": "ABSENCE_EVIDENCE",
+  "CS": "CONDITIONAL_STATEMENT",
+  "MP": "MATHEMATICALLY_PROVEN",
+  "NR": "NUMERICALLY_REPRODUCED"
+ },
+ "n_claims": 28,
+ "purpose": "Q50 iddia defteri (8 alan)",
+ "relation_to_prior": {
+  "modified": false,
+  "o45": 45,
+  "o46": 25,
+  "o47": 23,
+  "q47": 24,
+  "q48": 26,
+  "q49": 28
+ },
+ "schema": "ptum.q50/v1.0"
+}

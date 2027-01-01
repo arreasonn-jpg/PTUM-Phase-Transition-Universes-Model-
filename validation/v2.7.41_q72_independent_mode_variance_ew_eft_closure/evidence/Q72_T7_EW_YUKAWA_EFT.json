@@ -1,0 +1,1830 @@
+{
+ "benchmarks": [
+  {
+   "pattern": "identity_C1",
+   "Lambda": 100000000000000.0,
+   "TrCd": 3.0,
+   "TrCu": 3.0,
+   "TrCe": 3.0,
+   "Sigma": 21.0,
+   "W": 84.0,
+   "Gamma2": 3.575482456124475e-11,
+   "Gamma3": 498865471.59283626,
+   "T2_broken_cand": 5044.411749413911,
+   "T3_unbroken_cand": 18842343887920.61,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 109044.05724718548,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 5.037605984826022,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     14.176156917368248,
+     586.6069741052554,
+     11713.139482105109
+    ],
+    "u": [
+     1.319421985875594,
+     44.31887205710108,
+     24326.212770525995
+    ],
+    "e": [
+     32.00272215851352,
+     519.406173798095,
+     109045.05724718548
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 1.0,
+    "e": 1.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 100000000000000.0,
+   "E_unitarity_est": 2513274122871834.5,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_down_d",
+   "Lambda": 100000000000000.0,
+   "TrCd": 1.0,
+   "TrCu": 0.0,
+   "TrCe": 0.0,
+   "Sigma": 3.0,
+   "W": 12.0,
+   "Gamma2": 5.107832080177822e-12,
+   "Gamma3": 71266495.94183376,
+   "T2_broken_cand": 1906.6084285087832,
+   "T3_unbroken_cand": 7121736577856.547,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 11712.139482105109,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 1.6478174818886373,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     13.177281917368248,
+     44.44444444444444,
+     20.0
+    ],
+    "u": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 0.0,
+    "e": 0.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 100000000000000.0,
+   "E_unitarity_est": 2513274122871834.5,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_top",
+   "Lambda": 100000000000000.0,
+   "TrCd": 0.0,
+   "TrCu": 1.0,
+   "TrCe": 0.0,
+   "Sigma": 3.0,
+   "W": 12.0,
+   "Gamma2": 5.107832080177822e-12,
+   "Gamma3": 71266495.94183376,
+   "T2_broken_cand": 1906.6084285087832,
+   "T3_unbroken_cand": 7121736577856.547,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 0.31942198587559384,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 0.12038371656791177,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "u": [
+     1.319421985875594,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.0,
+    "u": 1.0,
+    "e": 0.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 100000000000000.0,
+   "E_unitarity_est": 2513274122871834.5,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_e",
+   "Lambda": 100000000000000.0,
+   "TrCd": 0.0,
+   "TrCu": 0.0,
+   "TrCe": 1.0,
+   "Sigma": 1.0,
+   "W": 4.0,
+   "Gamma2": 1.7026106933926074e-12,
+   "Gamma3": 23755498.647277918,
+   "T2_broken_cand": 1100.7808894387551,
+   "T3_unbroken_cand": 4111736530323.0815,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 109044.05724718548,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 2.3229318371118106,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "u": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "e": [
+     31.003006472239008,
+     16.721311475409838,
+     210.34482758620686
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.0,
+    "u": 0.0,
+    "e": 1.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 100000000000000.0,
+   "E_unitarity_est": 2513274122871834.5,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "hierarchical_saturating",
+   "Lambda": 100000000000000.0,
+   "TrCd": 0.0046679678649,
+   "TrCu": 7.9392416503689,
+   "TrCe": 0.0008457380781210003,
+   "Sigma": 23.83257459277952,
+   "W": 95.33029837111808,
+   "Gamma2": 4.057759635274337e-11,
+   "Gamma3": 566154693.499924,
+   "T2_broken_cand": 5373.86016964007,
+   "T3_unbroken_cand": 20072929481563.848,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 0.9000000000000001,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 0.278753600952829,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.9000000000000001,
+     1.9,
+     1.9000000000000001
+    ],
+    "u": [
+     1.9000000000000001,
+     1.9000000000000001,
+     1.9
+    ],
+    "e": [
+     1.9,
+     1.9,
+     1.9000000000000001
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.068305197459637,
+    "u": 2.817589395210026,
+    "e": 0.029029708920345728
+   },
+   "Cmax": 2.817589395210026,
+   "Lambda_eff": 35491331763954.875,
+   "E_unitarity_est": 891994457086069.6,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "offdiag_control",
+   "Lambda": 100000000000000.0,
+   "TrCd": 1.0,
+   "TrCu": 0.25,
+   "TrCe": 0.6400000000000001,
+   "Sigma": 4.390000000000001,
+   "W": 17.560000000000002,
+   "Gamma2": 7.474460943993547e-12,
+   "Gamma3": 104286639.06155007,
+   "T2_broken_cand": 2306.3920974479174,
+   "T3_unbroken_cand": 8615044766229.747,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 1470.9262627058438,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 1.3948425286298147,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     13.214068807972032,
+     0.07567691787685416,
+     0.9999999999999999
+    ],
+    "u": [
+     1.012674159706822,
+     0.9874844641928131,
+     1.0
+    ],
+    "e": [
+     24.822329062217626,
+     1.0,
+     0.0402863082466388
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 0.5,
+    "e": 0.8
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 100000000000000.0,
+   "E_unitarity_est": 2513274122871834.5,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "identity_C1",
+   "Lambda": 1000000000000000.0,
+   "TrCd": 3.0,
+   "TrCu": 3.0,
+   "TrCe": 3.0,
+   "Sigma": 21.0,
+   "W": 84.0,
+   "Gamma2": 3.575482456124475e-13,
+   "Gamma3": 4988654.715928362,
+   "T2_broken_cand": 504.4411749413911,
+   "T3_unbroken_cand": 1884234388792.0605,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 10904.405724718548,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 4.0376418277073505,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     2.3176156917368247,
+     59.560697410525535,
+     1172.2139482105108
+    ],
+    "u": [
+     1.0319421985875594,
+     5.3318872057101085,
+     2433.5212770525995
+    ],
+    "e": [
+     4.100272215851352,
+     52.840617379809494,
+     10905.405724718548
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 1.0,
+    "e": 1.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1000000000000000.0,
+   "E_unitarity_est": 2.5132741228718344e+16,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_down_d",
+   "Lambda": 1000000000000000.0,
+   "TrCd": 1.0,
+   "TrCu": 0.0,
+   "TrCe": 0.0,
+   "Sigma": 3.0,
+   "W": 12.0,
+   "Gamma2": 5.1078320801778226e-14,
+   "Gamma3": 712664.9594183376,
+   "T2_broken_cand": 190.66084285087834,
+   "T3_unbroken_cand": 712173657785.6548,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 1171.2139482105108,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 1.6478174818886373,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.3187406917368245,
+     44.44444444444444,
+     20.0
+    ],
+    "u": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 0.0,
+    "e": 0.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1000000000000000.0,
+   "E_unitarity_est": 2.5132741228718344e+16,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_top",
+   "Lambda": 1000000000000000.0,
+   "TrCd": 0.0,
+   "TrCu": 1.0,
+   "TrCe": 0.0,
+   "Sigma": 3.0,
+   "W": 12.0,
+   "Gamma2": 5.1078320801778226e-14,
+   "Gamma3": 712664.9594183376,
+   "T2_broken_cand": 190.66084285087834,
+   "T3_unbroken_cand": 712173657785.6548,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 0.03194219858755939,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 0.013655372157966533,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "u": [
+     1.0319421985875594,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.0,
+    "u": 1.0,
+    "e": 0.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1000000000000000.0,
+   "E_unitarity_est": 2.5132741228718344e+16,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_e",
+   "Lambda": 1000000000000000.0,
+   "TrCd": 0.0,
+   "TrCu": 0.0,
+   "TrCe": 1.0,
+   "Sigma": 1.0,
+   "W": 4.0,
+   "Gamma2": 1.7026106933926072e-14,
+   "Gamma3": 237554.98647277916,
+   "T2_broken_cand": 110.07808894387554,
+   "T3_unbroken_cand": 411173653032.3081,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 10904.405724718548,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 2.3229318371118106,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "u": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "e": [
+     3.100556529576842,
+     16.721311475409838,
+     210.34482758620686
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.0,
+    "u": 0.0,
+    "e": 1.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1000000000000000.0,
+   "E_unitarity_est": 2.5132741228718344e+16,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "hierarchical_saturating",
+   "Lambda": 1000000000000000.0,
+   "TrCd": 0.46679678648999995,
+   "TrCu": 793.9241650368899,
+   "TrCe": 0.08457380781209999,
+   "Sigma": 2383.2574592779515,
+   "W": 9533.029837111806,
+   "Gamma2": 4.0577596352743364e-11,
+   "Gamma3": 566154693.4999238,
+   "T2_broken_cand": 5373.860169640069,
+   "T3_unbroken_cand": 20072929481563.844,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 0.9000000000000001,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 0.278753600952829,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.9000000000000001,
+     1.9,
+     1.9000000000000001
+    ],
+    "u": [
+     1.8999999999999997,
+     1.9000000000000001,
+     1.9
+    ],
+    "e": [
+     1.9,
+     1.9,
+     1.9000000000000001
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.6830519745963699,
+    "u": 28.17589395210026,
+    "e": 0.2902970892034572
+   },
+   "Cmax": 28.17589395210026,
+   "Lambda_eff": 35491331763954.875,
+   "E_unitarity_est": 891994457086069.6,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "offdiag_control",
+   "Lambda": 1000000000000000.0,
+   "TrCd": 1.0,
+   "TrCu": 0.25,
+   "TrCe": 0.6400000000000001,
+   "Sigma": 4.390000000000001,
+   "W": 17.560000000000002,
+   "Gamma2": 7.474460943993547e-14,
+   "Gamma3": 1042866.3906155005,
+   "T2_broken_cand": 230.63920974479174,
+   "T3_unbroken_cand": 861504476622.9747,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 147.09262627058442,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 0.4271979723912876,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.654216538864138,
+     0.6045157792260054,
+     1.0
+    ],
+    "u": [
+     1.0001275368066125,
+     0.9998724794569499,
+     0.9999999999999999
+    ],
+    "e": [
+     2.67422517179355,
+     0.9999999999999998,
+     0.37394008946872614
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 0.5,
+    "e": 0.8
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1000000000000000.0,
+   "E_unitarity_est": 2.5132741228718344e+16,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "identity_C1",
+   "Lambda": 1e+16,
+   "TrCd": 3.0,
+   "TrCu": 3.0,
+   "TrCe": 3.0,
+   "Sigma": 21.0,
+   "W": 84.0,
+   "Gamma2": 3.575482456124475e-15,
+   "Gamma3": 49886.54715928362,
+   "T2_broken_cand": 50.44411749413912,
+   "T3_unbroken_cand": 188423438879.20605,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 1090.440572471855,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 3.0380000939158234,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.1317615691736824,
+     6.856069741052554,
+     118.1213948210511
+    ],
+    "u": [
+     1.003194219858756,
+     1.4331887205710108,
+     244.25212770525997
+    ],
+    "e": [
+     1.3100272215851352,
+     6.18406173798095,
+     1091.440572471855
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 1.0,
+    "e": 1.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+16,
+   "E_unitarity_est": 2.5132741228718346e+17,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_down_d",
+   "Lambda": 1e+16,
+   "TrCd": 1.0,
+   "TrCu": 0.0,
+   "TrCe": 0.0,
+   "Sigma": 3.0,
+   "W": 12.0,
+   "Gamma2": 5.107832080177822e-16,
+   "Gamma3": 7126.649594183375,
+   "T2_broken_cand": 19.553371478453215,
+   "T3_unbroken_cand": 71217365778.56546,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 117.12139482105108,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 1.301029995663981,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     5.906069741052555,
+     20.0
+    ],
+    "u": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 0.0,
+    "e": 0.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+16,
+   "E_unitarity_est": 2.5132741228718346e+17,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_top",
+   "Lambda": 1e+16,
+   "TrCd": 0.0,
+   "TrCu": 1.0,
+   "TrCe": 0.0,
+   "Sigma": 3.0,
+   "W": 12.0,
+   "Gamma2": 5.107832080177822e-16,
+   "Gamma3": 7126.649594183375,
+   "T2_broken_cand": 19.553371478453215,
+   "T3_unbroken_cand": 71217365778.56546,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 0.0031942198587559386,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 0.001385021203269341,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "u": [
+     1.003194219858756,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.0,
+    "u": 1.0,
+    "e": 0.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+16,
+   "E_unitarity_est": 2.5132741228718346e+17,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_e",
+   "Lambda": 1e+16,
+   "TrCd": 0.0,
+   "TrCu": 0.0,
+   "TrCe": 1.0,
+   "Sigma": 1.0,
+   "W": 4.0,
+   "Gamma2": 1.7026106933926074e-16,
+   "Gamma3": 2375.5498647277914,
+   "T2_broken_cand": 11.289144286649714,
+   "T3_unbroken_cand": 41117365303.230804,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 1090.440572471855,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 2.3229318371118106,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "u": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     5.188815836341606,
+     210.34482758620686
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.0,
+    "u": 0.0,
+    "e": 1.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+16,
+   "E_unitarity_est": 2.5132741228718346e+17,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "hierarchical_saturating",
+   "Lambda": 1e+16,
+   "TrCd": 46.679678648999996,
+   "TrCu": 79392.416503689,
+   "TrCe": 8.457380781209999,
+   "Sigma": 238325.74592779521,
+   "W": 953302.9837111809,
+   "Gamma2": 4.057759635274338e-11,
+   "Gamma3": 566154693.499924,
+   "T2_broken_cand": 5373.86016964007,
+   "T3_unbroken_cand": 20072929481563.848,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 0.9000000000000001,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 0.278753600952829,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.9000000000000001,
+     1.9,
+     1.9000000000000001
+    ],
+    "u": [
+     1.9000000000000004,
+     1.9000000000000001,
+     1.9
+    ],
+    "e": [
+     1.9,
+     1.9,
+     1.9000000000000001
+    ]
+   },
+   "norms_spectral": {
+    "d": 6.8305197459636995,
+    "u": 281.7589395210026,
+    "e": 2.9029708920345723
+   },
+   "Cmax": 281.7589395210026,
+   "Lambda_eff": 35491331763954.875,
+   "E_unitarity_est": 891994457086069.6,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "offdiag_control",
+   "Lambda": 1e+16,
+   "TrCd": 1.0,
+   "TrCu": 0.25,
+   "TrCe": 0.6400000000000001,
+   "Sigma": 4.390000000000001,
+   "W": 17.560000000000002,
+   "Gamma2": 7.474460943993547e-16,
+   "Gamma3": 10428.663906155005,
+   "T2_broken_cand": 23.65338408350598,
+   "T3_unbroken_cand": 86150447662.29745,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 14.70926262705844,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 0.012963028179942453,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.0086474876869427,
+     0.9914266502494611,
+     1.0
+    ],
+    "u": [
+     1.0000012754485983,
+     0.9999987245530283,
+     1.0
+    ],
+    "e": [
+     1.0302984066199365,
+     0.9999999999999998,
+     0.9705925910151256
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 0.5,
+    "e": 0.8
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+16,
+   "E_unitarity_est": 2.5132741228718346e+17,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "identity_C1",
+   "Lambda": 1e+17,
+   "TrCd": 3.0,
+   "TrCu": 3.0,
+   "TrCe": 3.0,
+   "Sigma": 21.0,
+   "W": 84.0,
+   "Gamma2": 3.575482456124475e-17,
+   "Gamma3": 498.8654715928363,
+   "T2_broken_cand": 5.173335822485056,
+   "T3_unbroken_cand": 18842343887.92061,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 109.04405724718549,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 2.0415665941456846,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.0131761569173683,
+     1.5856069741052554,
+     12.71213948210511
+    ],
+    "u": [
+     1.0003194219858755,
+     1.0433188720571012,
+     25.325212770525997
+    ],
+    "e": [
+     1.0310027221585134,
+     1.518406173798095,
+     110.04405724718549
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 1.0,
+    "e": 1.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+17,
+   "E_unitarity_est": 2.5132741228718346e+18,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_down_d",
+   "Lambda": 1e+17,
+   "TrCd": 1.0,
+   "TrCu": 0.0,
+   "TrCe": 0.0,
+   "Sigma": 3.0,
+   "W": 12.0,
+   "Gamma2": 5.107832080177822e-18,
+   "Gamma3": 71.26649594183377,
+   "T2_broken_cand": 2.011007561429529,
+   "T3_unbroken_cand": 7121736577.856547,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 11.712139482105108,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 1.1042186494586244,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     12.71213948210511
+    ],
+    "u": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 0.0,
+    "e": 0.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+17,
+   "E_unitarity_est": 2.5132741228718346e+18,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_top",
+   "Lambda": 1e+17,
+   "TrCd": 0.0,
+   "TrCu": 1.0,
+   "TrCe": 0.0,
+   "Sigma": 3.0,
+   "W": 12.0,
+   "Gamma2": 5.107832080177822e-18,
+   "Gamma3": 71.26649594183377,
+   "T2_broken_cand": 2.011007561429529,
+   "T3_unbroken_cand": 7121736577.856547,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 0.0003194219858755939,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 0.00013870105496023585,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "u": [
+     1.0003194219858755,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.0,
+    "u": 1.0,
+    "e": 0.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+17,
+   "E_unitarity_est": 2.5132741228718346e+18,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_e",
+   "Lambda": 1e+17,
+   "TrCd": 0.0,
+   "TrCu": 0.0,
+   "TrCe": 1.0,
+   "Sigma": 1.0,
+   "W": 4.0,
+   "Gamma2": 1.7026106933926074e-18,
+   "Gamma3": 23.755498647277918,
+   "T2_broken_cand": 1.1610557569337114,
+   "T3_unbroken_cand": 4111736530.3230815,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 109.04405724718549,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 2.0415665941456846,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "u": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     110.04405724718549
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.0,
+    "u": 0.0,
+    "e": 1.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+17,
+   "E_unitarity_est": 2.5132741228718346e+18,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "hierarchical_saturating",
+   "Lambda": 1e+17,
+   "TrCd": 4667.967864900002,
+   "TrCu": 7939241.6503689,
+   "TrCe": 845.7380781210003,
+   "Sigma": 23832574.59277952,
+   "W": 95330298.37111808,
+   "Gamma2": 4.0577596352743384e-11,
+   "Gamma3": 566154693.499924,
+   "T2_broken_cand": 5373.860169640071,
+   "T3_unbroken_cand": 20072929481563.848,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 0.9000000000000001,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 0.278753600952829,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.9000000000000001,
+     1.9,
+     1.9000000000000001
+    ],
+    "u": [
+     1.9000000000000001,
+     1.9000000000000001,
+     1.9
+    ],
+    "e": [
+     1.9,
+     1.9,
+     1.9000000000000001
+    ]
+   },
+   "norms_spectral": {
+    "d": 68.305197459637,
+    "u": 2817.589395210026,
+    "e": 29.029708920345726
+   },
+   "Cmax": 2817.589395210026,
+   "Lambda_eff": 35491331763954.875,
+   "E_unitarity_est": 891994457086069.8,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "offdiag_control",
+   "Lambda": 1e+17,
+   "TrCd": 1.0,
+   "TrCu": 0.25,
+   "TrCe": 0.6400000000000001,
+   "Sigma": 4.390000000000001,
+   "W": 17.560000000000002,
+   "Gamma2": 7.474460943993548e-18,
+   "Gamma3": 104.28663906155006,
+   "T2_broken_cand": 2.4326819698456537,
+   "T3_unbroken_cand": 8615044766.229748,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 1.4709262627058441,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 0.00013353663791632417,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.0000868457443952,
+     0.9999131617971333,
+     1.0
+    ],
+    "u": [
+     1.000000012754494,
+     0.9999999872455062,
+     0.9999999999999999
+    ],
+    "e": [
+     1.0003075267484929,
+     1.0,
+     0.9996925677951336
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 0.5,
+    "e": 0.8
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+17,
+   "E_unitarity_est": 2.5132741228718346e+18,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "identity_C1",
+   "Lambda": 1e+18,
+   "TrCd": 3.0,
+   "TrCu": 3.0,
+   "TrCe": 3.0,
+   "Sigma": 21.0,
+   "W": 84.0,
+   "Gamma2": 3.575482456124475e-19,
+   "Gamma3": 4.988654715928362,
+   "T2_broken_cand": 0.5784199439171271,
+   "T3_unbroken_cand": 1884234388.7920609,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 10.904405724718549,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 1.075707720033433,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.001317615691737,
+     1.0585606974105255,
+     2.171213948210511
+    ],
+    "u": [
+     1.0000319421985877,
+     1.00433188720571,
+     3.4325212770525995
+    ],
+    "e": [
+     1.0031002722158513,
+     1.0518406173798096,
+     11.90440572471855
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 1.0,
+    "e": 1.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+18,
+   "E_unitarity_est": 2.5132741228718346e+19,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_down_d",
+   "Lambda": 1e+18,
+   "TrCd": 1.0,
+   "TrCu": 0.0,
+   "TrCe": 0.0,
+   "Sigma": 3.0,
+   "W": 12.0,
+   "Gamma2": 5.107832080177822e-20,
+   "Gamma3": 0.7126649594183375,
+   "T2_broken_cand": 0.26186241319997405,
+   "T3_unbroken_cand": 712173657.7856547,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 1.1712139482105108,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 0.33670262029880466,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     2.171213948210511
+    ],
+    "u": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 0.0,
+    "e": 0.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+18,
+   "E_unitarity_est": 2.5132741228718346e+19,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_top",
+   "Lambda": 1e+18,
+   "TrCd": 0.0,
+   "TrCu": 1.0,
+   "TrCe": 0.0,
+   "Sigma": 3.0,
+   "W": 12.0,
+   "Gamma2": 5.107832080177822e-20,
+   "Gamma3": 0.7126649594183375,
+   "T2_broken_cand": 0.26186241319997405,
+   "T3_unbroken_cand": 712173657.7856547,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 3.194219858755939e-05,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 1.3872099035008157e-05,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "u": [
+     1.0000319421985877,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.0,
+    "u": 1.0,
+    "e": 0.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+18,
+   "E_unitarity_est": 2.5132741228718346e+19,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_e",
+   "Lambda": 1e+18,
+   "TrCd": 0.0,
+   "TrCu": 0.0,
+   "TrCe": 1.0,
+   "Sigma": 1.0,
+   "W": 4.0,
+   "Gamma2": 1.7026106933926072e-20,
+   "Gamma3": 0.23755498647277917,
+   "T2_broken_cand": 0.15118633475165003,
+   "T3_unbroken_cand": 411173653.03230816,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 10.904405724718549,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 1.075707720033433,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "u": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     11.90440572471855
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.0,
+    "u": 0.0,
+    "e": 1.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+18,
+   "E_unitarity_est": 2.5132741228718346e+19,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "hierarchical_saturating",
+   "Lambda": 1e+18,
+   "TrCd": 466796.7864900001,
+   "TrCu": 793924165.0368901,
+   "TrCe": 84573.80781210001,
+   "Sigma": 2383257459.2779527,
+   "W": 9533029837.11181,
+   "Gamma2": 4.0577596352743384e-11,
+   "Gamma3": 566154693.4999241,
+   "T2_broken_cand": 5373.860169640071,
+   "T3_unbroken_cand": 20072929481563.848,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 0.9000000000000001,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 0.278753600952829,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.9000000000000001,
+     1.9,
+     1.9000000000000001
+    ],
+    "u": [
+     1.9000000000000004,
+     1.9000000000000001,
+     1.9
+    ],
+    "e": [
+     1.9,
+     1.9000000000000001,
+     1.9000000000000004
+    ]
+   },
+   "norms_spectral": {
+    "d": 683.05197459637,
+    "u": 28175.89395210026,
+    "e": 290.29708920345723
+   },
+   "Cmax": 28175.89395210026,
+   "Lambda_eff": 35491331763954.875,
+   "E_unitarity_est": 891994457086069.6,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "offdiag_control",
+   "Lambda": 1e+18,
+   "TrCd": 1.0,
+   "TrCu": 0.25,
+   "TrCe": 0.6400000000000001,
+   "Sigma": 4.390000000000001,
+   "W": 17.560000000000002,
+   "Gamma2": 7.474460943993547e-20,
+   "Gamma3": 1.0428663906155007,
+   "T2_broken_cand": 0.3167705499421478,
+   "T3_unbroken_cand": 861504476.6229748,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 0.1470926262705844,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 1.3357729526404714e-06,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.0000008684948534,
+     0.999999131505901,
+     1.0
+    ],
+    "u": [
+     1.0000000001275449,
+     0.9999999998724551,
+     1.0
+    ],
+    "e": [
+     1.0000030757356184,
+     1.0,
+     0.9999969242738417
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 0.5,
+    "e": 0.8
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 1e+18,
+   "E_unitarity_est": 2.5132741228718346e+19,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "identity_C1",
+   "Lambda": 2.435e+18,
+   "TrCd": 3.0,
+   "TrCu": 3.0,
+   "TrCe": 3.0,
+   "Sigma": 21.0,
+   "W": 84.0,
+   "Gamma2": 6.030269480622637e-20,
+   "Gamma3": 0.841367078484686,
+   "T2_broken_cand": 0.28452682671144514,
+   "T3_unbroken_cand": 773812890.6743577,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 4.47819536949427,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 0.7386375164868192,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.000541115273814,
+     1.0240495677250618,
+     1.4809913545012365
+    ],
+    "u": [
+     1.0000131179460319,
+     1.001779009119388,
+     1.9989820439641066
+    ],
+    "e": [
+     1.0012732124089738,
+     1.0212897812648087,
+     5.478195369494271
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 1.0,
+    "e": 1.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 2.435e+18,
+   "E_unitarity_est": 6.1198224891929166e+19,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_down_d",
+   "Lambda": 2.435e+18,
+   "TrCd": 1.0,
+   "TrCu": 0.0,
+   "TrCe": 0.0,
+   "Sigma": 3.0,
+   "W": 12.0,
+   "Gamma2": 8.614670686603768e-21,
+   "Gamma3": 0.12019529692638373,
+   "T2_broken_cand": 0.10754103211497909,
+   "T3_unbroken_cand": 292473781.43148035,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 0.4809913545012365,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 0.17055252327248088,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.4809913545012365
+    ],
+    "u": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 0.0,
+    "e": 0.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 2.435e+18,
+   "E_unitarity_est": 6.1198224891929166e+19,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_top",
+   "Lambda": 2.435e+18,
+   "TrCd": 0.0,
+   "TrCu": 1.0,
+   "TrCe": 0.0,
+   "Sigma": 3.0,
+   "W": 12.0,
+   "Gamma2": 8.614670686603768e-21,
+   "Gamma3": 0.12019529692638373,
+   "T2_broken_cand": 0.10754103211497909,
+   "T3_unbroken_cand": 292473781.43148035,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 1.3117946031851904e-05,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 5.6970142090654105e-06,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "u": [
+     1.0000131179460319,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.0,
+    "u": 1.0,
+    "e": 0.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 2.435e+18,
+   "E_unitarity_est": 6.1198224891929166e+19,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "single_e",
+   "Lambda": 2.435e+18,
+   "TrCd": 0.0,
+   "TrCu": 0.0,
+   "TrCe": 1.0,
+   "Sigma": 1.0,
+   "W": 4.0,
+   "Gamma2": 2.871556895534589e-21,
+   "Gamma3": 0.04006509897546124,
+   "T2_broken_cand": 0.07130116267189761,
+   "T3_unbroken_cand": 168859816.44037294,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 4.47819536949427,
+   "geom_ansatz_pass": false,
+   "singval_worst_log10fac": 0.7386375164868192,
+   "singval_pass_factor3_ansatz": false,
+   "singval_ratios": {
+    "d": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "u": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "e": [
+     1.0,
+     1.0,
+     5.478195369494271
+    ]
+   },
+   "norms_spectral": {
+    "d": 0.0,
+    "u": 0.0,
+    "e": 1.0
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 2.435e+18,
+   "E_unitarity_est": 6.1198224891929166e+19,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "hierarchical_saturating",
+   "Lambda": 2.435e+18,
+   "TrCd": 2767743.1763761705,
+   "TrCu": 4707355007.440853,
+   "TrCe": 501457.1356246986,
+   "Sigma": 14130869708.987312,
+   "W": 56523478835.94925,
+   "Gamma2": 4.0577596352743364e-11,
+   "Gamma3": 566154693.4999238,
+   "T2_broken_cand": 5373.860169640069,
+   "T3_unbroken_cand": 20072929481563.844,
+   "broken_consistent": false,
+   "unbroken_consistent": true,
+   "EW_class": "UNBROKEN_ONLY",
+   "geom_ansatz_ratio": 0.9000000000000001,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 0.278753600952829,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.9000000000000001,
+     1.9,
+     1.9000000000000001
+    ],
+    "u": [
+     1.9000000000000001,
+     1.9000000000000001,
+     1.9
+    ],
+    "e": [
+     1.9,
+     1.9,
+     1.9000000000000001
+    ]
+   },
+   "norms_spectral": {
+    "d": 1663.2315581421608,
+    "u": 68608.30177336413,
+    "e": 706.8734122104183
+   },
+   "Cmax": 68608.30177336413,
+   "Lambda_eff": 35491331763954.875,
+   "E_unitarity_est": 891994457086069.6,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  },
+  {
+   "pattern": "offdiag_control",
+   "Lambda": 2.435e+18,
+   "TrCd": 1.0,
+   "TrCu": 0.25,
+   "TrCe": 0.6400000000000001,
+   "Sigma": 4.390000000000001,
+   "W": 17.560000000000002,
+   "Gamma2": 1.2606134771396847e-20,
+   "Gamma3": 0.17588578450227485,
+   "T2_broken_cand": 0.1300905749249067,
+   "T3_unbroken_cand": 353800606.416006,
+   "broken_consistent": true,
+   "unbroken_consistent": true,
+   "EW_class": "AMBIGUOUS_BRANCH",
+   "geom_ansatz_ratio": 0.060407649392437125,
+   "geom_ansatz_pass": true,
+   "singval_worst_log10fac": 2.252868407985896e-07,
+   "singval_pass_factor3_ansatz": true,
+   "singval_ratios": {
+    "d": [
+     1.000000146477013,
+     0.9999998535230086,
+     1.0
+    ],
+    "u": [
+     1.0000000000215115,
+     0.9999999999784888,
+     1.0000000000000002
+    ],
+    "e": [
+     1.0000005187422558,
+     1.0,
+     0.9999994812580135
+    ]
+   },
+   "norms_spectral": {
+    "d": 1.0,
+    "u": 0.5,
+    "e": 0.8
+   },
+   "Cmax": 1.0,
+   "Lambda_eff": 2.435e+18,
+   "E_unitarity_est": 6.1198224891929166e+19,
+   "EFT_ok_stated_criteria": true,
+   "mosc": 14142135623730.951
+  }
+ ],
+ "EW_class_counts": {
+  "UNBROKEN_ONLY": 15,
+  "AMBIGUOUS_BRANCH": 21
+ },
+ "ambiguous_examples": [
+  {
+   "pattern": "single_e",
+   "Lambda": 1000000000000000.0,
+   "T2": 110.07808894387554,
+   "T3": 411173653032.3081
+  },
+  {
+   "pattern": "identity_C1",
+   "Lambda": 1e+16,
+   "T2": 50.44411749413912,
+   "T3": 188423438879.20605
+  },
+  {
+   "pattern": "single_down_d",
+   "Lambda": 1e+16,
+   "T2": 19.553371478453215,
+   "T3": 71217365778.56546
+  },
+  {
+   "pattern": "single_top",
+   "Lambda": 1e+16,
+   "T2": 19.553371478453215,
+   "T3": 71217365778.56546
+  },
+  {
+   "pattern": "single_e",
+   "Lambda": 1e+16,
+   "T2": 11.289144286649714,
+   "T3": 41117365303.230804
+  },
+  {
+   "pattern": "offdiag_control",
+   "Lambda": 1e+16,
+   "T2": 23.65338408350598,
+   "T3": 86150447662.29745
+  },
+  {
+   "pattern": "identity_C1",
+   "Lambda": 1e+17,
+   "T2": 5.173335822485056,
+   "T3": 18842343887.92061
+  },
+  {
+   "pattern": "single_down_d",
+   "Lambda": 1e+17,
+   "T2": 2.011007561429529,
+   "T3": 7121736577.856547
+  },
+  {
+   "pattern": "single_top",
+   "Lambda": 1e+17,
+   "T2": 2.011007561429529,
+   "T3": 7121736577.856547
+  },
+  {
+   "pattern": "single_e",
+   "Lambda": 1e+17,
+   "T2": 1.1610557569337114,
+   "T3": 4111736530.3230815
+  },
+  {
+   "pattern": "offdiag_control",
+   "Lambda": 1e+17,
+   "T2": 2.4326819698456537,
+   "T3": 8615044766.229748
+  },
+  {
+   "pattern": "identity_C1",
+   "Lambda": 1e+18,
+   "T2": 0.5784199439171271,
+   "T3": 1884234388.7920609
+  },
+  {
+   "pattern": "single_down_d",
+   "Lambda": 1e+18,
+   "T2": 0.26186241319997405,
+   "T3": 712173657.7856547
+  },
+  {
+   "pattern": "single_top",
+   "Lambda": 1e+18,
+   "T2": 0.26186241319997405,
+   "T3": 712173657.7856547
+  },
+  {
+   "pattern": "single_e",
+   "Lambda": 1e+18,
+   "T2": 0.15118633475165003,
+   "T3": 411173653.03230816
+  },
+  {
+   "pattern": "offdiag_control",
+   "Lambda": 1e+18,
+   "T2": 0.3167705499421478,
+   "T3": 861504476.6229748
+  },
+  {
+   "pattern": "identity_C1",
+   "Lambda": 2.435e+18,
+   "T2": 0.28452682671144514,
+   "T3": 773812890.6743577
+  },
+  {
+   "pattern": "single_down_d",
+   "Lambda": 2.435e+18,
+   "T2": 0.10754103211497909,
+   "T3": 292473781.43148035
+  },
+  {
+   "pattern": "single_top",
+   "Lambda": 2.435e+18,
+   "T2": 0.10754103211497909,
+   "T3": 292473781.43148035
+  },
+  {
+   "pattern": "single_e",
+   "Lambda": 2.435e+18,
+   "T2": 0.07130116267189761,
+   "T3": 168859816.44037294
+  },
+  {
+   "pattern": "offdiag_control",
+   "Lambda": 2.435e+18,
+   "T2": 0.1300905749249067,
+   "T3": 353800606.416006
+  }
+ ],
+ "T_EW_nominal_GeV": 160.0,
+ "note": "4-way classification: broken iff T2<T_EW, unbroken iff T3>T_EW; both -> AMBIGUOUS_BRANCH (dynamics through crossover needed, sharp 160 GeV switch is an approximation)"
+}

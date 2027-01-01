@@ -1,0 +1,76 @@
+{
+ "schema": "ptum.renormalization_stability_audit.manifest/v2.6",
+ "generated_utc": "2026-12-26T23:34:33Z",
+ "git_head_at_generation": "cdbbc96cd837f785fdd0f539d32e1bdca46cdc3b",
+ "self_excluded": "SHA256_MANIFEST_v2.6.json",
+ "how_to_verify": "recompute sha256 of every entry and compare; the manifest does not contain its own hash, so it cannot be made self-consistent",
+ "files": {
+  "ptum_v26_lib.py": {
+   "sha256": "5cb335d25e010eef0b80fef472306dc7a0b796a6106b2fbc844f3ddfef387730",
+   "bytes": 23319
+  },
+  "ptum_v26_recipe.py": {
+   "sha256": "222e31f7085b28f62fe361e8a03990da40b59be37c129812c52530e2eb110330",
+   "bytes": 14551
+  },
+  "ptum_v26_stability.py": {
+   "sha256": "b5525ac6d8369e3e938c302e7ba8dca8a35a625f4d0f6a557eff75d5c70b9588",
+   "bytes": 30993
+  },
+  "ptum_v26_verify.py": {
+   "sha256": "f1489e6fde4715163488c6e5a8dc1f9bae59a629ef6b3bed0b76e456b2219bfa",
+   "bytes": 9759
+  },
+  "ptum_v26_release.py": {
+   "sha256": "609671931e0be63e4b86e9aae582756bf7af8d68ad5fa31e2b39f60ac1463a0b",
+   "bytes": 10841
+  },
+  "tests/test_ptum_v26_stability.py": {
+   "sha256": "37460d5882ada8773fa8abcfa1deb3b12b33e2e74db3203333d340c9786409c4",
+   "bytes": 7988
+  },
+  "validation/v2.6_renormalization_stability_audit/MATHEMATICAL_RECIPE_AND_LIMITS_v2.6.json": {
+   "sha256": "bd257681343396bf62c8fa96bce27698a3b07eacaea9c92ec86f34dce99f0220",
+   "bytes": 13753
+  },
+  "validation/v2.6_renormalization_stability_audit/STABILITY_MATRIX_v2.6.json": {
+   "sha256": "9bc21d6d918d496a51110ebc68f60c6c095f798079309d080ec6ff430dc40dd7",
+   "bytes": 122839
+  },
+  "validation/v2.6_renormalization_stability_audit/CONSERVATION_AUDIT_v2.6.json": {
+   "sha256": "08b6bcc187e1efa291e04e6cefe87bb66b30a37bc592e749b22e94a951cc80af",
+   "bytes": 67693
+  },
+  "validation/v2.6_renormalization_stability_audit/INDEPENDENT_VERIFICATION_v2.6.json": {
+   "sha256": "c3360599b750951a6def92fc6cb7189171f10791442c5940e284ea90bdf17c7c",
+   "bytes": 4943
+  },
+  "validation/v2.6_renormalization_stability_audit/SCHEME_DEPENDENCE_TABLE_v2.6.json": {
+   "sha256": "dbd37cc48455b9257e413985bb08f38841e3bfb099e01945a974d5696176801e",
+   "bytes": 9317
+  },
+  "validation/v2.6_renormalization_stability_audit/raw/provenance_v26.json": {
+   "sha256": "e4a05e3bd229aa50a2bee412654d68760f1fb825a0aecaf0b0abb87e45da33ab",
+   "bytes": 5112
+  },
+  "validation/v2.6_renormalization_stability_audit/raw/stability_matrix_v26.npz": {
+   "sha256": "e0c00f830efbfe6cd8a887be59ceef3f5b9a185416027c3106639f2fe5e2b6ad",
+   "bytes": 36955
+  },
+  "validation/v2.6_renormalization_stability_audit/raw/time_scatter_v26.json": {
+   "sha256": "783006585e7bbabe7457c7ab2bd074d43bb2365cb864caee04a072aec449b33c",
+   "bytes": 4254
+  },
+  "validation/v2.6_renormalization_stability_audit/RAPOR_v2.6.md": {
+   "sha256": "e52a2b6eeeeaa8f0e19768fa72748373bb1b78555137acd8e58f9bd2132dc27c",
+   "bytes": 19483
+  }
+ },
+ "missing": [],
+ "untracked": [],
+ "counts": {
+  "files": 15,
+  "missing": 0,
+  "untracked": 0
+ }
+}

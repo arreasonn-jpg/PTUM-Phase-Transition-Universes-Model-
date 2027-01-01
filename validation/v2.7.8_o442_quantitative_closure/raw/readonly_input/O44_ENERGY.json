@@ -1,0 +1,54 @@
+{
+ "representative": {
+  "V0": 1e+63,
+  "m_psi": 10000000000000.0,
+  "lambda_psi": 0.01,
+  "window": 1.4177624100166706e-11,
+  "seed_psi0": 14106735979665.895,
+  "k0_norm": 9999999994144.934
+ },
+ "bookkeeping_window": 7.009292710108183e-13,
+ "bookkeeping_window_over_full_window": 0.049439120832846496,
+ "five_quantities": {
+  "amplitude_short_window": 2.7098850277250026,
+  "state_norm_short_window": 2.9812185627700347,
+  "sector_energy_ratio_short_window": -2427.4307862593514,
+  "amplitude_full_window_fundamental_matrix": 134.34716746041673,
+  "state_norm_full_window_fundamental_matrix": 135.51291930576687,
+  "psi_dot_full_window_seed_psidot": 105.14818932959464,
+  "note": "amplitude, psi_dot, state norm, sector energy and net transfer are five different numbers; the table shows they diverge, so none may stand in for another"
+ },
+ "energy_accounting_scaling": "the residual of E_psi(T)-E_psi(0) = -3 int H psi_dot^2 dt + int Q dt is quoted relative to max(|E_psi(T)|, |E_psi(0)|); a residual of 1e-12 or smaller means the identity holds to integration accuracy",
+ "energy_accounting_residual": 4.908573142834537e+40,
+ "relative_energy_accounting_residual": 1.0110887379399372e-13,
+ "intervals_amplitude_up_energy_down": 5185,
+ "fraction_of_window_energy_negative": 0.9193467755374104,
+ "Q_positive_fraction": 0.0,
+ "Q_positive_fraction_full_window": 0.44975837360439924,
+ "Q_sign_is_background_only": "Q = (1/2)(dm^2/dt) psi^2, so sign(Q) = sign(dm^2/dt) pointwise: the fraction of the window with Q>0 is a background property and does not depend on the psi solution",
+ "net_transfer_sign": "out of psi",
+ "transfer_over_damping_ratio": -0.3944613328243891,
+ "damping_loss_nonnegative": true,
+ "transfer_exceeds_damping": false,
+ "identity_checked": "E_psi(T) - E_psi(0) = -3 int H psi_dot^2 dt + int Q dt, verified numerically; the residual is the discretisation error",
+ "Q_rederivation": {
+  "definition": "Q = (1/2) (d m_eff^2/dt) psi^2",
+  "sign_convention": "Q > 0 means energy flows FROM the Phi sector INTO psi (m_eff^2 becoming more positive, i.e. |m_eff^2| shrinking, releases energy into psi)",
+  "independent_derivation": "from the action: dE_psi/dt = -3H psi_dot^2 + (1/2) m^2dot psi^2; the second term is the only cross-sector channel of the linear theory, so Q is fixed by the equation and not by a modelling choice",
+  "no_transfer_without_mass_evolution": true
+ },
+ "growth_decomposition": {
+  "G_both_time_dependent": 135.21432305476088,
+  "G_modulation_only_constant_H": 118.10031444917647,
+  "G_hubble_decay_only_constant_m2": 138.4861665238095,
+  "G_gate_constant_H_worst_case_m2": 121.36138141060357,
+  "note": "G_hubble_decay_only > G_gate means the decay of H inside the window adds growth; G_modulation_only < G_both means the intermittent tachyon removes growth. The two effects have opposite signs and must not be lumped together."
+ },
+ "answers": {
+  "Q1_damping_alone_suppresses_growth_when": "gamma(H,|m^2|) T < requirement; in the overdamped limit gamma = |m^2|/(3H), so the condition is |m^2| < 3 H requirement / T. Damping alone never makes gamma zero, it only makes it small.",
+  "Q2_can_time_dependent_m2_give_net_growth_despite_damping": "yes, in two distinct ways: (i) H itself decays inside the window so the damping is transient; (ii) the sign of m^2 switches, and the stable stretches contribute -3H/2 decay while the tachyonic ones contribute +gamma. Net growth needs the tachyonic stretch to dominate.",
+  "Q3_periodic_pumping_versus_negative_mass": "they are different mechanisms with different signatures: periodic pumping needs a resonance (2:1, 3:1, 4:1 ...) and grows even when <m^2> > 0; the negative-mass instability grows at any frequency when <m^2> + ... < 0. Audit E separates them on prescribed coefficients; in the PTUM rows the negative-mass channel dominates because <m^2> < 0 over 91% of each cycle.",
+  "Q4_finite_time_bounds": "upper: G <= inf_{k0} int (1/2)(-3H + sqrt(9H^2 + (k0 - m^2/k0)^2)) dt (Grönwall, exact, no periodicity); lower: where omega2(t) <= -kappa_min^2 < 0 and the seed is aligned, G >= kappa_min dtau - 1.5 int H dt - ln 2 (Sturm comparison in the chi frame).",
+  "Q5_what_makes_growth_real_transfer": "two extra conditions: (a) m^2 must actually evolve (m^2dot != 0), otherwise Q == 0 identically; and (b) the accumulated transfer must beat the damping loss, int Q dt > 3 int H psi_dot^2 dt. Amplitude growth alone satisfies neither."
+ }
+}

@@ -1,0 +1,474 @@
+{
+  "a1_and_divergent_sequences": [
+    "DCDC",
+    "CDCD"
+  ],
+  "all_engines_agree": true,
+  "all_polynomial_forms_ok": true,
+  "identities": {
+    "A": {
+      "PL_slash_PL_zero": true,
+      "PR_PL_zero": true,
+      "PR_slash_PL_equals_slash_PL": true,
+      "PR_slash_PR_zero": true,
+      "expected_tr_slash_slash": "-112",
+      "tr_PL": "2",
+      "tr_PR": "2",
+      "tr_slash_slash": "-112"
+    },
+    "B": {
+      "PL_slash_PL_zero": true,
+      "PR_PL_zero": true,
+      "PR_slash_PL_equals_slash_PL": true,
+      "PR_slash_PR_zero": true,
+      "expected_tr_slash_slash": "-112",
+      "tr_PL": "2",
+      "tr_PR": "2",
+      "tr_slash_slash": "-112"
+    },
+    "C": {
+      "PL_slash_PL_zero": true,
+      "PR_PL_zero": true,
+      "PR_slash_PL_equals_slash_PL": true,
+      "PR_slash_PR_zero": true,
+      "expected_tr_slash_slash": "-112",
+      "tr_PL": "2",
+      "tr_PR": "2",
+      "tr_slash_slash": "-112"
+    },
+    "engines_agree": true
+  },
+  "k_vectors": {
+    "K_A": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "K_B": [
+      "5/2",
+      "1/2",
+      "1",
+      "2"
+    ],
+    "K_C": [
+      "1/2",
+      "1/2",
+      "1",
+      "2"
+    ],
+    "k2_A": "-28",
+    "k2_B": "1",
+    "k2_C": "-5"
+  },
+  "mass_independence": [
+    {
+      "differs_from_massless": false,
+      "equals_2k4": true,
+      "m_Q": "0",
+      "m_d": "0",
+      "trace": "1568"
+    },
+    {
+      "differs_from_massless": false,
+      "equals_2k4": true,
+      "m_Q": "1",
+      "m_d": "2",
+      "trace": "1568"
+    },
+    {
+      "differs_from_massless": false,
+      "equals_2k4": true,
+      "m_Q": "3/2",
+      "m_d": "5/4",
+      "trace": "1568"
+    },
+    {
+      "differs_from_massless": false,
+      "equals_2k4": true,
+      "m_Q": "7/3",
+      "m_d": "1/5",
+      "trace": "1568"
+    },
+    {
+      "differs_from_massless": false,
+      "equals_2k4": true,
+      "m_Q": "0",
+      "m_d": "3",
+      "trace": "1568"
+    }
+  ],
+  "mass_independence_holds": true,
+  "masses": {
+    "m_Q": "3/2",
+    "m_d": "5/4"
+  },
+  "module": "S6 Dirac traces",
+  "n_a1_and_divergent": 2,
+  "n_a1_compatible": 6,
+  "n_a1_finite": 4,
+  "n_engines": 3,
+  "n_log_divergent": 2,
+  "n_rows": 16,
+  "n_uv_finite": 14,
+  "no_chain_assumed_zero": "16 zincirin HEPSI acikca hesaplandi; P_R k_slash P_R = 0 ozdesligi yalnizca komsu ayni projektorlu CIFT icin kullanildi, tum zincirler icin sifir VARSAYILMADI.",
+  "non_a1_divergent": [],
+  "pole_rule": "her desen icin kutup = a/(16 pi^2 eps); a=2 -> 2/(16 pi^2 eps)",
+  "propagator_masses": "kapanis Q kenarlarini (1-2) ve (3-4), d kenarlarini (2-3) ve (4-1) olarak secer; kutle dizisi bu nedenle KONUM tabanlidir: (k+m_Q), (k+m_d), (k+m_Q), (k+m_d) - kiraliteye gore DEGIL. Q53 tek kutle kullanmisti; a katsayisi (ve dolayisiyla kutup) kutleden bagimsiz oldugu icin fark YOKTUR - burada acikca gosterilir.",
+  "rows": [
+    {
+      "a1_compatible": false,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "0",
+      "c_const": "225/32",
+      "engines": {
+        "A": "225/32",
+        "B": "225/32",
+        "C": "225/32"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 0,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "LLLL",
+      "sequence": "CCCC",
+      "trace_at_K_A": "225/32",
+      "trace_at_zero": "225/32",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": false,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "15/4",
+      "c_const": "0",
+      "engines": {
+        "A": "-105",
+        "B": "-105",
+        "C": "-105"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 1,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "RLLL",
+      "sequence": "DCCC",
+      "trace_at_K_A": "-105",
+      "trace_at_zero": "0",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": false,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "15/4",
+      "c_const": "0",
+      "engines": {
+        "A": "-105",
+        "B": "-105",
+        "C": "-105"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 2,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "LRLL",
+      "sequence": "CDCC",
+      "trace_at_K_A": "-105",
+      "trace_at_zero": "0",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": true,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "25/8",
+      "c_const": "0",
+      "engines": {
+        "A": "-175/2",
+        "B": "-175/2",
+        "C": "-175/2"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 3,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "RRLL",
+      "sequence": "DDCC",
+      "trace_at_K_A": "-175/2",
+      "trace_at_zero": "0",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": false,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "15/4",
+      "c_const": "0",
+      "engines": {
+        "A": "-105",
+        "B": "-105",
+        "C": "-105"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 4,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "LLRL",
+      "sequence": "CCDC",
+      "trace_at_K_A": "-105",
+      "trace_at_zero": "0",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": true,
+      "a_k4": "2",
+      "alternating": true,
+      "b_k2": "0",
+      "c_const": "0",
+      "engines": {
+        "A": "1568",
+        "B": "1568",
+        "C": "1568"
+      },
+      "engines_agree": true,
+      "log_divergent": true,
+      "mask": 5,
+      "pole_coefficient": "2",
+      "polynomial_form_ok": true,
+      "projectors": "RLRL",
+      "sequence": "DCDC",
+      "trace_at_K_A": "1568",
+      "trace_at_zero": "0",
+      "uv_degree": 0
+    },
+    {
+      "a1_compatible": true,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "9/2",
+      "c_const": "0",
+      "engines": {
+        "A": "-126",
+        "B": "-126",
+        "C": "-126"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 6,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "LRRL",
+      "sequence": "CDDC",
+      "trace_at_K_A": "-126",
+      "trace_at_zero": "0",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": false,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "15/4",
+      "c_const": "0",
+      "engines": {
+        "A": "-105",
+        "B": "-105",
+        "C": "-105"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 7,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "RRRL",
+      "sequence": "DDDC",
+      "trace_at_K_A": "-105",
+      "trace_at_zero": "0",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": false,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "15/4",
+      "c_const": "0",
+      "engines": {
+        "A": "-105",
+        "B": "-105",
+        "C": "-105"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 8,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "LLLR",
+      "sequence": "CCCD",
+      "trace_at_K_A": "-105",
+      "trace_at_zero": "0",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": true,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "9/2",
+      "c_const": "0",
+      "engines": {
+        "A": "-126",
+        "B": "-126",
+        "C": "-126"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 9,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "RLLR",
+      "sequence": "DCCD",
+      "trace_at_K_A": "-126",
+      "trace_at_zero": "0",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": true,
+      "a_k4": "2",
+      "alternating": true,
+      "b_k2": "0",
+      "c_const": "0",
+      "engines": {
+        "A": "1568",
+        "B": "1568",
+        "C": "1568"
+      },
+      "engines_agree": true,
+      "log_divergent": true,
+      "mask": 10,
+      "pole_coefficient": "2",
+      "polynomial_form_ok": true,
+      "projectors": "LRLR",
+      "sequence": "CDCD",
+      "trace_at_K_A": "1568",
+      "trace_at_zero": "0",
+      "uv_degree": 0
+    },
+    {
+      "a1_compatible": false,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "15/4",
+      "c_const": "0",
+      "engines": {
+        "A": "-105",
+        "B": "-105",
+        "C": "-105"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 11,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "RRLR",
+      "sequence": "DDCD",
+      "trace_at_K_A": "-105",
+      "trace_at_zero": "0",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": true,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "25/8",
+      "c_const": "0",
+      "engines": {
+        "A": "-175/2",
+        "B": "-175/2",
+        "C": "-175/2"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 12,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "LLRR",
+      "sequence": "CCDD",
+      "trace_at_K_A": "-175/2",
+      "trace_at_zero": "0",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": false,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "15/4",
+      "c_const": "0",
+      "engines": {
+        "A": "-105",
+        "B": "-105",
+        "C": "-105"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 13,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "RLRR",
+      "sequence": "DCDD",
+      "trace_at_K_A": "-105",
+      "trace_at_zero": "0",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": false,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "15/4",
+      "c_const": "0",
+      "engines": {
+        "A": "-105",
+        "B": "-105",
+        "C": "-105"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 14,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "LRRR",
+      "sequence": "CDDD",
+      "trace_at_K_A": "-105",
+      "trace_at_zero": "0",
+      "uv_degree": -2
+    },
+    {
+      "a1_compatible": false,
+      "a_k4": "0",
+      "alternating": false,
+      "b_k2": "0",
+      "c_const": "225/32",
+      "engines": {
+        "A": "225/32",
+        "B": "225/32",
+        "C": "225/32"
+      },
+      "engines_agree": true,
+      "log_divergent": false,
+      "mask": 15,
+      "pole_coefficient": "0",
+      "polynomial_form_ok": true,
+      "projectors": "RRRR",
+      "sequence": "DDDD",
+      "trace_at_K_A": "225/32",
+      "trace_at_zero": "225/32",
+      "uv_degree": -2
+    }
+  ],
+  "schema": "ptum.q54/v1.0",
+  "uv_degree_rule": "4 (olcu) + pay_derecesi - 2 I ; I=4, pay_derecesi=4 -> 0 (log)"
+}

@@ -1,0 +1,38 @@
+{
+  "H_over_mu_at": {
+    "0.0": 2.8572117341304772,
+    "1.0": 0.5065174727902224,
+    "2.0": 0.11873890755361659,
+    "3.0": 0.026858436611012015,
+    "3.5": 0.012655616873326964
+  },
+  "N_c": 60.32734288749917,
+  "dN_after_crossing": 3.741722602507906,
+  "dN_total": 64.06906549000708,
+  "meff2_after_crossing": {
+    "always_negative": false,
+    "max_abs_phi_over_phi_c_after": 1.001681390180917,
+    "max_over_mu2": 0.16912600174747539,
+    "min_over_mu2": -50.25125628140598,
+    "modulation_depth": 1.003365607434775,
+    "n_sign_changes": 1
+  },
+  "oscillation": {
+    "amplitude_first": 0.3322896951990557,
+    "amplitude_last": 0.0037224606004038862,
+    "amplitude_ratio_last_over_first": 0.011202455731207595,
+    "half_period_first": 0.5579999999999998,
+    "half_period_last": 0.5400000000000063,
+    "half_period_median": 0.5399999999999991,
+    "half_period_rel_drift_first_to_last": 0.03225806451611757,
+    "m_phi_over_mu": 5.8224328953456705,
+    "modulation_frequency_over_mu": 5.8177641733144405,
+    "n_extrema_after_crossing": 139
+  },
+  "periodicity_verdict": "NON_PERIODIC",
+  "schema": "ptum.q59/v1.0",
+  "statement": "Arka plan KESINLIKLI PERIYODIK DEGILDIR: genlesme (H 2.8572 -> 0.0088 mu) ve salinim genligi (3.323e-01 -> 3.722e-03 GeV) suruklenir; yarim periyotlar arasinda goreli kayma 3.23e-02, genlik orani 0.011. Bu nedenle Floquet teoreminin onkosulu (kesin periyodik katsayilar) SAGLANMAZ.",
+  "tau_c": 4.700410342975702,
+  "tau_end": 80.0,
+  "title": "Kanonik arka planin periyodiklik karakteri"
+}

@@ -1,0 +1,140 @@
+{
+ "schema": "ptum.q67/v1.0",
+ "sorular": [
+  {
+   "cevap": "EVET (M01/M15 sembolik, S3l sayisal)",
+   "id": "S1",
+   "soru": "Phi potansiyeli makalede turetildigi gibi mi?"
+  },
+  {
+   "cevap": "EVET (24 sayisal sutun, <=1.2% sapma)",
+   "id": "S2",
+   "soru": "tab:exactscan sekiz satiri yeniden uretilebilir mi?"
+  },
+  {
+   "cevap": "EVET (x_end=0.98623)",
+   "id": "S3",
+   "soru": "Phi_c = 0.986228 M_Pl exact-background'dan cikiyor mu?"
+  },
+  {
+   "cevap": "EVET ama alt kenar 0.9559 (ERR-04)",
+   "id": "S4",
+   "soru": "n_s ~ 0.957-0.961 iddiasi dogru mu?"
+  },
+  {
+   "cevap": "EVET (r_max=0.02196)",
+   "id": "S5",
+   "soru": "r < 0.036 saglanir mi?"
+  },
+  {
+   "cevap": "1.19-2.01 sigma (sistematik olarak dusuk)",
+   "id": "S6",
+   "soru": "Planck n_s ile uyum kac sigma?"
+  },
+  {
+   "cevap": "EVET (3.95-5.65e-4, pivot konvansiyonu)",
+   "id": "S7",
+   "soru": "Mukhanov-Sasaki tilt farki 3.5-5.7e-4 mi?"
+  },
+  {
+   "cevap": "EVET (+3.0-3.2%, ikinci mertebe)",
+   "id": "S8",
+   "soru": "Spektrum genligi A_s'e oturuyor mu?"
+  },
+  {
+   "cevap": "EVET (|V_CW|/V<=1.1e-10, m_eff/H=2.9-9.1)",
+   "id": "S9",
+   "soru": "Yari-klasik kapanis guvenli mi?"
+  },
+  {
+   "cevap": "EVET (6/6 nicelik <=3%)",
+   "id": "S10",
+   "soru": "Domain wall/BBN bloku dogru mu?"
+  },
+  {
+   "cevap": "EVET (bes kanal, fark=0)",
+   "id": "S11",
+   "soru": "One-loop beta eslesmesi tam mi?"
+  },
+  {
+   "cevap": "EVET (89.5%/95.0%)",
+   "id": "S12",
+   "soru": "DE taramasi %89.6/%95.1 tekrar edilebilir mi?"
+  },
+  {
+   "cevap": "HAYIR (ERR-02, faktor ~1.45-2.45)",
+   "id": "S13",
+   "soru": "Delta N_fluid katsayisi dogru mu?"
+  },
+  {
+   "cevap": "HAYIR (ERR-01, z boyutu)",
+   "id": "S14",
+   "soru": "birim tablosu dogru mu?"
+  },
+  {
+   "cevap": "HAYIR (metin kendisi 'turetilmis cikti degil' diyor)",
+   "id": "S15",
+   "soru": "Enerji paylasimi turetildi mi?"
+  },
+  {
+   "cevap": "HAYIR (Gamma ve termalizasyon yok)",
+   "id": "S16",
+   "soru": "Reheating sicakligi hesaplandi mi?"
+  },
+  {
+   "cevap": "HAYIR (G5/G6/G9 NOT MET)",
+   "id": "S17",
+   "soru": "Lattice/nonlineer kapanis var mi?"
+  },
+  {
+   "cevap": "HAYIR (acikca ertelenmis)",
+   "id": "S18",
+   "soru": "UV tamamlanma var mi?"
+  },
+  {
+   "cevap": "HAYIR (>=10 serbest parametre, (n_s,r) bandi)",
+   "id": "S19",
+   "soru": "Model tek-nokta tahmin mi?"
+  },
+  {
+   "cevap": "KISMI: niceliksel cekirdek EVET, enerji paylasimi HAYIR",
+   "id": "S20",
+   "soru": "Makale butun olarak dogrulandi mi?"
+  }
+ ],
+ "yol_haritasi": [
+  {
+   "ad": "Minimum kapanis (reheating + enerji paylasimi)",
+   "etki": "F11/F21 alanlarini 0-1'den 2-3'e tasir; Delta N_fluid ve T_rh turetilebilir hale gelir",
+   "kol": "A",
+   "problemler": [
+    "NEW-02",
+    "NEW-03",
+    "NEW-05"
+   ],
+   "sure": "6-12 ay"
+  },
+  {
+   "ad": "Numerik kapanis (lattice + termalizasyon)",
+   "etki": "tachyonic buyume ve duvar agi; G5/G6/G9 kapilarinin onkosulu",
+   "kol": "B",
+   "problemler": [
+    "NEW-01",
+    "NEW-08",
+    "NEW-10"
+   ],
+   "sure": "12-18 ay"
+  },
+  {
+   "ad": "Gozlemsel kapanis (CLASS/Cobaya + forecast)",
+   "etki": "olabilirlik analizi bagimsiz hale gelir; (n_s,r) bandi haritalanir",
+   "kol": "C",
+   "problemler": [
+    "NEW-04",
+    "NEW-07",
+    "NEW-12"
+   ],
+   "sure": "6-9 ay"
+  }
+ ]
+}

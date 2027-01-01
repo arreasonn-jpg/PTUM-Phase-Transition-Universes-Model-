@@ -1,0 +1,42 @@
+{
+ "gate_status": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "gate_status_changed": false,
+ "generated_utc": "2026-12-29T13:18:01Z",
+ "legend": {
+  "AD": "ANALYTICALLY_DERIVED",
+  "CS": "CONDITIONALLY_SUPPORTED",
+  "MP": "MATHEMATICALLY_PROVEN",
+  "NR": "NUMERICALLY_REPRODUCED",
+  "RETRACTED": "RETRACTED",
+  "UNRESOLVED": "UNRESOLVED"
+ },
+ "new_physical_validation_claimed": false,
+ "new_physics_introduced": false,
+ "o45_claims_modified": false,
+ "ode_solved": false,
+ "p01": "NOT STARTED",
+ "p01_started": false,
+ "p01_v1_0_hash": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+ "p01_v1_0_hash_unchanged": true,
+ "p01_v1_1_opened": false,
+ "parameter_scan_run": false,
+ "pr_state_changed_by_this_package": false,
+ "pr_state_declared": {
+  "#36": "OPEN",
+  "#37": "DRAFT"
+ },
+ "previous_evidence_overwritten": false,
+ "prior_package_modules_imported": false,
+ "prior_packages_read_only": true,
+ "purpose": "O4.6 boyunca degismemesi gereken sinirlar",
+ "schema": "ptum.o46/v1.0",
+ "simulation_run": false,
+ "stage_5": "CLOSED",
+ "stage_5_campaign_run": false,
+ "stage_5_changed": false
+}

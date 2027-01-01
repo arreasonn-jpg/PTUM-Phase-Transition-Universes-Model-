@@ -1,0 +1,32 @@
+{
+  "benchmark_is_ptum_result": false,
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "next_question": "Q54-EXPLICIT-TWO-LOOP-AND-FIELD-RENORMALIZATION",
+  "numeric_coefficients_for_ptum": 0,
+  "read_only_prior_packages": true,
+  "schema": "ptum.q53/v1.0",
+  "sections": {
+    "a1_compatible_diagrams": 6,
+    "anchors": 23,
+    "benchmark_assumptions": 10,
+    "benchmark_verdict": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO",
+    "canonical_inputs": 16,
+    "canonical_inputs_fully_specified": 1,
+    "canonical_verdict": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+    "checks": 29,
+    "checks_passed": true,
+    "claims": 34,
+    "dim3_positive_control": 4,
+    "engineering_maturity_pct": 96.0,
+    "flavour_structure": "tr[C_d Y_d^dagger Y_d Y_d^dagger] + h.c. = 2 Re tr[C_d Y_d^dagger Y_d Y_d^dagger] - GERCEK (real) bir yapi",
+    "log_divergent_diagrams": 2,
+    "one_loop_topology": "F_d eklemesi + 3 Yukawa vertex'li kapali fermiyon halkasi",
+    "physics_completion_pct": 0.0,
+    "pole_is_mass_independent": true,
+    "pole_local_factor": 12,
+    "provenance": "TAM DOGRULANDI",
+    "q51_nine_of_nine_status": "DOGRULANMADI (Q52 ile ayni)",
+    "uv_finite_diagrams": 4
+  },
+  "title": "Q53 - F_d -> A1 acik bir-ilmek genlik: kanonik ve kosullu benchmark"
+}

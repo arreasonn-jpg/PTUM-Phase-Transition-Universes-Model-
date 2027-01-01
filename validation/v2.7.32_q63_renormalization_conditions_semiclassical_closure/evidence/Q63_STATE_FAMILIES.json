@@ -1,0 +1,58 @@
+{
+  "Q62_durum_sinifi": {
+    "B0_ADIABATIC_1": {
+      "beta2_analitik": 0.0,
+      "sinif": "ADIABATIC_ORDER_FINITE"
+    },
+    "B1_PHASE_INVERTED": {
+      "beta2_analitik": 1.0,
+      "sinif": "NON_HADAMARD_ESTABLISHED"
+    },
+    "B2_ADIABATIC_2": {
+      "beta2_analitik": 0.0,
+      "sinif": "ADIABATIC_ORDER_FINITE"
+    },
+    "B3_SQUEEZED_2": {
+      "beta2_analitik": 0.125,
+      "sinif": "NON_HADAMARD_ESTABLISHED"
+    },
+    "B4_REAL_REST": {
+      "beta2_analitik": 0.25,
+      "sinif": "NON_HADAMARD_ESTABLISHED"
+    },
+    "B5_ADIABATIC_4": {
+      "beta2_analitik": 1.65e-11,
+      "sinif": "ADIABATIC_ORDER_FINITE"
+    }
+  },
+  "hadamard_aileleri": {
+    "B0_ADIABATIC_1": {
+      "beta2_analitik": 0.0,
+      "psi2_ren8": 0.0002775711209324072,
+      "rho_ren8": 0.4399995803833008,
+      "sinif": "ADIABATIC_ORDER_FINITE"
+    },
+    "B2_ADIABATIC_2": {
+      "beta2_analitik": 0.0,
+      "psi2_ren8": 0.0002775711209324072,
+      "rho_ren8": 0.4399995803833008,
+      "sinif": "ADIABATIC_ORDER_FINITE"
+    },
+    "B5_ADIABATIC_4": {
+      "beta2_analitik": 1.65e-11,
+      "psi2_ren8": 2.3419182070938405e-05,
+      "rho_ren8": -0.009607076644897461,
+      "sinif": "ADIABATIC_ORDER_FINITE"
+    }
+  },
+  "lambda2_katsayi": {
+    "B0": 0.0017140674012408616,
+    "B0_orani": 1.000009014862955,
+    "B4": 0.0008539276707077303,
+    "B4_orani": 0.49819240954612837,
+    "c2_analitik": 0.0017140519492974409
+  },
+  "schema": "ptum.q63/v1.0",
+  "secenek": "E_HADAMARD_SINIFI",
+  "yorum": "Hadamard sinifinda noktasal ayirmanin tekil yapisi Lambda'dan bagimsizdir ve c2/cL analitik degerleriyle uyusur. Hadamard olmayan B4 durumunda (|beta|^2 = 1/4) ayni analitik tahmin gecersizdir: standart renormalize T_munu bu durumda tanimli degildir."
+}

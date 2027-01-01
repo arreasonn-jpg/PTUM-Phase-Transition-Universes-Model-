@@ -1,0 +1,138 @@
+{
+ "closure_fraction": 0.1111111111111111,
+ "counts": {
+  "MET": 1,
+  "NOT_CLOSED": 1,
+  "NOT_MET": 3,
+  "NOT_STARTED": 2,
+  "PARTIAL": 2
+ },
+ "decision": "BACKREACTION_CLOSURE_NOT_ESTABLISHED",
+ "not_claimed": [
+  "psi vakumunun H'yi geri tepme ile degistirdigi",
+  "kapanisin saglandigi",
+  "gozlenebilir bir izin ongoruldugu"
+ ],
+ "prior_audit_anchors": [
+  {
+   "file": "INITIAL_STATE_SENSITIVITY_v2.2.json",
+   "package": "v2.2_uv_divergence_attribution",
+   "verdicts": []
+  },
+  {
+   "file": "INITIAL_STATE_HADAMARD_CLASSIFICATION_v2.4.json",
+   "package": "v2.4_hadamard_taylor_certification",
+   "verdicts": [
+    "HOLD",
+    "converged"
+   ]
+  },
+  {
+   "file": "RENORMALIZED_STRESS_ENERGY_AUDIT_v2.5.json",
+   "package": "v2.5_local_quantum_observables",
+   "verdicts": [
+    "DEFINED_NOT_CERTIFIED"
+   ]
+  },
+  {
+   "file": "BACKREACTION_VALIDITY_AUDIT_v2.5.json",
+   "package": "v2.5_local_quantum_observables",
+   "verdicts": [
+    "the test-field approximation is viable in this window at the few-percent level. That is a statement about the window, not a licence to extrapolate"
+   ]
+  },
+  {
+   "file": "SCHEME_DEPENDENCE_TABLE_v2.6.json",
+   "package": "v2.6_renormalization_stability_audit",
+   "verdicts": [
+    "DEFINED_NOT_CERTIFIED",
+    "the prescription is defined and internally consistent, five of its eleven criteria are met, and the ones that are not met are met by measurement, not by assertion: 1_window_threshold_stability, 2_k_mi"
+   ]
+  },
+  {
+   "file": "MATHEMATICAL_RECIPE_AND_LIMITS_v2.6.json",
+   "package": "v2.6_renormalization_stability_audit",
+   "verdicts": []
+  },
+  {
+   "file": "CONSERVATION_AUDIT_v2.6.json",
+   "package": "v2.6_renormalization_stability_audit",
+   "verdicts": []
+  }
+ ],
+ "prior_audit_note": "Q60 onceki hukUmleri DEGISTIRMEZ; yalnizca bagimsiz sayisal tani ekler ve ayni yonde sonuc verir",
+ "rho_bg_GeV4": 8.997066945532786e+63,
+ "rho_ren_GeV4": -1.7688330513175623e+48,
+ "rho_ren_Lambda_over_mu": 256.0,
+ "rho_ren_over_rho_bg": 1.9660107699830126e-16,
+ "schema": "ptum.q60/v1.0",
+ "steps": [
+  {
+   "evidence": "S1: 12 girdiden 3'u NOT_SPECIFIED, 3'u PARTIALLY_SPECIFIED; 5 dal kanonik kuralla uyumlu. Onceki denetim: v2.4 INITIAL_STATE_HADAMARD_CLASSIFICATION maturity=HOLD",
+   "metric": {
+    "branch_spread_rho_at_LambdaMax": 2.031063794057285
+   },
+   "name": "kuantum baslangic durumu tanimi",
+   "requirement": "tek bir Hadamard-uyumlu durumun secilmis olmasi",
+   "status": "PARTIAL",
+   "step": 1
+  },
+  {
+   "evidence": "main.tex'te YOK; ancak v2.5 RENORMALIZED_STRESS_ENERGY_AUDIT ve v2.6 SCHEME_DEPENDENCE_TABLE semayi TANIMLIYOR ve DEFINED_NOT_CERTIFIED hukmu veriyor (11 olcutten 5'i saglaniyor). S6/S7 bu hukmu bagimsiz sayisal olarak destekliyor",
+   "name": "renormalizasyon semasi",
+   "requirement": "cikarma semasi + karsi terim katsayilari",
+   "status": "PARTIAL",
+   "step": 2
+  },
+  {
+   "evidence": "S7: durum farklari Lambda^2-Lambda^3 buyuyor; Lambda^4 katsayisi disinda evrensel bir yapi yok",
+   "name": "sonlu <T_munu>",
+   "requirement": "cutoff'tan bagimsiz, durumdan bagimsiz sonlu deger",
+   "status": "NOT_MET",
+   "step": 3
+  },
+  {
+   "evidence": "S8: korunum ozdesligi 1.82e-04 rel ile saglandi; isaret FIELD_TO_BACKGROUND",
+   "name": "enerji aktarim isareti ve hizi",
+   "requirement": "dU/dt buyuklugu ve isareti",
+   "status": "MET",
+   "step": 4
+  },
+  {
+   "evidence": "S9: |rho_ren|/rho_bg = 1.97e-16 ama deger semaya/duruma bagli; sinir ilan edilemez",
+   "name": "geri tepme genligi siniri",
+   "requirement": "|rho_psi|/rho_bg << 1'in SEMADAN BAGIMSIZ gosterilmesi",
+   "status": "NOT_MET",
+   "step": 5
+  },
+  {
+   "evidence": "kanonik kaynakta psi vakum enerjisinin H'ye geri tepme terimi yok",
+   "name": "geri tepme denklemi",
+   "requirement": "H uzerinde tutarli geri tepme denklemi",
+   "status": "NOT_STARTED",
+   "step": 6
+  },
+  {
+   "evidence": "S10: 5 gereksinimden 5'i NOT_SPECIFIED",
+   "name": "gec donem / reheating baglantisi",
+   "requirement": "reheating modeli + eslesme kurali",
+   "status": "NOT_MET",
+   "step": 7
+  },
+  {
+   "evidence": "durum ve sema belirsizligi izi belirsiz kiliyor",
+   "name": "gozlenebilir iz",
+   "requirement": "n_k veya <T_munu>'den turetilen olculebilir",
+   "status": "NOT_STARTED",
+   "step": 8
+  },
+  {
+   "evidence": "1 PARTIAL, 4 MET, 3 NOT_MET, 2 NOT_STARTED",
+   "name": "kapanis karari",
+   "requirement": "1-8 adimlarinin tamami MET",
+   "status": "NOT_CLOSED",
+   "step": 9
+  }
+ ],
+ "title": "Geri tepme kapanis matrisi (9 adim)"
+}

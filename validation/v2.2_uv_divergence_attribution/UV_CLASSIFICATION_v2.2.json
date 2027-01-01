@@ -1,0 +1,583 @@
+{
+ "schema": "ptum.uv_divergence_attribution.classification/v2.2",
+ "generated_utc": "2026-12-25T20:58:53Z",
+ "git_head_at_generation": "255e35f4514fbb1c8f2d10e50299931b6e7ffae0",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "subject": "the v2.1 high-k tail n_k ~ k^-2.104 of the PTUM dark-matter mode spectrum (physical window z in [0,16], adiabatic-2 preparation, dk = 0.05)",
+ "policy": "PHYSICAL_UV_PRODUCTION requires (i) analytic asymptotic support and (ii) elimination of every alternative. A power-law fit is not evidence.",
+ "sources": {
+  "REPRODUCTION_v2.2.json": null,
+  "INITIAL_STATE_SENSITIVITY_v2.2.json": null,
+  "BACKGROUND_REGULARITY_AUDIT_v2.2.json": null,
+  "UV_ASYMPTOTIC_DERIVATION_v2.2.json": null,
+  "INDEPENDENT_ESTIMATOR_COMPARISON_v2.2.json": null
+ },
+ "categories": {
+  "FINITE_TIME_DEPENDENT": {
+   "verdict": "ESTABLISHED",
+   "role": "primary",
+   "evidence": {
+    "analytic": "beta_1 = -i/(4k)[Hconf e^{-2ik eta}]_ends + O(k^-2) - the k^-2 in n_k is an endpoint term of a finite integration interval (UV_ASYMPTOTIC_DERIVATION_v2.2.md equation 5)",
+    "analytic_check": {
+     "ratio_mode_over_prediction": [
+      1.746618765358811,
+      0.7530047097050953,
+      0.5960616590892157,
+      0.4892186106238796,
+      0.450338996504303
+     ],
+     "spread_decades": 0.5886585660872814,
+     "reading": "k^2 n_k is reproduced by the analytic coefficient to within 2 decades; the analytic support is for the scaling, not for the precise amplitude"
+    },
+    "integral_growth_with_window_length": {
+     "t_end = 8.0": 0.00453579306281736,
+     "t_end = 12.0": 0.008164369140894837,
+     "t_end = 20.0": 0.08410275048523691,
+     "t_end = 24.0": 0.1311689727299825
+    },
+    "truncation_increment_is_background_dependent": "the two ladders truncate DIFFERENT backgrounds, so their increments are not comparable and this is not a failed cross-check but a measured property: on the self-consistent background the increments grow ~2x per octave (the k^-2.1 spectrum), on the uncoupled background they grow ~3.8x per octave, i.e. that spectrum is shallower. 'The missing tail' therefore has no background-independent value.",
+    "reading": "the number and its tail grow with the length of the window; the analytic coefficient is set by Hconf at the two ends"
+   },
+   "why_not_merely_finite_window_bookkeeping": "because the same statement predicts the measured index and its trend with k",
+   "independence_class": "INDEPENDENT_ANALYTIC (equation 5) + INDEPENDENT_IMPL (closures)"
+  },
+  "OBSERVABLE_NOT_WELL_DEFINED": {
+   "verdict": "ESTABLISHED",
+   "role": "primary",
+   "evidence": {
+    "two_formulations_same_state": {
+     "worst_ratio": 29.96147119232339,
+     "rows": [
+      {
+       "k": 8.0,
+       "n_mode_ode": 3.9243133607147485e-06,
+       "n_ab_order2_seed": 5.006768612109218e-06,
+       "mode_over_ab_same_state": 0.7838016223125478
+      },
+      {
+       "k": 16.0,
+       "n_mode_ode": 3.78884897567211e-07,
+       "n_ab_order2_seed": 1.2645737425079693e-08,
+       "mode_over_ab_same_state": 29.96147119232339
+      },
+      {
+       "k": 32.0,
+       "n_mode_ode": 7.125044965139438e-08,
+       "n_ab_order2_seed": 4.641510792927851e-07,
+       "mode_over_ab_same_state": 0.15350702137751532
+      },
+      {
+       "k": 64.0,
+       "n_mode_ode": 1.652691838938125e-08,
+       "n_ab_order2_seed": 3.1291461381776394e-08,
+       "mode_over_ab_same_state": 0.5281606438172377
+      }
+     ],
+     "diagnosis": "the mode equation carries Omega^2 = omega^2 + Q; the (alpha, beta) system with reference omega solves a different equation (the chi equation). Seeding the same x, x' therefore compares two different objects, and they differ by 0.15x to 30x at high k. The disagreement is a measurement of the definition ambiguity, not an implementation defect - the implementation is validated separately by E2."
+    },
+    "adiabatic_order_invariance_of_the_tail": {
+     "envelope_order0": 7.114771069879567e-05,
+     "envelope_order2": 7.114770678507299e-05,
+     "envelope_order4": 7.114736107290298e-05,
+     "a3n_order0": 0.015266258045891577,
+     "a3n_order2": 0.01398480024530808,
+     "a3n_order4": 0.0148231518520635,
+     "reading": "an order-4 subtraction leaves a tail of the same magnitude, so the tail is not a truncation artefact of the subtraction"
+    },
+    "energy_does_not_converge": {
+     "order0": 0.016886947496285165,
+     "order2": -0.020029595102755704,
+     "order4": -0.08088245484261214
+    },
+    "reading": "two formally valid occupations of the same state differ by up to 30x at high k, no subtraction order removes the tail, and the energy density is cutoff dependent at the 2-8 % level between consecutive octaves. There is no unique number to call 'the particle number'"
+   },
+   "consequence": "any quoted particle number must be labelled with its definition",
+   "independence_class": "INDEPENDENT_FORMULA (two formulations) + SAME_IMPL"
+  },
+  "INITIAL_STATE_DEPENDENT": {
+   "verdict": "SECONDARY",
+   "role": "amplitude only",
+   "evidence": {
+    "preparation_order": {
+     "amplitude_spread": 2.3395219880280376,
+     "threshold": 1.5,
+     "a3n_spread_same_rows": 1.0012240077464738,
+     "reading": "changing the adiabatic order of the preparation is a change of state at the (H/omega)^2 level. The *integral* barely moves, but the tail envelope does: that separates a robust soft production from a state-dependent UV tail"
+    },
+    "window_length": {
+     "t_end = 8.0": 0.00453579306281736,
+     "t_end = 12.0": 0.008164369140894837,
+     "t_end = 20.0": 0.08410275048523691,
+     "t_end = 24.0": 0.1311689727299825
+    },
+    "reading": "changing the adiabatic order of the preparation moves the tail envelope by 2.34x while moving the integral by 0.1 %; the state fixes the amplitude, not the index"
+   },
+   "independence_class": "SAME_IMPL (controlled initial-state sweep)"
+  },
+  "BACKGROUND_REGULARITY_DEPENDENT": {
+   "verdict": "SECONDARY",
+   "role": "amplitude only, for admissible closures",
+   "evidence": {
+    "C1_C2_closures": {
+     "ratios_C1_C2": [
+      1.005275345617845,
+      1.0062831379948685,
+      0.9943345410700051,
+      0.9926029641047118,
+      0.9847288720051411,
+      1.0036980717585655,
+      0.9984174306787426,
+      0.9774625935105729,
+      0.9481345159518222,
+      0.8998108905010705
+     ],
+     "worst": 0.10018910949892945,
+     "reading": "a C^1 or C^2 closure reproduces the physical occupations to 1.5 % at k<=16 and 10 % at k=32: the production happened inside the physical window"
+    },
+    "C0_closure": {
+     "n_by_k": {
+      "8": 1.0455375204498907e-06,
+      "12": -2.1518031277367733e-06,
+      "16": -2.5830015234484804e-06,
+      "24": -2.809504073275626e-06,
+      "32": -2.8773103477597317e-06
+     },
+     "ratio_to_physical": {
+      "8": 0.2634320292750863,
+      "12": -2.699101621508708,
+      "16": -6.953648002864403,
+      "24": -19.967848492015356,
+      "32": -39.05832197049444
+     },
+     "index": 0.15906139370157646,
+     "reading": "if only H itself is continuous and H' jumps at the window ends, the occupations turn negative and grow with k: the estimator is not positive-definite and the closure is not a solution of the field equations. This is the controlled version of the naive-extension pathology: any diagnostic closure must be at least C^1, and none of them may be quoted as the PTUM model"
+    },
+    "index_stability": {
+     "indices": [
+      -2.3514329267149527,
+      -2.454578109622
+     ],
+     "closure_order": [
+      1,
+      2
+     ],
+     "physical_index_16_32": -2.338065218158099,
+     "reading": "closing the same physical window at C^1 or C^2 moves the fitted index by less than 0.5; the tail is not an artefact of the closure"
+    },
+    "prescribed_background_diagnostic": {
+     "8": 1.0455375204498907e-06,
+     "12": -2.1518031277367733e-06,
+     "16": -2.5830015234484804e-06,
+     "24": -2.809504073275626e-06,
+     "32": -2.8773103477597317e-06
+    }
+   },
+   "reading": "at C^1 and C^2 the occupations are reproduced to 1.5 % (k<=16) and 10 % (k=32) and the index is stable; at C^0 the occupations turn negative. The regularity of the closure therefore matters for validity, not for the existence of the tail",
+   "independence_class": "INDEPENDENT_IMPL (three closure orders)"
+  },
+  "INTERACTION_SWITCHING_DEPENDENT": {
+   "verdict": "REJECTED",
+   "role": "rejected as the origin, amplitude sensitive",
+   "evidence": {
+    "g_zero_control": {
+     "tail_amplitude_g0": 6.14293660282433e-05,
+     "tail_amplitude_physical": 0.0002457780378276535,
+     "ratio": 0.2499383857532434,
+     "index_g0": 1.9688157871467813,
+     "index_physical": 2.3351383486499055,
+     "diagnosis": "with g = 0 the tail is 4x smaller and its index is 1.97 instead of 2.34. The coupling is not a clean control: switching it off also changes the expansion history and therefore the endpoint coefficient Hconf of the analytic term. The index moving TOWARDS 2 is what the endpoint picture predicts, so this control supports the analytic account rather than refuting it."
+    },
+    "ramps": {
+     "index_by_profile": {
+      "abrupt (physical)": 2.3351383486499055,
+      "ramp 0.5": 2.5888627297727718,
+      "ramp 2.0": 2.3424924125863127
+     },
+     "index_change_abrupt_to_ramp2": 0.0031394184659439823
+    },
+    "prescribed_background_diagnostic": "for delta <= 0.2 no power law exists at all; for delta = 1 and 4 the fit returns 10.9 and 5.6, which are not comparable with the physical 2.34 because this prescribed background has a different resonance structure (a3n ~ 0.30-0.34, twenty times the physical value). The a3n column of this table must not be quoted. This diagnostic is superseded by the C^0/C^1/C^2 closure experiment of UV_ASYMPTOTIC_DERIVATION_v2.2.md (checks A2, A3, F6), which varies only the regularity of the same physical window."
+   },
+   "reading": "ramping the coupling on over 0.5 and 2.0 leaves the index unchanged (2.335 vs 2.342) and removing the coupling entirely leaves a tail with index 1.97 and a quarter of the amplitude. The coupling therefore does not create the tail; it shifts the endpoint coefficient. The g = 0 control is not clean, because switching the coupling off also changes the expansion history",
+   "independence_class": "SAME_IMPL (g = 0 control and ramps)"
+  },
+  "NUMERICAL_ARTIFACT": {
+   "verdict": "REJECTED",
+   "role": "rejected",
+   "evidence": {
+    "adiabatic_order": {
+     "envelope_order0": 7.114771069879567e-05,
+     "envelope_order2": 7.114770678507299e-05,
+     "envelope_order4": 7.114736107290298e-05,
+     "a3n_order0": 0.015266258045891577,
+     "a3n_order2": 0.01398480024530808,
+     "a3n_order4": 0.0148231518520635,
+     "reading": "an order-4 subtraction leaves a tail of the same magnitude, so the tail is not a truncation artefact of the subtraction"
+    },
+    "reproduction_of_v21": "validation/v2.1_uv_solver_reconciliation/ (immutable; read only)",
+    "integrals_from_scratch": {
+     "fresh": {
+      "4.0": {
+       "k_max": 4.0,
+       "dk": 0.05,
+       "modes": 80,
+       "a3n_order0": 0.015143845725778326,
+       "a3n_order2": 0.01387040916206905,
+       "tail_index_order0": 14.043406119016048,
+       "tail_index_order2": 15.08973022303256,
+       "tail_amplitude_order0": 5577.410777497454,
+       "wall_s": 0.2
+      },
+      "64.0": {
+       "k_max": 64.0,
+       "dk": 0.05,
+       "modes": 1280,
+       "a3n_order0": 0.015266258045891577,
+       "a3n_order2": 0.01398480024530808,
+       "tail_index_order0": 2.1218830643421263,
+       "tail_index_order2": 2.121873369159601,
+       "tail_amplitude_order0": 0.000114067515297802,
+       "wall_s": 12.0
+      },
+      "128.0": {
+       "k_max": 128.0,
+       "dk": 0.05,
+       "modes": 2560,
+       "a3n_order0": 0.01561540842888409,
+       "a3n_order2": 0.014291012823117656,
+       "tail_index_order0": 2.031274764407889,
+       "tail_index_order2": 2.0312748758663055,
+       "tail_amplitude_order0": 7.908647233169399e-05,
+       "wall_s": 93.6,
+       "c_min_k2_n_64_128": 6.257913420289031e-05,
+       "fit_32_64": {
+        "ok": true,
+        "power_law_index_p": 2.121662125681779,
+        "power_law_index_p_theil_sen": 2.1193887144433705,
+        "amplitude": 0.00011476452611297427,
+        "window": [
+         32.0,
+         64.0
+        ],
+        "n_points": 641,
+        "max_log_residual": 0.09296050654636545,
+        "rms_log_residual": 0.06127818644702739,
+        "integrability": "non-integrable (p <= 3): the mode sum diverges"
+       },
+       "n_at_128": 4.049067969802422e-09
+      }
+     },
+     "v21_quoted": {
+      "4.0": 0.015143845082056063,
+      "64.0": 0.015266319994334579
+     },
+     "rel_differences": {
+      "a3n_kmax4": 4.250718573408765e-08,
+      "a3n_kmax64": 4.057850420079045e-06,
+      "index64_order0": 0.008299777531443162
+     },
+     "tolerance_notes": {
+      "a3n": "1e-4: this audit integrates at rtol 1e-9 / atol 1e-12, the v2.1 package at 1e-8 / 1e-10",
+      "tail_index": "0.01: the v2.1 tolerance ladder (U10b) already showed the index carries a numerical uncertainty of 8.3e-3, so agreement is required within that, not to machine precision"
+     }
+    },
+    "producer_crosscheck": {
+     "audit_a3n": 0.015143845725778326,
+     "producer_a3n": 0.01514384508205597,
+     "rel_difference": 4.25071919197732e-08,
+     "producer_wronskian": 1.2579652342026293e-07
+    },
+    "fixed_background_consistency": {
+     "p_from_increments": 2.1559495443541965,
+     "p_from_window_fit": 2.1218830643421263,
+     "increment_ratios": [
+      0.499024213488412,
+      1.1268887479084162,
+      1.6809899450723071,
+      1.9091758149455007
+     ]
+    },
+    "resolution": "rtol 1e-11 vs 1e-13 changes n_k by < 1e-6 relative (session probe; see raw logs of ptum_v22_asymptotic.py)"
+   },
+   "reading": "the tail is unchanged at adiabatic orders 0, 2 and 4, is insensitive to the tolerance, and reproduces across two implementations; it is not a numerical artefact of the integrator or of the subtraction",
+   "independence_class": "INDEPENDENT_IMPL + two independent implementations"
+  },
+  "PHYSICAL_UV_PRODUCTION": {
+   "verdict": "NOT_SUPPORTED",
+   "role": "rejected as an interpretation",
+   "evidence": {
+    "analytic": "the tail is an endpoint (finite-time) term, not a production term; a static-and-smooth history has no such term",
+    "alternatives_not_eliminated": [
+     "FINITE_TIME_DEPENDENT is established"
+    ],
+    "amplitude_is_state_dependent": {
+     "amplitude_spread": 2.3395219880280376,
+     "threshold": 1.5,
+     "a3n_spread_same_rows": 1.0012240077464738,
+     "reading": "changing the adiabatic order of the preparation is a change of state at the (H/omega)^2 level. The *integral* barely moves, but the tail envelope does: that separates a robust soft production from a state-dependent UV tail"
+    },
+    "k_max_128_run": {
+     "predicted_bound_beyond_kmax64": 0.004401148811129445,
+     "measured_increment_64_to_128": 0.0003491503829925139,
+     "measured_over_predicted": 0.07933164679858055,
+     "a3n_64": 0.015266258045891577,
+     "a3n_128": 0.01561540842888409,
+     "rel_increase": 0.0223593500344624,
+     "reading": "v2.1 could only certify 'at least this much more'. The measured increment is the first direct test of that bound",
+     "fixed_background_truncation": {
+      "rows": [
+       {
+        "K": 4.0,
+        "a3n": 0.01555601447734379,
+        "increment": 0.01555601447734379
+       },
+       {
+        "K": 8.0,
+        "a3n": 0.015568358896752095,
+        "increment": 1.2344419408305898e-05
+       },
+       {
+        "K": 16.0,
+        "a3n": 0.015574519060938296,
+        "increment": 6.160164186200939e-06
+       },
+       {
+        "K": 32.0,
+        "a3n": 0.015581460880644995,
+        "increment": 6.9418197066982434e-06
+       },
+       {
+        "K": 64.0,
+        "a3n": 0.015593130009772459,
+        "increment": 1.166912912746454e-05
+       },
+       {
+        "K": 128.0,
+        "a3n": 0.01561540842888409,
+        "increment": 2.2278419111631392e-05
+       }
+      ],
+      "increment_ratios": [
+       0.499024213488412,
+       1.1268887479084162,
+       1.6809899450723071,
+       1.9091758149455007
+      ],
+      "p_effective_from_increments": 2.1559495443541965,
+      "reading": "with ONE background for every K, the per-octave increments grow by ~2 per octave, i.e. exactly the fitted k^-2.1 spectrum: the tail is internally consistent"
+     },
+     "self_consistent_ladder_from_v21": {
+      "a3n": [
+       0.013844048829199419,
+       0.015143845082056063,
+       0.015141782866054932,
+       0.01514843287290684,
+       0.015174972504307754,
+       0.015266319994334579
+      ],
+      "increments": [
+       0.0012997962528566442,
+       -2.0622160011307678e-06,
+       6.6500068519083355e-06,
+       2.6539631400913227e-05,
+       9.134749002682498e-05
+      ],
+      "increment_ratios": [
+       -3.2246897746220378,
+       3.9909179030841475,
+       3.441927608070763
+      ],
+      "reading": "the v2.1 ladder let each k_max re-evolve the background, so its per-octave increments grow by ~3.8, far faster than the spectrum itself. The cutoff dependence in v2.1 therefore mixed the direct truncation with a background/backreaction channel - attributed in §4"
+     }
+    }
+   },
+   "reading": "physical UV production is not claimed. The measured spectrum is reproduced by an endpoint term whose coefficient is fixed by Hconf at the ends of the window, and its amplitude moves by a factor 2.3 with an equally admissible initial vacuum. Presenting it as particle production would be an unproven physical claim.",
+   "independence_class": "INDEPENDENT_ANALYTIC (rejected)"
+  },
+  "UNRESOLVED": {
+   "verdict": "UNRESOLVED",
+   "role": "open",
+   "evidence": {
+    "energy_channel": {
+     "order0": [
+      0.005828076460169828,
+      0.005839526057825041,
+      0.00586844206163842,
+      0.005967542134618299
+     ],
+     "order2": [
+      0.0046630252891118025,
+      0.00403607033753902,
+      0.0035032130789763964,
+      0.0034330451394458212
+     ],
+     "order4": [
+      0.004686445172869457,
+      0.004006193779063095,
+      0.003396037332081497,
+      0.0031213574959255905
+     ],
+     "K": [
+      8.0,
+      16.0,
+      32.0,
+      64.0
+     ],
+     "rel_change_32_to_64": {
+      "order0": 0.016886947496285165,
+      "order2": -0.020029595102755704,
+      "order4": -0.08088245484261214
+     },
+     "reading": "no subtraction order produces a stable finite energy density: order 0 drifts up, orders 2 and 4 drift down, and the spread between orders is 9-40 %. We therefore quote no energy density for this state."
+    },
+    "open_question": "is the non-convergence of rho_chi a consequence of the state not being Hadamard, or a residual of subtracting a truncated mode set? Both are consistent with the data."
+   },
+   "reading": "no energy density is quoted; the question is outside the scope of this package",
+   "independence_class": "n/a"
+  }
+ },
+ "headline": {
+  "classification": [
+   "FINITE_TIME_DEPENDENT",
+   "OBSERVABLE_NOT_WELL_DEFINED"
+  ],
+  "secondary": [
+   "INITIAL_STATE_DEPENDENT (amplitude)",
+   "BACKGROUND_REGULARITY_DEPENDENT (amplitude, admissible closures)"
+  ],
+  "rejected": [
+   "NUMERICAL_ARTIFACT",
+   "INTERACTION_SWITCHING_DEPENDENT",
+   "PHYSICAL_UV_PRODUCTION"
+  ],
+  "unresolved": [
+   "the UV status of rho_chi"
+  ],
+  "one_sentence": "The v2.1 tail is the finite-time endpoint response of a mode that is not in a Hadamard state, its amplitude is state and closure dependent at the factor-2 level, and no definition-independent particle number exists - so the tail is neither a numerical artefact nor physical UV production."
+ },
+ "withdrawn_claims": {
+  "v21_lower_bound_on_missing_tail": {
+   "v21_claim": "the missing high-k range contributes at least 0.004401149 to a^3 n at k_max = 128",
+   "measured": {
+    "predicted_bound_beyond_kmax64": 0.004401148811129445,
+    "measured_increment_64_to_128": 0.0003491503829925139,
+    "measured_over_predicted": 0.07933164679858055,
+    "a3n_64": 0.015266258045891577,
+    "a3n_128": 0.01561540842888409,
+    "rel_increase": 0.0223593500344624,
+    "reading": "v2.1 could only certify 'at least this much more'. The measured increment is the first direct test of that bound",
+    "fixed_background_truncation": {
+     "rows": [
+      {
+       "K": 4.0,
+       "a3n": 0.01555601447734379,
+       "increment": 0.01555601447734379
+      },
+      {
+       "K": 8.0,
+       "a3n": 0.015568358896752095,
+       "increment": 1.2344419408305898e-05
+      },
+      {
+       "K": 16.0,
+       "a3n": 0.015574519060938296,
+       "increment": 6.160164186200939e-06
+      },
+      {
+       "K": 32.0,
+       "a3n": 0.015581460880644995,
+       "increment": 6.9418197066982434e-06
+      },
+      {
+       "K": 64.0,
+       "a3n": 0.015593130009772459,
+       "increment": 1.166912912746454e-05
+      },
+      {
+       "K": 128.0,
+       "a3n": 0.01561540842888409,
+       "increment": 2.2278419111631392e-05
+      }
+     ],
+     "increment_ratios": [
+      0.499024213488412,
+      1.1268887479084162,
+      1.6809899450723071,
+      1.9091758149455007
+     ],
+     "p_effective_from_increments": 2.1559495443541965,
+     "reading": "with ONE background for every K, the per-octave increments grow by ~2 per octave, i.e. exactly the fitted k^-2.1 spectrum: the tail is internally consistent"
+    },
+    "self_consistent_ladder_from_v21": {
+     "a3n": [
+      0.013844048829199419,
+      0.015143845082056063,
+      0.015141782866054932,
+      0.01514843287290684,
+      0.015174972504307754,
+      0.015266319994334579
+     ],
+     "increments": [
+      0.0012997962528566442,
+      -2.0622160011307678e-06,
+      6.6500068519083355e-06,
+      2.6539631400913227e-05,
+      9.134749002682498e-05
+     ],
+     "increment_ratios": [
+      -3.2246897746220378,
+      3.9909179030841475,
+      3.441927608070763
+     ],
+     "reading": "the v2.1 ladder let each k_max re-evolve the background, so its per-octave increments grow by ~3.8, far faster than the spectrum itself. The cutoff dependence in v2.1 therefore mixed the direct truncation with a background/backreaction channel - attributed in §4"
+    },
+    "verdict": "NOT CONFIRMED: the measured 64->128 increment is 0.079 of the v2.1 certified bound"
+   },
+   "ratio_measured_over_claimed": 0.07933164679858055,
+   "status": "WITHDRAWN",
+   "why": "the v2.1 bound extrapolated a cutoff ladder that re-evolved the background at every k_max; the fixed-background ladder grows ~2x per octave, not ~4x"
+  },
+  "v21_bound_is_background_specific": {
+   "v21_claim": "the certified bound 0.0044 is a property of the spectrum",
+   "measured": {
+    "fixed_background_last_increment": 2.2278419111631392e-05,
+    "backreaction_off_last_increment": 0.0003336899414264193,
+    "rel_difference": 0.9332361682333061,
+    "fixed_background_increment_ratios": [
+     0.499024213488412,
+     1.1268887479084162,
+     1.6809899450723071,
+     1.9091758149455007
+    ],
+    "backreaction_off_increment_ratios": [
+     0.8382308634523336,
+     2.390544893127737,
+     3.3795894351244007,
+     3.82091265070248
+    ],
+    "diagnosis": "the two ladders truncate DIFFERENT backgrounds, so their increments are not comparable and this is not a failed cross-check but a measured property: on the self-consistent background the increments grow ~2x per octave (the k^-2.1 spectrum), on the uncoupled background they grow ~3.8x per octave, i.e. that spectrum is shallower. 'The missing tail' therefore has no background-independent value.",
+    "reading": "an important qualification for section 1: the v2.1 bound was computed on the self-consistent background and is only meaningful there"
+   },
+   "status": "QUALIFIED",
+   "why": "the truncation increment is 2.2e-5 per octave on the self-consistent background and 3.3e-4 on the uncoupled one; a bound computed on one background cannot be carried to another"
+  },
+  "v21_two_channel_attribution": {
+   "measured": {
+    "total_change_4_to_128": 0.0004715627031057646,
+    "channel_D_direct_truncation": 5.939395154030101e-05,
+    "channel_B_backreaction": 0.0004121687515654636,
+    "fraction_D": 0.12595133404131797,
+    "fraction_B": 0.874048665958682,
+    "statement": "at these parameters the cutoff dependence of a^3 n_chi is dominated by the backreaction channel: adding hard modes changes the condensate and with it the soft part of the spectrum, and that shift is larger than the truncated tail itself"
+   },
+   "status": "SUPERSEDED",
+   "why": "channel D (direct truncation) is small and slow; the growth of the v2.1 ladder is dominated by channel B (backreaction of the added modes on the condensate)"
+  }
+ }
+}

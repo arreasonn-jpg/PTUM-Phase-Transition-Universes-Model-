@@ -1,0 +1,13 @@
+{
+  "schema": "ptum.q64/v1.0",
+  "sonuc": "(i) Ozdeslik kesin. (ii) Gorunur calisma b_m2 = m^2/(ln(m^2/mu_R^2) - 1) kapali formuna sahiptir ve mu_R'ye BAGIMLIDIR; gercek bir beta-fonksiyonu mu_R'den bagimsiz olmak zorundadir. Bu nedenle beta'lar kanonik sektorden TURETILEMEZ (Dal C -> Dal D).",
+  "sympy": {
+    "db_m2_dlnmu": "2*m2/(log(m2/mu**2) - 1)**2",
+    "durum": "TAMAM",
+    "kapali_form": "m2/(log(m2/mu**2) - 1)",
+    "kapali_form_dogrulandi": true,
+    "leading_log_ozdesligi": true,
+    "mu_bagimli": true
+  },
+  "yontem": "1-loop CW potansiyelinin RG denklemi sympy ile kuruldu: (i) log-katsayisi ozdesligi, (ii) phi=0 denkleminden gorunur kutle betasinin kapali formu ve mu_R bagimliligi"
+}

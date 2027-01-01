@@ -1,0 +1,69 @@
+{
+  "links": [
+    {
+      "available": "Motor A/B ile Lambda^2 katsayisi ve c0 penceresi olculdu",
+      "dimension": "[mu^2]",
+      "link": "1. <psi^2>_ren tanimi",
+      "missing": "sonlu yeniden normalizasyon kosulu (kanonik degil)",
+      "needs": "renormalize <psi^2>: Lambda^2 cikarimi + sonlu kosul (mu_R)",
+      "status": "CONDITIONALLY_ESTABLISHED",
+      "value": null
+    },
+    {
+      "available": "c kanonik (main.tex); <psi^2>_ren kosullu",
+      "dimension": "[mu^2]",
+      "link": "2. Phi kuantum kaynagi (delta m^2_eff)",
+      "missing": "durum secimi (B0-B5) ve mu_R",
+      "needs": "delta m_Phi^2 = c <psi^2>_ren; c kanonik",
+      "status": "PARTIAL",
+      "value": null
+    },
+    {
+      "available": "kaynak terimi buyuklugu olculdu (S8)",
+      "dimension": "[mu^4]",
+      "link": "3. Phi enerji transferi",
+      "missing": "renormalize stres-tensoru kapanisi",
+      "needs": "0.5 mdot^2 <psi^2>_ren teriminin Phi denkleminde tutarli isaretlenmesi",
+      "status": "NOT_ESTABLISHED",
+      "value": null
+    },
+    {
+      "available": "rho_ren ve p_ren kosullu olarak hesaplandi",
+      "dimension": "[mu^4]",
+      "link": "4. Arka plan geri tepmesi",
+      "missing": "kanonik karsi-terim degerleri + durum kosulu",
+      "needs": "tam <T_munu>_ren (izotrop basinc dahil)",
+      "status": "BACKREACTION_NOT_ESTABLISHED",
+      "value": null
+    },
+    {
+      "available": "Q61: 1e-13; Q62: kucuk oran TEK BASINA ihmal gerekcesi DEGIL",
+      "dimension": "[-]",
+      "link": "5. Buyukluk mertebesi",
+      "missing": "kaynak etkisinin dogrudan olcumu",
+      "needs": "rho_ren/rho_bg orani",
+      "status": "CONDITIONALLY_CLOSED",
+      "value": null
+    },
+    {
+      "available": "Q61: N~1.75'te kesme gridini asiyor; Q62'de pencere N_ref=1",
+      "dimension": "[-]",
+      "link": "6. Gecerlilik bolgesi",
+      "missing": "yuksek N'de tam kapsama",
+      "needs": "Lambda_adiab = 10 a |m_eff| < Lambda_kesme ve < kappa_max",
+      "status": "PARTIAL",
+      "value": null
+    },
+    {
+      "available": "yapisal zincir yazildi",
+      "dimension": "[-]",
+      "link": "7. Sonuc: geri tepme iddiasi",
+      "missing": "renormalize <T_munu>_ren kapanisi (CONDITIONALLY_RENORMALIZED_SCHEME_DEPENDENT)",
+      "needs": "tum ust baglantilar + renormalize stres tensoru",
+      "status": "BACKREACTION_NOT_ESTABLISHED",
+      "value": null
+    }
+  ],
+  "reason": "renormalize stres-tensoru kapanisi yok; kucuk rho_ren/rho_bg orani tek basina ihmal gerekcesi olarak KULLANILMADI",
+  "verdict": "BACKREACTION_NOT_ESTABLISHED"
+}

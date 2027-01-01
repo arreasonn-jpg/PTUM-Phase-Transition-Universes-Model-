@@ -1,0 +1,38 @@
+{
+ "schema": "ptum.master_program.invariance/v2.7.1",
+ "generated_utc": "2026-12-27T11:30:22Z",
+ "git_head_at_generation": "2a230145c5424822f2b80e66711e983b0565cfdd",
+ "gates_before": {
+  "Gate 1": "MET",
+  "Gate 2": "PARTIAL",
+  "Gate 3": "PARTIAL",
+  "Gate 4": "MET",
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 7": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET",
+  "Gate 10": "PARTIAL"
+ },
+ "gates_after": {
+  "Gate 1": "MET",
+  "Gate 2": "PARTIAL",
+  "Gate 3": "PARTIAL",
+  "Gate 4": "MET",
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 7": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET",
+  "Gate 10": "PARTIAL"
+ },
+ "gates_unchanged": true,
+ "campaign_started": false,
+ "p01_status": "DESIGNED_NOT_RUN",
+ "maturity": {
+  "historical": "87.5 % HOLD delta 0.0",
+  "single_percentage": null
+ },
+ "packages_untouched": true,
+ "reason": "an audit and a design move nothing; they record what is and what would settle it"
+}

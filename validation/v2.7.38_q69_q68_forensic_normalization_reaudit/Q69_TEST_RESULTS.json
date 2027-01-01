@@ -1,0 +1,18 @@
+{
+  "pytest_collect_only_before_q69_tests": 3238,
+  "attribution": "3234 (Q67 baseline: 3233 passed + 1 skipped) + 4 (Q68 tests) = 3238",
+  "pytest_collected_after_q69_tests": 3248,
+  "q69_test_file": "tests/test_ptum_q69_forensic_normalization.py",
+  "q69_tests": "10 passed (0.05 s; evidence-driven + inline analytic recomputation)",
+  "full_regression": {
+    "command": ".venv_q68/bin/python -m pytest tests/ -q -p no:cacheprovider",
+    "result": "3247 passed, 1 skipped, 5 warnings in 455.08s",
+    "skipped": 1,
+    "regression_vs_q67_baseline": "none: 3233 + 4 (Q68) + 10 (Q69) = 3247 passed; skipped unchanged"
+  },
+  "engine_checks_q69": "26/26 PASS (evidence/Q69_CHECKS.json)",
+  "engine_checks_q68_preserved": "31/32 PASS (tek FAIL: Q68_S0e onceden var Q61-Q63 tests/README.md SHA uyumsuzlugu; Q69_T0d Q68 paketi SHA 33/33 OK dogrulandi)",
+  "ci_ee92fa8": "PTUM scientific regression tests: completed/success (2027-01-01T00:41:34Z -> 00:57:03Z), PR #37 head",
+  "canonical_As_independence": "Q69 testleri beklenen degeri main.tex:1456'daki 2.1e-9'dan alir; motorun AS_CANON sabiti beklenen deger olarak kullanilmaz",
+  "side_effects": "tam kosu v2.7.4 O42 JSON'larinda bilinen yan etki uretti; git checkout ile geri alindi (eski paketler degistirilmedi)"
+}

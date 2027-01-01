@@ -1,0 +1,208 @@
+{
+  "anchors": {
+    "H_c_GeV": 4030600455939.913,
+    "a_c_definition": "a_c = a(tau_c): esik gecisindeki olcek faktoru",
+    "comoving_k": "k = kappa * mu * a_c (a_c'nin MUTLAK normalizasyonu kanonik kaynakta TANIMLI DEGIL)",
+    "mu_GeV": 1410673597966.5894
+  },
+  "canonical_limitation": "Yalnizca ORANLAR (k/(aH)) kanonik olarak tanimlidir; mutlak comoving k ve mutlak fiziksel uzunluk icin a_c normalizasyonu gerekir ve bu kanonik kaynakta YOKTUR (NOT_SPECIFIED_IN_CANONICAL_SOURCE).",
+  "kappa_100_answer": {
+    "interpretation": "kappa=100 modu esik gecisinde ufkun ~35x ICINDE (alt-ufuk) bir olcege karsilik gelir; bu nedenle tachyonic buyume onun icin gec baslar.",
+    "k_over_aH": 34.99909289911566,
+    "k_phys_at_crossing_GeV": 141067359796658.94,
+    "wavelength_m": 8.789006796090607e-30
+  },
+  "rows": [
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 0.00034999092899115657,
+      "k_phys_at_crossing_GeV": 1410673597.9665895,
+      "k_phys_at_window_end_GeV": 40846559.63714154,
+      "kappa": 0.001,
+      "wavelength_at_crossing_GeV_inv": 4.4540319718441335e-09,
+      "wavelength_at_crossing_m": 8.789006796090607e-25
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 0.0010499727869734698,
+      "k_phys_at_crossing_GeV": 4232020793.8997684,
+      "k_phys_at_window_end_GeV": 122539678.9114246,
+      "kappa": 0.003,
+      "wavelength_at_crossing_GeV_inv": 1.4846773239480443e-09,
+      "wavelength_at_crossing_m": 2.929668932030202e-25
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 0.0034999092899115655,
+      "k_phys_at_crossing_GeV": 14106735979.665894,
+      "k_phys_at_window_end_GeV": 408465596.3714153,
+      "kappa": 0.01,
+      "wavelength_at_crossing_GeV_inv": 4.4540319718441334e-10,
+      "wavelength_at_crossing_m": 8.789006796090607e-26
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 0.010499727869734696,
+      "k_phys_at_crossing_GeV": 42320207938.99768,
+      "k_phys_at_window_end_GeV": 1225396789.1142461,
+      "kappa": 0.03,
+      "wavelength_at_crossing_GeV_inv": 1.4846773239480445e-10,
+      "wavelength_at_crossing_m": 2.929668932030202e-26
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 0.03499909289911565,
+      "k_phys_at_crossing_GeV": 141067359796.65894,
+      "k_phys_at_window_end_GeV": 4084655963.7141533,
+      "kappa": 0.1,
+      "wavelength_at_crossing_GeV_inv": 4.4540319718441335e-11,
+      "wavelength_at_crossing_m": 8.789006796090607e-27
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 0.0699981857982313,
+      "k_phys_at_crossing_GeV": 282134719593.3179,
+      "k_phys_at_window_end_GeV": 8169311927.428307,
+      "kappa": 0.2,
+      "wavelength_at_crossing_GeV_inv": 2.2270159859220668e-11,
+      "wavelength_at_crossing_m": 4.3945033980453036e-27
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 0.10499727869734697,
+      "k_phys_at_crossing_GeV": 423202079389.9768,
+      "k_phys_at_window_end_GeV": 12253967891.14246,
+      "kappa": 0.3,
+      "wavelength_at_crossing_GeV_inv": 1.4846773239480446e-11,
+      "wavelength_at_crossing_m": 2.9296689320302026e-27
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 0.1749954644955783,
+      "k_phys_at_crossing_GeV": 705336798983.2947,
+      "k_phys_at_window_end_GeV": 20423279818.570766,
+      "kappa": 0.5,
+      "wavelength_at_crossing_GeV_inv": 8.908063943688266e-12,
+      "wavelength_at_crossing_m": 1.7578013592181212e-27
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 0.24499365029380957,
+      "k_phys_at_crossing_GeV": 987471518576.6124,
+      "k_phys_at_window_end_GeV": 28592591745.99907,
+      "kappa": 0.7,
+      "wavelength_at_crossing_GeV_inv": 6.362902816920191e-12,
+      "wavelength_at_crossing_m": 1.2555723994415154e-27
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 0.3499909289911566,
+      "k_phys_at_crossing_GeV": 1410673597966.5894,
+      "k_phys_at_window_end_GeV": 40846559637.14153,
+      "kappa": 1.0,
+      "wavelength_at_crossing_GeV_inv": 4.454031971844133e-12,
+      "wavelength_at_crossing_m": 8.789006796090606e-28
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 0.5249863934867348,
+      "k_phys_at_crossing_GeV": 2116010396949.884,
+      "k_phys_at_window_end_GeV": 61269839455.7123,
+      "kappa": 1.5,
+      "wavelength_at_crossing_GeV_inv": 2.969354647896089e-12,
+      "wavelength_at_crossing_m": 5.859337864060404e-28
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 0.6999818579823132,
+      "k_phys_at_crossing_GeV": 2821347195933.1787,
+      "k_phys_at_window_end_GeV": 81693119274.28307,
+      "kappa": 2.0,
+      "wavelength_at_crossing_GeV_inv": 2.2270159859220666e-12,
+      "wavelength_at_crossing_m": 4.394503398045303e-28
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 1.0499727869734696,
+      "k_phys_at_crossing_GeV": 4232020793899.768,
+      "k_phys_at_window_end_GeV": 122539678911.4246,
+      "kappa": 3.0,
+      "wavelength_at_crossing_GeV_inv": 1.4846773239480445e-12,
+      "wavelength_at_crossing_m": 2.929668932030202e-28
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 1.7499546449557828,
+      "k_phys_at_crossing_GeV": 7053367989832.947,
+      "k_phys_at_window_end_GeV": 204232798185.7077,
+      "kappa": 5.0,
+      "wavelength_at_crossing_GeV_inv": 8.908063943688266e-13,
+      "wavelength_at_crossing_m": 1.7578013592181212e-28
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 2.4499365029380957,
+      "k_phys_at_crossing_GeV": 9874715185766.125,
+      "k_phys_at_window_end_GeV": 285925917459.9907,
+      "kappa": 7.0,
+      "wavelength_at_crossing_GeV_inv": 6.362902816920191e-13,
+      "wavelength_at_crossing_m": 1.2555723994415153e-28
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 3.4999092899115656,
+      "k_phys_at_crossing_GeV": 14106735979665.895,
+      "k_phys_at_window_end_GeV": 408465596371.4154,
+      "kappa": 10.0,
+      "wavelength_at_crossing_GeV_inv": 4.454031971844133e-13,
+      "wavelength_at_crossing_m": 8.789006796090606e-29
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 6.999818579823131,
+      "k_phys_at_crossing_GeV": 28213471959331.79,
+      "k_phys_at_window_end_GeV": 816931192742.8308,
+      "kappa": 20.0,
+      "wavelength_at_crossing_GeV_inv": 2.2270159859220664e-13,
+      "wavelength_at_crossing_m": 4.394503398045303e-29
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 17.49954644955783,
+      "k_phys_at_crossing_GeV": 70533679898329.47,
+      "k_phys_at_window_end_GeV": 2042327981857.0767,
+      "kappa": 50.0,
+      "wavelength_at_crossing_GeV_inv": 8.908063943688267e-14,
+      "wavelength_at_crossing_m": 1.7578013592181214e-29
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 34.99909289911566,
+      "k_phys_at_crossing_GeV": 141067359796658.94,
+      "k_phys_at_window_end_GeV": 4084655963714.1533,
+      "kappa": 100.0,
+      "wavelength_at_crossing_GeV_inv": 4.4540319718441335e-14,
+      "wavelength_at_crossing_m": 8.789006796090607e-30
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 104.99727869734697,
+      "k_phys_at_crossing_GeV": 423202079389976.8,
+      "k_phys_at_window_end_GeV": 12253967891142.46,
+      "kappa": 300.0,
+      "wavelength_at_crossing_GeV_inv": 1.4846773239480445e-14,
+      "wavelength_at_crossing_m": 2.9296689320302024e-30
+    },
+    {
+      "horizon_at_crossing_GeV_inv": 2.481019914852378e-13,
+      "k_over_aH_at_crossing": 349.9909289911565,
+      "k_phys_at_crossing_GeV": 1410673597966589.2,
+      "k_phys_at_window_end_GeV": 40846559637141.53,
+      "kappa": 1000.0,
+      "wavelength_at_crossing_GeV_inv": 4.4540319718441335e-15,
+      "wavelength_at_crossing_m": 8.789006796090607e-31
+    }
+  ],
+  "schema": "ptum.q59/v1.0",
+  "title": "kappa -> fiziksel olcek eslestirmesi"
+}

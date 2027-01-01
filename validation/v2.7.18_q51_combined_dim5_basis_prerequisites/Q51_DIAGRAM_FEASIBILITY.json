@@ -1,0 +1,202 @@
+{
+ "classes": [
+  {
+   "coefficient_produced": false,
+   "computable_now": false,
+   "divergence_possible": true,
+   "external_structure": "2 fermiyon + 1 psi",
+   "flavour_structure": "C_f matrisleri (karmasik 3x3 varsayimi)",
+   "gauge_contraction": "singlet (delta_ij, epsilon)",
+   "id": "D1",
+   "internal_lines": [
+    "fermiyon",
+    "gauge bozonu"
+   ],
+   "loop_order": 1,
+   "missing_inputs": [
+    "C_f degerleri",
+    "Y_f degerleri",
+    "g, g_s, g'",
+    "\\Lambda",
+    "\\mu",
+    "sema"
+   ],
+   "n_missing_inputs": 6,
+   "name": "psi-Yukawa vertex duzeltmesi (fermiyonik blok icinde)",
+   "sector": "fermionik",
+   "status": "NOT_COMPUTED",
+   "vertices": [
+    "psi fbar f (c^S)",
+    "psi \\bar f i\\gamma_5 f (c^P)",
+    "gauge f f"
+   ]
+  },
+  {
+   "coefficient_produced": false,
+   "computable_now": false,
+   "divergence_possible": true,
+   "external_structure": "2 fermiyon",
+   "flavour_structure": "Y_f ile C_f karisimi",
+   "gauge_contraction": "singlet",
+   "id": "D2",
+   "internal_lines": [
+    "fermiyon",
+    "higgs",
+    "gauge"
+   ],
+   "loop_order": 1,
+   "missing_inputs": [
+    "Y_f",
+    "C_f",
+    "gauge sabitleri",
+    "sema"
+   ],
+   "n_missing_inputs": 4,
+   "name": "fermiyon dalga fonksiyonu yeniden normalizasyonu",
+   "sector": "fermiyonik",
+   "status": "NOT_COMPUTED",
+   "vertices": [
+    "Yukawa",
+    "gauge f f",
+    "psi fbar f"
+   ]
+  },
+  {
+   "coefficient_produced": false,
+   "computable_now": false,
+   "divergence_possible": true,
+   "external_structure": "2 psi + 4 higgs (A1)",
+   "flavour_structure": "yok",
+   "gauge_contraction": "yok (singlet)",
+   "id": "D3",
+   "internal_lines": [
+    "higgs"
+   ],
+   "loop_order": 1,
+   "missing_inputs": [
+    "\\lambda_H",
+    "g_{\\psi H}",
+    "\\mu",
+    "sema"
+   ],
+   "n_missing_inputs": 4,
+   "name": "Higgs self-coupling 'balik' diyagrami (bosonik blok)",
+   "sector": "bosonik",
+   "status": "NOT_COMPUTED",
+   "vertices": [
+    "\\lambda_H (H^\\dagger H)^2",
+    "g_{\\psi H}\\psi^2 H^\\dagger H"
+   ]
+  },
+  {
+   "coefficient_produced": false,
+   "computable_now": false,
+   "divergence_possible": true,
+   "external_structure": "1 psi + 2 gauge",
+   "flavour_structure": "C_f izi (Tr[C])",
+   "gauge_contraction": "adjoint izi (delta_AB, delta_IJ)",
+   "id": "D4",
+   "internal_lines": [
+    "fermiyon"
+   ],
+   "loop_order": 2,
+   "missing_inputs": [
+    "C_f",
+    "gauge sabitleri",
+    "sema"
+   ],
+   "n_missing_inputs": 3,
+   "name": "gauge-bozon halkasi -> psi F^2 (bosonik blok)",
+   "sector": "bosonik",
+   "status": "NOT_COMPUTED",
+   "vertices": [
+    "gauge f f",
+    "psi fbar f"
+   ]
+  },
+  {
+   "coefficient_produced": false,
+   "computable_now": false,
+   "divergence_possible": false,
+   "external_structure": "ayni",
+   "flavour_structure": "korunur",
+   "gauge_contraction": "korunur",
+   "id": "D5",
+   "internal_lines": [],
+   "loop_order": 0,
+   "missing_inputs": [],
+   "n_missing_inputs": 0,
+   "name": "operator insertion + toplam turev/EOM muhasebesi",
+   "sector": "her iki",
+   "status": "NOT_COMPUTED",
+   "vertices": [
+    "yok (yeniden yazim)"
+   ]
+  },
+  {
+   "coefficient_produced": false,
+   "computable_now": false,
+   "divergence_possible": true,
+   "external_structure": "1 psi + 2 gauge (dual)",
+   "flavour_structure": "C_f",
+   "gauge_contraction": "epsilon tensor",
+   "id": "D6",
+   "internal_lines": [
+    "fermiyon",
+    "gauge"
+   ],
+   "loop_order": 1,
+   "missing_inputs": [
+    "sema (gamma_5 icin)",
+    "evanescent operator tanimi",
+    "C_f",
+    "gauge sabitleri"
+   ],
+   "n_missing_inputs": 4,
+   "name": "evanescent / gamma_5 sema diyagrami (dual operatorler)",
+   "sector": "bosonik (dual)",
+   "status": "NOT_COMPUTED",
+   "vertices": [
+    "gauge f f",
+    "psi fbar i gamma_5 f"
+   ]
+  },
+  {
+   "coefficient_produced": false,
+   "computable_now": false,
+   "divergence_possible": null,
+   "exists": false,
+   "external_structure": "2 fermiyon -> 0 fermiyon (korunum ihlali)",
+   "flavour_structure": "C_f",
+   "gauge_contraction": "singlet olurdu",
+   "id": "D7",
+   "internal_lines": [
+    "-"
+   ],
+   "loop_order": null,
+   "missing_inputs": [
+    "fermiyon sayisini bozan bir etkilesim (kanonik metinde YOK)"
+   ],
+   "n_missing_inputs": 1,
+   "name": "capraz blok diyagrami (ARANAN, BULUNAMADI)",
+   "sector": "capraz",
+   "status": "NO_DIAGRAM",
+   "vertices": [
+    "TEK fermiyon bacagi tasiyan bir vertex GEREKIR - kaynak metinde YOK"
+   ]
+  }
+ ],
+ "cross_statement": "Capraz blok icin diyagram YOKTUR: tek fermiyon bacagi veya uc fermiyon bacagi tasiyan bir vertex gerekir; kanonik metinde boyle bir etkilesim yoktur (tum vertexler 0 veya 2 fermiyon bacagi tasir).",
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "n_classes": 7,
+ "n_computable_now": 0,
+ "n_cross_classes": 1,
+ "n_cross_with_diagram": 0,
+ "n_divergence_possible": 5,
+ "no_anomalous_dimension_number": true,
+ "no_number_invented": true,
+ "no_yukawa_number": true,
+ "purpose": "Her potansiyel capraz blok eslesmesi ve her blok-ici diyagram sinifi icin topoloji, vertex, ic cizgi, ilmek mertebesi, harici yapi, gauge kontraksiyonu, flavour yapisi, diverjans olasiligi ve eksik girdiler kaydedilir.",
+ "schema": "ptum.q51/v1.0",
+ "statement": "D1-D6 diyagram siniflari BLOK-ICI karisimlar icin gercektir ve diverjans uretebilir; ancak hicbiri hesaplanmadi. Katsayi, anormal boyut veya Z elemani URETILMEDI."
+}

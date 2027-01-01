@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "n": 32,
+    "passed": 32
+  },
+  "git_head": "9ab5380e06114f6fd49f7be3f18c0259bf7afcbf",
+  "key_numbers": {
+    "delta_m_phi2_over_m_phi2_at_Mpl": 0.019301610637115593,
+    "exchange_psi2_exponent": 2.1496571824629833,
+    "h_i": 15.939735659009884,
+    "m2_i_over_mu2": 5881.413769704381,
+    "mixed_counterterm_ratio": 2.712707544390977,
+    "p_ren_B0_L4096": 499018.68845939636,
+    "psi2_ren_B0_L4096": 5.603707889753423,
+    "rho_bare_exponent": 3.8554414187468997,
+    "rho_ren_B0_L4096": 2029645.4358711243,
+    "rho_ren_exponent_B0_order4": 1.7943307602844807
+  },
+  "manifest_files": 23,
+  "schema": "ptum.q61/v1.0",
+  "status_counts": {
+    "CLOSED": 3,
+    "CONDITIONALLY_CLOSED": 4,
+    "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS": 1,
+    "NOT_ESTABLISHED": 2,
+    "NOT_STARTED": 1,
+    "PARTIAL": 2
+  },
+  "verdicts": {
+    "adiabatic_renormalization": "ADIABATIC_SERIES_VALID_BUT_FINITE_ORDER_SUBTRACTION_NOT_CONVERGENT",
+    "backreaction": "BACKREACTION_STRUCTURALLY_WRITTEN_BUT_NOT_NUMERICALLY_CLOSED",
+    "conservation": "CONSERVATION_EXACT_AT_INTEGRAND_LEVEL_CONDITIONAL_AFTER_RENORMALIZATION",
+    "hadamard_initial_state": "QUANTUM_INITIAL_STATE_NOT_FULLY_HADAMARD",
+    "research_question": "CONDITIONAL_NO: mevcut adiyabatik yontemle sonlu, renormalize ve korunan <T_mu nu> elde edilemiyor; engel izgara/kesme degil, sonlu mertebe cikarmanin yapisal artigi (Lambda^2 * O(epsilon^2))",
+    "stress_energy": "STRESS_ENERGY_RENORMALIZATION_NOT_CLOSED",
+    "uv_convergence": "UV_CONVERGENCE_NOT_ESTABLISHED_LAMBDA2_RESIDUAL"
+  }
+}

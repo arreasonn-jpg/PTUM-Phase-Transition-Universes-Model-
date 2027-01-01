@@ -1,0 +1,102 @@
+{
+  "checks": {
+    "q47_manifest": {
+      "bad": [],
+      "expected_entries": 19,
+      "match": true,
+      "mismatches": 0,
+      "observed": 19,
+      "path": "validation/v2.7.13_q47_cf_provenance/Q47_SHA256_MANIFEST.txt"
+    },
+    "q48_manifest": {
+      "bad": [],
+      "expected_entries": null,
+      "match": true,
+      "mismatches": 0,
+      "observed": 24,
+      "path": "validation/v2.7.14_q48_osm_renormalized_definition/Q48_SHA256_MANIFEST.txt"
+    },
+    "q49_manifest": {
+      "bad": [],
+      "expected_entries": null,
+      "match": true,
+      "mismatches": 0,
+      "observed": 26,
+      "path": "validation/v2.7.15_q49_one_loop_operator_renormalization/Q49_SHA256_MANIFEST.txt"
+    },
+    "q501_basis_contains_A1": {
+      "match": true,
+      "observed": [
+        "A1",
+        "G1",
+        "G2",
+        "W1",
+        "W2",
+        "B1",
+        "B2",
+        "M1",
+        "M2"
+      ]
+    },
+    "q501_manifest": {
+      "bad": [],
+      "expected_entries": null,
+      "match": true,
+      "mismatches": 0,
+      "observed": 21,
+      "path": "validation/v2.7.17_q501_gauge_invariant_basis_correction/Q50_1_SHA256_MANIFEST.txt"
+    },
+    "q50_manifest": {
+      "bad": [],
+      "expected_entries": null,
+      "match": true,
+      "mismatches": 0,
+      "observed": 23,
+      "path": "validation/v2.7.16_q50_psi_dim5_bosonic_basis/Q50_SHA256_MANIFEST.txt"
+    },
+    "q51_main_verdict": {
+      "match": true,
+      "observed": "COMBINED_BASIS_PARTIAL"
+    },
+    "q51_manifest": {
+      "bad": [],
+      "expected_entries": 27,
+      "match": true,
+      "mismatches": 0,
+      "observed": 27,
+      "path": "validation/v2.7.18_q51_combined_dim5_basis_prerequisites/Q51_SHA256_MANIFEST.txt"
+    },
+    "q52_manifest": {
+      "bad": [],
+      "expected_entries": null,
+      "match": true,
+      "mismatches": 0,
+      "observed": 25,
+      "path": "validation/v2.7.19_q52_cross_sector_mixing_feasibility/Q52_SHA256_MANIFEST.txt"
+    },
+    "q52_pairs_all_not_assessed": {
+      "match": true,
+      "observed": {
+        "n_not_assessed": 27,
+        "n_pairs": 27
+      }
+    },
+    "q52_verdict_readable": {
+      "match": true,
+      "observed": "INSUFFICIENT_CANONICAL_INPUTS"
+    }
+  },
+  "failing_checks": [],
+  "generated_utc": "2026-12-29T18:22:38Z",
+  "git_head": "55668f0 Merge pull request #35 from arreasonn-jpg/arena/095c993d-ptum-phase-transition-universe",
+  "head_q51": "af1b918",
+  "head_q52": "602d04d",
+  "prior_packages_read_only": true,
+  "purpose": "Q47-Q52 paketlerinin hash degismezligi, kanonik tex hash'i ve Q51/Q52 kararlarinin okunabilirligi. Bu dosya hicbir fiziksel iddia tasimaz.",
+  "q49_commit": "00d3a4f",
+  "q50_base": "329acaf",
+  "q50_head": "1a4179c",
+  "schema": "ptum.q53/v1.0",
+  "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+  "verdict": "TAM DOGRULANDI"
+}

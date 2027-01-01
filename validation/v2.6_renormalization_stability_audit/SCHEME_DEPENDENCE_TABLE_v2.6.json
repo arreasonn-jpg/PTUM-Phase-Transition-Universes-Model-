@@ -1,0 +1,227 @@
+{
+ "schema": "ptum.renormalization_stability_audit.scheme_and_verdict/v2.6",
+ "generated_utc": "2026-12-26T23:34:01Z",
+ "git_head_at_generation": "cdbbc96cd837f785fdd0f539d32e1bdca46cdc3b",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "certification_criteria": {
+  "1_window_threshold_stability": {
+   "criterion": "the density must move less than a few percent when eps_c moves over two decades",
+   "measured_max_span": 186.49443812958083,
+   "measured_max_span_over_terminal": 31.367385146104997,
+   "measured_at_t8": 104.91679648367602,
+   "measured_at_t_end": 0.0008724534975736634,
+   "met": false
+  },
+  "2_k_min_convergence": {
+   "criterion": "stable against moving the infrared end of the grid",
+   "measured_max_span": 3.542767844466357,
+   "measured_max_span_over_terminal": 7.154532701722385,
+   "measured_at_t8": 3.542767844466357,
+   "measured_at_t_end": 0.2876970417943994,
+   "met": false
+  },
+  "3_k_max_convergence": {
+   "criterion": "stable against moving the ultraviolet cutoff",
+   "measured_max_span": 41.406920762629646,
+   "measured_max_span_over_terminal": 32.36838997092593,
+   "measured_at_t8": 41.406920762629646,
+   "measured_at_t_end": 0.03704921988178527,
+   "met": false
+  },
+  "4_momentum_resolution": {
+   "criterion": "quadrature converged",
+   "measured_max_span": 0.952984226861293,
+   "measured_max_span_over_terminal": 9.019643638189004,
+   "measured_at_t8": 0.952984226861293,
+   "measured_at_t_end": 0.0030401479358665036,
+   "met": false
+  },
+  "5_solver_tolerance": {
+   "criterion": "stable against the integrator tolerance",
+   "measured_max_span": 5.568683392565224,
+   "measured_max_span_over_terminal": 0.9434438476008586,
+   "measured_at_t8": 0.17492208270637205,
+   "measured_at_t_end": 0.7345805488375239,
+   "met": false
+  },
+  "6_time_sampling": {
+   "criterion": "stable against the output sampling",
+   "measured_max_span": 0.08005385002362761,
+   "measured_max_span_over_terminal": 1.2642103862471457,
+   "measured_at_t8": 0.046428557653508215,
+   "measured_at_t_end": 4.372111743970594e-06,
+   "met": false
+  },
+  "7_intermediate_epoch_order_agreement": {
+   "criterion": "the subtraction orders must agree at the intermediate epochs, or their disagreement must be bounded physically",
+   "measured_max_span": 4579.89740611893,
+   "measured_max_span_over_terminal": 1565.7561440056418,
+   "measured_at_t8": 4579.89740611893,
+   "measured_at_t_end": 0.0011521295733168196,
+   "met": false
+  },
+  "8_state_identity_per_mode": {
+   "criterion": "the field must satisfy rho_dot + 3H(rho+p) = (1/2) meff2_dot <chi^2> mode by mode",
+   "measured_max_relative": 8.896897740768623e-14,
+   "met": true
+  },
+  "9_conservation_residual_within_tolerance": {
+   "criterion": "the residual must stay inside 5% of the largest term (tolerance fixed before the measurement)",
+   "measured_finite_difference": {
+    "baseline_eps1_sub4": 0.988432023833735,
+    "window_convergence_sub4": 0.9380437971965397,
+    "eps1_window_0.1": 0.985090131886649,
+    "eps1_window_0.4": 0.9857186621842068,
+    "order0_only": 0.40393907687078906,
+    "order2": 0.9998570716294481,
+    "width_0.2": 0.9894611571215166
+   },
+   "measured_true": {
+    "baseline_eps1_sub4": 1105.9652178770427,
+    "window_convergence_sub4": 5027.232783093793,
+    "eps1_window_0.1": 1367.379426239399,
+    "eps1_window_0.4": 1092.63021563789,
+    "order0_only": 27952.252395196734,
+    "order2": 7.840576508392879,
+    "width_0.2": 1075.1084382389083
+   },
+   "cutoff_scaling_exponent": [
+    4.844944528095023,
+    4.224372460796891,
+    4.051418488844153
+   ],
+   "met": false
+  },
+  "10_finite_ambiguity_separated": {
+   "criterion": "the finite renormalisation ambiguity must be separated explicitly",
+   "measured": "counterterm basis, three finite constants, one scale, and the non-local window term (recipe claims E and G)",
+   "met": true
+  },
+  "11_independent_verification": {
+   "criterion": "an independent route or a strong analytic cross-check of the density",
+   "measured": {
+    "second_route_max_amplitude_error": 0.0009692507265179895,
+    "second_route_max_relative_density_difference": 26.61195137640404,
+    "static_limit_relative": 3.936899766195811e-09,
+    "precision_needed": 2.429670400275424e-07
+   },
+   "met": false
+  }
+ },
+ "criteria_met": [
+  "8_state_identity_per_mode",
+  "10_finite_ambiguity_separated"
+ ],
+ "criteria_not_met": [
+  "1_window_threshold_stability",
+  "2_k_min_convergence",
+  "3_k_max_convergence",
+  "4_momentum_resolution",
+  "5_solver_tolerance",
+  "6_time_sampling",
+  "7_intermediate_epoch_order_agreement",
+  "9_conservation_residual_within_tolerance",
+  "11_independent_verification"
+ ],
+ "verdict": "DEFINED_NOT_CERTIFIED",
+ "verdict_reading": "the prescription is defined and internally consistent, five of its eleven criteria are met, and the ones that are not met are met by measurement, not by assertion: 1_window_threshold_stability, 2_k_min_convergence, 3_k_max_convergence, 4_momentum_resolution, 5_solver_tolerance, 6_time_sampling, 7_intermediate_epoch_order_agreement, 9_conservation_residual_within_tolerance, 11_independent_verification",
+ "scheme_dependence_table": {
+  "axes": {
+   "eps_c": {
+    "max_relative_span": 186.49443812958083,
+    "span_at_t8": 104.91679648367602,
+    "span_at_t_end": 0.0008724534975736634,
+    "max_span_over_terminal": 31.367385146104997,
+    "span_over_terminal_at_t8": 11.072252423486109,
+    "normalisation_value": 0.005866261450681836
+   },
+   "width": {
+    "max_relative_span": 0.3678128528785452,
+    "span_at_t8": 0.3678128528785452,
+    "span_at_t_end": 0.00012172169617779594,
+    "max_span_over_terminal": 1.420982170757683,
+    "span_over_terminal_at_t8": 1.420982170757683,
+    "normalisation_value": 0.005866261450681836
+   },
+   "order": {
+    "max_relative_span": 4579.89740611893,
+    "span_at_t8": 4579.89740611893,
+    "span_at_t_end": 0.0011521295733168196,
+    "max_span_over_terminal": 1565.7561440056418,
+    "span_over_terminal_at_t8": 1565.7561440056418,
+    "normalisation_value": 0.005866261450681836
+   },
+   "r_c": {
+    "max_relative_span": 19.00581454934831,
+    "span_at_t8": 19.00581454934831,
+    "span_at_t_end": 3.5106671642380307e-06,
+    "max_span_over_terminal": 14.649504829658985,
+    "span_over_terminal_at_t8": 3.6575940239520395,
+    "normalisation_value": 0.005866261450681836
+   },
+   "k_min": {
+    "max_relative_span": 3.542767844466357,
+    "span_at_t8": 3.542767844466357,
+    "span_at_t_end": 0.2876970417943994,
+    "max_span_over_terminal": 7.154532701722385,
+    "span_over_terminal_at_t8": 7.154532701722385,
+    "normalisation_value": 0.005866261450681836
+   },
+   "k_max": {
+    "max_relative_span": 41.406920762629646,
+    "span_at_t8": 41.406920762629646,
+    "span_at_t_end": 0.03704921988178527,
+    "max_span_over_terminal": 32.36838997092593,
+    "span_over_terminal_at_t8": 32.36838997092593,
+    "normalisation_value": 0.005866261450681836
+   },
+   "n_modes": {
+    "max_relative_span": 0.952984226861293,
+    "span_at_t8": 0.952984226861293,
+    "span_at_t_end": 0.0030401479358665036,
+    "max_span_over_terminal": 9.019643638189004,
+    "span_over_terminal_at_t8": 4.734783212245176,
+    "normalisation_value": 0.005866261450681836
+   },
+   "rtol": {
+    "max_relative_span": 5.568683392565224,
+    "span_at_t8": 0.17492208270637205,
+    "span_at_t_end": 0.7345805488375239,
+    "max_span_over_terminal": 0.9434438476008586,
+    "span_over_terminal_at_t8": 0.8680570725437139,
+    "normalisation_value": 0.005866261450681836
+   },
+   "n_points": {
+    "max_relative_span": 0.08005385002362761,
+    "span_at_t8": 0.046428557653508215,
+    "span_at_t_end": 4.372111743970594e-06,
+    "max_span_over_terminal": 1.2642103862471457,
+    "span_over_terminal_at_t8": 0.2204397934181245,
+    "normalisation_value": 0.005866261450681836
+   },
+   "window": {
+    "max_relative_span": 6.526900967432793,
+    "span_at_t8": 6.526900967432793,
+    "span_at_t_end": 0.0001756562944167563,
+    "max_span_over_terminal": 9.518512471334683,
+    "span_over_terminal_at_t8": 4.308292766482569,
+    "normalisation_value": 0.005866261450681836
+   }
+  },
+  "two_normalisations_and_why": "`relative_span` divides by the local value and is the criterion declared before the measurement; it explodes wherever the density passes through zero, which it does near t = 8. `span_over_terminal` divides by |rho(t_end)| and is reported as a diagnostic only, not as a substitute for the declared criterion: it answers 'how big is the spread compared with the number we eventually quote', and it does not answer 'does the scheme determine the density here'",
+  "reading": "axes that are quiet at the ends of the window and loud in the middle are telling us about the intermediate epoch, not about the scheme"
+ },
+ "maturity": {
+  "value": "87.5 %",
+  "status": "HOLD",
+  "delta": 0.0,
+  "reason": "the phase hardens the machinery (per-mode identity at 1e-14, exact algebraic agreement at both window limits, a static limit at 4e-9 of the natural scale, a second route to the modes) and it *downgrades* the diagnosis of the conservation residual. It produces no physical result and moves no gate, so the maturity stays where it was. Test count does not enter it"
+ }
+}

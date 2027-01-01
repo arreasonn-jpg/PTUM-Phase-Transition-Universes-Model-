@@ -20,10 +20,28 @@ Scientific scope (Gate 8 remains PARTIAL):
   and ``106.75 -> 3.909``), not a tabulated lattice-QCD EOS file.
 * Thermal blocking/enhancement, inverse decays, quasiparticle mass evolution,
   and Wilson-matrix derivation remain open.
+
+Tolerance policy (v2.0, closure report §4/§5)
+---------------------------------------------
+The second state component is ``u = S_tilde^(4/3)`` with ``S_tilde`` the comoving
+entropy in units of ``s_ref``. With ``rho_r(0) = 0`` the initial value is exactly
+zero and its first-e-fold physical scale is the analytical source rate
+
+    alpha_u = |du/dN|(N=0) = (Gamma/H_i) z_c0 (4/3)(rho_scale/s_ref)
+              (2 pi^2 / (45 s_ref))^(1/3) g_{*s,IR}^(1/3),
+
+which can be many decades below the default ``atol=1e-12``. In that regime the
+startup of ``u`` (and therefore the early temperature) is set by the tolerance
+floor rather than by the equation. ``atol_policy="scale_aware"`` sets
+``atol = [atol * max(z_c0, 1e-12 z_c0), atol * alpha_u]``; the default stays
+``"scalar"`` for bit-reproducibility and issues a ``RuntimeWarning`` when the
+scalar floor is expected to swamp the source.
 """
 from __future__ import annotations
 
 import math
+import warnings
+from typing import Sequence
 
 import numpy as np
 from scipy.integrate import solve_ivp
@@ -34,6 +52,7 @@ from ptum_reheating import (
     REDUCED_PLANCK_MASS_GEV,
     chiral_dimension_five_three_body_width,
 )
+from ptum_reheating_history import _resolve_atol
 
 # Smooth SM threshold steps: (log10(T_step / GeV), width_dex, delta_g_star, delta_g_star_s)
 # Chosen so:
@@ -99,30 +118,6 @@ def temperature_from_radiation_density(rho_r_gev4: float) -> float:
     )
 
 
-def integrate_thermal_reheating_history(
-    initial_condensate_density_gev4: float,
-    decay_width_gev: float,
-    *,
-    initial_radiation_density_gev4: float = 0.0,
-    condensate_equation_of_state: float = 0.0,
-    max_efolds: float = 40.0,
-    n_output_points: int = 1025,
-    minimum_bbn_temperature_gev: float = DEFAULT_BBN_TEMPERATURE_GEV,
-    reduced_planck_mass_gev: float = REDUCED_PLANCK_MASS_GEV,
-    rtol: float = 1.0e-9,
-    atol: float = 1.0e-12,
-) -> dict[str, object]:
-    """Integrate condensate/radiation FRW reheating with temperature-dependent ``g_*``."""
-    rho_c0 = float(initial_condensate_density_gev4)
-    gamma = float(decay_width_gev)
-    rho_r0 = float(initial_radiation_density_gev4)
-    w_c = float(condensate_equation_of_state)
-    mpl = float(reduced_planck_mass_gev)
-    if rho_c0 <= 0.0 or gamma < 0.0 or rho_r0 < 0.0 or mpl <= 0.0:
-        raise ValueError("invalid physical inputs for thermal reheating history")
-    if not (-1.0 / 3.0 <= w_c <= 1.0):
-        raise ValueError("condensate_equation_of_state must lie in [-1/3, 1]")
-
 def temperature_from_entropy_density(s_gev3: float) -> float:
     """Invert ``s = (2 pi^2/45) g_{*s}(T) T^3`` using monotone bracketed root-finding."""
     s_val = float(s_gev3)
@@ -154,7 +149,9 @@ def integrate_thermal_reheating_history(
     minimum_bbn_temperature_gev: float = DEFAULT_BBN_TEMPERATURE_GEV,
     reduced_planck_mass_gev: float = REDUCED_PLANCK_MASS_GEV,
     rtol: float = 1.0e-9,
-    atol: float = 1.0e-12,
+    atol: float | Sequence[float] = 1.0e-12,
+    atol_policy: str = "scalar",
+    return_history: bool = False,
 ) -> dict[str, object]:
     """Integrate condensate/radiation FRW reheating with exact entropy evolution.
 
@@ -201,6 +198,24 @@ def integrate_thermal_reheating_history(
     pref_u = (4.0 / 3.0) * (rho_scale / s_ref)
     g_s_uv_factor = (2.0 * math.pi**2 / (45.0 * s_ref)) ** (1.0 / 3.0)
 
+    # Physical per-component scales for atol_policy="scale_aware".
+    h_initial = math.sqrt(max(rho_scale / (3.0 * mpl**2), 1.0e-300))
+    alpha_u = ((gamma / h_initial) * zc0 * pref_u * g_s_uv_factor
+               * _G_STAR_S_IR ** (1.0 / 3.0)) if gamma > 0.0 else 0.0
+    tol_scales = (max(1.0e-12 * abs(zc0), 1.0e-300), max(abs(alpha_u), 1.0e-300))
+    abs_tol_vec = _resolve_atol(atol, atol_policy, tol_scales, expected_length=2)
+    scalar_atol = (isinstance(atol, (int, float)) and not isinstance(atol, bool)
+                   and atol_policy == "scalar")
+    if scalar_atol and alpha_u > 0.0 and float(abs_tol_vec[1]) > 1.0e3 * alpha_u:
+        warnings.warn(
+            "scalar atol floor is above the physical early-time source scale of u "
+            f"(atol={float(abs_tol_vec[1]):.3e} vs alpha_u={alpha_u:.3e}); the startup "
+            "of the entropy variable (and the early temperature) will be tolerance-"
+            "limited. Use atol_policy='scale_aware'.",
+            RuntimeWarning,
+            stacklevel=2,
+        )
+
     def rhs(n_val: float, state: np.ndarray) -> np.ndarray:
         zc = max(float(state[0]), 0.0)
         u_var = max(float(state[1]), 0.0)
@@ -227,7 +242,7 @@ def integrate_thermal_reheating_history(
         t_eval=n_eval,
         method="BDF",
         rtol=float(rtol),
-        atol=float(atol),
+        atol=float(abs_tol_vec[0]) if scalar_atol else abs_tol_vec,
     )
     if not sol.success or sol.y.shape[1] != n_eval.size:
         raise RuntimeError(f"thermal reheating integration failed: {sol.message}")
@@ -299,11 +314,32 @@ def integrate_thermal_reheating_history(
         a3t3_ratio = float("nan")
         gs_post_drop = float("nan")
 
+    history_block = None
+    if return_history:
+        history_block = {
+            "N": n_eval.tolist(),
+            "T_GeV": t_h.tolist(),
+            "rho_condensate_GeV4": rho_c_h.tolist(),
+            "rho_radiation_GeV4": rho_r_h.tolist(),
+            "H_GeV": h_h.tolist(),
+            "comoving_entropy_GeV3": s_com_h.tolist(),
+            "g_star_s": gs_h.tolist(),
+            "a3T3_GeV3": a3t3_h.tolist(),
+        }
+
     return {
         "schema": "ptum.thermal_reheating_history",
+        "history": history_block,
         "schema_version": 1,
         "decay_width_gev": gamma,
         "condensate_equation_of_state": w_c,
+        "tolerance": {
+            "rtol": float(rtol),
+            "atol": float(abs_tol_vec[0]) if scalar_atol else abs_tol_vec.tolist(),
+            "atol_policy": atol_policy,
+            "atol_state_scales": list(tol_scales),
+            "alpha_u_source_rate": float(alpha_u),
+        },
         "t_max_gev": float(np.max(t_h)),
         "t_final_gev": float(t_h[-1]),
         "n_at_h_equals_gamma": n_at_gamma,

@@ -1,0 +1,188 @@
+{
+  "campaign": "Q64",
+  "count": 36,
+  "files": [
+    {
+      "bytes": 1247,
+      "path": "README.md",
+      "sha256": "dbeaa452227edce82aa8ed07f8d89173302b967119fa78c55648638fa9245811"
+    },
+    {
+      "bytes": 3263,
+      "path": "SHA256SUMS",
+      "sha256": "558b010b131bc489a94076591bf735e9d00b368d2d45ac9eea3d53beea490f88"
+    },
+    {
+      "bytes": 7882,
+      "path": "TR-00_FINAL_RAPOR.md",
+      "sha256": "82f8a8ae668b95307e813d3b30fa5d75ba2b34448325498a57c70e90f8a9c91b"
+    },
+    {
+      "bytes": 2503,
+      "path": "TR-01_KAYNAK_DENETIMI.md",
+      "sha256": "de73f8af34b69a75037bd495227c9572e4943d8cca2fe5fa04a93f53032f4532"
+    },
+    {
+      "bytes": 1332,
+      "path": "TR-02_DALLANMA.md",
+      "sha256": "12132efbdd78f09ce7254ffe0f9ac080171aba3df2caa9c2ee1e8ccc78e9cef8"
+    },
+    {
+      "bytes": 2461,
+      "path": "TR-03_BETA_FONKSIYONLARI.md",
+      "sha256": "c0fc2f77b0db10d3ab4e2cf414f5bd2012065492dea9c41b4cf1abab92d8149e"
+    },
+    {
+      "bytes": 2150,
+      "path": "TR-04_KARISIK_SEKTOR.md",
+      "sha256": "351211b0302e55c335b28e2ffac6db95535ec78a3fd212f4b2a3824dfcb61cd7"
+    },
+    {
+      "bytes": 2134,
+      "path": "TR-05_OLCEK_BAGIMSIZLIGI.md",
+      "sha256": "3bd0ca5055d9d132e6bceae37d44fc88f9daef623d26fe5b3e326d4d18053857"
+    },
+    {
+      "bytes": 2150,
+      "path": "TR-06_SONLU_KARSI_TERIMLER.md",
+      "sha256": "372de123f4eec01c1e3adf5599116809eda9918d7feaf3da3e3398bebf47cd3d"
+    },
+    {
+      "bytes": 1629,
+      "path": "TR-07_NOKTASAL_AYIRMA_PENCERESI.md",
+      "sha256": "c32fc9734c144ae3e899a3af64c5eaa695b5f0b8447f9a57f91a055ff8dc6db9"
+    },
+    {
+      "bytes": 1654,
+      "path": "TR-08_KORUNUM.md",
+      "sha256": "cc59ec226c7de9c6ac4c290e5989346f031bf04923857b3bfa8e0251c1282578"
+    },
+    {
+      "bytes": 1335,
+      "path": "TR-09_GERI_TETIKLEME.md",
+      "sha256": "24c01ab2bbe225135386504a0384c9a8930535351dc4f42f23ad0a43425ff9e9"
+    },
+    {
+      "bytes": 1957,
+      "path": "TR-10_Q63_YENIDEN_URETIM.md",
+      "sha256": "67462d2d866762119633ce2f25e112424b3bbe3420dee4d12b0fef0300022cd2"
+    },
+    {
+      "bytes": 2451,
+      "path": "TR-11_TESTLER.md",
+      "sha256": "026d3db737eac21f3ef7d441a40b21cb6c47f59ddfa4a0039067caad1269ed0a"
+    },
+    {
+      "bytes": 6249,
+      "path": "TR-12_KARAR_MATRISI.md",
+      "sha256": "13668cf2cf4cb5cd97e1c311fe851a9a3f93bdaf62469e5234a3f1f02718de8a"
+    },
+    {
+      "bytes": 2514,
+      "path": "TR-13_PAKET_ICERIGI.md",
+      "sha256": "bc3a8a03aa6eab3db51567871f8784a1ce733869bf4e1c006373b802901cae68"
+    },
+    {
+      "bytes": 1715,
+      "path": "TR-14_DALLANMA_GUNLUGU.md",
+      "sha256": "a51b2692d644c5e6c57d4b83118037398e078ac3ada3be564348dc0e0cd9e0c0"
+    },
+    {
+      "bytes": 1641,
+      "path": "TR-15_KALANLAR_Q65.md",
+      "sha256": "ba7e952e0ed395caa4756739d8a70bb4a0f140f0d8722b3378e49162ff746e6e"
+    },
+    {
+      "bytes": 38996,
+      "path": "code/make_reports.py",
+      "sha256": "9cee8d61ceb66584bd5ebd3e8673fb3c68e6514d86077d77b25780f41340eb2a"
+    },
+    {
+      "bytes": 83760,
+      "path": "code/ptum_q64_psi_rg.py",
+      "sha256": "c93d1098b1fd5721bcb24131e7b7953090d680b631f8f06d0b8a1693b0622a91"
+    },
+    {
+      "bytes": 1207,
+      "path": "evidence/Q64_BACKREACTION.json",
+      "sha256": "fa8347bc8d9c2676ab4d7edd2b6ba8d80f96b14163e06b9444d3b32d384cfdb9"
+    },
+    {
+      "bytes": 3289,
+      "path": "evidence/Q64_BETA_FUNCTIONS.json",
+      "sha256": "b571095a8eba9686279715d48af2ab110938425d1a4292451e17493ad1e887c2"
+    },
+    {
+      "bytes": 9794,
+      "path": "evidence/Q64_CHECKS.json",
+      "sha256": "6e58e91e756d81d18edad8fa92a455b25dc5e0294d6235aa1e5e256704a1b140"
+    },
+    {
+      "bytes": 1527,
+      "path": "evidence/Q64_CONSERVATION.json",
+      "sha256": "eb872aea0bb676d52538b703f3f7f74bbf75fcc57af8aa93340ed00abe735d48"
+    },
+    {
+      "bytes": 1776,
+      "path": "evidence/Q64_DAL_D.json",
+      "sha256": "520ae2a72993ed070c2f228bd826511d0b40cfb61b72e7692f7469ee380b9316"
+    },
+    {
+      "bytes": 2546,
+      "path": "evidence/Q64_DECISION_MATRIX.json",
+      "sha256": "cb37ccdc7d0c3483934368160beda1260b841cffe66ab04c8988a4131205c7e2"
+    },
+    {
+      "bytes": 3678,
+      "path": "evidence/Q64_FINITE_COUNTERMS.json",
+      "sha256": "cf40056b755a0288974f885208d013d5f2182444009f628ca9529af9bdab28ae"
+    },
+    {
+      "bytes": 803,
+      "path": "evidence/Q64_MIXED_SECTOR.json",
+      "sha256": "ff42e699c9c68f1c40c3ae83483237c046cd7daa136c1bfc88cd222afe4661d9"
+    },
+    {
+      "bytes": 1917,
+      "path": "evidence/Q64_POINT_SPLITTING_WINDOW.json",
+      "sha256": "20b6d65c9c5b4cbf0b9f5f57327bb8653f85b91de9f469a63115f764486de737"
+    },
+    {
+      "bytes": 2366,
+      "path": "evidence/Q64_PROVENANCE.json",
+      "sha256": "186e5f1753d23f0afc8e6b8ce088ab10d9ec5a826c7186fc8da8dfa885c72563"
+    },
+    {
+      "bytes": 3044,
+      "path": "evidence/Q64_Q63_REPRODUCTION.json",
+      "sha256": "04120bfe38dd60fa753beb3fa59d97223deed2c034bed190673a1049f826f51a"
+    },
+    {
+      "bytes": 3929,
+      "path": "evidence/Q64_SCALE_FAMILIES.json",
+      "sha256": "f13ff4262eda2764244bb371433cfe6af2ec835cae04ae89da3b657f53c2e5d4"
+    },
+    {
+      "bytes": 6162,
+      "path": "evidence/Q64_SCALE_INDEPENDENCE.json",
+      "sha256": "fc18cf841e5672405db53a4b7ad1bb9d1cd77931745b7164dcf4a0230457c4c5"
+    },
+    {
+      "bytes": 7326,
+      "path": "evidence/Q64_SOURCE_AUDIT.json",
+      "sha256": "67c21fb421527c25f58d045297c78f082b917a127d6cf8cf415fa8085d0a611d"
+    },
+    {
+      "bytes": 2480,
+      "path": "evidence/Q64_SUMMARY.json",
+      "sha256": "6a79d77aee11352e0a2db11482921ddcf04efebf618dd75127f5a02e370c87f7"
+    },
+    {
+      "bytes": 707,
+      "path": "evidence/Q64_SYMBOLIC_CHECK.json",
+      "sha256": "59accf98cf3197b8f72c6edaaf3622acbe0ed0178e37ba1df955d20fd2b48d62"
+    }
+  ],
+  "note": "manifest EN SON yazilir; kendisini icermez",
+  "schema": "ptum.q64/v1.0"
+}

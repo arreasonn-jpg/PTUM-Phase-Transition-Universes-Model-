@@ -1,0 +1,1146 @@
+{
+ "modules": [
+  {
+   "module": "ptum_adiabatic_band_audit",
+   "bytes": 8182,
+   "docstring_first_line": "Finite-band momentum convergence oracle for a free squeezed Minkowski scalar.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_adiabatic_stress",
+   "bytes": 23567,
+   "docstring_first_line": "Fourth-order adiabatic stress-tensor subtraction controls for a real scalar.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_adiabatic_subtraction",
+   "bytes": 11115,
+   "docstring_first_line": "Second-order adiabatic subtraction controls for scalar-field variance.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_bdf_tolerance_remediation_v2",
+   "bytes": 25259,
+   "docstring_first_line": "G6/G8 BDF absolute-tolerance remediation audit (v2.0, closure report §4).",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_bias_rge",
+   "bytes": 10456,
+   "docstring_first_line": "One-loop running of the declared bias, and what it cannot change.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_bias_scan",
+   "bytes": 10276,
+   "docstring_first_line": "Turn the measured wall-network bound into a requirement on the Z2 breaking.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_class_cobaya_archive_audit",
+   "bytes": 13235,
+   "docstring_first_line": "Inventory a bundled CLASS/Cobaya archive without extracting untrusted paths.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_covariant_action",
+   "bytes": 22779,
+   "docstring_first_line": "Machine-checkable field, operator, and discrete-charge audits for PTUM+SM.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_covariant_connection_check",
+   "bytes": 6373,
+   "docstring_first_line": "Numerical checks of the Sec. 3.5.3 conventions (numpy only).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_de_scan_reconstruction",
+   "bytes": 1409,
+   "docstring_first_line": "Reconstruction (NOT the authors' script) of the DE viable-region shares of main.tex Sec. 'Dark-energy sector'.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_defects",
+   "bytes": 18718,
+   "docstring_first_line": "Analytic real-scalar Z2 domain-wall diagnostics for the PTUM waterfall.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_dense_output_audit",
+   "bytes": 31887,
+   "docstring_first_line": "Analytic derivative audits for SciPy solve_ivp dense interpolants.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_domain_wall_bias",
+   "bytes": 4052,
+   "docstring_first_line": "Conditional thin-wall estimates for an explicitly biased real-scalar Z2 sector.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_entropy_thermo_audit_v2",
+   "bytes": 36441,
+   "docstring_first_line": "G8 entropy / thermodynamics audit (v2.0, closure report §5).",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_explicit_breaking",
+   "bytes": 16967,
+   "docstring_first_line": "The declared Z2 breaking: ``V_bias = -epsilon_psi psi`` as a PTUM input.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_fermion_cw",
+   "bytes": 3266,
+   "docstring_first_line": "MS-bar one-loop fermion determinant for supplied Dirac mass matrices.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_fermion_kinetic_check",
+   "bytes": 3525,
+   "docstring_first_line": "Fermion kinetic term check, convention of main.tex.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_fisher_forecast",
+   "bytes": 3467,
+   "docstring_first_line": "Fisher forecast helpers for the PTUM Delta_N_fluid check.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_floquet",
+   "bytes": 18066,
+   "docstring_first_line": "Frozen-background Floquet diagnostics for the PTUM chi mode.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_free_field_renormalization",
+   "bytes": 10744,
+   "docstring_first_line": "Exact free conformal-scalar benchmarks for curved-FRW renormalization.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_full_grid_convergence",
+   "bytes": 11192,
+   "docstring_first_line": "Run a chunked 100-row DOP853 scan at a refined output grid.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_full_grid_convergence_study",
+   "bytes": 41551,
+   "docstring_first_line": "Paired full-grid output-sampling and solver-tolerance convergence study.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_g6_g8_bridge",
+   "bytes": 18639,
+   "docstring_first_line": "G6 -> G8 automated, unit-protected data bridge (v2.0, closure report §7).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_g6_g8_transfer_v2",
+   "bytes": 12304,
+   "docstring_first_line": "G6 -> G8 automated transfer audit (v2.0, closure report §7).",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_g6_uv_closure_v21",
+   "bytes": 35702,
+   "docstring_first_line": "v2.1 §4 — real G6 UV convergence: grid/cutoff separation, pre-registered criteria,",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_g6_uv_convergence_v2",
+   "bytes": 31153,
+   "docstring_first_line": "G6 UV convergence audit v2.0 (PR #36 follow-up, §2 of the closure package).",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_gate2_prethreshold_audit",
+   "bytes": 8843,
+   "docstring_first_line": "Coupled pre-threshold inflation-to-waterfall backreaction audit (Gate 2).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_gate3_conservation_audit",
+   "bytes": 8288,
+   "docstring_first_line": "Multi-sector current cancellation & conservation convergence audit (Gate 3).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_gate5_closure",
+   "bytes": 20941,
+   "docstring_first_line": "The Gate 5 verdict as one object, with a vocabulary that separates claims.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_gate5_continuum_bias",
+   "bytes": 8375,
+   "docstring_first_line": "Gate 5 continuum bias & 2D Kibble-Zurek scaling diagnostics.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_gate6_preheating_3d",
+   "bytes": 8683,
+   "docstring_first_line": "Gate 6 PTUM-matched Hartree relic contour & 3D nonlinear preheating comparison.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_gate7_nogo_audit",
+   "bytes": 4564,
+   "docstring_first_line": "Gate 7 excitation-EOS audit & structural double-well bound.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_gate9_evidence_inventory",
+   "bytes": 8736,
+   "docstring_first_line": "Inventory the artifacts Gate 9 requires, without ever declaring it satisfied.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_hilbert_tensor_check",
+   "bytes": 1651,
+   "docstring_first_line": "Minisuperspace check of the gauge and Higgs parts of main.tex Eq. (sm_hilbert_tensor).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_inflation_background",
+   "bytes": 10405,
+   "docstring_first_line": "Reproducible single-field PTUM inflationary background scan.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_lattice_ensemble",
+   "bytes": 7919,
+   "docstring_first_line": "Seed the two-field lattice with the quantum vacuum ensemble (Gate 5, D1.4).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_lattice_subtraction",
+   "bytes": 27044,
+   "docstring_first_line": "Vacuum subtraction and cutoff convergence for the ensemble-averaged stress.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_lattice_uv_audit",
+   "bytes": 15097,
+   "docstring_first_line": "Quantify the finite-cutoff stress carried by bare adiabatic-WKB samples.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_lattice_waterfall",
+   "bytes": 34375,
+   "docstring_first_line": "Nonlinear 3-D classical lattice evolution of the real PTUM waterfall field.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_mcmc_convergence",
+   "bytes": 9358,
+   "docstring_first_line": "MCMC convergence and posterior-reproduction verifier (Gate 9).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_mode_occupation",
+   "bytes": 24534,
+   "docstring_first_line": "Track the mode occupation through the tachyonic crossing (Gate 5, D1.4).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_ms_modes",
+   "bytes": 3311,
+   "docstring_first_line": "",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_network_diagnostics",
+   "bytes": 28012,
+   "docstring_first_line": "Separate coarsening from dilution and wall motion: 3D topology diagnostics.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_network_scale_audit",
+   "bytes": 9115,
+   "docstring_first_line": "Why this box cannot watch a cosmological network disappear, as a measurement.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_postspinodal_occupation",
+   "bytes": 20713,
+   "docstring_first_line": "Post-spinodal background and the occupation it produces (Gate 5, step 4).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_prethreshold_convergence_audit",
+   "bytes": 3063,
+   "docstring_first_line": "Finite-band sampled-time-grid convergence audit for the PTUM pre-threshold phase.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_provenance_wilson_v2",
+   "bytes": 27861,
+   "docstring_first_line": "G6 raw-evidence provenance (closure report §3) + Wilson/decay derivation",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_proxy_fluid",
+   "bytes": 15681,
+   "docstring_first_line": "Proxy-fluid equation-of-state, sound-speed, and anisotropic-stress tools (Gate 7).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_qcd_scope_e2e_v2",
+   "bytes": 22237,
+   "docstring_first_line": "QCD/thermal scope audit (closure report §8) + end-to-end chain reproduction",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_quartic_counterterm",
+   "bytes": 10286,
+   "docstring_first_line": "Normal ordering removes the quartic divergence that paired subtraction leaves.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_reheating",
+   "bytes": 10417,
+   "docstring_first_line": "Conditional perturbative reheating widths for the PTUM dimension-five EFT.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_reheating_history",
+   "bytes": 22432,
+   "docstring_first_line": "Conditional continuous perturbative reheating in a two-fluid FRW model.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_renormalization",
+   "bytes": 57732,
+   "docstring_first_line": "Local one-loop UV coefficient for the coupled PTUM scalar sector.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_renormalization_scheme",
+   "bytes": 16404,
+   "docstring_first_line": "Finite-scheme renormalization and reference-vacuum checks (Gate 5, §5.2).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_resonance_relic",
+   "bytes": 17852,
+   "docstring_first_line": "Backreacting expanding-FRW resonance and relic-budget tools (Gate 6).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_scan_convergence",
+   "bytes": 18227,
+   "docstring_first_line": "Run targeted DOP853 tolerance and output-grid convergence diagnostics.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_sector_currents",
+   "bytes": 4194,
+   "docstring_first_line": "Action-derived sector-transfer currents for the specified classical PTUM EFT.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_sm_charge_check",
+   "bytes": 2223,
+   "docstring_first_line": "Arithmetic consistency checks of the SM quantum numbers in main.tex Eq. (sm_representations).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_stress_tensor_check",
+   "bytes": 5729,
+   "docstring_first_line": "Hilbert stress tensor check at a point (main.tex).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_table3_asymptotic_check",
+   "bytes": 1284,
+   "docstring_first_line": "Arithmetic comparison of Table 3 with an asymptotic formula.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_task1_scan",
+   "bytes": 10642,
+   "docstring_first_line": "Run high-resolution PTUM waterfall scans at two energy scales.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_task1_simulation",
+   "bytes": 72973,
+   "docstring_first_line": "PTUM Task 1: Tachyonic-to-Quartic Transition Numerical Simulation",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_thermal_history",
+   "bytes": 17588,
+   "docstring_first_line": "Temperature-dependent g_*(T)/g_{*s}(T) thermal history and BBN scan (Gate 8).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_twofield_lattice",
+   "bytes": 21343,
+   "docstring_first_line": "Two-field inhomogeneous classical PTUM lattice on a volume-averaged FRW metric.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_twofield_lattice_convergence",
+   "bytes": 27996,
+   "docstring_first_line": "Numerical-method convergence audit for the classical two-field PTUM lattice.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_twofield_lattice_smoke",
+   "bytes": 6429,
+   "docstring_first_line": "Deterministic strict-JSON smoke test for the two-inhomogeneous-field lattice.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_v21_audit_chain",
+   "bytes": 25695,
+   "docstring_first_line": "v2.1 §6, §7, §8, §9 — dimensional+physical audit, decay-channel completeness, minimal",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v21_bdf_robustness",
+   "bytes": 19776,
+   "docstring_first_line": "v2.1 §5 — robustness of the scale-aware absolute-tolerance repair over parameter space.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v21_manifest",
+   "bytes": 1455,
+   "docstring_first_line": "v2.1 SHA256 manifest for ``validation/v2.1_uv_solver_reconciliation/``.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v21_provenance",
+   "bytes": 20068,
+   "docstring_first_line": "v2.1 §1 safe start + §2 provenance reconciliation.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v21_regen_v20",
+   "bytes": 2442,
+   "docstring_first_line": "Regenerate the v2.0 evidence artifacts that were never version-controlled.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v21_test_recon",
+   "bytes": 13118,
+   "docstring_first_line": "v2.1 §3 regression-test reconciliation: 687/3 (PR #36) vs 513/3 (head).",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v22_asymptotic",
+   "bytes": 16599,
+   "docstring_first_line": "v2.2 §2 and §4 — analytic asymptotic support and the regularity-order experiment.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v22_background",
+   "bytes": 17267,
+   "docstring_first_line": "v2.2 §4 — background regularity, interaction switching, and the two-channel decomposition of",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v22_classify",
+   "bytes": 18019,
+   "docstring_first_line": "v2.2 §7/§8 — classification and the G6/G8 physical decision.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v22_estimators",
+   "bytes": 21544,
+   "docstring_first_line": "v2.2 §5/§6 — the three distinct objects and the independent estimators.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v22_jets",
+   "bytes": 4134,
+   "docstring_first_line": "Truncated power-series (\"jet\") arithmetic to order 4.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v22_lib",
+   "bytes": 20103,
+   "docstring_first_line": "Shared machinery for the v2.2 UV-divergence attribution package.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_v22_manifest",
+   "bytes": 3242,
+   "docstring_first_line": "v2.2 §9 — SHA256 manifest for the package.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v22_reproduce",
+   "bytes": 14763,
+   "docstring_first_line": "v2.2 §1 — reproduce the v2.1 UV results before attributing anything.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v22_state",
+   "bytes": 13115,
+   "docstring_first_line": "v2.2 §3 — initial-state dependence of the UV tail.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v23_decision",
+   "bytes": 10507,
+   "docstring_first_line": "v2.3 §8 — the branch decision, and the G6/G8 consequence.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v23_hadamard",
+   "bytes": 29765,
+   "docstring_first_line": "v2.3 §2 and §3 — is the initial state Hadamard, and what do Hadamard states look like?",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v23_jets",
+   "bytes": 7796,
+   "docstring_first_line": "v2.3 Taylor algebra — corrected Leibniz product.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_v23_lib",
+   "bytes": 25845,
+   "docstring_first_line": "v2.3 shared machinery — Hadamard structure, adiabatic orders of arbitrary order, regimes.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_v23_manifest",
+   "bytes": 4384,
+   "docstring_first_line": "v2.3 §9 — SHA256 manifest for the package, plus the integrity of the sealed packages.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v23_observables",
+   "bytes": 27657,
+   "docstring_first_line": "v2.3 §4, §5, §6, §7 — out-state search, endpoint independence, five quantities, method comparison.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v23_report",
+   "bytes": 19014,
+   "docstring_first_line": "v2.3 — markdown reporters for the two audits.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v23_reproduce",
+   "bytes": 20179,
+   "docstring_first_line": "v2.3 §1 — reproduce the v2.2 results from v2.2's own raw evidence, and audit its tooling.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v24_channels",
+   "bytes": 27364,
+   "docstring_first_line": "v2.4 §4 and §6 — the renormalised energy channel and the endpoint/production split.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v24_lib",
+   "bytes": 9040,
+   "docstring_first_line": "v2.4 shared library — package I/O, truncated series, high-order adiabatic recursion, symbols.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_v24_parametrix",
+   "bytes": 36759,
+   "docstring_first_line": "v2.4 §2/§3 — mathematical certification of the Hadamard condition and of the initial states.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v24_release",
+   "bytes": 29506,
+   "docstring_first_line": "v2.4 §9 — the two documents, the SHA256 manifest and the integrity of the sealed packages.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v24_scope",
+   "bytes": 25902,
+   "docstring_first_line": "v2.4 §5, §7 and §8 — the scope of the asymptotic-out-state statement, method independence, and the",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v24_taylor",
+   "bytes": 33816,
+   "docstring_first_line": "v2.4 §1 — blast radius of the v2.2 Taylor-algebra defect (D1).",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v25_decision",
+   "bytes": 10998,
+   "docstring_first_line": "v2.5 §7 and §9 — the six separate decisions, and the ladder that keeps them apart.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v25_lib",
+   "bytes": 17234,
+   "docstring_first_line": "v2.5 — local quantum observables on a time-dependent background.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_v25_observables",
+   "bytes": 29156,
+   "docstring_first_line": "v2.5 §4, §5 and §8 — the renormalised stress tensor, the local observables, and their verification.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v25_release",
+   "bytes": 34582,
+   "docstring_first_line": "v2.5 §1, §9 and §10 — the manifest re-verification, the report document and the SHA256 manifest.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v25_state",
+   "bytes": 24300,
+   "docstring_first_line": "v2.5 §2-§3 — construction of a Hadamard initial state.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v25_transfer",
+   "bytes": 13707,
+   "docstring_first_line": "v2.5 §6 — background/field energy transfer, and the validity of the test-field approximation.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v26_lib",
+   "bytes": 23319,
+   "docstring_first_line": "v2.6 — renormalisation stability, conservation and scheme dependence.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_v26_recipe",
+   "bytes": 14551,
+   "docstring_first_line": "v2.6 §2 — the mathematical audit of the subtraction recipe, claim by claim.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v26_release",
+   "bytes": 10841,
+   "docstring_first_line": "v2.6 §8 — the release: manifest, immutability report, and the invariance check.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v26_stability",
+   "bytes": 30993,
+   "docstring_first_line": "v2.6 §3–§6 — the stability matrix, the conservation audit, independent routes and the verdict.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v26_verify",
+   "bytes": 9759,
+   "docstring_first_line": "v2.6 §1 — safe start: provenance, manifests, tracking, and the recipe actually in the code.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v27_analysis",
+   "bytes": 33659,
+   "docstring_first_line": "v2.7 — authored analysis for the master-program inventory: branches, problems, dependencies.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_v27_inventory",
+   "bytes": 32115,
+   "docstring_first_line": "v2.7 — PTUM Research Master Program 1.0, step 1: safe start and the complete scientific inventory.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": true,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_v2_common",
+   "bytes": 5168,
+   "docstring_first_line": "Shared provenance / hashing / schema helpers for the PTUM v2.0 chain-closure phase.",
+   "has_test": false,
+   "has_artifact_reference": true,
+   "has_doc_reference": false,
+   "has_schema_string": false,
+   "coverage": "artifact"
+  },
+  {
+   "module": "ptum_vacuum_ensemble",
+   "bytes": 16488,
+   "docstring_first_line": "Gaussian vacuum ensemble for a real scalar field (Gate 5, decision D1.4).",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_wall_annihilation",
+   "bytes": 23237,
+   "docstring_first_line": "Wall resolution pinning, scaling-window entry, and bias-switched annihilation.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": true,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_wall_network",
+   "bytes": 12547,
+   "docstring_first_line": "Three-dimensional Z2 wall network: formation, coarsening, bias requirement.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  },
+  {
+   "module": "ptum_waterfall_modes",
+   "bytes": 29092,
+   "docstring_first_line": "Linear tachyonic waterfall modes on the exact single-field FRW background.",
+   "has_test": true,
+   "has_artifact_reference": true,
+   "has_doc_reference": true,
+   "has_schema_string": false,
+   "coverage": "test+artifact"
+  }
+ ],
+ "count": 113,
+ "coverage_counts": {
+  "test+artifact": 69,
+  "artifact": 44
+ },
+ "with_test": 69,
+ "with_artifact_reference": 113,
+ "with_schema_string": 65,
+ "orphans": [],
+ "reading": "`has_artifact_reference` means the module name appears inside an evidence artifact, test or report. That is *not* physical verification: it means the module is connected to something inspectable. The orphans are the modules for which no such connection exists in the repository text",
+ "generated_utc": "2026-12-27T10:06:12Z",
+ "git_head": "d534766fc7b9aa1fae0ce1accd652600c1747023"
+}

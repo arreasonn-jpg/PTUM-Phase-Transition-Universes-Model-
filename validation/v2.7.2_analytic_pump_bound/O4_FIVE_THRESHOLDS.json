@@ -1,0 +1,67 @@
+{
+ "purpose": "the brief requires these five readings to be shown distinct. They are: each row below is satisfied or not satisfied independently of the others at the same parameter point",
+ "witnesses": {
+  "A_highV0_lowm": {
+   "V0": 1e+64,
+   "m_psi": 100000000000.0,
+   "1_band_entry": {
+    "value": true,
+    "why": "Φ starts at 0.99Φ_c, so |m_eff²| < 0 from t=0"
+   },
+   "2_net_growth": {
+    "value": true,
+    "exponent": 1.4358647528301893,
+    "why": "growing root of the damped tachyon equation over the window"
+   },
+   "3_background_relevant_transfer": {
+    "value": false,
+    "ratio_well_depth_over_rho_phi": 1.297694854115179e-18,
+    "why": "the whole well can absorb at most |V_min| = m_ψ⁴/(4λ_ψ)"
+   },
+   "4_linear_theory_breakdown": {
+    "value": true,
+    "scale": 44609416046.39071,
+    "why": "ψ ~ ψ_min ends the linear regime by definition"
+   },
+   "5_volume_independent_mechanism": {
+    "value": false,
+    "why": "the only volume-independent statement available is the tracking attractor Q → 1, which is a statement about the relaxed state, not a threshold"
+   }
+  },
+  "B_lowV0_highm": {
+   "V0": 1e+55,
+   "m_psi": 1000000000000000.0,
+   "1_band_entry": {
+    "value": true,
+    "why": "Φ starts at 0.99Φ_c, so |m_eff²| < 0 from t=0"
+   },
+   "2_net_growth": {
+    "value": true,
+    "exponent": 141.7762188697626,
+    "why": "growing root of the damped tachyon equation over the window"
+   },
+   "3_background_relevant_transfer": {
+    "value": true,
+    "ratio_well_depth_over_rho_phi": 12976948.541151792,
+    "why": "the whole well can absorb at most |V_min| = m_ψ⁴/(4λ_ψ)"
+   },
+   "4_linear_theory_breakdown": {
+    "value": true,
+    "scale": 446094160463907.06,
+    "why": "ψ ~ ψ_min ends the linear regime by definition"
+   },
+   "5_volume_independent_mechanism": {
+    "value": false,
+    "why": "the only volume-independent statement available is the tracking attractor Q → 1, which is a statement about the relaxed state, not a threshold"
+   }
+  }
+ },
+ "proofs_of_distinctness": {
+  "1_vs_2": "band entry is kinematic and holds at every point of the grid (Φ(t=0) = 0.99Φ_c by construction); net growth needs a nonzero seed and a large enough exponent",
+  "2_vs_3": "witness A: the exponent exceeds unity while the entire well depth is ~1e-19 of ρ_Φ — growth is not transfer at the background level",
+  "3_vs_4": "linear-theory breakdown happens at ψ ~ ψ_min, which is far below any background-relevant transfer; the two differ by the factor (ρ_Φ/|V_min|)^(1/4)",
+  "4_vs_5": "breakdown is a statement about one trajectory; a volume-independent mechanism is a statement about an attractor. The tracking attractor Q → 1 is the latter and it does not coincide with any threshold"
+ },
+ "naming_rule": "a threshold that only expresses mathematical instability (readings 1, 2, 4) must not be called a physical pump threshold. Only reading 3 is a statement about energy transfer, and it is the one the model fails by many orders of magnitude",
+ "label": "ANALYTICALLY_DERIVED"
+}

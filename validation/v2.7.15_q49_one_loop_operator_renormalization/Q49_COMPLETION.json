@@ -1,0 +1,91 @@
+{
+ "anchors_ok": true,
+ "components": [
+  {
+   "basis": "15/15 kontrol",
+   "component": "provenance (Q48 cecf650 + 5 manifest + donmus hash)",
+   "score": 1.0,
+   "weight": 0.07
+  },
+  {
+   "basis": "44 capa + 15 yokluk kalemi",
+   "component": "capa haritasi + yokluk taramasi",
+   "score": 1.0,
+   "weight": 0.06
+  },
+  {
+   "basis": "24 kalem; {'AVAILABLE': 8, 'PARTIAL': 4, 'MISSING_INPUT': 11, 'NOT_APPLICABLE': 1}",
+   "component": "girdi mevcudiyeti (24 kalem)",
+   "score": 1.0,
+   "weight": 0.13
+  },
+  {
+   "basis": "3 operator + 6 ek sinif + Lorentz/gauge/flavour/Hermitiklik",
+   "component": "operator bazisi siniflandirmasi",
+   "score": 1.0,
+   "weight": 0.13
+  },
+  {
+   "basis": "5 kapanis seviyesi + 6 eksik operator sinifi",
+   "component": "kapanis analizi (dim-4 kapali, dim-5 acik)",
+   "score": 1.0,
+   "weight": 0.12
+  },
+  {
+   "basis": "10 NOT_COMPUTABLE, 2 NOT_APPLICABLE",
+   "component": "karsiterim defteri (12 sinif)",
+   "score": 1.0,
+   "weight": 0.1
+  },
+  {
+   "basis": "konvansiyon + kutup ozdesligi (cebirsel)",
+   "component": "Z matrisi + anormal boyut formalizmi",
+   "score": 1.0,
+   "weight": 0.1
+  },
+  {
+   "basis": "mu dC/dmu = C gamma; Lambda kosmaz",
+   "component": "Wilson RG akisi (sembolik + dogrulama)",
+   "score": 1.0,
+   "weight": 0.07
+  },
+  {
+   "basis": "5/5 yanit",
+   "component": "psi kaynak terimi RG baglantisi (5 soru)",
+   "score": 1.0,
+   "weight": 0.05
+  },
+  {
+   "basis": "9 kontrol",
+   "component": "numerik/cebirsel kontroller",
+   "score": 1.0,
+   "weight": 0.05
+  },
+  {
+   "basis": "gauge-fixing/propagator/sema/gamma5/Z_f yok -> katsayi URETILEMEZ",
+   "component": "GERCEK tek-ilmek katsayi hesabi (Z_O/Z_Oi/gamma_O)",
+   "score": 0.0,
+   "weight": 0.09
+  },
+  {
+   "basis": "kuantum durumu + termal gecmis + C_f/Lambda yok",
+   "component": "fiziksel beklenti degeri",
+   "score": 0.0,
+   "weight": 0.03
+  }
+ ],
+ "definition": "Yalnizca MUHENDISLIK ve NUMERIK DOGRULAMA olgunlugu; teorinin dogrulugunu veya fiziksel gercekligini OLCMEZ.",
+ "engineering_maturity_pct": 88.0,
+ "evidence_gaps": [
+  "tek-ilmek katsayisi yok (0/12 karsiterim sinifi hesaplandi)",
+  "Z matrisi 0 girdi",
+  "gamma_O yok",
+  "bozonik boyut-5 bazis metinde yok"
+ ],
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "n_anchors": 44,
+ "physics_completion_pct": 0.0,
+ "schema": "ptum.q49/v1.0",
+ "warning": "Yuzde, tek-ilmek hesabinin YAPILMADIGINI gizlemez: fizik tamamlanmasi 0.0'dir. Skaler sektorun mekanik muhasebesi yuksek olsa da Z_O, Z_Oi ve gamma_O uretilmemistir.",
+ "weight_sum": 1.0
+}

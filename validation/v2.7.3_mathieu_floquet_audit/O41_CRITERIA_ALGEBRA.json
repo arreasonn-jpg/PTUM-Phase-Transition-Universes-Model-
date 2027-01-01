@@ -1,0 +1,133 @@
+{
+ "normalisations": {
+  "Q_task1": {
+   "definition": "Q = λ_ψ⟨ψ⁴⟩/⟨|m_eff²|ψ²⟩",
+   "source": "ptum_task1_simulation.compute_quartic_dominance",
+   "value_at_minimum": 1.0,
+   "meaning": "twice the quartic-to-quadratic potential ratio, since Q = 2⟨V4⟩/⟨|V2|⟩"
+  },
+  "q_gate7": {
+   "definition": "q = (¼⟨s⁴⟩)/(½|η|⟨s²⟩) = ½·λ_ψ⟨ψ⁴⟩/⟨|m_eff²|ψ²⟩",
+   "source": "ptum_gate7_nogo_audit.measure_quantum_seeded_excitation_eos (v4/v2_abs)",
+   "value_at_minimum": 0.5,
+   "meaning": "⟨V4⟩/⟨|V2|⟩ directly"
+  },
+  "relation": "q_gate7 = Q_task1 / 2 exactly (same field configuration, different normalisation)"
+ },
+ "q_gt_2_two_readings": {
+  "reading_A_gate7_text": {
+   "criterion": "⟨V4⟩ > 2⟨|V2|⟩",
+   "equivalent": "Q_task1 > 4",
+   "source": "the pre-registration's own justification string and ptum_gate7_nogo_audit's q_dom > 2.0"
+  },
+  "reading_B_classifier_code": {
+   "criterion": "⟨V4⟩ > ⟨|V2|⟩",
+   "equivalent": "Q_task1 > 2",
+   "source": "ptum_task1_simulation.classify_outcome: 0.5*Q_final > 1.0"
+  },
+  "mismatch": "the pre-registration quotes the gate-7 convention while the P01 classifier implements the task-1 convention: a factor of two",
+  "is_the_mismatch_material": "no. T2 ⟺ Q > 10.22 and T3 ⟺ Q > 10 both imply Q > 4, so whichever reading of T1 is used, T1 is redundant and never the binding criterion. The ambiguity cannot change a classification"
+ },
+ "R_and_w": {
+  "R_vir": {
+   "definition": "⟨K⟩/(2⟨V4⟩)",
+   "identity": "R = 1 − 1/Q",
+   "validity": "static potential + one period of a periodic orbit + averages over the same window. If m_eff² varies, the identity acquires a correction ½⟨ψ² d m_eff²/dt⟩-type term; measured effect in the published rows: ≤ 1e-4 in R",
+   "invalid_where": [
+    "m_eff² > 0 (no quartic well to virialise)",
+    "fewer than one half-cycle",
+    "ψ_min → 0 exactly at the crossing (Q diverges)"
+   ]
+  },
+  "w_exc": {
+   "definition": "⟨p_exc⟩/⟨ρ_exc⟩ per half-cycle, with the potential measured from the well minimum: V_exc = ¼λ_ψ(ψ² − ψ_min²)² (m_eff² < 0) or ½m_eff²ψ² + ¼λ_ψψ⁴ (m_eff² > 0)",
+   "identity_used_by_O4": "w = 1/(3 − 4/Q)",
+   "identity_the_code_actually_obeys": "w = (Qy − 1)/(3Qy − 4y + 1),  y = ⟨ψ²⟩/ψ_min²,  ψ_min² = |m_eff²|/λ_ψ",
+   "derivation": "A = λ_ψ⟨ψ⁴⟩, B = |m_eff²|⟨ψ²⟩, C = |m_eff²|²/λ_ψ (the well depth). ⟨ψ̇²⟩ = ⟨ψV'⟩ gives ⟨K⟩ = ½(A − B); the shifted potential averages to ⟨V⟩ = ¼A − ½B + ¼C, so w = (¼A − ¼C)/(¾A − B + ¼C). Dividing by A and using Q = A/B and y = A/(CQ) gives the boxed form",
+   "limit": "y → ∞ recovers O4's 1/(3 − 4/Q); the O4 formula is the zero-well-depth limit",
+   "why_R_is_exempt": "R = ⟨K⟩/(2⟨V4⟩) has no constant term, so C cancels identically",
+   "validity": "static potential over one half-cycle, one complete half-cycle, m_eff² < 0 for the shifted branch; on the m_eff² > 0 branch C = 0 and w = 1/(3 − 4/Q − 2/Q...) is replaced by the quadratic form below",
+   "quadratic_branch": "for m_eff² > 0 the code uses the raw potential and ψ_min = 0, so both Q and y are undefined; w = (⟨K⟩ − ⟨V2⟩)/(⟨K⟩ + ⟨V2⟩) with ⟨V2⟩ = ½m_eff²⟨ψ²⟩, and none of T1–T3 applies",
+   "invalid_where": [
+    "Q ≈ 4 (the y → ∞ form diverges; the finite-y form does not)",
+    "non-adiabatic modulation of m_eff²",
+    "large-amplitude orbits that cross both wells",
+    "ψ ≡ 0: 0/0"
+   ],
+   "thresholds": [
+    {
+     "y": 1000000000000.0,
+     "Q_required_for_band": 10.222222222212999,
+     "w_at_Q_10_65": 0.38103756708402925
+    },
+    {
+     "y": 100.0,
+     "Q_required_for_band": 10.130000000000003,
+     "w_at_Q_10_65": 0.3805436337625178
+    },
+    {
+     "y": 20.0,
+     "Q_required_for_band": 9.761111111111116,
+     "w_at_Q_10_65": 0.37857142857142856
+    },
+    {
+     "y": 10.65,
+     "Q_required_for_band": 9.356285863328125,
+     "w_at_Q_10_65": 0.3764135702746365
+    },
+    {
+     "y": 6.66,
+     "Q_required_for_band": 8.837504170837494,
+     "w_at_Q_10_65": 0.3736581403923118
+    },
+    {
+     "y": 3.0,
+     "Q_required_for_band": 7.148148148148152,
+     "w_at_Q_10_65": 0.36476134354743667
+    },
+    {
+     "y": 1.0,
+     "Q_required_for_band": "band satisfied on the whole branch (degenerate y = 1)",
+     "w_at_Q_10_65": 0.3333333333333333
+    }
+   ],
+   "threshold_reading": "the w band needs Q > Q*(y), and Q*(y) *decreases* as y decreases. At y → ∞ it is O4's 10.22; at the y ≈ 6.7 implied by the published rows it is ≈ 8.8. Since Q*(y) < 10 for every y below ≈ 18, the w band is on the whole *weaker* than the virial band (Q > 10) — the opposite of O4's ordering, which came from using the y → ∞ form"
+  }
+ },
+ "lambda_psi_cancellation": {
+  "where": "Q = λ_ψ⟨ψ⁴⟩/(|m_eff²|⟨ψ²⟩) and |m_eff²| = λ_ψψ_min², so λ_ψ cancels leaving ⟨ψ⁴⟩/(ψ_min²⟨ψ²⟩)",
+  "consequence": "no P01 criterion can test λ_ψ; the λ_ψ axis of the grid is invisible to T1–T3"
+ },
+ "nesting_proof": {
+  "T3_implies_T1": "Q > 10 ⇒ Q > 4 ⇒ Q > 2, true under either reading of T1",
+  "T_vir_implies_T1": "Q > 10 ⇒ Q > 4 ⇒ Q > 2",
+  "T_w_versus_T_vir": "T_w needs Q > Q*(y), T_vir needs Q > 10. Q*(y) < 10 ⟺ y < 18.2, and the published rows imply y ≈ 6.7, so T_w is implied by T_vir and adds nothing. Only in the y > 18.2 regime (orbits much wider than the well) would T_w be the stronger of the two",
+  "T_w_versus_T_vir_at_published_rows": {
+   "Q_star_of_w_band": 8.837504170837494,
+   "T_vir_band": 10.0,
+   "verdict": "T_vir is the binding one"
+  },
+  "independent_criteria_count": 1,
+  "hidden_second_parameter": "T_w silently depends on y = ⟨ψ²⟩/ψ_min², which P01 never reports; the criterion is therefore not a function of the statistic the pre-registration uses to define it",
+  "verdict": "nested, not independent; and T_w is weaker than O4 stated"
+ },
+ "regions_where_each_criterion_is_invalid": {
+  "T1": [
+   "ψ_min = 0 (|Φ| ≥ Φ_c): Q undefined",
+   "Φ → Φ_c: Q diverges for any fixed amplitude"
+  ],
+  "T2": [
+   "Q ≲ 4: identity diverges",
+   "strongly time-dependent m_eff²"
+  ],
+  "T3": [
+   "no complete half-cycle",
+   "ψ ≡ 0: 0/0"
+  ],
+  "all_three": [
+   "the zero-seed arm, where every one of them is 0/0"
+  ]
+ },
+ "preregistration_untouched": true,
+ "label": "MATHEMATICALLY_PROVEN"
+}

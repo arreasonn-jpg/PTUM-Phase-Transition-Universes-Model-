@@ -1,0 +1,55 @@
+{
+  "audits": [
+    "Gronwall optimizasyon kumeleri (A/B/C/D)",
+    "geri tepki ve 2525.19 faktorunun anlami",
+    "enerji aktarimi ham integralleri ve uc oran"
+  ],
+  "branch": "arena/df1d29e2-ptum-phase-transition-universe",
+  "files": [
+    "O442_ANSWERS.json",
+    "O442_BACKREACTION.json",
+    "O442_CLAIMS.json",
+    "O442_ENERGY_TRANSFER.json",
+    "O442_FROZEN_INPUTS.json",
+    "O442_GRONWALL_SETS.json",
+    "O442_INIT_SENSITIVITY.json",
+    "O442_INVARIANCE.json",
+    "O442_MAIN.json"
+  ],
+  "gate_statuses": {
+    "Gate 5": "NOT MET",
+    "Gate 6": "NOT MET",
+    "Gate 8": "PARTIAL",
+    "Gate 9": "NOT MET"
+  },
+  "generated_utc": "2026-12-29T07:38:06.470581+00:00",
+  "labels": [
+    "MATHEMATICALLY_PROVEN",
+    "ANALYTICALLY_DERIVED",
+    "NUMERICALLY_REPRODUCED",
+    "CONDITIONALLY_SUPPORTED",
+    "UNRESOLVED",
+    "RETRACTED"
+  ],
+  "no_new_physics": true,
+  "no_physical_validation": true,
+  "o441_commit": "2625240",
+  "o44_o441_readonly": true,
+  "p01": "NOT STARTED",
+  "package": "validation/v2.7.8_o442_quantitative_closure",
+  "readonly_inputs": [
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_ROWS.json",
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_ENERGY.json",
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_CLAIMS.json",
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_A_DAMPING.json",
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_METHODS.json",
+    "v2.7.7_o441_background_consistency/O441_ROWS.json",
+    "v2.7.7_o441_background_consistency/O441_GRONWALL.json",
+    "v2.7.7_o441_background_consistency/O441_ENERGY.json",
+    "v2.7.7_o441_background_consistency/O441_CLAIMS.json",
+    "v2.7.7_o441_background_consistency/O441_BRANCHES.json"
+  ],
+  "runtime_seconds": 170.9,
+  "schema": "o442.main/1",
+  "stage5_closed": true
+}

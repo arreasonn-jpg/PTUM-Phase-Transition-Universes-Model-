@@ -1,0 +1,230 @@
+{
+ "branches": {
+  "A_psi_cp_even": {
+   "cp_even": [
+    "A1",
+    "G1",
+    "W1",
+    "B1",
+    "M1",
+    "M2"
+   ],
+   "cp_odd": [
+    "G2",
+    "W2",
+    "B2"
+   ],
+   "cp_psi": 1,
+   "n_even": 6,
+   "n_odd": 3
+  },
+  "B_psi_cp_odd": {
+   "cp_even": [
+    "G2",
+    "W2",
+    "B2"
+   ],
+   "cp_odd": [
+    "A1",
+    "G1",
+    "W1",
+    "B1",
+    "M1",
+    "M2"
+   ],
+   "cp_psi": -1,
+   "n_even": 3,
+   "n_odd": 6
+  }
+ },
+ "cp_of_psi_in_canonical_text": {
+  "consequence": "iki kosullu dal uretilir; tek bir CP etiketi ILAN EDILMEZ",
+  "defined": false,
+  "evidence": "main.tex'te CP yalnizca 3 yerde gecer (2171, 2174, 2740); hicbiri psi'nin CP donusumunu tanimlamaz; 'parity' 0 kez gecer"
+ },
+ "generated_utc": "2026-12-29T16:12:24Z",
+ "n_operators": 13,
+ "no_coefficient_invented": "Z2 kirilmasi kosullu oldugu icin katsayi ATANMADI; psi^3 H^dag H ve psi^5 gibi coklu-psi terimlerin katsayilari hakkinda iddia yoktur.",
+ "operators": [
+  {
+   "cp_branch_A_psi_even": 1,
+   "cp_branch_B_psi_odd": -1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "A1",
+   "in_physical_basis": true,
+   "latex": "\\psi\\,(H^\\dagger H)^2",
+   "n_psi": 1,
+   "z2_parity": "odd"
+  },
+  {
+   "cp_branch_A_psi_even": 1,
+   "cp_branch_B_psi_odd": -1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "G1",
+   "in_physical_basis": true,
+   "latex": "\\psi\\,G^A_{\\mu\\nu}G^{A\\mu\\nu}",
+   "n_psi": 1,
+   "z2_parity": "odd"
+  },
+  {
+   "cp_branch_A_psi_even": -1,
+   "cp_branch_B_psi_odd": 1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "G2",
+   "in_physical_basis": true,
+   "latex": "\\psi\\,G^A_{\\mu\\nu}\\widetilde G^{A\\mu\\nu}",
+   "n_psi": 1,
+   "z2_parity": "odd"
+  },
+  {
+   "cp_branch_A_psi_even": 1,
+   "cp_branch_B_psi_odd": -1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "W1",
+   "in_physical_basis": true,
+   "latex": "\\psi\\,W^I_{\\mu\\nu}W^{I\\mu\\nu}",
+   "n_psi": 1,
+   "z2_parity": "odd"
+  },
+  {
+   "cp_branch_A_psi_even": -1,
+   "cp_branch_B_psi_odd": 1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "W2",
+   "in_physical_basis": true,
+   "latex": "\\psi\\,W^I_{\\mu\\nu}\\widetilde W^{I\\mu\\nu}",
+   "n_psi": 1,
+   "z2_parity": "odd"
+  },
+  {
+   "cp_branch_A_psi_even": 1,
+   "cp_branch_B_psi_odd": -1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "B1",
+   "in_physical_basis": true,
+   "latex": "\\psi\\,B_{\\mu\\nu}B^{\\mu\\nu}",
+   "n_psi": 1,
+   "z2_parity": "odd"
+  },
+  {
+   "cp_branch_A_psi_even": -1,
+   "cp_branch_B_psi_odd": 1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "B2",
+   "in_physical_basis": true,
+   "latex": "\\psi\\,B_{\\mu\\nu}\\widetilde B^{\\mu\\nu}",
+   "n_psi": 1,
+   "z2_parity": "odd"
+  },
+  {
+   "cp_branch_A_psi_even": 1,
+   "cp_branch_B_psi_odd": -1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "C1",
+   "in_physical_basis": false,
+   "latex": "\\psi\\,(D_\\mu H)^\\dagger D^\\mu H",
+   "n_psi": 1,
+   "z2_parity": "odd"
+  },
+  {
+   "cp_branch_A_psi_even": 1,
+   "cp_branch_B_psi_odd": -1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "C2",
+   "in_physical_basis": false,
+   "latex": "\\partial_\\mu\\psi\\,\\partial^\\mu(H^\\dagger H)",
+   "n_psi": 1,
+   "z2_parity": "odd"
+  },
+  {
+   "cp_branch_A_psi_even": 1,
+   "cp_branch_B_psi_odd": -1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "C3",
+   "in_physical_basis": false,
+   "latex": "\\partial_\\mu\\psi\\,J^\\mu,\\;\\;J^\\mu=i(H^\\dagger D^\\mu H-(D^\\mu H)^\\dagger H)",
+   "n_psi": 1,
+   "z2_parity": "odd"
+  },
+  {
+   "cp_branch_A_psi_even": 1,
+   "cp_branch_B_psi_odd": -1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "C4",
+   "in_physical_basis": false,
+   "latex": "\\psi\\,\\Box(H^\\dagger H)",
+   "n_psi": 1,
+   "z2_parity": "odd"
+  },
+  {
+   "cp_branch_A_psi_even": 1,
+   "cp_branch_B_psi_odd": -1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "M1",
+   "in_physical_basis": true,
+   "latex": "\\psi^3 H^\\dagger H",
+   "n_psi": 3,
+   "z2_parity": "odd"
+  },
+  {
+   "cp_branch_A_psi_even": 1,
+   "cp_branch_B_psi_odd": -1,
+   "dimension": 5,
+   "gauge_invariant": true,
+   "hermitian": true,
+   "id": "M2",
+   "in_physical_basis": true,
+   "latex": "\\psi^5",
+   "n_psi": 5,
+   "z2_parity": "odd"
+  }
+ ],
+ "purpose": "CP ve Z2 siniflandirmasi; psi'nin CP donusumu metinde tanimli olmadigi icin iki dal",
+ "schema": "ptum.q50.1/v1.0",
+ "three_concepts_separated": {
+  "explicit_presence_in_canonical_lagrangian": "0/9 (main.tex'te yazili degil)",
+  "gauge_allowedness": "gauge grubu altinda izinli (9 operator)",
+  "ptum_extra_symmetry_allowedness": "Z2 dallarina bagli (Z1: 0, Z2/Z3: 9); CP dali etiketleri degistirir"
+ },
+ "z2_branches": {
+  "Z1_exact": {
+   "n_allowed": 0,
+   "statement": "psi->-psi tam simetri olarak dayatilirsa 9 operatorun TAMAMI yasaklidir (hepsi psi-tek)",
+   "status": "FORBIDDEN_BY_SYMMETRY"
+  },
+  "Z2_spontaneous": {
+   "n_allowed": 9,
+   "statement": "psi_vev != 0 (main.tex:1140-1144: psi_min=+-sqrt(...), domain-wall sorunu) -> Lagrangian simetrik olsa da vakum simetrik degil; psi-tek operatorler vev uzerinden etki tasir",
+   "status": "ALLOWED_IN_BROKEN_VACUUM"
+  },
+  "Z3_explicit": {
+   "n_allowed": 9,
+   "statement": "C_f != 0 iken psi->-psi ACIKCA kirilir (main.tex:1085-1089)",
+   "status": "ALLOWED"
+  }
+ }
+}

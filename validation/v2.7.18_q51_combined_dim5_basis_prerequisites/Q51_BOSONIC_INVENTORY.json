@@ -1,0 +1,172 @@
+{
+ "all_fermion_fields_zero": true,
+ "all_z2_odd": true,
+ "consistency_with_q501": true,
+ "gauge_field_strength_type": [
+  "G1",
+  "G2",
+  "W1",
+  "W2",
+  "B1",
+  "B2"
+ ],
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "higgs_derivative_note": "Q50.1'de higgs-turev sinifi (C1-C4) IBP/EOM ile indirgenmistir; burada yeniden tartisilmaz.",
+ "higgs_potential_type": [
+  "A1"
+ ],
+ "multi_psi_type": [
+  "M1",
+  "M2"
+ ],
+ "n_operators": 9,
+ "no_coefficient_claimed": true,
+ "operators": [
+  {
+   "class": "higgs_portal_extension",
+   "dim": 5,
+   "fermion_fields": 0,
+   "gauge_singlet": true,
+   "hypercharge": 0.0,
+   "id": "A1",
+   "latex": "\\psi (H^\\dagger H)^2",
+   "lorentz_scalar": true,
+   "moc": "MOC-1",
+   "psi_power": 1,
+   "source": "Q50.1 Q50_1_OPERATOR_SPACE.json",
+   "z2": "odd"
+  },
+  {
+   "class": "gauge_field_strength",
+   "dim": 5,
+   "fermion_fields": 0,
+   "gauge_singlet": true,
+   "hypercharge": 0.0,
+   "id": "G1",
+   "latex": "\\psi G^A_{\\mu\\nu}G^{A\\mu\\nu}",
+   "lorentz_scalar": true,
+   "moc": "MOC-2",
+   "psi_power": 1,
+   "source": "Q50.1 Q50_1_OPERATOR_SPACE.json",
+   "z2": "odd"
+  },
+  {
+   "class": "gauge_dual",
+   "dim": 5,
+   "fermion_fields": 0,
+   "gauge_singlet": true,
+   "hypercharge": 0.0,
+   "id": "G2",
+   "latex": "\\psi G^A_{\\mu\\nu}\\widetilde G^{A\\mu\\nu}",
+   "lorentz_scalar": true,
+   "moc": "MOC-3",
+   "psi_power": 1,
+   "source": "Q50.1 Q50_1_OPERATOR_SPACE.json",
+   "z2": "odd"
+  },
+  {
+   "class": "gauge_field_strength",
+   "dim": 5,
+   "fermion_fields": 0,
+   "gauge_singlet": true,
+   "hypercharge": 0.0,
+   "id": "W1",
+   "latex": "\\psi W^I_{\\mu\\nu}W^{I\\mu\\nu}",
+   "lorentz_scalar": true,
+   "moc": "MOC-4",
+   "psi_power": 1,
+   "source": "Q50.1 Q50_1_OPERATOR_SPACE.json",
+   "z2": "odd"
+  },
+  {
+   "class": "gauge_field_strength",
+   "dim": 5,
+   "fermion_fields": 0,
+   "gauge_singlet": true,
+   "hypercharge": 0.0,
+   "id": "B1",
+   "latex": "\\psi B_{\\mu\\nu}B^{\\mu\\nu}",
+   "lorentz_scalar": true,
+   "moc": "MOC-5",
+   "psi_power": 1,
+   "source": "Q50.1 Q50_1_OPERATOR_SPACE.json",
+   "z2": "odd"
+  },
+  {
+   "class": "gauge_dual",
+   "dim": 5,
+   "fermion_fields": 0,
+   "gauge_singlet": true,
+   "hypercharge": 0.0,
+   "id": "W2",
+   "latex": "\\psi W^I_{\\mu\\nu}\\widetilde W^{I\\mu\\nu}",
+   "lorentz_scalar": true,
+   "moc": "MOC-6",
+   "psi_power": 1,
+   "source": "Q50.1 Q50_1_OPERATOR_SPACE.json",
+   "z2": "odd"
+  },
+  {
+   "class": "gauge_dual",
+   "dim": 5,
+   "fermion_fields": 0,
+   "gauge_singlet": true,
+   "hypercharge": 0.0,
+   "id": "B2",
+   "latex": "\\psi B_{\\mu\\nu}\\widetilde B^{\\mu\\nu}",
+   "lorentz_scalar": true,
+   "moc": "MOC-7",
+   "psi_power": 1,
+   "source": "Q50.1 Q50_1_OPERATOR_SPACE.json",
+   "z2": "odd"
+  },
+  {
+   "class": "multi_psi",
+   "dim": 5,
+   "fermion_fields": 0,
+   "gauge_singlet": true,
+   "hypercharge": 0.0,
+   "id": "M1",
+   "latex": "\\psi^3 H^\\dagger H",
+   "lorentz_scalar": true,
+   "moc": "MOC-8",
+   "psi_power": 3,
+   "source": "Q50.1 Q50_1_OPERATOR_SPACE.json",
+   "z2": "odd"
+  },
+  {
+   "class": "multi_psi",
+   "dim": 5,
+   "fermion_fields": 0,
+   "gauge_singlet": true,
+   "hypercharge": 0.0,
+   "id": "M2",
+   "latex": "\\psi^5",
+   "lorentz_scalar": true,
+   "moc": "MOC-9",
+   "psi_power": 5,
+   "source": "Q50.1 Q50_1_OPERATOR_SPACE.json",
+   "z2": "odd"
+  }
+ ],
+ "purpose": "B kumesi: Q50.1'in duzeltilmis dokuz elemanli bosonik dim-5 bazinin AYNEN yeniden okunmasi (yeniden turetme Q50.1'in isidir; burada tekrar hesaplanmaz).",
+ "q501_basis_ids": [
+  "A1",
+  "G1",
+  "G2",
+  "W1",
+  "W2",
+  "B1",
+  "B2",
+  "M1",
+  "M2"
+ ],
+ "q501_independent_basis": 9,
+ "q501_removed": [
+  "D5-B7 = psi W^I_{munu} B^{I munu}",
+  "D5-B8 = psi W^I_{munu} Btilde^{I munu}"
+ ],
+ "reused_not_recomputed": true,
+ "schema": "ptum.q51/v1.0",
+ "source_set": "B_bosonic"
+}

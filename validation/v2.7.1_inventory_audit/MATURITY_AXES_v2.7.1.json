@@ -1,0 +1,103 @@
+{
+ "schema": "ptum.master_program.maturity_axes/v2.7.1",
+ "generated_utc": "2026-12-27T11:30:22Z",
+ "git_head_at_generation": "2a230145c5424822f2b80e66711e983b0565cfdd",
+ "historical_record": {
+  "value": "87.5 %",
+  "status": "HOLD",
+  "delta": 0.0,
+  "meaning": "the engineering-maturity figure carried since v2.2. It is kept as a historical record and is not a scientific status",
+  "preserved_verbatim": true
+ },
+ "axes": {
+  "1_engineering_software_maturity": {
+   "value": "high",
+   "measured": {
+    "modules": 113,
+    "test_files": 55,
+    "pinned_environment": true,
+    "evidence_packages": 9,
+    "manifests_verified": 7
+   },
+   "basis": "counted in this package",
+   "who_can_grade_it": "a machine"
+  },
+  "2_mathematical_consistency": {
+   "value": "partial",
+   "measured": {
+    "v2.6_claims_proven": 2,
+    "v2.6_claims_derived": 4,
+    "conservation_identity_relative": 8.9e-14,
+    "true_conservation_residual_over_lhs": 1106,
+    "label_vocabularies_in_use": 2
+   },
+   "basis": "the identities that have been written down are consistent to machine precision, and one of them — the conservation of the subtracted stress tensor — is measurably violated in a way that is structural, not algebraic",
+   "who_can_grade_it": "a reader with the derivation in hand"
+  },
+  "3_physical_derivation": {
+   "value": "low",
+   "measured": {
+    "items_proven_of_total": "26/55",
+    "items_assumed": 19,
+    "items_without_item_listing": 19,
+    "assumed_heavy_items": [
+     "quartic dominance at benchmark scales",
+     "declared Z2 bias",
+     "relic abundance as a target"
+    ]
+   },
+   "basis": "section 4 of PTUM_THEORETICAL_INVENTORY_REPORT.md, re-measured here",
+   "who_can_grade_it": "the physics literature, eventually"
+  },
+  "4_numerical_validation": {
+   "value": "mixed",
+   "measured": {
+    "gates_met_for_domain": 2,
+    "gates_partial": 4,
+    "gates_not_met": 4,
+    "scan_rows_published": 100,
+    "convergence_ladders_published": true
+   },
+   "basis": "two gates are MET for explicitly stated domains and carry 100-row convergence evidence; four are partial for stated reasons; four are not met",
+   "who_can_grade_it": "a reader who re-runs the scans"
+  },
+  "5_independent_reproducibility": {
+   "value": "low",
+   "measured": {
+    "gate9": "NOT MET",
+    "cobaya_configs_in_tree": 0,
+    "chains_in_tree": 0,
+    "v26_second_route": "partial",
+    "mechanically_verified_pointers": "33/33 resolve, 28/33 direct"
+   },
+   "basis": "the observational chain is absent from the tree and the one numerical chain that was built independently (v2.6) could not resolve the density",
+   "who_can_grade_it": "a third party from a clean checkout — which is the point"
+  },
+  "6_observational_testability": {
+   "value": "weak_by_the_model's_own_numbers",
+   "measured": {
+    "delta_chi2": "+0.26 (author-reported, sampled minimum)",
+    "delta_aic": "+2.26 (implies dk = 1)",
+    "delta_N_fluid_95": "< 0.31",
+    "independent_rerun": "absent"
+   },
+   "basis": "PTUM_CLAIM_BOUNDARY.md §2, quoted with its own qualifier",
+   "who_can_grade_it": "a CMB analysis, once the chains are public"
+  }
+ },
+ "single_percentage": null,
+ "why_no_single_percentage": "the six axes are not commensurable: one can rise while another falls, and the historical 87.5 % is an engineering figure that must not be read as a scientific score. Averaging them would manufacture exactly the appearance of progress this programme forbids",
+ "gates_unchanged": true,
+ "gate_summary": {
+  "Gate 1": "MET",
+  "Gate 2": "PARTIAL",
+  "Gate 3": "PARTIAL",
+  "Gate 4": "MET",
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 7": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET",
+  "Gate 10": "PARTIAL"
+ }
+}

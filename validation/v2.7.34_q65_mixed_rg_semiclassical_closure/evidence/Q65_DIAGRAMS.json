@@ -1,0 +1,150 @@
+{
+  "diyagramlar": [
+    {
+      "dis": "psi psi",
+      "diverjans": "h m_Phi^2/(16 pi^2) ln L",
+      "ic": "Phi",
+      "id": "D1",
+      "karsi_terim": "d m_psi^2",
+      "simetri": "1/2",
+      "topoloji": "psi-psi 2-nokta, Phi-dongu tadpole",
+      "vertex": "h"
+    },
+    {
+      "dis": "psi psi",
+      "diverjans": "6 lS m_psi^2/(16 pi^2) ln L",
+      "ic": "psi",
+      "id": "D2",
+      "karsi_terim": "d m_psi^2",
+      "simetri": "1/2",
+      "topoloji": "psi-psi 2-nokta, psi-dongu tadpole",
+      "vertex": "6 lP (lambda tipi)"
+    },
+    {
+      "dis": "Phi Phi",
+      "diverjans": "h m_psi^2/(16 pi^2) ln L",
+      "ic": "psi",
+      "id": "D3",
+      "karsi_terim": "d m_Phi^2",
+      "simetri": "1/2",
+      "topoloji": "Phi-Phi 2-nokta, psi-dongu tadpole",
+      "vertex": "h"
+    },
+    {
+      "dis": "Phi Phi",
+      "diverjans": "6 lP m_Phi^2/(16 pi^2) ln L",
+      "ic": "Phi",
+      "id": "D4",
+      "karsi_terim": "d m_Phi^2",
+      "simetri": "1/2",
+      "topoloji": "Phi-Phi 2-nokta, Phi-dongu tadpole",
+      "vertex": "6 lP"
+    },
+    {
+      "dis": "psi psi",
+      "diverjans": "YOK: 1-loop oz-enerji tadpole-tipi",
+      "ic": "yok",
+      "id": "D5",
+      "karsi_terim": "YOK",
+      "simetri": "-",
+      "topoloji": "psi-psi 2-nokta p^2 kanali",
+      "vertex": "-"
+    },
+    {
+      "dis": "Phi Phi",
+      "diverjans": "YOK (ayni gerekce)",
+      "ic": "yok",
+      "id": "D6",
+      "karsi_terim": "YOK",
+      "simetri": "-",
+      "topoloji": "Phi-Phi 2-nokta p^2 kanali",
+      "vertex": "-"
+    },
+    {
+      "dis": "Phi x4",
+      "diverjans": "36 lP^2/(32 pi^2) ln L",
+      "ic": "Phi x2",
+      "id": "D7",
+      "karsi_terim": "d lP",
+      "simetri": "1/2 x3",
+      "topoloji": "Phi^4 balik (s/t/u)",
+      "vertex": "lP x2"
+    },
+    {
+      "dis": "Phi x4",
+      "diverjans": "h^2/(16 pi^2) ln L",
+      "ic": "psi x2",
+      "id": "D8",
+      "karsi_terim": "d lP",
+      "simetri": "1/2",
+      "topoloji": "Phi^4 balik (psi dongulu)",
+      "vertex": "h x2"
+    },
+    {
+      "dis": "psi x4",
+      "diverjans": "h^2/(16 pi^2) ln L",
+      "ic": "Phi x2",
+      "id": "D9",
+      "karsi_terim": "d lS",
+      "simetri": "1/2",
+      "topoloji": "psi^4 balik (Phi dongulu)",
+      "vertex": "h x2"
+    },
+    {
+      "dis": "Phi Phi psi psi",
+      "diverjans": "2 h^2/(16 pi^2) ln L",
+      "ic": "Phi+psi",
+      "id": "D10",
+      "karsi_terim": "d h",
+      "simetri": "1 x2",
+      "topoloji": "Phi Phi psi psi: (t,u) Phi-psi ic",
+      "vertex": "h x2"
+    },
+    {
+      "dis": "Phi Phi psi psi",
+      "diverjans": "6 h lS/(16 pi^2) ln L",
+      "ic": "psi x2",
+      "id": "D11",
+      "karsi_terim": "d h",
+      "simetri": "1/2",
+      "topoloji": "Phi Phi psi psi: s-kanal psi dongusu",
+      "vertex": "h + 6 lS"
+    },
+    {
+      "dis": "Phi Phi psi psi",
+      "diverjans": "6 h lP/(16 pi^2) ln L",
+      "ic": "Phi x2",
+      "id": "D12",
+      "karsi_terim": "d h",
+      "simetri": "1/2",
+      "topoloji": "Phi Phi psi psi: s-kanal Phi dongusu",
+      "vertex": "h + 6 lP"
+    }
+  ],
+  "gerekce": "Diyagram sayimi S4'un sembolik cozumuyle TERIM TERIM ortusur: 4h^2 (D10 + u-donusu x2), 6h lS (D11), 6h lP (D12).",
+  "master_integraller": {
+    "fish": "log((m2**(0.125*m2**2)*(Lambda**2 + m1**2)**(0.0625*m1**2)/(m1**(0.125*m1**2)*(Lambda**2 + m2**2)**(0.0625*m2**2)))**(1.0/pi**2))/(m1**2 - m2**2)",
+    "fish_esit_kutle_ln": 0.012665147955292229,
+    "fish_ln": 0.012665147955292229,
+    "ln_konvansiyonu": "log Lambda basina; log Lambda^2 basina deger 2x",
+    "olcek": "1/(8 pi^2) int_0^Lambda k^3 dk",
+    "sayisal_kontrol": {
+      "m=1": {
+        "ln_katsayi_sayisal": 39288599067.64208,
+        "rel": 0.0,
+        "sayisal": 633257397764.407,
+        "teori": 633257397764.407
+      },
+      "m=3": {
+        "ln_katsayi_sayisal": 39288599067.54853,
+        "rel": 0.0,
+        "sayisal": 633257397762.899,
+        "teori": 633257397762.899
+      }
+    },
+    "tadpole": "1.0*(0.0625*Lambda**2 + 0.125*m1**2*log(m1) - 0.0625*m1**2*log(Lambda**2 + m1**2))/pi**2",
+    "tadpole_ln_analitik": "-m^2/(8 pi^2) (log Lambda basina)",
+    "tadpole_std_form_dogrulandi": true
+  },
+  "schema": "ptum.q65/v1.0"
+}

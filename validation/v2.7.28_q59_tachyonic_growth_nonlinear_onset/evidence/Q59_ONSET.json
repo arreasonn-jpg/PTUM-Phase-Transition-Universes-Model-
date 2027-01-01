@@ -1,0 +1,47 @@
+{
+  "initial_condition": {
+    "dN": 1.0,
+    "justification": "R_nl=1 noktasi (kosullu)",
+    "psi0_GeV": 31405542173142.61,
+    "tau": 5.617559401487045
+  },
+  "model": "psi'' + 3h psi' + m_eff^2(t) psi + lambda_psi psi^3 = 0 (homojen, k=0, tek mod, metrik perturbasyonu yok)",
+  "nonlinear_over_linear_max_ratio": 0.0010293959696442562,
+  "not_claimed": [
+    "tam nonlineer evrim",
+    "3B lattice",
+    "geri tepme",
+    "isleme"
+  ],
+  "rows": {
+    "comparison": {
+      "nonlinear_saturates_below_linear_blowup": true,
+      "note": "Kuartik terim buyumeyi doyurur; lineer kosu ust sinirla kesilir.",
+      "ratio": 0.0010293959696442562
+    },
+    "linear": {
+      "caught_cap": true,
+      "dN_measured": 0.4402526444092303,
+      "final_abs_psi_GeV": 3.14055421731427e+16,
+      "growth_factor": 1000.0000000000028,
+      "max_abs_psi_GeV": 3.14055421731427e+16,
+      "samples_n": 4000,
+      "t_end": 6.777325876607468,
+      "t_max_abs": 6.777325876607468
+    },
+    "nonlinear": {
+      "caught_cap": false,
+      "dN_measured": 2.741722602507906,
+      "final_abs_psi_GeV": 31624833882212.08,
+      "growth_factor": 1.0293959696442592,
+      "max_abs_psi_GeV": 32328738537525.81,
+      "samples_n": 4000,
+      "t_end": 80.0,
+      "t_max_abs": 6.826576315441369
+    }
+  },
+  "schema": "ptum.q59/v1.0",
+  "statement": "Toy model, kuartik terimin buyumeyi DOYURDUGUNU gosterir; tam nonlineer evolusyon (3B, mod-mod baglasma, geri tepme) bu pakette HESAPLANMAMISTIR.",
+  "status": "CONDITIONAL_DIAGNOSTIC_NOT_CANONICAL",
+  "title": "Indirgenmis (0+1B) toy ODE tanisal modeli"
+}

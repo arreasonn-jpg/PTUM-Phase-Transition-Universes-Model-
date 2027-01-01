@@ -1,0 +1,120 @@
+{
+ "CW_rows": [
+  {
+   "lam": 0.02,
+   "VCW_over_V_star": 8.71189243994655e-10,
+   "VCW_over_V_thr1.001": 2.617037530111215e-17,
+   "meff_over_H_star": 9.08979454933057
+  },
+  {
+   "lam": 0.05,
+   "VCW_over_V_star": 1.0603889861409354e-09,
+   "VCW_over_V_thr1.001": 3.626191172074479e-17,
+   "meff_over_H_star": 12.572853704008386
+  },
+  {
+   "lam": 0.1,
+   "VCW_over_V_star": 1.1122232291987482e-09,
+   "VCW_over_V_thr1.001": 4.8077813384901296e-17,
+   "meff_over_H_star": 15.89225383654485
+  },
+  {
+   "lam": 0.2,
+   "VCW_over_V_star": 1.0425981820445194e-09,
+   "VCW_over_V_thr1.001": 6.420532553446691e-17,
+   "meff_over_H_star": 19.499337655188658
+  },
+  {
+   "lam": 0.5,
+   "VCW_over_V_star": 7.990035078944401e-10,
+   "VCW_over_V_thr1.001": 9.701011968387996e-17,
+   "meff_over_H_star": 24.178681553090723
+  },
+  {
+   "lam": 1.0,
+   "VCW_over_V_star": 5.611063569970329e-10,
+   "VCW_over_V_thr1.001": 1.4304265628459413e-16,
+   "meff_over_H_star": 27.156183674391734
+  },
+  {
+   "lam": 2.0,
+   "VCW_over_V_star": 3.2648576670218414e-10,
+   "VCW_over_V_thr1.001": 2.412261463866326e-16,
+   "meff_over_H_star": 28.899383906733206
+  },
+  {
+   "lam": 5.0,
+   "VCW_over_V_star": 8.066803427055556e-11,
+   "VCW_over_V_thr1.001": 6.166233015690435e-16,
+   "meff_over_H_star": 26.14598828281845
+  }
+ ],
+ "CW_shift": {
+  "x_end_tree": 0.9862280829771141,
+  "x_end_CW": 0.986228081962288,
+  "rel_dxend": -1.0289973317867407e-09,
+  "dNcross": 1.326403804569054e-07
+ },
+ "Im_VCW_note": "x<XC: Im V_CW(psi) = |m_eff|^4/(64 pi) kararsizlik yogunlugu; reel potansiyel degil",
+ "naturalness": {
+  "mPhi2": 1.822534775458403e+25,
+  "delta_mPhi2_log": 303406362539148.75,
+  "ratio": 1.6647493733711396e-11
+ },
+ "EFT": [
+  {
+   "lam": 0.02,
+   "DeltaPhi_Mpl": 9.479116178087343,
+   "Hstar_over_Mpl": 4.772941623494659e-06
+  },
+  {
+   "lam": 0.05,
+   "DeltaPhi_Mpl": 7.229999900088421,
+   "Hstar_over_Mpl": 2.69125058579031e-06
+  },
+  {
+   "lam": 0.1,
+   "DeltaPhi_Mpl": 5.615061834427474,
+   "Hstar_over_Mpl": 1.6905483299526993e-06
+  },
+  {
+   "lam": 0.2,
+   "DeltaPhi_Mpl": 4.233730478006364,
+   "Hstar_over_Mpl": 1.0637383989282948e-06
+  },
+  {
+   "lam": 0.5,
+   "DeltaPhi_Mpl": 2.833484837492722,
+   "Hstar_over_Mpl": 5.875336164067021e-07
+  },
+  {
+   "lam": 1.0,
+   "DeltaPhi_Mpl": 2.068738064305784,
+   "Hstar_over_Mpl": 3.8101460110575906e-07
+  },
+  {
+   "lam": 2.0,
+   "DeltaPhi_Mpl": 1.5058178867232672,
+   "Hstar_over_Mpl": 2.500549319576948e-07
+  },
+  {
+   "lam": 5.0,
+   "DeltaPhi_Mpl": 0.989759049602617,
+   "Hstar_over_Mpl": 1.4541154532853337e-07
+  }
+ ],
+ "consistency": {
+  "kinetic_eigs": [
+   1,
+   1
+  ],
+  "ghost": "yok",
+  "cs2": 1.0,
+  "gradient": "k^2 pozitif; tachyonik = fiziksel waterfall",
+  "unitarity_lambda_psi": {
+   "a0": 0.0019894367886486917,
+   "bound": "lambda_psi=0.1 << 8pi"
+  },
+  "causality": "kanonik skaler luminal"
+ }
+}

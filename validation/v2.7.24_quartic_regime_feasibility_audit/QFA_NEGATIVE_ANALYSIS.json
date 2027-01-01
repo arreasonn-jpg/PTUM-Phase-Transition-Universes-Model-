@@ -1,0 +1,310 @@
+{
+ "R4_note": "R4_max noktasal olabilir (baslangic genligi buyukse hemen 1/2'yi asar); fiziksel olarak anlamli olan TAIL ortalamasidir ve salinim gerektirir.",
+ "analytic_vs_numerical": {
+  "analytic": [
+   "M1",
+   "M2",
+   "M4"
+  ],
+  "numerical_only": [
+   "M3"
+  ],
+  "provenance_only": [
+   "M5"
+  ],
+  "rejected": [
+   "M6"
+  ]
+ },
+ "high_scale_max_R4_pointwise": 0.9307944689271167,
+ "high_scale_max_tail_R4": null,
+ "high_scale_max_x_max": 5.18646548313788,
+ "high_scale_quartic_rows": 0,
+ "high_scale_regime_counts": {
+  "NO_OSCILLATION_FIXED_POINT": 1,
+  "OVERDAMPED_NO_OSCILLATION": 40,
+  "TRIVIAL_ZERO_SEED_INVARIANT": 1
+ },
+ "mechanisms": [
+  {
+   "confirmed_numerically": true,
+   "evidence": "3H_c/(2mu) = 4.286 > 1 (yuksek olcek); h = 2.857; omega/mu = sqrt(3x^2-1) <= sqrt(3*5.1^2-1)=8.7 ama esik civarinda x~1 icin omega=sqrt(2) mu ve H/omega = 2.02 > 1",
+   "id": "M1",
+   "name": "Hubble damping baskilamasi",
+   "quantitative": {
+    "H_over_omega_at_psi0": 3.0305361767645596,
+    "damping_ratio": 4.285825362442748,
+    "h_over_mu": 2.857216908295165
+   },
+   "status": "ANALYTIC_DERIVED",
+   "verdict": "PRIMARY_SUPPRESSION_MECHANISM"
+  },
+  {
+   "confirmed_numerically": true,
+   "evidence": "dogal esik-sonrasi durum (psi=0, psi_dot=0) tam olarak e=1 verir: x_max = sqrt(2) ve R4 = 1/2. Quartik baskinlik R4>1/2 STRICT esitsizligidir; dogal IC tam sinirda kalir.",
+   "id": "M2",
+   "name": "Dogal IC'de genlik yetersizligi (e=1 -> R4=1/2 tam sinir)",
+   "quantitative": {
+    "R4": 0.5,
+    "e_norm": 1.0,
+    "x_max": 1.4142135623730951
+   },
+   "status": "ANALYTIC_DERIVED",
+   "verdict": "SECONDARY_SUPPRESSION_MECHANISM (rejimden bagimsiz)"
+  },
+  {
+   "confirmed_numerically": false,
+   "evidence": "kick buyuklugu v0 ile x_max = sqrt(1+sqrt(1+2 v0^2)); quartik pencere icin gereken minimum v0 taramada olculdu",
+   "id": "M3",
+   "name": "Yetersiz ilk kinetik enerji (kick yok)",
+   "quantitative": {
+    "boundary_table": [
+     {
+      "V0_GeV4": 1e+56,
+      "exact_zero_seed_quartic": false,
+      "log10_V0": 56.0,
+      "min_v0_any_x0": 0.0,
+      "min_x0_any_v0": 0.0,
+      "n_quartic": 13
+     },
+     {
+      "V0_GeV4": 1e+58,
+      "exact_zero_seed_quartic": false,
+      "log10_V0": 58.0,
+      "min_v0_any_x0": 0.0,
+      "min_x0_any_v0": 2.0,
+      "n_quartic": 8
+     },
+     {
+      "V0_GeV4": 1e+59,
+      "exact_zero_seed_quartic": false,
+      "log10_V0": 59.0,
+      "min_v0_any_x0": 0.0,
+      "min_x0_any_v0": 5.0,
+      "n_quartic": 6
+     },
+     {
+      "V0_GeV4": 1e+60,
+      "exact_zero_seed_quartic": false,
+      "log10_V0": 60.0,
+      "min_v0_any_x0": null,
+      "min_x0_any_v0": null,
+      "n_quartic": 0
+     },
+     {
+      "V0_GeV4": 1e+62,
+      "exact_zero_seed_quartic": false,
+      "log10_V0": 62.0,
+      "min_v0_any_x0": null,
+      "min_x0_any_v0": null,
+      "n_quartic": 0
+     },
+     {
+      "V0_GeV4": 1e+63,
+      "exact_zero_seed_quartic": false,
+      "log10_V0": 63.0,
+      "min_v0_any_x0": null,
+      "min_x0_any_v0": null,
+      "n_quartic": 0
+     },
+     {
+      "V0_GeV4": 1e+64,
+      "exact_zero_seed_quartic": false,
+      "log10_V0": 64.0,
+      "min_v0_any_x0": null,
+      "min_x0_any_v0": null,
+      "n_quartic": 0
+     }
+    ]
+   },
+   "status": "NUMERICAL_OBSERVATION + ANALYTIC_BOUND",
+   "verdict": "CONTRIBUTING_FACTOR"
+  },
+  {
+   "confirmed_numerically": true,
+   "evidence": "esik-sonrasi durum psi=0, psi_dot=0 (klasik) veya kuantum seed; her iki durumda da |psi| > sqrt(2) psi_0 icin EK enerji gerekir; esik eslesmesi bunu SAGLAMAZ",
+   "id": "M4",
+   "name": "Esik eslesmesi (threshold matching) ile quartik kosullarin uyumsuzlugu",
+   "quantitative": {
+    "required_kick_k1p5": 2.372,
+    "threshold_matched_ic_has_kick": false
+   },
+   "status": "ANALYTIC_DERIVED",
+   "verdict": "STRUCTURAL_INCOMPATIBILITY"
+  },
+  {
+   "confirmed_numerically": true,
+   "evidence": "main.tex lambda_psi~0.1 ve m_psi=1e13 verir; E_th SAYISAL olarak verilmez (yalnizca Phi_c=E_th/sqrt(alpha) iliskisi). phi_c uc noktasi inflation arka planindan gelir.",
+   "id": "M5",
+   "name": "Kanonik parametre eksikligi (lambda_psi, m_psi, E_th yalnizca mertebe)",
+   "quantitative": {
+    "E_th_in_main_tex": "yalnizca sembolik",
+    "lambda_psi_quoted": "0.1 (mertebe)",
+    "m_psi_quoted_GeV": 10000000000000.0,
+    "psi_0_quoted_vs_computed": 2.241679198311113
+   },
+   "status": "PROVENANCE_OBSERVATION",
+   "verdict": "LIMITS_WINDOW_CLAIM_TO_PARAMETER_POINT"
+  },
+  {
+   "confirmed_numerically": true,
+   "evidence": "dusuk olcekte ayni denklemler QUARTIC etiketi uretir; sorun denklem degil parametre bolgesidir",
+   "id": "M6",
+   "name": "Model denklemlerinin mekanizmayi desteklememesi",
+   "quantitative": {
+    "low_scale_quartic_rows": 13
+   },
+   "status": "REJECTED",
+   "verdict": "NOT_THE_CAUSE"
+  }
+ ],
+ "minkowski_counts": {
+  "INSUFFICIENT_OSCILLATION": 8,
+  "NON_QUARTIC": 19,
+  "NO_OSCILLATION_FIXED_POINT": 1,
+  "QUARTIC": 13,
+  "TRIVIAL_ZERO_SEED_INVARIANT": 1
+ },
+ "minkowski_quartic_conditions": [
+  {
+   "tail_Q": 9.01647838973084,
+   "tail_w": 0.37452545996154624,
+   "v0": 8.0,
+   "x0": 0.0
+  },
+  {
+   "tail_Q": 9.016467329105053,
+   "tail_w": 0.37452625332016626,
+   "v0": 8.0,
+   "x0": 0.01
+  },
+  {
+   "tail_Q": 9.000524162767716,
+   "tail_w": 0.3749406937853168,
+   "v0": 8.0,
+   "x0": 0.5
+  },
+  {
+   "tail_Q": 8.983217948760466,
+   "tail_w": 0.37486565773065805,
+   "v0": 8.0,
+   "x0": 1.0
+  },
+  {
+   "tail_Q": 9.269378609397453,
+   "tail_w": 0.37352485798126484,
+   "v0": 8.0,
+   "x0": 2.0
+  },
+  {
+   "tail_Q": 8.518510776152468,
+   "tail_w": 0.37697471105394037,
+   "v0": 5.0,
+   "x0": 3.0
+  },
+  {
+   "tail_Q": 10.849160722274068,
+   "tail_w": 0.36652794987350024,
+   "v0": 8.0,
+   "x0": 3.0
+  },
+  {
+   "tail_Q": 18.298093074769742,
+   "tail_w": 0.34902749104933123,
+   "v0": 0.0,
+   "x0": 5.0
+  },
+  {
+   "tail_Q": 18.30898308981857,
+   "tail_w": 0.3487184548051405,
+   "v0": 0.5,
+   "x0": 5.0
+  },
+  {
+   "tail_Q": 18.331974769335694,
+   "tail_w": 0.3486763683573624,
+   "v0": 1.0,
+   "x0": 5.0
+  },
+  {
+   "tail_Q": 18.474718202491914,
+   "tail_w": 0.34830690001234854,
+   "v0": 2.372,
+   "x0": 5.0
+  },
+  {
+   "tail_Q": 19.05872028472609,
+   "tail_w": 0.3469686354451496,
+   "v0": 5.0,
+   "x0": 5.0
+  },
+  {
+   "tail_Q": 20.172903291124747,
+   "tail_w": 0.34537766170128137,
+   "v0": 8.0,
+   "x0": 5.0
+  }
+ ],
+ "module": "S9 negative result analysis",
+ "n_minkowski_quartic": 13,
+ "schema": "ptum.qfa/v1.0",
+ "summary": "Yuksek olcekte quartik aktivasyon GOZUKMEZ. Iki bagimsiz analitik neden vardir: (i) esikte 3H_c/(2mu)=4.29 > 1 -> salinim yok; (ii) dogal IC tam olarak e=1 ve R4=1/2 sinirinda kalir. Sayisal tarama ikisini de dogrular. Model denklemleri mekanizmayi destekler (dusuk olcek kontrolu), dolayisiyla bu bir 'mekanizma yok' sonucu DEGILDIR.",
+ "window_boundary": [
+  {
+   "V0_GeV4": 1e+56,
+   "exact_zero_seed_quartic": false,
+   "log10_V0": 56.0,
+   "min_v0_any_x0": 0.0,
+   "min_x0_any_v0": 0.0,
+   "n_quartic": 13
+  },
+  {
+   "V0_GeV4": 1e+58,
+   "exact_zero_seed_quartic": false,
+   "log10_V0": 58.0,
+   "min_v0_any_x0": 0.0,
+   "min_x0_any_v0": 2.0,
+   "n_quartic": 8
+  },
+  {
+   "V0_GeV4": 1e+59,
+   "exact_zero_seed_quartic": false,
+   "log10_V0": 59.0,
+   "min_v0_any_x0": 0.0,
+   "min_x0_any_v0": 5.0,
+   "n_quartic": 6
+  },
+  {
+   "V0_GeV4": 1e+60,
+   "exact_zero_seed_quartic": false,
+   "log10_V0": 60.0,
+   "min_v0_any_x0": null,
+   "min_x0_any_v0": null,
+   "n_quartic": 0
+  },
+  {
+   "V0_GeV4": 1e+62,
+   "exact_zero_seed_quartic": false,
+   "log10_V0": 62.0,
+   "min_v0_any_x0": null,
+   "min_x0_any_v0": null,
+   "n_quartic": 0
+  },
+  {
+   "V0_GeV4": 1e+63,
+   "exact_zero_seed_quartic": false,
+   "log10_V0": 63.0,
+   "min_v0_any_x0": null,
+   "min_x0_any_v0": null,
+   "n_quartic": 0
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "exact_zero_seed_quartic": false,
+   "log10_V0": 64.0,
+   "min_v0_any_x0": null,
+   "min_x0_any_v0": null,
+   "n_quartic": 0
+  }
+ ]
+}

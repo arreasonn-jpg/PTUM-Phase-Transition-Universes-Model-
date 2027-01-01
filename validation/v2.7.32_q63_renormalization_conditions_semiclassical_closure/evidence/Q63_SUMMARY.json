@@ -1,0 +1,461 @@
+{
+  "anahtar_sayilar": {
+    "Q61_benzeri_ussu": 0.6225087424730033,
+    "Q61_ussu_yeniden_uretim": 1.7943307602844807,
+    "c2_psi2_analitik": 0.0017140519492974409,
+    "c2_psi2_olculen": 0.0017101258354630569,
+    "c4_analitik": 0.00011598656783408137,
+    "c4_olculen": 0.00011606436839234985,
+    "cL_psi2_analitik": -67.60407735387898,
+    "cL_psi2_fit": -65.43570355953904,
+    "cL_rho_fit": -97131.60765264866,
+    "geri_tepme_sema_yayilimi": 2090180.5010392494,
+    "korunum_Lambda_egimi": 0.007714569696684473,
+    "korunum_fd_belirsizlik": 1.5418293681030562,
+    "korunum_residual_h01": 2.7418090899117065,
+    "korunum_residual_richardson": 1.19997972180865,
+    "lambda2_katsayi_orani_B0": 1.000009014862955,
+    "mertebe_egimleri_8192": {
+      "o4": 0.004596495897629284,
+      "o6": 0.004350817674563437,
+      "o8": 0.004382912316233953
+    },
+    "noktasal_1_over_r2_kanonik": 0.0034281038985948817,
+    "noktasal_1_over_r2_medyan": 4.1779264226141e-05,
+    "noktasal_1_over_r2_yayilim": 0.1804550862900226,
+    "noktasal_dinamik_aralik": 0.9459189996363953,
+    "noktasal_log_medyan": -6578.820328830225,
+    "noktasal_log_yayilim": 45119.706713240725,
+    "ren8_rho": 0.44140625,
+    "ren8_rho_Q62": 0.4414673,
+    "sema_yayilimi_psi2": 1628468.7372759297,
+    "sema_yayilimi_rho": 1520054.0896704693,
+    "ussu_her_iki_duzeltme": -0.0020524900899487287
+  },
+  "branch": "arena/df1d29e2-ptum-phase-transition-universe",
+  "checks": [
+    {
+      "desc": "Provenance kaydi (git head + dal) mevcut",
+      "detail": "c1e1826fcbd9 / arena/df1d29e2-ptum-phase-transition-universe",
+      "id": "Q63_C01",
+      "passed": true
+    },
+    {
+      "desc": "main.tex degismedi (sha256 prefix 0d326d5ed388a3bd)",
+      "detail": "0d326d5ed388a3bd536a5f8d9d88607e",
+      "id": "Q63_C02",
+      "passed": true
+    },
+    {
+      "desc": "Q62 paketi manifesti tam dogrulandi",
+      "detail": "{\"paket\": \"v2.7.31_q62_covariant_hadamard_uv_closure\", \"ok\": 32, \"uyusmazlik\": 0, \"eksik\": 0}",
+      "id": "Q63_C03",
+      "passed": true
+    },
+    {
+      "desc": "Tum onceki paketlerde uyusmazlik/eksik yok",
+      "detail": "ok=143 uyusmazlik=0 eksik=0 paket=5",
+      "id": "Q63_C04",
+      "passed": true
+    },
+    {
+      "desc": "Motor onceki hicbir motoru import etmiyor",
+      "detail": "[]",
+      "id": "Q63_C05",
+      "passed": true
+    },
+    {
+      "desc": "Q62 sozlesmesi 12 anahtarla donduruldu",
+      "detail": "anahtar=13",
+      "id": "Q63_C06",
+      "passed": true
+    },
+    {
+      "desc": "Arka plan Q62 ile ayni (h_i, N_c, eta_c)",
+      "detail": "h_i=15.939735659010 N_c=60.327343 eta_c=0.06278427",
+      "id": "Q63_C07",
+      "passed": true
+    },
+    {
+      "desc": "eta(N) monoton ve jetler sonlu",
+      "detail": "eta(0.5)=0.024686 eta(1.5)=0.048752",
+      "id": "Q63_C08",
+      "passed": true
+    },
+    {
+      "desc": "W-serisi (mertebe 8) frekans denklemini sagliyor",
+      "detail": "1.236e-16",
+      "id": "Q63_C09",
+      "passed": true
+    },
+    {
+      "desc": "Mod cozumleri Wronskiyen kosulunu koruyor (uniter adim)",
+      "detail": "max|u u'* - u' u* - i| = 4.228e-18",
+      "id": "Q63_C10",
+      "passed": true
+    },
+    {
+      "desc": "rho ciplak UV katsayisi c4 = 1/(16 pi^2) ile uyumlu",
+      "detail": "Lam=8192: 0.00011606 (analitik 0.00011599, rel 6.71e-04)",
+      "id": "Q63_C11",
+      "passed": true
+    },
+    {
+      "desc": "psi2 ciplak UV katsayisi c2 = 1/(8 pi^2) ile uyumlu",
+      "detail": "Lam=8192: 0.00171013 (analitik 0.00171405, rel 2.29e-03)",
+      "id": "Q63_C12",
+      "passed": true
+    },
+    {
+      "desc": "Mertebe-8 renormalize rho Q62 yakinsak degerine yakin",
+      "detail": "benim=0.441406 Q62=0.441467 rel=1.38e-04",
+      "id": "Q63_C13",
+      "passed": true
+    },
+    {
+      "desc": "Mertebe-8 ussu kucuk ve mertebe-4 ile %5 icinde ortusuyor",
+      "detail": "e8=4.3829e-03 ren4/ren8-1=0.0274",
+      "id": "Q63_C14",
+      "passed": true
+    },
+    {
+      "desc": "B0 kusuru UV'de hizla sonuyor (adiyabatik/Hadamard durum)",
+      "detail": "egim=-5.9370",
+      "id": "Q63_C15",
+      "passed": true
+    },
+    {
+      "desc": "Q61 benzeri konfigurasyonda us pozitif (cozunurluk artefakti)",
+      "detail": "ust_egim=0.6225",
+      "id": "Q63_C16",
+      "passed": true
+    },
+    {
+      "desc": "Hassasiyet duzeltmesi TEK BASINA ussu dusurmuyor (bulgu)",
+      "detail": "0.6225 -> 0.6225 (degisim yok)",
+      "id": "Q63_C17",
+      "passed": true
+    },
+    {
+      "desc": "Faz cozunurlugu duzeltmesi tek basina ussu sifirliyor",
+      "detail": "0.6225 -> -0.0023",
+      "id": "Q63_C18",
+      "passed": true
+    },
+    {
+      "desc": "Iki duzeltme birlikte |us| <= 0.15 (artefakt elendi)",
+      "detail": "ust_egim=-0.0021",
+      "id": "Q63_C19",
+      "passed": true
+    },
+    {
+      "desc": "Q61 motorunun kopyasi 1.7943 ussunu yeniden uretti",
+      "detail": "kopya=1.794331 Q61=1.794331",
+      "id": "Q63_C20",
+      "passed": true
+    },
+    {
+      "desc": "Kanonik girdi denetimi 10 girdiyi kapsiyor",
+      "detail": "girdi=10",
+      "id": "Q63_C21",
+      "passed": true
+    },
+    {
+      "desc": "mu_R psi sektoru icin kanonik kaynakta TANIMSIZ",
+      "detail": "mu_R gecen main.tex satirlari: [300, 316, 319, 326, 338, 339]",
+      "id": "Q63_C22",
+      "passed": true
+    },
+    {
+      "desc": "Kanonik kosullar sonlu parcalari tek basina sabitlemiyor",
+      "detail": "tanimsiz/kapsam-disi girdi=3",
+      "id": "Q63_C23",
+      "passed": true
+    },
+    {
+      "desc": "Logaritmik katsayi psi2 analitik ongoru ile uyumlu (rel < 0.25)",
+      "detail": "fit=-65.43570 analitik=-67.60408 rel=0.0321",
+      "id": "Q63_C24",
+      "passed": true
+    },
+    {
+      "desc": "cL(psi2) alt-kume secimine karsi kararli (spread < 5%)",
+      "detail": "spread=['-65.43570', '-66.74114', '-67.25356']",
+      "id": "Q63_C25",
+      "passed": true
+    },
+    {
+      "desc": "cL(rho) sifirdan farkli ve isaret kararli",
+      "detail": "cL_rho=['-97131.6077', '-98193.7092', '-98593.3772']",
+      "id": "Q63_C26",
+      "passed": true
+    },
+    {
+      "desc": "Log katsayilari fit artiklari kucuk (< 1e-2)",
+      "detail": "psi2=3.08e-03 rho=1.89e-06",
+      "id": "Q63_C27",
+      "passed": true
+    },
+    {
+      "desc": "Sema aileleri farki as-subtracted psi2'den buyuk",
+      "detail": "Delta=452.0138 rel=1.628e+06",
+      "id": "Q63_C28",
+      "passed": true
+    },
+    {
+      "desc": "Sema aileleri farki as-subtracted rho'dan buyuk",
+      "detail": "Delta=670961.3755 rel=1.520e+06",
+      "id": "Q63_C29",
+      "passed": true
+    },
+    {
+      "desc": "Ayirma-mertebe ailesi (6 vs 8) rho icin yakinsak (<1%)",
+      "detail": "rel=1.244e-03",
+      "id": "Q63_C30",
+      "passed": true
+    },
+    {
+      "desc": "Noktasal ayirma normalizasyonu ciplak integrallerle ayni (r->0)",
+      "detail": "psi2=1.1e-16 rho=2.2e-16 p=2.2e-16",
+      "id": "Q63_C31",
+      "passed": true
+    },
+    {
+      "desc": "Noktasal ayirma icin dinamik aralik yetersiz (faktor < 10)",
+      "detail": "Lambda*r_min=20.0 dinamik aralik=0.95 (Lambda/Hcal=94.6)",
+      "id": "Q63_C32",
+      "passed": true
+    },
+    {
+      "desc": "Yerel Hadamard katsayilari bu dinamik aralikta KARARSIZ (yayilim > deger)",
+      "detail": "1/r^2: 4.178e-05 +- 1.805e-01 ; log: -6.579e+03 +- 4.512e+04",
+      "id": "Q63_C33",
+      "passed": true
+    },
+    {
+      "desc": "D(r)=G(r)-G(0) regulator BAGIMSIZ DEGIL (pencere osilasyonu kanitlandi)",
+      "detail": "max rel sapma=8.262e-01 (bagimsizlik icin <0.05 gerekir)",
+      "id": "Q63_C34",
+      "passed": true
+    },
+    {
+      "desc": "rho kanalinda da regulator bagimsizligi saglanmiyor",
+      "detail": "max rel sapma=9.584e-01",
+      "id": "Q63_C35",
+      "passed": true
+    },
+    {
+      "desc": "Kosidans noktasinda Lambda^2 katsayisi kanonik (Hadamard kosulu)",
+      "detail": "olculen=1.714067e-03 analitik=1.714052e-03 oran=1.0000",
+      "id": "Q63_C36",
+      "passed": true
+    },
+    {
+      "desc": "Iki Hadamard ailesi arasindaki fark sonlu (iraksama yok)",
+      "detail": "B0=2.775711e-04 B2=2.775711e-04 B5=2.341918e-05",
+      "id": "Q63_C38",
+      "passed": true
+    },
+    {
+      "desc": "Hadamard durumda olculen Lambda^2 katsayi analitik degerle uyumlu",
+      "detail": "B0 orani=1.0000",
+      "id": "Q63_C39",
+      "passed": true
+    },
+    {
+      "desc": "Hadamard olmayan durum (B4) Lambda^2 katsayisini bozuyor",
+      "detail": "B4 orani=0.4982 (B0 1.0000)",
+      "id": "Q63_C40",
+      "passed": true
+    },
+    {
+      "desc": "ren8 gozlenebilirleri sonlu (rho, p, psi2)",
+      "detail": "rho=['0.3391', '-1.0687', '-0.1335', '0.4401', '0.4205', '0.1156', '-0.1672']",
+      "id": "Q63_C41",
+      "passed": true
+    },
+    {
+      "desc": "Gozlenebilirler N'e bagimli (saf vakum degil)",
+      "detail": "goreli degisim rho=3.428 p=8.750 psi2=5.228",
+      "id": "Q63_C42",
+      "passed": true
+    },
+    {
+      "desc": "Residual bu cozunurlukte FD belirsizliginden AYRILAMIYOR (bulgu)",
+      "detail": "R(Richardson)=1.2000e+00 FD belirsizlik=1.54e+00 (128%) -> olculemedi",
+      "id": "Q63_C43",
+      "passed": true
+    },
+    {
+      "desc": "Mertebe-4 truncation baskin: |R4| >= 10 |R8| (kaynak teshisi)",
+      "detail": "|R4|=1.1818e+02 |R6|=6.7612e-01 |R8|=1.2000e+00",
+      "id": "Q63_C44",
+      "passed": true
+    },
+    {
+      "desc": "Lambda olceklemesi bu cozunurlukte ayirt edilemiyor (egim ~ 0)",
+      "detail": "2.7126e+00 -> 2.7418e+00 (egim 0.008)",
+      "id": "Q63_C45",
+      "passed": true
+    },
+    {
+      "desc": "Order-4 -> order-6 dususu iki mertebeden buyuk (truncation kaniti)",
+      "detail": "|R4|/|R6|=174.8",
+      "id": "Q63_C46",
+      "passed": true
+    },
+    {
+      "desc": "Phi kuantum kaynagi sema aileleri arasinda buyuk degisiyor",
+      "detail": "max/min = 2.090e+06",
+      "id": "Q63_C47",
+      "passed": true
+    },
+    {
+      "desc": "Kaynak, klasik olcege gore hesaplanabilir buyuklukte degil (sema baskin)",
+      "detail": "kaynak/Hcal^2 = 7.013e-17 (sema yayilimi 2.09e+06)",
+      "id": "Q63_C48",
+      "passed": true
+    },
+    {
+      "desc": "Geri tepme kapanisi icin kaynak sema-bagimsiz olmali (kosul saglanmiyor)",
+      "detail": "sema yayilimi=2.090e+06",
+      "id": "Q63_C49",
+      "passed": true
+    },
+    {
+      "desc": "Kapanis matrisi 9 satir ve izinli degerlerden olusuyor",
+      "detail": "satir=9 degerler=['KAPANDI', 'KISMI', 'KOSULLU_KAPANDI', 'KURULMADI']",
+      "id": "Q63_C50",
+      "passed": true
+    },
+    {
+      "desc": "Genel karar izinli kumeden",
+      "detail": "PARTIALLY_CLOSED",
+      "id": "Q63_C51",
+      "passed": true
+    },
+    {
+      "desc": "Q62 sonucu zorla korunmadi (Q63 farkli karar verebilir)",
+      "detail": "Q63=PARTIALLY_CLOSED Q62=CONDITIONALLY_CLOSED",
+      "id": "Q63_C52",
+      "passed": true
+    },
+    {
+      "desc": "Yasak iddialarin hicbiri yapilmadi",
+      "detail": "{\"noktasal_ayirma_tam_yapildi\": false, \"T_munu_noktasal_ayrimi_yapildi\": false, \"korunum_dogrulandi\": false, \"geri_teprme_kapandi\": false, \"benchmark_kanonik_sayildi\": false, \"Q62_sonucu_zorla_korundu\": false, \"sema_bagimsiz_deger_iddiasi\": false}",
+      "id": "Q63_C53",
+      "passed": true
+    },
+    {
+      "desc": "Tum kaynak dosyalar ASCII",
+      "detail": "dosya=2",
+      "id": "Q63_C54",
+      "passed": true
+    },
+    {
+      "desc": "main.tex hala degismedi",
+      "detail": "0d326d5ed388a3bd",
+      "id": "Q63_C55",
+      "passed": true
+    },
+    {
+      "desc": "Manifest en son yazildi ve motor dosyasini iceriyor",
+      "detail": "count=34",
+      "id": "Q63_C56",
+      "passed": true
+    }
+  ],
+  "checks_failed": 0,
+  "checks_passed": 55,
+  "checks_total": 55,
+  "failed_ids": [],
+  "genel_karar": "PARTIALLY_CLOSED",
+  "gerekce": "UV yakinsamasi ve mertebe-8 adiyabatik renormalizasyon kapaniyor; ancak (i) psi sektorunun renormalizasyon olcegi kanonik kaynakta tanimli olmadigi icin sonlu degerler ve Phi kaynagi sema-bagimli, (ii) noktasal ayirmada sigma->0 limiti kurulamadi, (iii) korunum residuali bu cozunurlukte olculemedi. Bu nedenle ne CANONICALLY_CLOSED ne de CONDITIONALLY_CLOSED (Q62) ilan edilebilir; sonuc PARTIALLY_CLOSED.",
+  "git_head": "c1e1826fcbd97d40b948e0cde9c8c6a07b04184d",
+  "kampanya": "Q63 fiziksel renormalizasyon kosullari, noktasal ayirma ve yari-klasik geri tepme kapanisi",
+  "kapanis_matrisi": [
+    {
+      "deger": "KOSULLU_KAPANDI",
+      "gerekce": "Kanonik kaynaklar psi sektorunun mu_R ve ayirma mertebesini sabitlemez (K07 KAPSAM_DISI, K06/K08 TANIMSIZ); Dal B izlendi, R1/R2/R3 aileleri tanimlandi.",
+      "kanit": "Q63_CANONICAL_CONDITIONS.json, Q63_SCHEME_FAMILIES.json",
+      "konu": "kanonik renormalizasyon kosullari",
+      "no": 1
+    },
+    {
+      "deger": "KISMI",
+      "gerekce": "Kosidans noktasi normalizasyonu birebir tutarli ve kosidans Lambda^2 katsayisi kanonik 1/(8 pi^2 a^2) ile uyusuyor. Ancak sigma->0 limiti kurulamadi (Lambda/Hcal=95 oraninda dinamik aralik faktor 0.95; yerel katsayilar kararsiz). T_munu icin tam parametrix (Delta^{1/2}, V) kurulmadi: TAM noktasal ayirma YOK.",
+      "kanit": "Q63_POINT_SPLIT.json",
+      "konu": "tam noktasal ayirma",
+      "no": 2
+    },
+    {
+      "deger": "KISMI",
+      "gerekce": "Kosidans noktasindaki Lambda^2 katsayisi iki yontemde de kanonik 1/(8 pi^2 a^2) degerini veriyor (Hadamard kosulu). Ancak r-uzayinda log katsayi kararsiz oldugu icin adiyabatik cL ile MUTLAK karsilastirma yapilamadi; rho kanalinda yalniz regulator testi var. Iki yontemin mutlak sonlu parcalari karsilastirilmadi.",
+      "kanit": "Q63_POINT_SPLIT.json, Q63_SCHEME_FAMILIES.json",
+      "konu": "adiyabatik / noktasal karsilastirma",
+      "no": 3
+    },
+    {
+      "deger": "KOSULLU_KAPANDI",
+      "gerekce": "Deger sonlu ve UV yakinsak, ancak mu_R ailesi arasinda degisim degerin kendisinden buyuk: sayisal deger sema kosuluna bagli.",
+      "kanit": "Q63_SCHEME_FAMILIES.json",
+      "konu": "<psi^2>_ren",
+      "no": 4
+    },
+    {
+      "deger": "KOSULLU_KAPANDI",
+      "gerekce": "Mertebe ailesi (6 vs 8) yakinsak, mu_R ailesi degil; deger sema kosuluna bagli.",
+      "kanit": "Q63_SCHEME_FAMILIES.json, Q63_OBSERVABLES.json",
+      "konu": "rho_ren",
+      "no": 5
+    },
+    {
+      "deger": "KISMI",
+      "gerekce": "Adiyabatik mertebe-8 ile hesaplandi ve N'e bagimli bulundu; noktasal ayirma ile bagimsiz dogrulamasi yok (kappa^4 / uzaysal turev kanali kurulmadi).",
+      "kanit": "Q63_OBSERVABLES.json",
+      "konu": "p_ren",
+      "no": 6
+    },
+    {
+      "deger": "KAPANDI",
+      "gerekce": "Ciplak us 4.00 (c4 analitik ile uyusur); cikarilmis ussu (mertebe 8, Lambda=8192) 0.0044; mertebe-4 ve mertebe-8 degerleri %2.7 icinde ortusur; Lambda merdiveni 2048/4096/8192 ile yakinsama; Q62 referans degeri bagimsiz yeniden uretildi (rel 1.4e-4).",
+      "kanit": "Q63_CORE_VERIFICATION.json, Q63_Q61_EXPONENT_STUDY.json",
+      "konu": "UV yakinsamasi",
+      "no": 7
+    },
+    {
+      "deger": "KISMI",
+      "gerekce": "Order-4 truncation baskin (abs(R4)/abs(R6) ~ 175); order-8 residuali bu cozunurlukte FD belirsizliginden ayrilamiyor ve Lambda olceklemesi ayirt edilemiyor: residual OLCULEMEDI. En olasi kaynak sonlu-mertebe kovaryant olmayan cikarmadir (teshis, kanit degil). Korunum KAPANMADI; Phi degisimi terimi hesaplanmadi.",
+      "kanit": "Q63_CONSERVATION.json",
+      "konu": "kovaryant korunum",
+      "no": 8
+    },
+    {
+      "deger": "KURULMADI",
+      "gerekce": "Kaynak <psi^2>_ren ile dogru orantili; sema aileleri arasindaki yayilim kaynagin kendisinden buyuk. Geri tepme kanonik olarak tanimli degil; 'kucuk oldugu icin ihmal' argumani kullanilmadi.",
+      "kanit": "Q63_BACKREACTION.json",
+      "konu": "Phi kuantum kaynagi ve yari-klasik geri tepme",
+      "no": 9
+    }
+  ],
+  "kosullar": [
+    "psi sektoru icin mu_R kanonik kaynakta tanimsiz (K07); R1/R2/R3 aileleri arasindaki fark as-subtracted degeri baskin kil minor",
+    "T_munu noktasal ayrimi icin tam parametrix (Delta^{1/2}, V ust mertebe) kurulmadi",
+    "korunum residualinin Phi degisimi bileseni hesaplanmadi",
+    "Hadamard olmayan durumlarda standart renormalize T_munu tanimli degildir"
+  ],
+  "main_tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+  "manifest_count": 34,
+  "q62_referans_commit": "c1e1826",
+  "runtime_s": 0.0,
+  "schema": "ptum.q63/v1.0",
+  "yasak_iddialar": {
+    "Q62_sonucu_zorla_korundu": false,
+    "T_munu_noktasal_ayrimi_yapildi": false,
+    "benchmark_kanonik_sayildi": false,
+    "geri_teprme_kapandi": false,
+    "korunum_dogrulandi": false,
+    "noktasal_ayirma_tam_yapildi": false,
+    "sema_bagimsiz_deger_iddiasi": false
+  }
+}

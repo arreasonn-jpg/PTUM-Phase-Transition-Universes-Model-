@@ -1,0 +1,867 @@
+{
+ "finite_time_nk_all_modes": [
+  {
+   "kc": 0.001,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545951748557046,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07612093198456137,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07620109430764277,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.0013106900423660772,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545951214668192,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07612092954385362,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07620109326090872,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.0017179083871575877,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545950297496053,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.0761209253509413,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.0762010914627155,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.002251645416744618,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545948721878341,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07612091814790208,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.0762010883735843,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.002951209226666387,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545946015111461,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07612090577374056,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.0762010830667399,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.003868120546330521,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545941365133935,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07612088451606472,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07620107395006737,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.005069907082747045,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545933376898542,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.0761208479973251,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07620105828845919,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.006645076729077792,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.0754591965384196,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07612078526147603,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07620103138325114,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.008709635899560805,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545896078887965,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07612067748703473,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07620098516256858,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.011415633046188459,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545855579276767,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.0761204923404181,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07620090575967035,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.014962356560944336,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545786004655014,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07612017427549253,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07620076935276551,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.019611011754760474,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545666481828772,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07611962786908923,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07620053501819962,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.025703957827688646,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545461152563113,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07611868919294622,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07620013245288348,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.03368992157414908,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07545108415695509,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.0761170766333273,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.0761994408825505,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.044157044735331254,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07544502446072192,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07611430640363318,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07619825282807516,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.05787619883491209,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07543461445773932,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07610954740280727,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07619621185932757,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.0758577575029184,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07541673102630518,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07610137187537398,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07619270566199816,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.09942600739529568,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07538600892945334,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07608732706822689,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07618668233619895,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.13031667784523,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07533323118160047,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07606319937623289,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.0761763348142899,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.17080477200597077,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07524256384590874,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07602175021179364,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07615855871961603,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.223872113856834,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07508680566948268,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07595054434456276,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.0761280210174849,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.293426950395597,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07481922739183201,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07582821918803204,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07607556004286932,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.38459178204535355,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07435955242443472,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07561807577566754,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07598543689457873,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.5040806191026695,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07356987294257653,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07525706864506063,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.0758306135822533,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.6606934480075964,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.07221327593752606,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07463689146756733,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07556464131548192,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 0.8659643233600653,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.06988276656455703,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07357148389282789,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07510772532764405,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 1.1350108156723155,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.06587916496638413,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.07174121128444175,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07432278551991096,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 1.487647374079503,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.0590013442020454,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.06859697061971042,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07297433084079244,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 1.9498445997580454,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.04718587822562133,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.06319545321052654,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.07065780923783284,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 2.55564190106414,
+   "tau20": {
+    "n_k": null,
+    "omega2": -0.026887990126547183,
+    "adiabaticity": Infinity
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.053916141149911785,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.06667823734707679,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 3.3496543915782793,
+   "tau20": {
+    "n_k": 0.028387889206363568,
+    "omega2": 0.00798192208043845,
+    "adiabaticity": 3.9140006097805764
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.03797513313392913,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.05984169741865038,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 4.390358656409447,
+   "tau20": {
+    "n_k": 0.0008407026817340325,
+    "omega2": 0.06788523672026762,
+    "adiabaticity": 0.2525518335829703
+   },
+   "tau40": {
+    "n_k": null,
+    "omega2": -0.010589941763526317,
+    "adiabaticity": Infinity
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.04809714813646896,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 5.754399373371572,
+   "tau20": {
+    "n_k": 0.0006348435538336663,
+    "omega2": 0.17079364335857045,
+    "adiabaticity": 0.10407286372260093
+   },
+   "tau40": {
+    "n_k": 0.00018344148403029459,
+    "omega2": 0.03645530817560447,
+    "adiabaticity": 0.21828170155051563
+   },
+   "tau80": {
+    "n_k": null,
+    "omega2": -0.02792108842122381,
+    "adiabaticity": Infinity
+   }
+  },
+  {
+   "kc": 7.542233958475714,
+   "tau20": {
+    "n_k": 0.0004371006221456268,
+    "omega2": 0.3475808582315347,
+    "adiabaticity": 0.05998266429143946
+   },
+   "tau40": {
+    "n_k": 0.0001920530617365632,
+    "omega2": 0.11727473762196235,
+    "adiabaticity": 0.0668838953101083
+   },
+   "tau80": {
+    "n_k": 0.015655619606715934,
+    "omega2": 0.006739533783388221,
+    "adiabaticity": 1.2573927529013627
+   }
+  },
+  {
+   "kc": 9.885530946569391,
+   "tau20": {
+    "n_k": 0.00026421704093761476,
+    "omega2": 0.6512850974040293,
+    "adiabaticity": 0.03955075855002978
+   },
+   "tau40": {
+    "n_k": 0.00014917413469748897,
+    "omega2": 0.2561151133131508,
+    "adiabaticity": 0.03618866995764382
+   },
+   "tau80": {
+    "n_k": 6.596281337256697e-05,
+    "omega2": 0.0662833073727915,
+    "adiabaticity": 0.06850270298764968
+   }
+  },
+  {
+   "kc": 12.95686697517019,
+   "tau20": {
+    "n_k": 0.00015559432175546285,
+    "omega2": 1.1730211570937714,
+    "adiabaticity": 0.027851338024725676
+   },
+   "tau40": {
+    "n_k": 9.006533638599894e-05,
+    "omega2": 0.4946301591891538,
+    "adiabaticity": 0.02338207466208039
+   },
+   "tau80": {
+    "n_k": 5.376222981900925e-05,
+    "omega2": 0.16857405542503973,
+    "adiabaticity": 0.02863777700634908
+   }
+  },
+  {
+   "kc": 16.98243652461746,
+   "tau20": {
+    "n_k": 9.094214610238137e-05,
+    "omega2": 2.069315909917339,
+    "adiabaticity": 0.020310246328612603
+   },
+   "tau40": {
+    "n_k": 5.293243851105456e-05,
+    "omega2": 0.9043771569628198,
+    "adiabaticity": 0.016335639713346364
+   },
+   "tau80": {
+    "n_k": 3.606105449635066e-05,
+    "omega2": 0.3443001894326222,
+    "adiabaticity": 0.01672528576441439
+   }
+  },
+  {
+   "kc": 22.258710447930053,
+   "tau20": {
+    "n_k": 5.302419554398872e-05,
+    "omega2": 3.6090681831582714,
+    "adiabaticity": 0.015100428099427415
+   },
+   "tau40": {
+    "n_k": 3.089958383099832e-05,
+    "omega2": 1.608284961050837,
+    "adiabaticity": 0.011870853211252967
+   },
+   "tau80": {
+    "n_k": 2.1603995801027642e-05,
+    "omega2": 0.6461815888870243,
+    "adiabaticity": 0.011124690443061797
+   }
+  },
+  {
+   "kc": 29.174270140011657,
+   "tau20": {
+    "n_k": 3.088794935603618e-05,
+    "omega2": 6.254221527503828,
+    "adiabaticity": 0.011350643376758231
+   },
+   "tau40": {
+    "n_k": 1.8001908992670813e-05,
+    "omega2": 2.817534081479321,
+    "adiabaticity": 0.00881080922581237
+   },
+   "tau80": {
+    "n_k": 1.2677661690702948e-05,
+    "omega2": 1.1647861769366106,
+    "adiabaticity": 0.007875999836479963
+   }
+  },
+  {
+   "kc": 38.2384253658113,
+   "tau20": {
+    "n_k": 1.7986306035413218e-05,
+    "omega2": 10.798352643073041,
+    "adiabaticity": 0.00858572274114035
+   },
+   "tau40": {
+    "n_k": 1.0481507112304e-05,
+    "omega2": 4.894913287626366,
+    "adiabaticity": 0.006617029603028711
+   },
+   "tau80": {
+    "n_k": 7.398660392224528e-06,
+    "omega2": 2.05570134836541,
+    "adiabaticity": 0.005761919662172134
+   }
+  },
+  {
+   "kc": 50.11872336272722,
+   "tau20": {
+    "n_k": 1.0471720779766734e-05,
+    "omega2": 18.604753598853097,
+    "adiabaticity": 0.006517859816555746
+   },
+   "tau40": {
+    "n_k": 6.101686477172978e-06,
+    "omega2": 8.463660449173117,
+    "adiabaticity": 0.005002779577846879
+   },
+   "tau80": {
+    "n_k": 4.310624295841094e-06,
+    "omega2": 3.5862119936088694,
+    "adiabaticity": 0.00429204336406364
+   }
+  }
+ ],
+ "n_modes_nk_defined_tau80": 8,
+ "long_subset": {
+  "0.001": {
+   "n_table": {
+    "20.0": {
+     "n_k": null,
+     "omega2": -0.07545951748557046,
+     "adiabaticity": Infinity
+    },
+    "40.0": {
+     "n_k": null,
+     "omega2": -0.07612093198456137,
+     "adiabaticity": Infinity
+    },
+    "80.0": {
+     "n_k": null,
+     "omega2": -0.07620109430764277,
+     "adiabaticity": Infinity
+    },
+    "160.0": {
+     "n_k": null,
+     "omega2": -0.07624756905754174,
+     "adiabaticity": Infinity
+    },
+    "320.0": {
+     "n_k": null,
+     "omega2": -0.07626155176205446,
+     "adiabaticity": Infinity
+    }
+   },
+   "omega2_at_320": -0.07626155176205446
+  },
+  "0.6606934480075964": {
+   "n_table": {
+    "20.0": {
+     "n_k": null,
+     "omega2": -0.07221327593752606,
+     "adiabaticity": Infinity
+    },
+    "40.0": {
+     "n_k": null,
+     "omega2": -0.07463689146756733,
+     "adiabaticity": Infinity
+    },
+    "80.0": {
+     "n_k": null,
+     "omega2": -0.07556464131548192,
+     "adiabaticity": Infinity
+    },
+    "160.0": {
+     "n_k": null,
+     "omega2": -0.07598455773686248,
+     "adiabaticity": Infinity
+    },
+    "320.0": {
+     "n_k": null,
+     "omega2": -0.07615498960920873,
+     "adiabaticity": Infinity
+    }
+   },
+   "omega2_at_320": -0.07615498960920873
+  },
+  "7.542233958475714": {
+   "n_table": {
+    "20.0": {
+     "n_k": 0.0004371006221456268,
+     "omega2": 0.3475808582315347,
+     "adiabaticity": 0.05998266429143946
+    },
+    "40.0": {
+     "n_k": 0.0001920530617365632,
+     "omega2": 0.11727473762196235,
+     "adiabaticity": 0.0668838953101083
+    },
+    "80.0": {
+     "n_k": 0.015655619607389433,
+     "omega2": 0.006739533783388221,
+     "adiabaticity": 1.2573927529013627
+    },
+    "160.0": {
+     "n_k": null,
+     "omega2": -0.041972729594338835,
+     "adiabaticity": Infinity
+    },
+    "320.0": {
+     "n_k": null,
+     "omega2": -0.06237469445033054,
+     "adiabaticity": Infinity
+    }
+   },
+   "omega2_at_320": -0.06237469445033054
+  },
+  "50.11872336272722": {
+   "n_table": {
+    "20.0": {
+     "n_k": 1.0471720779766734e-05,
+     "omega2": 18.604753598853097,
+     "adiabaticity": 0.006517859816555746
+    },
+    "40.0": {
+     "n_k": 6.101686477172978e-06,
+     "omega2": 8.463660449173117,
+     "adiabaticity": 0.005002779577846879
+    },
+    "80.0": {
+     "n_k": 4.310624295626513e-06,
+     "omega2": 3.5862119936088694,
+     "adiabaticity": 0.00429204336406364
+    },
+    "160.0": {
+     "n_k": 2.649261684171733e-06,
+     "omega2": 1.4372280764186227,
+     "adiabaticity": 0.0035155727513172643
+    },
+    "320.0": {
+     "n_k": 1.6978700087140822e-06,
+     "omega2": 0.5369410383204123,
+     "adiabaticity": 0.0032087497979065654
+    }
+   },
+   "omega2_at_320": 0.5369410383204123
+  }
+ },
+ "omega2_asymptotic": -0.07626319206728761,
+ "verdict_asymptotic_beta": "NOT COMPUTABLE (omega2_tau -> -(mpsi/H*)^2 < 0 for every fixed comoving k; no out-basis)"
+}

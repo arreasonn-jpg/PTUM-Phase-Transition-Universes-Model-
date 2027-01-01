@@ -1,0 +1,214 @@
+{
+ "all_tokens_ok": true,
+ "entries": [
+  {
+   "id": "QFA-A01",
+   "kind": "psi_eom",
+   "line": 639,
+   "ok": true,
+   "text": "\\ddot\\psi+3H\\dot\\psi-\\mu^2\\psi+\\lambda_\\psi\\psi^3=0.",
+   "tokens": {
+    "\\ddot\\psi+3H\\dot\\psi-\\mu^2\\psi+\\lambda_\\psi\\psi^3=0": true
+   }
+  },
+  {
+   "id": "QFA-A02",
+   "kind": "activation_potential",
+   "line": 616,
+   "ok": true,
+   "text": "V_{\\rm act}(\\psi)=\\frac{1}{2}m_{\\rm eff}^2\\psi^2",
+   "tokens": {
+    "V_{\\rm act}(\\psi)": true
+   }
+  },
+  {
+   "id": "QFA-A03",
+   "kind": "mu2_and_lambda_sign",
+   "line": 618,
+   "ok": true,
+   "text": "m_{\\rm eff}^2<0,\\quad \\lambda_\\psi>0.",
+   "tokens": {
+    "\\lambda_\\psi>0": true,
+    "m_{\\rm eff}^2<0": true
+   }
+  },
+  {
+   "id": "QFA-A04",
+   "kind": "psi0_and_vmin",
+   "line": 624,
+   "ok": true,
+   "text": "\\psi_0^2=\\frac{\\mu^2}{\\lambda_\\psi},\\qquad",
+   "tokens": {
+    "\\psi_0^2=\\frac{\\mu^2}{\\lambda_\\psi}": true
+   }
+  },
+  {
+   "id": "QFA-A05",
+   "kind": "U_double_well",
+   "line": 632,
+   "ok": true,
+   "text": "U(\\psi)\\equiv V_{\\rm act}(\\psi)-V_{\\rm min}",
+   "tokens": {
+    "U(\\psi)\\equiv V_{\\rm act}(\\psi)-V_{\\rm min}": true
+   }
+  },
+  {
+   "id": "QFA-A06",
+   "kind": "minimum_expansion_mass",
+   "line": 659,
+   "ok": true,
+   "text": "m_{\\rm osc}^2=U''(\\pm\\psi_0)=2\\mu^2.",
+   "tokens": {
+    "m_{\\rm osc}^2=U''(\\pm\\psi_0)=2\\mu^2": true
+   }
+  },
+  {
+   "id": "QFA-A07",
+   "kind": "quartic_dominance_condition",
+   "line": 672,
+   "ok": true,
+   "text": "\\lambda_\\psi\\psi^4\\gg\\mu^2\\psi^2",
+   "tokens": {
+    "\\lambda_\\psi\\psi^4\\gg\\mu^2\\psi^2": true
+   }
+  },
+  {
+   "id": "QFA-A08",
+   "kind": "psi_gg_psi0",
+   "line": 674,
+   "ok": true,
+   "text": "|\\psi|\\gg\\psi_0",
+   "tokens": {
+    "|\\psi|\\gg\\psi_0": true
+   }
+  },
+  {
+   "id": "QFA-A09",
+   "kind": "virial_relation",
+   "line": 682,
+   "ok": true,
+   "text": "\\langle\\dot\\psi^2\\rangle=4\\langle U\\rangle,",
+   "tokens": {
+    "\\langle\\dot\\psi^2\\rangle=4\\langle U\\rangle": true
+   }
+  },
+  {
+   "id": "QFA-A10",
+   "kind": "w_definition",
+   "line": 693,
+   "ok": true,
+   "text": "w_\\psi&=\\frac{\\dot\\psi^2/2-U}{\\dot\\psi^2/2+U}.",
+   "tokens": {
+    "w_\\psi&=\\frac{\\dot\\psi^2/2-U}": true
+   }
+  },
+  {
+   "id": "QFA-A11",
+   "kind": "validity_conditions",
+   "line": 829,
+   "ok": true,
+   "text": "The quartic-fluid approximation requires all of the following:",
+   "tokens": {
+    "quartic-fluid approximation requires": true
+   }
+  },
+  {
+   "id": "QFA-A12",
+   "kind": "omega_gg_H_requirement",
+   "line": 834,
+   "ok": true,
+   "text": "      $\\omega\\gg H$;",
+   "tokens": {
+    "\\omega\\gg H": true
+   }
+  },
+  {
+   "id": "QFA-A13",
+   "kind": "benchmark_scales",
+   "line": 840,
+   "ok": true,
+   "text": "The quoted benchmark scales $|m_{\\rm eff}|\\sim10^{13}\\,\\mathrm{GeV}$,",
+   "tokens": {
+    "|m_{\\rm eff}|\\sim10^{13}": true
+   }
+  },
+  {
+   "id": "QFA-A14",
+   "kind": "lambda_psi_benchmark",
+   "line": 841,
+   "ok": true,
+   "text": "$\\lambda_\\psi\\sim0.1$, and $\\psi_0\\sim10^{13}\\,\\mathrm{GeV}$ imply",
+   "tokens": {
+    "\\lambda_\\psi\\sim0.1": true
+   }
+  },
+  {
+   "id": "QFA-A15",
+   "kind": "psi0_benchmark",
+   "line": 841,
+   "ok": true,
+   "text": "$\\lambda_\\psi\\sim0.1$, and $\\psi_0\\sim10^{13}\\,\\mathrm{GeV}$ imply",
+   "tokens": {
+    "\\psi_0\\sim10^{13}": true
+   }
+  },
+  {
+   "id": "QFA-A16",
+   "kind": "omega_not_gg_H",
+   "line": 843,
+   "ok": true,
+   "text": "not parametrically larger than the quoted $H_*\\sim10^{13}\\,\\mathrm{GeV}$.",
+   "tokens": {
+    "not parametrically larger than": true
+   }
+  },
+  {
+   "id": "QFA-A17",
+   "kind": "m_psi_value",
+   "line": 1242,
+   "ok": true,
+   "text": "$m_\\psi=10^{13}\\,\\mathrm{GeV}$,",
+   "tokens": {
+    "m_\\psi=10^{13}": true
+   }
+  },
+  {
+   "id": "QFA-A18",
+   "kind": "v0_benchmark_high",
+   "line": 950,
+   "ok": true,
+   "text": "      $V_0\\sim10^{64}\\,\\mathrm{GeV}^4$ without changing the CMB",
+   "tokens": {
+    "V_0\\sim10^{64}": true
+   }
+  },
+  {
+   "id": "QFA-A19",
+   "kind": "damping_ratio_values",
+   "line": 378,
+   "ok": true,
+   "text": "Here, $E_{\\rm th}$ is the dimensionful discharge threshold scale (naturally related to the creation energy $V_0^{1/4}$), and $\\alpha$ is a dimensionless coupling constant. The tachyonic instability is triggered when the fuel field rolls below the critical threshold $\\Phi_c=E_{\\rm th}/\\sqrt{\\alpha}$. The transition duration is not assumed to be negligible compared with the local Hubble time: for the threshold-matched benchmark the potential-only estimate is $3H_{c,V}/(2\\mu)\\simeq3.50$, while the exact endpoint including kinetic energy gives $3H_c/(2\\mu)\\simeq4.29$. The discharge and energy partition must therefore be evolved in the expanding background rather than imposed as an instantaneous event. For \\(m_{\\rm eff}^2>0\\) the proxy mode is dormant; for \\(m_{\\rm eff}^2<0\\) it is activated by the tachyonic instability.",
+   "tokens": {
+    "3H_{c,V}/(2\\mu)\\simeq3.50": true,
+    "4.29": true
+   }
+  },
+  {
+   "id": "QFA-A20",
+   "kind": "phi_c_definition",
+   "line": 371,
+   "ok": true,
+   "text": " |\\Phi|<\\Phi_c\\equiv \\frac{E_{\\rm th}}{\\sqrt{\\alpha}} .",
+   "tokens": {
+    "\\Phi_c\\equiv \\frac{E_{\\rm th}}{\\sqrt{\\alpha}}": true
+   }
+  }
+ ],
+ "missing_tokens": [],
+ "module": "S1 source anchors",
+ "n_entries": 20,
+ "note": "Capalar main.tex'ten birebir okunur; tanim tablosu bu satirlardan turetilir, yeni fizik eklenmez.",
+ "schema": "ptum.qfa/v1.0",
+ "tex_path": "main.tex",
+ "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}

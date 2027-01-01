@@ -1,0 +1,62 @@
+{
+ "schema": "ptum.v21.regen_v2.0/v1",
+ "scripts": [
+  {
+   "script": "ptum_g6_uv_convergence_v2.py",
+   "label": "\u00a72 G6 UV convergence",
+   "exit_code": 0,
+   "new_files": [
+    "G6_UV_CONVERGENCE_v1.0.json",
+    "g6_uv_convergence_raw.json",
+    "g6_uv_convergence_raw.npz"
+   ]
+  },
+  {
+   "script": "ptum_bdf_tolerance_remediation_v2.py",
+   "label": "\u00a74 BDF tolerance remediation",
+   "exit_code": 0,
+   "new_files": [
+    "G6_BDF_TOLERANCE_REMEDIATION_v1.0.json",
+    "bdf_tolerance_remediation_raw.json"
+   ]
+  },
+  {
+   "script": "ptum_entropy_thermo_audit_v2.py",
+   "label": "\u00a75 entropy/thermodynamics",
+   "exit_code": 0,
+   "new_files": [
+    "G8_ENTROPY_THERMODYNAMICS_AUDIT_v1.0.json",
+    "entropy_thermo_raw.json"
+   ]
+  },
+  {
+   "script": "ptum_g6_g8_transfer_v2.py",
+   "label": "\u00a77 G6->G8 bridge",
+   "exit_code": 0,
+   "new_files": [
+    "G6_G8_AUTOMATED_TRANSFER_v1.0.json",
+    "g6_g8_bridge_raw.json"
+   ]
+  },
+  {
+   "script": "ptum_provenance_wilson_v2.py",
+   "label": "\u00a73+\u00a76 provenance / Wilson",
+   "exit_code": 0,
+   "new_files": [
+    "G6_RAW_EVIDENCE_PROVENANCE_v1.0.json",
+    "WILSON_DECAY_DERIVATION_AUDIT_v1.0.json",
+    "provenance_wilson_raw.json"
+   ]
+  },
+  {
+   "script": "ptum_qcd_scope_e2e_v2.py",
+   "label": "\u00a78+\u00a79 QCD scope / end-to-end",
+   "exit_code": 0,
+   "new_files": [
+    "END_TO_END_CHAIN_REPRODUCTION_v1.0.json",
+    "QCD_THERMAL_SCOPE_AUDIT_v1.0.json",
+    "qcd_scope_e2e_raw.json"
+   ]
+  }
+ ]
+}

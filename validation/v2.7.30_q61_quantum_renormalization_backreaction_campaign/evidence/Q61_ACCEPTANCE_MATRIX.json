@@ -1,0 +1,118 @@
+{
+  "invariants": [
+    "main.tex degismedi",
+    "Q47-Q60 + QFA paket dosyalari degismedi",
+    "Q61 onceki kanit dosyalarinin uzerine yazmaz",
+    "fiziksel parametre uydurulmadi",
+    "null / NOT_COMPUTABLE / gercek sifir ayri tutuldu"
+  ],
+  "key_numbers": {
+    "delta_m_phi2_over_m_phi2_at_Mpl": 0.019301610637115593,
+    "exchange_psi2_exponent": 2.1496571824629833,
+    "h_i": 15.939735659009884,
+    "m2_i_over_mu2": 5881.413769704381,
+    "mixed_counterterm_ratio": 2.712707544390977,
+    "p_ren_B0_L4096": 499018.68845939636,
+    "psi2_ren_B0_L4096": 5.603707889753423,
+    "rho_bare_exponent": 3.8554414187468997,
+    "rho_ren_B0_L4096": 2029645.4358711243,
+    "rho_ren_exponent_B0_order4": 1.7943307602844807
+  },
+  "rows": [
+    {
+      "evidence": "Q47-Q60 motorlari import edilmedi; arka plan hedefleri bagimsiz uretildi (C8)",
+      "id": "A1",
+      "item": "Kanonik kaynak ve bagimsizlik denetimi",
+      "status": "CLOSED"
+    },
+    {
+      "evidence": "6 dal tanimlandi; B4'un Hadamard disi oldugu durum-farki ussu ile gosterildi (C14)",
+      "id": "A2",
+      "item": "Hadamard / baslangic durumu sinflandirmasi (B0-B5)",
+      "status": "CONDITIONALLY_CLOSED"
+    },
+    {
+      "evidence": "W-serisi bagimsiz turetildi; durgun limitte tam (C3), seri yakinsamasi C2",
+      "id": "A3",
+      "item": "4. mertebe adiyabatik renormalizasyon (bagimsiz turetim)",
+      "status": "CLOSED"
+    },
+    {
+      "evidence": "analitik formlar + Lambda^2 tadpole katsayisi olculdu (C24); sonlu kisimlar hesaplanamaz",
+      "id": "A4",
+      "item": "Karsi-terim sinflandirmasi (CC, EH, R^2, kutle/alan, karisik)",
+      "status": "CONDITIONALLY_CLOSED"
+    },
+    {
+      "evidence": "4. mertebe cikarma sonrasi residual Lambda^2 ile buyuyor (C11 tani; us ~1.9)",
+      "id": "A5",
+      "item": "Sabit-kappa izgarasinda UV yakinsamasi (rho)",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "evidence": "p ve <psi^2> icin usler rho ile ayni yonde (S4)",
+      "id": "A6",
+      "item": "Ayni kampanya p ve <psi^2> icin",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "evidence": "Delta = rho_ren(2) - rho_ren(4) olculdu; sonlu kisim semaya bagli",
+      "id": "A7",
+      "item": "Sema bagimliligi / sonlu kisim (2. ve 4. mertebe farki)",
+      "status": "PARTIAL"
+    },
+    {
+      "evidence": "isaret kaydedildi, zorlanmadi (S5 positivity)",
+      "id": "A8",
+      "item": "Negatif rho_ren / pozitiflik zorlanmadi",
+      "status": "CLOSED"
+    },
+    {
+      "evidence": "ozdeslik integrand duzeyinde tam (C21); renormalize resid-el sema terimi iceriyor (C22)",
+      "id": "A9",
+      "item": "Kovaryant korunum (Q_Phi, Q_psi)",
+      "status": "CONDITIONALLY_CLOSED"
+    },
+    {
+      "evidence": "delta m_Phi^2 = c Lambda^2/(4 pi^2) ile tam yutuluyor (C24)",
+      "id": "A10",
+      "item": "Karisik Phi-psi karsi-terimi ve alisveris iraksamasinin yutulmasi",
+      "status": "CONDITIONALLY_CLOSED"
+    },
+    {
+      "evidence": "denklemler yazildi; kaynak buyuklukleri hesaplandi; sonlu kisi eksik",
+      "id": "A11",
+      "item": "Kuantum geri tepme denklem sistemi",
+      "status": "PARTIAL"
+    },
+    {
+      "evidence": "Lambda ve renormalizasyon kosullari kanonik metinde yok (S7 missing_inputs)",
+      "id": "A12",
+      "item": "Geri tepme buyuklugu ve duyarliligi",
+      "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS"
+    },
+    {
+      "evidence": "kapsam disi; Q61 hicbir Gate'i kapatmaz",
+      "id": "A13",
+      "item": "Gec donem / reheating entegrasyonu (Gate 5/6/9)",
+      "status": "NOT_STARTED"
+    }
+  ],
+  "status_counts": {
+    "CLOSED": 3,
+    "CONDITIONALLY_CLOSED": 4,
+    "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS": 1,
+    "NOT_ESTABLISHED": 2,
+    "NOT_STARTED": 1,
+    "PARTIAL": 2
+  },
+  "verdicts": {
+    "adiabatic_renormalization": "ADIABATIC_SERIES_VALID_BUT_FINITE_ORDER_SUBTRACTION_NOT_CONVERGENT",
+    "backreaction": "BACKREACTION_STRUCTURALLY_WRITTEN_BUT_NOT_NUMERICALLY_CLOSED",
+    "conservation": "CONSERVATION_EXACT_AT_INTEGRAND_LEVEL_CONDITIONAL_AFTER_RENORMALIZATION",
+    "hadamard_initial_state": "QUANTUM_INITIAL_STATE_NOT_FULLY_HADAMARD",
+    "research_question": "CONDITIONAL_NO: mevcut adiyabatik yontemle sonlu, renormalize ve korunan <T_mu nu> elde edilemiyor; engel izgara/kesme degil, sonlu mertebe cikarmanin yapisal artigi (Lambda^2 * O(epsilon^2))",
+    "stress_energy": "STRESS_ENERGY_RENORMALIZATION_NOT_CLOSED",
+    "uv_convergence": "UV_CONVERGENCE_NOT_ESTABLISHED_LAMBDA2_RESIDUAL"
+  }
+}

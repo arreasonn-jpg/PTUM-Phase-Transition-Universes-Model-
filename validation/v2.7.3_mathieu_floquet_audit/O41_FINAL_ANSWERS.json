@@ -1,0 +1,26 @@
+{
+ "Q1_zero_seed_proved": {
+  "answer": "YES — MATHEMATICALLY_PROVEN",
+  "detail": "invariance of the set {ψ = ψ̇ = 0} follows from the degree-one homogeneity of the ψ-row and the absence of a ψ-independent source; verified twice (pointwise in O4, by the Jacobian's block-triangular structure here) at 15+60 points. Scope: the classical homogeneous two-field truncation only"
+ },
+ "Q2_seeded_growth_bounded": {
+  "answer": "YES for the exponent (upper bound); NOT ESTABLISHED in the overdamped corner",
+  "detail": "G = ∫γdt ≤ λ_maxT is proven, with G ≥ 1.44 at every classically valid row and a shortfall-to-requirement margin of 39.37 e-folds at its worst row. Two corrections: (i) the requirement reaches 18.26 e-folds, not O4's 5; (ii) the bound is attained only at Φ = 0, whereas the run starts at 0.99Φ_c, and in the near-overdamped corner the rate evaluated at the start is so much smaller that the margin there is -1.24 — negative. In those rows the pump's sufficiency depends on the Φ(t) trajectory and is UNRESOLVED. What is not bounded in any case is the final amplitude (saturation, deepening well)."
+ },
+ "Q3_mathieu_regions_excluded": {
+  "answer": "NO — the instability is NOT excluded; the parametric mechanism is",
+  "detail": "a < 0 at 45/45 points and the Floquet exponent is positive everywhere, so the instability is maximal, not absent. What the numbers exclude is a *parametric enhancement*: the Floquet exponent equals the adiabatic average of the tachyon rate to 9.9% and is never larger than the constant-coefficient rate. O4's phrasing ('no band structure') was defensible only in that narrow sense and is corrected here"
+ },
+ "Q4_margin_39_correct": {
+  "answer": "the number is right, the derivation was not",
+  "detail": "margin = G(λ_maxT) − ln(ψ₀/ψ_floor) = 41.52 − 2.14 = 39.37 at its worst row. O4 justified it as 'requirement ≤ 5 e-folds', but the computation on the pre-registered grid gives 0.99–18.26, so the two 39s are unrelated numbers that happen to be close. The margin is positive by an order of magnitude regardless — but only for the bound; see Q2"
+ },
+ "Q5_criteria_same_condition": {
+  "answer": "YES — one condition, but the ordering O4 gave for them was reversed",
+  "detail": "R = 1 − 1/Q makes the virial band exactly Q > 10. The w band is NOT a function of Q alone: with the code's minimum-subtracted potential, w = (Qy − 1)/(3Qy − 4y + 1) and y = ⟨ψ²⟩/ψ_min² is never reported. Inverting the published (Q, w) pair gives y ≈ 6.7, for which the w band needs only Q > 8.84 — weaker than the virial band, not stronger as O4's y → ∞ formula implied. T1 (Q > 2 or Q > 4) is implied by both. Three criteria, one condition, one independent statistic, plus one hidden second argument"
+ },
+ "Q6_p01_still_usable": {
+  "answer": "PARTLY — usable as a regression test; not usable as evidence for H1",
+  "detail": "its zero-seed primary arm is analytically empty (Q6a), its decision rule has one reachable branch, and its three 'independent' criteria are one. It remains usable as (i) a defect detector for the seeded control arm, and (ii) a reproduction check of the published rows. As a test of 'does the transition pump the waterfall field', it cannot produce evidence in either direction. The pre-registration is frozen and is not altered here"
+ }
+}

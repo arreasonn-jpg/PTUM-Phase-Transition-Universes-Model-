@@ -1,0 +1,12 @@
+{
+ "excludes_self": true,
+ "module": "S15 manifest",
+ "n_entries": 29,
+ "path": "validation/v2.7.24_quartic_regime_feasibility_audit/QFA_SHA256_MANIFEST.txt",
+ "schema": "ptum.qfa/v1.0",
+ "verified": {
+  "mismatches": [],
+  "n": 29,
+  "ok": true
+ }
+}

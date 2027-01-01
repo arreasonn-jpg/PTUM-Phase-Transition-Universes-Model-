@@ -1,0 +1,175 @@
+{
+  "evidence_level": "CANONICAL_SOURCE_ANCHORED",
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "inputs": [
+    {
+      "id": "KI01",
+      "input": "F_d operator tanimi",
+      "note": "psi O_SM/Lambda, C_d karmasik",
+      "source": "main.tex:2149-2155",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "KI02",
+      "input": "C_d matris boyutu (3x3?)",
+      "note": "yalnizca 'dimensionless flavour matrices' denir; 3x3 ifadesi Y_f icin (2260)",
+      "source": "main.tex:2157",
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "id": "KI03",
+      "input": "C_d flavour texture ve degerleri",
+      "note": "'flavour matrices ... unspecified'",
+      "source": "main.tex:2184-2186",
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "id": "KI04",
+      "input": "Y_d degerleri (3x3 karmasik)",
+      "note": "yapi var, deger yok",
+      "source": "main.tex:2255-2260",
+      "status": "PARTIALLY_SPECIFIED"
+    },
+    {
+      "id": "KI05",
+      "input": "Lambda degeri / Wilson normalizasyonu",
+      "note": "'Wilson matrices and cutoff remain free parameters'",
+      "source": "main.tex:2362",
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "id": "KI06",
+      "input": "operator renormalizasyon recetesi (MS-bar operator)",
+      "note": "MS-bar yalnizca skaler CW oracle baglaminda",
+      "source": "main.tex:5543",
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "id": "KI07",
+      "input": "d = 4 - eps konvansiyonu (dim-5 sektor)",
+      "note": "yalnizca skaler isi cekirdegi",
+      "source": "main.tex:5532",
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "id": "KI08",
+      "input": "gamma5 / evanescent operator recetesi",
+      "note": "NDR/evanescent metinde YOK; bu genlikte gamma5 GEREKMEZ, ama genel baz icin gerekir",
+      "source": null,
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "id": "KI09",
+      "input": "alan renormalizasyonlari (Z_psi, Z_H, Z_f)",
+      "note": "hicbiri tanimli degil",
+      "source": null,
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "id": "KI10",
+      "input": "CP(psi) donusumu",
+      "note": "A1'in CP'si buna bagli",
+      "source": null,
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "id": "KI11",
+      "input": "psi-paritesinin tam/kirik olmasi",
+      "note": "operatorun psi'de tek oldugu yazili; kirilma dallari ayri",
+      "source": "main.tex:2176-2186",
+      "status": "PARTIALLY_SPECIFIED"
+    },
+    {
+      "id": "KI12",
+      "input": "EOM/IBP redundant operator tabani",
+      "note": "psi EOM yazili, taban secilmemis",
+      "source": "main.tex:2096-2102",
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "id": "KI13",
+      "input": "gauge fixing / bagimsizlik kontrolleri",
+      "note": "bu genlikte gauge vertex'i YOK, ama genel baz icin gerekir",
+      "source": null,
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "id": "KI14",
+      "input": "matching / esik kosullari",
+      "note": "metinde secilmemis",
+      "source": null,
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "id": "KI15",
+      "input": "farkli-bacak karisimi icin ADM konvansiyonu",
+      "note": "metinde operator karisimi kavrami hic tanimli degil",
+      "source": null,
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "id": "KI16",
+      "input": "kuark kutleleri m_Q, m_d (IR regulator)",
+      "note": "kutleler Yukawa ve vev ile olusur; sayisal deger yok",
+      "source": "main.tex:2255-2260",
+      "status": "PARTIALLY_SPECIFIED"
+    }
+  ],
+  "n_fully_specified": 1,
+  "n_inputs": 16,
+  "purpose": "KANONIK PTUM hatti: yalnizca main.tex ve onceki dogrulanmis paketlerde acikca tanimli girdilerle hesap.",
+  "schema": "ptum.q53/v1.0",
+  "status_counts": {
+    "NOT_SPECIFIED": 12,
+    "PARTIALLY_SPECIFIED": 3,
+    "SPECIFIED": 1
+  },
+  "structural_bound": {
+    "does_not_change_verdict": true,
+    "statement": "Kanonik modelde C_d != 0 ve Y_d != 0 oldugu surece, sirali (alternating) kirallik duzenindeki iki diyagramin kutbu SIFIRDAN FARKLIDIR. Bu bir KOSULSUZ yapisal ifadedir, ama bir PTUM KATSAYISI degildir ve kanonik karari DEGISTIRMEZ."
+  },
+  "structural_observations_that_are_canonical": [
+    {
+      "evidence": "main.tex:2149-2155; Q50.1",
+      "id": "CS1",
+      "statement": "F_d ve A1'in dis alan yapilari farklidir (2 fermiyon vs 0)."
+    },
+    {
+      "evidence": "Dirac cebiri (kanonik, dis girdi gerektirmez)",
+      "id": "CS2",
+      "statement": "P_R k_slash P_R = 0; bu yuzden halka genligi kirallik duzenine gore log diverjan ya da UV sonlu olur."
+    },
+    {
+      "evidence": "S9 sayimi",
+      "id": "CS3",
+      "statement": "A1 dis alan yapisina 1 ilmekte yalnizca 3-Yukawa halkasi ulasir (bacak/dongu muhasebesi)."
+    },
+    {
+      "evidence": "main.tex:2193",
+      "id": "CS4",
+      "statement": "Renk faktoru N_c = 3 ve SU(2) epsilon kontraksiyonu 2; bunlar kanonik grup teorisidir."
+    },
+    {
+      "evidence": "integral ozdesligi (S5)",
+      "id": "CS5",
+      "statement": "Kutup katsayisi kutlelerden BAGIMSIZDIR (log diverjans)."
+    }
+  ],
+  "verdict": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+  "what_would_make_it_computable": [
+    "C_d ve Y_d icin 3x3 matris semasi + sayisal degerler",
+    "Lambda ve mu degerleri",
+    "operator renormalizasyon recetesi (MS-bar) + dim-reg konvansiyonu",
+    "alan renormalizasyonlari",
+    "CP(psi) tanimi",
+    "farkli-bacak karisimi icin ADM konvansiyonu"
+  ],
+  "why": [
+    "16 kanonik girdiden YALNIZCA 1'i (KI01, F_d tanimi) tam belirtilmistir; 12'si NOT_SPECIFIED, 3'u kismen.",
+    "Operator renormalizasyon recetesi (MS-bar operator) ve dim-reg konvansiyonu yalnizca skaler isi cekirdegi baglaminda tanimli.",
+    "C_d'nin boyutu, texture'i ve degeri yok -> kutup katsayisi SAYIYA cevrilemez.",
+    "Y_d, Lambda ve alan Z'leri yok.",
+    "CP(psi) tanimli degil -> A1 karsiteriminin CP durumu belirlenemez.",
+    "Farkli-bacak karisimi icin ADM konvansiyonu kanonik metinde TANIMLI DEGIL."
+  ]
+}

@@ -1,0 +1,467 @@
+{
+ "absence_all_zero": true,
+ "absence_note": "Bu ifadeler main.tex icinde HIC gecmiyor: psi ile alan siddeti carpimlari, dual alan siddetleri, psi^5, psi(H..., psi Box, D_mu psi, Higgs akimi J^mu. Yokluk, 'ALLOWED_BUT_ABSENT' siniflandirmasinin kanitidir.",
+ "absence_scan": [
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\psi G"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\psi W"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\psi B"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\psi(H"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\psi\\,H"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\psi^5"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\widetilde G"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\widetilde W"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\widetilde B"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\varepsilon^{\\mu\\nu\\rho\\sigma}"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\lambda_{\\psi H}"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "g_{\\psi G}"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "\\psi\\Box"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "D_\\mu\\psi"
+  },
+  {
+   "absent": true,
+   "count": 0,
+   "pattern": "J^\\mu"
+  }
+ ],
+ "all_tokens_ok": true,
+ "entries": [
+  {
+   "file": "main.tex",
+   "id": "Q50-S01",
+   "kind": "reheating_lagrangian",
+   "line": 2140,
+   "required_tokens": [
+    "\\mathcal{O}_{\\rm SM}",
+    "g_{\\psi H}\\psi^2 H^\\dagger H"
+   ],
+   "span": [
+    2140,
+    2142
+   ],
+   "text": "\\mathcal{L}_{\\rm rh} &= -\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}\n-\\frac{1}{2}g_{\\psi H}\\psi^2 H^\\dagger H,\n\\end{align}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S02",
+   "kind": "gauge_invariance_scope_heading",
+   "line": 2144,
+   "required_tokens": [
+    "real Standard Model gauge singlet",
+    "Higgs doublet"
+   ],
+   "span": [
+    2144,
+    2147
+   ],
+   "text": "\\paragraph{Gauge-invariance scope of the reheating operators.}\nAssume $\\psi$ is a real Standard Model gauge singlet and $H$\nis the Standard Model Higgs doublet. The chiral-fermion interaction\nis written with the gauge-invariant dimension-five operator",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S03",
+   "kind": "singlet_assumption",
+   "line": 2145,
+   "required_tokens": [
+    "gauge singlet",
+    "dimension-five operator"
+   ],
+   "span": [
+    2145,
+    2147
+   ],
+   "text": "Assume $\\psi$ is a real Standard Model gauge singlet and $H$\nis the Standard Model Higgs doublet. The chiral-fermion interaction\nis written with the gauge-invariant dimension-five operator",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S04",
+   "kind": "chiral_operator",
+   "line": 2146,
+   "required_tokens": [
+    "\\bar Q_L C_d H d_R",
+    "\\mathcal{O}_{\\rm SM}",
+    "\\mathrm{h.c.}"
+   ],
+   "span": [
+    2146,
+    2153
+   ],
+   "text": "is the Standard Model Higgs doublet. The chiral-fermion interaction\nis written with the gauge-invariant dimension-five operator\n\\begin{align}\n\\mathcal{O}_{\\rm SM}={}&\n\\bar Q_L C_d H d_R\n+\\bar Q_L C_u\\widetilde H u_R\n+\\bar L_L C_e H e_R+\\mathrm{h.c.},\n\\\\",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S05",
+   "kind": "psi_reflection",
+   "line": 2180,
+   "required_tokens": [
+    "\\psi\\mapsto-\\psi",
+    "single-$\\psi$ decay",
+    "odd in $\\psi$"
+   ],
+   "span": [
+    2176,
+    2183
+   ],
+   "text": "\nThe scalar portal is specified as the gauge-invariant operator\n$-\\tfrac12g_{\\psi H}\\psi^2H^\\dagger H$. It allows Higgs-pair\nproduction and coherent Higgs-mode excitation; by itself, an exact\n$\\psi\\mapsto-\\psi$ symmetry forbids a single-$\\psi$ decay. The\ndimension-five fermion operator is odd in $\\psi$ and breaks that\nsymmetry for generation-universal SM charges: the ordinary Yukawa\nterms require each shared fermion-Higgs monomial to be even, whereas",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S06",
+   "kind": "gauge_group",
+   "line": 2193,
+   "required_tokens": [
+    "SU(3)_c\\times SU(2)_L\\times U(1)_Y",
+    "Q_{\\rm em}=T_3+Y",
+    "fermion generations"
+   ],
+   "span": [
+    2193,
+    2196
+   ],
+   "text": "We take the gauge group to be\n\\(\\mathcal G_{\\rm SM}=SU(3)_c\\times SU(2)_L\\times U(1)_Y\\),\nwith electric charge normalized as \\(Q_{\\rm em}=T_3+Y\\), three\nfermion generations, and no right-handed neutrino in the minimal",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S07",
+   "kind": "representations",
+   "line": 2201,
+   "required_tokens": [
+    "u_R & \\mathbf 3 & \\mathbf 1 & 2/3",
+    "d_R",
+    "e_R",
+    "H   & \\mathbf 1 & \\mathbf 2 & 1/2"
+   ],
+   "span": [
+    2201,
+    2209
+   ],
+   "text": "Q_L & \\mathbf 3 & \\mathbf 2 & 1/6\\\\\nu_R & \\mathbf 3 & \\mathbf 1 & 2/3\\\\\nd_R & \\mathbf 3 & \\mathbf 1 & -1/3\\\\\nL_L & \\mathbf 1 & \\mathbf 2 & -1/2\\\\\ne_R & \\mathbf 1 & \\mathbf 1 & -1\\\\\nH   & \\mathbf 1 & \\mathbf 2 & 1/2\n\\end{array}\n\\label{eq:sm_representations}\n\\end{equation}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S08",
+   "kind": "four_scalars",
+   "line": 2210,
+   "required_tokens": [
+    "gauge singlets",
+    "complex doublet"
+   ],
+   "span": [
+    2210,
+    2212
+   ],
+   "text": "The four PTUM scalars \\(\\Phi,\\psi,\\chi,\\Phi_{\\rm res}\\) are real\n\\((\\mathbf 1,\\mathbf 1,0)\\) gauge singlets; the Higgs field \\(H\\) is\na complex doublet. We use minimal curvature coupling: no",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S09",
+   "kind": "minimal_curvature",
+   "line": 2212,
+   "required_tokens": [
+    "\\xi_\\varphi\\varphi^2R",
+    "\\xi_H H^\\dagger H R"
+   ],
+   "span": [
+    2212,
+    2214
+   ],
+   "text": "a complex doublet. We use minimal curvature coupling: no\n\\(\\xi_\\varphi\\varphi^2R\\) or \\(\\xi_H H^\\dagger H R\\) terms are included.\n",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S10",
+   "kind": "higgs_derivative",
+   "line": 2235,
+   "required_tokens": [
+    "\\partial_\\mu",
+    "g W_\\mu^I",
+    "\\frac{g'}{2}B_\\mu"
+   ],
+   "span": [
+    2235,
+    2239
+   ],
+   "text": "D_\\mu H =\n\\left(\\partial_\\mu-i g W_\\mu^I\\frac{\\tau^I}{2}\n-i\\frac{g'}{2}B_\\mu\\right)H .\n\\end{equation}\nThe gauge field strengths are",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S11",
+   "kind": "field_strengths",
+   "line": 2241,
+   "required_tokens": [
+    "W_{\\mu\\nu}^I",
+    "B_{\\mu\\nu}",
+    "f^{ABC}"
+   ],
+   "span": [
+    2241,
+    2245
+   ],
+   "text": "G_{\\mu\\nu}^A&=2\\partial_{[\\mu}G_{\\nu]}^A\n+g_s f^{ABC}G_\\mu^B G_\\nu^C,\\nonumber\\\\\nW_{\\mu\\nu}^I&=2\\partial_{[\\mu}W_{\\nu]}^I\n+g\\epsilon^{IJK}W_\\mu^J W_\\nu^K,\\qquad\nB_{\\mu\\nu}=2\\partial_{[\\mu}B_{\\nu]} .",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S12",
+   "kind": "higgs_potential",
+   "line": 2250,
+   "required_tokens": [
+    "\\mu_H^2>0",
+    "\\lambda_H>0",
+    "(H^\\dagger H)^2"
+   ],
+   "span": [
+    2250,
+    2254
+   ],
+   "text": "V_H(H)=-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2,\n\\end{equation}\nwith \\(\\mu_H^2>0\\) and \\(\\lambda_H>0\\), and the ordinary SM\nYukawa potential\n\\begin{equation}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S13",
+   "kind": "yukawa_block",
+   "line": 2256,
+   "required_tokens": [
+    "\\bar Q_LY_u\\widetilde H u_R",
+    "\\bar L_LY_eHe_R",
+    "\\mathrm{h.c.}"
+   ],
+   "span": [
+    2256,
+    2260
+   ],
+   "text": "\\bar Q_LY_dHd_R+\\bar Q_LY_u\\widetilde H u_R\n+\\bar L_LY_eHe_R+\\mathrm{h.c.},\n\\label{eq:sm_yukawa_potential}\n\\end{equation}\nwhere \\(Y_{u,d,e}\\) are dimensionless complex \\(3\\times3\\)",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S14",
+   "kind": "sm_lagrangian",
+   "line": 2263,
+   "required_tokens": [
+    "-\\frac14G_{\\mu\\nu}^AG_A^{\\mu\\nu}",
+    "V_H(H)",
+    "U_{{\\rm SM},Y}"
+   ],
+   "span": [
+    2263,
+    2271
+   ],
+   "text": "\\mathcal L_{\\rm SM}^{(0)}={}&\n-\\frac14G_{\\mu\\nu}^AG_A^{\\mu\\nu}\n-\\frac14W_{\\mu\\nu}^IW_I^{\\mu\\nu}\n-\\frac14B_{\\mu\\nu}B^{\\mu\\nu}\\nonumber\\\\\n&-(D_\\mu H)^\\dagger D^\\mu H-V_H(H)\\nonumber\\\\\n&+\\frac{i}{2}\\sum_{\\text{generations},\\,f}\n\\bar f\\gamma^\\mu\\overleftrightarrow{\\mathscr D}_\\mu f\n-U_{{\\rm SM},Y}.\n\\label{eq:sm_curved_action}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S15",
+   "kind": "psi_lagrangian",
+   "line": 356,
+   "required_tokens": [
+    "\\frac{m_\\psi^2}{2}\\psi^2",
+    "\\frac{\\lambda_\\psi}{4}\\psi^4"
+   ],
+   "span": [
+    356,
+    358
+   ],
+   "text": "=-\\tfrac{1}{2}g^{\\mu\\nu}\\partial_\\mu\\psi\\partial_\\nu\\psi\n-\\frac{m_\\psi^2}{2}\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\n-\\frac{\\lambda_\\psi}{4}\\psi^4,",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S16",
+   "kind": "dimension_table",
+   "line": 2356,
+   "required_tokens": [
+    "[\\psi]",
+    "[C_f]",
+    "[g_s]",
+    "dimension-five EFT interaction"
+   ],
+   "span": [
+    2346,
+    2358
+   ],
+   "text": "\\([f]=3/2\\), and \\([A_\\mu]=1\\), each term in\n\\(\\mathcal O_{\\rm SM}\\) has dimension four and\n\\([U_Y]=[\\psi]+[\\mathcal O_{\\rm SM}]-[\\Lambda]=4\\).\nThe portal \\(U_{\\psi H}\\), the \\(\\Phi^2\\psi^2\\) interaction,\nand the \\(\\chi^2\\Phi_{\\rm res}^2\\) interaction also have dimension\nfour. The independent parameter dimensions are\n\\([m_\\psi]=[m_\\chi]=[E_{\\rm th}]=[\\Lambda]=[M_{\\rm Pl}]\n=[\\mu_H]=[\\Lambda_{\\rm NP}]=[f_{\\rm res}]=1\\),\n\\([V_0]=[W_0]=4\\),\n\\([\\alpha]=[\\lambda_\\Phi]=[\\lambda_\\psi]=[g_{\\rm DM}]\n=[g_{\\psi H}]=[\\lambda_H]=[Y_f]=[C_f]=[g_s]=[g]=[g']=0\\), and\n\\([\\kappa]=[\\lambda_{\\rm res}]=-2\\), while \\(S_E\\) is dimensionless.\nThus the chiral operator is a dimension-five EFT interaction with",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S17",
+   "kind": "dimension_five_statement",
+   "line": 2358,
+   "required_tokens": [
+    "C_f/\\Lambda",
+    "not a renormalizable",
+    "remain free parameters"
+   ],
+   "span": [
+    2358,
+    2361
+   ],
+   "text": "Thus the chiral operator is a dimension-five EFT interaction with\ncoefficient \\(C_f/\\Lambda\\), not a renormalizable\n\\(\\psi\\bar f f\\) Yukawa coupling. Its Wilson matrices and cutoff\nremain free parameters; no numerical reheating rate follows until",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S18",
+   "kind": "z2_statement",
+   "line": 1086,
+   "required_tokens": [
+    "\\mathbb{Z}_2",
+    "\\psi\\to-\\psi",
+    "explicitly broken"
+   ],
+   "span": [
+    1086,
+    1092
+   ],
+   "text": "\\item The real-\\(\\psi\\) scalar truncation has a \\(\\mathbb{Z}_2\\)\n      symmetry \\(\\psi\\to-\\psi\\). In the full EFT it is explicitly broken when any\n      \\(C_f\\ne0\\) and the SM fields and fixed couplings are untransformed.\n      A generation-universal \\(\\mathbb{Z}_2\\) assignment cannot preserve\n      both the ordinary SM Yukawa monomials and their \\(\\psi\\)-dressed\n      dimension-five copies: ordinary Yukawa invariance makes each\n      monomial even, so multiplication by odd \\(\\psi\\) makes the PTUM",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S19",
+   "kind": "higher_dimension_open",
+   "line": 1373,
+   "required_tokens": [
+    "open issues",
+    "shift symmetry"
+   ],
+   "span": [
+    1373,
+    1375
+   ],
+   "text": "Higher-dimensional operators and UV sensitivity therefore remain\nopen issues rather than being declared controlled by a shift symmetry.\n",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S20",
+   "kind": "curvature_operators",
+   "line": 5806,
+   "required_tokens": [
+    "\\xi_\\psi R_E\\psi^2",
+    "\\alpha_E R_E^2",
+    "\\gamma_E\\mathcal E_4",
+    "\\beta_E R_{\\mu\\nu}R^{\\mu\\nu}"
+   ],
+   "span": [
+    5806,
+    5812
+   ],
+   "text": "&=\\zeta_E R_E\n+\\frac12\\xi_\\Phi R_E\\Phi^2\n+\\frac12\\xi_\\psi R_E\\psi^2\\\\\n&\\quad+\\alpha_E R_E^2\n+\\beta_E R_{\\mu\\nu}R^{\\mu\\nu}\n+\\gamma_E\\mathcal E_4 .\n\\end{aligned}",
+   "tokens_ok": true
+  },
+  {
+   "file": "main.tex",
+   "id": "Q50-S21",
+   "kind": "heat_kernel_curvature",
+   "line": 5706,
+   "required_tokens": [
+    "R_E",
+    "\\psi^2",
+    "\\delta\\xi_\\psi"
+   ],
+   "span": [
+    5698,
+    5708
+   ],
+   "text": "+R_E\\left(\\delta\\xi_\\Phi U+\\delta\\xi_\\psi M^2\\right)\n\\nonumber\\\\\n&\\quad+R_E\\psi^2\\left(\\delta\\xi_\\Phi c\n+3\\delta\\xi_\\psi\\lambda_\\psi\\right)\n\\nonumber\\\\\n&\\quad+\\frac12R_E^2\n\\left(\\delta\\xi_\\Phi^2+\\delta\\xi_\\psi^2\\right)\n+\\frac{2}{180}\n\\left(R_{\\mu\\nu\\rho\\sigma}^2-R_{\\mu\\nu}^2\\right).\n\\label{eq:ptum_scalar_heat_kernel_decomposition}\n\\end{align}",
+   "tokens_ok": true
+  }
+ ],
+ "generated_utc": "2026-12-29T15:49:04Z",
+ "key_lines": {
+  "chiral_operator": 2146,
+  "curvature_operators": 5806,
+  "dimension_five_statement": 2358,
+  "dimension_table": 2356,
+  "field_strengths": 2241,
+  "four_scalars": 2210,
+  "gauge_group": 2193,
+  "gauge_invariance_scope_heading": 2144,
+  "heat_kernel_curvature": 5706,
+  "higgs_derivative": 2235,
+  "higgs_potential": 2250,
+  "higher_dimension_open": 1373,
+  "minimal_curvature": 2212,
+  "psi_lagrangian": 356,
+  "psi_reflection": 2180,
+  "reheating_lagrangian": 2140,
+  "representations": 2201,
+  "singlet_assumption": 2145,
+  "sm_lagrangian": 2263,
+  "yukawa_block": 2256,
+  "z2_statement": 1086
+ },
+ "missing_tokens": [],
+ "n_entries": 21,
+ "purpose": "Q50 kaynak haritasi: psi'nin singlet tanimi, gauge grubu/temsilleri, alan siddetleri, Higgs potansiyeli, boyut tablosu, Z2 iddiasi, egrilik operatorleri",
+ "schema": "ptum.q50/v1.0",
+ "tex_lines": 6319,
+ "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}

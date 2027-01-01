@@ -1,0 +1,103 @@
+{
+ "schema": "ptum.o42.manifest/v1.0",
+ "generated_at_utc": "2026-12-27T13:09:13+00:00",
+ "git_head_at_generation": "55eecba91554cb057907bb0e4b7dc0e9b739ca21",
+ "files": {
+  "validation/v2.7.4_energy_transfer_audit/code/ptum_o42_energy_transfer.py": {
+   "sha256": "8390a099bd66b37482e25b301d08e429595d7a9b4b20a969e2ccc1e38299d76d",
+   "bytes": 81320
+  },
+  "tests/test_ptum_o42_energy_transfer.py": {
+   "sha256": "dfccda9d11dce66f92ffc202ccb654534faaad9337ecd09e8ef2466e4d4c10b8",
+   "bytes": 25006
+  },
+  "validation/v2.7.4_energy_transfer_audit/RAPOR_O42_BUYUME_TRANSFER.md": {
+   "sha256": "72ed08494367c0d96f6161f2c3d66bf82ba3dc6ef530e1b24a9268f70616b649",
+   "bytes": 12582
+  },
+  "validation/v2.7.4_energy_transfer_audit/DOGRUSAL_BUYUME_O42.md": {
+   "sha256": "0ef7794ea008379bacb8f5c16a0cbc6289685e7f0c2d97c2874d9289a54bbbac",
+   "bytes": 9237
+  },
+  "validation/v2.7.4_energy_transfer_audit/ENERJI_AKTARIMI_O42.md": {
+   "sha256": "db6649e9c57ee3b58fd65f95f5eef1aaaf39ae1c6611fbce2141ac97df3ba97a",
+   "bytes": 7040
+  },
+  "validation/v2.7.4_energy_transfer_audit/PARAMETRIK_TEMEL_O42.md": {
+   "sha256": "327962f6e8d19bbc105cf561032267b90d6d4bae61c0775d73d3bc1c125dbc5a",
+   "bytes": 8612
+  },
+  "validation/v2.7.4_energy_transfer_audit/ASIRI_SONUMLU_O42.md": {
+   "sha256": "3dd8d6e3ff18991d91e9f1f5c9a9a1cde3772dcd69898c311903e568e0ae3e51",
+   "bytes": 4417
+  },
+  "validation/v2.7.4_energy_transfer_audit/W_Q_UZLASTIRMA_O42.md": {
+   "sha256": "8ab029636460ed6941dc332aeee2f4eee9646bba327671b030e0b0afb68a778a",
+   "bytes": 6565
+  },
+  "validation/v2.7.4_energy_transfer_audit/GECERLILIK_O42.md": {
+   "sha256": "4a227830dc55d621a14142560d017db94bbce06dc292bf27714bc315a7b9f9fd",
+   "bytes": 7704
+  },
+  "validation/v2.7.4_energy_transfer_audit/BAGIMSIZ_DOGRULAMA_O42.md": {
+   "sha256": "90dda5086ec51cc9834ecf96b349a95ea0f0810eb84457eb523c2589afdc36a5",
+   "bytes": 5591
+  },
+  "validation/v2.7.4_energy_transfer_audit/TEST_VE_MANIFEST_O42.md": {
+   "sha256": "686a07bd90de2fb161431d044bf55a35325af7ab5648071f87fec9f198928ada",
+   "bytes": 9864
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_ENERGY_TRANSFER.json": {
+   "sha256": "f30de15960c67acfbbba6dfc98260adf04359381c353273fcc78d7e08ca13de6",
+   "bytes": 23136
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_EQUATIONS.json": {
+   "sha256": "66c0edba2c6d1f39048cd213728865f6f206b5ce93d6f7f13e975781c7b6e4dd",
+   "bytes": 7448
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_EVIDENCE_LEDGER.json": {
+   "sha256": "bb3d978757ec400419f29834ef9bc0c4c94a9032f44922de1995b79da4c931a8",
+   "bytes": 1575
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_FINAL_ANSWERS.json": {
+   "sha256": "423492c2293197062b1e18255d037abfab83299985a004742d310954cb1c8751",
+   "bytes": 3701
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_IMMUTABILITY.json": {
+   "sha256": "29d657f6b8771e7b7143bf967a0c2d2ec4a1ef5239220847377b8de1856f5134",
+   "bytes": 1858
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_INDEPENDENT_VERIFICATION.json": {
+   "sha256": "0c88a48f357c5c5a28b71b25c668d0ed3124be48ef3eb7f0355fb0c7f94ea94e",
+   "bytes": 5184
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_INVARIANCE.json": {
+   "sha256": "96fada66b3fdcbf92bda8257fc9f6fb922ea549d89bb408634e4c2cff7a58d91",
+   "bytes": 1256
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_LABELS.json": {
+   "sha256": "ccea6467ad2135bc792de4aeeb50696c154f4887470484ab16eeaebef30e1c16",
+   "bytes": 1911
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_LINEAR_GROWTH.json": {
+   "sha256": "6ac63f5af76072f076869b78aa9df4bbd79df532e5b9fde1f0b322ed06d5eb4a",
+   "bytes": 42432
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_OVERDAMPED.json": {
+   "sha256": "885786c495f44d5205d0d13d93b66d09e7fd7684158b0f9baea43b613d37dbeb",
+   "bytes": 7576
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_PARAMETRIC_SPLIT.json": {
+   "sha256": "7673c445461bf722125f497195578ad9ff19c75b092ca0b8f5aea53bac5fd973",
+   "bytes": 40321
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_VALIDITY.json": {
+   "sha256": "83aa0593eb652aa925c7336a27961c8feab96f9d83639b57e50807182a06825e",
+   "bytes": 3915
+  },
+  "validation/v2.7.4_energy_transfer_audit/O42_WQ_RECONCILIATION.json": {
+   "sha256": "7b0a91e0179ce43bd2966428c6b31a46efa6b759dafe7963b1d4ea15cad59f93",
+   "bytes": 7318
+  }
+ }
+}

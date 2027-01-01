@@ -1,0 +1,258 @@
+{
+ "blocker_statement": "Gauge-fixing terimi ve propagator tanimi olmadan gauge ilmek integralleri TANIMSIZDIR; bu nedenle tek-ilmek katsayisi hesaplanamaz. Kalan engeller: sema, gamma5 semasi, Z_f/Z_H, Yukawa RG akisi.",
+ "critical_blockers": [
+  "IN-10",
+  "IN-11",
+  "IN-13",
+  "IN-14",
+  "IN-15",
+  "IN-23"
+ ],
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "items": [
+  {
+   "consequence": "-",
+   "found_elsewhere": "tek yerde",
+   "id": "IN-01",
+   "item": "Gauge grubu ve temsiller",
+   "role": "hangi alanlarin hangi T^A/t^I/Y ile kostugu",
+   "source": "main.tex:2201",
+   "status": "AVAILABLE"
+  },
+  {
+   "consequence": "-",
+   "found_elsewhere": "tek yerde",
+   "id": "IN-02",
+   "item": "Kovaryant turev normalizasyonu (g_s T^A, g t^I, g' Y)",
+   "role": "koktepe faktorleri ve renk/zayif faktorler",
+   "source": "main.tex:2227, 2228",
+   "status": "AVAILABLE"
+  },
+  {
+   "consequence": "-",
+   "found_elsewhere": "tek yerde",
+   "id": "IN-03",
+   "item": "Higgs kovaryant turevi (g tau^I/2, g'/2)",
+   "role": "Higgs bacagi ve Higgs dalga fonksiyonu",
+   "source": "main.tex:2237",
+   "status": "AVAILABLE"
+  },
+  {
+   "consequence": "-",
+   "found_elsewhere": "tek yerde",
+   "id": "IN-04",
+   "item": "Alan siddetleri ve gauge kinetik normalizasyonu (-1/4)",
+   "role": "gauge propagatoru ve vertex normalizasyonu",
+   "source": "main.tex:2241, 2242, 2263",
+   "status": "AVAILABLE"
+  },
+  {
+   "consequence": "-",
+   "found_elsewhere": "tek yerde",
+   "id": "IN-05",
+   "item": "Yukawa matrisleri Y_{u,d,e} (3x3 karmasik sembol)",
+   "role": "Yukawa blok karisimi ve fermiyon kutle terimleri",
+   "source": "main.tex:2256, 2260",
+   "status": "AVAILABLE"
+  },
+  {
+   "consequence": "-",
+   "found_elsewhere": "tek yerde",
+   "id": "IN-06",
+   "item": "Higgs potansiyeli ve normalizasyonu",
+   "role": "Higgs kutlesi/kuartik ve backpack (Higgs bacagi) katkilari",
+   "source": "main.tex:2250",
+   "status": "AVAILABLE"
+  },
+  {
+   "consequence": "-",
+   "found_elsewhere": "tek yerde",
+   "id": "IN-07",
+   "item": "Fermiyon kinetik terimi ve gamma konvansiyonlari",
+   "role": "Lorentz yapisi ve gamma5 ayrisimi",
+   "source": "main.tex:2217, 2219, 2267",
+   "status": "AVAILABLE"
+  },
+  {
+   "consequence": "-",
+   "found_elsewhere": "-",
+   "id": "IN-08",
+   "item": "O_SM'in klasik tanimi ve katsayi konumu",
+   "role": "operator bazisinin baslangic noktasi",
+   "source": "main.tex:2149, 2140",
+   "status": "AVAILABLE"
+  },
+  {
+   "consequence": "katsayi hesaplanamaz (yalnizca sembolik faktore kadar)",
+   "found_elsewhere": "yalnizca boyut tablosu; deger yok",
+   "id": "IN-09",
+   "item": "Gauge katsayilarinin DEGERLERI (g_s, g, g')",
+   "role": "tek-ilmek katsayilarinin buyuklugu",
+   "source": "main.tex:2356",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "consequence": "gauge ilmek integralleri TANIMSIZ -> hicbir gauge diyagrami hesaplanamaz",
+   "found_elsewhere": "hayir",
+   "id": "IN-10",
+   "item": "Gauge-fixing terimi / Faddeev-Popov hayalet sektoru",
+   "role": "gauge propagatorunun tanimi; gauge parametresi bagimsizligi",
+   "source": "main.tex: yok (yokluk taramasi: 0)",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "consequence": "diyagram kurallari (kurallar seti) metinde yok",
+   "found_elsewhere": "hayir",
+   "id": "IN-11",
+   "item": "Propagator / serbest teori spektrumu",
+   "role": "ic cizgi tanimi",
+   "source": "main.tex: yok (yokluk taramasi: 0)",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "consequence": "SM/fermiyon sektorune aktarilamaz",
+   "found_elsewhere": "yalnizca skaler isi-cekirdegi sektorunde (d=4-epsilon)",
+   "id": "IN-12",
+   "item": "Duzgunlestirici (regulator) - SM sektoru",
+   "role": "1/epsilon kutbu ve sema",
+   "source": "main.tex:5532",
+   "status": "PARTIAL"
+  },
+  {
+   "consequence": "Im C_f iceren karisim hesaplanamaz",
+   "found_elsewhere": "hayir",
+   "id": "IN-13",
+   "item": "gamma5 semasi (d != 4)",
+   "role": "operatorun pseudoskalar bileseninin (Im C_f) tek-ilmek davranisi",
+   "source": "main.tex: yok",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "consequence": "skaler MS-bar recetesi bilesik operator e OTOMATIK AKTARILAMAZ",
+   "found_elsewhere": "MS-bar yalnizca skaler CW potansiyelinde",
+   "id": "IN-14",
+   "item": "O_SM icin renormalizasyon semasi",
+   "role": "Z_O'nun sema bagimliligi",
+   "source": "main.tex:341",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "consequence": "Z_O = Z^{1/2}... x rho ayrisimi doldurulamaz",
+   "found_elsewhere": "hayir",
+   "id": "IN-15",
+   "item": "Alan renormalizasyonlari Z_f, Z_H, Z_A",
+   "role": "Z_O'nun dalga fonksiyonu parcasi",
+   "source": "main.tex:5757",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "consequence": "Yukawa blogunun RG akisi yok",
+   "found_elsewhere": "hayir",
+   "id": "IN-16",
+   "item": "Yukawa anormal boyutlari / beta fonksiyonlari",
+   "role": "Y_f kosmasi ve karisim matrisinin bir parcasi",
+   "source": "main.tex: yok (yokluk taramasi: 0)",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "consequence": "baz tam belirlenmemis -> karisim matrisi boyutu kesin degil",
+   "found_elsewhere": "tek bir ornek (off-shell iz); sistematik analiz yok",
+   "id": "IN-17",
+   "item": "EOM-redundant operator bazinin secimi",
+   "role": "bazdan dusulecek kombinasyonlar",
+   "source": "main.tex:2444",
+   "status": "PARTIAL"
+  },
+  {
+   "consequence": "baz minimal degil",
+   "found_elsewhere": "hayir",
+   "id": "IN-18",
+   "item": "Toplam turev operatorlerinin ele alinisi",
+   "role": "baz indirgemesi",
+   "source": "main.tex: yok",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "consequence": "flavour bilesenleri hesaplanamaz",
+   "found_elsewhere": "boyut dahi yazilmamis",
+   "id": "IN-19",
+   "item": "C_{u,d,e} degerleri ve flavour yapisi",
+   "role": "flavour-duzeyi karisim",
+   "source": "main.tex:2157, 2186",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "consequence": "kaynak buyuklugu hesaplanamaz",
+   "found_elsewhere": "hayir",
+   "id": "IN-20",
+   "item": "Lambda degeri ve UV kokeni",
+   "role": "fiziksel katsayi C_f/Lambda",
+   "source": "main.tex:2827",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "consequence": "psi-paritesi ve kuantum sayilari geregi alt-boyut karisimi YOK (bkz. Q49_CLOSURE)",
+   "found_elsewhere": "mu_H sembolu var, degeri yok; v_H 'sabit girdi'",
+   "id": "IN-21",
+   "item": "Alt-boyutlu operator karisimi icin kutle olcekleri (v_H, m_f, mu_H)",
+   "role": "boyut-5 -> boyut-3/4 karisim esikleri",
+   "source": "main.tex:2250, 1311",
+   "status": "PARTIAL"
+  },
+  {
+   "consequence": "O_SM'e uygulanamaz",
+   "found_elsewhere": "kapsam acikca 'polynomial scalar control model only'; SM/gauge/fermion ilmekleri DISLANMIS",
+   "id": "IN-22",
+   "item": "Skaler sektor tek-ilmek MS-bar beta oracle",
+   "role": "yalnizca (Phi,psi) polinom skaler kontrol modeli",
+   "source": "main.tex:5853",
+   "status": "NOT_APPLICABLE"
+  },
+  {
+   "consequence": "metin kendi icinde SM ilmeklerini hic ele almiyor",
+   "found_elsewhere": "iki bagimsiz kapsam beyani bunlari DISLIYOR",
+   "id": "IN-23",
+   "item": "SM/gauge/fermiyon ilmekleri (metnin kapsami)",
+   "role": "tek-ilmek SM katkilari",
+   "source": "main.tex:5853, 6008",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "consequence": "sembolik hesapta karisikliga yol acar; Q49 bunu ayri tutar (Y^Yuk ve Y^hyp)",
+   "found_elsewhere": "2228'de hiperyuk, 2256'da Yukawa matrisi",
+   "id": "IN-24",
+   "item": "Yukawa (Y_f) ile hiperyuk (Y_f) arasindaki notasyon catismasi",
+   "role": "Y_f sembolu iki farkli anlamda kullaniliyor",
+   "source": "main.tex:2228 vs 2256",
+   "status": "PARTIAL"
+  }
+ ],
+ "n_items": 24,
+ "purpose": "Tek-ilmek hesabinin girdi mevcudiyeti denetimi",
+ "q48_mi_mapping": {
+  "MI-05": "Z_O/Z_Oi/gamma_O -> IN-14 + IN-15 + IN-16 (Q49'da da yok)",
+  "MI-06": "kuantum durumu -> Q49 kapsami disi (beklenti degeri), durum degismedi",
+  "MI-10": "C_f -> IN-19 (yapisal; deger yok)",
+  "MI-11": "Lambda -> IN-20 (yapisal; deger yok)",
+  "new_blockers": [
+   "IN-10 gauge-fixing",
+   "IN-11 propagator",
+   "IN-13 gamma5 semasi",
+   "IN-23 SM/gauge/fermion ilmeklerinin metinde hic ele alinmamasi"
+  ]
+ },
+ "schema": "ptum.q49/v1.0",
+ "status_counts": {
+  "AVAILABLE": 8,
+  "MISSING_INPUT": 11,
+  "NOT_APPLICABLE": 1,
+  "PARTIAL": 4
+ },
+ "status_vocabulary": [
+  "AVAILABLE",
+  "PARTIAL",
+  "MISSING_INPUT",
+  "NOT_APPLICABLE"
+ ],
+ "what_is_available": "Tum koktepe faktorleri, temsiller, kovaryant turev normalizasyonu, alan siddetleri, Yukawa ve Higgs potansiyeli SEMBOLIK olarak mevcuttur; yani diyagramlarin YAPISI yazilabilir, katsayilari hesaplanamaz."
+}

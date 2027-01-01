@@ -1,0 +1,78 @@
+{
+ "broken_phase_form": {
+  "expression": "L_psi f = -psi fbar (y^S_psi f + i y^P_psi f gamma_5) f, y^S = c^S_fi v/(sqrt2 Lambda)",
+  "pseudoscalar": "CP-even toplulukta <fbar i gamma5 f>_T = 0 -> yalnizca y^S kalir (main.tex:2171)",
+  "requires": [
+   "elektrozayif simetri kirilmis faz (v != 0)",
+   "tek-flavor kutle bazisi",
+   "diyagonal C_f"
+  ],
+  "source": "main.tex:2166"
+ },
+ "cutoff": {
+  "dimension": "1 (kutle)",
+  "source": "main.tex:2827",
+  "symbol": "Lambda",
+  "value": "VERILMEMIS"
+ },
+ "effective_in_action": {
+  "in_scalar_sector_L0": false,
+  "note": "O4.6'nin denetledigi L_PTUM^(0) skaler sektorunde bu operator YOKTUR.",
+  "present_in_manuscript_action": true,
+  "why": "L_rh, L_full'un parcasi olarak yazilmistir (main.tex:2136-2142: 'already included ... not to be added a second time'); ancak (i) katsayilar sabitlenmemis, (ii) homojen kod Higgs/fermiyon alanlarini evrilmez (main.tex:2131)."
+ },
+ "generated_utc": "2026-12-29T13:50:22Z",
+ "lagrangian": {
+  "expression": "L_rh = -(psi/Lambda) O_SM - (1/2) g_psiH psi^2 H^dagger H",
+  "psi_power": {
+   "dim5_term": 1,
+   "higgs_portal_term": 2
+  },
+  "source": "main.tex:2140"
+ },
+ "operator": {
+  "dimension": {
+   "O_SM": 4,
+   "check": "dim(psi)=1, dim(Lambda)=1, dim(O_SM)=4 -> toplam 5",
+   "psi/Lambda": 1,
+   "total": 5
+  },
+  "expression": "O_SM = Qbar_L C_d H d_R + Qbar_L C_u Htilde u_R + Lbar_L C_e H e_R + h.c.",
+  "field_powers": {
+   "derivatives": 0,
+   "higgs_H": 1,
+   "lepton_bilinear": 1,
+   "psi": 0,
+   "quark_bilinear": 1
+  },
+  "gauge_invariance": "psi gercek SM gauge singlet; O_SM gauge-invariant (main.tex:2144-2148)",
+  "hermitian": "h.c. terimi dahil edildigi icin gercek",
+  "source": "main.tex:2149"
+ },
+ "psi_parity": {
+  "dim5_term": "TEK (psi^1) -> Z2 altinda isaret degistirir",
+  "higgs_portal_term": "CIFT (psi^2) -> Z2 altinda degismez",
+  "source": "main.tex:2181",
+  "textual": "'dimension-five fermion operator is odd in psi and breaks that symmetry'",
+  "verdict": "Boyut-5 terim psi -> -psi altinda ISARET DEGISTIRIR; eylem Z2-simetrik DEGILDIR."
+ },
+ "purpose": "operatorun tam bicimi, alan kuvvetleri ve boyut muhasebesi",
+ "schema": "ptum.o47/v1.0",
+ "when_operator_vanishes": {
+  "conditions": [
+   "C_{u,d,e} = 0 (tum Wilson katsayilari sifir) -> O_SM terimi yok",
+   "Lambda -> sonsuz (operator dekuple olur)",
+   "elektrozayif simetrik fazda <H> = 0 -> O_SM'in agac-duzeyi beklentisi sifir (her monomial TEK Higgs icerir)",
+   "Higgs ve fermiyon alanlari dinamik degilse (main.tex:2131) ve beklenti degerleri sifirsa"
+  ],
+  "note": "Metin C_f ve Lambda degerlerini vermedigi icin ilk iki kosulun saglanip saglanmadigi BILINMEZ."
+ },
+ "wilson_coefficients": {
+  "canonical_value": null,
+  "dimension": "boyutsuz (main.tex:2157 'dimensionless flavour matrices')",
+  "source": "main.tex:2157, 2827",
+  "statement": "Metin hicbir sayisal C_f degeri vermez; 'not fixed' der (main.tex:2827-2830).",
+  "symbol": "C_{u,d,e} (ve tek-flavor bazda C_{f,ii} = c^S_{fi} + i c^P_{fi})",
+  "values": "VERILMEMIS"
+ }
+}

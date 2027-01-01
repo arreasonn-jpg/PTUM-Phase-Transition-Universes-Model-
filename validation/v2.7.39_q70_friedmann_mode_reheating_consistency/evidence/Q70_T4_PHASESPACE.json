@@ -1,0 +1,46 @@
+{
+ "s_limit_sympy": "-2",
+ "s_times_x_numeric_lam002": {
+  "x=1": -1.9800666662222215,
+  "x=0.3": -1.9982005400000264,
+  "x=0.1": -1.99980000666678,
+  "x=0.03": -1.9999820000516995,
+  "x=0.01": -1.9999980000112674,
+  "x=0.003": -1.999999819921993,
+  "x=0.001": -1.9999999832571727
+ },
+ "nullcline_vs_trajectory_lam0.1": {
+  "max_dev": 0.2814135864363133,
+  "mean_dev": 0.002565066192691865,
+  "note": "SR nullcline invariant degil: yorunge nullcline'i izler ama uzerinde degildir (sapma>0)"
+ },
+ "IC_convergence": {
+  "0.3": {
+   "dev_at_0": 0.3,
+   "dev_at_5efold": 0.00234376092762055,
+   "dev_at_29efold": 0.007845668739631252,
+   "decay_rate_per_efold_est": 0.12564899476023283
+  },
+  "0.1": {
+   "dev_at_0": 0.1,
+   "dev_at_5efold": 0.0008383209426344193,
+   "dev_at_29efold": 0.003188218815341433,
+   "decay_rate_per_efold_est": 0.11881751000799691
+  },
+  "-0.1": {
+   "dev_at_0": 0.1,
+   "dev_at_5efold": 0.0009235810720803414,
+   "dev_at_29efold": 0.004141797612835469,
+   "decay_rate_per_efold_est": 0.10979449263421065
+  },
+  "-0.3": {
+   "dev_at_0": 0.3,
+   "dev_at_5efold": 0.003160249114796473,
+   "dev_at_29efold": 0.01802116658498627,
+   "decay_rate_per_efold_est": 0.0969736374560664
+  }
+ },
+ "boundary_violations": 0,
+ "boundary_tested": 15,
+ "classification": "HJ'de (0,0) tekil nokta (s~-2/x); kozmik zamanda Phi=0 duzenli harmonik minimum. Sonlu sabit nokta HJ'de yok (X*'=0 ve x'=0 ayni anda saglanmaz); X=+-1 invariant cizgiler sabit nokta degil."
+}

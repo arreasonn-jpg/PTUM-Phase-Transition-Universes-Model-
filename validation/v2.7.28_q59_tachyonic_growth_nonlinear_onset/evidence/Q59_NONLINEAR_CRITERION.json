@@ -1,0 +1,141 @@
+{
+  "at_max_abs_meff": {
+    "abs_meff_GeV": 1139252297871.6763,
+    "dN": 0.004531685077090231
+  },
+  "background_variation": {
+    "adiabaticity_reference_kappa_1": {
+      "dN": 0.5,
+      "gamma_analytic_local": 4.6776981482980675,
+      "gamma_numeric": 3.8504353963430336,
+      "rel_diff": 0.17685252996840445
+    },
+    "eps_H_at_crossing": 1.0076653886559577
+  },
+  "criterion": {
+    "R_nl": "R_nl = |lambda_psi| psi_rms^2 / |m_eff^2|",
+    "caveat": "m_eff^2 -> 0 (esik gecisi) noktasinda psi_nl -> 0 olur ve R_nl HERHANGI bir genlik icin 1'i asar; bu nedenle olcut esik civarinda YORUMLANAMAZ. Degerlendirme |m_eff^2|/m_psi^2 > 1e-2 bolgesinde yapilir.",
+    "mode_dependent_variant": "R_mode = lambda_psi psi^2 / |omega_k^2| (gradyan terimi baskin modlar icin fiziksel olarak daha uygun; raporlanir)",
+    "psi_nl": "psi_nl = sqrt(|m_eff^2|/lambda_psi) (R_nl=1)"
+  },
+  "interaction_term_ratio": [
+    {
+      "dN": 0.1,
+      "m_eff2_over_mu2": -13.933897154742883,
+      "ratio_2cPhi2_over_abs_meff2": 2.6064035584116696,
+      "two_c_Phi2_over_mu2": 36.31735912666409
+    },
+    {
+      "dN": 1.0,
+      "m_eff2_over_mu2": -49.563220059750634,
+      "ratio_2cPhi2_over_abs_meff2": 0.01388199194537552,
+      "two_c_Phi2_over_mu2": 0.6880362216563327
+    },
+    {
+      "dN": 2.0,
+      "m_eff2_over_mu2": -50.226096425578255,
+      "ratio_2cPhi2_over_abs_meff2": 0.0005009319381607053,
+      "two_c_Phi2_over_mu2": 0.025159855828711386
+    },
+    {
+      "dN": 3.542,
+      "m_eff2_over_mu2": -50.25053774927464,
+      "ratio_2cPhi2_over_abs_meff2": 1.429899389156764e-05,
+      "two_c_Phi2_over_mu2": 0.0007185321323248672
+    }
+  ],
+  "linear_validity_amplitudes_GeV": {
+    "0.01": 360263209085.5094,
+    "0.1": 1139252297871.6763,
+    "1.0": 3602632090855.094
+  },
+  "mode_coupling": {
+    "range_of_validity": "R_nl < 0.1 -> psi_rms < 1.139e+12 GeV (|m_eff| maksimum bolgesinde)",
+    "statement": "Mod-mod baglasma ayni lambda_psi psi^2 mertebesindedir; R_nl ~ 1 oldugunda modlar ARASI etkilesim de ihmal edilemez hale gelir. R_nl << 1 iken tek-mod lineer cozum gecerlidir."
+  },
+  "potential": {
+    "canonical_potential_comparison": [
+      {
+        "V_canonical": -6.48945399102953e+43,
+        "V_coded": -6.489453991029474e+43,
+        "psi_GeV": 10000000000.0,
+        "rel_diff": 8.546129433485134e-15
+      },
+      {
+        "V_canonical": -6.239478991029529e+47,
+        "V_coded": -6.2394789910294735e+47,
+        "psi_GeV": 1000000000000.0,
+        "rel_diff": 8.841788585432782e-15
+      },
+      {
+        "V_canonical": 9.212636594080736e+52,
+        "V_coded": 9.212636594080737e+52,
+        "psi_GeV": 43962170633316.805,
+        "rel_diff": 1.1542649986988227e-16
+      }
+    ],
+    "canonical_source": "main.tex:355-360 (Lagrangian) + 362-364 (m_eff^2)",
+    "canonical_vs_coded_m_eff2_rel_diff": 8.47976679731416e-15,
+    "form": "V_psi = (1/2) m_eff^2(t) psi^2 + (lambda_psi/4) psi^4",
+    "fourth_derivative_analytic": 0.6000000000000001,
+    "fourth_derivative_numeric": 0.60001936559871,
+    "psi_test_GeV": 43962170633316.805,
+    "rel_err_d2": 1.9997754359040232e-07,
+    "rel_err_d4": 3.2275997849939835e-05,
+    "second_derivative_analytic": 4.831681116982157e+26,
+    "second_derivative_numeric": 4.831682083209878e+26
+  },
+  "psi_nl_profile": [
+    {
+      "abs_meff2_over_meff2_c": 0.27728455337938374,
+      "abs_meff_over_H": 1.457370480335403,
+      "dN": 0.1,
+      "psi_nl_GeV": 16651863360578.71
+    },
+    {
+      "abs_meff2_over_meff2_c": 0.7490931412455042,
+      "abs_meff_over_H": 3.226198055776446,
+      "dN": 0.3,
+      "psi_nl_GeV": 27369565967430.03
+    },
+    {
+      "abs_meff2_over_meff2_c": 0.9968035771040018,
+      "abs_meff_over_H": 6.029520760978422,
+      "dN": 0.5,
+      "psi_nl_GeV": 31572196266715.46
+    },
+    {
+      "abs_meff2_over_meff2_c": 0.986308079189039,
+      "abs_meff_over_H": 13.899056672892481,
+      "dN": 1.0,
+      "psi_nl_GeV": 31405542173142.61
+    },
+    {
+      "abs_meff2_over_meff2_c": 0.9932647292155764,
+      "abs_meff_over_H": 26.86733566931186,
+      "dN": 1.5,
+      "psi_nl_GeV": 31516102697122.566
+    },
+    {
+      "abs_meff2_over_meff2_c": 0.9994993188690087,
+      "abs_meff_over_H": 59.68588861642446,
+      "dN": 2.0,
+      "psi_nl_GeV": 31614859146752.633
+    },
+    {
+      "abs_meff2_over_meff2_c": 0.99999395723227,
+      "abs_meff_over_H": 263.9316180124285,
+      "dN": 3.0,
+      "psi_nl_GeV": 31622681056992.465
+    },
+    {
+      "abs_meff2_over_meff2_c": 0.9999857012105667,
+      "abs_meff_over_H": 595.0283117026125,
+      "dN": 3.542,
+      "psi_nl_GeV": 31622550517163.645
+    }
+  ],
+  "schema": "ptum.q59/v1.0",
+  "title": "Lineer yaklasimin gecerlilik siniri",
+  "verdict": "LINEAR_VALIDITY_LIMIT_DEFINED"
+}

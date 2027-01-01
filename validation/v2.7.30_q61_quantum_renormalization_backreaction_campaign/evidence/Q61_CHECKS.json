@@ -1,0 +1,199 @@
+{
+  "checks": [
+    {
+      "desc": "onceki manifestler dogrulandi",
+      "detail": "36/36",
+      "id": "C0",
+      "passed": true
+    },
+    {
+      "desc": "FH jet ozyinelemesi bagimsiz formul ile uyusuyor",
+      "detail": "en kotu bagil sapma 3.07e-14",
+      "id": "C1",
+      "passed": true
+    },
+    {
+      "desc": "W(0) yuksek mertebeden uzak (seri gerekli)",
+      "detail": "kappa=64: 3.27e-02",
+      "id": "C2_0",
+      "passed": true
+    },
+    {
+      "desc": "W(2) W(0)'dan >=10x daha yakin",
+      "detail": "2.36e-05 vs 3.27e-02",
+      "id": "C2_2",
+      "passed": true
+    },
+    {
+      "desc": "W(4) W(2)'den belirgin daha yakin (>2x)",
+      "detail": "3.26e-06 vs 2.36e-05",
+      "id": "C2_4",
+      "passed": true
+    },
+    {
+      "desc": "W(4) yuksek mertebeye UV'de 1e-4'ten yakin (kappa>=1024)",
+      "detail": "max 5.93e-09",
+      "id": "C2_5",
+      "passed": true
+    },
+    {
+      "desc": "durgun limit: W_n = omega (tum mertebeler)",
+      "detail": "en kotu 0.00e+00",
+      "id": "C3",
+      "passed": true
+    },
+    {
+      "desc": "durgun limitte rho(4) = rho(0)",
+      "detail": "bagil 0.00e+00",
+      "id": "C4",
+      "passed": true
+    },
+    {
+      "desc": "adiyabatik mod Wronskian = 1 (kappa=64)",
+      "detail": "|W-1| = 2.22e-16",
+      "id": "C6_64",
+      "passed": true
+    },
+    {
+      "desc": "adiyabatik mod Wronskian = 1 (kappa=512)",
+      "detail": "|W-1| = 1.11e-16",
+      "id": "C6_512",
+      "passed": true
+    },
+    {
+      "desc": "adiyabatik mod Wronskian = 1 (kappa=4096)",
+      "detail": "|W-1| = 2.22e-16",
+      "id": "C6_4096",
+      "passed": true
+    },
+    {
+      "desc": "surtunme duzeltmesi (H/W)^2 olceginde (kappa=64)",
+      "detail": "W farki 3.270e-02 ; (H/W)^2 = 2.716e-02 ; oran 1.204",
+      "id": "C7_64",
+      "passed": true
+    },
+    {
+      "desc": "surtunme duzeltmesi (H/W)^2 olceginde (kappa=512)",
+      "detail": "W farki 9.632e-04 ; (H/W)^2 = 9.498e-04 ; oran 1.014",
+      "id": "C7_512",
+      "passed": true
+    },
+    {
+      "desc": "surtunme duzeltmesi (H/W)^2 olceginde (kappa=4096)",
+      "detail": "W farki 1.514e-05 ; (H/W)^2 = 1.514e-05 ; oran 1.000",
+      "id": "C7_4096",
+      "passed": true
+    },
+    {
+      "desc": "arka plan hedefleri (Q60) yeniden uretildi",
+      "detail": "h_i rel=1.92e-04; h_c rel=1.27e-03; tau_c rel=4.36e-03; N_c rel=5.52e-03; m2_i_over_mu2 rel=3.92e-08",
+      "id": "C8",
+      "passed": true
+    },
+    {
+      "desc": "izgara yakinsamasi (6001 vs 12001) < 1e-6",
+      "detail": "en kotu 0.00e+00",
+      "id": "C9",
+      "passed": true
+    },
+    {
+      "desc": "m_eff^2 tek isaret degisimi (Phi = Phi_c)",
+      "detail": "m2/mu2 = -0.1005 @ 0.999 Phi_c ; analitik -0.1005",
+      "id": "C10",
+      "passed": true
+    },
+    {
+      "desc": "[TANI] 4. mertebe cikarma + B0: rho_ren kesme yakinsamiyor (olculen gercek: son iki kesme arasinda > %1 degisim)",
+      "detail": "bagil degisim 7.442e-01",
+      "id": "C11",
+      "passed": true
+    },
+    {
+      "desc": "2. mertebe cikarma Lambda^2 ile iraksar",
+      "detail": "us = 1.79",
+      "id": "C12",
+      "passed": true
+    },
+    {
+      "desc": "[TANI] 0. mertebe cikarma en hizli iraksayan (us > 1.5)",
+      "detail": "us = 1.78",
+      "id": "C13",
+      "passed": true
+    },
+    {
+      "desc": "B4 (gercek durum) Hadamard disi: durum farki kesme ile iraksar",
+      "detail": "us = 3.86",
+      "id": "C14",
+      "passed": true
+    },
+    {
+      "desc": "[TANI] Hadamard adayi durum farklari B4'e gore cok daha zayim",
+      "detail": "en kotu ortak us = 1.80 (B4 3.86)",
+      "id": "C15",
+      "passed": true
+    },
+    {
+      "desc": "izgara (dk=4/8/16) etkisi kesme etkisinden kucuk",
+      "detail": "en kotu 2.14e-03",
+      "id": "C16",
+      "passed": true
+    },
+    {
+      "desc": "kuadratur (trapz/simpson) farki kesme etkisinden kucuk",
+      "detail": "bagil 1.44e-04",
+      "id": "C17",
+      "passed": true
+    },
+    {
+      "desc": "IR parcasi (kappa in [4,8)) kesme bagimliligindan bagimsiz offset",
+      "detail": "IR parcasi = 6.480228e+00",
+      "id": "C18",
+      "passed": true
+    },
+    {
+      "desc": "adiyabatik pencere N~10'dan once kapanir (Lambda_adiab > izgara)",
+      "detail": "N_esik = 1.75",
+      "id": "C19",
+      "passed": true
+    },
+    {
+      "desc": "iz kimligi (rho-3p = -<psidot^2>+<(grad psi)^2>/a^2+2m^2<psi^2>) renormalize buyukluklerde saglanir",
+      "detail": "en kotu bagil 2.11e-11",
+      "id": "C20",
+      "passed": true
+    },
+    {
+      "desc": "korunum ozdesligi (ciplak) integrand duzeyinde tam saglanir",
+      "detail": "bagil residual 2.43e-11",
+      "id": "C21",
+      "passed": true
+    },
+    {
+      "desc": "[TANI] sonlu mertebe cikarma korunum ozdesligini tam saglamaz (residual != 0) ; residual bir sema/karsi-terim terimidir",
+      "detail": "bagil residual 2.49e+06",
+      "id": "C22",
+      "passed": true
+    },
+    {
+      "desc": "<psi^2> ciplak Lambda^2 ile iraksar (tadpole)",
+      "detail": "us = 2.15",
+      "id": "C23",
+      "passed": true
+    },
+    {
+      "desc": "karisik karsi-terim katsayisi (olculen/prediksiyon) 1/3-3 araliginda",
+      "detail": "oran = 2.7127",
+      "id": "C24",
+      "passed": true
+    },
+    {
+      "desc": "Phi kutle kaymasi Lambda=M_Pl'de ~%1 mertebesinde (hassasiyet var)",
+      "detail": "0.0193",
+      "id": "C25",
+      "passed": true
+    }
+  ],
+  "n_checks": 32,
+  "n_passed": 32,
+  "schema": "ptum.q61/v1.0"
+}

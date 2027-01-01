@@ -1,0 +1,49 @@
+{
+ "concepts": [
+  {
+   "id": "C1_SYMMETRY",
+   "independent_of": "psi=0'in cozum olup olmamasi",
+   "name": "Eylemin Z2 simetrisi",
+   "statement": "L skaler kesimde psi -> -psi altinda degismezdir; boyut-5 terim eklendiginde eylem Z2-simetrik DEGILDIR (psi^1 terimi).",
+   "status": "KIRILMIS (boyut-5 terim etkinse) / TAM (yalnizca skaler kesim)"
+  },
+  {
+   "condition": "O_SM terimi yoksa veya <O_SM> = 0 ise saglanir; aksi halde saglanmaz",
+   "id": "C2_NO_SOURCE",
+   "name": "psi=0 noktasinda kaynak bulunmamasi",
+   "statement": "psi EOM'de psi-bagimsiz (derece-0) terim yok",
+   "status_conditional": true
+  },
+  {
+   "conditions": [
+    "psi-bagimsiz kaynak terimi YOK (derece-0 terim yok)",
+    "katsayilar (m_eff^2(Phi), H) sonlu ve Lipschitz",
+    "ilk veri psi(x,t0) = 0, dot psi(x,t0) = 0"
+   ],
+   "id": "C3_INVARIANT_SUBSPACE",
+   "name": "Tam klasik dinamikte psi=0 altuzayinin degismezligi",
+   "statement": "psi=0 bir CoZUM ise ve teklik gecerliyse altuzay degismezdir (ODE: Picard-Lindeloef; PDE: yerel iyi-konululuk + enerji yontemleri)",
+   "status_m0": "SAGLANIR (skaler kesim)",
+   "status_m1": "SAGLANMAZ (tadpole varsa psi=0 cozum bile degildir)"
+  }
+ ],
+ "generated_utc": "2026-12-29T13:50:22Z",
+ "implication": {
+  "dimension5_is_the_exception": true,
+  "this_operator": "Boyut-5 terim psi^1 ile lineer oldugundan hem Z2'yi kirar HEM DE <O_SM> != 0 iken psi=0'da kaynak uretir; ikisi burada AYNI terimden gelir (tadpole).",
+  "z2_broken_without_source": "Z2 kiran bir terim psi=0'da kaynak URETMEYEBILIR (ornegin psi^2 veya psi^4 ile cift terimler). Bu halde eylem simetrik degildir ama psi=0 degismezliği korunur."
+ },
+ "ode_pde_caveat": "ODE teklik argumani dogrudan PDE kaniti olarak SUNULMAZ. Uzaysal halde psi=0'in cozum oldugu dogrudan yerine konarak gosterilir (gradyan terimi ve Phi kaynagi psi=0'da sifirdir); degismezlik icin PDE iyi-konululuk kosullari quiet ayrica gerekir ve bu pakette kanitlanmamistir.",
+ "purpose": "Z2 simetrisi / kaynak yoklugu / degismez altuzay kavramlarinin ayrilmasi",
+ "regularity_requirements": [
+  "m_eff^2(Phi(t,x)) sonlu ve sinirli",
+  "H(t) sonlu (FRW)",
+  "psi-bagimsiz kaynak yok (M0) veya <O_SM> = 0"
+ ],
+ "schema": "ptum.o47/v1.0",
+ "verdict": {
+  "M0": "psi=0 DEGISMEZ ALTUZAY",
+  "M1": "psi=0 altuzay DEGIL (tadpole); tek-cozum ozelligini yitirir",
+  "M2": "KARAR VERILEMEZ (C_f ve <O_SM> bilinmiyor)"
+ }
+}

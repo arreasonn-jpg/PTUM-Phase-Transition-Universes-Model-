@@ -1,0 +1,40 @@
+{
+ "schema": "ptum.renormalization_stability_audit.invariance/v2.6",
+ "generated_utc": "2026-12-26T23:34:33Z",
+ "git_head_at_generation": "cdbbc96cd837f785fdd0f539d32e1bdca46cdc3b",
+ "declared_before_the_measurement": {
+  "gates": {
+   "gate_5": "NOT MET",
+   "gate_6": "NOT MET",
+   "gate_8": "PARTIAL",
+   "G6_relic": "NOT_AVAILABLE",
+   "G8": "OPEN"
+  },
+  "stage_5": "CLOSED",
+  "maturity": {
+   "value": "87.5 %",
+   "status": "HOLD"
+  },
+  "physical_claims": "none: this phase adds a stability and conservation audit, not a claim"
+ },
+ "measured_after_the_measurement": {
+  "gates": {
+   "gate_5": "NOT MET",
+   "gate_6": "NOT MET",
+   "gate_8": "PARTIAL",
+   "G6_relic": "NOT_AVAILABLE",
+   "G8": "OPEN"
+  },
+  "stage_5": "CLOSED",
+  "maturity": {
+   "value": "87.5 %",
+   "status": "HOLD",
+   "delta": 0.0
+  }
+ },
+ "gates_unchanged": true,
+ "maturity_unchanged": true,
+ "reason": "v2.6 measures the scheme's stability, its conservation defect and its scheme dependence. It produces no physical result, feeds no gate and no relic estimate, and therefore cannot move a gate or the maturity number. A phase that lowers a number by measurement is a phase that worked, not one that regressed",
+ "verdict": "DEFINED_NOT_CERTIFIED",
+ "packages_untouched": true
+}

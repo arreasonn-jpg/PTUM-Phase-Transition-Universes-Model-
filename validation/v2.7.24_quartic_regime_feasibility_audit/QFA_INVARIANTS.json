@@ -1,0 +1,41 @@
+{
+ "benchmark_values_are_ptum_values": false,
+ "canonical_vs_benchmark_separated": true,
+ "decision_labels_used": [
+  "THRESHOLD_DYNAMICS_SUPPRESSES_QUARTIC_ACTIVATION",
+  "NO_QUARTIC_WINDOW_IN_TESTED_CANONICAL_DOMAIN",
+  "CONDITIONAL_BENCHMARK_WINDOW_ONLY",
+  "INSUFFICIENT_CANONICAL_INPUTS"
+ ],
+ "gate_status": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "merge_performed": false,
+ "module": "S12 invariants",
+ "new_stage5_simulation_started": false,
+ "note": "QFA yalnizca yeni dosyalar olusturdu; mevcut paketlere, ham kanitlara ve main.tex'e dokunmadi.",
+ "p01": "NOT STARTED",
+ "physics_completion_pct": 0.0,
+ "pr_state_declared": {
+  "#36": "OPEN",
+  "#37": "DRAFT"
+ },
+ "prior_package_mismatches": [],
+ "prior_packages_verified": 10,
+ "q47_q55_packages_modified": false,
+ "q56_started": false,
+ "quartic_scan_flags": {
+  "coupled_threshold_crossing_evolved": false,
+  "inhomogeneous_modes_evolved": false,
+  "quantum_vacuum_seeded": false,
+  "stage5_simulation_started": false,
+  "three_dimensional_lattice_run": false
+ },
+ "raw_evidence_overwritten": false,
+ "schema": "ptum.qfa/v1.0",
+ "stage5": "CLOSED",
+ "uncomputed_recorded_as_null_not_zero": true
+}

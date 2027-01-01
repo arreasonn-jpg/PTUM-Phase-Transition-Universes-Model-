@@ -1,0 +1,145 @@
+{
+ "critical_v0": {
+  "V0_benchmark_ratio": 18.36829903735751,
+  "V0_crit_GeV4": 5.44416223824643e+62,
+  "V0_crit_GeV4_log10": 62.73593105887614,
+  "V_c_over_V0": 0.01926492959475131,
+  "formula": "3H_c/(2mu)=1 -> H_c=2mu/3 -> V_c=8 mu^2 M_Pl^2/9 -> V0_crit=V_c/(V_c/V0)",
+  "status": "DERIVED_BY_QFA"
+ },
+ "damping_ratio_vs_recorded": {
+  "computed_exact_endpoint": 4.285825362442748,
+  "computed_plateau": 25.2118739959978,
+  "computed_potential_only": 3.499361754887836,
+  "recorded_exact_endpoint": 4.29,
+  "recorded_plateau": 25.0,
+  "recorded_potential_only": 3.5,
+  "relative_difference": -0.0009731089877045296,
+  "relative_difference_potential_only": -0.00018235574633251872,
+  "status": "REPRODUCED_WITHIN_ROUNDING"
+ },
+ "dimension_check_ok": true,
+ "dimension_table": [
+  {
+   "check": "OK",
+   "dimension": "GeV^4",
+   "quantity": "1/2 m_eff^2 psi^2"
+  },
+  {
+   "check": "OK",
+   "dimension": "GeV^4",
+   "quantity": "lambda_psi/4 psi^4"
+  },
+  {
+   "check": "OK",
+   "dimension": "GeV^2",
+   "quantity": "mu^2"
+  },
+  {
+   "check": "OK",
+   "dimension": "GeV",
+   "quantity": "psi_0 = sqrt(mu^2/lambda_psi)"
+  },
+  {
+   "check": "OK",
+   "dimension": "boyutsuz",
+   "quantity": "3H/(2 mu)"
+  },
+  {
+   "check": "OK",
+   "dimension": "boyutsuz",
+   "quantity": "x = psi/psi_0, tau = mu t, h = H/mu"
+  },
+  {
+   "check": "OK",
+   "dimension": "boyutsuz",
+   "quantity": "Q = lambda_psi <psi^4>/<mu^2 psi^2>"
+  },
+  {
+   "check": "OK",
+   "dimension": "boyutsuz",
+   "quantity": "R4 = <V4>/(<V4>+<|V2|>)"
+  }
+ ],
+ "module": "S3 derived quantities",
+ "mu_GeV": 1410673597966.5815,
+ "mu_quoted_in_task1_GeV": 10000000000000.0,
+ "mu_quoted_vs_computed_ratio": 7.088812050083393,
+ "notation_consistency": "main.tex ile ayni: mu^2=|m_eff^2|, psi_0^2=mu^2/lambda_psi, U=lambda_psi/4(psi^2-psi_0^2)^2, m_osc^2=2mu^2.",
+ "psi_0_GeV": 4460941604639.07,
+ "psi_0_benchmark_quoted_GeV": 10000000000000.0,
+ "psi_0_quoted_vs_computed_ratio": 2.241679198311113,
+ "scan_rows": [
+  {
+   "H_c_GeV": 403060045.61956924,
+   "H_over_omega_at_psi0": 0.0003030536176764559,
+   "V0_GeV4": 1e+56,
+   "damping_ratio_3Hc_2mu": 0.0004285825362442747,
+   "damping_ratio_potential_only": 0.00034993617548878357,
+   "h_over_mu": 0.0002857216908295165,
+   "log10_V0": 56.0,
+   "underdamped": true
+  },
+  {
+   "H_c_GeV": 4030600456.195692,
+   "H_over_omega_at_psi0": 0.003030536176764559,
+   "V0_GeV4": 1e+58,
+   "damping_ratio_3Hc_2mu": 0.004285825362442747,
+   "damping_ratio_potential_only": 0.0034993617548878357,
+   "h_over_mu": 0.0028572169082951644,
+   "log10_V0": 58.0,
+   "underdamped": true
+  },
+  {
+   "H_c_GeV": 40306004561.95692,
+   "H_over_omega_at_psi0": 0.03030536176764559,
+   "V0_GeV4": 1e+60,
+   "damping_ratio_3Hc_2mu": 0.04285825362442747,
+   "damping_ratio_potential_only": 0.03499361754887835,
+   "h_over_mu": 0.028572169082951644,
+   "log10_V0": 60.0,
+   "underdamped": true
+  },
+  {
+   "H_c_GeV": 127458777796.92117,
+   "H_over_omega_at_psi0": 0.09583396850114657,
+   "V0_GeV4": 1e+61,
+   "damping_ratio_3Hc_2mu": 0.1355296979903575,
+   "damping_ratio_potential_only": 0.11065953502329419,
+   "h_over_mu": 0.09035313199357166,
+   "log10_V0": 61.0,
+   "underdamped": true
+  },
+  {
+   "H_c_GeV": 403060045619.5693,
+   "H_over_omega_at_psi0": 0.30305361767645594,
+   "V0_GeV4": 1e+62,
+   "damping_ratio_3Hc_2mu": 0.4285825362442747,
+   "damping_ratio_potential_only": 0.34993617548878353,
+   "h_over_mu": 0.2857216908295165,
+   "log10_V0": 62.0,
+   "underdamped": true
+  },
+  {
+   "H_c_GeV": 1274587777969.2117,
+   "H_over_omega_at_psi0": 0.9583396850114655,
+   "V0_GeV4": 1e+63,
+   "damping_ratio_3Hc_2mu": 1.3552969799035746,
+   "damping_ratio_potential_only": 1.106595350232942,
+   "h_over_mu": 0.9035313199357164,
+   "log10_V0": 63.0,
+   "underdamped": false
+  },
+  {
+   "H_c_GeV": 4030600456195.693,
+   "H_over_omega_at_psi0": 3.0305361767645596,
+   "V0_GeV4": 1e+64,
+   "damping_ratio_3Hc_2mu": 4.285825362442748,
+   "damping_ratio_potential_only": 3.499361754887836,
+   "h_over_mu": 2.857216908295165,
+   "log10_V0": 64.0,
+   "underdamped": false
+  }
+ ],
+ "schema": "ptum.qfa/v1.0"
+}

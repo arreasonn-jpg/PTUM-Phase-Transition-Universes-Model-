@@ -1,0 +1,156 @@
+{
+ "schema": "ptum.master_program.inventory_audit/v2.7.1",
+ "generated_utc": "2026-12-27T11:30:22Z",
+ "git_head_at_generation": "2a230145c5424822f2b80e66711e983b0565cfdd",
+ "boundaries": {
+  "audit_and_design_only": true,
+  "campaign_started": false,
+  "new_physical_claim": false,
+  "gate_promotion": false,
+  "maturity_increase_claimed": false,
+  "p01_status": "DESIGNED_NOT_RUN",
+  "previous_evidence_overwritten": false
+ },
+ "audited_package": {
+  "INVENTORY_v2.7.json": "3503158a27637aa074b0b7dceb1eb2f769b0b408c1af572c71862d6779e518ea",
+  "RAPOR_v2.7_ENVANTER.md": "89928eb9d8a20be128dc6f3b12173d4d3df8a616e3ce461de8221a2ee5e5b653",
+  "SHA256_MANIFEST_v2.7.json": "ae25069c8f627a71402f221e2ed055940a0d496291dcae3f9449127cacc1678c"
+ },
+ "audited_commit": "2a23014",
+ "method": "every number was re-measured by a second route; every claim was checked against source files rather than against the inventory's prose; corrections go to ERRATUM_v2.7_DENETIM.md",
+ "findings": {
+  "1_claim_classification_exists": {
+   "label": "MISSING_EVIDENCE",
+   "sub_labels": {
+    "category_table": "VERIFIED",
+    "item_level_classification": "MISSING_EVIDENCE"
+   },
+   "finding": "the four classes exist as section headers with a one-line gloss, and the category table sums to 55. What does not exist is a per-item register: only 36 of the 55 items are individually enumerated",
+   "measurement": "enumerated_total / items_without_item_level_listing (raw/claims_audit_v271.json)",
+   "consequence": "19 classifications are unverifiable at item level; the totals remain reproducible"
+  },
+  "2_totals_26_3_19_7": {
+   "label": "VERIFIED",
+   "finding": "26 + 3 + 19 + 7 = 55, and the four column sums equal the row sums",
+   "measurement": "raw/claims_audit_v271.json: table_totals, table_total_sum, table_rows",
+   "consequence": "the totals are correct as arithmetic; see finding 1 for what they are totals of"
+  },
+  "3_class_definitions_clear_and_consistent": {
+   "label": "INCONSISTENT",
+   "finding": "two different definitions of the same token are in use in the same programme. PTUM_THEORETICAL_INVENTORY_REPORT.md: PROVEN = 'derived from Lagrangian + validated numerically'. v2.6 MATHEMATICAL_RECIPE_AND_LIMITS: PROVEN = 'algebraic identity / elementary argument, checked numerically'. The v2.7 report places both vocabularies in one section without flagging that 'PROVEN' means different things in each",
+   "measurement": "the two legend strings, quoted verbatim in raw/label_legends_v271.json",
+   "consequence": "a reader can count '2 PROVEN' and '26 PROVEN' as the same currency. They are not. A glossary is required before any future document mixes them (ERRATUM item 3)"
+  },
+  "4_module_census_68_45_0": {
+   "label": "INCONSISTENT",
+   "finding": "the v2.7 report and the v2.7 artifact do not agree with each other. The report (committed at 2a23014) says 68 test+evidence / 45 evidence-only, 53 test files and 623 collected tests; the artifact committed in the same commit says 69 / 44, 54 test files and 636 collected tests. Cause: the artifact was regenerated after the v2.7 test file was written and the prose was not. A second-route recount confirms the artifact's arithmetic (no module is 'manifest-only', the weakest class is empty)",
+   "measurement": "raw/code_audit_v271.json: v27_reported vs committed artifact vs recount",
+   "sub_labels": {
+    "counts_arithmetic": "VERIFIED",
+    "report_vs_artifact": "INCONSISTENT",
+    "snapshot_stability": "VERIFIED_WITH_LIMITATIONS"
+   },
+   "consequence": "the numbers to quote are the artifact's, with the commit recorded (ERRATUM item 4). Any inventory that regenerates an artifact must restate its prose or state the snapshot commit"
+  },
+  "5_65_modules_with_schema_link": {
+   "label": "VERIFIED_WITH_LIMITATIONS",
+   "sub_labels": {
+    "string_presence": "VERIFIED",
+    "schema_producing_modules": "VERIFIED_WITH_LIMITATIONS"
+   },
+   "finding": "65 modules contain the string \"schema\"; only 45 of them also serialise JSON. 'Schema link' therefore overstates: the string can appear in a reader, a validator or a docstring",
+   "measurement": "raw/code_audit_v271.json: schema_mention vs schema_producer",
+   "consequence": "the claim should be restated as 'mentions a schema key' or narrowed to the 45 producers"
+  },
+  "6_pointers_support_their_claims": {
+   "label": "VERIFIED_WITH_LIMITATIONS",
+   "finding": "33/33 pointers resolve (the v2.7 claim is correct). Auditing whether they *support* the attached claim: CITATION_ONLY 1, DIRECT 27, MISMATCH 1, PARTIAL 4. The mismatch is P02's D1.2 anchor, which is about the Z2 bias and not about the Phi->psi transfer; the citation-only anchor is B7's 'D2.1', a section number that would match any mention; B11, P12 and P02's first anchor support part of their claim only",
+   "measurement": "raw/pointer_support_v271.json (one record per pointer)",
+   "consequence": "resolution and support are different properties; v2.7 verified the first and claimed both"
+  },
+  "7_branches_and_edges": {
+   "label": "INCONSISTENT",
+   "finding": "the 11 branches are stated consistently, but the dependency graph is not: the branches' own `feeds` fields declare 16 edges and the published edge list has 15. The missing edge is B1 -> B7 (the background feeds reheating). Three further edges are defensible only with a stated rationale: B2->B3, B3->B5 and B4->B7",
+   "measurement": "raw/edges_audit_v271.json",
+   "consequence": "the graph must be generated from `feeds`, not maintained beside it (ERRATUM item 1)"
+  },
+  "8_twenty_falsifiable_closing_conditions": {
+   "label": "VERIFIED_WITH_LIMITATIONS",
+   "finding": "18 of 20 closing conditions are falsifiable. P17 and P19 are not: each ends in a disjunction whose second branch is always satisfiable ('or the inventory records that none was found', 'or the framework is labelled phenomenological'). P07 and P14 are falsifiable only once a number is declared ('a measured budget', 'no tuned efficiency')",
+   "measurement": "raw/falsifiability_v271.json (one record per problem)",
+   "consequence": "P17 and P19 must be restated or marked as programme statements rather than problems"
+  },
+  "9_p17_delta_chi2_delta_aic_reproducible": {
+   "label": "NOT_INDEPENDENTLY_VERIFIED",
+   "finding": "the pair is arithmetically consistent: 2.264 - 0.264 = 2.000 = 2 x dk implies exactly one extra free parameter, and two independent documents quote 0.26/2.26 and 0.264/2.264. The underlying chi^2 values are not reproducible: PTUM_CLAIM_BOUNDARY.md states the chains exist only on the author's machine and that the difference is a sampled-minimum difference, not a likelihood ratio",
+   "measurement": "raw/p17_provenance_v271.json: the quoted lines, the arithmetic check, the absence of chain files (no Cobaya YAML, no .txt chain in the tree)",
+   "consequence": "P17 stays in the inventory as an observational problem; the numbers may be quoted only with the 'author-reported, sampled minimum' qualifier"
+  },
+  "10_machine_readable_gate_matrix_vs_log": {
+   "label": "VERIFIED_WITH_LIMITATIONS",
+   "finding": "the parsed matrix agrees with the last explicit status statement for all ten gates inside PTUM_10_OF_10_ACCEPTANCE.md. It also agrees with the v2.5 decision artifact and the v2.6 invariance record. But the same document (and PTUM_CLAIM_BOUNDARY.md) contains earlier statements that contradict the current status without an explicit retraction: e.g. 'Gate 4 remains PARTIAL' at line 2066 of the claim boundary, against the matrix's MET for the homogeneous domain. A reader who greps and stops early gets the wrong answer",
+   "measurement": "raw/gate_reconciliation_v271.json: four sources per gate, plus the superseded lines",
+   "consequence": "the status file is now machine-readable, but the documents are still authoritative and disagree by age. The erratum records the hazard with line numbers; correcting the documents is P20's job"
+  }
+ },
+ "label_counts": {
+  "VERIFIED": 1,
+  "VERIFIED_WITH_LIMITATIONS": 4,
+  "INCONSISTENT": 3,
+  "NOT_INDEPENDENTLY_VERIFIED": 1,
+  "MISSING_EVIDENCE": 1
+ },
+ "reproduction_of_v27": {
+  "gate_counts_same": true,
+  "claim_totals_same": true,
+  "code_census_report_says": {
+   "test+artifact": 68,
+   "artifact_only": 45,
+   "test_files": 53,
+   "collected": 623
+  },
+  "code_census_artifact_says": {
+   "counts": {
+    "test+artifact": 69,
+    "artifact": 44
+   },
+   "test_files": 54,
+   "collected": 636
+  },
+  "code_census_recount_now": {
+   "test+evidence": 69,
+   "evidence_only": 44
+  },
+  "report_vs_artifact_consistent": false,
+  "pointer_resolution_same": true,
+  "edges_consistent": false
+ },
+ "traceability": {
+  "each_finding_has_a_raw_file": true,
+  "raw_files": [
+   "claims_audit_v271.json",
+   "code_audit_v271.json",
+   "edges_audit_v271.json",
+   "falsifiability_v271.json",
+   "gate_reconciliation_v271.json",
+   "p17_provenance_v271.json",
+   "pointer_support_v271.json"
+  ]
+ },
+ "additional_observations": {
+  "E8_frozen_test_couples_snapshot_to_live_tree": {
+   "label": "INCONSISTENT",
+   "where": "tests/test_ptum_v27_inventory.py::test_code_coverage_is_recomputable_and_orphans_are_named",
+   "finding": "the assertion `artifact['count'] == len(ROOT.glob('ptum_*.py'))` measures the live tree against a frozen snapshot, so any module added after 2a23014 breaks it. It broke during this audit's first full-suite run (113 != 115)",
+   "action_taken": "the test was NOT edited (it is hashed in SHA256_MANIFEST_v2.7.json) and the new audit code was placed in validation/v2.7.1_inventory_audit/code/ so that the root census stays at 113; the placement is disclosed here and in ERRATUM E8",
+   "action_required_v2_8": "compare snapshot with snapshot, and name post-snapshot modules in an explicit delta list"
+  },
+  "E7_cyrillic_characters_in_report_schema": {
+   "label": "INCONSISTENT",
+   "where": "RAPOR_v2.7_ENVANTER.md §H ASCII diagram",
+   "finding": "the word 'defekt' contains Cyrillic characters ('defеkt'), a text-level defect with no functional effect",
+   "action_taken": "recorded only; the original document is not modified"
+  }
+ },
+ "risks": []
+}

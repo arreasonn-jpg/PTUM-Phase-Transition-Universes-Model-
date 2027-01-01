@@ -1,0 +1,1373 @@
+{
+ "reduction": {
+  "step_1": "ω_ψ²(t) = m_ψ²(Φ²(t)/Φ_c² − 1)",
+  "step_2": "Φ(t) = A_Φ sin(m_Φ t),  ρ_A = A_Φ/Φ_c,  m_Φ² = 2λ_φV₀/M_Pl²",
+  "step_3": "Φ² = (A_Φ²/2)(1 − cos 2m_Φt)  ⇒  ω_ψ² = ω̄²(1 + h cos 2m_Φt)",
+  "step_4": "ω̄² = m_ψ²(ρ_A²/2 − 1),  h = −(ρ_A²/2)/(ρ_A²/2 − 1)",
+  "step_5": "z = m_Φt ⇒ x'' + (a − 2q cos 2z)x = 0",
+  "a_definition": "a = ω̄²/m_Φ² = (m_ψ/m_Φ)²(ρ_A²/2 − 1)",
+  "q_definition": "q = −ω̄²h/(2m_Φ²) = −(m_ψ/(2m_Φ))²ρ_A²",
+  "note": "a and q are defined separately and are NOT proportional: a carries (ρ_A²/2 − 1), q carries ρ_A²/2"
+ },
+ "grid_rows": [
+  {
+   "V0_GeV4": 1e+55,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 259735331.43066773,
+   "rho_A": 0.9951564226176369,
+   "a": -74831.5402394668,
+   "q": -36699.54238026656,
+   "mu_adiabatic_per_z": 248.9114359192277,
+   "rate_adiabatic_GeV": 64651094305.36402,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.3216,
+   "amplitude_decay_per_period": 0.02290774416919237,
+   "campaign_over_Phi_period": 0.0586076920307993,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+55,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 259735331.43066773,
+   "rho_A": 0.9951564226176369,
+   "a": -74831.5402394668,
+   "q": -36699.54238026656,
+   "mu_adiabatic_per_z": 248.9114359192277,
+   "rate_adiabatic_GeV": 64651094305.36402,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.3216,
+   "amplitude_decay_per_period": 0.02290774416919237,
+   "campaign_over_Phi_period": 0.0586076920307993,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+55,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 259735331.43066773,
+   "rho_A": 0.9951564226176369,
+   "a": -74831.5402394668,
+   "q": -36699.54238026656,
+   "mu_adiabatic_per_z": 248.9114359192277,
+   "rate_adiabatic_GeV": 64651094305.36402,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.3216,
+   "amplitude_decay_per_period": 0.02290774416919237,
+   "campaign_over_Phi_period": 0.0586076920307993,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+55,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 259735331.43066773,
+   "rho_A": 0.9951564226176369,
+   "a": -748315402.3946682,
+   "q": -366995423.8026657,
+   "mu_adiabatic_per_z": 24891.143591922773,
+   "rate_adiabatic_GeV": 6465109430536.402,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.16,
+   "amplitude_decay_per_period": 0.02290774416919237,
+   "campaign_over_Phi_period": 0.0005860769203079929,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+55,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 259735331.43066773,
+   "rho_A": 0.9951564226176369,
+   "a": -748315402.3946682,
+   "q": -366995423.8026657,
+   "mu_adiabatic_per_z": 24891.143591922773,
+   "rate_adiabatic_GeV": 6465109430536.402,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.16,
+   "amplitude_decay_per_period": 0.02290774416919237,
+   "campaign_over_Phi_period": 0.0005860769203079929,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+55,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 259735331.43066773,
+   "rho_A": 0.9951564226176369,
+   "a": -748315402.3946682,
+   "q": -366995423.8026657,
+   "mu_adiabatic_per_z": 24891.143591922773,
+   "rate_adiabatic_GeV": 6465109430536.402,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.16,
+   "amplitude_decay_per_period": 0.02290774416919237,
+   "campaign_over_Phi_period": 0.0005860769203079929,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+55,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 259735331.43066773,
+   "rho_A": 0.9951564226176369,
+   "a": -7483154023946.683,
+   "q": -3669954238026.6577,
+   "mu_adiabatic_per_z": 2489114.3591922773,
+   "rate_adiabatic_GeV": 646510943053640.2,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.0,
+   "amplitude_decay_per_period": 0.02290774416919237,
+   "campaign_over_Phi_period": 5.86076920307993e-06,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+55,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 259735331.43066773,
+   "rho_A": 0.9951564226176369,
+   "a": -7483154023946.683,
+   "q": -3669954238026.6577,
+   "mu_adiabatic_per_z": 2489114.3591922773,
+   "rate_adiabatic_GeV": 646510943053640.2,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.0,
+   "amplitude_decay_per_period": 0.02290774416919237,
+   "campaign_over_Phi_period": 5.86076920307993e-06,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+55,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 259735331.43066773,
+   "rho_A": 0.9951564226176369,
+   "a": -7483154023946.683,
+   "q": -3669954238026.6577,
+   "mu_adiabatic_per_z": 2489114.3591922773,
+   "rate_adiabatic_GeV": 646510943053640.2,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.0,
+   "amplitude_decay_per_period": 0.02290774416919237,
+   "campaign_over_Phi_period": 5.86076920307993e-06,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+58,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 8213552361.396303,
+   "rho_A": 0.9951564226176369,
+   "a": -74.83154023946685,
+   "q": -36.69954238026658,
+   "mu_adiabatic_per_z": 7.871270731678072,
+   "rate_adiabatic_GeV": 64651094305.36404,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.3216,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 1.8533379522302493,
+   "monodromy": {
+    "a": -74.83154023946685,
+    "q": -36.69954238026658,
+    "trace": 67277757856.15627,
+    "abs_eigenvalues": [
+     67277757856.15627,
+     7.62939453125e-06
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 7.9361324893614835
+   },
+   "floquet_minus_adiabatic_rel": 0.008240315940649114
+  },
+  {
+   "V0_GeV4": 1e+58,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 8213552361.396303,
+   "rho_A": 0.9951564226176369,
+   "a": -74.83154023946685,
+   "q": -36.69954238026658,
+   "mu_adiabatic_per_z": 7.871270731678072,
+   "rate_adiabatic_GeV": 64651094305.36404,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.3216,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 1.8533379522302493,
+   "monodromy": {
+    "a": -74.83154023946685,
+    "q": -36.69954238026658,
+    "trace": 67277757856.15627,
+    "abs_eigenvalues": [
+     67277757856.15627,
+     7.62939453125e-06
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 7.9361324893614835
+   },
+   "floquet_minus_adiabatic_rel": 0.008240315940649114
+  },
+  {
+   "V0_GeV4": 1e+58,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 8213552361.396303,
+   "rho_A": 0.9951564226176369,
+   "a": -74.83154023946685,
+   "q": -36.69954238026658,
+   "mu_adiabatic_per_z": 7.871270731678072,
+   "rate_adiabatic_GeV": 64651094305.36404,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.3216,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 1.8533379522302493,
+   "monodromy": {
+    "a": -74.83154023946685,
+    "q": -36.69954238026658,
+    "trace": 67277757856.15627,
+    "abs_eigenvalues": [
+     67277757856.15627,
+     7.62939453125e-06
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 7.9361324893614835
+   },
+   "floquet_minus_adiabatic_rel": 0.008240315940649114
+  },
+  {
+   "V0_GeV4": 1e+58,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 8213552361.396303,
+   "rho_A": 0.9951564226176369,
+   "a": -748315.4023946684,
+   "q": -366995.4238026658,
+   "mu_adiabatic_per_z": 787.127073167807,
+   "rate_adiabatic_GeV": 6465109430536.402,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.16,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 0.018533379522302492,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+58,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 8213552361.396303,
+   "rho_A": 0.9951564226176369,
+   "a": -748315.4023946684,
+   "q": -366995.4238026658,
+   "mu_adiabatic_per_z": 787.127073167807,
+   "rate_adiabatic_GeV": 6465109430536.402,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.16,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 0.018533379522302492,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+58,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 8213552361.396303,
+   "rho_A": 0.9951564226176369,
+   "a": -748315.4023946684,
+   "q": -366995.4238026658,
+   "mu_adiabatic_per_z": 787.127073167807,
+   "rate_adiabatic_GeV": 6465109430536.402,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.16,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 0.018533379522302492,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+58,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 8213552361.396303,
+   "rho_A": 0.9951564226176369,
+   "a": -7483154023.946686,
+   "q": -3669954238.026659,
+   "mu_adiabatic_per_z": 78712.70731678071,
+   "rate_adiabatic_GeV": 646510943053640.2,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.0,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 0.00018533379522302497,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+58,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 8213552361.396303,
+   "rho_A": 0.9951564226176369,
+   "a": -7483154023.946686,
+   "q": -3669954238.026659,
+   "mu_adiabatic_per_z": 78712.70731678071,
+   "rate_adiabatic_GeV": 646510943053640.2,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.0,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 0.00018533379522302497,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+58,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 8213552361.396303,
+   "rho_A": 0.9951564226176369,
+   "a": -7483154023.946686,
+   "q": -3669954238.026659,
+   "mu_adiabatic_per_z": 78712.70731678071,
+   "rate_adiabatic_GeV": 646510943053640.2,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.0,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 0.00018533379522302497,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+61,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 259735331430.6677,
+   "rho_A": 0.9951564226176369,
+   "a": -0.07483154023946684,
+   "q": -0.036699542380266584,
+   "mu_adiabatic_per_z": 0.2489114359192277,
+   "rate_adiabatic_GeV": 64651094305.36401,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.3216,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 58.607692030799285,
+   "monodromy": {
+    "a": -0.07483154023946684,
+    "q": -0.036699542380266584,
+    "trace": 2.778173931460711,
+    "abs_eigenvalues": [
+     2.3532252329732937,
+     0.42494869848741723
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 0.27240540743146113
+   },
+   "floquet_minus_adiabatic_rel": 0.09438687067739736
+  },
+  {
+   "V0_GeV4": 1e+61,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 259735331430.6677,
+   "rho_A": 0.9951564226176369,
+   "a": -0.07483154023946684,
+   "q": -0.036699542380266584,
+   "mu_adiabatic_per_z": 0.2489114359192277,
+   "rate_adiabatic_GeV": 64651094305.36401,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.3216,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 58.607692030799285,
+   "monodromy": {
+    "a": -0.07483154023946684,
+    "q": -0.036699542380266584,
+    "trace": 2.778173931460711,
+    "abs_eigenvalues": [
+     2.3532252329732937,
+     0.42494869848741723
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 0.27240540743146113
+   },
+   "floquet_minus_adiabatic_rel": 0.09438687067739736
+  },
+  {
+   "V0_GeV4": 1e+61,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 259735331430.6677,
+   "rho_A": 0.9951564226176369,
+   "a": -0.07483154023946684,
+   "q": -0.036699542380266584,
+   "mu_adiabatic_per_z": 0.2489114359192277,
+   "rate_adiabatic_GeV": 64651094305.36401,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.3216,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 58.607692030799285,
+   "monodromy": {
+    "a": -0.07483154023946684,
+    "q": -0.036699542380266584,
+    "trace": 2.778173931460711,
+    "abs_eigenvalues": [
+     2.3532252329732937,
+     0.42494869848741723
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 0.27240540743146113
+   },
+   "floquet_minus_adiabatic_rel": 0.09438687067739736
+  },
+  {
+   "V0_GeV4": 1e+61,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 259735331430.6677,
+   "rho_A": 0.9951564226176369,
+   "a": -748.3154023946685,
+   "q": -366.9954238026658,
+   "mu_adiabatic_per_z": 24.891143591922777,
+   "rate_adiabatic_GeV": 6465109430536.403,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.161,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 0.5860769203079929,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+61,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 259735331430.6677,
+   "rho_A": 0.9951564226176369,
+   "a": -748.3154023946685,
+   "q": -366.9954238026658,
+   "mu_adiabatic_per_z": 24.891143591922777,
+   "rate_adiabatic_GeV": 6465109430536.403,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.161,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 0.5860769203079929,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+61,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 259735331430.6677,
+   "rho_A": 0.9951564226176369,
+   "a": -748.3154023946685,
+   "q": -366.9954238026658,
+   "mu_adiabatic_per_z": 24.891143591922777,
+   "rate_adiabatic_GeV": 6465109430536.403,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.161,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 0.5860769203079929,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+61,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 259735331430.6677,
+   "rho_A": 0.9951564226176369,
+   "a": -7483154.023946685,
+   "q": -3669954.2380266585,
+   "mu_adiabatic_per_z": 2489.1143591922773,
+   "rate_adiabatic_GeV": 646510943053640.1,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.0,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 0.005860769203079929,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+61,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 259735331430.6677,
+   "rho_A": 0.9951564226176369,
+   "a": -7483154.023946685,
+   "q": -3669954.2380266585,
+   "mu_adiabatic_per_z": 2489.1143591922773,
+   "rate_adiabatic_GeV": 646510943053640.1,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.0,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 0.005860769203079929,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+61,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 259735331430.6677,
+   "rho_A": 0.9951564226176369,
+   "a": -7483154.023946685,
+   "q": -3669954.2380266585,
+   "mu_adiabatic_per_z": 2489.1143591922773,
+   "rate_adiabatic_GeV": 646510943053640.1,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.0,
+   "amplitude_decay_per_period": 0.022907744169192338,
+   "campaign_over_Phi_period": 0.005860769203079929,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+63,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 2597353314306.6772,
+   "rho_A": 0.9951564226176369,
+   "a": -0.0007483154023946682,
+   "q": -0.00036699542380266566,
+   "mu_adiabatic_per_z": 0.024891143591922776,
+   "rate_adiabatic_GeV": 64651094305.36403,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.3216,
+   "amplitude_decay_per_period": 0.02290774416919235,
+   "campaign_over_Phi_period": 586.076920307993,
+   "monodromy": {
+    "a": -0.0007483154023946682,
+    "q": -0.00036699542380266566,
+    "trace": 2.0073894587025416,
+    "abs_eigenvalues": [
+     1.0897360550472444,
+     0.9176534036552974
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 0.027354124184968874
+   },
+   "floquet_minus_adiabatic_rel": 0.09895007772344137
+  },
+  {
+   "V0_GeV4": 1e+63,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 2597353314306.6772,
+   "rho_A": 0.9951564226176369,
+   "a": -0.0007483154023946682,
+   "q": -0.00036699542380266566,
+   "mu_adiabatic_per_z": 0.024891143591922776,
+   "rate_adiabatic_GeV": 64651094305.36403,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.3216,
+   "amplitude_decay_per_period": 0.02290774416919235,
+   "campaign_over_Phi_period": 586.076920307993,
+   "monodromy": {
+    "a": -0.0007483154023946682,
+    "q": -0.00036699542380266566,
+    "trace": 2.0073894587025416,
+    "abs_eigenvalues": [
+     1.0897360550472444,
+     0.9176534036552974
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 0.027354124184968874
+   },
+   "floquet_minus_adiabatic_rel": 0.09895007772344137
+  },
+  {
+   "V0_GeV4": 1e+63,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 2597353314306.6772,
+   "rho_A": 0.9951564226176369,
+   "a": -0.0007483154023946682,
+   "q": -0.00036699542380266566,
+   "mu_adiabatic_per_z": 0.024891143591922776,
+   "rate_adiabatic_GeV": 64651094305.36403,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.3216,
+   "amplitude_decay_per_period": 0.02290774416919235,
+   "campaign_over_Phi_period": 586.076920307993,
+   "monodromy": {
+    "a": -0.0007483154023946682,
+    "q": -0.00036699542380266566,
+    "trace": 2.0073894587025416,
+    "abs_eigenvalues": [
+     1.0897360550472444,
+     0.9176534036552974
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 0.027354124184968874
+   },
+   "floquet_minus_adiabatic_rel": 0.09895007772344137
+  },
+  {
+   "V0_GeV4": 1e+63,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 2597353314306.6772,
+   "rho_A": 0.9951564226176369,
+   "a": -7.483154023946684,
+   "q": -3.6699542380266577,
+   "mu_adiabatic_per_z": 2.4891143591922775,
+   "rate_adiabatic_GeV": 6465109430536.403,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.161,
+   "amplitude_decay_per_period": 0.02290774416919235,
+   "campaign_over_Phi_period": 5.860769203079929,
+   "monodromy": {
+    "a": -7.483154023946684,
+    "q": -3.6699542380266577,
+    "trace": 3123.1222994546897,
+    "abs_eigenvalues": [
+     3123.121979262265,
+     0.0003201924250788579
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 2.56130864250877
+   },
+   "floquet_minus_adiabatic_rel": 0.02900400419525914
+  },
+  {
+   "V0_GeV4": 1e+63,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 2597353314306.6772,
+   "rho_A": 0.9951564226176369,
+   "a": -7.483154023946684,
+   "q": -3.6699542380266577,
+   "mu_adiabatic_per_z": 2.4891143591922775,
+   "rate_adiabatic_GeV": 6465109430536.403,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.161,
+   "amplitude_decay_per_period": 0.02290774416919235,
+   "campaign_over_Phi_period": 5.860769203079929,
+   "monodromy": {
+    "a": -7.483154023946684,
+    "q": -3.6699542380266577,
+    "trace": 3123.1222994546897,
+    "abs_eigenvalues": [
+     3123.121979262265,
+     0.0003201924250788579
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 2.56130864250877
+   },
+   "floquet_minus_adiabatic_rel": 0.02900400419525914
+  },
+  {
+   "V0_GeV4": 1e+63,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 2597353314306.6772,
+   "rho_A": 0.9951564226176369,
+   "a": -7.483154023946684,
+   "q": -3.6699542380266577,
+   "mu_adiabatic_per_z": 2.4891143591922775,
+   "rate_adiabatic_GeV": 6465109430536.403,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.161,
+   "amplitude_decay_per_period": 0.02290774416919235,
+   "campaign_over_Phi_period": 5.860769203079929,
+   "monodromy": {
+    "a": -7.483154023946684,
+    "q": -3.6699542380266577,
+    "trace": 3123.1222994546897,
+    "abs_eigenvalues": [
+     3123.121979262265,
+     0.0003201924250788579
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 2.56130864250877
+   },
+   "floquet_minus_adiabatic_rel": 0.02900400419525914
+  },
+  {
+   "V0_GeV4": 1e+63,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 2597353314306.6772,
+   "rho_A": 0.9951564226176369,
+   "a": -74831.54023946683,
+   "q": -36699.542380266575,
+   "mu_adiabatic_per_z": 248.91143591922776,
+   "rate_adiabatic_GeV": 646510943053640.4,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.1,
+   "amplitude_decay_per_period": 0.02290774416919235,
+   "campaign_over_Phi_period": 0.058607692030799304,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+63,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 2597353314306.6772,
+   "rho_A": 0.9951564226176369,
+   "a": -74831.54023946683,
+   "q": -36699.542380266575,
+   "mu_adiabatic_per_z": 248.91143591922776,
+   "rate_adiabatic_GeV": 646510943053640.4,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.1,
+   "amplitude_decay_per_period": 0.02290774416919235,
+   "campaign_over_Phi_period": 0.058607692030799304,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+63,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 2597353314306.6772,
+   "rho_A": 0.9951564226176369,
+   "a": -74831.54023946683,
+   "q": -36699.542380266575,
+   "mu_adiabatic_per_z": 248.91143591922776,
+   "rate_adiabatic_GeV": 646510943053640.4,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.1,
+   "amplitude_decay_per_period": 0.02290774416919235,
+   "campaign_over_Phi_period": 0.058607692030799304,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 8213552361396.304,
+   "rho_A": 0.9951564226176369,
+   "a": -7.483154023946684e-05,
+   "q": -3.6699542380266576e-05,
+   "mu_adiabatic_per_z": 0.00787127073167807,
+   "rate_adiabatic_GeV": 64651094305.36402,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.32161,
+   "amplitude_decay_per_period": 0.022907744169192328,
+   "campaign_over_Phi_period": 1853.3379522302494,
+   "monodromy": {
+    "a": -7.483154023946684e-05,
+    "q": -3.6699542380266576e-05,
+    "trace": 2.00073859650884,
+    "abs_eigenvalues": [
+     1.0275489393491792,
+     0.9731896571596604
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 0.00865048362010361
+   },
+   "floquet_minus_adiabatic_rel": 0.0989945480200018
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 8213552361396.304,
+   "rho_A": 0.9951564226176369,
+   "a": -7.483154023946684e-05,
+   "q": -3.6699542380266576e-05,
+   "mu_adiabatic_per_z": 0.00787127073167807,
+   "rate_adiabatic_GeV": 64651094305.36402,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.32161,
+   "amplitude_decay_per_period": 0.022907744169192328,
+   "campaign_over_Phi_period": 1853.3379522302494,
+   "monodromy": {
+    "a": -7.483154023946684e-05,
+    "q": -3.6699542380266576e-05,
+    "trace": 2.00073859650884,
+    "abs_eigenvalues": [
+     1.0275489393491792,
+     0.9731896571596604
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 0.00865048362010361
+   },
+   "floquet_minus_adiabatic_rel": 0.0989945480200018
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "m_psi_GeV": 100000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 8213552361396.304,
+   "rho_A": 0.9951564226176369,
+   "a": -7.483154023946684e-05,
+   "q": -3.6699542380266576e-05,
+   "mu_adiabatic_per_z": 0.00787127073167807,
+   "rate_adiabatic_GeV": 64651094305.36402,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 71051519847.32161,
+   "amplitude_decay_per_period": 0.022907744169192328,
+   "campaign_over_Phi_period": 1853.3379522302494,
+   "monodromy": {
+    "a": -7.483154023946684e-05,
+    "q": -3.6699542380266576e-05,
+    "trace": 2.00073859650884,
+    "abs_eigenvalues": [
+     1.0275489393491792,
+     0.9731896571596604
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 0.00865048362010361
+   },
+   "floquet_minus_adiabatic_rel": 0.0989945480200018
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 8213552361396.304,
+   "rho_A": 0.9951564226176369,
+   "a": -0.7483154023946685,
+   "q": -0.3669954238026658,
+   "mu_adiabatic_per_z": 0.7871270731678073,
+   "rate_adiabatic_GeV": 6465109430536.404,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.161,
+   "amplitude_decay_per_period": 0.022907744169192328,
+   "campaign_over_Phi_period": 18.533379522302493,
+   "monodromy": {
+    "a": -0.7483154023946685,
+    "q": -0.3669954238026658,
+    "trace": 14.158337641782182,
+    "abs_eigenvalues": [
+     14.08735198021834,
+     0.07098566156384223
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 0.8420179392501125
+   },
+   "floquet_minus_adiabatic_rel": 0.06973571098424541
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 8213552361396.304,
+   "rho_A": 0.9951564226176369,
+   "a": -0.7483154023946685,
+   "q": -0.3669954238026658,
+   "mu_adiabatic_per_z": 0.7871270731678073,
+   "rate_adiabatic_GeV": 6465109430536.404,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.161,
+   "amplitude_decay_per_period": 0.022907744169192328,
+   "campaign_over_Phi_period": 18.533379522302493,
+   "monodromy": {
+    "a": -0.7483154023946685,
+    "q": -0.3669954238026658,
+    "trace": 14.158337641782182,
+    "abs_eigenvalues": [
+     14.08735198021834,
+     0.07098566156384223
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 0.8420179392501125
+   },
+   "floquet_minus_adiabatic_rel": 0.06973571098424541
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "m_psi_GeV": 10000000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 8213552361396.304,
+   "rho_A": 0.9951564226176369,
+   "a": -0.7483154023946685,
+   "q": -0.3669954238026658,
+   "mu_adiabatic_per_z": 0.7871270731678073,
+   "rate_adiabatic_GeV": 6465109430536.404,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 7105151984732.161,
+   "amplitude_decay_per_period": 0.022907744169192328,
+   "campaign_over_Phi_period": 18.533379522302493,
+   "monodromy": {
+    "a": -0.7483154023946685,
+    "q": -0.3669954238026658,
+    "trace": 14.158337641782182,
+    "abs_eigenvalues": [
+     14.08735198021834,
+     0.07098566156384223
+    ],
+    "unstable": true,
+    "floquet_exponent_per_z": 0.8420179392501125
+   },
+   "floquet_minus_adiabatic_rel": 0.06973571098424541
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 0.01,
+   "m_Phi_GeV": 8213552361396.304,
+   "rho_A": 0.9951564226176369,
+   "a": -7483.154023946684,
+   "q": -3669.9542380266575,
+   "mu_adiabatic_per_z": 78.71270731678071,
+   "rate_adiabatic_GeV": 646510943053640.2,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.0,
+   "amplitude_decay_per_period": 0.022907744169192328,
+   "campaign_over_Phi_period": 0.18533379522302496,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 0.1,
+   "m_Phi_GeV": 8213552361396.304,
+   "rho_A": 0.9951564226176369,
+   "a": -7483.154023946684,
+   "q": -3669.9542380266575,
+   "mu_adiabatic_per_z": 78.71270731678071,
+   "rate_adiabatic_GeV": 646510943053640.2,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.0,
+   "amplitude_decay_per_period": 0.022907744169192328,
+   "campaign_over_Phi_period": 0.18533379522302496,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "m_psi_GeV": 1000000000000000.0,
+   "lambda_psi": 1.0,
+   "m_Phi_GeV": 8213552361396.304,
+   "rho_A": 0.9951564226176369,
+   "a": -7483.154023946684,
+   "q": -3669.9542380266575,
+   "mu_adiabatic_per_z": 78.71270731678071,
+   "rate_adiabatic_GeV": 646510943053640.2,
+   "instability_present": true,
+   "constant_coefficient_rate_GeV": 710515198473216.0,
+   "amplitude_decay_per_period": 0.022907744169192328,
+   "campaign_over_Phi_period": 0.18533379522302496,
+   "monodromy": null,
+   "floquet_minus_adiabatic_rel": null,
+   "monodromy_skipped_because": "|a| > 100: the fundamental matrix grows like e^{√|a|·π} and overflows double precision"
+  }
+ ],
+ "n_points": 45,
+ "n_with_monodromy": 18,
+ "max_floquet_vs_adiabatic_rel": 0.0989945480200018,
+ "all_unstable": true,
+ "min_rate_over_constant_coefficient": 0.9099185273487311,
+ "stability_chart": [
+  {
+   "a": -2.0,
+   "q": 0.0,
+   "|tr M|": 85.0314572034312,
+   "unstable": true
+  },
+  {
+   "a": -2.0,
+   "q": 0.05,
+   "|tr M|": 84.99211675738151,
+   "unstable": true
+  },
+  {
+   "a": -2.0,
+   "q": 0.1,
+   "|tr M|": 84.87411043692316,
+   "unstable": true
+  },
+  {
+   "a": -2.0,
+   "q": 0.2,
+   "|tr M|": 84.40231040108354,
+   "unstable": true
+  },
+  {
+   "a": -2.0,
+   "q": 0.5,
+   "|tr M|": 81.10979537167086,
+   "unstable": true
+  },
+  {
+   "a": -1.0,
+   "q": 0.0,
+   "|tr M|": 23.18390655098354,
+   "unstable": true
+  },
+  {
+   "a": -1.0,
+   "q": 0.05,
+   "|tr M|": 23.161231551961478,
+   "unstable": true
+  },
+  {
+   "a": -1.0,
+   "q": 0.1,
+   "|tr M|": 23.09321732612922,
+   "unstable": true
+  },
+  {
+   "a": -1.0,
+   "q": 0.2,
+   "|tr M|": 22.821321976205354,
+   "unstable": true
+  },
+  {
+   "a": -1.0,
+   "q": 0.5,
+   "|tr M|": 20.92528756887033,
+   "unstable": true
+  },
+  {
+   "a": -0.5,
+   "q": 0.0,
+   "|tr M|": 9.329065183792064,
+   "unstable": true
+  },
+  {
+   "a": -0.5,
+   "q": 0.05,
+   "|tr M|": 9.31219749893334,
+   "unstable": true
+  },
+  {
+   "a": -0.5,
+   "q": 0.1,
+   "|tr M|": 9.261603523960593,
+   "unstable": true
+  },
+  {
+   "a": -0.5,
+   "q": 0.2,
+   "|tr M|": 9.05936380106719,
+   "unstable": true
+  },
+  {
+   "a": -0.5,
+   "q": 0.5,
+   "|tr M|": 7.649782439542129,
+   "unstable": true
+  },
+  {
+   "a": 0.0,
+   "q": 0.0,
+   "|tr M|": 2.0,
+   "unstable": false
+  },
+  {
+   "a": 0.0,
+   "q": 0.05,
+   "|tr M|": 1.9876636301129922,
+   "unstable": false
+  },
+  {
+   "a": 0.0,
+   "q": 0.1,
+   "|tr M|": 1.9506621476037278,
+   "unstable": false
+  },
+  {
+   "a": 0.0,
+   "q": 0.2,
+   "|tr M|": 1.8027706119087021,
+   "unstable": false
+  },
+  {
+   "a": 0.0,
+   "q": 0.5,
+   "|tr M|": 0.772651143629739,
+   "unstable": false
+  },
+  {
+   "a": 0.5,
+   "q": 0.0,
+   "|tr M|": 1.2113997341550042,
+   "unstable": false
+  },
+  {
+   "a": 0.5,
+   "q": 0.05,
+   "|tr M|": 1.2202371315468785,
+   "unstable": false
+  },
+  {
+   "a": 0.5,
+   "q": 0.1,
+   "|tr M|": 1.2467429401078605,
+   "unstable": false
+  },
+  {
+   "a": 0.5,
+   "q": 0.2,
+   "|tr M|": 1.352670431678615,
+   "unstable": false
+  },
+  {
+   "a": 0.5,
+   "q": 0.5,
+   "|tr M|": 2.0898767741614934,
+   "unstable": true
+  },
+  {
+   "a": 0.75,
+   "q": 0.0,
+   "|tr M|": 1.8254483962024566,
+   "unstable": false
+  },
+  {
+   "a": 0.75,
+   "q": 0.05,
+   "|tr M|": 1.8328586633478923,
+   "unstable": false
+  },
+  {
+   "a": 0.75,
+   "q": 0.1,
+   "|tr M|": 1.8550836332810245,
+   "unstable": false
+  },
+  {
+   "a": 0.75,
+   "q": 0.2,
+   "|tr M|": 1.9438960513026535,
+   "unstable": false
+  },
+  {
+   "a": 0.75,
+   "q": 0.5,
+   "|tr M|": 2.5616676768104947,
+   "unstable": true
+  },
+  {
+   "a": 1.0,
+   "q": 0.0,
+   "|tr M|": 1.9999999999996103,
+   "unstable": false
+  },
+  {
+   "a": 1.0,
+   "q": 0.05,
+   "|tr M|": 2.006168059265823,
+   "unstable": true
+  },
+  {
+   "a": 1.0,
+   "q": 0.1,
+   "|tr M|": 2.024666915415671,
+   "unstable": true
+  },
+  {
+   "a": 1.0,
+   "q": 0.2,
+   "|tr M|": 2.0985825254183013,
+   "unstable": true
+  },
+  {
+   "a": 1.0,
+   "q": 0.5,
+   "|tr M|": 2.6124189066235344,
+   "unstable": true
+  },
+  {
+   "a": 1.25,
+   "q": 0.0,
+   "|tr M|": 1.8640648476278687,
+   "unstable": false
+  },
+  {
+   "a": 1.25,
+   "q": 0.05,
+   "|tr M|": 1.8691556762821557,
+   "unstable": false
+  },
+  {
+   "a": 1.25,
+   "q": 0.1,
+   "|tr M|": 1.8844233110883633,
+   "unstable": false
+  },
+  {
+   "a": 1.25,
+   "q": 0.2,
+   "|tr M|": 1.945421092424295,
+   "unstable": false
+  },
+  {
+   "a": 1.25,
+   "q": 0.5,
+   "|tr M|": 2.369148644422801,
+   "unstable": true
+  },
+  {
+   "a": 2.0,
+   "q": 0.0,
+   "|tr M|": 0.532510684088981,
+   "unstable": false
+  },
+  {
+   "a": 2.0,
+   "q": 0.05,
+   "|tr M|": 0.5351869462671939,
+   "unstable": false
+  },
+  {
+   "a": 2.0,
+   "q": 0.1,
+   "|tr M|": 0.5432120832760796,
+   "unstable": false
+  },
+  {
+   "a": 2.0,
+   "q": 0.2,
+   "|tr M|": 0.5752578960412496,
+   "unstable": false
+  },
+  {
+   "a": 2.0,
+   "q": 0.5,
+   "|tr M|": 0.7971286284330334,
+   "unstable": false
+  },
+  {
+   "a": 2.5,
+   "q": 0.0,
+   "|tr M|": 0.5043072541300935,
+   "unstable": false
+  },
+  {
+   "a": 2.5,
+   "q": 0.05,
+   "|tr M|": 0.5027052417828399,
+   "unstable": false
+  },
+  {
+   "a": 2.5,
+   "q": 0.1,
+   "|tr M|": 0.4979022045395324,
+   "unstable": false
+  },
+  {
+   "a": 2.5,
+   "q": 0.2,
+   "|tr M|": 0.47873504571214354,
+   "unstable": false
+  },
+  {
+   "a": 2.5,
+   "q": 0.5,
+   "|tr M|": 0.34657857115988644,
+   "unstable": false
+  },
+  {
+   "a": 4.0,
+   "q": 0.0,
+   "|tr M|": 1.9999999999992308,
+   "unstable": false
+  },
+  {
+   "a": 4.0,
+   "q": 0.05,
+   "|tr M|": 2.0000001338626787,
+   "unstable": true
+  },
+  {
+   "a": 4.0,
+   "q": 0.1,
+   "|tr M|": 2.0000021417359153,
+   "unstable": true
+  },
+  {
+   "a": 4.0,
+   "q": 0.2,
+   "|tr M|": 2.000034262794804,
+   "unstable": true
+  },
+  {
+   "a": 4.0,
+   "q": 0.5,
+   "|tr M|": 2.0013370243371464,
+   "unstable": true
+  }
+ ],
+ "resonance_boundary": [
+  {
+   "q": 0.05,
+   "unstable_band_in_a": [
+    0.95,
+    1.0474999999999999
+   ],
+   "analytic_first_order": [
+    0.95,
+    1.05
+   ],
+   "note": "agreement to the O(q²) width of the first-order formula"
+  },
+  {
+   "q": 0.1,
+   "unstable_band_in_a": [
+    0.9,
+    1.0975000000000001
+   ],
+   "analytic_first_order": [
+    0.9,
+    1.1
+   ],
+   "note": "agreement to the O(q²) width of the first-order formula"
+  },
+  {
+   "q": 0.2,
+   "unstable_band_in_a": [
+    0.7975,
+    1.1925
+   ],
+   "analytic_first_order": [
+    0.8,
+    1.2
+   ],
+   "note": "agreement to the O(q²) width of the first-order formula"
+  }
+ ],
+ "correction_of_O4": {
+  "what_O4_said": "'a < 0 at every point, so the grid sits in the tachyonic strip and no band structure applies'",
+  "what_is_true": "a < 0 means the Floquet exponent is positive for *every* q, i.e. instability is present everywhere in the strip. The absence claim is wrong if read as 'no instability'; what is absent is the parametric (band) mechanism",
+  "what_the_numbers_show": "the Floquet exponent equals the adiabatic average of the tachyon rate to within a few per cent and is never larger than the constant-coefficient rate — the modulation always reduces the growth",
+  "verdict": "O4's conclusion survives; O4's wording did not"
+ },
+ "validity_of_the_periodic_approximation": {
+  "condition": "ρ_A and m_Φ constant over one period, i.e. |d ln ρ_A/dt| ≪ m_Φ. With H/m_Φ = 0.4007 the amplitude decays by exp(−3πH/m_Φ) ≈ 0.023 per period",
+  "consequence": "the Mathieu description is a *local* device valid for ≲ 1 oscillation; over the campaign window (5.9e-6 … 1853 periods) the modulation is damped away and what remains is a constant −m_ψ² tachyon",
+  "does_it_change_the_conclusion": "no: both descriptions give the same positive exponent, which is why the pump bound of §4 does not depend on the reduction"
+ },
+ "label": "ANALYTICALLY_DERIVED"
+}

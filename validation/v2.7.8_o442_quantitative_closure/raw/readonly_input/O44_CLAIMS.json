@@ -1,0 +1,152 @@
+{
+ "claims": [
+  {
+   "id": "O44-1",
+   "claim": "psi = a^{-3/2} chi turns the damped equation into chi'' + Omega^2 chi = 0 with Omega^2 = m_eff^2 - (3/2)Hdot - (9/4)H^2",
+   "label": "MATHEMATICALLY_PROVEN",
+   "evidence": "symbolic identity, forward and back substitution, plus numerical agreement on two analytic backgrounds",
+   "where": "O44_A_DAMPING.json"
+  },
+  {
+   "id": "O44-2",
+   "claim": "the -(9/4)H^2 term is always negative and the -(3/2)Hdot term is always positive (=(3/4)(Phi_dot^2+psi_dot^2)/M_Pl^2): damping does not act as a single sign-definite correction",
+   "label": "MATHEMATICALLY_PROVEN",
+   "evidence": "Einstein substitution",
+   "where": "O44_A_DAMPING.json"
+  },
+  {
+   "id": "O44-3",
+   "claim": "dE_psi/dt = -3H psi_dot^2 + (1/2)(dm_eff^2/dt) psi^2 (plus -lam psi^3 psi_dot when the quartic is kept)",
+   "label": "MATHEMATICALLY_PROVEN",
+   "evidence": "symbolic differentiation with the source equation",
+   "where": "O44_ENERGY.json"
+  },
+  {
+   "id": "O44-4",
+   "claim": "E_psi is indefinite when m_eff^2 < 0 and is negative over 92-99% of the audited windows; it is not an energy",
+   "label": "MATHEMATICALLY_PROVEN",
+   "evidence": "counterexample psi_dot=0; measured negative fraction",
+   "where": "O44_ENERGY.json"
+  },
+  {
+   "id": "O44-5",
+   "claim": "G <= inf_{k0} int (1/2)(-3H + sqrt(9H^2 + (k0 - m^2/k0)^2)) dt for arbitrary H(t), m^2(t) (Grönwall / logarithmic norm)",
+   "label": "MATHEMATICALLY_PROVEN",
+   "evidence": "matrix-measure derivation plus numerical verification on seven controlled systems; never violated",
+   "where": "O44_METHODS.json, O44_SYNTHETIC.json"
+  },
+  {
+   "id": "O44-6",
+   "claim": "the infimum over k0 equals gamma(H,|m^2|) when m^2<0 and equals -3H/2 when m^2>0",
+   "label": "MATHEMATICALLY_PROVEN",
+   "evidence": "stationary point k0=sqrt(|m^2|)",
+   "where": "O44_A_DAMPING.json"
+  },
+  {
+   "id": "O44-7",
+   "claim": "the Wronskian obeys Wdot = -3H W, so there is no second growing mode",
+   "label": "MATHEMATICALLY_PROVEN",
+   "evidence": "symbolic",
+   "where": "O44_METHODS.json"
+  },
+  {
+   "id": "O44-8",
+   "claim": "where Omega^2 <= -kappa^2 < 0 and the seed is aligned, G >= kappa dtau - (3/2) int H dt - ln 2 (Sturm comparison in the chi frame)",
+   "label": "MATHEMATICALLY_PROVEN",
+   "evidence": "comparison with the constant-coefficient cosh solution",
+   "where": "O44_METHODS.json"
+  },
+  {
+   "id": "O44-9",
+   "claim": "the PTUM background is never exactly periodic (Hdot = -Phi_dot^2/(2M^2) <= 0), so Floquet theory does not apply to it",
+   "label": "ANALYTICALLY_DERIVED",
+   "evidence": "measured dlnH per period > 0 for every audited geometry",
+   "where": "O44_METHODS.json"
+  },
+  {
+   "id": "O44-10",
+   "claim": "Q = (1/2)(dm_eff^2/dt) psi^2 is the only cross-sector channel of the linear theory, with Q>0 meaning transfer into psi",
+   "label": "MATHEMATICALLY_PROVEN",
+   "evidence": "independent re-derivation from the action with the quartic kept",
+   "where": "O44_ENERGY.json"
+  },
+  {
+   "id": "O44-11",
+   "claim": "the five damping-dominated rows are settled: growth is either proven sufficient or the row is an invalid background",
+   "label": "CONDITIONALLY_SUPPORTED",
+   "evidence": "row table; conditional on the prescribed single-field background (no psi backreaction)",
+   "where": "O44_ROWS.json",
+   "counts": {
+    "RESOLVED_GROWTH": 8,
+    "RESOLVED_NO_GROWTH": 1,
+    "CONDITIONALLY_RESOLVED": 0,
+    "UNRESOLVED": 0,
+    "INVALID_BACKGROUND": 12
+   }
+  },
+  {
+   "id": "O44-12",
+   "claim": "damping reduces the growth exponent of the damping-dominated rows by 0.6-3.4 e-folds relative to the damping-free exponent, but the decay of H inside the window returns more than that",
+   "label": "NUMERICALLY_REPRODUCED",
+   "evidence": "growth decomposition table",
+   "where": "O44_ENERGY.json"
+  },
+  {
+   "id": "O44-13",
+   "claim": "in the infall phase dm_eff^2/dt < 0, so the amplitude grows while the net transfer is out of psi: amplitude growth is not energy transfer",
+   "label": "NUMERICALLY_REPRODUCED",
+   "evidence": "Q sign statistics and the transfer/damping ratio",
+   "where": "O44_ENERGY.json"
+  },
+  {
+   "id": "O44-14",
+   "claim": "the linear theory cannot resolve the waterfall: its validity ceiling |psi| < sqrt(|m^2|/lam) coincides with the nonlinear minimum",
+   "label": "ANALYTICALLY_DERIVED",
+   "evidence": "the quartic term becomes comparable to the mass term exactly at psi_min",
+   "where": "O44_ROWS.json"
+  },
+  {
+   "id": "O44-15",
+   "claim": "synthetic controls reproduce the closed-form growth and never violate the bound",
+   "label": "NUMERICALLY_REPRODUCED",
+   "evidence": "maximum relative error quoted per system",
+   "where": "O44_SYNTHETIC.json"
+  },
+  {
+   "id": "O44-16",
+   "claim": "the two O4.3 UNRESOLVED claims E1 (Phi_c = epsilon_H=1 endpoint) and E2 (pre-registration text vs code potential)",
+   "label": "UNRESOLVED",
+   "evidence": "no independent mathematical ground to reclassify them; E2 is a documentation convention, E1 needs the endpoint identification proven",
+   "where": "this report, section 'Hala unresolved satirlar'"
+  }
+ ],
+ "n_claims": 16,
+ "label_counts": {
+  "MATHEMATICALLY_PROVEN": 9,
+  "ANALYTICALLY_DERIVED": 2,
+  "NUMERICALLY_REPRODUCED": 3,
+  "CONDITIONALLY_SUPPORTED": 1,
+  "UNRESOLVED": 1,
+  "RETRACTED": 0
+ },
+ "counts": {
+  "rows": {
+   "RESOLVED_GROWTH": 8,
+   "RESOLVED_NO_GROWTH": 1,
+   "CONDITIONALLY_RESOLVED": 0,
+   "UNRESOLVED": 0,
+   "INVALID_BACKGROUND": 12
+  },
+  "labels": {
+   "MATHEMATICALLY_PROVEN": 9,
+   "ANALYTICALLY_DERIVED": 2,
+   "NUMERICALLY_REPRODUCED": 3,
+   "CONDITIONALLY_SUPPORTED": 1,
+   "UNRESOLVED": 1,
+   "RETRACTED": 0
+  },
+  "synthetic_all_ok": true,
+  "invariance_all_ok": true,
+  "immutability_all_ok": true
+ }
+}

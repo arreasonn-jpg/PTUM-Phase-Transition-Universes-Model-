@@ -1,0 +1,139 @@
+{
+  "canonical_initial_amplitude": {
+    "n_text_hits": 0,
+    "q57_seed_note": "Q57'de kullanilan psi_init=psi_0 ELLE konulan homojen bir klasik seed'dir; kanonik baslangic genligi DEGILDIR.",
+    "statement": "Kanonik kaynak psi perturbasyonunun FIZIKSEL baslangic genligini belirtmez. Q58'de kuantum vakum genligi hesaplanamadi; bu nedenle baslangic genligi SIFIR veya belirli bir vakum degeri olarak KABUL EDILMEDI. Asagidaki tum sonuclar KOSULLUDUR.",
+    "status": "INITIAL_AMPLITUDE_NOT_SPECIFIED",
+    "text_hits_amplitude_psi": []
+  },
+  "conditional_cases": [
+    {
+      "G_needed_log10": 8.184602441556542,
+      "onset": {
+        "R_nl": 1.0236128115864995,
+        "dN": 1.8389055216900718,
+        "psi_at_onset_GeV": 31991308060526.785,
+        "psi_nl_at_onset_GeV": 31620165698688.48,
+        "tau": 8.734020512820514,
+        "time_GeV_inv": 6.191382985695726e-12,
+        "time_s": 4.075242310932148e-36
+      },
+      "psi_initial_GeV": 1000000.0,
+      "status": "CONDITIONALLY_REACHES_NONLINEAR_THRESHOLD"
+    },
+    {
+      "G_needed_log10": 6.1846024415565415,
+      "onset": {
+        "R_nl": 1.0042089307803428,
+        "dN": 1.7259529150879616,
+        "psi_at_onset_GeV": 31622757637745.184,
+        "psi_nl_at_onset_GeV": 31556417979729.527,
+        "tau": 8.057747603121516,
+        "time_GeV_inv": 5.711985830553807e-12,
+        "time_s": 3.759697371313893e-36
+      },
+      "psi_initial_GeV": 100000000.0,
+      "status": "CONDITIONALLY_REACHES_NONLINEAR_THRESHOLD"
+    },
+    {
+      "G_needed_log10": 4.1846024415565415,
+      "onset": {
+        "R_nl": 1.0045919631723865,
+        "dN": 1.5891289627302332,
+        "psi_at_onset_GeV": 31560158343380.703,
+        "psi_nl_at_onset_GeV": 31487945405380.543,
+        "tau": 7.377221404682275,
+        "time_GeV_inv": 5.229573598964456e-12,
+        "time_s": 3.44216787232697e-36
+      },
+      "psi_initial_GeV": 10000000000.0,
+      "status": "CONDITIONALLY_REACHES_NONLINEAR_THRESHOLD"
+    },
+    {
+      "G_needed_log10": 3.1846024415565415,
+      "onset": {
+        "R_nl": 1.0051659607746564,
+        "dN": 1.508852216040301,
+        "psi_at_onset_GeV": 31635867744571.777,
+        "psi_nl_at_onset_GeV": 31554468163512.94,
+        "tau": 7.034831661092531,
+        "time_GeV_inv": 4.986859944946063e-12,
+        "time_s": 3.282410843149174e-36
+      },
+      "psi_initial_GeV": 100000000000.0,
+      "status": "CONDITIONALLY_REACHES_NONLINEAR_THRESHOLD"
+    },
+    {
+      "G_needed_log10": 2.3774125602311154,
+      "onset": {
+        "R_nl": 1.017858807863459,
+        "dN": 1.4345555069026612,
+        "psi_at_onset_GeV": 31771813349947.348,
+        "psi_nl_at_onset_GeV": 31491854265229.55,
+        "tau": 6.756241248606466,
+        "time_GeV_inv": 4.789372437639173e-12,
+        "time_s": 3.152422204501403e-36
+      },
+      "psi_initial_GeV": 641489986191.2843,
+      "status": "CONDITIONALLY_REACHES_NONLINEAR_THRESHOLD"
+    },
+    {
+      "G_needed_log10": 2.1846024415565415,
+      "onset": {
+        "R_nl": 1.0235673960496887,
+        "dN": 1.4164377765915679,
+        "psi_at_onset_GeV": 31941795096971.168,
+        "psi_nl_at_onset_GeV": 31571927549967.055,
+        "tau": 6.690315273132665,
+        "time_GeV_inv": 4.742638752703954e-12,
+        "time_s": 3.1216615342870445e-36
+      },
+      "psi_initial_GeV": 1000000000000.0,
+      "status": "CONDITIONALLY_REACHES_NONLINEAR_THRESHOLD"
+    },
+    {
+      "G_needed_log10": 1.535175903351688,
+      "onset": {
+        "R_nl": 1.0204114990071778,
+        "dN": 1.3465373142136463,
+        "psi_at_onset_GeV": 31776676607526.203,
+        "psi_nl_at_onset_GeV": 31457253500591.164,
+        "tau": 6.462764325529543,
+        "time_GeV_inv": 4.581332162766265e-12,
+        "time_s": 3.0154876080632923e-36
+      },
+      "psi_initial_GeV": 4460941604639.096,
+      "status": "CONDITIONALLY_REACHES_NONLINEAR_THRESHOLD"
+    },
+    {
+      "G_needed_log10": 1.1846024415565415,
+      "onset": {
+        "R_nl": 1.0089627899991276,
+        "dN": 1.3038784959606933,
+        "psi_at_onset_GeV": 31425656081013.6,
+        "psi_nl_at_onset_GeV": 31285764964792.35,
+        "tau": 6.337292307692308,
+        "time_GeV_inv": 4.492387407566978e-12,
+        "time_s": 2.956943106687578e-36
+      },
+      "psi_initial_GeV": 10000000000000.0,
+      "status": "CONDITIONALLY_REACHES_NONLINEAR_THRESHOLD"
+    }
+  ],
+  "conditional_verdict": "NONLINEAR_THRESHOLD_CONDITIONALLY_REACHED",
+  "rms_band_definition": {
+    "G_rms_cumulative_exponent": 1039.7889887277975,
+    "G_rms_log10": 451.5746201482449,
+    "definition": "psi_rms(t)^2 = psi_rms(t0)^2 * <G_k(t)^2> ; ortalama bant modlari uzerinde ln(kappa) icinde esit agirlikla alinir.",
+    "n_modes_in_band": 19,
+    "weighting_is_a_choice": true
+  },
+  "schema": "ptum.q59/v1.0",
+  "statuses": {
+    "does_not_reach": 0,
+    "not_specified": 1,
+    "reaches": 8
+  },
+  "title": "Baslangic genligi durumu ve kosullu esik analizi",
+  "verdict": "INITIAL_AMPLITUDE_NOT_SPECIFIED"
+}

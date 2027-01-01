@@ -1,0 +1,122 @@
+{
+ "checks": {
+  "o45_manifest": {
+   "bad": [],
+   "expected": 34,
+   "match": true,
+   "mismatches": 0,
+   "observed": 34
+  },
+  "o46_manifest": {
+   "bad": [],
+   "expected": 19,
+   "match": true,
+   "mismatches": 0,
+   "observed": 19
+  },
+  "o47_manifest": {
+   "bad": [],
+   "expected": 26,
+   "match": true,
+   "mismatches": 0,
+   "observed": 26
+  },
+  "prereg_hash": {
+   "expected": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+   "match": true,
+   "observed": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d"
+  },
+  "prior_packages_untouched": {
+   "match": true,
+   "unexpected_lines": []
+  },
+  "q47_manifest": {
+   "bad": [],
+   "expected": 19,
+   "match": true,
+   "mismatches": 0,
+   "observed": 19
+  },
+  "q48_change_scope": {
+   "added": 26,
+   "deleted": 0,
+   "match": true,
+   "modified": 0
+  },
+  "q48_commit_exists": true,
+  "q48_json_count": {
+   "expected": 15,
+   "match": true,
+   "observed": 15
+  },
+  "q48_manifest": {
+   "bad": [],
+   "expected": 24,
+   "match": true,
+   "mismatches": 0,
+   "observed": 24
+  },
+  "q48_parent": {
+   "expected": "1b52630",
+   "match": true,
+   "observed": "1b52630"
+  },
+  "q48_q47_verdict_unchanged": {
+   "expected": false,
+   "match": true,
+   "observed": false
+  },
+  "q48_verdict_recorded": {
+   "expected": "RENORMALIZATION_INCOMPLETE",
+   "match": true,
+   "observed": "RENORMALIZATION_INCOMPLETE"
+  },
+  "sim_hash": {
+   "expected": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9",
+   "match": true,
+   "observed": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9"
+  },
+  "tex_hash": {
+   "expected": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+   "match": true,
+   "observed": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+  }
+ },
+ "claims_prior": {
+  "o45": 45,
+  "o46": 25,
+  "o47": 23,
+  "q47": 24,
+  "q48": 26
+ },
+ "decisive_checks": [
+  "q48_commit_exists",
+  "q48_parent",
+  "q48_change_scope",
+  "q48_verdict_recorded",
+  "q48_q47_verdict_unchanged",
+  "q48_json_count",
+  "tex_hash",
+  "sim_hash",
+  "prereg_hash",
+  "prior_packages_untouched",
+  "o45_manifest",
+  "o46_manifest",
+  "o47_manifest",
+  "q47_manifest",
+  "q48_manifest"
+ ],
+ "failing_checks": [],
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "git_available": true,
+ "head_at_audit": "cecf6507341bcced612905f037f7d2f72de1da09",
+ "purpose": "Provenans raporu (bilimsel hesaplamadan AYRI): Q48 kaniti + donmus girdiler",
+ "q47_commit": "1b52630",
+ "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+ "q48_commit": "cecf650",
+ "q48_parent": "1b52630",
+ "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+ "schema": "ptum.q49/v1.0",
+ "separation_note": "Bu dosya yalnizca depo duzeyi dogrulama icerir; hicbir fiziksel iddia bu dosyaya dayandirilmaz (Q49 MD 'PROVENANS_VE_DEGISMEZLER_Q49.md').",
+ "verdict": "TAM DOGRULANDI"
+}

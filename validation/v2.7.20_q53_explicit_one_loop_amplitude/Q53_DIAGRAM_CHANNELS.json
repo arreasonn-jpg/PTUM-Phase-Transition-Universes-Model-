@@ -1,0 +1,474 @@
+{
+  "a1_channel": {
+    "a1_compatible_ids": [
+      "R4-03",
+      "R4-05",
+      "R4-06",
+      "R4-09",
+      "R4-10",
+      "R4-12"
+    ],
+    "a1_pole_ids": [
+      "R4-05",
+      "R4-10"
+    ],
+    "a1_pole_projections": [
+      "LRLR",
+      "RLRL"
+    ],
+    "all_lorentz_ok": true,
+    "conjugate_pairs": {
+      "LLRR": [
+        "R4-03",
+        "R4-12"
+      ],
+      "LRLR": [
+        "R4-05",
+        "R4-10"
+      ],
+      "LRRL": [
+        "R4-06",
+        "R4-09"
+      ]
+    },
+    "external_fields": [
+      "psi",
+      "H",
+      "H",
+      "H^dagger",
+      "H^dagger"
+    ],
+    "finding": "A1 uyumlu 6 duzenin YALNIZCA 2'si log diverjandir: projektorlerin sirayla (alternating) geldigi duzenler. Komsu projektorlu duzenlerde en yuksek k terimi kaybolur ve genlik UV SONLU olur.",
+    "grouping_note": "Ayni halka uzerinde 3 o-zdes Yukawa vertex'i vardir; ancak ekleme (psi ve C_d) AYIRT EDICI oldugu icin 6 duzen 6 AYRI Feynman diyagramidir. Hermitik eslenme (R<->L) 3 cift olusturur.",
+    "n_a1_compatible": 6,
+    "n_a1_pole_nonzero": 2,
+    "n_conjugate_pairs": 3,
+    "n_patterns": 16,
+    "n_pole_pairs": 1,
+    "operator_dimension": 5,
+    "pole_pairs": {
+      "LRLR": [
+        "R4-05",
+        "R4-10"
+      ]
+    },
+    "purpose": "A1 dis alan yapisina (psi + 2H + 2H^dagger) sahip 4-vertex'li halka: 16 kirallik duzeni, A1 uyumlu 6 tanesi.",
+    "rows": [
+      {
+        "a1_field_content": false,
+        "a_k4": 0,
+        "b_m2k2": 0,
+        "c_m4": 2,
+        "external_higgs": "0 H + 4 H^dagger",
+        "flavour_trace": "tr[C_d^dagger Y_d^dagger Y_d^dagger Y_d^dagger]",
+        "id": "R4-00",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 0,
+        "n_higgs_hc": 4,
+        "null_ok": true,
+        "projections": "LLLL",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": false,
+        "a_k4": 0,
+        "b_m2k2": 2,
+        "c_m4": 0,
+        "external_higgs": "1 H + 3 H^dagger",
+        "flavour_trace": "tr[C_d^dagger Y_d^dagger Y_d^dagger Y_d]",
+        "id": "R4-01",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 1,
+        "n_higgs_hc": 3,
+        "null_ok": true,
+        "projections": "LLLR",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": false,
+        "a_k4": 0,
+        "b_m2k2": 2,
+        "c_m4": 0,
+        "external_higgs": "1 H + 3 H^dagger",
+        "flavour_trace": "tr[C_d^dagger Y_d^dagger Y_d Y_d^dagger]",
+        "id": "R4-02",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 1,
+        "n_higgs_hc": 3,
+        "null_ok": true,
+        "projections": "LLRL",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": true,
+        "a_k4": 0,
+        "b_m2k2": 2,
+        "c_m4": 0,
+        "external_higgs": "2 H + 2 H^dagger",
+        "flavour_trace": "tr[C_d^dagger Y_d^dagger Y_d Y_d]",
+        "id": "R4-03",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 2,
+        "n_higgs_hc": 2,
+        "null_ok": true,
+        "projections": "LLRR",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": false,
+        "a_k4": 0,
+        "b_m2k2": 2,
+        "c_m4": 0,
+        "external_higgs": "1 H + 3 H^dagger",
+        "flavour_trace": "tr[C_d^dagger Y_d Y_d^dagger Y_d^dagger]",
+        "id": "R4-04",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 1,
+        "n_higgs_hc": 3,
+        "null_ok": true,
+        "projections": "LRLL",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": true,
+        "a_k4": 2,
+        "b_m2k2": 0,
+        "c_m4": 0,
+        "external_higgs": "2 H + 2 H^dagger",
+        "flavour_trace": "tr[C_d^dagger Y_d Y_d^dagger Y_d]",
+        "id": "R4-05",
+        "leading_uv": "log (1/eps)",
+        "log_divergent": true,
+        "lorentz_ok": true,
+        "n_higgs_direct": 2,
+        "n_higgs_hc": 2,
+        "null_ok": true,
+        "projections": "LRLR",
+        "uv_pole_nonzero": true
+      },
+      {
+        "a1_field_content": true,
+        "a_k4": 0,
+        "b_m2k2": 2,
+        "c_m4": 0,
+        "external_higgs": "2 H + 2 H^dagger",
+        "flavour_trace": "tr[C_d^dagger Y_d Y_d Y_d^dagger]",
+        "id": "R4-06",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 2,
+        "n_higgs_hc": 2,
+        "null_ok": true,
+        "projections": "LRRL",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": false,
+        "a_k4": 0,
+        "b_m2k2": 2,
+        "c_m4": 0,
+        "external_higgs": "3 H + 1 H^dagger",
+        "flavour_trace": "tr[C_d^dagger Y_d Y_d Y_d]",
+        "id": "R4-07",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 3,
+        "n_higgs_hc": 1,
+        "null_ok": true,
+        "projections": "LRRR",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": false,
+        "a_k4": 0,
+        "b_m2k2": 2,
+        "c_m4": 0,
+        "external_higgs": "1 H + 3 H^dagger",
+        "flavour_trace": "tr[C_d Y_d^dagger Y_d^dagger Y_d^dagger]",
+        "id": "R4-08",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 1,
+        "n_higgs_hc": 3,
+        "null_ok": true,
+        "projections": "RLLL",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": true,
+        "a_k4": 0,
+        "b_m2k2": 2,
+        "c_m4": 0,
+        "external_higgs": "2 H + 2 H^dagger",
+        "flavour_trace": "tr[C_d Y_d^dagger Y_d^dagger Y_d]",
+        "id": "R4-09",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 2,
+        "n_higgs_hc": 2,
+        "null_ok": true,
+        "projections": "RLLR",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": true,
+        "a_k4": 2,
+        "b_m2k2": 0,
+        "c_m4": 0,
+        "external_higgs": "2 H + 2 H^dagger",
+        "flavour_trace": "tr[C_d Y_d^dagger Y_d Y_d^dagger]",
+        "id": "R4-10",
+        "leading_uv": "log (1/eps)",
+        "log_divergent": true,
+        "lorentz_ok": true,
+        "n_higgs_direct": 2,
+        "n_higgs_hc": 2,
+        "null_ok": true,
+        "projections": "RLRL",
+        "uv_pole_nonzero": true
+      },
+      {
+        "a1_field_content": false,
+        "a_k4": 0,
+        "b_m2k2": 2,
+        "c_m4": 0,
+        "external_higgs": "3 H + 1 H^dagger",
+        "flavour_trace": "tr[C_d Y_d^dagger Y_d Y_d]",
+        "id": "R4-11",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 3,
+        "n_higgs_hc": 1,
+        "null_ok": true,
+        "projections": "RLRR",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": true,
+        "a_k4": 0,
+        "b_m2k2": 2,
+        "c_m4": 0,
+        "external_higgs": "2 H + 2 H^dagger",
+        "flavour_trace": "tr[C_d Y_d Y_d^dagger Y_d^dagger]",
+        "id": "R4-12",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 2,
+        "n_higgs_hc": 2,
+        "null_ok": true,
+        "projections": "RRLL",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": false,
+        "a_k4": 0,
+        "b_m2k2": 2,
+        "c_m4": 0,
+        "external_higgs": "3 H + 1 H^dagger",
+        "flavour_trace": "tr[C_d Y_d Y_d^dagger Y_d]",
+        "id": "R4-13",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 3,
+        "n_higgs_hc": 1,
+        "null_ok": true,
+        "projections": "RRLR",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": false,
+        "a_k4": 0,
+        "b_m2k2": 2,
+        "c_m4": 0,
+        "external_higgs": "3 H + 1 H^dagger",
+        "flavour_trace": "tr[C_d Y_d Y_d Y_d^dagger]",
+        "id": "R4-14",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 3,
+        "n_higgs_hc": 1,
+        "null_ok": true,
+        "projections": "RRRL",
+        "uv_pole_nonzero": false
+      },
+      {
+        "a1_field_content": false,
+        "a_k4": 0,
+        "b_m2k2": 0,
+        "c_m4": 2,
+        "external_higgs": "4 H + 0 H^dagger",
+        "flavour_trace": "tr[C_d Y_d Y_d Y_d]",
+        "id": "R4-15",
+        "leading_uv": "yok (UV sonlu, m^2 mertebesinde)",
+        "log_divergent": false,
+        "lorentz_ok": true,
+        "n_higgs_direct": 4,
+        "n_higgs_hc": 0,
+        "null_ok": true,
+        "projections": "RRRR",
+        "uv_pole_nonzero": false
+      }
+    ],
+    "why": "P_R k_slash P_R = 0 oldugu icin komsu ayni projektorlu propagator yalnizca kutle terimi verir; bu da integrand derecesini -4'e dusurur (UV sonlu)."
+  },
+  "dim3_channel": {
+    "external_fields": [
+      "psi",
+      "H",
+      "H^dagger"
+    ],
+    "finding": "Iki vertex'li halka HER kirallik duzeninde sifirdan farkli kutup uretir: (R,R)/(L,L) saf kutle carpimi verir, (R,L)/(L,R) k^2 payi verir. Kutup m^2/eps mertebesindedir; yani psi H^dag H katsayisi m^2/Lambda ile kayar.",
+    "n_nonzero_pole": 4,
+    "n_patterns": 4,
+    "operator_dimension": 3,
+    "purpose": "psi H^dag H (boyut-3) kanali: 'hesap makinesi kutup uretiyor mu' pozitif kontrolu. Bu kanal A1 DEGILDIR.",
+    "role": "POZITIF_KONTROL",
+    "rows": [
+      {
+        "k2_coefficient": 0,
+        "lorentz_ok": true,
+        "mass_product_coefficient": 2,
+        "null_ok": true,
+        "pole_nonzero": true,
+        "pole_structure": "m^2 x (1/eps) (log kanal)",
+        "projections": "RR"
+      },
+      {
+        "k2_coefficient": 0,
+        "lorentz_ok": true,
+        "mass_product_coefficient": 2,
+        "null_ok": true,
+        "pole_nonzero": true,
+        "pole_structure": "m^2 x (1/eps) (log kanal)",
+        "projections": "LL"
+      },
+      {
+        "k2_coefficient": 2,
+        "lorentz_ok": true,
+        "mass_product_coefficient": 0,
+        "null_ok": true,
+        "pole_nonzero": true,
+        "pole_structure": "m^2/eps (kuadratik kanal)",
+        "projections": "RL"
+      },
+      {
+        "k2_coefficient": 2,
+        "lorentz_ok": true,
+        "mass_product_coefficient": 0,
+        "null_ok": true,
+        "pole_nonzero": true,
+        "pole_structure": "m^2/eps (kuadratik kanal)",
+        "projections": "LR"
+      }
+    ]
+  },
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "mass_structure_checks": {
+    "all_ok": true,
+    "checks": [
+      {
+        "at_k0": 12,
+        "case": "RR_2vertex",
+        "expected_at_k0": 12,
+        "expected_massless": 0,
+        "massless_k2": 0,
+        "ok": true
+      },
+      {
+        "at_k0": 0,
+        "case": "RL_2vertex",
+        "expected_at_k0": 0,
+        "expected_massless": 2,
+        "massless_k2": 2,
+        "ok": true
+      },
+      {
+        "at_k0": 0,
+        "case": "LRLR_4vertex",
+        "expected_at_k0": 0,
+        "expected_massless": 2,
+        "massless_k4": 2,
+        "ok": true
+      },
+      {
+        "case": "LLRR_4vertex",
+        "expected_massless": 0,
+        "massless_k4": 0,
+        "ok": true
+      }
+    ],
+    "interpretation": "P_R k_slash P_R = 0 ozdesligi: komsu ayni projektorlu cift kutlesiz katkida SIFIR verir; (R,R) iki-vertex halkasi yalnizca m_1 m_2 uretir. Bu, hangi diyagramin log diverjan oldugunu belirleyen mekanizmadir.",
+    "n_checks": 4,
+    "purpose": "Kirallik projektorlerinin kutle davranisinin farkli kutle ve momentumlarla kesirli aritmetikle dogrulanmasi."
+  },
+  "purpose": "Boyut-3 (psi H^dag H) ve A1 (psi H^dag H^2) kanallarinin iz hesabi.",
+  "schema": "ptum.q53/v1.0",
+  "vertex_table": {
+    "closure_rule": "Her propagator ayni kirallik tipini baglar: (Qbar_L,Q_L) veya (d_R,d_Rbar). Halka bu yuzden Q-tipi ve d-tipi baglari sirayla kullanir.",
+    "external_higgs_rule": "her vertex bir dis Higgs verir: direct -> H, hc -> H^dagger",
+    "insertion": {
+      "direct": {
+        "coefficient": "C_d",
+        "fields": [
+          "Qbar_L",
+          "d_R"
+        ],
+        "higgs": "H",
+        "matrix": "P_R"
+      },
+      "hc": {
+        "coefficient": "C_d^dagger",
+        "fields": [
+          "d_Rbar",
+          "Q_L"
+        ],
+        "higgs": "H^dagger",
+        "matrix": "P_L"
+      }
+    },
+    "projector_origin": "Qbar_L = Qbar P_R ve d_R = P_R d oldugu icin direct vertex matrisi P_R; h.c. vertexinde d_Rbar = dbar P_L ve Q_L = P_L Q oldugu icin P_L.",
+    "propagators": {
+      "Qbar_L<->Q_L": "delta_{alpha beta} (SU(2)) x delta_{a b} (SU(3))",
+      "d_R<->d_Rbar": "delta_{a b} (SU(3))"
+    },
+    "purpose": "F_d eklemesinin iki fermiyon bacaginin nasil kapatildiginin ve hangi vertex'in hangi kirallik projektorunu tasidigini kaydeder.",
+    "yukawa": {
+      "direct": {
+        "coefficient": "Y_d",
+        "fields": [
+          "Qbar_L",
+          "d_R"
+        ],
+        "higgs": "H",
+        "matrix": "P_R"
+      },
+      "hc": {
+        "coefficient": "Y_d^dagger",
+        "fields": [
+          "d_Rbar",
+          "Q_L"
+        ],
+        "higgs": "H^dagger",
+        "matrix": "P_L"
+      }
+    }
+  }
+}

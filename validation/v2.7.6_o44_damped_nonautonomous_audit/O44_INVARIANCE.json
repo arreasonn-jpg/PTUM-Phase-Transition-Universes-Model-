@@ -1,0 +1,31 @@
+{
+ "time_rescaling": {
+  "time_rescaling_exponent": 1.376819745345025,
+  "rescaled_exponent": 1.3768197453450253,
+  "relative_change": 1.6127354773619105e-16,
+  "ok": true
+ },
+ "k0_grid_convergence": {
+  "k0_grid_21": 1.3796209885261135,
+  "k0_grid_41": 1.3783976980804815,
+  "k0_grid_81": 1.3768632890524324,
+  "analytic_optimum_gamma_times_T": 1.376819745345025,
+  "deviation_of_grid_81": 3.16262949849127e-05,
+  "monotone_towards_optimum": true,
+  "ok": true,
+  "reading": "the grid minimum is an upper estimate of the infimum and converges to the analytic value gamma(H,|m^2|) T from above as the grid is refined; it never falls below it"
+ },
+ "seed_independence": {
+  "seed_1": 1.0681031478891911,
+  "note": "the exponent is a property of the operator; doubling the seed adds ln 2 to the logarithm of the amplitude but nothing to the growth exponent",
+  "ok": true
+ },
+ "requirement_monotone_in_lambda_psi": {
+  "req_lambda_0.01": 10.201101950373493,
+  "req_lambda_0.1": 9.049809403876472,
+  "req_lambda_1": 7.898516857379448,
+  "monotone_decreasing_in_lambda": true,
+  "ok": true
+ },
+ "all_ok": true
+}

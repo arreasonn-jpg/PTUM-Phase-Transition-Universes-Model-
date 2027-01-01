@@ -1,0 +1,208 @@
+{
+ "schema": "ptum.entropy_thermo_raw/v2",
+ "head": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "constant_gstar_limit": {
+  "dN=0.001": {
+   "energy_form": {
+    "n_at_h_equals_gamma": 24.609,
+    "t_at_h_equals_gamma": 6.680671156044347,
+    "t_max": 1106893.2243281165,
+    "n_at_rd": 24.773
+   },
+   "entropy_form": {
+    "n_at_h_equals_gamma": 24.609,
+    "t_at_h_equals_gamma": 6.680671155838502,
+    "t_max": 1106831.7137623052,
+    "n_at_rd": 24.773,
+    "first_law_fd_residual": 3.9562699450714213e-07
+   },
+   "t_at_h_equals_gamma_rel": 3.081190882497834e-11,
+   "n_at_h_equals_gamma_rel": 0.0
+  },
+  "dN=0.0005": {
+   "energy_form": {
+    "n_at_h_equals_gamma": 24.609,
+    "t_at_h_equals_gamma": 6.680671155851328,
+    "t_max": 1106893.4194238181,
+    "n_at_rd": 24.7725
+   },
+   "entropy_form": {
+    "n_at_h_equals_gamma": 24.609,
+    "t_at_h_equals_gamma": 6.680671155838523,
+    "t_max": 1106862.6038663145,
+    "n_at_rd": 24.7725,
+    "first_law_fd_residual": 9.890751090842486e-08
+   },
+   "t_at_h_equals_gamma_rel": 1.9167038727241413e-12,
+   "n_at_h_equals_gamma_rel": 0.0
+  },
+  "dN=0.00025": {
+   "energy_form": {
+    "n_at_h_equals_gamma": 24.609,
+    "t_at_h_equals_gamma": 6.680671155839273,
+    "t_max": 1106893.419423901,
+    "n_at_rd": 24.77225
+   },
+   "entropy_form": {
+    "n_at_h_equals_gamma": 24.609,
+    "t_at_h_equals_gamma": 6.680671155838545,
+    "t_max": 1106878.0119668255,
+    "n_at_rd": 24.77225,
+    "first_law_fd_residual": 2.4727398628227262e-08
+   },
+   "t_at_h_equals_gamma_rel": 1.0901693664678031e-13,
+   "n_at_h_equals_gamma_rel": 0.0
+  }
+ },
+ "variable_gstar": [
+  {
+   "log10_gamma": -22.0,
+   "producer_scale_aware": {
+    "t_at_h_equals_gamma": 0.01161815768644627,
+    "n_at_h_equals_gamma": 31.55,
+    "t_max": 35002.63539691701,
+    "entropy_drift": 3.8063251278775424e-07,
+    "continuity_residual": 0.000984717728909233
+   },
+   "producer_scalar_default": {
+    "t_at_h_equals_gamma": 0.01161815768921543,
+    "t_max": 1514854.7591269158
+   },
+   "my_entropy_form": {
+    "t_at_h_equals_gamma": 0.011857588354107104,
+    "n_at_h_equals_gamma": 31.517,
+    "t_max": 35001.09202167756,
+    "first_law_fd_residual": 3.9562298224956e-07,
+    "post_decay_entropy_drift": 3.228358747437555e-16
+   },
+   "my_energy_form": {
+    "t_at_h_equals_gamma": 0.011857540565216363,
+    "t_max": 35003.037157619954
+   },
+   "grid_matched": {
+    "producer_event_N": 31.55,
+    "producer_output_dN": 0.05,
+    "my_T_at_producer_grid_N_entropy_form": 0.011618125280655946,
+    "my_T_at_producer_grid_N_energy_form": 0.011618081015254958,
+    "localisation_systematic": {
+     "dlnT_dN_at_event": -0.6218001506754263,
+     "output_grid_dN": 0.05,
+     "expected_relative_bias": 0.031090007533771315,
+     "half_grid_bound": 0.015545003766885657
+    }
+   },
+   "t_at_h_equals_gamma_rel_entropy_vs_producer": 0.02019218921340797,
+   "t_at_h_equals_gamma_rel_energy_vs_producer": 0.020188240339848666,
+   "grid_matched_rel_entropy": 2.7892365724668147e-06,
+   "grid_matched_rel_energy": 6.599255525851446e-06
+  },
+  {
+   "log10_gamma": -16.0,
+   "producer_scale_aware": {
+    "t_at_h_equals_gamma": 6.724162443843356,
+    "n_at_h_equals_gamma": 24.650000000000002,
+    "t_max": 1106880.5195909448,
+    "entropy_drift": 3.6463260686076047e-07,
+    "continuity_residual": 0.0009785889298807814
+   },
+   "producer_scalar_default": {
+    "t_at_h_equals_gamma": 6.72416244397103,
+    "t_max": 1502347.7554083925
+   },
+   "my_entropy_form": {
+    "t_at_h_equals_gamma": 6.8897993544669855,
+    "n_at_h_equals_gamma": 24.61,
+    "t_max": 1106831.7137623057,
+    "first_law_fd_residual": 3.921240288488892e-07,
+    "post_decay_entropy_drift": 1.8820154498672044e-16
+   },
+   "my_energy_form": {
+    "t_at_h_equals_gamma": 6.88867144061766,
+    "t_max": 1106893.224328117
+   },
+   "grid_matched": {
+    "producer_event_N": 24.650000000000002,
+    "producer_output_dN": 0.05,
+    "my_T_at_producer_grid_N_entropy_form": 6.724162453581926,
+    "my_T_at_producer_grid_N_energy_form": 6.718568996597899,
+    "localisation_systematic": {
+     "dlnT_dN_at_event": -0.6123016550410512,
+     "output_grid_dN": 0.05,
+     "expected_relative_bias": 0.03061508275205256,
+     "half_grid_bound": 0.01530754137602628
+    }
+   },
+   "t_at_h_equals_gamma_rel_entropy_vs_producer": 0.024040890322334228,
+   "t_at_h_equals_gamma_rel_energy_vs_producer": 0.023881092049812456,
+   "grid_matched_rel_entropy": 1.4482949967170723e-09,
+   "grid_matched_rel_energy": 0.0008318429681273111
+  },
+  {
+   "log10_gamma": -6.0,
+   "producer_scale_aware": {
+    "t_at_h_equals_gamma": 666456.0372025551,
+    "n_at_h_equals_gamma": 13.100000000000001,
+    "t_max": 350026353.95752,
+    "entropy_drift": 2.0637522271866503e-07,
+    "continuity_residual": 0.0009869128445861416
+   },
+   "producer_scalar_default": {
+    "t_at_h_equals_gamma": 666456.0372286283,
+    "t_max": 361496535.0283453
+   },
+   "my_entropy_form": {
+    "t_at_h_equals_gamma": 668097.7228343042,
+    "n_at_h_equals_gamma": 13.096,
+    "t_max": 350010920.1995495,
+    "first_law_fd_residual": 3.9562692863864593e-07,
+    "post_decay_entropy_drift": 1.818630082543461e-16
+   },
+   "my_energy_form": {
+    "t_at_h_equals_gamma": 668097.7228447708,
+    "t_max": 350030371.5483625
+   },
+   "grid_matched": {
+    "producer_event_N": 13.100000000000001,
+    "producer_output_dN": 0.05,
+    "my_T_at_producer_grid_N_entropy_form": 666456.038378658,
+    "my_T_at_producer_grid_N_energy_form": 666456.0383891166,
+    "localisation_systematic": {
+     "dlnT_dN_at_event": -0.6154882804594308,
+     "output_grid_dN": 0.05,
+     "expected_relative_bias": 0.03077441402297154,
+     "half_grid_bound": 0.01538720701148577
+    }
+   },
+   "t_at_h_equals_gamma_rel_entropy_vs_producer": 0.0024572537454318794,
+   "t_at_h_equals_gamma_rel_energy_vs_producer": 0.0024572537610595834,
+   "grid_matched_rel_entropy": 1.7647119000828907e-09,
+   "grid_matched_rel_energy": 1.7804048122582129e-09
+  }
+ ],
+ "startup": [
+  {
+   "log10_gamma": -22.0,
+   "alpha_u": 1.4005292661592638e-28,
+   "T_peak_law_gstar_at_peak": 24609.219232518102,
+   "T_peak_measured_scale_aware": 35002.63539691701,
+   "law_over_measured": 0.7030676105801351,
+   "N_at_peak_law": 0.25,
+   "derivation": "d ln T/dN = 0 with T ~ N^(1/4) e^{-N} gives N* = 1/4; T* is the startup maximum of the entropy variable, not a thermal equilibrium reheating temperature."
+  },
+  {
+   "log10_gamma": -16.0,
+   "alpha_u": 1.4005292661592638e-22,
+   "T_peak_law_gstar_at_peak": 778211.8421317803,
+   "T_peak_measured_scale_aware": 1106880.5195909448,
+   "law_over_measured": 0.7030676106029708,
+   "N_at_peak_law": 0.25,
+   "derivation": "d ln T/dN = 0 with T ~ N^(1/4) e^{-N} gives N* = 1/4; T* is the startup maximum of the entropy variable, not a thermal equilibrium reheating temperature."
+  }
+ ],
+ "startup_exponent_check": {
+  "alpha_u_ratio": 1e-06,
+  "predicted_T_peak_ratio_(alpha^(1/4))": 0.03162277660168379,
+  "measured_T_peak_ratio": 0.0316227766027109,
+  "rel_error": 3.2480036979298825e-11
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "n_modes": 41,
+ "W_drift_Nbseg_max": 7.369442056592845e-09,
+ "W_drift_tau40_max": 1.2491411838233546e-06,
+ "W_drift_tau40_median": 3.853001473430595e-08,
+ "W_drift_tau80_max": 2294.8430342561974,
+ "W_drift_tau80_median": 191.9889587554116,
+ "note": "double precision DOP853 rtol=1e-11; W from a_phys^3 H_* (dpsi dpsi'^*_tau - c.c.)"
+}

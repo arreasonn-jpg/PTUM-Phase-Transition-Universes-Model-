@@ -1,0 +1,124 @@
+{
+ "schema": "ptum.hadamard_asymptotic_observable.g6_g8_decision/v2.3",
+ "generated_utc": "2026-12-25T22:05:37Z",
+ "git_head_at_generation": "9cebf9b2a1f3d0bfb4f064592c55220554948455",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "decision": {
+  "branch": "C",
+  "statement": "No physically well-defined particle number is obtainable on this background as formulated. Not because no UV definition can be written — section 3 exhibits states that are Hadamard to order 8 and pass the cutoff-ladder test — but because (i) the state actually used in v2.1/v2.2 is measurably not Hadamard, (ii) no asymptotic out-state exists within the integrated window, and (iii) the renormalised energy density therefore has no value.",
+  "why_not_A": {
+   "hadamard_verdict": "HADAMARD_FAILED",
+   "out_state_class": "NO_ASYMPTOTIC_OUT_STATE",
+   "out_state_detail": "the UV is adiabatic by the end of the window, but the occupation of even those modes still changes over the last window, so the adiabatic regime is not an asymptotic one: production has not stopped",
+   "reason": "branch A requires an asymptotic particle number defined on a Hadamard state; neither condition holds"
+  },
+  "why_not_B_alone": "branch B described the *finite* object correctly and that part stands: a prescription-dependent finite-time number exists and is reported as such. It cannot be promoted to a physical observable because the two conditions that would make it one — a Hadamard state and an asymptotic region — both fail, so the physical question is answered C, not B",
+  "branch_B_object_retained": {
+   "what": "the instantaneous occupation in a stated adiabatic reference, with the window and the reference order quoted",
+   "status": "explicitly conditional, never a universal relic prediction, never handed to G8 as verified input",
+   "where": "ASYMPTOTIC_OBSERVABLE_v2.3.json section 6 item 1"
+  },
+  "evidence": {
+   "hadamard": {
+    "verdict": "HADAMARD_FAILED",
+    "producer_plateau_increment": 0.00010256516526929715,
+    "order_4_increment": 4.89809792725282e-09,
+    "order_6_increment": 1.610303002053115e-10,
+    "reading": "the prepared state's excess energy grows as log(Lambda); the order-4 and order-6 states converge, so Hadamard states are constructible and the failure is specific to the state used"
+   },
+   "out_state": {
+    "class": "NO_ASYMPTOTIC_OUT_STATE",
+    "k_above_which_adiabatic_at_end": 7.05,
+    "reading": "an out-state does exist for k above about 7 at any *fixed* time: eps1 there is below 1e-2 and the WKB split is stable. What fails is that the occupation of those same modes keeps growing, so the object one would call the out-vacuum is still being populated. The class is therefore NO_ASYMPTOTIC_OUT_STATE for the physical background as integrated, and any out-state quoted at finite time would be a CONDITIONAL object tied to that time"
+   },
+   "quantities": {
+    "with_numbers": [
+     "1_instantaneous_particle_number"
+    ],
+    "without_numbers": [
+     "2_asymptotic_particle_number",
+     "3_renormalised_stress_energy",
+     "4_renormalised_energy_density",
+     "5_physical_relic_density"
+    ]
+   },
+   "reproduction": {
+    "certification_all_pass": true,
+    "findings": [
+     "F1_the_interference_term_does_not_explain_the_residual_spread",
+     "D1_v22_taylor_algebra_defect_disclosed_and_quantified",
+     "F2_the_v22_closed_form_W2_hypothesis_is_rejected"
+    ],
+    "reading": "the v2.2 numbers reproduce; the tooling defect D1 and the two findings F1/F2 are disclosed rather than overwritten"
+   }
+  },
+  "consequences": {
+   "g6_relic_prediction": "NOT_AVAILABLE",
+   "g8_physical_relic_chain": "OPEN",
+   "input_handed_to_g8": null,
+   "why": "G6 needs the asymptotic number (item 2) and the renormalised energy density (item 4). Neither exists: no out-state, and no Hadamard state to define the subtraction. Handing G8 a finite-time, prescription-dependent number would violate the brief",
+   "missing_physics": [
+    "a Hadamard initial state of adiabatic order >= 4 actually used in the production run, with its fourth-order subtraction implemented",
+    "a background whose history is static or adiabatic at both ends, so that an out-vacuum exists and the Bogoliubov coefficients are window independent",
+    "a renormalisation prescription for the energy density with fixed finite parts (once the Hadamard state exists) and a demonstration that the produced spectrum is integrable against the geometric counterterms",
+    "a relic calculation that takes the asymptotic number, not the instantaneous one, into the freeze-out equation"
+   ],
+   "what_theory_development_would_have_to_show": "that the PTUM background admits a Hadamard state at the production epoch and an asymptotic region after it; neither is a numerical question"
+  }
+ },
+ "gates": {
+  "gate_5": "NOT MET",
+  "stage_5": "CLOSED",
+  "stage_5_simulation_run": false,
+  "gate_6": "NOT MET",
+  "gate_8": "OPEN",
+  "maturity_percent": 87.5,
+  "maturity_status": "HOLD",
+  "maturity_delta": 0.0,
+  "gate_advancement_claimed": false,
+  "maturity_credit_claimed": false,
+  "reason": "v2.3 is a negative/diagnostic result. A failed Hadamard test, a null out-state search and a withdrawn hypothesis earn no gate or maturity credit"
+ },
+ "pr36": "OPEN",
+ "pr36_merged": false,
+ "pr37": "DRAFT",
+ "benchmark": {
+  "target": "Omega h^2 = 0.12",
+  "used": false,
+  "any_parameter_fitted": false,
+  "external_inputs_used": [],
+  "external_inputs_note": "omega_res, m_chi, bare Wilson coefficients were not used by any v2.3 computation; all v2.3 numbers come from the model background and the mode equations"
+ },
+ "evidence": {
+  "sources": {
+   "REPRODUCTION_v2.3.json": {
+    "sha256": "757b5aea064d0222f4af23a235b8be5cee4c1ba59279777e30b4eb3f427ac00c",
+    "certification_all_pass": true
+   },
+   "INITIAL_STATE_CONSTRUCTION_v2.3.json": {
+    "sha256": "f543cb65eadcd1405af57b541f51d73027d1af440c5ab0c0ae0ac31334646f26",
+    "certification_all_pass": true
+   },
+   "ASYMPTOTIC_OBSERVABLE_v2.3.json": {
+    "sha256": "f86f66c78e20a127f948dde0d6729e4ac4d2f9d5a3233bda3ea5d4d3913269f6",
+    "certification_all_pass": true
+   }
+  }
+ },
+ "run_directly_reproducible_with": [
+  "PYTHONPATH=. python ptum_v23_reproduce.py",
+  "PYTHONPATH=. python ptum_v23_hadamard.py",
+  "PYTHONPATH=. python ptum_v23_observables.py",
+  "PYTHONPATH=. python ptum_v23_report.py",
+  "PYTHONPATH=. python ptum_v23_decision.py",
+  "PYTHONPATH=. python ptum_v23_manifest.py"
+ ],
+ "final_scientific_principle": "a finite particle number is not thereby unique; a Hadamard initial state is not thereby an asymptotic out-state; an out-state is not thereby a validated relic chain. v2.3 proves the first link fails and the second link is absent"
+}

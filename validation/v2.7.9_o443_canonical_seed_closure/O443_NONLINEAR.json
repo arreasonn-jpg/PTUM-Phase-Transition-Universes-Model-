@@ -1,0 +1,368 @@
+{
+  "G_nl": {
+    "canonical_seed_uses_the_same_psi_0": true,
+    "label": "MATHEMATICALLY_PROVEN",
+    "numeric": 1.9585177736258443,
+    "proof": "psi_0 = sqrt(mu^2/lam) ve psi_min = sqrt(m_psi^2/lam) oldugundan psi_0/psi_min = sqrt(1-rho^2); G_nl = ln(psi_min/psi_0) = -0.5 ln(1-rho^2)",
+    "psi_0_over_psi_min": 0.14106735979665894,
+    "symbolic": "-log(1 - rho**2)/2",
+    "unchanged_by_phi_seed": true,
+    "why_unchanged": "G_nl yalnizca psi normalizasyonuna baglidir; phi tohumu degistiginde psi_0 = sqrt(mu^2/lam) ayni kalir"
+  },
+  "boundary_definitions": {
+    "D1_global_depth": "|psi| = sqrt(m_psi^2/lam) = tam derinlik olcegi; G_nl = -0.5 ln(1-rho^2) = bu esige kadar gereken e-kat sayisi. O4.4.1/O4.4.2 karsilastirmalarinin kullandigi tanim",
+    "D2_local_psi_min": "|psi| = sqrt(|m_eff^2(Phi(t))|/lam); Phi, Phi_c'ye yaklastikca m_eff^2 -> 0 oldugu icin bu olcek COKER ve esik ILK adimda gecilir: fiziksel bir devir ani DEGILDIR",
+    "D3_quartic_equals_quadratic": "lam psi^2 = 2 |m_eff^2|; dogrusal teshisin bozuldugu nokta. Phi_c gecisi civarinda yine dejenere; DERIN bolgede (|Phi| < 0.5 Phi_c) gercek gecis D3_deep_region_crossing'dedir"
+  },
+  "degeneracy_warning": "D2 ve D3'un ILK gecisleri Phi ~ Phi_c civarinda, m_eff^2 ~ 0 iken olur; orada yerel olcek sifira gider ve gecis zamani cozunur degildir (grid ilk adimi). Bu yuzden fiziksel devir anini D3_deep_region_crossing ve fraction_of_window_nonlinear tasir",
+  "generated_utc": "2026-12-29T09:49:39.326758+00:00",
+  "handover_by_phi_seed": [
+    {
+      "D1_global_depth": {
+        "G": 1.9592885545275185,
+        "at_first_step": false,
+        "t": 5.75079877563012e-13,
+        "t_over_window": 0.0405625
+      },
+      "D2_local_psi_min": {
+        "G": 0.004947316585581435,
+        "at_first_step": false,
+        "t": 3.5444060250416766e-15,
+        "t_over_window": 0.00025
+      },
+      "D3_deep_region_crossing": {
+        "G": 2.229568567410583,
+        "at_first_step": false,
+        "t": 6.105239378134288e-13,
+        "t_over_window": 0.043062500000000004
+      },
+      "D3_quartic_equals_quadratic": {
+        "G": 0.04815817921010899,
+        "at_first_step": false,
+        "t": 3.8102364769198024e-14,
+        "t_over_window": 0.0026875000000000002
+      },
+      "G_measured_minus_G_nl_at_global_crossing": 0.0007707809016741507,
+      "amplitude_max_over_psi_0": 2.8720792403735663e+58,
+      "fraction_of_window_nonlinear": 0.9593150428098244,
+      "linear_description_valid_fraction": 0.043062500000000004,
+      "phi_ic": "rest",
+      "psi_min_local_range": [
+        1496268222015.3127,
+        99999999999986.89
+      ],
+      "quartic_over_quadratic_max": 8.20790530500172e+114,
+      "seed_position_at_t0": {
+        "G_needed_to_global_boundary": 1.9585177736258443,
+        "psi_0_over_psi_min_global": 0.14106735979665894,
+        "psi_0_over_psi_min_local_at_t0": 0.995012437733214,
+        "quartic_over_quadratic_at_t0": 0.4950248756218965
+      }
+    },
+    {
+      "D1_global_depth": {
+        "G": 1.963926701387183,
+        "at_first_step": false,
+        "t": 4.1292330191735534e-13,
+        "t_over_window": 0.029125
+      },
+      "D2_local_psi_min": {
+        "G": 0.001246239043374309,
+        "at_first_step": true,
+        "t": 8.861015062604191e-16,
+        "t_over_window": 6.25e-05
+      },
+      "D3_deep_region_crossing": {
+        "G": 2.2913779476252505,
+        "at_first_step": false,
+        "t": 4.519117681928138e-13,
+        "t_over_window": 0.031875
+      },
+      "D3_quartic_equals_quadratic": {
+        "G": 0.0037171943189637535,
+        "at_first_step": false,
+        "t": 2.6583045187812574e-15,
+        "t_over_window": 0.0001875
+      },
+      "G_measured_minus_G_nl_at_global_crossing": 0.005408927761338722,
+      "amplitude_max_over_psi_0": 1.5057975261322708e+59,
+      "fraction_of_window_nonlinear": 0.9685019686269608,
+      "linear_description_valid_fraction": 0.031875,
+      "phi_ic": "slowroll",
+      "psi_min_local_range": [
+        3557128270269.562,
+        99999999999048.34
+      ],
+      "quartic_over_quadratic_max": 2.257607572168883e+116,
+      "seed_position_at_t0": {
+        "G_needed_to_global_boundary": 1.9585177736258443,
+        "psi_0_over_psi_min_global": 0.14106735979665894,
+        "psi_0_over_psi_min_local_at_t0": 0.995012437733214,
+        "quartic_over_quadratic_at_t0": 0.4950248756218965
+      }
+    },
+    {
+      "D1_global_depth": {
+        "G": 1.9656006491058182,
+        "at_first_step": false,
+        "t": 4.2444262149874077e-13,
+        "t_over_window": 0.029937500000000002
+      },
+      "D2_local_psi_min": {
+        "G": 0.0012463480547186844,
+        "at_first_step": true,
+        "t": 8.861015062604191e-16,
+        "t_over_window": 6.25e-05
+      },
+      "D3_deep_region_crossing": {
+        "G": 2.281706227745897,
+        "at_first_step": false,
+        "t": 4.625449862679388e-13,
+        "t_over_window": 0.032625
+      },
+      "D3_quartic_equals_quadratic": {
+        "G": 0.004943990605125389,
+        "at_first_step": false,
+        "t": 3.5444060250416766e-15,
+        "t_over_window": 0.00025
+      },
+      "G_measured_minus_G_nl_at_global_crossing": 0.0070828754799738824,
+      "amplitude_max_over_psi_0": 1.3684877004704596e+59,
+      "fraction_of_window_nonlinear": 0.9677520154990313,
+      "linear_description_valid_fraction": 0.032625,
+      "phi_ic": "canonical",
+      "psi_min_local_range": [
+        2354941871614.917,
+        99999999993509.69
+      ],
+      "quartic_over_quadratic_max": 1.8643483301779016e+116,
+      "seed_position_at_t0": {
+        "G_needed_to_global_boundary": 1.9585177736258443,
+        "psi_0_over_psi_min_global": 0.14106735979665894,
+        "psi_0_over_psi_min_local_at_t0": 0.995012437733203,
+        "quartic_over_quadratic_at_t0": 0.4950248756218856
+      }
+    }
+  ],
+  "o441_reference": {
+    "G_nl_table_first": {
+      "G_nl": 1.9585177736258446,
+      "provenance": "P01 rho=0.99 konvansiyonu",
+      "psi_0_over_psi_min": 0.14106735979665894
+    },
+    "note": "ayni sayi (1.9585177736), ayni turetim"
+  },
+  "purpose": "§6 — G_nl kanonik tohum icin; dogrusal matematik / gecerlilik kaybi / bilinmeyen",
+  "schema": "o443.nonlinear/1",
+  "three_separate_statements": {
+    "1_linear_math_result": {
+      "content": "dogrusal denklemin cozumu; alt sinir G_lower_sturm ile kanitli",
+      "examples": [
+        {
+          "G_lower_sturm": 58.000354928500016,
+          "not_proven": "psi_min sonrasi buyume",
+          "proven_statement": "dogrusal etapa psi_min'a kadar yetiyor",
+          "requirement": 2.142054124894334,
+          "requirement_plus_G_nl": 4.100571898520179,
+          "row": 0
+        },
+        {
+          "G_lower_sturm": 58.000354928500016,
+          "not_proven": "psi_min sonrasi buyume",
+          "proven_statement": "dogrusal etapa psi_min'a kadar yetiyor",
+          "requirement": 0.9907615783973108,
+          "requirement_plus_G_nl": 2.9492793520231553,
+          "row": 1
+        },
+        {
+          "G_lower_sturm": 15.074614507553845,
+          "not_proven": "psi_min sonrasi buyume",
+          "proven_statement": "dogrusal etapa psi_min'a kadar yetiyor",
+          "requirement": 4.44463921788838,
+          "requirement_plus_G_nl": 6.403156991514225,
+          "row": 6
+        },
+        {
+          "G_lower_sturm": 15.074614507553845,
+          "not_proven": "psi_min sonrasi buyume",
+          "proven_statement": "dogrusal etapa psi_min'a kadar yetiyor",
+          "requirement": 3.2933466713913564,
+          "requirement_plus_G_nl": 5.251864445017201,
+          "row": 7
+        },
+        {
+          "G_lower_sturm": 15.074614507553845,
+          "not_proven": "psi_min sonrasi buyume",
+          "proven_statement": "dogrusal etapa psi_min'a kadar yetiyor",
+          "requirement": 2.142054124894334,
+          "requirement_plus_G_nl": 4.100571898520179,
+          "row": 8
+        },
+        {
+          "G_lower_sturm": 31.06361305367491,
+          "not_proven": "psi_min sonrasi buyume",
+          "proven_statement": "dogrusal etapa psi_min'a kadar yetiyor",
+          "requirement": 3.2933466713913564,
+          "requirement_plus_G_nl": 5.251864445017201,
+          "row": 12
+        },
+        {
+          "G_lower_sturm": 31.06361305367491,
+          "not_proven": "psi_min sonrasi buyume",
+          "proven_statement": "dogrusal etapa psi_min'a kadar yetiyor",
+          "requirement": 2.142054124894334,
+          "requirement_plus_G_nl": 4.100571898520179,
+          "row": 13
+        },
+        {
+          "G_lower_sturm": 31.06361305367491,
+          "not_proven": "psi_min sonrasi buyume",
+          "proven_statement": "dogrusal etapa psi_min'a kadar yetiyor",
+          "requirement": 0.9907615783973108,
+          "requirement_plus_G_nl": 2.9492793520231553,
+          "row": 14
+        }
+      ],
+      "label": "MATHEMATICALLY_PROVEN",
+      "warning": "bu bir AMPLITUD BUYUMESIDIR; 'buyume zorunlu' ifadesi yalnizca dogrusal rejim icindir"
+    },
+    "2_loss_of_linear_validity": {
+      "content": "kuvartik terim kuadratikle esitlendiginde (lam psi^2 = 2|m_eff^2|) denklem dogrusal DEGILDIR. Kontrol kolu icin bu, pencerenin buyuk bolumunde gecerlidir: fraction_of_window_nonlinear ~ 0.97; dogrusal teshis yalnizca ilk ~%3'te ve marjinal olarak gecerlidir. SONUC: R_Q integralleri gec zamanlar tarafindan bastirilir ve bu zamanlar dogrusal rejimin DISINDADIR",
+      "label": "ANALYTICALLY_DERIVED",
+      "moment_by_seed": [
+        {
+          "D1_global_depth": {
+            "G": 1.9592885545275185,
+            "at_first_step": false,
+            "t": 5.75079877563012e-13,
+            "t_over_window": 0.0405625
+          },
+          "D2_local_psi_min": {
+            "G": 0.004947316585581435,
+            "at_first_step": false,
+            "t": 3.5444060250416766e-15,
+            "t_over_window": 0.00025
+          },
+          "D3_deep_region_crossing": {
+            "G": 2.229568567410583,
+            "at_first_step": false,
+            "t": 6.105239378134288e-13,
+            "t_over_window": 0.043062500000000004
+          },
+          "D3_quartic_equals_quadratic": {
+            "G": 0.04815817921010899,
+            "at_first_step": false,
+            "t": 3.8102364769198024e-14,
+            "t_over_window": 0.0026875000000000002
+          },
+          "G_measured_minus_G_nl_at_global_crossing": 0.0007707809016741507,
+          "amplitude_max_over_psi_0": 2.8720792403735663e+58,
+          "fraction_of_window_nonlinear": 0.9593150428098244,
+          "linear_description_valid_fraction": 0.043062500000000004,
+          "phi_ic": "rest",
+          "psi_min_local_range": [
+            1496268222015.3127,
+            99999999999986.89
+          ],
+          "quartic_over_quadratic_max": 8.20790530500172e+114,
+          "seed_position_at_t0": {
+            "G_needed_to_global_boundary": 1.9585177736258443,
+            "psi_0_over_psi_min_global": 0.14106735979665894,
+            "psi_0_over_psi_min_local_at_t0": 0.995012437733214,
+            "quartic_over_quadratic_at_t0": 0.4950248756218965
+          }
+        },
+        {
+          "D1_global_depth": {
+            "G": 1.963926701387183,
+            "at_first_step": false,
+            "t": 4.1292330191735534e-13,
+            "t_over_window": 0.029125
+          },
+          "D2_local_psi_min": {
+            "G": 0.001246239043374309,
+            "at_first_step": true,
+            "t": 8.861015062604191e-16,
+            "t_over_window": 6.25e-05
+          },
+          "D3_deep_region_crossing": {
+            "G": 2.2913779476252505,
+            "at_first_step": false,
+            "t": 4.519117681928138e-13,
+            "t_over_window": 0.031875
+          },
+          "D3_quartic_equals_quadratic": {
+            "G": 0.0037171943189637535,
+            "at_first_step": false,
+            "t": 2.6583045187812574e-15,
+            "t_over_window": 0.0001875
+          },
+          "G_measured_minus_G_nl_at_global_crossing": 0.005408927761338722,
+          "amplitude_max_over_psi_0": 1.5057975261322708e+59,
+          "fraction_of_window_nonlinear": 0.9685019686269608,
+          "linear_description_valid_fraction": 0.031875,
+          "phi_ic": "slowroll",
+          "psi_min_local_range": [
+            3557128270269.562,
+            99999999999048.34
+          ],
+          "quartic_over_quadratic_max": 2.257607572168883e+116,
+          "seed_position_at_t0": {
+            "G_needed_to_global_boundary": 1.9585177736258443,
+            "psi_0_over_psi_min_global": 0.14106735979665894,
+            "psi_0_over_psi_min_local_at_t0": 0.995012437733214,
+            "quartic_over_quadratic_at_t0": 0.4950248756218965
+          }
+        },
+        {
+          "D1_global_depth": {
+            "G": 1.9656006491058182,
+            "at_first_step": false,
+            "t": 4.2444262149874077e-13,
+            "t_over_window": 0.029937500000000002
+          },
+          "D2_local_psi_min": {
+            "G": 0.0012463480547186844,
+            "at_first_step": true,
+            "t": 8.861015062604191e-16,
+            "t_over_window": 6.25e-05
+          },
+          "D3_deep_region_crossing": {
+            "G": 2.281706227745897,
+            "at_first_step": false,
+            "t": 4.625449862679388e-13,
+            "t_over_window": 0.032625
+          },
+          "D3_quartic_equals_quadratic": {
+            "G": 0.004943990605125389,
+            "at_first_step": false,
+            "t": 3.5444060250416766e-15,
+            "t_over_window": 0.00025
+          },
+          "G_measured_minus_G_nl_at_global_crossing": 0.0070828754799738824,
+          "amplitude_max_over_psi_0": 1.3684877004704596e+59,
+          "fraction_of_window_nonlinear": 0.9677520154990313,
+          "linear_description_valid_fraction": 0.032625,
+          "phi_ic": "canonical",
+          "psi_min_local_range": [
+            2354941871614.917,
+            99999999993509.69
+          ],
+          "quartic_over_quadratic_max": 1.8643483301779016e+116,
+          "seed_position_at_t0": {
+            "G_needed_to_global_boundary": 1.9585177736258443,
+            "psi_0_over_psi_min_global": 0.14106735979665894,
+            "psi_0_over_psi_min_local_at_t0": 0.995012437733203,
+            "quartic_over_quadratic_at_t0": 0.4950248756218856
+          }
+        }
+      ]
+    },
+    "3_nonlinear_outcome": {
+      "consequence": "dogrusal sinirin otesindeki buyume FIZIKSEL TAHMIN olarak sunulamaz",
+      "content": "psi_min sonrasi iki-alan (A dali) entegrasyonu ve kuvartik doyum bu hatta YAPILMADI",
+      "label": "UNRESOLVED",
+      "status": "BILINMIYOR"
+    }
+  }
+}

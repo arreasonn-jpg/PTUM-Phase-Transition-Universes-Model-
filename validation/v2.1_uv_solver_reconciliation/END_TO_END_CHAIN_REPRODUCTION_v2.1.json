@@ -1,0 +1,126 @@
+{
+ "schema": "ptum.end_to_end_chain_reproduction/v2.1",
+ "generated_utc": "2026-12-25T18:58:20Z",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Does a minimal, independently re-derived chain close?",
+ "links": [
+  {
+   "id": "S1",
+   "description": "G6 configuration -> band-limited a^3 n_chi",
+   "inputs": {
+    "g_dm": 4.0,
+    "m_chi_over_omega": 0.1,
+    "k_max": 4.0,
+    "dk": 0.05
+   },
+   "output": {
+    "a3n_chi": 0.01514178
+   },
+   "sourced": true,
+   "unit_checked": true,
+   "hashed": true,
+   "limit": "band-limited; tail index p ~ 2.1, unbounded beyond k_max",
+   "status": "PASS_WITH_LIMIT"
+  },
+  {
+   "id": "S2",
+   "description": "comoving -> physical number density",
+   "inputs": {
+    "omega_res_GeV": 10000000000.0,
+    "a_end": 1.5789,
+    "status": "EXTERNAL"
+   },
+   "output": {
+    "n_chi_GeV3": 3.8469191390025994e+27
+   },
+   "sourced": true,
+   "unit_checked": true,
+   "hashed": true,
+   "limit": "omega_res is a benchmark; n inherits the cutoff divergence",
+   "status": "PASS_WITH_LIMIT"
+  },
+  {
+   "id": "S3",
+   "description": "n_chi -> yield at reheating",
+   "inputs": {
+    "s_at_T_reh_GeV3": 14084.66991652996
+   },
+   "output": {
+    "Y_chi": 5.189245137705403e+22,
+    "dilution_factor": 0.18999308859787623
+   },
+   "sourced": true,
+   "unit_checked": true,
+   "hashed": true,
+   "limit": "Y = 5.2e22 is outside any thermal-history range; it is a symptom, not a value",
+   "status": "PARTIAL"
+  },
+  {
+   "id": "S4",
+   "description": "yield -> relic abundance vs observed dark matter",
+   "inputs": {
+    "m_chi_GeV": 1000000000.0,
+    "s0_cm3": 2891.2,
+    "rho_c_over_h2": 1.0537e-05
+   },
+   "output": {
+    "Omega_chi_h2": 1.4238536150834071e+40,
+    "ratio_to_observed": 1.1865446792361726e+41
+   },
+   "sourced": true,
+   "unit_checked": true,
+   "hashed": true,
+   "limit": "excluded by 41 orders of magnitude AND proportional to omega_res^4",
+   "status": "FAIL"
+  },
+  {
+   "id": "S5",
+   "description": "Gamma_chi -> reheating temperature",
+   "inputs": {
+    "Gamma_GeV": 7.0375e-17,
+    "status": "MISSING derivation"
+   },
+   "output": {
+    "T_reh_GeV": 6.978045354360097
+   },
+   "sourced": false,
+   "unit_checked": true,
+   "hashed": true,
+   "limit": "the width has no derivation from the action",
+   "status": "PASS_WITH_LIMIT"
+  },
+  {
+   "id": "S6",
+   "description": "entropy conservation across the decay",
+   "inputs": {
+    "g_star_s": 94.49918927344109
+   },
+   "output": {
+    "entropy_drift": "see G8 artifact"
+   },
+   "sourced": true,
+   "unit_checked": true,
+   "hashed": true,
+   "limit": "constant-w_c and instantaneous thermalisation assumed",
+   "status": "PASS_WITH_LIMIT"
+  }
+ ],
+ "chain_closed": false,
+ "why_not_closed": "S4 fails by 41 orders of magnitude and depends on an external scale to the fourth power; S3 is a symptom of the cutoff divergence; S5 rests on an underived width",
+ "minimal_independent_chain_reproduced": true,
+ "note": "every link is re-derived here from its own inputs; the arithmetic closes, the physics does not",
+ "verdict": {
+  "status": "PROVISIONAL",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "chain_closed": false
+ }
+}

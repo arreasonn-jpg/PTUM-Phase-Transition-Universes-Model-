@@ -1,0 +1,49 @@
+{
+  "linear_validity_breakdown": {
+    "efolds_to_psi0_estimate": "S7 tablosunda dN_to_reach_psi0_from_H_over_2pi",
+    "new_3d_campaign_started": false,
+    "statement": "Lineer rejim, mod genligi psi_0 veya rho_psi~rho_Phi olcegine ulastiginda BITER; bu andan sonrasi lineer analizle hesaplanamaz ve 3B/nonlineer evolusyon gerektirir."
+  },
+  "n_met": 0,
+  "n_required": 5,
+  "q48_q55_gaps": {
+    "source": "Q55 karari: RENORMALIZATION_CLOSURE_INCOMPLETE",
+    "statement": "Q48-Q55'te tamamlanmayan renormalizasyon girdileri burada 'tamamlanmis' gibi SUNULMADI."
+  },
+  "requirements": [
+    {
+      "condition": "Renormalize enerji yogunlugu tanimli",
+      "id": 1,
+      "met": false,
+      "why": "Hicbir cikarma/scheme uygulanmadi; Q48-Q55'te operator renormalizasyonu TAMAMLANMADI (Q55 sonucu)."
+    },
+    {
+      "condition": "Kullanilan sema acik",
+      "id": 2,
+      "met": false,
+      "why": "Kanonik kaynakta psi sektoru icin sema/olcek belirtilmemis (NOT_SPECIFIED_IN_CANONICAL_SOURCE)."
+    },
+    {
+      "condition": "Mod integralinin UV davranisi kontrol edilmis",
+      "id": 3,
+      "met": false,
+      "why": "UV iraksama ~Lambda^4 olarak OLCULDU (S8: us=4.00) ama cikarilmadi."
+    },
+    {
+      "condition": "Arka plan denklemlerine geri besleme tutarli eklenmis",
+      "id": 4,
+      "met": false,
+      "why": "Tum Q58 kosulari psi 'test alani' kabulune dayanir; rho_psi arka plana eklenmedi."
+    },
+    {
+      "condition": "Enerji-momentum korunumu sayisal dogrulanmis",
+      "id": 5,
+      "met": false,
+      "why": "Renormalize T^{munu} tanimlanmadan korunum testi kurulamaz."
+    }
+  ],
+  "schema": "ptum.q58/v1.0",
+  "status": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+  "title": "Geri tepme (backreaction) durumu",
+  "verdict": "BACKREACTION_NOT_COMPUTABLE"
+}

@@ -1,0 +1,56 @@
+{
+ "answers": [
+  {
+   "answer": "psi_R = Z_psi^{1/2} psi_bare yazilirsa L_int = -(Z_psi^{1/2} psi_R/Lambda) O_SM olur; kaynak katsayisi Z_psi^{1/2} ile carpilir. Ayni sekilde O_SM'in kendi Z_O'su ve Lambda'nin kosmasi da carpan olarak girer.",
+   "input_needed": "Z_psi (psi dalga fonksiyonu renormalizasyonu)",
+   "q": "1. psi alaninin renormalizasyonu kaynak katsayisini nasil etkiler?",
+   "source": "main.tex:5757",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "answer": "EFT icinde bagimsiz katsayi C_f/Lambda CARPIMIDIR (boyut -1); Lambda bir olcek bookkeeping'idir ve EFT icinde KOSMAZ, kosan sey C_f(mu)'dur. Ancak Lambda'nin degeri ve UV mocu FIZIKSEL girdidir (MISSING_INPUT).",
+   "input_needed": "Lambda degeri + C_f(mu) kosmasi",
+   "q": "2. 1/Lambda bagimsiz bir Wilson katsayisi olarak mi ele alinmali?",
+   "source": "main.tex:2358, 2827",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "answer": "(i) O_SM'in h.c. dahil normalizasyonu (metinde acik), (ii) H beklenti degeri normalizasyonu (<H> = (0, v/sqrt2)) - metnin y^S = c^S v/(sqrt2 Lambda) ifadesi bu konvansiyonu kullanir, (iii) y_f ile C_f arasindaki olcek farki (Y_f 3x3 karmasik, C_f flavor matrisi), (iv) fermiyon dalga fonksiyonu normalizasyonu.",
+   "input_needed": "(iii) ve (iv) eksik; (i) ve (ii) numerik kimlik ile dogrulandi",
+   "q": "3. C_f/Lambda carpimi icin hangi normalizasyon bilgileri gerekiyor?",
+   "source": "main.tex:2166",
+   "status": "KISMI"
+  },
+  {
+   "answer": "gozlenebilir buyukluklerde mu bagimliligi, C_f(mu) kosmasi ile <O_SM>_R(mu) (anormal boyut gamma_O) ve Y_f(mu) kosmasinin toplaminda ortadan kalkmalidir. gamma_O ve beta fonksiyonlari metinde YOKTUR; dengeleme gosterilemez.",
+   "input_needed": "gamma_O, beta(C_f), beta(Y_f)",
+   "q": "4. mu bagimliligi fiziksel gozlenebilirlerde nasil dengelenmeli?",
+   "source": "main.tex:2448",
+   "status": "MISSING_INPUT"
+  },
+  {
+   "answer": "HAYIR. En az: (i) Z_psi^{1/2}, (ii) Z_O ve Z_Oi karisimi, (iii) Lambda (UV girdisi), (iv) Y_f/Higgs ve vev renormalizasyonu (<O_SM> icinde gorunur), (v) U_{SM,Y} ile zorunlu karisim, (vi) potansiyeldeki sabit (vakum) cikarmasi.",
+   "input_needed": "(i)-(vi) hepsi",
+   "q": "5. Kaynak teriminin renormalizasyonu yalnizca O_SM operatorunun renormalizasyonundan mi ibaret?",
+   "source": "main.tex:1288, 1285",
+   "status": "MISSING_INPUT"
+  }
+ ],
+ "conclusion": "kaynak teriminin renormalizasyonu, O_SM'in renormalizasyonundan DAHA FAZLASINI gerektirir; hicbir carpan verilmedigi icin renormalize kaynak tanimlanamaz.",
+ "consistency_requirements": [
+  "psi_R = Z_psi^{1/2} psi_bare",
+  "[O_SM]_R = Z_O O_SM + sum_i Z_Oi O_i",
+  "Lambda_R = Lambda (EFT icinde kosmaz) + UV mocu fiziksel girdi",
+  "C_f(mu) kosmasi + gamma_O + beta(Y_f) dengelenmesi",
+  "vakum (sabit) terimin potansiyelden cikarilmasi"
+ ],
+ "expression": "L_int^R = -(psi_R/Lambda_R) [O_SM]_R(mu)",
+ "generated_utc": "2026-12-29T14:35:17Z",
+ "level": "B/C sinirinda",
+ "n_missing": 4,
+ "n_partial": 1,
+ "n_questions": 5,
+ "not_computed": "Z_psi, Z_O, Z_Oi, gamma_O, beta fonksiyonlari icin SAYISAL/ANALITIK deger URETILMEMISTIR.",
+ "purpose": "psi kaynak teriminin renormalizasyonu: -psi_R/Lambda_R [O_SM]_R(mu)",
+ "schema": "ptum.q48/v1.0"
+}

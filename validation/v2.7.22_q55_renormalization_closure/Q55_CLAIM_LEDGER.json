@@ -1,0 +1,218 @@
+{
+  "claims": [
+    {
+      "claim": "Q47-Q54 paketleri degismedi (9 manifest, 0 uyusmazlik)",
+      "evidence": "Q55_PROVENANCE.json verdict",
+      "id": "Q55-L01",
+      "label": "EP"
+    },
+    {
+      "claim": "main.tex sha256 sabit ve 16 capa birebir dogrulandi",
+      "evidence": "Q55_SOURCE_MAP.json",
+      "id": "Q55-L02",
+      "label": "EP"
+    },
+    {
+      "claim": "Kanonik metinde operator karisimi/anormal boyut/alan Z'si ifadeleri YOK (12 ifade)",
+      "evidence": "Q55_SOURCE_MAP.json absence_scan",
+      "id": "Q55-L03",
+      "label": "EP"
+    },
+    {
+      "claim": "Bare ve renormalize operator, Wilson katsayisi, Z yonu, ADM ve RG yonu ACIKCA tanimlandi",
+      "evidence": "Q55_DEFINITIONS.json",
+      "id": "Q55-L04",
+      "label": "EP"
+    },
+    {
+      "claim": "Z, kutbu iptal edecek sekilde TURETILDI: Delta = -p",
+      "evidence": "Q55_D1_SIGN_DERIVATION.json steps 1-3",
+      "id": "Q55-L05",
+      "label": "EP"
+    },
+    {
+      "claim": "mu-turevi bare niceligin mu-bagimsizligindan turetildi: gamma_phys = 2p",
+      "evidence": "Q55_D1_SIGN_DERIVATION.json steps 4-6",
+      "id": "Q55-L06",
+      "label": "EP"
+    },
+    {
+      "claim": "Turetilmis iliski gamma = -2 Delta'dir (yon A)",
+      "evidence": "steps 7",
+      "id": "Q55-L07",
+      "label": "EP"
+    },
+    {
+      "claim": "Alternatif Z yonu (O_R = Z' O_0) ayni fiziksel gamma'yi verir",
+      "evidence": "directions_equivalent = True",
+      "id": "Q55-L08",
+      "label": "EP"
+    },
+    {
+      "claim": "D1 karari: SIGN_CONVENTION_RECONCILED",
+      "evidence": "SIGN_CONVENTION_RECONCILED",
+      "id": "Q55-L09",
+      "label": "EP"
+    },
+    {
+      "claim": "Q53'un (Z=-12/eps, gamma=-24) cifti kendi kuraliyla celisir; dogru isaret +24",
+      "evidence": "D1-Q53 satiri",
+      "id": "Q55-L10",
+      "label": "EP"
+    },
+    {
+      "claim": "Q54 C-a cifti (Z=-12/eps, gamma=+24) kanonik ve tutarlidir",
+      "evidence": "D1-Q54-Ca",
+      "id": "Q55-L11",
+      "label": "EP"
+    },
+    {
+      "claim": "Q54 C-b cifti kendi kuraliyla tutarsizdir",
+      "evidence": "D1-Q54-Cb",
+      "id": "Q55-L12",
+      "label": "EP"
+    },
+    {
+      "claim": "gamma'nin buyuklugu 24 her uc pakette aynidir; fizik degismez",
+      "evidence": "D1 satirlari",
+      "id": "Q55-L13",
+      "label": "EP"
+    },
+    {
+      "claim": "d=4-2eps ve d=4-eps' donusumu: 1/eps = 2/eps', Delta' = 2 Delta",
+      "evidence": "Q55_EPSILON_CONVENTIONS.json",
+      "id": "Q55-L14",
+      "label": "EP"
+    },
+    {
+      "claim": "Fiziksel anormal boyut eps konvansiyonundan BAGIMSIZDIR",
+      "evidence": "invariance_proved = True",
+      "id": "Q55-L15",
+      "label": "EP"
+    },
+    {
+      "claim": "Sayisal katsayi 12 (E1) ve 24 (E2) ayni fizigin iki yazimidir",
+      "evidence": "epsilon table",
+      "id": "Q55-L16",
+      "label": "EP"
+    },
+    {
+      "claim": "d^4/dH dH^dag dH dH^dag (H^dag H)^2 = 2T, 16 ayri indeks atamasinda",
+      "evidence": "Q55_OPERATOR_NORMALIZATION.json functional_derivative",
+      "id": "Q55-L17",
+      "label": "EP"
+    },
+    {
+      "claim": "24 (bacak, sira) duzenlemesi TEKtir; h.c. eslesmesi cokluk uretmez",
+      "evidence": "hc_pair.all_unique = True",
+      "id": "Q55-L18",
+      "label": "EP"
+    },
+    {
+      "claim": "h.c. cifti carpani 2: sirali desenler kompleks eslenik cift olusturur",
+      "evidence": "alternating_sequences = [DCDC, CDCD]",
+      "id": "Q55-L19",
+      "label": "EP"
+    },
+    {
+      "claim": "24 = 2*3*1*2*2 -> 12: iki son carpan bagimsiz turetildi",
+      "evidence": "derivation_of_the_two_trailing_factors",
+      "id": "Q55-L20",
+      "label": "EP"
+    },
+    {
+      "claim": "Genlikten Lagranjiyen katsayisina gecis 6 adimda acikca yazildi",
+      "evidence": "amplitude_to_lagrangian_steps",
+      "id": "Q55-L21",
+      "label": "EP"
+    },
+    {
+      "claim": "Alan renormalizasyonu envanteri 15 kalem; HICBIRI hesaplanmadi (null, 0 degil)",
+      "evidence": "Q55_FIELD_RENORMALIZATION.json",
+      "id": "Q55-L22",
+      "label": "EP"
+    },
+    {
+      "claim": "Iki-ilmek topoloji sinifi sayisi 3 (n_Y,n_lambdaH) = (5,0),(3,1),(1,2)",
+      "evidence": "Q55_TWO_LOOP_READINESS.json classes",
+      "id": "Q55-L23",
+      "label": "EP"
+    },
+    {
+      "claim": "Iki-ilmek alt-divergence envanteri 8 kalem (alan Z'leri ve Z_lambdaH dahil)",
+      "evidence": "subdivergences",
+      "id": "Q55-L24",
+      "label": "EP"
+    },
+    {
+      "claim": "Iki-ilmek katsayisi HESAPLANMADI ve ILAN EDILMEDI (null)",
+      "evidence": "two_loop_coefficient = null",
+      "id": "Q55-L25",
+      "label": "EP"
+    },
+    {
+      "claim": "Iki-ilmek fizibilitesi: TWO_LOOP_NOT_READY (lambda_H, gauge, mu, Z'ler yok)",
+      "evidence": "missing_inputs",
+      "id": "Q55-L26",
+      "label": "EP"
+    },
+    {
+      "claim": "Kosullu benchmark karari: CONDITIONAL_BENCHMARK_COMPUTED_NONZERO",
+      "evidence": "Q55_CANONICAL_VS_BENCHMARK.json",
+      "id": "Q55-L27",
+      "label": "MP"
+    },
+    {
+      "claim": "Bir-ilmek renormalizasyon kapanisi YALNIZCA kosullu benchmark icin kapandi",
+      "evidence": "one_loop_renormalization_closure.status",
+      "id": "Q55-L28",
+      "label": "MP"
+    },
+    {
+      "claim": "Kanonik karar: NOT_COMPUTABLE_FROM_CANONICAL_INPUTS (degismedi)",
+      "evidence": "canonical_verdict",
+      "id": "Q55-L29",
+      "label": "EP"
+    },
+    {
+      "claim": "PTUM icin sayisal katsayi sayisi 0",
+      "evidence": "numeric_coefficients_for_ptum = 0",
+      "id": "Q55-L30",
+      "label": "EP"
+    },
+    {
+      "claim": "Fiziksel tamamlanma %0.0",
+      "evidence": "physics_completion_canonical_pct = 0.0",
+      "id": "Q55-L31",
+      "label": "EP"
+    },
+    {
+      "claim": "Q53/Q54'te sessiz duzeltme YAPILMADI; tum farklar Q55'te kayitli",
+      "evidence": "Q55_RECONCILIATION.json no_silent_fix",
+      "id": "Q55-L32",
+      "label": "EP"
+    },
+    {
+      "claim": "Kapi/PR/stage/P01 durumlari korundu; birlestirme yok",
+      "evidence": "Q55_INVARIANTS.json",
+      "id": "Q55-L33",
+      "label": "EP"
+    },
+    {
+      "claim": "beta fonksiyonu turetIlmedi (lambda_H, mu, alan Z'leri yok)",
+      "evidence": "canonical_vs_benchmark what_is_not_closed",
+      "id": "Q55-L34",
+      "label": "EP"
+    }
+  ],
+  "ids_unique": true,
+  "labels": [
+    "EP",
+    "MP"
+  ],
+  "module": "S13 claim ledger",
+  "n_EP": 32,
+  "n_MP": 2,
+  "n_claims": 34,
+  "schema": "ptum.q55/v1.0"
+}

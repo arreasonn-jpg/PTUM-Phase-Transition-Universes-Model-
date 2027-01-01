@@ -1,0 +1,108 @@
+{
+ "concepts": [
+  {
+   "definition": "renormalize edilmemis operatorun vakuumda beklentisi",
+   "id": "EV1",
+   "missing": [
+    "operator subtraction kurali"
+   ],
+   "name": "Bare vakuum beklenti degeri <O_SM>_0^bare",
+   "source": "main.tex:1285",
+   "status": "TANIMSIZ",
+   "why": "metin bare beklenti degeri tanimlamaz; renormalize olmayan nicelik UV-iraksak olabilir"
+  },
+  {
+   "definition": "sema ve mu secilmis, subtraction yapilmis beklenti degeri",
+   "id": "EV2",
+   "missing": [
+    "sema",
+    "mu",
+    "Z_O/Z_Oi",
+    "vakuum subtraction"
+   ],
+   "name": "Reormalize vakuum beklenti degeri <O_SM>_0,R(mu)",
+   "source": "main.tex:1285, 1288",
+   "status": "TANIMSIZ",
+   "why": "metin 'does not fix this renormalized expectation value' der; sema/mu yok"
+  },
+  {
+   "definition": "termodinamik dengede beklenti degeri",
+   "id": "EV3",
+   "missing": [
+    "C_f",
+    "v_H(T)",
+    "T(t)",
+    "gauge/QCD duzeltmeleri"
+   ],
+   "name": "Sonlu sicaklik beklenti degeri <O_SM>_T",
+   "source": "main.tex:1299, 1311, 1325",
+   "status": "KISMI (kosullu)",
+   "why": "yalnizca ideal-gaz tek-ilmek farki Delta_T<fbar f> ve y^eff uzerinden verilir; tam beklenti degeri degil"
+  },
+  {
+   "definition": "UV-iraksak vakuum parcasinin cikarildigi termal fark",
+   "id": "EV4",
+   "missing": [
+    "C_f",
+    "etkilesim duzeltmeleri",
+    "termal kutleler",
+    "sema bagimsizligi kaniti"
+   ],
+   "name": "Vakumdan cikarilmis termal fark <O_SM>_T,R - <O_SM>_0,R",
+   "source": "main.tex:1299",
+   "status": "KISMI (formal olarak iyi-gudumlu)",
+   "why": "serbest Dirac gazi icin T-bagimsiz iraksama cikarilir; farkin onde gelen terimi m_f T^2 ile orantilidir ve sicaklikla olceklenir"
+  }
+ ],
+ "generated_utc": "2026-12-29T14:35:17Z",
+ "higgs_and_condensates": {
+  "ew_transition": {
+   "defined": false,
+   "note": "elektrozayif crossover termal bias ifadesinden ACIKCA dislanir",
+   "source": "main.tex:1330"
+  },
+  "fermion_condensate": {
+   "defined": "KISMI",
+   "note": "yalnizca Delta_T<fbar f> (ideal gaz) verilir; <fbar f>_0 renormalize degeri yok",
+   "source": "main.tex:1299"
+  },
+  "v_h": {
+   "defined": false,
+   "note": "v_H 'sabit kirilmis-faz Higgs VEV'i' olarak kullanilir; degeri ve T-bagimliligi yok",
+   "source": "main.tex:1311"
+  }
+ },
+ "level_C_status": "TANIMSIZ",
+ "n_concepts": 4,
+ "no_value_assumed": "<O_SM> icin hicbir deger VARSAYILMAMISTIR.",
+ "ptum_history": {
+  "higgs_history_defined": false,
+  "note": "metinde homojen iki-akikanli termal gecmis MAKINERISI vardir (main.tex:2850) ancak Higgs gecmisi ve EW crossover YOKTUR; ikisi de MISSING_INPUT'dir",
+  "thermal_history_defined": false
+ },
+ "purpose": "vakuum ve termal beklenti degerleri icin formal gereksinimler",
+ "schema": "ptum.q48/v1.0",
+ "status_counts": {
+  "KISMI (formal olarak iyi-gudumlu)": 1,
+  "KISMI (kosullu)": 1,
+  "TANIMSIZ": 2
+ },
+ "thermal_difference": {
+  "expression": "Delta<O_SM>_R = <O_SM>_T,R - <O_SM>_0,R",
+  "scheme_discussion": {
+   "conditions": [
+    "denge",
+    "sabit fermiyon kutlesi",
+    "ideal Dirac gazi",
+    "vakum cikarmasi"
+   ],
+   "numeric_check": "T -> 0 limitinde fark sifira gider (T^2 prefaktoru + ussel sonum)",
+   "proven_in_text": false,
+   "reduces_scheme_dependence": "ONDE GELEN MERTEBEDE EVET (serbest gaz)",
+   "source": "main.tex:1299, 1330",
+   "statement": "termal fark, T-bagimsiz UV iraksamasini cikardigi icin onde gelen mertebede sema bagimliligini AZALTIR; ancak etkilesim/gauge duzeltmeleri ve kutle yeniden tanimlari sema bagimliligi getirebilir. Metin bu duzeltmeleri DISLAR."
+  },
+  "source": "main.tex:1325",
+  "written_form_in_text": "eps^(T) = -sum_f y^eff_{psi f} Delta_T<fbar f>"
+ }
+}

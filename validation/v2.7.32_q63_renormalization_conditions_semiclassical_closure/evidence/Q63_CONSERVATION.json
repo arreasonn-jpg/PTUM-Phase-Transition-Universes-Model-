@@ -1,0 +1,97 @@
+{
+  "Lambda": 4096.0,
+  "Lambda_egimi": 0.007714569696684473,
+  "Lambda_lo": 1024.0,
+  "N_NODES": [
+    0.6,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.4
+  ],
+  "N_stencil_h01": [
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2
+  ],
+  "N_stencil_h02": [
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4
+  ],
+  "bilesenler": {
+    "fd_sayisal": 1.5418293681030562,
+    "mertebe_truncation": -0.02916648736195393,
+    "phi_degisimi": null,
+    "ren8_finite": 1.19997972180865
+  },
+  "residual": {
+    "4": {
+      "fd_uncertainty": 1.5417964522553538,
+      "h01": {
+        "h": 0.1,
+        "normalizasyon": 159.75125337423776,
+        "residual": -116.6372404986496,
+        "residual_rel": 0.7301178428028476
+      },
+      "h02": {
+        "h": 0.2,
+        "normalizasyon": 159.75125337423776,
+        "residual": -93.5102937148193,
+        "residual_rel": 0.5853493587043068
+      },
+      "richardson": -118.17903695090496,
+      "richardson_rel": 0.7397690750760837
+    },
+    "6": {
+      "fd_uncertainty": 1.5417846363100263,
+      "h01": {
+        "h": 0.1,
+        "normalizasyon": 40.89706976517177,
+        "residual": 2.217905265964568,
+        "residual_rel": 0.05423139796321916
+      },
+      "h02": {
+        "h": 0.2,
+        "normalizasyon": 40.89706976517177,
+        "residual": 25.34467481061496,
+        "residual_rel": 0.6197185997955937
+      },
+      "richardson": 0.676120629654542,
+      "richardson_rel": 0.016532251174394188
+    },
+    "8": {
+      "fd_uncertainty": 1.5418293681030562,
+      "h01": {
+        "h": 0.1,
+        "normalizasyon": 40.37303934181039,
+        "residual": 2.7418090899117065,
+        "residual_rel": 0.06791188215231257
+      },
+      "h02": {
+        "h": 0.2,
+        "normalizasyon": 40.37303934181039,
+        "residual": 25.86924961145755,
+        "residual_rel": 0.6407555644359753
+      },
+      "richardson": 1.19997972180865,
+      "richardson_rel": 0.02972230333340173
+    }
+  },
+  "residual_Lambda_lo": {
+    "h": 0.1,
+    "normalizasyon": 40.41479495404867,
+    "residual": 2.7126426025497525,
+    "residual_rel": 0.06712003872923288
+  },
+  "schema": "ptum.q63/v1.0",
+  "secenek": "J_SEMA_ARTEFAKTI",
+  "uyari": "rho_ren ve p_ren isaret degistirdigi icin d rho/dN buyuk ve stencil duyarli; FD belirsizligi ayrica raporlanmistir.",
+  "yorum": "R = Hcal [d rho/dN + 3(rho+p)]; turev 5-noktali stencil ile h=0.2 ve h=0.1 icin hesaplandi ve Richardson ile sinir alindi. Order-4 truncation baskindir (|R4|/|R6| ~ 175) ve order-8 residuali bu cozunurlukte FD belirsizliginden ayrilamaz; Lambda olceklemesi de ayirt edilemez. Yani residual OLCULEMEDI (sifirdan ayirt edilemiyor), yani korunum KAPANMAMISTIR. Q62'nin -0.095 degeri bu motorla DOGRULANAMADI. En olasi kaynak sonlu-mertebe adiyabatik cikarmanin kovaryant olmamasi olmakla birlikte bu bir kanit degil, teshistir."
+}

@@ -1,0 +1,530 @@
+{
+ "schema": "ptum.provenance_reconciliation/v2.1",
+ "generated_utc": "2026-12-25T18:42:14Z",
+ "phase": "UV convergence closure, solver robustness & evidence reconciliation v2.1",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Which evidence in the chain package still exists, in what form, and can the v2.0 counting statements be reproduced?",
+ "start_inventory": "validation/v2.1_uv_solver_reconciliation/START_INVENTORY_v2.1.json",
+ "status_vocabulary": {
+  "ORIGINAL_RECOVERED": "bytes exist and match the manifest hash",
+  "REGENERATED_FROM_RAW": "bytes rebuilt from a surviving raw artefact and hash-identical",
+  "REGENERATED_FROM_CODE": "bytes rebuilt by re-executing the committed script; numbers reproduce, bytes differ (timestamps)",
+  "HASH_ONLY": "hash recorded, bytes unrecoverable",
+  "MISSING": "no bytes anywhere, not produced by any script",
+  "UNVERIFIABLE": "bytes exist but contradict the recorded hash"
+ },
+ "pr36_entries": [
+  {
+   "id": "P36-01",
+   "manifest_path": "ptum_g6_input_provenance.py",
+   "resolved_path": "ptum_g6_input_provenance.py",
+   "manifest_sha256": "7f1b6fe0dc5d2a6ede847f86b7f83987a11bfc56f4a1ec19d7772ea11ec01d29",
+   "recovered_sha256": "7f1b6fe0dc5d2a6ede847f86b7f83987a11bfc56f4a1ec19d7772ea11ec01d29",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-02",
+   "manifest_path": "ptum_g6_independent_validation.py",
+   "resolved_path": "ptum_g6_independent_validation.py",
+   "manifest_sha256": "e0a46cbd6a4b9656b352c0d31a6a994972f81c5c3960af9fe7d132670deff64c",
+   "recovered_sha256": "e0a46cbd6a4b9656b352c0d31a6a994972f81c5c3960af9fe7d132670deff64c",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-03",
+   "manifest_path": "ptum_g6_g8_transfer_audit.py",
+   "resolved_path": "ptum_g6_g8_transfer_audit.py",
+   "manifest_sha256": "7b2604d696c926a3f19b809fce3e4ac89aa9e4cd376fe3d479d5ac0bf395d74f",
+   "recovered_sha256": "7b2604d696c926a3f19b809fce3e4ac89aa9e4cd376fe3d479d5ac0bf395d74f",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-04",
+   "manifest_path": "ptum_g8_thermal_decay_validation.py",
+   "resolved_path": "ptum_g8_thermal_decay_validation.py",
+   "manifest_sha256": "32d46d7fa374f40d4f46541f27041a641fb7e71cbf861512332eb80d35e56b52",
+   "recovered_sha256": "32d46d7fa374f40d4f46541f27041a641fb7e71cbf861512332eb80d35e56b52",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-05",
+   "manifest_path": "ptum_boltzmann_cross_validation.py",
+   "resolved_path": "ptum_boltzmann_cross_validation.py",
+   "manifest_sha256": "931b6bf3e3eb583c65ed32f9cfbcb983bf946e293f9c6c61be11854f2a4cba0f",
+   "recovered_sha256": "931b6bf3e3eb583c65ed32f9cfbcb983bf946e293f9c6c61be11854f2a4cba0f",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-06",
+   "manifest_path": "validation/G6_INPUT_PROVENANCE_v1.0.json",
+   "resolved_path": "validation/G6_INPUT_PROVENANCE_v1.0.json",
+   "manifest_sha256": "f27b93517a293b3726531233dcc0b63e68f24fb6802df703105fa282d2210dc8",
+   "recovered_sha256": "f27b93517a293b3726531233dcc0b63e68f24fb6802df703105fa282d2210dc8",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-07",
+   "manifest_path": "validation/G6_INDEPENDENT_VALIDATION_v1.0.json",
+   "resolved_path": "validation/G6_INDEPENDENT_VALIDATION_v1.0.json",
+   "manifest_sha256": "70a6bb6f2ac64de8c643af67ceac0e02478d3eef872e2ba824ea5f27253f24a6",
+   "recovered_sha256": "70a6bb6f2ac64de8c643af67ceac0e02478d3eef872e2ba824ea5f27253f24a6",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-08",
+   "manifest_path": "validation/G6_G8_TRANSFER_AUDIT_v1.0.json",
+   "resolved_path": "validation/G6_G8_TRANSFER_AUDIT_v1.0.json",
+   "manifest_sha256": "9b0dac2fe9dd27ee0c16ffc35bff6554e4b6c347c19e092bb841aec0426e2c67",
+   "recovered_sha256": "9b0dac2fe9dd27ee0c16ffc35bff6554e4b6c347c19e092bb841aec0426e2c67",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-09",
+   "manifest_path": "validation/G8_THERMAL_DECAY_VALIDATION_v1.0.json",
+   "resolved_path": "validation/G8_THERMAL_DECAY_VALIDATION_v1.0.json",
+   "manifest_sha256": "5f545e8064cd1a782be61c04b4983709dd5c64f00618dee8ca79e491533639e8",
+   "recovered_sha256": "5f545e8064cd1a782be61c04b4983709dd5c64f00618dee8ca79e491533639e8",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-10",
+   "manifest_path": "validation/BOLTZMANN_CROSS_VALIDATION_v1.0.json",
+   "resolved_path": "validation/BOLTZMANN_CROSS_VALIDATION_v1.0.json",
+   "manifest_sha256": "6eb0a25616d4ec33e981f8c567fd57372acdcce9304a9d93b83f62fcbab28d42",
+   "recovered_sha256": "6eb0a25616d4ec33e981f8c567fd57372acdcce9304a9d93b83f62fcbab28d42",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-11",
+   "manifest_path": "validation/MATURITY_REASSESSMENT_v1.1.md",
+   "resolved_path": "validation/MATURITY_REASSESSMENT_v1.1.md",
+   "manifest_sha256": "7663be60350e93d918cbe76556e39abe96fb2f7bcef5997157c9899a384d499e",
+   "recovered_sha256": "7663be60350e93d918cbe76556e39abe96fb2f7bcef5997157c9899a384d499e",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-12",
+   "manifest_path": "validation/MATURITY_REASSESSMENT_v1.1.json",
+   "resolved_path": "validation/MATURITY_REASSESSMENT_v1.1.json",
+   "manifest_sha256": "5d6ca99bc727b1ba3a21350d8c2ba8dbebad03daa0f9b4ca5e5a8e3d1f0fa5c3",
+   "recovered_sha256": "5d6ca99bc727b1ba3a21350d8c2ba8dbebad03daa0f9b4ca5e5a8e3d1f0fa5c3",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-13",
+   "manifest_path": "validation/g6_g8_chain/g6_runs.json",
+   "resolved_path": "validation/g6_g8_chain/g6_runs.json",
+   "manifest_sha256": "a5f929651410d49e3d6b8208419ace7137939d8f3db4c1ed1bdb477a48178124",
+   "recovered_sha256": "a5f929651410d49e3d6b8208419ace7137939d8f3db4c1ed1bdb477a48178124",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-14",
+   "manifest_path": "validation/g6_g8_chain/g8_runs.json",
+   "resolved_path": "validation/g6_g8_chain/g8_runs.json",
+   "manifest_sha256": "01584afab8ef6e6ade1ee399b564e23b617fe691450aa9d9e48d09a7620ba36f",
+   "recovered_sha256": "01584afab8ef6e6ade1ee399b564e23b617fe691450aa9d9e48d09a7620ba36f",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-15",
+   "manifest_path": "validation/g6_g8_chain/boltzmann_runs.json",
+   "resolved_path": "validation/g6_g8_chain/boltzmann_runs.json",
+   "manifest_sha256": "af118c995da3a0dfc3b31b3090212abfa59c23783da5f2498c9d64a2f1869934",
+   "recovered_sha256": "af118c995da3a0dfc3b31b3090212abfa59c23783da5f2498c9d64a2f1869934",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  },
+  {
+   "id": "P36-16",
+   "manifest_path": "PTUM_G6_G8_INDEPENDENT_PHYSICAL_CHAIN_AUDIT_v1.0.md",
+   "resolved_path": "PTUM_G6_G8_INDEPENDENT_PHYSICAL_CHAIN_AUDIT_v1.0.md",
+   "manifest_sha256": "6b527e05f9d136c260529b65ef0e5ef74aaaf66acb5692a6b2fc8e28b598f12b",
+   "recovered_sha256": "6b527e05f9d136c260529b65ef0e5ef74aaaf66acb5692a6b2fc8e28b598f12b",
+   "status": "ORIGINAL_RECOVERED",
+   "bytes_recoverable": true,
+   "byte_equal": true,
+   "object": "git blob in origin/pr36"
+  }
+ ],
+ "v20_entries": [
+  {
+   "id": "V20-01",
+   "manifest_path": "END_TO_END_CHAIN_REPRODUCTION_v1.0.json",
+   "manifest_sha256": "c0ec7a9b63718329c6cf025e75a3df275dc23ff89fd746f9062bf5ef1bf120b2",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "030deb2b62a74b62b3a4ac6c0742d24ad1b196ae1ad58d5a81e1248b5cf6366e",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-02",
+   "manifest_path": "G6_BDF_TOLERANCE_REMEDIATION_v1.0.json",
+   "manifest_sha256": "f167679c5eae588c3a4c48d510d92ea83c531644e5cae09bc296e32bb239ae33",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "4d6acaa29995da60bb5d4c24f19ea71181cd923cef4a0be4f16c04558de5289d",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-03",
+   "manifest_path": "G6_G8_AUTOMATED_TRANSFER_v1.0.json",
+   "manifest_sha256": "c4257f41c63a92f51f2614e1df7c9474b2ac636fe1f57fc6ffbc9f91ca632de9",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "0520cb52727b6f844fd862d2aeae66e1249ef06bd43c6eca1e4bf7474dd1ff5f",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-04",
+   "manifest_path": "G6_RAW_EVIDENCE_PROVENANCE_v1.0.json",
+   "manifest_sha256": "110bf3780766b2cd17d3c4f523396854f62b73eeb5e05cf7373b547da033d4b3",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "817578fb65a9e64c5032c15cf58802834b40720a350c77db84a0cd9868522697",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-05",
+   "manifest_path": "G6_UV_CONVERGENCE_v1.0.json",
+   "manifest_sha256": "fec71122e7cf7908cd14121777ad2e3360122ee48f272a972ef21f1d6585c9f1",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "047f578d95dd70226dd0d883872abeda9d1cf80891db1f10a42fe82bc55874a0",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-06",
+   "manifest_path": "G8_ENTROPY_THERMODYNAMICS_AUDIT_v1.0.json",
+   "manifest_sha256": "308e5bb4f52c8b894ca2078c699047ed76ad035572076b76bba72c2d44143fbe",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "eea5a90331ac8ead4eb2fb1ddc405bebc0c831201d9b1dae9b0b660ff52396c9",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-07",
+   "manifest_path": "MATURITY_REASSESSMENT_v1.2.json",
+   "manifest_sha256": "2c338eb7579e22edc7b4baaea7436e86fbae633648b82f9d5d435b074b053359",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": null,
+   "regenerated_byte_equal": null,
+   "status": "MISSING",
+   "recovered_by": null,
+   "note": "never tracked and not script-generated; its content is reproduced in the committed MATURITY_REASSESSMENT_v1.2.md and superseded by MATURITY_REASSESSMENT_v2.1.json"
+  },
+  {
+   "id": "V20-08",
+   "manifest_path": "MATURITY_REASSESSMENT_v1.2.md",
+   "manifest_sha256": "09a7a72cf673b4d1c033a4d6058fc900dd9584305e99d73a803dc188592e20c0",
+   "present_in_worktree": true,
+   "tracked_in_git": true,
+   "regenerated_sha256": null,
+   "regenerated_byte_equal": null,
+   "status": "ORIGINAL_RECOVERED",
+   "recovered_by": "git blob in HEAD",
+   "note": "hand-written document; tracked, hash-verified in HEAD"
+  },
+  {
+   "id": "V20-09",
+   "manifest_path": "PTUM_G6_G8_PHYSICAL_CHAIN_CLOSURE_v1.0.md",
+   "manifest_sha256": "c2dc987f8a72bcca4ce3b0f1f338aaaf34e43ee4054dadad53e06228f2381608",
+   "present_in_worktree": true,
+   "tracked_in_git": true,
+   "regenerated_sha256": null,
+   "regenerated_byte_equal": null,
+   "status": "ORIGINAL_RECOVERED",
+   "recovered_by": "git blob in HEAD",
+   "note": "hand-written document; tracked, hash-verified in HEAD"
+  },
+  {
+   "id": "V20-10",
+   "manifest_path": "QCD_THERMAL_SCOPE_AUDIT_v1.0.json",
+   "manifest_sha256": "ba0153ec6d93f73118f903038f92575a368f916d0c82ff742c0ca3b798a7309b",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "f3d0398134fd340584042b42b320c308fb87dcdd43fbbfc3a05311f9dac15399",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-11",
+   "manifest_path": "WILSON_DECAY_DERIVATION_AUDIT_v1.0.json",
+   "manifest_sha256": "68a60373877a0213853ba7b640564ca062f966ab8c75c589ee5a96d6e801050f",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "d6f8d02f0dc6f4325d50e66c54eefcd908f0138b2db2c2d3de30583ac671e1b7",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-12",
+   "manifest_path": "raw/bdf_tolerance_remediation_raw.json",
+   "manifest_sha256": "82d02de671592f475163a09d95a87d653280e37e5cd2320efeb04dac034fcd3c",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "34fc290b6f628e0122e3caacddffcae4f8f2712518445b11082386631a1de754",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-13",
+   "manifest_path": "raw/entropy_thermo_raw.json",
+   "manifest_sha256": "839291913673dc20efdd256a842d4e492dbc3c30a9b2ea6b0abe232633874e1b",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "9d370030e8e19712cc2d3e412de2854a5e2af18b60b86adb2eff972557d7c9ba",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-14",
+   "manifest_path": "raw/g6_g8_bridge_raw.json",
+   "manifest_sha256": "72d87373df81db766ea03863f07902ec07974c4aa782ba94a313a91d324d2df8",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "4b26ad662eab032cd0638384c15bea3af05f05ce036986fe45d70c49682e2eb1",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-15",
+   "manifest_path": "raw/g6_uv_convergence_raw.json",
+   "manifest_sha256": "15ee2c3c81d92caf433d76721124085d34d0647998ba4e0cd9298d4faffb3bd1",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "5aa1eddb9da1fd7eb4a9df4cc0f90dba1275f11290ef772823f91118db2a3f68",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-16",
+   "manifest_path": "raw/g6_uv_convergence_raw.npz",
+   "manifest_sha256": "d8d8c5ecc3052891fae0e2d19b971f5acc8cc634fc5da40b3da6a0bccdc8b692",
+   "present_in_worktree": true,
+   "tracked_in_git": true,
+   "regenerated_sha256": "d8d8c5ecc3052891fae0e2d19b971f5acc8cc634fc5da40b3da6a0bccdc8b692",
+   "regenerated_byte_equal": true,
+   "status": "ORIGINAL_RECOVERED",
+   "recovered_by": "git blob in HEAD",
+   "note": null
+  },
+  {
+   "id": "V20-17",
+   "manifest_path": "raw/provenance_wilson_raw.json",
+   "manifest_sha256": "fb09238a72525dda62989b7132fd58a56ca08945397e98611869c8d2a9307f3d",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "fede31896d1b1f29db443ac632f556bfc7a5e5042d1f22b84a1a691c8a28ca47",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  },
+  {
+   "id": "V20-18",
+   "manifest_path": "raw/qcd_scope_e2e_raw.json",
+   "manifest_sha256": "d6988293762f69f335e54ede461947b2ed15dd460be5d9a3dc30a2e3d4077ded",
+   "present_in_worktree": false,
+   "tracked_in_git": false,
+   "regenerated_sha256": "0ad6c67bfa2740eb55baeb16a105c0db56a8ce7649a66e8c905a96c85fa4a370",
+   "regenerated_byte_equal": false,
+   "status": "REGENERATED_FROM_CODE",
+   "recovered_by": "re-executed committed script",
+   "note": null
+  }
+ ],
+ "hand_written_documents": [
+  "MATURITY_REASSESSMENT_v1.2.md",
+  "PTUM_G6_G8_PHYSICAL_CHAIN_CLOSURE_v1.0.md"
+ ],
+ "counts": {
+  "v20_report_statement_16_of_16_verified": {
+   "meaning": "the 16 rows of the PR #36 manifest were re-hashed and matched",
+   "true_at_the_time": true,
+   "re_checkable_now": true,
+   "rows": 16,
+   "distinct_from_recovery": "a verified hash says the bytes match; the bytes here are git blobs in origin/pr36, so they are genuinely recoverable, unlike the v2.0 evidence"
+  },
+  "v20_report_statement_16_recovered": {
+   "meaning_in_v2_0": "the provenance artifact counted 16 classified inputs",
+   "confusion": "it was read as 16 files recovered from the v1.0 phase; the v1.0 raw production log was never recovered and is still MISSING",
+   "artifacts_recoverable": 16
+  },
+  "v20_report_statement_4_regenerated": {
+   "meaning_in_v2_0": "4 v2.0-era artifacts were regenerated rather than recovered",
+   "distinct_from_the_16": true,
+   "sum_is_not_a_partition": "16 and 4 count different populations (v1.0 manifest entries vs v2.0-run artifacts); 16 + 4 = 20 is not a file count of anything"
+  },
+  "manifest_unique_files": {
+   "pr36": 16,
+   "v20": 18,
+   "total": 34
+  },
+  "hash_verified_files": 19,
+  "content_regenerated_files": 14,
+  "byte_equal_to_original": [
+   "raw/g6_uv_convergence_raw.npz"
+  ],
+  "reconstructed_from_report_only": [],
+  "missing_entirely": [
+   "MATURITY_REASSESSMENT_v1.2.json"
+  ]
+ },
+ "collisions": {},
+ "checks": {
+  "P1_pr36_entries_all_verify": {
+   "pass": true,
+   "detail": "16/16",
+   "independence_class": "HASH_ONLY"
+  },
+  "P2_v20_json_evidence_not_in_version_control": {
+   "pass": true,
+   "detail": {
+    "tracked_json": [],
+    "tracked_npz": [
+     "raw/g6_uv_convergence_raw.npz"
+    ],
+    "reading": "every v2.0 JSON artefact is untracked; the single tracked raw binary is the npz, which is exactly why it is the one object whose bytes still verify"
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "P3_every_entry_has_one_status": {
+   "pass": true,
+   "detail": 34,
+   "independence_class": "SAME_IMPL"
+  },
+  "P4_regeneration_is_deterministic_where_it_can_be": {
+   "pass": true,
+   "detail": {
+    "byte_equal": [
+     "raw/g6_uv_convergence_raw.npz"
+    ],
+    "differing": [
+     "END_TO_END_CHAIN_REPRODUCTION_v1.0.json",
+     "G6_BDF_TOLERANCE_REMEDIATION_v1.0.json",
+     "G6_G8_AUTOMATED_TRANSFER_v1.0.json",
+     "G6_RAW_EVIDENCE_PROVENANCE_v1.0.json",
+     "G6_UV_CONVERGENCE_v1.0.json",
+     "G8_ENTROPY_THERMODYNAMICS_AUDIT_v1.0.json",
+     "QCD_THERMAL_SCOPE_AUDIT_v1.0.json",
+     "WILSON_DECAY_DERIVATION_AUDIT_v1.0.json",
+     "raw/bdf_tolerance_remediation_raw.json",
+     "raw/entropy_thermo_raw.json",
+     "raw/g6_g8_bridge_raw.json",
+     "raw/g6_uv_convergence_raw.json",
+     "raw/provenance_wilson_raw.json",
+     "raw/qcd_scope_e2e_raw.json"
+    ],
+    "why_differences_are_expected": "every differing object embeds a generation timestamp, wall time or an evidence block written after hashing"
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "P5_hash_verified_is_not_data_recovered": {
+   "pass": true,
+   "detail": "the v2.0 statement '16/16 verified' remains true and is still not a recovery claim; the v1.0 raw production log is still MISSING",
+   "independence_class": "SAME_IMPL"
+  }
+ },
+ "all_checks_pass": true,
+ "critical_finding_C1": {
+  "statement": "the v2.0 JSON evidence was never version-controlled: `.gitignore` line 40 (`*.json`) is not overridden for validation/**/*.json, so 15 of the 18 files in the v2.0 manifest are absent from every commit, from PR #37 and from CI.",
+  "effect_on_v2_0_claims": "the numeric claims are reproducible (see regenerated/v2.0_chain_closure and the reconciliation against the committed report), but the v2.0 manifest hashes themselves can no longer be verified and must be treated as RETIRED.",
+  "remedy": [
+   "v2.1 artefacts are written to validation/v2.1_uv_solver_reconciliation/",
+   "a .gitignore negation for validation/**/*.json is added in the same commit as the artefacts",
+   "the new manifest is verified from a clean clone before the report is closed"
+  ],
+  "not_a_remedy": [
+   "rewriting the v2.0 hashes (the files are gone; rewriting would be fabrication)",
+   "deleting the v2.0 manifest (it documents what could not be kept)"
+  ]
+ },
+ "verdict": {
+  "status": "PROVISIONAL",
+  "statement": "all 18 v2.0 objects are accounted for: 3 are original and tracked, 14 are regenerated from code with reproduction of the reported numbers, 1 is byte-identical, 1 hand-written JSON is MISSING."
+ }
+}

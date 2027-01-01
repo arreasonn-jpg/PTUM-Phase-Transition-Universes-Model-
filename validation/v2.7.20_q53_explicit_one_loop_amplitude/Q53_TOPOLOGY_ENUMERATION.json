@@ -1,0 +1,205 @@
+{
+  "conclusion": "Bir-ilmekte TEK topoloji vardir: ekleme + 3 Yukawa vertex'li kapali fermiyon halkasi. Baska hicbir kanal ayni dis alan yapisini 1 ilmekte vermez.",
+  "evidence_level": "STRUCTURAL_LEG_COUNTING",
+  "exclusions": [
+    {
+      "external": {
+        "fermion": 0,
+        "gauge": 0,
+        "higgs": 4,
+        "psi": 1
+      },
+      "internal": {
+        "fermion": 2,
+        "gauge": 0,
+        "higgs": 0,
+        "psi": 1
+      },
+      "loops": 1,
+      "n_gauge": 0,
+      "n_psi2H": 1,
+      "n_psi4": 0,
+      "n_quartic": 0,
+      "n_yukawa": 1,
+      "propagators": 3,
+      "reason": "psi bacaklari yalnizca kendi aralarinda kapanabilir (tek psi dis alan); bu bir psi tadpole/self-energy kabarcigi uretir -> bagli degil.",
+      "status": "ELENDI",
+      "vertices": 3
+    },
+    {
+      "external": {
+        "fermion": 0,
+        "gauge": 0,
+        "higgs": 4,
+        "psi": 1
+      },
+      "internal": {
+        "fermion": 2,
+        "gauge": 0,
+        "higgs": 1,
+        "psi": 0
+      },
+      "loops": 1,
+      "n_gauge": 0,
+      "n_psi2H": 0,
+      "n_psi4": 0,
+      "n_quartic": 1,
+      "n_yukawa": 1,
+      "propagators": 3,
+      "reason": "Kuartic vertex'in 4 bacagindan 2'si kendi kendine kapanirsa tadpole olusur; halkaya baglanirsa 2 ic Higgs propagatoru gerekir ve dongu sayisi 2'ye cikar.",
+      "status": "ELENDI",
+      "vertices": 3
+    }
+  ],
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "n_candidates": 44,
+  "n_exclusions": 2,
+  "n_one_loop_candidates": 3,
+  "n_survivors": 1,
+  "one_loop_candidates": [
+    {
+      "external": {
+        "fermion": 0,
+        "gauge": 0,
+        "higgs": 4,
+        "psi": 1
+      },
+      "internal": {
+        "fermion": 2,
+        "gauge": 0,
+        "higgs": 0,
+        "psi": 1
+      },
+      "loops": 1,
+      "n_gauge": 0,
+      "n_psi2H": 1,
+      "n_psi4": 0,
+      "n_quartic": 0,
+      "n_yukawa": 1,
+      "propagators": 3,
+      "reason": "psi bacaklari yalnizca kendi aralarinda kapanabilir (tek psi dis alan); bu bir psi tadpole/self-energy kabarcigi uretir -> bagli degil.",
+      "status": "ELENDI",
+      "vertices": 3
+    },
+    {
+      "external": {
+        "fermion": 0,
+        "gauge": 0,
+        "higgs": 4,
+        "psi": 1
+      },
+      "internal": {
+        "fermion": 2,
+        "gauge": 0,
+        "higgs": 1,
+        "psi": 0
+      },
+      "loops": 1,
+      "n_gauge": 0,
+      "n_psi2H": 0,
+      "n_psi4": 0,
+      "n_quartic": 1,
+      "n_yukawa": 1,
+      "propagators": 3,
+      "reason": "Kuartic vertex'in 4 bacagindan 2'si kendi kendine kapanirsa tadpole olusur; halkaya baglanirsa 2 ic Higgs propagatoru gerekir ve dongu sayisi 2'ye cikar.",
+      "status": "ELENDI",
+      "vertices": 3
+    },
+    {
+      "external": {
+        "fermion": 0,
+        "gauge": 0,
+        "higgs": 4,
+        "psi": 1
+      },
+      "internal": {
+        "fermion": 4,
+        "gauge": 0,
+        "higgs": 0,
+        "psi": 0
+      },
+      "loops": 1,
+      "n_gauge": 0,
+      "n_psi2H": 0,
+      "n_psi4": 0,
+      "n_quartic": 0,
+      "n_yukawa": 3,
+      "propagators": 4,
+      "reason": "3 Yukawa vertex'i eklemenin iki fermiyon bacagini 4 propagatorlu bir halkada kapatir; her vertex bir dis Higgs verir: 1+3 = 4.",
+      "status": "TEK_BAGLI_1PI_COZUM",
+      "vertices": 4
+    }
+  ],
+  "purpose": "F_d eklemesinden psi + 2H + 2H^dagger dis alan yapisina giden tum diyagramlarin bacak/dongu muhasebesiyle sayimi.",
+  "rules": {
+    "connectivity": "tadpole ve kopuk parcacik yasak",
+    "external_fermion": 0,
+    "external_gauge": 0,
+    "external_higgs": "4 (A1 ile ayni)",
+    "external_psi": "eklemenin psi'si dis alandir (1)",
+    "loops": "L = I - V + 1"
+  },
+  "schema": "ptum.q53/v1.0",
+  "survivors": [
+    {
+      "external": {
+        "fermion": 0,
+        "gauge": 0,
+        "higgs": 4,
+        "psi": 1
+      },
+      "internal": {
+        "fermion": 4,
+        "gauge": 0,
+        "higgs": 0,
+        "psi": 0
+      },
+      "loops": 1,
+      "n_gauge": 0,
+      "n_psi2H": 0,
+      "n_psi4": 0,
+      "n_quartic": 0,
+      "n_yukawa": 3,
+      "propagators": 4,
+      "reason": "3 Yukawa vertex'i eklemenin iki fermiyon bacagini 4 propagatorlu bir halkada kapatir; her vertex bir dis Higgs verir: 1+3 = 4.",
+      "status": "TEK_BAGLI_1PI_COZUM",
+      "vertices": 4
+    }
+  ],
+  "two_loop_note": {
+    "examples": [
+      {
+        "loops": 2,
+        "n_quartic": 0,
+        "n_yukawa": 1
+      },
+      {
+        "loops": 2,
+        "n_quartic": 0,
+        "n_yukawa": 1
+      },
+      {
+        "loops": 2,
+        "n_quartic": 1,
+        "n_yukawa": 1
+      },
+      {
+        "loops": 2,
+        "n_quartic": 1,
+        "n_yukawa": 1
+      },
+      {
+        "loops": 2,
+        "n_quartic": 1,
+        "n_yukawa": 1
+      },
+      {
+        "loops": 2,
+        "n_quartic": 2,
+        "n_yukawa": 1
+      }
+    ],
+    "n_two_loop_candidates": 10,
+    "status": "HESAPLANMADI - bir-ilmek sonucu iki-ilmege genellestirilemez"
+  }
+}

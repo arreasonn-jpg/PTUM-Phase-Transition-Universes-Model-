@@ -1,0 +1,85 @@
+{
+ "anchors_ok": true,
+ "components": [
+  {
+   "basis": "21 kontrol, failing=0",
+   "component": "provenance (Q50 head/base + 7 manifest + 3 hash)",
+   "score": 1.0,
+   "weight": 0.07
+  },
+  {
+   "basis": "16 capa + 15 yokluk kalemi",
+   "component": "capa haritasi + yokluk taramasi",
+   "score": 1.0,
+   "weight": 0.06
+  },
+  {
+   "basis": "13 gecerli + 2 gecersiz + 2 dim-7 yapi, alan bazli indeks kurallari",
+   "component": "temsil-farkinda indeks denetimi (gauge invariance)",
+   "score": 1.0,
+   "weight": 0.14
+  },
+  {
+   "basis": "9 bagimsiz operator",
+   "component": "duzeltilmis operator uzayi",
+   "score": 1.0,
+   "weight": 0.14
+  },
+  {
+   "basis": "6 adim, yeni rastgele veriyle yeniden dogrulandi",
+   "component": "IBP/EOM bagimsiz yeniden turetimi",
+   "score": 1.0,
+   "weight": 0.12
+  },
+  {
+   "basis": "2 CP dali + 3 Z2 dali",
+   "component": "CP/Z2 dalli siniflandirma",
+   "score": 1.0,
+   "weight": 0.12
+  },
+  {
+   "basis": "4 uyusma + 5 ayrisiklik kaydi",
+   "component": "Q50 karsilastirmasi (5 soru + rank-2 denetimi)",
+   "score": 1.0,
+   "weight": 0.12
+  },
+  {
+   "basis": "27 (+) 9",
+   "component": "Q49 blok uzlastirmasi",
+   "score": 1.0,
+   "weight": 0.06
+  },
+  {
+   "basis": "14 kontrol, failing=0",
+   "component": "numerik/cebirsel kontroller",
+   "score": 1.0,
+   "weight": 0.1
+  },
+  {
+   "basis": "26 iddia",
+   "component": "iddia defteri",
+   "score": 1.0,
+   "weight": 0.03
+  },
+  {
+   "basis": "kapsam disi (Q50.1 yalnizca baz duzeltmesi)",
+   "component": "GERCEK katsayi / bir-ilmek renormalizasyon",
+   "score": 0.0,
+   "weight": 0.04
+  }
+ ],
+ "definition": "Yalnizca MUHENDISLIK, SEMBOLIK ve NUMERIK dogrulama olgunlugu; teorinin dogrulugunu veya fiziksel gerceklesme olasiligini OLCMEZ.",
+ "engineering_maturity_pct": 96.0,
+ "evidence_gaps": [
+  "katsayilar (9 adet) yok",
+  "dim-7 uzayi numaralandirilmadi",
+  "CP(psi) metinde tanimsiz",
+  "egrilik/diger skaler sektorleri kapsam disi"
+ ],
+ "generated_utc": "2026-12-29T16:12:24Z",
+ "n_anchors": 16,
+ "physics_completion_pct": 0.0,
+ "schema": "ptum.q50.1/v1.0",
+ "warning": "Yuzde, katsayi hesabinin YAPILMADIGINI gizlemez: fizik tamamlanmasi 0.0'dir. Q50.1 bir duzeltme paketidir; hicbir yeni fizik eklemez.",
+ "weight_sum": 1.0
+}

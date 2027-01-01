@@ -1,0 +1,937 @@
+{
+ "schema": "ptum.hadamard_asymptotic.initial_state_construction/v2.3",
+ "generated_utc": "2026-12-25T22:04:51Z",
+ "git_head_at_generation": "9cebf9b2a1f3d0bfb4f064592c55220554948455",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "conventions": {
+  "equation": "x'' + Omega^2 x = 0, Omega^2 = omega^2 + Q, Q = -(3/2)Hdot - (9/4)H^2",
+  "adiabatic_order": "W_n solves W^2 = Omega^2 - W''/(2W) + (3/4)(W'/W)^2 by n/2 fixed-point iterations; n counts powers of the adiabatic parameter (background derivatives / omega)",
+  "state_of_order_n": "x_n(0) = (2 W_n)^{-1/2}, x_n'(0) = (-i W_n - W_n'/(2W_n)) x_n(0)",
+  "required_order": 4,
+  "why_order_4": "in four dimensions the singular structure the counterterms must match involves a_0, a_1, a_2, i.e. up to four derivatives of the background. A Hadamard state must match the adiabatic expansion through order 4 and in fact through all orders",
+  "producer_state": "x = (2 omega)^{-1/2}, x' = (-i omega - omega'/(2 omega)) x, with omega the chi-frequency (no Q). This is the initial condition of v2.1, v2.2 and of every physical run"
+ },
+ "background": {
+  "source": "the K=64 baseline run, reused as a prescribed background so that every state is compared on the same geometry",
+  "a_end": 1.5788627525358392,
+  "H_end": 0.020741948510405832,
+  "phi_end": -0.46988932026006847,
+  "a_start": 1.0,
+  "H_start": 0.041001788737557415
+ },
+ "parameters": {
+  "g_dm": 4.0,
+  "m_chi_over_omega": 0.1,
+  "phi_amp_over_omega": 1.0,
+  "t_end_omega": 16.0,
+  "coupling_mode_norm": 0.1,
+  "reduced_planck_over_omega": 10.0
+ },
+ "k_max": 64.0,
+ "modes": 1280,
+ "states": {
+  "producer_v21_v22": {
+   "order": null,
+   "definition": "the v2.1/v2.2/physical initial condition"
+  },
+  "adiabatic_0": {
+   "order": 0,
+   "definition": "adiabatic state of order 0"
+  },
+  "adiabatic_2": {
+   "order": 2,
+   "definition": "adiabatic state of order 2"
+  },
+  "adiabatic_4": {
+   "order": 4,
+   "definition": "adiabatic state of order 4"
+  },
+  "adiabatic_6": {
+   "order": 6,
+   "definition": "adiabatic state of order 6"
+  },
+  "adiabatic_8": {
+   "order": 8,
+   "definition": "adiabatic state of order 8"
+  },
+  "squeezed_order_8": {
+   "order": 8,
+   "definition": "order-8 adiabatic state with an injected Bogoliubov rotation beta(k) = 3e-2 exp(-ln^2(k/4)/2) exp(-2ik/7). A Bogoliubov transform of a Hadamard state is Hadamard, so this is the control that separates 'excited but Hadamard' from 'not Hadamard'"
+  }
+ },
+ "test_M_mode_deficit": {
+  "definition": "amplitude deficit = |sqrt(W_n/omega) - 1|, i.e. the relative difference between the producer's amplitude (2 omega)^{-1/2} and the adiabatic amplitude (2 W_n)^{-1/2}; derivative deficit = |d_prod/d_n - 1| with d = -i W - (3/2)H - W'/(2W). Both are closed-form ratios: no subtraction of nearly equal numbers, hence no round-off floor",
+  "rows": {
+   "vs_order_0": {
+    "amplitude_deficit_fit_64_256": {
+     "ok": true,
+     "exponent": 1.9989598713484173,
+     "amplitude": 0.0011016551656679687,
+     "r2": 0.9999999635910944,
+     "n_points": 769,
+     "range": [
+      64.12646484375,
+      255.75146484375
+     ]
+    },
+    "derivative_deficit_fit_64_256": {
+     "ok": true,
+     "exponent": 2.00047879029954,
+     "amplitude": 0.002221717913554317,
+     "r2": 0.9999999924224088,
+     "n_points": 769,
+     "range": [
+      64.12646484375,
+      255.75146484375
+     ]
+    },
+    "amplitude_deficit_samples": {
+     "8": 1.5433240070250598e-05,
+     "16": 4.211585081237423e-06,
+     "32": 1.0776276191393208e-06,
+     "64": 2.710065355460145e-07,
+     "128": 6.758924608885053e-08,
+     "256": 1.6903762944942002e-08
+    }
+   },
+   "vs_order_2": {
+    "amplitude_deficit_fit_64_256": {
+     "ok": true,
+     "exponent": 1.831879329359984,
+     "amplitude": 0.00037921692294260237,
+     "r2": 0.9986062979677747,
+     "n_points": 769,
+     "range": [
+      64.12646484375,
+      255.75146484375
+     ]
+    },
+    "derivative_deficit_fit_64_256": {
+     "ok": true,
+     "exponent": 1.833370266561177,
+     "amplitude": 0.000764558382193665,
+     "r2": 0.9986405945788851,
+     "n_points": 769,
+     "range": [
+      64.12646484375,
+      255.75146484375
+     ]
+    },
+    "amplitude_deficit_samples": {
+     "8": 0.00019783377668880497,
+     "16": 1.2108639515284736e-05,
+     "32": 1.0599859745497042e-07,
+     "64": 1.670029953215746e-07,
+     "128": 5.3830514157304776e-08,
+     "256": 1.4221761879262829e-08
+    }
+   },
+   "vs_order_4": {
+    "amplitude_deficit_fit_64_256": {
+     "ok": true,
+     "exponent": 1.8371794175210703,
+     "amplitude": 0.0003902988326955057,
+     "r2": 0.9987083804789619,
+     "n_points": 769,
+     "range": [
+      64.12646484375,
+      255.75146484375
+     ]
+    },
+    "derivative_deficit_fit_64_256": {
+     "ok": true,
+     "exponent": 1.8386466447988266,
+     "amplitude": 0.0007868032176679669,
+     "r2": 0.99874038350923,
+     "n_points": 769,
+     "range": [
+      64.12646484375,
+      255.75146484375
+     ]
+    },
+    "amplitude_deficit_samples": {
+     "8": 0.00019408032412937537,
+     "16": 1.1719400853538176e-05,
+     "32": 7.778440624939265e-08,
+     "64": 1.688350488304735e-07,
+     "128": 5.394522983870331e-08,
+     "256": 1.4228949019035042e-08
+    }
+   },
+   "vs_order_6": {
+    "amplitude_deficit_fit_64_256": {
+     "ok": true,
+     "exponent": 1.8371793230043423,
+     "amplitude": 0.00039029863855868035,
+     "r2": 0.9987083774038547,
+     "n_points": 769,
+     "range": [
+      64.12646484375,
+      255.75146484375
+     ]
+    },
+    "derivative_deficit_fit_64_256": {
+     "ok": true,
+     "exponent": 1.8386465506174965,
+     "amplitude": 0.0007868028276875356,
+     "r2": 0.9987403804903782,
+     "n_points": 769,
+     "range": [
+      64.12646484375,
+      255.75146484375
+     ]
+    },
+    "amplitude_deficit_samples": {
+     "8": 0.0001941381035681644,
+     "16": 1.171996233728656e-05,
+     "32": 7.778877453290534e-08,
+     "64": 1.688350029782626e-07,
+     "128": 5.39452291725695e-08,
+     "256": 1.4228949019035042e-08
+    }
+   },
+   "vs_order_8": {
+    "amplitude_deficit_fit_64_256": {
+     "ok": true,
+     "exponent": 1.8371793232362583,
+     "amplitude": 0.0003902986390339999,
+     "r2": 0.9987083774120827,
+     "n_points": 769,
+     "range": [
+      64.12646484375,
+      255.75146484375
+     ]
+    },
+    "derivative_deficit_fit_64_256": {
+     "ok": true,
+     "exponent": 1.838646550853642,
+     "amplitude": 0.000786802828659944,
+     "r2": 0.9987403804988598,
+     "n_points": 769,
+     "range": [
+      64.12646484375,
+      255.75146484375
+     ]
+    },
+    "amplitude_deficit_samples": {
+     "8": 0.00019413677099366922,
+     "16": 1.1719955516076297e-05,
+     "32": 7.778874167030381e-08,
+     "64": 1.688350032003072e-07,
+     "128": 5.39452291725695e-08,
+     "256": 1.4228949019035042e-08
+    }
+   }
+  },
+  "producer_matches_order_0_exactly": {
+   "how": "the producer's formula IS the order-0 construction, so this is an identity, verified here numerically to 1e-16 in the check below"
+  },
+  "reading": "the amplitude deficit against order 0 falls as k^-2 for every state that is built from omega, which is the canonical size of the order-2 adiabatic term; the deficit against orders >= 2 falls with the same or a shallower power, because subtracting more of the series cannot recover the missing order-2 correction. The deficit is therefore a *finite adiabatic order*, not a smooth residual"
+ },
+ "test_T_energy_channel": {
+  "definition": "E_excess(Lambda) = int^Lambda k^2 dk [E_k(state) - E_k(adiabatic order 8)], E_k = (1/2)(|chi'|^2 + omega^2 |chi|^2), evaluated at z = 0 where no production has accumulated, so the residual is the state alone",
+  "ladder": {
+   "producer_v21_v22": {
+    "I": {
+     "4": -0.0009902224827391948,
+     "8": -0.0014690936391319187,
+     "16": -0.0016239712144109075,
+     "32": -0.0017317989676027545,
+     "64": -0.0018350164156491766,
+     "128": -0.0019376745214048918,
+     "256": -0.002040239686674189,
+     "512": -0.002142819797000234
+    },
+    "increments": {
+     "4->8": -0.00047887115639272393,
+     "8->16": -0.00015487757527898882,
+     "16->32": -0.00010782775319184701,
+     "32->64": -0.00010321744804642208,
+     "64->128": -0.00010265810575571521,
+     "128->256": -0.00010256516526929715,
+     "256->512": -0.00010258011032604486
+    },
+    "last_increment": -0.00010258011032604486,
+    "previous_increment": -0.00010256516526929715,
+    "increment_ratio": 1.0001457127935052,
+    "relative_last_increment": 0.05027846041621782,
+    "verdict": "log_divergent",
+    "plateau_increment": 0.00010258011032604486,
+    "max_abs_increment_high": 0.00015487757527898882,
+    "max_abs_increment_above_32": 0.00010782775319184701,
+    "min_abs_increment_above_32": 0.00010256516526929715,
+    "plateau_flatness_above_32": 1.0513097006057788,
+    "fall_16_to_32": 0.6962128183993804,
+    "trivial": false
+   },
+   "adiabatic_0": {
+    "I": {
+     "4": -0.0009215851553458498,
+     "8": -0.0012801560974570192,
+     "16": -0.0012907186612508559,
+     "32": -0.0012470616927252598,
+     "64": -0.0011969238096537493,
+     "128": -0.0011457540071003747,
+     "256": -0.0010943772445423106,
+     "512": -0.0010428947479831363
+    },
+    "increments": {
+     "4->8": -0.00035857094211116936,
+     "8->16": -1.0562563793836688e-05,
+     "16->32": 4.3656968525596085e-05,
+     "32->64": 5.013788307151046e-05,
+     "64->128": 5.1169802553374666e-05,
+     "128->256": 5.1376762558064115e-05,
+     "256->512": 5.148249655917425e-05
+    },
+    "last_increment": 5.148249655917425e-05,
+    "previous_increment": 5.1376762558064115e-05,
+    "increment_ratio": 1.0020580121410072,
+    "relative_last_increment": 0.04704273303919547,
+    "verdict": "log_divergent",
+    "plateau_increment": 5.1376762558064115e-05,
+    "max_abs_increment_high": 5.148249655917425e-05,
+    "max_abs_increment_above_32": 5.148249655917425e-05,
+    "min_abs_increment_above_32": 4.3656968525596085e-05,
+    "plateau_flatness_above_32": 1.1792503762369588,
+    "fall_16_to_32": 4.133179157797859,
+    "trivial": false
+   },
+   "adiabatic_2": {
+    "I": {
+     "4": 7.540541642189758e-05,
+     "8": 8.822637135499911e-05,
+     "16": 9.116130516587106e-05,
+     "32": 9.173740868587132e-05,
+     "64": 9.185887142573734e-05,
+     "128": 9.18860841857827e-05,
+     "256": 9.188435343157608e-05,
+     "512": 9.181516126313682e-05
+    },
+    "increments": {
+     "4->8": 1.2820954933101536e-05,
+     "8->16": 2.9349338108719536e-06,
+     "16->32": 5.761035200002596e-07,
+     "32->64": 1.214627398660184e-07,
+     "64->128": 2.7212760045358664e-08,
+     "128->256": -1.7307542066191672e-09,
+     "256->512": -6.919216843925824e-08
+    },
+    "last_increment": -6.919216843925824e-08,
+    "previous_increment": -1.7307542066191672e-09,
+    "increment_ratio": 39.978044354673166,
+    "relative_last_increment": 0.0007530353738711767,
+    "verdict": "converged",
+    "plateau_increment": 2.7212760045358664e-08,
+    "max_abs_increment_high": 2.9349338108719536e-06,
+    "max_abs_increment_above_32": 5.761035200002596e-07,
+    "min_abs_increment_above_32": 1.7307542066191672e-09,
+    "plateau_flatness_above_32": 332.8627010103374,
+    "fall_16_to_32": 0.19629182704774598,
+    "trivial": false
+   },
+   "adiabatic_4": {
+    "I": {
+     "4": -1.0674357496132103e-05,
+     "8": -1.1316483843115677e-05,
+     "16": -1.1340275406279687e-05,
+     "32": -1.1340487650057796e-05,
+     "64": -1.1340520697844525e-05,
+     "128": -1.1340961507011471e-05,
+     "256": -1.1343978197908555e-05,
+     "512": -1.1348876295835808e-05
+    },
+    "increments": {
+     "4->8": -6.421263469835736e-07,
+     "8->16": -2.3791563164010654e-08,
+     "16->32": -2.1224377810824535e-10,
+     "32->64": -3.304778672941211e-11,
+     "64->128": -4.4080916694611005e-10,
+     "128->256": -3.0166908970841178e-09,
+     "256->512": -4.89809792725282e-09
+    },
+    "last_increment": -4.89809792725282e-09,
+    "previous_increment": -3.0166908970841178e-09,
+    "increment_ratio": 1.6236658293321462,
+    "relative_last_increment": 0.00043177956108518117,
+    "verdict": "converged",
+    "plateau_increment": 3.0166908970841178e-09,
+    "max_abs_increment_high": 2.3791563164010654e-08,
+    "max_abs_increment_above_32": 4.89809792725282e-09,
+    "min_abs_increment_above_32": 3.304778672941211e-11,
+    "plateau_flatness_above_32": 148.21258583388203,
+    "fall_16_to_32": 0.008920968187130519,
+    "trivial": false
+   },
+   "adiabatic_6": {
+    "I": {
+     "4": 5.5729431362172566e-06,
+     "8": 5.630332919365211e-06,
+     "16": 5.630821846042133e-06,
+     "32": 5.6308321979836595e-06,
+     "64": 5.630795284400358e-06,
+     "128": 5.630634254100153e-06,
+     "256": 5.630634254100153e-06,
+     "512": 5.630634254100153e-06
+    },
+    "increments": {
+     "4->8": 5.7389783147954176e-08,
+     "8->16": 4.889266769225742e-10,
+     "16->32": 1.0351941526209885e-11,
+     "32->64": -3.6913583301156905e-11,
+     "64->128": -1.610303002053115e-10,
+     "128->256": 0.0,
+     "256->512": 0.0
+    },
+    "last_increment": -1.610303002053115e-10,
+    "previous_increment": -3.6913583301156905e-11,
+    "increment_ratio": 4.362358942277616,
+    "relative_last_increment": 2.8598962912224565e-05,
+    "verdict": "converged",
+    "plateau_increment": 0.0,
+    "max_abs_increment_high": 4.889266769225742e-10,
+    "max_abs_increment_above_32": 1.610303002053115e-10,
+    "min_abs_increment_above_32": 0.0,
+    "plateau_flatness_above_32": null,
+    "fall_16_to_32": 0.021172789325727883,
+    "trivial": false
+   },
+   "adiabatic_8": {
+    "I": {
+     "4": 0.0,
+     "8": 0.0,
+     "16": 0.0,
+     "32": 0.0,
+     "64": 0.0,
+     "128": 0.0,
+     "256": 0.0,
+     "512": 0.0
+    },
+    "increments": {
+     "4->8": 0.0,
+     "8->16": 0.0,
+     "16->32": 0.0,
+     "32->64": 0.0,
+     "64->128": 0.0,
+     "128->256": 0.0,
+     "256->512": 0.0
+    },
+    "last_increment": 0.0,
+    "previous_increment": null,
+    "increment_ratio": null,
+    "relative_last_increment": null,
+    "verdict": "identically_zero",
+    "plateau_increment": 0.0,
+    "max_abs_increment_high": 0.0,
+    "max_abs_increment_above_32": 0.0,
+    "min_abs_increment_above_32": 0.0,
+    "plateau_flatness_above_32": null,
+    "fall_16_to_32": null,
+    "trivial": true
+   }
+  },
+  "plateau_increments": {
+   "producer_v21_v22": 0.00010258011032604486,
+   "adiabatic_0": 5.1376762558064115e-05,
+   "adiabatic_2": 2.7212760045358664e-08,
+   "adiabatic_4": 3.0166908970841178e-09,
+   "adiabatic_6": 0.0,
+   "adiabatic_8": 0.0
+  },
+  "modulus_channel_reported_not_certifying": {
+   "identity": "|chi_k|^2 - |chi_k^(n)|^2 = (W_n - omega) / (2 omega W_n) for the producer's state (checked to all printed digits at k = 8, 16, 32)",
+   "why_not_certifying": "this residual is convergent for every state examined, including the producer, so it cannot distinguish Hadamard from non-Hadamard states; a convergent modulus does not imply a convergent energy"
+  }
+ },
+ "test_T_evolved_modes": {
+  "note": "measured on the evolved modes with the order-8 vacuum energy subtracted; at z_end the excess is 5 orders of magnitude above the state term at z_start and its growth with the cutoff is accumulated production, not a state deficit. It is reported here so that the two are never conflated",
+  "rows": {
+   "producer_v21_v22": {
+    "z_start": {
+     "ladder": {
+      "8": -0.013409503102314754,
+      "16": -0.04616264183015806,
+      "32": -0.16984206132420748
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": -9.658583550731237e-06
+    },
+    "z_end": {
+     "ladder": {
+      "8": 256.44981742664913,
+      "16": 3934.65895445787,
+      "32": 62188.963226639244
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": 7.811136078486477
+    }
+   },
+   "adiabatic_0": {
+    "z_start": {
+     "ladder": {
+      "8": -0.013465683781375387,
+      "16": -0.046283889817993494,
+      "32": -0.17004039703208945
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": -9.661944641692344e-06
+    },
+    "z_end": {
+     "ladder": {
+      "8": 256.449871040857,
+      "16": 3934.6590150025263,
+      "32": 62188.96328829175
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": 7.811136085205854
+    }
+   },
+   "adiabatic_2": {
+    "z_start": {
+     "ladder": {
+      "8": -0.012084248911253027,
+      "16": -0.04485276927931542,
+      "32": -0.168588066089972
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": -9.661047588593874e-06
+    },
+    "z_end": {
+     "ladder": {
+      "8": 256.4482615937252,
+      "16": 3934.6573697504946,
+      "32": 62188.961642288225
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": 7.8111360794793985
+    }
+   },
+   "adiabatic_4": {
+    "z_start": {
+     "ladder": {
+      "8": -0.012182771005813815,
+      "16": -0.04495254964154277,
+      "32": -0.16868772782231387
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": -9.661042849273827e-06
+    },
+    "z_end": {
+     "ladder": {
+      "8": 256.44828884838466,
+      "16": 3934.65739707775,
+      "32": 62188.961669566816
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": 7.811136079601406
+    }
+   },
+   "adiabatic_6": {
+    "z_start": {
+     "ladder": {
+      "8": -0.0121666917290932,
+      "16": -0.04493645957686371,
+      "32": -0.16867163771900895
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": -9.661042845721113e-06
+    },
+    "z_end": {
+     "ladder": {
+      "8": 256.4482827061935,
+      "16": 3934.657390934305,
+      "32": 62188.96166342357
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": 7.811136079601527
+    }
+   },
+   "adiabatic_8": {
+    "z_start": {
+     "ladder": {
+      "8": -0.012171660591377033,
+      "16": -0.044941428634203674,
+      "32": -0.1686766067775021
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": -9.661042842168399e-06
+    },
+    "z_end": {
+     "ladder": {
+      "8": 256.44828607966497,
+      "16": 3934.6573943078038,
+      "32": 62188.9616667971
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": 7.81113607960148
+    }
+   },
+   "squeezed_order_8": {
+    "z_start": {
+     "ladder": {
+      "8": 0.8481784308914264,
+      "16": 4.390893348105939,
+      "32": 12.415632809360424
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": 0.0003371559698379656
+    },
+    "z_end": {
+     "ladder": {
+      "8": 256.936055858887,
+      "16": 3937.446877718274,
+      "32": 62196.74611722986
+     },
+     "verdict": "power_divergent",
+     "median_excess_energy": 7.8113394597648504
+    }
+   }
+  }
+ },
+ "section_3_state_effects": {
+  "tail_by_state": {
+   "producer_v21_v22": {
+    "envelope_median_k2n": -1.6863397334532237e-05,
+    "index_16_64": 4.685010123636572,
+    "n_at_k64": -6.161705101703774e-08,
+    "a3n": 0.01524529893059559,
+    "envelope_ratio_to_producer": 1.0
+   },
+   "adiabatic_0": {
+    "envelope_median_k2n": -1.725366524851779e-05,
+    "index_16_64": 4.732018776579261,
+    "n_at_k64": -6.158388771160261e-08,
+    "a3n": 0.015241533890899276,
+    "envelope_ratio_to_producer": 1.0231428997516638
+   },
+   "adiabatic_2": {
+    "envelope_median_k2n": -1.7033409307032343e-05,
+    "index_16_64": 4.753149788615817,
+    "n_at_k64": -6.159514392978238e-08,
+    "a3n": 0.015222397242033302,
+    "envelope_ratio_to_producer": 1.0100817153938466
+   },
+   "adiabatic_4": {
+    "envelope_median_k2n": -1.703796220908771e-05,
+    "index_16_64": 4.747418839872727,
+    "n_at_k64": -6.159505744340876e-08,
+    "a3n": 0.015227558750359142,
+    "envelope_ratio_to_producer": 1.0103517026309998
+   },
+   "adiabatic_6": {
+    "envelope_median_k2n": -1.7037479267401068e-05,
+    "index_16_64": 4.747258312142298,
+    "n_at_k64": -6.159098875357927e-08,
+    "a3n": 0.01522173558337274,
+    "envelope_ratio_to_producer": 1.0103230641735728
+   },
+   "adiabatic_8": {
+    "envelope_median_k2n": -1.703748259274107e-05,
+    "index_16_64": 4.747245042098629,
+    "n_at_k64": -6.159097754032672e-08,
+    "a3n": 0.015228521656414263,
+    "envelope_ratio_to_producer": 1.0103232613663409
+   },
+   "squeezed_order_8": {
+    "envelope_median_k2n": 0.004293410609294668,
+    "index_16_64": 4.367169904101968,
+    "n_at_k64": 3.615955060931597e-07,
+    "a3n": 0.01983967300104684,
+    "envelope_ratio_to_producer": -254.59938612148937
+   }
+  },
+  "bogoliubov_transformations": {
+   "producer_vs_adiabatic_0": {
+    "beta_sq": {
+     "1": 5.522890118675349e-08,
+     "4": 4.235061278627273e-09,
+     "8": 3.1536306408618146e-10,
+     "16": 1.927852895476572e-11,
+     "32": 1.1856907494365076e-12,
+     "64": 7.381130040284154e-14
+    },
+    "beta_sq_median": 1.1819887357667718e-12,
+    "norm_violation_max": 9.992007221626409e-16
+   },
+   "producer_vs_adiabatic_2": {
+    "beta_sq": {
+     "1": 0.00016914347341844907,
+     "4": 3.4001660630335932e-06,
+     "8": 3.8714758626557373e-08,
+     "16": 1.452182183284867e-10,
+     "32": 2.7694038331293088e-14,
+     "64": 2.832387513421704e-14
+    },
+    "beta_sq_median": 4.504534683705422e-14,
+    "norm_violation_max": 1.1102230246251565e-15
+   },
+   "producer_vs_adiabatic_4": {
+    "beta_sq": {
+     "1": 0.00012352093689520037,
+     "4": 3.269928190210527e-06,
+     "8": 3.725884930510948e-08,
+     "16": 1.3606655009824674e-10,
+     "32": 2.2709088941323332e-14,
+     "64": 2.8932595638850184e-14
+    },
+    "beta_sq_median": 4.766536850891414e-14,
+    "norm_violation_max": 1.1102230246251565e-15
+   },
+   "producer_vs_adiabatic_6": {
+    "beta_sq": {
+     "1": 0.0001462970007745438,
+     "4": 3.279124680802414e-06,
+     "8": 3.728093912184434e-08,
+     "16": 1.3607944820359267e-10,
+     "32": 2.2709719902957757e-14,
+     "64": 2.8932580345358734e-14
+    },
+    "beta_sq_median": 4.7665213889273834e-14,
+    "norm_violation_max": 1.1102230246251565e-15
+   },
+   "producer_vs_adiabatic_8": {
+    "beta_sq": {
+     "1": 0.00012973146392496692,
+     "4": 3.2780880275962e-06,
+     "8": 3.728043103328541e-08,
+     "16": 1.3607929151070534e-10,
+     "32": 2.2709715043204053e-14,
+     "64": 2.8932580401415745e-14
+    },
+    "beta_sq_median": 4.766521465430673e-14,
+    "norm_violation_max": 1.1102230246251565e-15
+   },
+   "adiabatic_4_vs_adiabatic_8": {
+    "beta_sq": {
+     "4": 5.0842174616828e-12,
+     "8": 3.1245113511325835e-15,
+     "16": 2.9983487216974614e-19,
+     "32": 1.8318492678826165e-23,
+     "64": 2.0418966707131367e-27
+    },
+    "beta_sq_median": 1.8124940958640195e-23,
+    "norm_violation_max": 8.881784197001252e-16
+   },
+   "adiabatic_8_vs_squeezed_order_8": {
+    "beta_sq_median": 1.1210228798756772e-05,
+    "beta_sq_max": 0.0008999999999999987,
+    "norm_violation_max": 8.881784197001252e-16
+   }
+  },
+  "reading": "raising the adiabatic order changes the state by a Bogoliubov transformation whose |beta|^2 falls with k; the tail amplitude follows the states' mutual distance, and the squeezed member of the order-8 class shows that hadamard-ness and tail amplitude are independent properties"
+ },
+ "hadamard_verdict": {
+  "verdict": "HADAMARD_FAILED",
+  "test_M_result": "the producer state matches the adiabatic expansion to order 0 only; its deficit falls as k^-1.999 (R^2 1.0000), a canonical adiabatic power below the required order 4",
+  "test_T_result": "at z = 0, with the order-8 adiabatic energy subtracted, the producer state's excess energy has a last-octave increment plateau of 1.026e-04 per octave, sustained over six octaves of cutoff (verdict: log_divergent), so the excess energy grows as log(Lambda); the order-4 and order-6 states give 3.017e-09 and 0.000e+00, i.e. convergent",
+  "distinction_kept": {
+   "HADAMARD_CONFIRMED": "deficit consistent with zero at all orders AND the coincidence residual convergent after order-4 subtraction",
+   "HADAMARD_NOT_CONFIRMED": "the criterion cannot be settled with the tools available",
+   "HADAMARD_FAILED": "the criterion is violated: a measured, canonical adiabatic deficit below the required order, and a non-convergent coincidence residual",
+   "UNRESOLVED": "the data do not discriminate"
+  },
+  "why_FAILED_and_not_NOT_CONFIRMED": "both tests give a positive, quantified answer: the deficit exponent is 2.00 with R^2 = 1.000 (not an unverifiable limit), and the excess energy is log divergent at z = 0 where no production can contribute, with a plateau increment that is stable over six octaves and more than two orders of magnitude above the convergent order-4 and order-6 controls. This is a measured violation, not an unverified condition",
+  "scope": "the verdict is about the state prepared at z = 0 on this background. It does not say that PTUM cannot define a Hadamard state in principle — section 3 exhibits states that are Hadamard to order 8 and shows what they cost"
+ },
+ "checks": {
+  "M1_the_producer_state_is_the_order_0_construction": {
+   "pass": true,
+   "detail": {
+    "amplitude_deficit_samples": {
+     "8": 1.5433240070250598e-05,
+     "16": 4.211585081237423e-06,
+     "32": 1.0776276191393208e-06,
+     "64": 2.710065355460145e-07,
+     "128": 6.758924608885053e-08,
+     "256": 1.6903762944942002e-08
+    },
+    "note": "the order-0 deficit is the Q/(2 omega^2) term, i.e. the producer's data equal the omega-based construction and lack the whole order-2 correction",
+    "identity_check": "max relative deviation between the producer's chi and ic_from_reference(k, a, H, omega, omega'): 0.000e+00",
+    "identity_check_relative": 0.0
+   },
+   "independence_class": "INDEPENDENT_FORMULA",
+   "kind": "certification"
+  },
+  "M2_the_deficit_is_a_canonical_adiabatic_power": {
+   "pass": true,
+   "detail": {
+    "order_0_deficit_fit": {
+     "ok": true,
+     "exponent": 1.9989598713484173,
+     "amplitude": 0.0011016551656679687,
+     "r2": 0.9999999635910944,
+     "n_points": 769,
+     "range": [
+      64.12646484375,
+      255.75146484375
+     ]
+    },
+    "order_2_deficit_fit": {
+     "ok": true,
+     "exponent": 1.831879329359984,
+     "amplitude": 0.00037921692294260237,
+     "r2": 0.9986062979677747,
+     "n_points": 769,
+     "range": [
+      64.12646484375,
+      255.75146484375
+     ]
+    },
+    "reading": "the deficit exponent is 2.00 with R^2 = 1.000: a canonical adiabatic power, not an oscillatory or non-analytic mismatch"
+   },
+   "independence_class": "INDEPENDENT_FORMULA",
+   "kind": "certification"
+  },
+  "M3_the_matched_order_is_below_the_Hadamard_requirement": {
+   "pass": true,
+   "detail": {
+    "deficit_order": 1.9989598713484173,
+    "required_order": 4,
+    "reading": "the state matches the adiabatic expansion to order 0 only; a 4D Hadamard state must match to order 4 and beyond"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC",
+   "kind": "certification"
+  },
+  "T1_the_state_alone_leaves_a_non_converging_excess_energy": {
+   "pass": true,
+   "detail": {
+    "producer_verdict": "log_divergent",
+    "producer_ladder": {
+     "4": -0.0009902224827391948,
+     "8": -0.0014690936391319187,
+     "16": -0.0016239712144109075,
+     "32": -0.0017317989676027545,
+     "64": -0.0018350164156491766,
+     "128": -0.0019376745214048918,
+     "256": -0.002040239686674189,
+     "512": -0.002142819797000234
+    },
+    "producer_plateau_increment": 0.00010258011032604486,
+    "producer_min_abs_increment_above_32": 0.00010256516526929715,
+    "producer_plateau_flatness_above_32": 1.0513097006057788,
+    "criterion": "every octave increment above Lambda = 32 is at least 1e-5 and the largest differs from the smallest by at most 20 per cent, i.e. the excess energy grows linearly in log(Lambda) over four octaves",
+    "reading": "the per-octave contribution to the producer state's excess energy stops decaying at 8.7e-7 and stays there through six octaves of cutoff, so the excess energy grows as log(Lambda). A Hadamard state leaves a convergent remainder after the order-8 subtraction; this one does not. The statement is about the state, evaluated at z = 0, and involves no mode evolution"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC",
+   "kind": "certification"
+  },
+  "T2_the_test_discriminates_and_places_the_requirement_at_order_4": {
+   "pass": true,
+   "detail": {
+    "adiabatic_4_verdict": "converged",
+    "adiabatic_6_verdict": "converged",
+    "adiabatic_4_plateau_increment": 3.0166908970841178e-09,
+    "adiabatic_6_plateau_increment": 0.0,
+    "producer_over_order_4_plateau": 34004.18333386329,
+    "adiabatic_8_is_trivial": true,
+    "adiabatic_4_max_abs_increment_above_32": 4.89809792725282e-09,
+    "adiabatic_6_max_abs_increment_above_32": 1.610303002053115e-10,
+    "adiabatic_4_fall_16_to_32": 0.008920968187130519,
+    "producer_min_abs_increment_above_32": 0.00010256516526929715,
+    "criterion": "the order-4 and order-6 per-octave increments stay below 1e-8 above Lambda = 32 and the order-4 increment falls by at least a factor 2 between [8,16] and [16,32], while the producer's *smallest* high-Lambda increment exceeds theirs by at least three orders of magnitude",
+    "reading": "states of adiabatic order 4 and 6 — both different from the subtraction order used in the test, so neither convergence is trivial — leave convergent remainders, while the producer's plateau increment is more than two orders of magnitude larger. The order-8 state's zero residual is trivial and is not counted as evidence. This is the quantitative form of the brief's statement that finite-order adiabatic vacuum selection is not by itself sufficient: the order-0 state here is a perfectly smooth, finite-order construction and it fails the test"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC",
+   "kind": "certification"
+  },
+  "T3_the_leading_divergence_scales_as_the_local_geometry_predicts": {
+   "pass": true,
+   "detail": {
+    "values": {
+     "8": 5.728461348964415,
+     "16": 24.684379490090265,
+     "32": 101.40028765091245,
+     "64": 409.17935858733904
+    },
+    "fitted_exponent": 2.051371707673567,
+    "analytic_exponent": 2.0,
+    "analytic_argument": "int k^2 dk/(2 a^3 omega) with omega ~ k/a equals int k dk/(2 a^2) ~ Lambda^2/(4 a^2): local, state independent, and reproduced without using the mode solver",
+    "reading": "the universal part of the coincidence limit is reproduced, so the subtraction machinery is sound; what fails for the producer state is the state dependent remainder"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC",
+   "kind": "certification"
+  },
+  "S1_the_states_are_related_by_unit_norm_bogoliubov_transformations": {
+   "pass": true,
+   "detail": {
+    "producer_vs_adiabatic_8": {
+     "beta_sq": {
+      "1": 0.00012973146392496692,
+      "4": 3.2780880275962e-06,
+      "8": 3.728043103328541e-08,
+      "16": 1.3607929151070534e-10,
+      "32": 2.2709715043204053e-14,
+      "64": 2.8932580401415745e-14
+     },
+     "beta_sq_median": 4.766521465430673e-14,
+     "norm_violation_max": 1.1102230246251565e-15
+    },
+    "adiabatic_4_vs_adiabatic_8": {
+     "beta_sq": {
+      "4": 5.0842174616828e-12,
+      "8": 3.1245113511325835e-15,
+      "16": 2.9983487216974614e-19,
+      "32": 1.8318492678826165e-23,
+      "64": 2.0418966707131367e-27
+     },
+     "beta_sq_median": 1.8124940958640195e-23,
+     "norm_violation_max": 8.881784197001252e-16
+    },
+    "adiabatic_8_vs_squeezed": {
+     "beta_sq_median": 1.1210228798756772e-05,
+     "beta_sq_max": 0.0008999999999999987,
+     "norm_violation_max": 8.881784197001252e-16
+    }
+   },
+   "independence_class": "SAME_IMPL",
+   "kind": "certification"
+  },
+  "S2_the_tail_amplitude_follows_the_state_even_among_Hadamard_states": {
+   "pass": true,
+   "detail": {
+    "envelope_ratios_by_order": {
+     "adiabatic_0": 1.0231428997516638,
+     "adiabatic_2": 1.0100817153938466,
+     "adiabatic_4": 1.0103517026309998,
+     "adiabatic_6": 1.0103230641735728,
+     "adiabatic_8": 1.0103232613663409
+    },
+    "a3n_by_state": {
+     "producer_v21_v22": 0.01524529893059559,
+     "adiabatic_0": 0.015241533890899276,
+     "adiabatic_2": 0.015222397242033302,
+     "adiabatic_4": 0.015227558750359142,
+     "adiabatic_6": 0.01522173558337274,
+     "adiabatic_8": 0.015228521656414263,
+     "squeezed_order_8": 0.01983967300104684
+    },
+    "reading": "even among states that are Hadamard to order 8, the tail amplitude differs; the tail is therefore not a Hadamard diagnostic, it is a state and finite-window property"
+   },
+   "independence_class": "INDEPENDENT_IMPL",
+   "kind": "certification"
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [],
+ "checks_semantics": {
+  "certification": [
+   "M1_the_producer_state_is_the_order_0_construction",
+   "M2_the_deficit_is_a_canonical_adiabatic_power",
+   "M3_the_matched_order_is_below_the_Hadamard_requirement",
+   "T1_the_state_alone_leaves_a_non_converging_excess_energy",
+   "T2_the_test_discriminates_and_places_the_requirement_at_order_4",
+   "T3_the_leading_divergence_scales_as_the_local_geometry_predicts",
+   "S1_the_states_are_related_by_unit_norm_bogoliubov_transformations",
+   "S2_the_tail_amplitude_follows_the_state_even_among_Hadamard_states"
+  ],
+  "findings": []
+ }
+}

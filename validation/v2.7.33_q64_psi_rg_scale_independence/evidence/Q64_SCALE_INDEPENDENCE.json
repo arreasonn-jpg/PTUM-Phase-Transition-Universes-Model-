@@ -1,0 +1,221 @@
+{
+  "en_buyuk_alan_bagimliligi": 1.9957209498516546e-13,
+  "en_buyuk_vakum_sapmasi": 0.0,
+  "gecerlilik_penceresi": {
+    "alt": 1.0,
+    "kriter": "beta_lam |ln(m^2/mu_R^2)| < 0.3",
+    "tablo": [
+      {
+        "gecerli": true,
+        "genlesme": 0.011373406544143759,
+        "mu": 1.0
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.009623651691198566,
+        "mu": 100.0
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.007873896838253371,
+        "mu": 10000.0
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.006124141985308178,
+        "mu": 1000000.0
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.004374387132362985,
+        "mu": 100000000.0
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.0026246322794177906,
+        "mu": 10000000000.0
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.000874877426472597,
+        "mu": 1000000000000.0
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.0008748774264725967,
+        "mu": 100000000000000.0
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.0026246322794177906,
+        "mu": 1e+16
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.004374387132362985,
+        "mu": 1e+18
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.006124141985308178,
+        "mu": 1e+20
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.007873896838253371,
+        "mu": 1e+22
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.009623651691198566,
+        "mu": 1e+24
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.011373406544143759,
+        "mu": 1e+26
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.013123161397088953,
+        "mu": 1e+28
+      },
+      {
+        "gecerli": true,
+        "genlesme": 0.014872916250034148,
+        "mu": 1e+30
+      }
+    ],
+    "ust": 1e+30
+  },
+  "mertebe_bagimliligi": [
+    {
+      "alan_bagimliligi": 1.7333418603066548e-13,
+      "lam": 0.1
+    },
+    {
+      "alan_bagimliligi": 2.6401895885465603e-14,
+      "lam": 0.05
+    },
+    {
+      "alan_bagimliligi": 1.0659150512765617e-14,
+      "lam": 0.025
+    }
+  ],
+  "mu_R_listesi": [
+    15.92989,
+    1000000.0,
+    10000000000.0,
+    10000000000000.0,
+    1e+16
+  ],
+  "naif_varyant": "S2: beta'lar tam V'ye uygulandiginda gorunur calisma mu_R'ye bagimli cikar (kuantum sayimi hatasi) -> Dal C basarisiz",
+  "phi_listesi": [
+    0.0,
+    20000000000000.0,
+    50000000000000.0,
+    100000000000000.0,
+    200000000000000.0
+  ],
+  "satirlar": [
+    {
+      "F0": -3.166286988823056e+49,
+      "F_phi": [
+        -3.166286988823056e+49,
+        -3.1662869888230556e+49,
+        -3.1662869888230556e+49,
+        -3.1662869888230224e+49,
+        -3.1662869888225073e+49
+      ],
+      "alan_bagimliligi": 1.7333418603066548e-13,
+      "b_lam": 0.00018997721932938338,
+      "b_m2": 6.332573977646112e+22,
+      "lam": 0.1,
+      "m2": 1e+26,
+      "mu_R": 15.92989,
+      "vacuum_beklenen": -3.166286988823056e+49,
+      "vakum_sapmasi": 0.0
+    },
+    {
+      "F0": -3.166286988823056e+49,
+      "F_phi": [
+        -3.166286988823056e+49,
+        -3.1662869888230546e+49,
+        -3.1662869888230546e+49,
+        -3.166286988823035e+49,
+        -3.166286988822424e+49
+      ],
+      "alan_bagimliligi": 1.9957209498516546e-13,
+      "b_lam": 0.0001980351462974642,
+      "b_m2": 6.465478105813631e+22,
+      "lam": 0.10209873786925615,
+      "m2": 1e+26,
+      "mu_R": 1000000.0,
+      "vacuum_beklenen": -3.166286988823056e+49,
+      "vakum_sapmasi": 0.0
+    },
+    {
+      "F0": -3.166286988823056e+49,
+      "F_phi": [
+        -3.166286988823056e+49,
+        -3.1662869888230567e+49,
+        -3.1662869888230556e+49,
+        -3.166286988823039e+49,
+        -3.1662869888227067e+49
+      ],
+      "alan_bagimliligi": 1.1036320453986554e-13,
+      "b_lam": 0.00020488111153705595,
+      "b_m2": 6.576282626303838e+22,
+      "lam": 0.10384849272220134,
+      "m2": 1e+26,
+      "mu_R": 10000000000.0,
+      "vacuum_beklenen": -3.166286988823056e+49,
+      "vakum_sapmasi": 0.0
+    },
+    {
+      "F0": -3.166286988823056e+49,
+      "F_phi": [
+        -3.166286988823056e+49,
+        -3.1662869888230556e+49,
+        -3.1662869888230567e+49,
+        -3.1662869888230266e+49,
+        -3.1662869888227233e+49
+      ],
+      "alan_bagimliligi": 1.0511562274896555e-13,
+      "b_lam": 0.00021009192601106064,
+      "b_m2": 6.659386016671494e+22,
+      "lam": 0.10516080886191025,
+      "m2": 1e+26,
+      "mu_R": 10000000000000.0,
+      "vacuum_beklenen": -3.166286988823056e+49,
+      "vakum_sapmasi": 0.0
+    },
+    {
+      "F0": -3.166286988823056e+49,
+      "F_phi": [
+        -3.166286988823056e+49,
+        -3.1662869888230556e+49,
+        -3.1662869888230504e+49,
+        -3.16628698882306e+49,
+        -3.1662869888227233e+49
+      ],
+      "alan_bagimliligi": 1.0511562274896555e-13,
+      "b_lam": 0.00021536817523733166,
+      "b_m2": 6.74248940703915e+22,
+      "lam": 0.10647312500161914,
+      "m2": 1e+26,
+      "mu_R": 1e+16,
+      "vacuum_beklenen": -3.166286988823056e+49,
+      "vakum_sapmasi": 0.0
+    }
+  ],
+  "schema": "ptum.q64/v1.0",
+  "secenek": "E",
+  "sonuc": "1) Alan-bagimli terimler TAM iptal olur: MS-bar betalari CW RG denklemini makine hassasiyetinde saglar (bagimsiz dogrulama). 2) Geriye TAM OLARAK -m^4/(32 pi^2) SABITI kalir -> vakum enerjisi karsi-terimi. 3) psi sektorunun gozlenebilirleri bu sabitin alan turevleri oldugu icin OLCek BAGIMSIZDIR; enerjinin KENDISI ise yalnizca beta_V0 = m^4/(32 pi^2) verilirse bagimsizdir ve bu kosul kanonik metinde YOKTUR.",
+  "tanim": "F(phi;mu_R) = mu_R d/dmu_R V|_phi. DOGRU kuantum sayimi: acik terim 1-loop potansiyelden, beta terimleri TREE potansiyeline uygulanir (aksi halde O(h^2) cift sayim olur; S2'deki naif varyant bu hatayi sergiler). F'nin alandan bagimsizligi olcek bagimsizligidir; kalan sabit terim vakum enerjisi karsi-terimidir.",
+  "uc_terim": {
+    "acik_mu_R": "ln(M^2/mu_R^2) terimi (CW)",
+    "rg_akisi": "b_lam, b_m2, gamma (DIS_GIRDI MS-bar)",
+    "sonlu_kosul": "vakum karsi-terimi V0; mu_R secimi bunu BELIRLEMEZ"
+  }
+}

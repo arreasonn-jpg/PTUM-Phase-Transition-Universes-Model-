@@ -1,0 +1,151 @@
+{
+ "expectation_values": [
+  {
+   "defined_in_model": false,
+   "id": "E1",
+   "missing": [
+    "renormalize <fbar f>_0 (sema ve subtraction)",
+    "C_f degerleri"
+   ],
+   "name": "Vakuum beklenti degeri <O_SM>_0",
+   "source_lines": [
+    "main.tex:1285",
+    "main.tex:1278"
+   ],
+   "status": "NOT_DEFINED",
+   "why": "Metin renormalize beklenti degerini 'does not fix this renormalized expectation value' diye acikca belirsiz birakir; kirilmis fazda agac duzeyinde <O_SM> ~ sum C_f <fbar f>_0 olur, ancak <fbar f>_0'in renormalize degeri verilmemistir."
+  },
+  {
+   "defined_in_model": "kosullu",
+   "id": "E2",
+   "missing": [
+    "C_f degerleri",
+    "v_H(T)",
+    "T(t) termal gecmisi",
+    "gauge/QCD duzeltmeleri, termal kutleler"
+   ],
+   "name": "Sonlu sicaklik termal beklenti degeri <O_SM>_T",
+   "source_lines": [
+    "main.tex:1299",
+    "main.tex:1311",
+    "main.tex:1325",
+    "main.tex:1330"
+   ],
+   "status": "PARTIALLY_DEFINED",
+   "why": "Ideal-gaz tek-ilmek ifadesi VERILMISTIR: Delta_T<fbar f> (main.tex:1299) ve eps^(T) = -sum y^eff Delta_T<fbar f> (main.tex:1325). Ancak bu ifade SIFIR-sicaklik vakuum kondensatini cikarir ve 'not a prediction' olarak etiketlenir."
+  },
+  {
+   "defined_in_model": false,
+   "id": "E3",
+   "missing": [
+    "SM alanlarinin arka plan evrimi veya termal gecmis",
+    "C_f, Lambda"
+   ],
+   "name": "Kozmolojik zamanla degisen beklenti degeri <O_SM>(t)",
+   "source_lines": [
+    "main.tex:2449",
+    "main.tex:2827"
+   ],
+   "status": "NOT_DEFINED",
+   "why": "Modelde SM alanlari evrilmez (main.tex:2449) ve termal gecmis sabitlenmemistir (main.tex:2827). Dolayisiyla <O_SM>(t) icin ne denklem ne de cozum vardir."
+  },
+  {
+   "defined_in_model": false,
+   "id": "E4",
+   "missing": [
+    "renormalizasyon semasi ve subtraction",
+    "boyut-5 operator karisim matrisi",
+    "Wilson katsayilarinin calisma olceginde kosulmasi"
+   ],
+   "name": "Renormalize edilmis bilesik operator [O_SM]_R",
+   "source_lines": [
+    "main.tex:1288",
+    "main.tex:1330",
+    "main.tex:1278"
+   ],
+   "status": "NOT_DEFINED",
+   "why": "Metin operator renormalizasyonunun ve etkin potansiyelin belirtilmesi gerektigini soyler (main.tex:1288, 1330); operator karisimi (mixing) hic tartisilmaz. Bilesik operatorun sema/subtraction tanimi yoktur."
+  },
+  {
+   "defined_in_model": "kabul ile",
+   "id": "E5",
+   "missing": [
+    "kaynagi sifir kabul etmeyen bir klasik alan hesabi (SM alanlari dahil)"
+   ],
+   "name": "Klasik alan yaklasimindaki karsiligi",
+   "source_lines": [
+    "main.tex:719",
+    "main.tex:2449"
+   ],
+   "status": "DEFINED_AS_ZERO_BY_ASSUMPTION",
+   "why": "Homojen kod SM alanlarini icermez; psi=0'in 'exact classical solution' olmasi acikca 'with the expectation value of the SM source operator neglected' kosuluna baglanmistir (main.tex:719). Yani kaynak hesaplanmis degil, SIFIR KABUL EDILMISTIR."
+  }
+ ],
+ "generated_utc": "2026-12-29T14:10:52Z",
+ "n_expectation_concepts": 5,
+ "not_assumed": "Bu pakette <O_SM>=0 veya !=0 VARSAYILMAMISTIR.",
+ "operator": {
+  "active_for_fermion_eom": "main.tex:2403 ('active in the full action')",
+  "active_in_homogeneous_code": false,
+  "active_in_homogeneous_code_source": "main.tex:2449",
+  "components": [
+   {
+    "counts_as": "asagi-tip kuark Yukawa yapisi",
+    "dimension": 4,
+    "fields": [
+     "Q_L (3,2,1/6)",
+     "d_R (3,1,-1/3)",
+     "H (1,2,1/2)"
+    ],
+    "monomial": "Qbar_L C_d H d_R"
+   },
+   {
+    "counts_as": "yukari-tip kuark Yukawa yapisi",
+    "dimension": 4,
+    "fields": [
+     "Q_L",
+     "u_R (3,1,2/3)",
+     "Htilde = i tau_2 H^*"
+    ],
+    "monomial": "Qbar_L C_u Htilde u_R"
+   },
+   {
+    "counts_as": "lepton Yukawa yapisi",
+    "dimension": 4,
+    "fields": [
+     "L_L (1,2,-1/2)",
+     "e_R (1,1,-1)",
+     "H"
+    ],
+    "monomial": "Lbar_L C_e H e_R"
+   },
+   {
+    "counts_as": "Hermityen eslenik; operatoru gercek yapar",
+    "dimension": 4,
+    "fields": [],
+    "monomial": "h.c."
+   }
+  ],
+  "dimension": 4,
+  "dimension_source": "main.tex:2356 ('each term in O_SM has dimension four')",
+  "expression": "O_SM = Qbar_L C_d H d_R + Qbar_L C_u Htilde u_R + Lbar_L C_e H e_R + h.c.",
+  "gauge_invariance": "psi gercek SM gauge singlet; her monomial SU(3)xSU(2)xU(1) altinda singlet: Qbar(3bar,2) x H(1,2) -> (3bar,1) x d_R(3,1) singlet vb.",
+  "in_action": true,
+  "in_action_source": "main.tex:2294 (U_Y = psi O_SM/Lambda, eylemde -U_Y)",
+  "includes_hc": true,
+  "n_monomials": 3,
+  "renormalizable": false,
+  "renormalizable_source": "main.tex:2175",
+  "sm_operator_identity": "Yapisal olarak U_{SM,Y} ile AYNI operator ailesidir; tek fark Y_{u,d,e} yerine C_{u,d,e} yazilmasidir. Metin C=Y esitligini IDDIA ETMEZ (main.tex:2255 vs 2149).",
+  "source": "main.tex:2149"
+ },
+ "purpose": "O_SM'in tam SM icerigi, boyutu ve bes beklenti-degeri kavraminin modeldeki durumu",
+ "schema": "ptum.q47/v1.0",
+ "status_counts": {
+  "DEFINED": 0,
+  "DEFINED_AS_ZERO_BY_ASSUMPTION": 1,
+  "NOT_DEFINED": 3,
+  "PARTIALLY_DEFINED": 1
+ },
+ "summary": "Bes kavramdan yalnizca biri (termal, kosullu) kismen tanimlidir; vakuum, zaman-bagimli ve renormalize bilesik-operator degerleri TANIMSIZDIR; klasik karsilik ise SIFIR KABULU ile tanimlidir."
+}

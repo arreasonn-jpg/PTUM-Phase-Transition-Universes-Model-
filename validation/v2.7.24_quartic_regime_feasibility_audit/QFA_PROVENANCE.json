@@ -1,0 +1,183 @@
+{
+ "ci_state_declared": {
+  "general": "GitHub Actions altyapisi calisir durumda",
+  "q55_runs": [
+   "52746298916",
+   "52748461628"
+  ],
+  "warning": "Genel CI calisir olmasi bu paketin testlerinin GECTIGI anlamina GELMEZ; workflow sonucu ayrica raporlanir."
+ },
+ "mismatched_packages": [],
+ "module": "S0 provenance",
+ "module_sha256": "47fbd37030f092be8147ccc9e05b7fb0959e9aec520af6ed3e038c7672d82637",
+ "no_overwrite_of_raw_evidence": true,
+ "pr_state_declared": {
+  "#36": "OPEN",
+  "#37": "DRAFT"
+ },
+ "prior_packages": [
+  {
+   "manifest": "Q47_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n_entries": 19,
+   "package": "Q47",
+   "path": "validation/v2.7.13_q47_cf_provenance",
+   "verified": true
+  },
+  {
+   "manifest": "Q48_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n_entries": 24,
+   "package": "Q48",
+   "path": "validation/v2.7.14_q48_osm_renormalized_definition",
+   "verified": true
+  },
+  {
+   "manifest": "Q49_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n_entries": 26,
+   "package": "Q49",
+   "path": "validation/v2.7.15_q49_one_loop_operator_renormalization",
+   "verified": true
+  },
+  {
+   "manifest": "Q50_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n_entries": 23,
+   "package": "Q50",
+   "path": "validation/v2.7.16_q50_psi_dim5_bosonic_basis",
+   "verified": true
+  },
+  {
+   "manifest": "Q50_1_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n_entries": 21,
+   "package": "Q50.1",
+   "path": "validation/v2.7.17_q501_gauge_invariant_basis_correction",
+   "verified": true
+  },
+  {
+   "manifest": "Q51_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n_entries": 27,
+   "package": "Q51",
+   "path": "validation/v2.7.18_q51_combined_dim5_basis_prerequisites",
+   "verified": true
+  },
+  {
+   "manifest": "Q52_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n_entries": 25,
+   "package": "Q52",
+   "path": "validation/v2.7.19_q52_cross_sector_mixing_feasibility",
+   "verified": true
+  },
+  {
+   "manifest": "Q53_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n_entries": 29,
+   "package": "Q53",
+   "path": "validation/v2.7.20_q53_explicit_one_loop_amplitude",
+   "verified": true
+  },
+  {
+   "manifest": "Q54_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n_entries": 32,
+   "package": "Q54",
+   "path": "validation/v2.7.21_q54_independent_one_loop_reproduction",
+   "verified": true
+  },
+  {
+   "manifest": "Q55_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n_entries": 28,
+   "package": "Q55",
+   "path": "validation/v2.7.22_q55_renormalization_closure",
+   "verified": true
+  }
+ ],
+ "prior_packages_verified": 10,
+ "quartic_evidence_inventory": [
+  {
+   "file": "main.tex",
+   "present": true,
+   "role": "kanonik kaynak; eq:psi_eom_full / eq:quartic_dominance_condition",
+   "sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+   "size": 288597
+  },
+  {
+   "file": "ptum_task1_simulation.py",
+   "present": true,
+   "role": "kanonik homojen iki-alan simulasyonu + siniflandirici",
+   "sha256": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9",
+   "size": 72973
+  },
+  {
+   "file": "ptum_task1_scan.py",
+   "present": true,
+   "role": "100 satirlik iki-olcek taramasi (5x5x2, iki senaryo)",
+   "sha256": "93e892bd3a5743754a2b53088c8b5231ae103ae78f41e2bb5ba0e785d150b4af",
+   "size": 10642
+  },
+  {
+   "file": "ptum_inflation_background.py",
+   "present": true,
+   "role": "Phi_c'nin epsilon_H=1 uc noktasi",
+   "sha256": "ba5cd14a9b9fe945905961928dfa1d4dee4fd9fc1ef86bfa6070860d075e8b56",
+   "size": 10405
+  },
+  {
+   "file": "TASK1_FINDINGS_SUMMARY.md",
+   "present": true,
+   "role": "V0=1e64 taban bulgulari (eski, kayitli)",
+   "sha256": "4ac8f33ad512dda5f57e716027708aec465b4abec4bb7b88a35e38907b0d803e",
+   "size": 7579
+  },
+  {
+   "file": "TASK1_TACHYONIC_QUARTIC_RESEARCH_PLAN.md",
+   "present": true,
+   "role": "arastirma plani + kritik V0 iddiasi",
+   "sha256": "c84883ef35212af970dc92a5049cc55635e16aa6ea2263e2d8b88a064b6f1a8d",
+   "size": 11928
+  },
+  {
+   "file": "PTUM_CLAIM_BOUNDARY.md",
+   "present": true,
+   "role": "yuksek/dusuk olcek benchmark tanimi",
+   "sha256": "bcf7cdb21e368388b79130314b803b2a6d7830db9f2e22aff83ce075f69cdccc",
+   "size": 155118
+  },
+  {
+   "file": "PTUM_SCIENTIFIC_CORRECTIONS_2026-11-13.md",
+   "present": true,
+   "role": "18-noktali dusuk olcek taramasi duzeltmesi",
+   "sha256": "4ae7441a274e999385c33f3afe7444b03fbc98ae81defbad987be77662e312db",
+   "size": 241977
+  },
+  {
+   "file": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+   "present": true,
+   "role": "V0 kritik degeri iddiasi",
+   "sha256": "ee21db3806f59d32a2d0a2b347ac8e1f44ef29ce2d97fb3dda63422cd957339a",
+   "size": 12249
+  },
+  {
+   "file": "audit/ptum_work_package_verification.py",
+   "present": true,
+   "role": "quartic rejim referans denetimleri",
+   "sha256": "d7b0fffd5ed7c8d7c7b7acb1632fc216128dae9b3a9532b7a22b4d42e3b9c323",
+   "size": 19631
+  }
+ ],
+ "repository": {
+  "branch_at_generation": "arena/df1d29e2-ptum-phase-transition-universe",
+  "head_at_generation": "b1add26184e2003b4fd8957a12641e3e668200f8",
+  "note": "HEAD kaydi URETIM anindaki degerdir; commit sonrasi HEAD ilerler, bu yuzden test bunu 'ata' olarak dogrular.",
+  "worktree_clean_at_generation": false
+ },
+ "schema": "ptum.qfa/v1.0",
+ "tex_lines": 6319,
+ "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+ "verdict": "TAM DOGRULANDI"
+}

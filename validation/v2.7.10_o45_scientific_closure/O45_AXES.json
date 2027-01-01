@@ -1,0 +1,673 @@
+{
+ "axis_meaning": {
+  "A": "Arka plan gecerliligi: Phi arka plani ve psi tohumu fiziksel olarak kullanilabilir mi? Iki bilesen: (i) tohum enerjisi orani beta = rho_psi0/rho_Phi0 < 1, (ii) tohum kuantum tabaninin ustunde. INVALID satirlarda bu kosullardan en az biri saglanmaz.",
+  "B": "Dogrusal perturrbasyon: psi denkleminin cozumu psi_min'a kadar KANITLANABILIR bicimde buyuyor mu? Sturm alt siniri gereksinim + G_nl'i asarsa GROWTH; Gronwall ust siniri gereksinimin altinda kalirsa buyume KANITLANARAK yoktur (NO_GROWTH).",
+  "C": "Enerji aktarimi: net aktarim isaret/buyukluk olarak ne yapiyor? A ekseni gecersizse fiziksel aktarim TANIMSIZ (UNRESOLVED); gecerliyse Q'nun isaret yapisi okunur."
+ },
+ "counts": {
+  "A": {
+   "INVALID": 13,
+   "UNRESOLVED": 0,
+   "VALID": 8
+  },
+  "B": {
+   "GROWTH": 15,
+   "NO_GROWTH": 6,
+   "UNRESOLVED": 0
+  },
+  "C": {
+   "NEGATIVE_NET_TRANSFER": 0,
+   "NEGLIGIBLE_NET_TRANSFER": 0,
+   "POSITIVE_NET_TRANSFER": 0,
+   "SIGN_CHANGING": 8,
+   "UNRESOLVED": 13
+  }
+ },
+ "counts_match": true,
+ "expected_counts": {
+  "A": {
+   "INVALID": 13,
+   "UNRESOLVED": 0,
+   "VALID": 8
+  },
+  "B": {
+   "GROWTH": 15,
+   "NO_GROWTH": 6,
+   "UNRESOLVED": 0
+  },
+  "C": {
+   "NEGATIVE_NET_TRANSFER": 0,
+   "NEGLIGIBLE_NET_TRANSFER": 0,
+   "POSITIVE_NET_TRANSFER": 0,
+   "SIGN_CHANGING": 8,
+   "UNRESOLVED": 13
+  }
+ },
+ "generated_utc": "2026-12-29T10:56:42.298492+00:00",
+ "invalid_but_growth_rows": [
+  2,
+  3,
+  4,
+  5,
+  9,
+  10,
+  11
+ ],
+ "label": "NUMERICALLY_REPRODUCED",
+ "no_growth_rows": [
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "physically_ready_rows": [
+  0,
+  1,
+  6,
+  7,
+  8,
+  12,
+  13,
+  14
+ ],
+ "purpose": "§5 — 21 satirin uc eksende birlesik degerlendirmesi (A/B/C ayri tutulur)",
+ "rows": [
+  {
+   "A_background": "VALID",
+   "A_reason": null,
+   "B_basis": "Sturm alt siniri >= gereksinim + G_nl",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "Q>0 orani (0,1) araliginda: her iki bolge de bos degil",
+   "C_energy_transfer": "SIGN_CHANGING",
+   "V0": 1e+61,
+   "evidence": {
+    "G_lower_sturm": 58.000354928500016,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 136.95479581700033,
+    "Q_positive_fraction": 0.495752123938031,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "negative",
+    "math_ratio_Q_over_3Hpsi2": -4.049353731153063e-05,
+    "o441_verdict": "RESOLVED_GROWTH",
+    "o44_verdict": true,
+    "requirement": 2.142054124894334
+   },
+   "interpretation": [
+    "fiziksel yorum icin yeterli kanit"
+   ],
+   "lambda_psi": 0.01,
+   "m_psi": 100000000000.0,
+   "physically_ready": true,
+   "row": 0
+  },
+  {
+   "A_background": "VALID",
+   "A_reason": null,
+   "B_basis": "Sturm alt siniri >= gereksinim + G_nl",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "Q>0 orani (0,1) araliginda: her iki bolge de bos degil",
+   "C_energy_transfer": "SIGN_CHANGING",
+   "V0": 1e+61,
+   "evidence": {
+    "G_lower_sturm": 58.000354928500016,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 136.95479581700033,
+    "Q_positive_fraction": 0.495752123938031,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "negative",
+    "math_ratio_Q_over_3Hpsi2": -4.049353731153063e-05,
+    "o441_verdict": "RESOLVED_GROWTH",
+    "o44_verdict": true,
+    "requirement": 0.9907615783973108
+   },
+   "interpretation": [
+    "fiziksel yorum icin yeterli kanit"
+   ],
+   "lambda_psi": 0.1,
+   "m_psi": 100000000000.0,
+   "physically_ready": true,
+   "row": 1
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_BELOW_FLOOR",
+   "B_basis": "tohum kuantum tabaninin altinda: kapinin hedefi tanimsiz; matematiksel buyume alt siniri G_nl'i asiyor",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+61,
+   "evidence": {
+    "G_lower_sturm": 58.000354928500016,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 136.95479581700033,
+    "Q_positive_fraction": 0.495752123938031,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "negative",
+    "math_ratio_Q_over_3Hpsi2": -4.049353731153063e-05,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": false,
+    "requirement": null
+   },
+   "interpretation": [
+    "arka plan gecersiz: fiziksel buyume cikarimi YAPILAMAZ"
+   ],
+   "lambda_psi": 1.0,
+   "m_psi": 100000000000.0,
+   "physically_ready": false,
+   "row": 2
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_BELOW_FLOOR",
+   "B_basis": "tohum kuantum tabaninin altinda: kapinin hedefi tanimsiz; matematiksel buyume alt siniri G_nl'i asiyor",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+63,
+   "evidence": {
+    "G_lower_sturm": 61.10648926285612,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 136.57700227868276,
+    "Q_positive_fraction": 0.4987506246876562,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "negative",
+    "math_ratio_Q_over_3Hpsi2": -3.175776406672448e-06,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": false,
+    "requirement": null
+   },
+   "interpretation": [
+    "arka plan gecersiz: fiziksel buyume cikarimi YAPILAMAZ"
+   ],
+   "lambda_psi": 0.01,
+   "m_psi": 100000000000.0,
+   "physically_ready": false,
+   "row": 3
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_BELOW_FLOOR",
+   "B_basis": "tohum kuantum tabaninin altinda: kapinin hedefi tanimsiz; matematiksel buyume alt siniri G_nl'i asiyor",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+63,
+   "evidence": {
+    "G_lower_sturm": 61.10648926285612,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 136.57700227868276,
+    "Q_positive_fraction": 0.4987506246876562,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "negative",
+    "math_ratio_Q_over_3Hpsi2": -3.175776406672448e-06,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": false,
+    "requirement": null
+   },
+   "interpretation": [
+    "arka plan gecersiz: fiziksel buyume cikarimi YAPILAMAZ"
+   ],
+   "lambda_psi": 0.1,
+   "m_psi": 100000000000.0,
+   "physically_ready": false,
+   "row": 4
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_BELOW_FLOOR",
+   "B_basis": "tohum kuantum tabaninin altinda: kapinin hedefi tanimsiz; matematiksel buyume alt siniri G_nl'i asiyor",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+63,
+   "evidence": {
+    "G_lower_sturm": 61.10648926285612,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 136.57700227868276,
+    "Q_positive_fraction": 0.4987506246876562,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "negative",
+    "math_ratio_Q_over_3Hpsi2": -3.175776406672448e-06,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": false,
+    "requirement": null
+   },
+   "interpretation": [
+    "arka plan gecersiz: fiziksel buyume cikarimi YAPILAMAZ"
+   ],
+   "lambda_psi": 1.0,
+   "m_psi": 100000000000.0,
+   "physically_ready": false,
+   "row": 5
+  },
+  {
+   "A_background": "VALID",
+   "A_reason": null,
+   "B_basis": "Sturm alt siniri >= gereksinim + G_nl",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "Q>0 orani (0,1) araliginda: her iki bolge de bos degil",
+   "C_energy_transfer": "SIGN_CHANGING",
+   "V0": 1e+63,
+   "evidence": {
+    "G_lower_sturm": 15.074614507553845,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 137.10069352858977,
+    "Q_positive_fraction": 0.4687656171914043,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "positive",
+    "math_ratio_Q_over_3Hpsi2": 0.014998634050777771,
+    "o441_verdict": "RESOLVED_GROWTH",
+    "o44_verdict": true,
+    "requirement": 4.44463921788838
+   },
+   "interpretation": [
+    "fiziksel yorum icin yeterli kanit"
+   ],
+   "lambda_psi": 0.01,
+   "m_psi": 10000000000000.0,
+   "physically_ready": true,
+   "row": 6
+  },
+  {
+   "A_background": "VALID",
+   "A_reason": null,
+   "B_basis": "Sturm alt siniri >= gereksinim + G_nl",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "Q>0 orani (0,1) araliginda: her iki bolge de bos degil",
+   "C_energy_transfer": "SIGN_CHANGING",
+   "V0": 1e+63,
+   "evidence": {
+    "G_lower_sturm": 15.074614507553845,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 137.10069352858977,
+    "Q_positive_fraction": 0.4687656171914043,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "positive",
+    "math_ratio_Q_over_3Hpsi2": 0.014998634050777771,
+    "o441_verdict": "RESOLVED_GROWTH",
+    "o44_verdict": true,
+    "requirement": 3.2933466713913564
+   },
+   "interpretation": [
+    "fiziksel yorum icin yeterli kanit"
+   ],
+   "lambda_psi": 0.1,
+   "m_psi": 10000000000000.0,
+   "physically_ready": true,
+   "row": 7
+  },
+  {
+   "A_background": "VALID",
+   "A_reason": null,
+   "B_basis": "Sturm alt siniri >= gereksinim + G_nl",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "Q>0 orani (0,1) araliginda: her iki bolge de bos degil",
+   "C_energy_transfer": "SIGN_CHANGING",
+   "V0": 1e+63,
+   "evidence": {
+    "G_lower_sturm": 15.074614507553845,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 137.10069352858977,
+    "Q_positive_fraction": 0.4687656171914043,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "positive",
+    "math_ratio_Q_over_3Hpsi2": 0.014998634050777771,
+    "o441_verdict": "RESOLVED_GROWTH",
+    "o44_verdict": true,
+    "requirement": 2.142054124894334
+   },
+   "interpretation": [
+    "fiziksel yorum icin yeterli kanit"
+   ],
+   "lambda_psi": 1.0,
+   "m_psi": 10000000000000.0,
+   "physically_ready": true,
+   "row": 8
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_BELOW_FLOOR",
+   "B_basis": "tohum kuantum tabaninin altinda: kapinin hedefi tanimsiz; matematiksel buyume alt siniri G_nl'i asiyor",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+64,
+   "evidence": {
+    "G_lower_sturm": 76.04980733194282,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 136.53312272226583,
+    "Q_positive_fraction": 0.49825087456271866,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "positive",
+    "math_ratio_Q_over_3Hpsi2": 5.6473012820999045e-06,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": false,
+    "requirement": null
+   },
+   "interpretation": [
+    "arka plan gecersiz: fiziksel buyume cikarimi YAPILAMAZ"
+   ],
+   "lambda_psi": 0.01,
+   "m_psi": 100000000000.0,
+   "physically_ready": false,
+   "row": 9
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_BELOW_FLOOR",
+   "B_basis": "tohum kuantum tabaninin altinda: kapinin hedefi tanimsiz; matematiksel buyume alt siniri G_nl'i asiyor",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+64,
+   "evidence": {
+    "G_lower_sturm": 76.04980733194282,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 136.53312272226583,
+    "Q_positive_fraction": 0.49825087456271866,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "positive",
+    "math_ratio_Q_over_3Hpsi2": 5.6473012820999045e-06,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": false,
+    "requirement": null
+   },
+   "interpretation": [
+    "arka plan gecersiz: fiziksel buyume cikarimi YAPILAMAZ"
+   ],
+   "lambda_psi": 0.1,
+   "m_psi": 100000000000.0,
+   "physically_ready": false,
+   "row": 10
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_BELOW_FLOOR",
+   "B_basis": "tohum kuantum tabaninin altinda: kapinin hedefi tanimsiz; matematiksel buyume alt siniri G_nl'i asiyor",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+64,
+   "evidence": {
+    "G_lower_sturm": 76.04980733194282,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 136.53312272226583,
+    "Q_positive_fraction": 0.49825087456271866,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "positive",
+    "math_ratio_Q_over_3Hpsi2": 5.6473012820999045e-06,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": false,
+    "requirement": null
+   },
+   "interpretation": [
+    "arka plan gecersiz: fiziksel buyume cikarimi YAPILAMAZ"
+   ],
+   "lambda_psi": 1.0,
+   "m_psi": 100000000000.0,
+   "physically_ready": false,
+   "row": 11
+  },
+  {
+   "A_background": "VALID",
+   "A_reason": null,
+   "B_basis": "Sturm alt siniri >= gereksinim + G_nl",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "Q>0 orani (0,1) araliginda: her iki bolge de bos degil",
+   "C_energy_transfer": "SIGN_CHANGING",
+   "V0": 1e+64,
+   "evidence": {
+    "G_lower_sturm": 31.06361305367491,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 137.26833257582715,
+    "Q_positive_fraction": 0.4877561219390305,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "positive",
+    "math_ratio_Q_over_3Hpsi2": 0.001562933211892484,
+    "o441_verdict": "RESOLVED_GROWTH",
+    "o44_verdict": true,
+    "requirement": 3.2933466713913564
+   },
+   "interpretation": [
+    "fiziksel yorum icin yeterli kanit"
+   ],
+   "lambda_psi": 0.01,
+   "m_psi": 10000000000000.0,
+   "physically_ready": true,
+   "row": 12
+  },
+  {
+   "A_background": "VALID",
+   "A_reason": null,
+   "B_basis": "Sturm alt siniri >= gereksinim + G_nl",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "Q>0 orani (0,1) araliginda: her iki bolge de bos degil",
+   "C_energy_transfer": "SIGN_CHANGING",
+   "V0": 1e+64,
+   "evidence": {
+    "G_lower_sturm": 31.06361305367491,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 137.26833257582715,
+    "Q_positive_fraction": 0.4877561219390305,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "positive",
+    "math_ratio_Q_over_3Hpsi2": 0.001562933211892484,
+    "o441_verdict": "RESOLVED_GROWTH",
+    "o44_verdict": true,
+    "requirement": 2.142054124894334
+   },
+   "interpretation": [
+    "fiziksel yorum icin yeterli kanit"
+   ],
+   "lambda_psi": 0.1,
+   "m_psi": 10000000000000.0,
+   "physically_ready": true,
+   "row": 13
+  },
+  {
+   "A_background": "VALID",
+   "A_reason": null,
+   "B_basis": "Sturm alt siniri >= gereksinim + G_nl",
+   "B_linear_perturbation": "GROWTH",
+   "C_basis": "Q>0 orani (0,1) araliginda: her iki bolge de bos degil",
+   "C_energy_transfer": "SIGN_CHANGING",
+   "V0": 1e+64,
+   "evidence": {
+    "G_lower_sturm": 31.06361305367491,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 137.26833257582715,
+    "Q_positive_fraction": 0.4877561219390305,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "positive",
+    "math_ratio_Q_over_3Hpsi2": 0.001562933211892484,
+    "o441_verdict": "RESOLVED_GROWTH",
+    "o44_verdict": true,
+    "requirement": 0.9907615783973108
+   },
+   "interpretation": [
+    "fiziksel yorum icin yeterli kanit"
+   ],
+   "lambda_psi": 1.0,
+   "m_psi": 10000000000000.0,
+   "physically_ready": true,
+   "row": 14
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_ENERGY",
+   "B_basis": "Grönwall ust siniri < gereksinim (buyume KANITLANARAK yok)",
+   "B_linear_perturbation": "NO_GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+55,
+   "evidence": {
+    "G_lower_sturm": null,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 0.015139559352256905,
+    "Q_positive_fraction": 0.0,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "negative",
+    "math_ratio_Q_over_3Hpsi2": -28.698773184546443,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": true,
+    "requirement": 18.260149775852653
+   },
+   "interpretation": [
+    "buyume kanitlanarak yok"
+   ],
+   "lambda_psi": 0.01,
+   "m_psi": 1000000000000000.0,
+   "physically_ready": false,
+   "row": 15
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_ENERGY",
+   "B_basis": "Grönwall ust siniri < gereksinim (buyume KANITLANARAK yok)",
+   "B_linear_perturbation": "NO_GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+55,
+   "evidence": {
+    "G_lower_sturm": null,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 0.015139559352256905,
+    "Q_positive_fraction": 0.0,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "negative",
+    "math_ratio_Q_over_3Hpsi2": -28.698773184546443,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": true,
+    "requirement": 17.108857229355632
+   },
+   "interpretation": [
+    "buyume kanitlanarak yok"
+   ],
+   "lambda_psi": 0.1,
+   "m_psi": 1000000000000000.0,
+   "physically_ready": false,
+   "row": 16
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_ENERGY",
+   "B_basis": "Grönwall ust siniri < gereksinim (buyume KANITLANARAK yok)",
+   "B_linear_perturbation": "NO_GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+55,
+   "evidence": {
+    "G_lower_sturm": null,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 0.015139559352256905,
+    "Q_positive_fraction": 0.0,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "negative",
+    "math_ratio_Q_over_3Hpsi2": -28.698773184546443,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": true,
+    "requirement": 15.957564682858608
+   },
+   "interpretation": [
+    "buyume kanitlanarak yok"
+   ],
+   "lambda_psi": 1.0,
+   "m_psi": 1000000000000000.0,
+   "physically_ready": false,
+   "row": 17
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_ENERGY",
+   "B_basis": "Grönwall ust siniri < gereksinim (buyume KANITLANARAK yok)",
+   "B_linear_perturbation": "NO_GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+58,
+   "evidence": {
+    "G_lower_sturm": null,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 0.47854667609801516,
+    "Q_positive_fraction": 0.0,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "negative",
+    "math_ratio_Q_over_3Hpsi2": -28.88146924557172,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": true,
+    "requirement": 14.806272136361585
+   },
+   "interpretation": [
+    "buyume kanitlanarak yok"
+   ],
+   "lambda_psi": 0.01,
+   "m_psi": 1000000000000000.0,
+   "physically_ready": false,
+   "row": 18
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_ENERGY",
+   "B_basis": "Grönwall ust siniri < gereksinim (buyume KANITLANARAK yok)",
+   "B_linear_perturbation": "NO_GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+58,
+   "evidence": {
+    "G_lower_sturm": null,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 0.47854667609801516,
+    "Q_positive_fraction": 0.0,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "negative",
+    "math_ratio_Q_over_3Hpsi2": -28.88146924557172,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": true,
+    "requirement": 13.654979589864562
+   },
+   "interpretation": [
+    "buyume kanitlanarak yok"
+   ],
+   "lambda_psi": 0.1,
+   "m_psi": 1000000000000000.0,
+   "physically_ready": false,
+   "row": 19
+  },
+  {
+   "A_background": "INVALID",
+   "A_reason": "INVALID_BACKGROUND_SEED_ENERGY",
+   "B_basis": "Grönwall ust siniri < gereksinim (buyume KANITLANARAK yok)",
+   "B_linear_perturbation": "NO_GROWTH",
+   "C_basis": "arka plan gecersiz: fiziksel aktarim tanimsiz (matematiksel isaret asagida)",
+   "C_energy_transfer": "UNRESOLVED",
+   "V0": 1e+58,
+   "evidence": {
+    "G_lower_sturm": null,
+    "G_nl_required": 1.9585177736258446,
+    "G_upper": 0.47854667609801516,
+    "Q_positive_fraction": 0.0,
+    "ic_of_math_values": "slow-roll (O4.4.1); kanonik DEGIL",
+    "math_net_sign": "negative",
+    "math_ratio_Q_over_3Hpsi2": -28.88146924557172,
+    "o441_verdict": "INVALID_BACKGROUND",
+    "o44_verdict": true,
+    "requirement": 12.50368704336754
+   },
+   "interpretation": [
+    "buyume kanitlanarak yok"
+   ],
+   "lambda_psi": 1.0,
+   "m_psi": 1000000000000000.0,
+   "physically_ready": false,
+   "row": 20
+  }
+ ],
+ "rules": [
+  "INVALID arka plan satirlarindan (2,3,4,5,9,10,11) fiziksel buyume cikarimi YAPILMAZ; B = GROWTH yalnizca dogrusal matematik ifadesidir.",
+  "VALID satirlardaki dogrusal buyume, dogrusal olmayan fiziksel evrimle ESITLENMEZ; psi_min sonrasi evrim UNRESOLVED'dir (bkz. O45_NONLINEAR).",
+  "C ekseni A'dan bagimsiz etiket tasimaz: A gecersizse C = UNRESOLVED."
+ ],
+ "schema": "o45.axes/1",
+ "source": "v2.7.9_o443_canonical_seed_closure/O443_AXES.json (salt-okunur)"
+}

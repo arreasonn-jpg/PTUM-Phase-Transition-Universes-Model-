@@ -1,0 +1,150 @@
+{
+  "algorithm": "sha256",
+  "file_count": 28,
+  "files": [
+    {
+      "bytes": 6070,
+      "path": "validation/v2.7.8_o442_quantitative_closure/ENERJI_AKTARIMI_RAW_O442.md",
+      "sha256": "cf32ae812e2b727eea1eea39f3ce0c80feed113e8c9dea1b48b9c8c392ef9473"
+    },
+    {
+      "bytes": 8634,
+      "path": "validation/v2.7.8_o442_quantitative_closure/GERI_TEPKI_2525_O442.md",
+      "sha256": "b79c00f45195795ef4ab71a039607e530c3005e0bf904f9e3e1d50981efa9dad"
+    },
+    {
+      "bytes": 8903,
+      "path": "validation/v2.7.8_o442_quantitative_closure/GRONWALL_OPTIMIZASYON_O442.md",
+      "sha256": "77c6c951c24507671555ffb1fae58db76e49c79279a4a62efdd75f1f29a05904"
+    },
+    {
+      "bytes": 6937,
+      "path": "validation/v2.7.8_o442_quantitative_closure/KARAR_TABLOSU_O442.md",
+      "sha256": "8de077b2938202e6654d83e1c5012f00aa5325f93ea9bb2d01dff998742b01a5"
+    },
+    {
+      "bytes": 4345,
+      "path": "validation/v2.7.8_o442_quantitative_closure/O442_ANSWERS.json",
+      "sha256": "1075f3e6f1b9da10c376784a480d7d1bd548bf2931b5540d3229e79ef2ffb9e9"
+    },
+    {
+      "bytes": 37506,
+      "path": "validation/v2.7.8_o442_quantitative_closure/O442_BACKREACTION.json",
+      "sha256": "56f5ba08f3bc44e1bb0d535f0345287b2e525d22bfbeb01b758191e94a998e4b"
+    },
+    {
+      "bytes": 7318,
+      "path": "validation/v2.7.8_o442_quantitative_closure/O442_CLAIMS.json",
+      "sha256": "1887beeac64ddf47c1fac0dbc9e74638b298770a62f088122910c76c1e2f6e8c"
+    },
+    {
+      "bytes": 19357,
+      "path": "validation/v2.7.8_o442_quantitative_closure/O442_ENERGY_TRANSFER.json",
+      "sha256": "565001692dc4bdb34b84fa53fa727cb96113124bc5d11f384f2977e56f7463cf"
+    },
+    {
+      "bytes": 7875,
+      "path": "validation/v2.7.8_o442_quantitative_closure/O442_FROZEN_INPUTS.json",
+      "sha256": "501d9743a0e5fe51dbcfe07c0dce8dad70c6849e9c0ee8786bc4b3ffee8473d3"
+    },
+    {
+      "bytes": 6331,
+      "path": "validation/v2.7.8_o442_quantitative_closure/O442_GRONWALL_SETS.json",
+      "sha256": "0a4b86a1fdfd42e24bf5db7960273abbbdf3b6385e9089c8a5fa63635fe0b6e8"
+    },
+    {
+      "bytes": 6854,
+      "path": "validation/v2.7.8_o442_quantitative_closure/O442_INIT_SENSITIVITY.json",
+      "sha256": "12f31bad1023a220be615d80f7eef01f65c0b7ec01e1442b4c07b405f061cf54"
+    },
+    {
+      "bytes": 3701,
+      "path": "validation/v2.7.8_o442_quantitative_closure/O442_INVARIANCE.json",
+      "sha256": "c4a48712fee2a9bb63d7c27cbeb4277e9967dd4bf56de342b6566ff45268dc57"
+    },
+    {
+      "bytes": 1766,
+      "path": "validation/v2.7.8_o442_quantitative_closure/O442_MAIN.json",
+      "sha256": "f64d03759137767d213829cc80ead29b77919ea2bd92406b04c2a45b81bb485f"
+    },
+    {
+      "bytes": 10270,
+      "path": "validation/v2.7.8_o442_quantitative_closure/RAPOR_O442_KANTITATIF_KAPANIS.md",
+      "sha256": "633badef05505cefecc13dcbdb5ebc2d06740574f0c375ac50e4892838d9172c"
+    },
+    {
+      "bytes": 5196,
+      "path": "validation/v2.7.8_o442_quantitative_closure/SATIR20_GERI_TEPKI_O442.md",
+      "sha256": "85424bf83d8deb8142a8b60e5a4c55cb12788eab7dbe6b9e923b96df79089b68"
+    },
+    {
+      "bytes": 6803,
+      "path": "validation/v2.7.8_o442_quantitative_closure/UYUSMAZLIK_ANALIZI_O442.md",
+      "sha256": "469b70e00254aa924e380738a4b72f0c871b49bf78bd49d7816313e1c5eec72d"
+    },
+    {
+      "bytes": 6399,
+      "path": "validation/v2.7.8_o442_quantitative_closure/VARSAYIMLAR_VE_GECERLILIK_O442.md",
+      "sha256": "350e8fab86e2d49d2c18475d0a4f98d619bf386095f8db8fba47bc9090c27dfe"
+    },
+    {
+      "bytes": 77227,
+      "path": "validation/v2.7.8_o442_quantitative_closure/code/ptum_o442_quantitative.py",
+      "sha256": "21b607031750f4c323d373ec6c11dc8e860aea01cef981411f67997a23de08cd"
+    },
+    {
+      "bytes": 9089,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O441_BRANCHES.json",
+      "sha256": "e0d8db64fc8683cb71375a16233e9a19d56d85307076d0b9ebc46c500de87cdb"
+    },
+    {
+      "bytes": 8340,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O441_CLAIMS.json",
+      "sha256": "c8bf3d900a98fb21d405b5e30b0b3505acfd172c2d884d00b310d7e881acba84"
+    },
+    {
+      "bytes": 13268,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O441_ENERGY.json",
+      "sha256": "2a237c4a873162754a0fb354d9fcd693dbedbf68fc9b71005a51178bd249615d"
+    },
+    {
+      "bytes": 4520,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O441_GRONWALL.json",
+      "sha256": "474fd1bef5b4066746eaa11af8c3aff83513d7ac982f221cc433040b1b971b50"
+    },
+    {
+      "bytes": 48200,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O441_ROWS.json",
+      "sha256": "4811c2923879d2abcce4212767233c18461dd71788d47fc1bb31fd5767b12340"
+    },
+    {
+      "bytes": 3350,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O44_A_DAMPING.json",
+      "sha256": "071450ab5ac07a203839d82aadd4058aff49944a423ed9ef6c4c6012a48d0080"
+    },
+    {
+      "bytes": 5770,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O44_CLAIMS.json",
+      "sha256": "cc2d55b952b0774189c9651e5f152d43ec1ebe23c75937f05a89b49e8cc4275f"
+    },
+    {
+      "bytes": 4432,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O44_ENERGY.json",
+      "sha256": "5d17eb85100b2e2b616b6fc843f4debc865d8c1ee45976c2e8145048ecc28846"
+    },
+    {
+      "bytes": 22761,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O44_METHODS.json",
+      "sha256": "1284b3fa5e86a501ca5bd6161c6ee3137216d5e634ac68dff04457c3146874aa"
+    },
+    {
+      "bytes": 41181,
+      "path": "validation/v2.7.8_o442_quantitative_closure/raw/readonly_input/O44_ROWS.json",
+      "sha256": "d9ae17810b8ef9dd3925456e4c1b8a112066bdb66b40e1730f1ace2ec8e53205"
+    }
+  ],
+  "generated_utc": "2026-12-29T07:47:22.422750+00:00",
+  "note": "MD'ler yazildiktan SONRA yeniden uretilmelidir",
+  "package_root": "validation/v2.7.8_o442_quantitative_closure",
+  "schema": "o442.manifest/1"
+}

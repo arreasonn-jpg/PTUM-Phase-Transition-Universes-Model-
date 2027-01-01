@@ -1,0 +1,72 @@
+{
+  "eksik_oran": 0.05399999999999994,
+  "gereksinim": {
+    "Hcal_r_max": 0.2,
+    "Lambda_over_Hcal_gerekli": 100.0,
+    "Lambda_r_min": 20.0
+  },
+  "olculen": {
+    "Lambda_over_Hcal": 94.6,
+    "Q63_dinamik_aralik": 0.9459189996363953
+  },
+  "pencere_orani": 0.9460000000000001,
+  "pencere_var": false,
+  "schema": "ptum.q64/v1.0",
+  "secenek": "G_SINIR_ORANI",
+  "sonuc": "Nokta-ayirma penceresi bu arka planda YOKTUR; 0.95 sinir oranidir.",
+  "tablo": [
+    {
+      "Lambda_over_Hcal": 50.0,
+      "ln_genislik": -0.6931471805599453,
+      "pencere_orani": 0.5,
+      "pencere_var": false,
+      "r_max": 0.2,
+      "r_min": 0.4
+    },
+    {
+      "Lambda_over_Hcal": 94.6,
+      "ln_genislik": -0.05551270993025871,
+      "pencere_orani": 0.9460000000000001,
+      "pencere_var": false,
+      "r_max": 0.2,
+      "r_min": 0.21141649048625794
+    },
+    {
+      "Lambda_over_Hcal": 99.0,
+      "ln_genislik": -0.010050335853501338,
+      "pencere_orani": 0.9900000000000001,
+      "pencere_var": false,
+      "r_max": 0.2,
+      "r_min": 0.20202020202020202
+    },
+    {
+      "Lambda_over_Hcal": 100.0,
+      "ln_genislik": 0.0,
+      "pencere_orani": 1.0,
+      "pencere_var": false,
+      "r_max": 0.2,
+      "r_min": 0.2
+    },
+    {
+      "Lambda_over_Hcal": 200.0,
+      "ln_genislik": 0.6931471805599453,
+      "pencere_orani": 2.0,
+      "pencere_var": true,
+      "r_max": 0.2,
+      "r_min": 0.1
+    },
+    {
+      "Lambda_over_Hcal": 1000.0,
+      "ln_genislik": 2.302585092994046,
+      "pencere_orani": 10.0,
+      "pencere_var": true,
+      "r_max": 0.2,
+      "r_min": 0.02
+    }
+  ],
+  "uc_yorum_testi": {
+    "marj": "marj degil: marj 1-0.946=0.054 ile ayni sayisal deger ama anlam pencerenin YOKLUGU",
+    "pencere_genisligi": "YOK: r_max < r_min, ln negatif (-0.0555)",
+    "sinir_orani": "DOGRU: 0.95 = Lambda/(100 Hcal) = r_max/r_min; Q63'un 'dinamik aralik' adlandirmasi bu orandir"
+  }
+}

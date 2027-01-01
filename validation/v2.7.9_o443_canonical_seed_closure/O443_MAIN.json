@@ -1,0 +1,49 @@
+{
+  "audits": [
+    "kanonik P01 tohumu ve iki eski tohumla farki",
+    "21 satirin uc eksende yeniden sunumu",
+    "kanonik tohum icin enerji aktarimi",
+    "virial yaklasiminin gecerlilik siniri",
+    "dogrusal olmayan gecerlilik devri",
+    "birlesik O4 iddia defteri"
+  ],
+  "branch": "arena/df1d29e2-ptum-phase-transition-universe",
+  "files": [
+    "O443_ANSWERS.json",
+    "O443_AXES.json",
+    "O443_ENERGY.json",
+    "O443_FROZEN_INPUTS.json",
+    "O443_INVARIANCE.json",
+    "O443_LEDGER.json",
+    "O443_MAIN.json",
+    "O443_NONLINEAR.json",
+    "O443_SEED.json",
+    "O443_VIRIAL.json"
+  ],
+  "gate_statuses": {
+    "Gate 5": "NOT MET",
+    "Gate 6": "NOT MET",
+    "Gate 8": "PARTIAL",
+    "Gate 9": "NOT MET"
+  },
+  "generated_utc": "2026-12-29T09:49:39.330032+00:00",
+  "labels": [
+    "MATHEMATICALLY_PROVEN",
+    "ANALYTICALLY_DERIVED",
+    "NUMERICALLY_REPRODUCED",
+    "CONDITIONALLY_SUPPORTED",
+    "UNRESOLVED",
+    "RETRACTED"
+  ],
+  "no_new_physics": true,
+  "no_physical_validation": true,
+  "o44_o442_readonly": true,
+  "p01": "NOT STARTED",
+  "p01_v1_0_preserved": true,
+  "p01_v1_1_not_opened": true,
+  "package": "validation/v2.7.9_o443_canonical_seed_closure",
+  "previous_commit": "deae053",
+  "runtime_seconds": 29.5,
+  "schema": "o443.main/1",
+  "stage5_closed": true
+}

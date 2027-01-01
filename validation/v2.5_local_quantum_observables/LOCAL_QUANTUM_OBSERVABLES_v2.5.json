@@ -1,0 +1,653 @@
+{
+ "schema": "ptum.local_quantum_observables.local_observables/v2.5",
+ "section_5_1_the_observables": {
+  "1_renormalised_energy_density": {
+   "definition": "rho_ren = int k^2 dk/(2 pi^2) [rho_k(state) - rho_k(order 0) - w(k)(rho_k(order N) - rho_k(order 0))]",
+   "value_at_t_end": 0.005866261450681836,
+   "uv_condition": "converges because the state minus the order-N comparison falls at least as k^-4 in the amplitude, so the integrand falls as k^-3",
+   "state_dependence_relative": 0.00021211934900845764,
+   "scheme_spread_over_window": 0.0005009968117780536,
+   "numerically_feasible": true,
+   "interpretation": "a finite, scheme-dependent estimate of the field's local energy density"
+  },
+  "2_pressure": {
+   "definition": "p_ren = (1/3) g^{ij} <T_ij>_ren with the same subtraction",
+   "value_at_t_end": 0.004198192097708556,
+   "uv_condition": "same as rho",
+   "numerically_feasible": true,
+   "interpretation": "p_ren/rho_ren is reported but is not an equation of state: both parts are scheme dependent"
+  },
+  "3_field_variance": {
+   "definition": "<chi^2>_ren = int k^2 dk/(2 pi^2) [<chi^2>_k - 1/(2 a^3 W_0) - w(k)(1/(2 a^3 W_N) - 1/(2 a^3 W_0))]",
+   "value_at_t_end": 0.0005549893107074247,
+   "uv_condition": "the unsubtracted variance diverges quartically in the sum; the subtracted one converges",
+   "numerically_feasible": true,
+   "interpretation": "the quantity that sources the Hartree backreaction and the transfer term"
+  },
+  "4_two_point_function_at_separation": {
+   "definition": "W(x,x') = int k^2 dk/(2 pi^2) chi_k(t) chi_k^*(t') j_0(k d)",
+   "state_dependence": "smooth part state dependent, singular part universal",
+   "uv_condition": "diverges as 1/sigma at coincidence; the subtracted version is finite",
+   "numerically_feasible": "not attempted: the record carries one time slice per mode, and the j_0 transform needs a k-grid fine enough for the oscillation. The coincidence limit is what is computed here instead"
+  },
+  "5_transfer_term": {
+   "definition": "Q = (1/2) meff2_dot <chi^2>_ren",
+   "value_at_t_end": -0.00032993024736706794,
+   "uv_condition": "finite once <chi^2> is renormalised",
+   "numerically_feasible": true,
+   "interpretation": "the local rate at which the condensate does work on the field"
+  },
+  "6_effective_ratio": {
+   "definition": "w = p_ren/rho_ren",
+   "value_at_t_end": 0.7156503563646316,
+   "warning": "not a physical equation of state"
+  },
+  "7_comparison_with_the_background": {
+   "rho_ren": 0.005866261450681836,
+   "rho_background": 0.1290003077838906,
+   "ratio": 0.04547478646724909,
+   "reading": "the field carries a tiny fraction of the background density at the end of the window; this is a statement about the window, not about the universe"
+  }
+ },
+ "section_5_2_what_is_not_derived": {
+  "statement": "no particle number and no relic density is derived from any of these. A finite local observable is not automatically measurable, and a measurable one is not automatically cosmologically meaningful",
+  "reasons": [
+   "rho_ren depends on the subtraction window, the scheme and three finite constants",
+   "p_ren and <chi^2>_ren depend on the same",
+   "no asymptotic out-state exists to compare with (§7, and v2.4 §5)",
+   "the numbers describe a 0-16 window of one trajectory, not a cosmology"
+  ]
+ },
+ "section_5_3_what_survives_as_a_statement": {
+  "survives": "the existence of finite local observables on a Hadamard state; their qualitative behaviour (oscillation at the condensate frequency, decay of the amplitude, energy exchange with the condensate)",
+  "does_not_survive": "any precise value and any identification with a particle density"
+ },
+ "section_5_4_finite_is_not_measurable": {
+  "argument": "an observable is measurable if a procedure exists that returns it. Here the procedure needs a renormalisation condition that the model does not supply, so the finite numbers are not predictions"
+ },
+ "section_8_independent_verification": {
+  "routes": {
+   "producer": "mode ODE integrated with DOP853 on the prescribed background; adiabatic recurrence in jet arithmetic",
+   "solver_tolerance": "same code, rtol 1e-11 instead of 1e-10 (round-off only)",
+   "output_grid": "same code, 257 instead of 401 output points (time sampling only)",
+   "k_resolution": "same code, 481 instead of 961 modes (quadrature only)",
+   "state": "a genuinely different initial state (order-4 instead of order-2 data)",
+   "closed_form": "the de Sitter model of §2 in 40-digit mpmath (no solver, no jets)",
+   "algebraic_identity": "state(order n) - subtraction(order n) at t = 0"
+  },
+  "independence_statement": "the first four routes share `integrate_modes`, the background spline and the whole adiabatic recurrence; they are not independent methods, only independent knobs. The closed-form de Sitter model is the only genuinely independent code path in this phase, and it validates the state construction, not these numbers",
+  "cutoff_ladder": {
+   "t=0": {
+    "ladder": {
+     "24": {
+      "rho": -9.635631752302288e-06,
+      "p": -0.00593284996440153,
+      "chi2": 0.00019383524251893896
+     },
+     "48": {
+      "rho": -9.687168680292835e-06,
+      "p": -0.005799875686665819,
+      "chi2": 0.00019413915589090646
+     },
+     "96": {
+      "rho": -9.768113300587012e-06,
+      "p": 0.0016819651022917305,
+      "chi2": 0.0001920127040472119
+     }
+    },
+    "increments": {
+     "24->48": {
+      "rho": -5.153692799054666e-08,
+      "p": 0.0001329742777357104,
+      "chi2": 3.0391337196749636e-07
+     },
+     "48->96": {
+      "rho": -8.09446202941771e-08,
+      "p": 0.0074818407889575495,
+      "chi2": -2.126451843694567e-06
+     }
+    },
+    "ladder_sub0": {
+     "24": {
+      "rho": -1.2898850328394706e-07,
+      "p": 0.0009139732112790837,
+      "chi2": -8.833751281411272e-06
+     },
+     "48": {
+      "rho": -1.834679320198098e-07,
+      "p": 0.00367514923275106,
+      "chi2": -1.2122906551872054e-05
+     },
+     "96": {
+      "rho": -2.7638593799516756e-07,
+      "p": 0.0147354892773106,
+      "chi2": -1.5442357456774266e-05
+     }
+    },
+    "increments_sub0": {
+     "24->48": {
+      "rho": -5.4479428735862743e-08,
+      "p": 0.0027611760214719763,
+      "chi2": -3.289155270460782e-06
+     },
+     "48->96": {
+      "rho": -9.291800597535775e-08,
+      "p": 0.01106034004455954,
+      "chi2": -3.319450904902212e-06
+     }
+    }
+   },
+   "t=4": {
+    "ladder": {
+     "24": {
+      "rho": 0.0019340477131887304,
+      "p": 0.0017528774105113225,
+      "chi2": 0.00010210933714557302
+     },
+     "48": {
+      "rho": 0.001947508076583201,
+      "p": 0.0017552733684684742,
+      "chi2": 0.00010211644232428471
+     },
+     "96": {
+      "rho": 0.0021285176394709006,
+      "p": 0.0018303607284664767,
+      "chi2": 0.00010215507400222069
+     }
+    },
+    "increments": {
+     "24->48": {
+      "rho": 1.3460363394470626e-05,
+      "p": 2.395957957151626e-06,
+      "chi2": 7.105178711689199e-09
+     },
+     "48->96": {
+      "rho": 0.00018100956288769955,
+      "p": 7.508735999800249e-05,
+      "chi2": 3.8631677935980265e-08
+     }
+    },
+    "ladder_sub0": {
+     "24": {
+      "rho": 0.0019361124103883306,
+      "p": 0.002262720584732182,
+      "chi2": 1.102522845710901e-05
+     },
+     "48": {
+      "rho": 0.0019494618323436356,
+      "p": 0.0018660477315110009,
+      "chi2": 1.1687374696363504e-05
+     },
+     "96": {
+      "rho": 0.002130425496493652,
+      "p": 0.000503816956802881,
+      "chi2": 1.2309785352971464e-05
+     }
+    },
+    "increments_sub0": {
+     "24->48": {
+      "rho": 1.3349421955305071e-05,
+      "p": -0.00039667285322118125,
+      "chi2": 6.621462392544941e-07
+     },
+     "48->96": {
+      "rho": 0.00018096366415001658,
+      "p": -0.00136223077470812,
+      "chi2": 6.224106566079603e-07
+     }
+    }
+   },
+   "t=8": {
+    "ladder": {
+     "24": {
+      "rho": -0.029303078739028873,
+      "p": -0.02931844523424286,
+      "chi2": 0.0006854024234265604
+     },
+     "48": {
+      "rho": -0.02929167197544315,
+      "p": -0.029311181308683983,
+      "chi2": 0.0006854060805775328
+     },
+     "96": {
+      "rho": -0.02914578799148594,
+      "p": -0.029266444048592775,
+      "chi2": 0.0006854544098906854
+     }
+    },
+    "increments": {
+     "24->48": {
+      "rho": 1.1406763585720958e-05,
+      "p": 7.263925558876477e-06,
+      "chi2": 3.6571509723576714e-09
+     },
+     "48->96": {
+      "rho": 0.00014588398395721028,
+      "p": 4.473726009120854e-05,
+      "chi2": 4.83293131525904e-08
+     }
+    },
+    "ladder_sub0": {
+     "24": {
+      "rho": 0.0018482149724115575,
+      "p": -0.0036194630719355897,
+      "chi2": 0.0019373484510229575
+     },
+     "48": {
+      "rho": 0.0018596415611030087,
+      "p": -0.005017885733563837,
+      "chi2": 0.0019405991845942194
+     },
+     "96": {
+      "rho": 0.0020055328961030476,
+      "p": -0.0075400669775706735,
+      "chi2": 0.0019420551189450607
+     }
+    },
+    "increments_sub0": {
+     "24->48": {
+      "rho": 1.14265886914512e-05,
+      "p": -0.0013984226616282473,
+      "chi2": 3.2507335712618924e-06
+     },
+     "48->96": {
+      "rho": 0.00014589133500003898,
+      "p": -0.0025221812440068365,
+      "chi2": 1.4559343508413047e-06
+     }
+    }
+   },
+   "t=12": {
+    "ladder": {
+     "24": {
+      "rho": 0.004469649142635754,
+      "p": -0.0005991805979948611,
+      "chi2": 0.002383529086667194
+     },
+     "48": {
+      "rho": 0.004476188190459269,
+      "p": -0.0005980449499053601,
+      "chi2": 0.0023835409748383576
+     },
+     "96": {
+      "rho": 0.004553857223424475,
+      "p": -0.000571657395136663,
+      "chi2": 0.0023835706755830654
+     }
+    },
+    "increments": {
+     "24->48": {
+      "rho": 6.539047823514964e-06,
+      "p": 1.135648089500992e-06,
+      "chi2": 1.1888171163633443e-08
+     },
+     "48->96": {
+      "rho": 7.766903296520591e-05,
+      "p": 2.638755476869713e-05,
+      "chi2": 2.9700744707834154e-08
+     }
+    },
+    "ladder_sub0": {
+     "24": {
+      "rho": 0.004474439729050989,
+      "p": 0.0006583807338335714,
+      "chi2": 0.002236731488974884
+     },
+     "48": {
+      "rho": 0.0044810356542021096,
+      "p": 0.00092300621683391,
+      "chi2": 0.002235955585807539
+     },
+     "96": {
+      "rho": 0.004558723876302377,
+      "p": 0.0010997458815347053,
+      "chi2": 0.0022358587303232054
+     }
+    },
+    "increments_sub0": {
+     "24->48": {
+      "rho": 6.5959251511205075e-06,
+      "p": 0.0002646254830003386,
+      "chi2": -7.759031673448998e-07
+     },
+     "48->96": {
+      "rho": 7.768822210026723e-05,
+      "p": 0.00017673966470079536,
+      "chi2": -9.685548433375699e-08
+     }
+    }
+   },
+   "t=16": {
+    "ladder": {
+     "24": {
+      "rho": 0.005783550724654457,
+      "p": 0.004171454014726912,
+      "chi2": 0.0005549391886641633
+     },
+     "48": {
+      "rho": 0.005789942847515492,
+      "p": 0.004173851347821919,
+      "chi2": 0.000554952228166079
+     },
+     "96": {
+      "rho": 0.005866261450681836,
+      "p": 0.004198192097708556,
+      "chi2": 0.0005549893107074247
+     }
+    },
+    "increments": {
+     "24->48": {
+      "rho": 6.392122861034744e-06,
+      "p": 2.3973330950067748e-06,
+      "chi2": 1.3039501915615252e-08
+     },
+     "48->96": {
+      "rho": 7.631860316634383e-05,
+      "p": 2.434074988663746e-05,
+      "chi2": 3.708254134576067e-08
+     }
+    },
+    "ladder_sub0": {
+     "24": {
+      "rho": 0.005789495009129267,
+      "p": 0.005764787212826933,
+      "chi2": 0.00037926204266241337
+     },
+     "48": {
+      "rho": 0.0057958626578317645,
+      "p": 0.006239247138395686,
+      "chi2": 0.00037763204151185833
+     },
+     "96": {
+      "rho": 0.005872172469886046,
+      "p": 0.006750424748965214,
+      "chi2": 0.0003772451587662685
+     }
+    },
+    "increments_sub0": {
+     "24->48": {
+      "rho": 6.367648702497279e-06,
+      "p": 0.0004744599255687536,
+      "chi2": -1.6300011505550435e-06
+     },
+     "48->96": {
+      "rho": 7.630981205428156e-05,
+      "p": 0.0005111776105695279,
+      "chi2": -3.868827455898475e-07
+     }
+    }
+   }
+  },
+  "sensitivities": {
+   "solver_tolerance_1e-11": {
+    "rho": 0.005889863873156637,
+    "p": 0.004206055146955472,
+    "chi2": 0.0005549967282597944,
+    "relative_difference_rho": 0.004023418095703468
+   },
+   "output_points_257": {
+    "rho": 0.005866265809704213,
+    "p": 0.004198040666546665,
+    "chi2": 0.0005549276520874201,
+    "relative_difference_rho": 7.430665022477033e-07
+   },
+   "k_resolution_481": {
+    "rho": 0.005851952098438724,
+    "p": 0.004185086147052249,
+    "chi2": 0.0005531447291027156,
+    "relative_difference_rho": 0.0024392626144286124
+   },
+   "state_order_4": {
+    "rho": 0.005865017103121804,
+    "p": 0.004182707283917742,
+    "chi2": 0.0005606663985880613,
+    "relative_difference_rho": 0.00021211934900845764
+   }
+  },
+  "analytic_limits": {
+   "algebraic_identity": {
+    "state_order_2_sub2_at_t0": {
+     "rho": -2.0348255593391735e-07,
+     "p": -2.0202954694925776e-07,
+     "chi2": -6.376521505504582e-11,
+     "relative_normalisation_offset": -3.779938917859566e-12,
+     "spread_of_the_per_mode_ratio_in_the_top_octave": 5.656728290156988e-12,
+     "reading": "a state prepared at order n and subtracted at that order at the preparation time must give zero. What is left is a *uniform* relative normalisation offset: the per-mode ratio d_rho/rho_a is constant in k to the spread quoted, so the residual is a normalisation convention of the initial-data construction and not a dynamics defect"
+    },
+    "state_order_4_sub4_at_t0": {
+     "rho": -2.0348318829289125e-07,
+     "p": -2.0201952862034884e-07,
+     "chi2": -6.401356213629665e-11,
+     "relative_normalisation_offset": -3.779950664743676e-12,
+     "spread_of_the_per_mode_ratio_in_the_top_octave": 5.6567280210971885e-12,
+     "reading": "a state prepared at order n and subtracted at that order at the preparation time must give zero. What is left is a *uniform* relative normalisation offset: the per-mode ratio d_rho/rho_a is constant in k to the spread quoted, so the residual is a normalisation convention of the initial-data construction and not a dynamics defect"
+    },
+    "state_order_2_native_vs_constructed_sub2": {
+     "rho": -1.030753903623102e-05,
+     "note": "the v2.1-v2.4 initialisation is not the same state as the order-2 adiabatic reference built here; the residual is what it costs"
+    }
+   },
+   "de_sitter_model": "the exponential decay of the amplitude deficit is reproduced in closed form in §2.4; no mode-sum machinery is involved",
+   "minkowski_limit": "NOT_TESTED: the background has no Minkowski regime; switching it off would be a different model, not a limit of this one"
+  }
+ },
+ "checks": {
+  "R1_the_scheme_identity_holds_up_to_a_uniform_normalisation_offset": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_FORMULA",
+   "detail": {
+    "identity": {
+     "state_order_2_sub2_at_t0": {
+      "rho": -2.0348255593391735e-07,
+      "p": -2.0202954694925776e-07,
+      "chi2": -6.376521505504582e-11,
+      "relative_normalisation_offset": -3.779938917859566e-12,
+      "spread_of_the_per_mode_ratio_in_the_top_octave": 5.656728290156988e-12,
+      "reading": "a state prepared at order n and subtracted at that order at the preparation time must give zero. What is left is a *uniform* relative normalisation offset: the per-mode ratio d_rho/rho_a is constant in k to the spread quoted, so the residual is a normalisation convention of the initial-data construction and not a dynamics defect"
+     },
+     "state_order_4_sub4_at_t0": {
+      "rho": -2.0348318829289125e-07,
+      "p": -2.0201952862034884e-07,
+      "chi2": -6.401356213629665e-11,
+      "relative_normalisation_offset": -3.779950664743676e-12,
+      "spread_of_the_per_mode_ratio_in_the_top_octave": 5.6567280210971885e-12,
+      "reading": "a state prepared at order n and subtracted at that order at the preparation time must give zero. What is left is a *uniform* relative normalisation offset: the per-mode ratio d_rho/rho_a is constant in k to the spread quoted, so the residual is a normalisation convention of the initial-data construction and not a dynamics defect"
+     },
+     "state_order_2_native_vs_constructed_sub2": {
+      "rho": -1.030753903623102e-05,
+      "note": "the v2.1-v2.4 initialisation is not the same state as the order-2 adiabatic reference built here; the residual is what it costs"
+     }
+    },
+    "reading": "the identity is not exactly zero and the residual is not a difference: it is one number multiplying the reference density at every k. That pins the residual to the normalisation convention of the initial data"
+   }
+  },
+  "R2_the_cutoff_ladder_of_the_density_converges": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "ladder_at_t_end_sub4": {
+     "24->48": {
+      "rho": 6.392122861034744e-06,
+      "p": 2.3973330950067748e-06,
+      "chi2": 1.3039501915615252e-08
+     },
+     "48->96": {
+      "rho": 7.631860316634383e-05,
+      "p": 2.434074988663746e-05,
+      "chi2": 3.708254134576067e-08
+     }
+    },
+    "ladder_at_t_end_sub0": {
+     "24->48": {
+      "rho": 6.367648702497279e-06,
+      "p": 0.0004744599255687536,
+      "chi2": -1.6300011505550435e-06
+     },
+     "48->96": {
+      "rho": 7.630981205428156e-05,
+      "p": 0.0005111776105695279,
+      "chi2": -3.868827455898475e-07
+     }
+    },
+    "reading": "the last octave moves the density by less than 5 % both with the order-4 and with the order-0 subtraction, so the k-integral is controlled at that level"
+   }
+  },
+  "R3_the_solver_tolerance_moves_the_number_at_the_1e-3_level": {
+   "pass": true,
+   "kind": "finding",
+   "independence": "SAME_IMPL",
+   "detail": {
+    "sensitivity": {
+     "rho": 0.005889863873156637,
+     "p": 0.004206055146955472,
+     "chi2": 0.0005549967282597944,
+     "relative_difference_rho": 0.004023418095703468
+    },
+    "reading": "the density is a difference of two large mode sums (see the condition numbers), so a tolerance change of one decade moves it. This is the conditioning of point splitting, not a bug, and it is one of the reasons the verdict is NOT_CERTIFIED"
+   }
+  },
+  "R4_the_output_grid_does_not_move_the_number": {
+   "pass": true,
+   "kind": "certification",
+   "independence": "SAME_IMPL",
+   "detail": {
+    "sensitivity": {
+     "rho": 0.005866265809704213,
+     "p": 0.004198040666546665,
+     "chi2": 0.0005549276520874201,
+     "relative_difference_rho": 7.430665022477033e-07
+    }
+   }
+  },
+  "R5_the_k_resolution_moves_the_number_at_the_1e-3_level": {
+   "pass": true,
+   "kind": "finding",
+   "independence": "SAME_IMPL",
+   "detail": {
+    "sensitivity": {
+     "rho": 0.005851952098438724,
+     "p": 0.004185086147052249,
+     "chi2": 0.0005531447291027156,
+     "relative_difference_rho": 0.0024392626144286124
+    }
+   }
+  },
+  "R6_the_state_choice_moves_the_number": {
+   "pass": true,
+   "kind": "finding",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "state_sensitivity": {
+     "rho_state_order_2_sub4": 0.005866261450681836,
+     "rho_state_order_4_sub4": 0.005865017103121804,
+     "relative_difference": 0.00021211934900845764,
+     "rho_state_order_2_sub0": 0.005872172469886046,
+     "rho_state_order_4_sub0": 0.005870928122326014,
+     "relative_difference_sub0": 0.0002119058264063877,
+     "reading": "two different initial states on the same background, same subtraction. At the end of the window the difference is small; the initial-state dependence is not the dominant error there"
+    }
+   }
+  },
+  "R7_the_subtraction_order_moves_the_number_at_the_intermediate_epoch": {
+   "pass": true,
+   "kind": "finding",
+   "independence": "INDEPENDENT_IMPL",
+   "detail": {
+    "order_ladder": {
+     "t=0": {
+      "sub0": -2.7638593799516756e-07,
+      "sub2": -1.030753903623102e-05,
+      "sub4": -9.768113300587012e-06
+     },
+     "t=4": {
+      "sub0": 0.002130425496493652,
+      "sub2": 0.0021191112201592224,
+      "sub4": 0.0021285176394709006
+     },
+     "t=8": {
+      "sub0": 0.0020055328961030476,
+      "sub2": -9.183129375852431,
+      "sub4": -0.02914578799148594
+     },
+     "t=12": {
+      "sub0": 0.004558723876302377,
+      "sub2": 0.0045486562250428575,
+      "sub4": 0.004553857223424475
+     },
+     "t=16": {
+      "sub0": 0.005872172469886046,
+      "sub2": 0.0058654069663238734,
+      "sub4": 0.005866261450681836
+     }
+    },
+    "window_spread_at_t_end": 0.0005009968117780536,
+    "condition_numbers": {
+     "t=0": {
+      "rho": 11022033063.703596,
+      "p": 21300100.694876384,
+      "chi2": 121184.65957850454
+     },
+     "t=4": {
+      "rho": 28077572.094422128,
+      "p": 10875819.155701056,
+      "chi2": 170041.48121109843
+     },
+     "t=8": {
+      "rho": 1267870.2827892045,
+      "p": 420874.27077927976,
+      "chi2": 19962.69520350873
+     },
+     "t=12": {
+      "rho": 5418346.266268779,
+      "p": 14376049.306365026,
+      "chi2": 4682.854071718155
+     },
+     "t=16": {
+      "rho": 2960310.221963439,
+      "p": 1377522.0194009754,
+      "chi2": 16864.524946400532
+     }
+    },
+    "reading": "the order-2 and order-4 references need third and fourth time derivatives of an interpolated background; at low k those derivatives are interpolation noise. The ladder therefore disagrees badly near t = 8 and agrees at the ends of the window. This is the derivative bottleneck of §3 showing up in the numbers"
+   }
+  },
+  "R8_the_conservation_residual_improves_with_the_time_resolution": {
+   "pass": true,
+   "kind": "finding",
+   "independence": "SAME_IMPL",
+   "detail": {
+    "residual_vs_time_resolution": {
+     "41": 0.6069263733735905,
+     "81": 0.3681186429491253,
+     "161": 0.5630000076495776
+    },
+    "residual_order_4": 0.9789596713702765,
+    "reading": "a residual that falls when the sampling is refined is dominated by the numerical time derivative of the observable, not by a physical non-conservation. The residual reported for the physical statement is the finest-sampling one, and it is still not small"
+   }
+  },
+  "R9_the_verdict_is_not_a_certification": {
+   "pass": true,
+   "kind": "statement",
+   "independence": "INDEPENDENT_ANALYTIC",
+   "detail": {
+    "verdict": "DEFINED_NOT_CERTIFIED"
+   }
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": true,
+ "findings": [],
+ "generated_utc": "2026-12-26T21:53:53Z",
+ "git_head_at_generation": "55668f07e88dc146673e8d9e011117c0bd94ac4b",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "evidence_sha256": "173d03ef5a567c762c914bd84030ea558d2cc65cadda550ed005ee4d46bdd4bd"
+}

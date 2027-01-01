@@ -1,0 +1,90 @@
+{
+  "audited_claim": "Q_psi^0 = -Q_Phi^0 = +(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot",
+  "direction_evidence": {
+    "canonical_roll_B": {
+      "Phi": 1e+18,
+      "Phi_dot": -1e+57,
+      "Phi_gains": true,
+      "Q_Phi": 6.935971982637802e+88,
+      "Q_psi_A": -3.4679859913189014e+87,
+      "Q_psi_B": -6.935971982637802e+88,
+      "case": "kanonik yokus (Phi>0, Phi_dot<0)",
+      "conventions_agree_on_psi_sign": true,
+      "dU_dt": -6.589173383505912e+88,
+      "psi": 2000000000000.0,
+      "psi_A_loses": true,
+      "psi_B_loses": true,
+      "psi_dot": 1e+50
+    },
+    "convention_sign_disagreement_possible": true,
+    "psi_zero": true
+  },
+  "identity_table": {
+    "Q_Phi": "-2 c Phi psi^2 Phi_dot = -(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot",
+    "Q_psi_A": "-2 c Phi^2 psi psi_dot",
+    "Q_psi_B": "+2 c Phi psi^2 Phi_dot = +(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot",
+    "dU_dt": "2 c (Phi Phi_dot psi^2 + Phi^2 psi psi_dot)",
+    "identity": "Q_psi^B - Q_psi^A = dU/dt ; rho_psi^B = rho_psi^A + U"
+  },
+  "module": "S8 Q57 source-term audit",
+  "numbers": {
+    "delta_U_GeV4": -9.044409291463883e+50,
+    "eta_signed_A": -2.1617712051059665e-11,
+    "eta_signed_B": -2.4747555577228832e-11,
+    "int_Q_psi_A_GeV4": -6.246940150593941e+51,
+    "int_Q_psi_B_GeV4": -7.151381154457913e+51,
+    "large_seed_sign_flip": {
+      "eta_A": 9.491984659578066e-08,
+      "eta_B": -4.27881845007503e-08,
+      "seed": 200.0
+    }
+  },
+  "q57_text": "+(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot",
+  "questions": [
+    {
+      "answer": "HAYIR (genel olarak). Yalnizca Phi'ye bagli kutle terimi psi sektorune dahil edilirse (konvansiyon B) evet; ayrilabilir bolusturmeyle (A) psi'nin kaynagi Q_psi^A = -2c Phi^2 psi psi_dot'tur.",
+      "q": "Q_psi^0, psi'nin KENDI kinetik + oz-potansiyel enerjisinin kaynagi mi?",
+      "verdict": "CONVENTION_DEPENDENT"
+    },
+    {
+      "answer": "Isaret olarak tersidir: Q_Phi^0 = -Q_psi^0. Ancak Q_Phi = -dU/dPhi Phi_dot HER IKI konvansiyonda aynidir; yani Phi sektorunun kaynagi konvansiyondan bagimsizdir.",
+      "q": "Phi'nin KENDI enerji yogunlugunun kaynagi mi?",
+      "verdict": "CONFIRMED (Phi sektoru)"
+    },
+    {
+      "answer": "Kismen: Q_psi^B - Q_psi^A = dU/dt tam olarak. Dolayisiyla Q_psi^0, U'nun turevini de iceren birlesik bir terimdir; onu 'aktarim' diye adlandirmak U'nun degisimini gizler.",
+      "q": "Etkilesim enerjisinin zaman turevinin bir parcasi mi?",
+      "verdict": "CONFIRMED (cebirsel ozdeslik)"
+    },
+    {
+      "answer": "EVET. Q_psi^0 = Q_psi^B yalnizca konvansiyon B'de psi sektorunun kaynagidir.",
+      "q": "Belirli bir bolusturme konvansiyonunda tanimlanan etkin kaynak mi?",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "answer": "EVET: Q_psi^nu = -2c Phi psi^2 d^nu Phi; d^0 Phi = -Phi_dot ile Q_psi^0 = +2c Phi psi^2 Phi_dot. Isaret zinciri sayisal olarak dogrulandi.",
+      "q": "Kovaryant Q^mu tanimiyla tutarli mi?",
+      "verdict": "CONFIRMED"
+    }
+  ],
+  "schema": "ptum.q571/v1.0",
+  "sign_chain": {
+    "d_0": "d_0 Phi = Phi_dot (kovaryant zaman bileseni)",
+    "numeric": {
+      "Q_from_0_form": -1.3871943965275604e+89,
+      "Q_from_nu_form": -1.3871943965275604e+89,
+      "d0_Phi": 2e+57,
+      "equal": true
+    },
+    "q_0": "Q_psi^0 = -2c Phi psi^2 d^0 Phi = +2c Phi psi^2 Phi_dot",
+    "raise": "d^0 Phi = g^{00} d_0 Phi = -Phi_dot",
+    "warning": "isaret yalnizca fiziksel yon yorumundan degil, bu zincirden belirlenir"
+  },
+  "verdict": "CORRECT_IN_CONVENTION_B__CONVENTION_DEPENDENT_INTERPRETATION",
+  "verdict_explanation": "Ifade, psi'nin enerji yogunluguna Phi'ye bagli kutle terimi dahil edildiginde (Q57'nin kullandigi konvansiyon B) psi sektorunun sureklilik denkleminin kaynagidir ve cebirsel olarak DOGRUDUR. Ayrilabilir konvansiyonda (A) psi kaynagi farklidir; fark tam olarak dU/dt'dir. Bu nedenle ifade 'yanlis' degil, KONVANSIYONA BAGLIDIR.",
+  "what_is_not_claimed": [
+    "yeni bir aktarim mekanizmasi",
+    "kuartik etkinlesme",
+    "QFA sonucunun degistigi"
+  ]
+}

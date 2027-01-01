@@ -1,0 +1,280 @@
+{
+ "schema": "ptum.master_program.pointer_support/v2.7.1",
+ "generated_utc": "2026-12-27T11:30:22Z",
+ "git_head": "2a230145c5424822f2b80e66711e983b0565cfdd",
+ "pointers": [
+  {
+   "group": "branch",
+   "key": "B1_homogeneous_background",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "MET for the homogeneous two-field post-threshold background domain",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "branch",
+   "key": "B2_threshold_and_linear_modes",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "continuum Hadamard UV renormalization",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "branch",
+   "key": "B3_quantum_renormalization",
+   "path": "PTUM_QUANTUM_RENORMALIZATION_GATE.md",
+   "anchor": "The quantum waterfall gate remains **NOT MET** until",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "branch",
+   "key": "B4_lattice_defects",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "`network_coarsens` (**FAIL**)",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "branch",
+   "key": "B5_resonance_and_relic",
+   "path": "validation/v2.5_local_quantum_observables/G6_G8_PHYSICAL_DECISION_v2.5.json",
+   "anchor": "\"g6_relic_prediction\": \"NOT_AVAILABLE\"",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "branch",
+   "key": "B6_proxy_fluid",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "narrow classical control, not a quantum-seeded attractor",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "branch",
+   "key": "B7_reheating_and_entropy",
+   "path": "PTUM_PHYSICS_DECISIONS_2026-12-10.md",
+   "anchor": "D2.1",
+   "resolves": true,
+   "support": "CITATION_ONLY"
+  },
+  {
+   "group": "branch",
+   "key": "B8_observational_pipeline",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "What remains absent is the observational chain (`4/9` missing)",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "branch",
+   "key": "B9_software_and_manuscript",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "Remains **PARTIAL** because `pdflatex`/`latexmk` are unavailable in th",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "branch",
+   "key": "B10_hilbert_and_conservation",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "Remains **PARTIAL** because SM gauge/Higgs/fermion dynamical fields",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "branch",
+   "key": "B11_uv_completion",
+   "path": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+   "anchor": "No concrete UV completion",
+   "resolves": true,
+   "support": "PARTIAL"
+  },
+  {
+   "group": "problem",
+   "key": "P01",
+   "path": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+   "anchor": "Quartic regime ONLY achieved when H",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P01",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "none of the 50 high-scale threshold-matched trajectories passes",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P02",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "positive excitation-energy split about the instantaneous real-psi mini",
+   "resolves": true,
+   "support": "PARTIAL"
+  },
+  {
+   "group": "problem",
+   "key": "P02",
+   "path": "PTUM_PHYSICS_DECISIONS_2026-12-10.md",
+   "anchor": "D1.2 The Z",
+   "resolves": true,
+   "support": "MISMATCH"
+  },
+  {
+   "group": "problem",
+   "key": "P03",
+   "path": "PTUM_PHYSICS_DECISIONS_2026-12-10.md",
+   "anchor": "10.7 dex (dimension-3",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P04",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "`wall_annihilation_under_bias` (**NOT_VALIDATED**)",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P05",
+   "path": "PTUM_QUANTUM_RENORMALIZATION_GATE.md",
+   "anchor": "increases monotonically by a factor (16664.2325)",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P06",
+   "path": "validation/v2.6_renormalization_stability_audit/RAPOR_v2.6.md",
+   "anchor": "kuartik ıraksaktır",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P07",
+   "path": "PTUM_QUANTUM_RENORMALIZATION_GATE.md",
+   "anchor": "Demonstrate conservation of the combined",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P08",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "the actual PTUM expanding-background spectrum remains unconverged",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P09",
+   "path": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+   "anchor": "Ω_χh² ~ 0.12 is a *target benchmark*",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P10",
+   "path": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+   "anchor": "Full self-consistent coupling of non-equilibrium resonance",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P11",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "Sound speed, anisotropic stress, inhomogeneous stability and robust pa",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P12",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "convergence and perturbative stability",
+   "resolves": true,
+   "support": "PARTIAL"
+  },
+  {
+   "group": "problem",
+   "key": "P13",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "Wilson matrices, cutoff, lattice-QCD EoS, quasiparticle mass history",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P14",
+   "path": "PTUM_PHYSICS_DECISIONS_2026-12-10.md",
+   "anchor": "D2.4 T_reh is not a free parameter",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P15",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "BBN-compatible thermal history",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P16",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "Reported posteriors therefore remain author-reported",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P17",
+   "path": "PTUM_CLAIM_BOUNDARY.md",
+   "anchor": "weakly favor the simpler",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P18",
+   "path": "PTUM_10_OF_10_ACCEPTANCE.md",
+   "anchor": "SM gauge/Higgs/fermion dynamical fields are still not evolved",
+   "resolves": true,
+   "support": "DIRECT"
+  },
+  {
+   "group": "problem",
+   "key": "P19",
+   "path": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+   "anchor": "Cosmological constant problem: V_res/V₀ ~ 10⁻¹⁰⁸",
+   "resolves": true,
+   "support": "PARTIAL"
+  },
+  {
+   "group": "problem",
+   "key": "P20",
+   "path": "PTUM_CLAIM_BOUNDARY.md",
+   "anchor": "## 9. Historical results that must not be reused",
+   "resolves": true,
+   "support": "DIRECT"
+  }
+ ],
+ "support_counts": {
+  "DIRECT": 27,
+  "CITATION_ONLY": 1,
+  "PARTIAL": 4,
+  "MISMATCH": 1
+ },
+ "resolved": 33,
+ "checked": 33,
+ "rule": "DIRECT = the anchor states the claim; PARTIAL = it supports part of it; CITATION_ONLY = the anchor is a label or section number; MISMATCH = the anchor is about a different subject"
+}

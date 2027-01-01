@@ -1,0 +1,1000 @@
+{
+ "schema": "ptum.g6_uv_convergence_closure/v2.1",
+ "generated_utc": "2026-12-25T18:51:48Z",
+ "phase": "UV convergence closure, solver robustness & evidence reconciliation v2.1",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Does any adiabatic order give a UV-converged a^3 n_chi for the G6 production window, and how much momentum range is missing?",
+ "configuration": {
+  "g_dm": 4.0,
+  "m_chi_over_omega": 0.1,
+  "phi_amp_over_omega": 1.0,
+  "t_end_omega": 16.0,
+  "coupling_mode_norm": 0.1,
+  "reduced_planck_over_omega": 10.0,
+  "n_output_points": 601
+ },
+ "units": {
+  "omega_res": 1.0,
+  "time": "z = omega_res t",
+  "momentum": "omega_res",
+  "note": "dimensionless PTUM units; the GeV mapping is EXTERNAL (see G6_G8_DIMENSIONAL_AND_PHYSICAL_AUDIT_v2.1.json)"
+ },
+ "pre_registered_thresholds": {
+  "uv_cutoff_rel": 0.02,
+  "grid_dk_rel": 0.02,
+  "ir_kmin_rel": 0.01,
+  "tail_fraction": 0.01,
+  "wronskian_abs": 1e-06,
+  "identity_improvement": 100.0,
+  "adiabatic_validity_rel": 0.5,
+  "tail_index_change": 0.01,
+  "a3n_tolerance_rel": 1e-05
+ },
+ "thresholds_sha256": "ace02092a833108e51e1870589ae3aa07011c54a7632db1b2e5b880887ca398e",
+ "thresholds_declared_before_run": true,
+ "estimators": {
+  "definition": "n_k = |x'|^2/(2W) + W|x|^2/2 - 1/2 with x = a^{3/2} chi",
+  "order0": "W = omega: the producer's estimator",
+  "order2": "W2 = omega + Q/(2 omega) - omega''/(4 omega^2) + 3 omega'^2/(8 omega^3), valid where |W2 - omega| <= 0.5 omega",
+  "verification": "U3: the identity residual falls by the measured factor; the alternative truncation with an extra power of omega leaves the residual unchanged and is rejected",
+  "not_applied_to_the_producer": "switching the producer's estimator would silently change every production number; registered as required work D2-new"
+ },
+ "replication_of_producer": {
+  "producer_a3n_order0": 0.01514384508205597,
+  "audit_a3n_order0": 0.015143845082056063,
+  "audit_a3n_order0_reformulated": 0.015143845082056061,
+  "rel_difference": 6.185685814611452e-15,
+  "reformulation_rel_difference": 6.071136077303833e-15,
+  "producer_wronskian": 1.3154195033227012e-07
+ },
+ "estimator_analytic_validation": {
+  "vacuum_max_abs_n": 2.220446049250313e-16,
+  "injected_beta_expected": 0.15861429730042867,
+  "injected_beta_measured_max": 0.1586142973004292,
+  "injected_beta_spread": 8.881784197001252e-16,
+  "note": "estimator algebra tests; the identity-residual test is done on the widest ladder point (k_max = 64), where the UV window is genuinely adiabatic",
+  "identity_residual_order0": 4.657012302025368e-06,
+  "identity_residual_order2": 1.0630298900563283e-08,
+  "identity_residual_rejected_form": 6.6558021387698214e-06,
+  "identity_improvement_factor": 438.08855664242896,
+  "identity_window": "UV window k >= 0.5 k_max on the k_max = 64 ladder point"
+ },
+ "part_A_grid_and_cutoff_separated": {
+  "grid_ladder_fixed_kmax": [
+   {
+    "k_max": 8.0,
+    "dk": 0.19875000000000004,
+    "n_k": 41,
+    "a3n_order0": 0.015089182013220405,
+    "a3n_order2": 0.013816153731832837,
+    "wall_s": 0.19
+   },
+   {
+    "k_max": 8.0,
+    "dk": 0.099375,
+    "n_k": 81,
+    "a3n_order0": 0.015131338875617208,
+    "a3n_order2": 0.013853614168616179,
+    "wall_s": 0.19
+   },
+   {
+    "k_max": 8.0,
+    "dk": 0.05,
+    "n_k": 160,
+    "a3n_order0": 0.015141782866054932,
+    "a3n_order2": 0.013862887651318915,
+    "wall_s": 0.22
+   },
+   {
+    "k_max": 8.0,
+    "dk": 0.02500000000000001,
+    "n_k": 319,
+    "a3n_order0": 0.015144433336191363,
+    "a3n_order2": 0.013865240634724572,
+    "wall_s": 0.28
+   }
+  ],
+  "cutoff_ladder_fixed_dk": [
+   {
+    "k_max": 2.0,
+    "n_k": 40,
+    "a3n_order0": 0.013844048829199419,
+    "a3n_order2": 0.012563802380290909,
+    "min_n_order0": 0.10052433651499282,
+    "max_wronskian_err": 2.2484998751792773e-08,
+    "adiabatic_valid_fraction": 1.0,
+    "wall_s": 0.13,
+    "tail": {
+     "order0": {
+      "ok": true,
+      "power_law_index_p": 3.4042104054243643,
+      "amplitude": 1.4381789675126644,
+      "k_range": [
+       1.0,
+       2.0
+      ],
+      "n_points": 21,
+      "max_log_residual": 1.7675899747129862,
+      "integrability": "integrable (p > 3)"
+     },
+     "order2": {
+      "ok": true,
+      "power_law_index_p": 3.3811852160234483,
+      "amplitude": 1.3907135987282637,
+      "k_range": [
+       1.0,
+       2.0
+      ],
+      "n_points": 21,
+      "max_log_residual": 1.5902055908112822,
+      "integrability": "integrable (p > 3)"
+     }
+    },
+    "tail_fraction": {
+     "order0": 0.9838595916538116,
+     "order2": 1.1295426428284039
+    },
+    "tail_contribution_order0_beyond_kmax": 0.01362060022793157,
+    "tail_contribution_order2_beyond_kmax": 0.014191350544607585
+   },
+   {
+    "k_max": 4.0,
+    "n_k": 80,
+    "a3n_order0": 0.015143845082056063,
+    "a3n_order2": 0.01386073310576513,
+    "min_n_order0": 8.642374270784181e-06,
+    "max_wronskian_err": 5.0827209663317774e-08,
+    "adiabatic_valid_fraction": 1.0,
+    "wall_s": 0.14,
+    "tail": {
+     "order0": {
+      "ok": true,
+      "power_law_index_p": 14.044437467532372,
+      "amplitude": 5582.643393904097,
+      "k_range": [
+       2.0,
+       4.0
+      ],
+      "n_points": 41,
+      "max_log_residual": 1.8842205037118056,
+      "integrability": "integrable (p > 3)"
+     },
+     "order2": {
+      "ok": true,
+      "power_law_index_p": 15.12182991664886,
+      "amplitude": 15386.912235384974,
+      "k_range": [
+       2.0,
+       4.0
+      ],
+      "n_points": 41,
+      "max_log_residual": 2.695282854843505,
+      "integrability": "integrable (p > 3)"
+     }
+    },
+    "tail_fraction": {
+     "order0": 3.790674215770974e-05,
+     "order2": 2.3356003623213262e-05
+    },
+    "tail_contribution_order0_beyond_kmax": 5.740538308017999e-07,
+    "tail_contribution_order2_beyond_kmax": 3.2373133263864237e-07
+   },
+   {
+    "k_max": 8.0,
+    "n_k": 160,
+    "a3n_order0": 0.015141782866054932,
+    "a3n_order2": 0.013862887651318915,
+    "min_n_order0": 3.4520322987896535e-06,
+    "max_wronskian_err": 8.598198764087073e-08,
+    "adiabatic_valid_fraction": 1.0,
+    "wall_s": 0.22,
+    "tail": {
+     "order0": {
+      "ok": true,
+      "power_law_index_p": 4.619483118102,
+      "amplitude": 0.054109581661352914,
+      "k_range": [
+       4.0,
+       8.0
+      ],
+      "n_points": 81,
+      "max_log_residual": 0.4521069323443445,
+      "integrability": "integrable (p > 3)"
+     },
+     "order2": {
+      "ok": true,
+      "power_law_index_p": 4.20743428826918,
+      "amplitude": 0.02383790141177043,
+      "k_range": [
+       4.0,
+       8.0
+      ],
+      "n_points": 81,
+      "max_log_residual": 0.6407841745221621,
+      "integrability": "integrable (p > 3)"
+     }
+    },
+    "tail_fraction": {
+     "order0": 0.00038534702274084623,
+     "order2": 0.0005858672941321224
+    },
+    "tail_contribution_order0_beyond_kmax": 5.834840946422626e-06,
+    "tail_contribution_order2_beyond_kmax": 8.121812477135826e-06
+   },
+   {
+    "k_max": 16.0,
+    "n_k": 320,
+    "a3n_order0": 0.01514843287290684,
+    "a3n_order2": 0.013870512412619693,
+    "min_n_order0": 3.5571549672486213e-07,
+    "max_wronskian_err": 8.291168684948502e-08,
+    "adiabatic_valid_fraction": 1.0,
+    "wall_s": 0.48,
+    "tail": {
+     "order0": {
+      "ok": true,
+      "power_law_index_p": 3.308165671356228,
+      "amplitude": 0.0036957298390007227,
+      "k_range": [
+       8.0,
+       16.0
+      ],
+      "n_points": 160,
+      "max_log_residual": 0.18629764365753942,
+      "integrability": "integrable (p > 3)"
+     },
+     "order2": {
+      "ok": true,
+      "power_law_index_p": 3.2872332176091033,
+      "amplitude": 0.0034923628168999406,
+      "k_range": [
+       8.0,
+       16.0
+      ],
+      "n_points": 160,
+      "max_log_residual": 0.19475011287457455,
+      "integrability": "integrable (p > 3)"
+     }
+    },
+    "tail_fraction": {
+     "order0": 0.0017066720165576721,
+     "order2": 0.0020026229506861816
+    },
+    "tail_contribution_order0_beyond_kmax": 2.5853406478892447e-05,
+    "tail_contribution_order2_beyond_kmax": 2.7777406495289755e-05
+   },
+   {
+    "k_max": 32.0,
+    "n_k": 640,
+    "a3n_order0": 0.015174972504307754,
+    "a3n_order2": 0.013894635771241283,
+    "min_n_order0": 9.29102119684444e-08,
+    "max_wronskian_err": 3.865337472319652e-08,
+    "adiabatic_valid_fraction": 1.0,
+    "wall_s": 1.79,
+    "tail": {
+     "order0": {
+      "ok": true,
+      "power_law_index_p": 2.1510067355847844,
+      "amplitude": 0.0001465655176690227,
+      "k_range": [
+       16.0,
+       32.0
+      ],
+      "n_points": 321,
+      "max_log_residual": 0.11224848944429233,
+      "integrability": "non-integrable (p <= 3 => UV divergent)"
+     },
+     "order2": {
+      "ok": true,
+      "power_law_index_p": 2.150215263729629,
+      "amplitude": 0.00014617831186992502,
+      "k_range": [
+       16.0,
+       32.0
+      ],
+      "n_points": 321,
+      "max_log_residual": 0.11174297965696312,
+      "integrability": "non-integrable (p <= 3 => UV divergent)"
+     }
+    },
+    "tail_fraction": {
+     "order0": null,
+     "order2": null
+    },
+    "tail_contribution_order0_beyond_kmax": null,
+    "tail_contribution_order2_beyond_kmax": null
+   },
+   {
+    "k_max": 64.0,
+    "n_k": 1280,
+    "a3n_order0": 0.015266319994334579,
+    "a3n_order2": 0.013975160944066964,
+    "min_n_order0": 1.686562467462238e-08,
+    "max_wronskian_err": 5.451294970981735e-10,
+    "adiabatic_valid_fraction": 1.0,
+    "wall_s": 9.28,
+    "tail": {
+     "order0": {
+      "ok": true,
+      "power_law_index_p": 2.1042719069603497,
+      "amplitude": 0.00010698808807783505,
+      "k_range": [
+       32.0,
+       64.0
+      ],
+      "n_points": 641,
+      "max_log_residual": 0.03587943220712475,
+      "integrability": "non-integrable (p <= 3 => UV divergent)"
+     },
+     "order2": {
+      "ok": true,
+      "power_law_index_p": 2.1042621169658813,
+      "amplitude": 0.00010698390773243414,
+      "k_range": [
+       32.0,
+       64.0
+      ],
+      "n_points": 641,
+      "max_log_residual": 0.0358763464013343,
+      "integrability": "non-integrable (p <= 3 => UV divergent)"
+     }
+    },
+    "tail_fraction": {
+     "order0": null,
+     "order2": null
+    },
+    "tail_contribution_order0_beyond_kmax": null,
+    "tail_contribution_order2_beyond_kmax": null
+   }
+  ],
+  "ir_ladder": [
+   {
+    "k_min": 0.02,
+    "n_k": 161,
+    "a3n_order0": 0.0151505391485763,
+    "a3n_order2": 0.013870663454490421
+   },
+   {
+    "k_min": 0.05,
+    "n_k": 160,
+    "a3n_order0": 0.015141782866054932,
+    "a3n_order2": 0.013862887651318915
+   },
+   {
+    "k_min": 0.1,
+    "n_k": 159,
+    "a3n_order0": 0.015088991928820147,
+    "a3n_order2": 0.013816026553961453
+   }
+  ],
+  "separation_statement": "raising N_k at fixed k_max tests the quadrature, raising k_max at fixed dk tests truncation; v2.0 moved both at once"
+ },
+ "part_B_convergence_metrics": {
+  "successive_rel_change_grid": {
+   "order0": [
+    {
+     "from": 0.19875000000000004,
+     "to": 0.099375,
+     "rel_change": 0.002786062934902281
+    },
+    {
+     "from": 0.099375,
+     "to": 0.05,
+     "rel_change": 0.0006897464142837003
+    },
+    {
+     "from": 0.05,
+     "to": 0.02500000000000001,
+     "rel_change": 0.0001750128299681866
+    }
+   ],
+   "order2": [
+    {
+     "from": 0.19875000000000004,
+     "to": 0.099375,
+     "rel_change": 0.0027040190615532055
+    },
+    {
+     "from": 0.099375,
+     "to": 0.05,
+     "rel_change": 0.0006689430756407924
+    },
+    {
+     "from": 0.05,
+     "to": 0.02500000000000001,
+     "rel_change": 0.0001697037554303217
+    }
+   ]
+  },
+  "successive_rel_change_cutoff": {
+   "order0": [
+    {
+     "from": 2.0,
+     "to": 4.0,
+     "rel_change": 0.08583000194559388
+    },
+    {
+     "from": 4.0,
+     "to": 8.0,
+     "rel_change": 0.0001361751913042406
+    },
+    {
+     "from": 8.0,
+     "to": 16.0,
+     "rel_change": 0.0004389897560824232
+    },
+    {
+     "from": 16.0,
+     "to": 32.0,
+     "rel_change": 0.0017489080387710332
+    },
+    {
+     "from": 32.0,
+     "to": 64.0,
+     "rel_change": 0.005983595919692799
+    }
+   ],
+   "order2": [
+    {
+     "from": 2.0,
+     "to": 4.0,
+     "rel_change": 0.09356869622825252
+    },
+    {
+     "from": 4.0,
+     "to": 8.0,
+     "rel_change": 0.00015541823666010847
+    },
+    {
+     "from": 8.0,
+     "to": 16.0,
+     "rel_change": 0.0005497101385988932
+    },
+    {
+     "from": 16.0,
+     "to": 32.0,
+     "rel_change": 0.001736163438808504
+    },
+    {
+     "from": 32.0,
+     "to": 64.0,
+     "rel_change": 0.0057620211422228255
+    }
+   ]
+  },
+  "successive_rel_change_ir": {
+   "order0": [
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "rel_change": 0.0005779518758704128
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "rel_change": 0.0034864413062699858
+    }
+   ],
+   "order2": [
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "rel_change": 0.0005605934566157489
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "rel_change": 0.003380327283616321
+    }
+   ]
+  },
+  "tail_index": {
+   "order0": 2.1042719069603497,
+   "order2": 2.1042621169658813
+  },
+  "tail_fraction": {
+   "order0": null,
+   "order2": null
+  },
+  "tail_scaling": {
+   "n_omega2_over_Hhalf2_min": 0.2564820565441407,
+   "n_omega2_over_Hhalf2_max": 0.2870913922608095,
+   "constant_within_factor_2": true,
+   "reading": "n_k omega^2/(H/2)^2 = const in the UV window means the occupation is genuine gravitational particle production"
+  },
+  "tolerance_ladder": [
+   {
+    "rtol": 1e-08,
+    "atol": 1e-10,
+    "a3n_order0": 0.015141782866054932,
+    "a3n_order2": 0.013862887651318915,
+    "n_k_tail": 4.654929914971184e-06,
+    "tail_index": 4.619483118102,
+    "tail_amplitude": 0.054109581661352914
+   },
+   {
+    "rtol": 1e-10,
+    "atol": 1e-13,
+    "a3n_order0": 0.01514179072595674,
+    "a3n_order2": 0.013862895197800417,
+    "n_k_tail": 4.6978408574371855e-06,
+    "tail_index": 4.611183052284788,
+    "tail_amplitude": 0.05338654500595117
+   },
+   {
+    "rtol": 1e-12,
+    "atol": 1e-15,
+    "a3n_order0": 0.015141790724296722,
+    "a3n_order2": 0.013862895199345845,
+    "n_k_tail": 4.697921516805259e-06,
+    "tail_index": 4.611174847405701,
+    "tail_amplitude": 0.053385776207265395
+   }
+  ],
+  "tolerance_spreads": {
+   "a3n": 5.190866753994017e-07,
+   "tail_index": 0.008308270696298692,
+   "tail_amplitude": 0.013376659583463154
+  },
+  "wronskian_max": 8.598198764087073e-08,
+  "adiabatic_valid_fraction_min": 1.0,
+  "rho_chi_ladder": [
+   {
+    "k_max": 2.0,
+    "rho_order0": 0.005187110717627208,
+    "rho_order2": 0.004995797120415908
+   },
+   {
+    "k_max": 4.0,
+    "rho_order0": 0.005818815739399235,
+    "rho_order2": 0.005226552930742633
+   },
+   {
+    "k_max": 8.0,
+    "rho_order0": 0.005828068113379557,
+    "rho_order2": 0.004637160785351674
+   },
+   {
+    "k_max": 16.0,
+    "rho_order0": 0.0058395923014707436,
+    "rho_order2": 0.003991112335491776
+   },
+   {
+    "k_max": 32.0,
+    "rho_order0": 0.0058705172747049025,
+    "rho_order2": 0.003438454305843607
+   },
+   {
+    "k_max": 64.0,
+    "rho_order0": 0.00596793449257812,
+    "rho_order2": 0.00334381693786592,
+    "spread_order0_kmax4_to_64": 0.024986660521212636,
+    "spread_order2_kmax4_to_64": 0.3602251843279808
+   }
+  ],
+  "rho_reading": "measured: the cutoff spread of rho_chi between k_max=4 and 64 is 0.0250 (order 0) and 0.3602 (order 2); neither is converged, so the energy channel has the same qualitative problem at a smaller amplitude"
+ },
+ "part_C_analytic_tail": {
+  "prediction": "n_k ~ (H/2 omega)^2 gives p = 2 (non-integrable); a subtraction residue would fall as (H/omega)^(2m+2) and the index would move with the adiabatic order",
+  "fitted": {
+   "order0": {
+    "ok": true,
+    "power_law_index_p": 2.1042719069603497,
+    "amplitude": 0.00010698808807783505,
+    "k_range": [
+     32.0,
+     64.0
+    ],
+    "n_points": 641,
+    "max_log_residual": 0.03587943220712475,
+    "integrability": "non-integrable (p <= 3 => UV divergent)"
+   },
+   "order2": {
+    "ok": true,
+    "power_law_index_p": 2.1042621169658813,
+    "amplitude": 0.00010698390773243414,
+    "k_range": [
+     32.0,
+     64.0
+    ],
+    "n_points": 641,
+    "max_log_residual": 0.0358763464013343,
+    "integrability": "non-integrable (p <= 3 => UV divergent)"
+   }
+  },
+  "analytic_lower_bound": {
+   "c_min_k2_n": 6.876795017389758e-05,
+   "window": [
+    32.0,
+    64.0
+   ],
+   "bound_at_K": {
+    "128": 0.004401148811129445,
+    "256": 0.013203446433388336
+   },
+   "statement": "if k^2 n_k >= c on the measured window then the contribution beyond k_max is at least c (K - k_max) for every extension K: unbounded"
+  },
+  "cutoff_error_bound": {
+   "order0": null,
+   "order2": null
+  },
+  "bound_formula": "int_{k_max}^inf k^2 A k^-p dk = A k_max^{3-p}/(p-3) exists only for p > 3; here p ~ 2.1, so no finite bound exists",
+  "where_the_oscillatory_integral_is_not_used": "the alternative route int H e^{-2i int omega} dt needs ~k t_end/pi time samples; at k=64 that is hundreds per unit time, far beyond the record, so it is not used"
+ },
+ "part_D_conclusion": {
+  "producer_uv_converged": false,
+  "second_order_uv_converged": false,
+  "why_no_estimator_converges": "the UV tail does not respond to the adiabatic order (U8), follows the (H/2 omega)^2 production scaling (U9) and is tolerance independent (U10a/b): it is produced excitation, not a subtraction residue",
+  "meaning": "a^3 n_chi of a quantum field in an expanding background has a UV-divergent number density. The divergence is physical: no estimator can remove it, only a cutoff can bound it",
+  "producer_value_at_kmax64": 0.015266319994334579,
+  "second_order_value_at_kmax64": 0.013975160944066964,
+  "growth_per_octave_kmax32_to_64": 0.005983595919692799,
+  "missing_momentum_range": {
+   "tail_index": 2.1042719069603497,
+   "certified_lower_bound": {
+    "c_min_k2_n": 6.876795017389758e-05,
+    "window": [
+     32.0,
+     64.0
+    ],
+    "bound_at_K": {
+     "128": 0.004401148811129445,
+     "256": 0.013203446433388336
+    },
+    "statement": "if k^2 n_k >= c on the measured window then the contribution beyond k_max is at least c (K - k_max) for every extension K: unbounded"
+   },
+   "window_truncation_kmax4_to_64": 0.0080225563412772
+  },
+  "minimum_grid_estimate": {
+   "answer": "no finite cutoff satisfies the 2 % criterion",
+   "evidence": "doubling 32 -> 64 still moves a^3 n by 5.984e-03 and the certified bound is unbounded in K",
+   "cost_of_one_more_octave": {
+    "k_max": 128.0,
+    "modes": 2561,
+    "wall_s_estimate": 37.1
+   }
+  },
+  "recommendation": [
+   "quote a^3 n_chi(k_max) with the cutoff attached, never as a bare number",
+   "carry the energy budget through the G6->G8 bridge as well as the number, because Omega_chi h^2 inherits this systematic through Y_chi",
+   "if a converged number is required, it must come from a renormalised observable, which needs analytic (not finite-difference) adiabatic coefficients to order 4 - registered work D2-new"
+  ],
+  "producer_relic_status": "PROVISIONAL",
+  "gate6": "NOT MET"
+ },
+ "checks": {
+  "U1_audit_integrator_replicates_producer": {
+   "pass": true,
+   "detail": {
+    "producer_a3n_order0": 0.01514384508205597,
+    "audit_a3n_order0": 0.015143845082056063,
+    "audit_a3n_order0_reformulated": 0.015143845082056061,
+    "rel_difference": 6.185685814611452e-15,
+    "reformulation_rel_difference": 6.071136077303833e-15,
+    "producer_wronskian": 1.3154195033227012e-07
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "U2_estimator_reproduces_analytic_vacuum_and_bogoliubov": {
+   "pass": true,
+   "detail": {
+    "vacuum_max_abs_n": 2.220446049250313e-16,
+    "injected_beta_expected": 0.15861429730042867,
+    "injected_beta_measured_max": 0.1586142973004292,
+    "injected_beta_spread": 8.881784197001252e-16,
+    "note": "estimator algebra tests; the identity-residual test is done on the widest ladder point (k_max = 64), where the UV window is genuinely adiabatic",
+    "identity_residual_order0": 4.657012302025368e-06,
+    "identity_residual_order2": 1.0630298900563283e-08,
+    "identity_residual_rejected_form": 6.6558021387698214e-06,
+    "identity_improvement_factor": 438.08855664242896,
+    "identity_window": "UV window k >= 0.5 k_max on the k_max = 64 ladder point"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "U3_accepted_adiabatic_form_reduces_the_identity_residual": {
+   "pass": true,
+   "detail": {
+    "improvement": 438.08855664242896,
+    "residual_order0": 4.657012302025368e-06,
+    "residual_order2": 1.0630298900563283e-08,
+    "residual_rejected_form": 6.6558021387698214e-06,
+    "reading": "the second-order form used here is verified by its residual; the form the v2.0 probe used does not reduce the residual at all"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "U4_grid_refinement_converges": {
+   "pass": true,
+   "detail": {
+    "order0": [
+     {
+      "from": 0.19875000000000004,
+      "to": 0.099375,
+      "rel_change": 0.002786062934902281
+     },
+     {
+      "from": 0.099375,
+      "to": 0.05,
+      "rel_change": 0.0006897464142837003
+     },
+     {
+      "from": 0.05,
+      "to": 0.02500000000000001,
+      "rel_change": 0.0001750128299681866
+     }
+    ],
+    "order2": [
+     {
+      "from": 0.19875000000000004,
+      "to": 0.099375,
+      "rel_change": 0.0027040190615532055
+     },
+     {
+      "from": 0.099375,
+      "to": 0.05,
+      "rel_change": 0.0006689430756407924
+     },
+     {
+      "from": 0.05,
+      "to": 0.02500000000000001,
+      "rel_change": 0.0001697037554303217
+     }
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "U5_cutoff_convergence_of_the_producer_estimator": {
+   "pass": false,
+   "detail": {
+    "sequence": [
+     {
+      "from": 2.0,
+      "to": 4.0,
+      "rel_change": 0.08583000194559388
+     },
+     {
+      "from": 4.0,
+      "to": 8.0,
+      "rel_change": 0.0001361751913042406
+     },
+     {
+      "from": 8.0,
+      "to": 16.0,
+      "rel_change": 0.0004389897560824232
+     },
+     {
+      "from": 16.0,
+      "to": 32.0,
+      "rel_change": 0.0017489080387710332
+     },
+     {
+      "from": 32.0,
+      "to": 64.0,
+      "rel_change": 0.005983595919692799
+     }
+    ],
+    "threshold": 0.02
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "U6_cutoff_convergence_of_the_second_order_estimator": {
+   "pass": false,
+   "detail": {
+    "sequence": [
+     {
+      "from": 2.0,
+      "to": 4.0,
+      "rel_change": 0.09356869622825252
+     },
+     {
+      "from": 4.0,
+      "to": 8.0,
+      "rel_change": 0.00015541823666010847
+     },
+     {
+      "from": 8.0,
+      "to": 16.0,
+      "rel_change": 0.0005497101385988932
+     },
+     {
+      "from": 16.0,
+      "to": 32.0,
+      "rel_change": 0.001736163438808504
+     },
+     {
+      "from": 32.0,
+      "to": 64.0,
+      "rel_change": 0.0057620211422228255
+     }
+    ],
+    "threshold": 0.02
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "U7_tail_is_non_integrable": {
+   "pass": true,
+   "detail": {
+    "tail_index": {
+     "order0": 2.1042719069603497,
+     "order2": 2.1042621169658813
+    }
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "U8_tail_index_is_estimator_independent": {
+   "pass": true,
+   "detail": {
+    "tail_index": {
+     "order0": 2.1042719069603497,
+     "order2": 2.1042621169658813
+    },
+    "change": 9.789994468434315e-06,
+    "reading": "a subtraction residue would move with the adiabatic order; this does not"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "U9_tail_follows_the_production_scaling": {
+   "pass": true,
+   "detail": {
+    "n_omega2_over_Hhalf2_min": 0.2564820565441407,
+    "n_omega2_over_Hhalf2_max": 0.2870913922608095,
+    "constant_within_factor_2": true,
+    "reading": "n_k omega^2/(H/2)^2 = const in the UV window means the occupation is genuine gravitational particle production"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "U10a_integral_is_tolerance_independent": {
+   "pass": true,
+   "detail": {
+    "spread": 5.190866753994017e-07,
+    "threshold": 1e-05,
+    "rows": [
+     {
+      "rtol": 1e-08,
+      "atol": 1e-10,
+      "a3n_order0": 0.015141782866054932,
+      "a3n_order2": 0.013862887651318915,
+      "n_k_tail": 4.654929914971184e-06,
+      "tail_index": 4.619483118102,
+      "tail_amplitude": 0.054109581661352914
+     },
+     {
+      "rtol": 1e-10,
+      "atol": 1e-13,
+      "a3n_order0": 0.01514179072595674,
+      "a3n_order2": 0.013862895197800417,
+      "n_k_tail": 4.6978408574371855e-06,
+      "tail_index": 4.611183052284788,
+      "tail_amplitude": 0.05338654500595117
+     },
+     {
+      "rtol": 1e-12,
+      "atol": 1e-15,
+      "a3n_order0": 0.015141790724296722,
+      "a3n_order2": 0.013862895199345845,
+      "n_k_tail": 4.697921516805259e-06,
+      "tail_index": 4.611174847405701,
+      "tail_amplitude": 0.053385776207265395
+     }
+    ]
+   },
+   "independence_class": "SIMC"
+  },
+  "U10b_tail_index_is_tolerance_independent": {
+   "pass": true,
+   "detail": {
+    "spread": 0.008308270696298692
+   },
+   "independence_class": "SIMC"
+  },
+  "U10c_tail_amplitude_numerical_uncertainty": {
+   "pass": true,
+   "detail": {
+    "amplitude_spread": 0.013376659583463154,
+    "reading": "diagnostic: at the producer's rtol the tail amplitude carries this much numerical uncertainty, so the tail index is quoted, not the amplitude"
+   },
+   "independence_class": "SIMC"
+  },
+  "U11_missing_contribution_is_unbounded": {
+   "pass": true,
+   "detail": {
+    "c_min_k2_n": 6.876795017389758e-05,
+    "window": [
+     32.0,
+     64.0
+    ],
+    "bound_at_K": {
+     "128": 0.004401148811129445,
+     "256": 0.013203446433388336
+    },
+    "statement": "if k^2 n_k >= c on the measured window then the contribution beyond k_max is at least c (K - k_max) for every extension K: unbounded"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "U12_ir_edge_benign": {
+   "pass": true,
+   "detail": {
+    "order0": [
+     {
+      "from": 0.02,
+      "to": 0.05,
+      "rel_change": 0.0005779518758704128
+     },
+     {
+      "from": 0.05,
+      "to": 0.1,
+      "rel_change": 0.0034864413062699858
+     }
+    ],
+    "threshold": 0.01
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "U13_wronskian_and_positivity": {
+   "pass": true,
+   "detail": {
+    "wronskian_max": 8.598198764087073e-08,
+    "min_n_order0": 1.686562467462238e-08
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "U14_estimator_choice_does_not_move_the_tail": {
+   "pass": true,
+   "detail": {
+    "a3n_order0": 0.015266319994334579,
+    "a3n_order2": 0.013975160944066964,
+    "rel_difference": 0.08457565744375668,
+    "tail_index_order0": 2.1042719069603497,
+    "tail_index_order2": 2.1042621169658813,
+    "reading": "the two estimators differ in the soft (physical) region and agree in the UV tail where the tail index is identical"
+   },
+   "independence_class": "SAME_IMPL"
+  }
+ },
+ "checks_semantics": {
+  "certification_prefixes": [
+   "U1",
+   "U10a",
+   "U10b",
+   "U11",
+   "U12",
+   "U13",
+   "U14",
+   "U2",
+   "U3",
+   "U4",
+   "U7",
+   "U8",
+   "U9"
+  ],
+  "findings": {
+   "U5": "the producer's cutoff ladder does not converge - the result",
+   "U6": "neither does the second-order estimator - the result",
+   "U10c": "quantifies the tail's numerical uncertainty"
+  }
+ },
+ "certification_all_pass": true,
+ "all_checks_pass": false,
+ "verdict": {
+  "status": "PROVISIONAL",
+  "gate6": "NOT MET (unchanged)",
+  "gate6_reason": "the production number is band-limited by construction; the missing range is now bounded, not estimated",
+  "physical_reading": "UV convergence of a^3 n_chi is impossible, not merely unachieved"
+ },
+ "raw_evidence": {
+  "json": "validation/v2.1_uv_solver_reconciliation/raw/g6_uv_closure_raw.json",
+  "spectra": "validation/v2.1_uv_solver_reconciliation/raw/g6_uv_closure_spectra.npz"
+ },
+ "evidence_sha256": {
+  "raw_json": "06e3fdcc4547572a5f3de8c35b2b6d3f8ed20c2150de4da7b4af8b0076c9208d",
+  "own_hash_note": "own SHA256 is in SHA256_MANIFEST_v2.1.txt"
+ }
+}

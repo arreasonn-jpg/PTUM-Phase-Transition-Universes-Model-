@@ -1,0 +1,57 @@
+{
+  "answers": {
+    "aktarim_miktari_hesaplanabiliyor_mu": "Klasik homojen kesitte EVET: B icin eta = -2.475e-11, A icin -2.162e-11 (isaretli); mutlak degerler 6.797e-11 / 2.878e-11. Kuantum seed ve psi->SM akisi icin HAYIR (kanonik girdi yok).",
+    "kaynak_terimi_hangi_enerji_tanimi_altinda_gecerli": "rho_psi^B = psi_dot^2/2 + m_eff^2(Phi) psi^2/2 + lambda_psi psi^4/4 (etkin kutle bolusturmesi). Ayrilabilir bolusturmede psi kaynagi -2c Phi^2 psi psi_dot'tur.",
+    "phi_den_psi_yonu_kanonik_olarak_destekleniyor_mu": "HAYIR. Kanonik yokusta Q_Phi>0 ve Q_psi^B<0'dir (psi -> Phi). Ayrica yon iddiasi konvansiyona baglidir: |psi_init| ~ 200 psi_0 kontrolunde A ve B ZIT isaret verir.",
+    "q57_energy_transfer_derivation_dogrulandi_mi": "EVET, ama kosullu: ifade konvansiyon B'de psi sektorunun kaynagi olarak cebirsel olarak dogrudur ve kovaryant tanimla tutarlidir. Konvansiyon belirtilmeden 'enerji aktarimi' olarak sunulamaz.",
+    "q58_icin_yeterli_matematiksel_temel_var_mi": "Kismen: enerji muhasebesi ve isaret kurallari artik konvansiyon-bagimliligi ile birlikte kesin. Ancak Q58'in sorusu (kuantum seed genligi) bu denetimin kapsami disindadir; Q58 baslatilmadi ve bu paket onu baslatmaz.",
+    "qfa_sonucu_degisiyor_mu": "HAYIR. QFA_RESULT_UNCHANGED ; damping, dogal IC ve yuksek olcekli tarama aynen korunur."
+  },
+  "labels_not_used": [
+    {
+      "label": "Q57_DECISION_SUPERSEDED",
+      "why_not": "Q57'nin birincil karari (kanal var, yetersiz) degismedi; yalnizca konvansiyon kosulu eklendi"
+    },
+    {
+      "label": "TRANSFER_AMOUNT_UNKNOWN",
+      "why_not": "klasik homojen kesitte her iki konvansiyon icin hesaplandi"
+    }
+  ],
+  "module": "S9 research decision",
+  "next_single_task": "Q58-QUANTUM_SEED_AMPLITUDE_FROM_LINEAR_WATERFALL_MODES (bu pakette BASLATILMADI)",
+  "not_claimed": [
+    "kuartik etkinlesme",
+    "yeni aktarim mekanizmasi",
+    "QFA kararinin degistigi",
+    "Q58'in baslatildigi"
+  ],
+  "primary_decision": {
+    "basis": [
+      "Q_psi^0 = +2c Phi psi^2 Phi_dot = -Q_Phi^0 yalnizca konvansiyon B'de gecerlidir.",
+      "Konvansiyon A'da Q_psi^A = -2c Phi^2 psi psi_dot ve Q_psi^B - Q_psi^A = dU/dt.",
+      "Iki konvansiyon ayni toplam enerji ve basinci verir; toplam korunum bozulmaz.",
+      "Q_Phi kaynagi konvansiyondan bagimsizdir: -dU/dPhi Phi_dot."
+    ],
+    "is_canonical_result": true,
+    "label": "Q57_TRANSFER_TERM_VERIFIED_UNDER_EFFECTIVE_MASS_SPLIT",
+    "scope": "homojen klasik iki-alan kesiti; enerji bolusturme denetimi"
+  },
+  "q57_decision_retained": "CANONICAL_TRANSFER_EXISTS_BUT_INSUFFICIENT",
+  "q57_decision_unchanged": true,
+  "schema": "ptum.q571/v1.0",
+  "scope_warning": "Sonuclar homojen klasik iki-alan kesiti icindir; inhomojen/kuantum dinamik ve SM reheating yapilmamistir, 'tum parametre uzayinda' genellenemez.",
+  "secondary_limitations": [
+    {
+      "label": "CONVENTION_DEPENDENT_ENERGY_SPLIT",
+      "scope": "psi sektor kaynagi ve verim tanimi"
+    },
+    {
+      "label": "DIRECTION_NOT_CONVENTION_INDEPENDENT",
+      "scope": "buyuk seed kontrollerinde A ve B zit isaret verir"
+    },
+    {
+      "label": "QFA_RESULT_UNCHANGED",
+      "scope": "hareket denklemleri degismedi"
+    }
+  ]
+}

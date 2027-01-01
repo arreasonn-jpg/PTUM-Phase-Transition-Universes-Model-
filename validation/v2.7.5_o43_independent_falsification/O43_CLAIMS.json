@@ -1,0 +1,424 @@
+{
+ "schema": "ptum.o43.claims/v1.0",
+ "vocabulary": [
+  "MATHEMATICALLY_PROVEN",
+  "ANALYTICALLY_DERIVED",
+  "NUMERICALLY_REPRODUCED",
+  "CONDITIONALLY_SUPPORTED",
+  "UNRESOLVED",
+  "RETRACTED"
+ ],
+ "claims": [
+  {
+   "id": "A1",
+   "claim": "the O(q²) parametric correction is μ₂ = −1/(4A(1+A²))",
+   "equation": "x'' + (a − 2q cos2z)x = 0, a = −A²; x = e^{(A+q²σ)z}P(z)",
+   "assumptions": [
+    "periodic P and an undamped equation",
+    "the O(q⁴) term is not computed here: this is an asymptotic statement"
+   ],
+   "validity_region": "η = q²/(4A²(1+A²)) ≪ 1 for the correction to be small; the O(q⁴) remainder is what fails first, at η ≈ 0.06 the measured error is already 3 %",
+   "independent_derivation": "A1 Floquet representation; A2 Hill/Fourier determinant; A3 adiabatic average",
+   "numerical_method": "rescaled step-product monodromy, |tr M|/2 → μ; coefficient fitted in q",
+   "counterexample_or_failure": "none in the stated region; the coefficient is exact to O(q⁴)",
+   "evidence_limit": "an asymptotic statement about the undamped Mathieu equation, not about energy",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "id": "A2",
+   "claim": "inside the perturbative regime the modulation reduces the growth rate",
+   "equation": "μ − A = −q²/(4A(1+A²)) + O(q⁴)",
+   "assumptions": [
+    "η ≪ 1",
+    "A > 0"
+   ],
+   "validity_region": "same as A1: no statement is made about the sign of the Δμ at larger q",
+   "independent_derivation": "sign of the O(q²) coefficient (A1)",
+   "numerical_method": "coefficient table, 12 points, max deviation checked",
+   "counterexample_or_failure": "the sign statement is first-order in q²; it says nothing beyond",
+   "evidence_limit": "does not extend to strong modulation",
+   "label": "CONDITIONALLY_SUPPORTED"
+  },
+  {
+   "id": "A3",
+   "claim": "parametric modulation can never pump the growth (universal)",
+   "equation": "μ(A, q) ≤ A for all q",
+   "assumptions": [
+    "none stated in O4.2 — this was the universal reading of A2"
+   ],
+   "validity_region": "false outside q/(1+A²) ≪ 1",
+   "independent_derivation": "not possible: the claim is false",
+   "numerical_method": "monodromy at (A, q) = (1, 5), (0.1, 1), (2, 20): μ/A > 1 in all three",
+   "counterexample_or_failure": "μ(1, 5) = 1.522 > 1; μ(0.1, 1) = 0.270 > 0.1",
+   "evidence_limit": "RETRACTED: O4.2 must not be read as a global no-pumping theorem",
+   "label": "RETRACTED"
+  },
+  {
+   "id": "A4",
+   "claim": "the grid violates q/A ≤ 0.5, so the 6 % figure is uncontrolled extrapolation",
+   "equation": "u = q·sup|p₁| = q/(2√(1+A²)),   η = q²/(4A²(1+A²)),   O4.2 used q/A",
+   "assumptions": [
+    "p₁ = (−cos 2z + A sin 2z)/(2(1+A²)) is the O(q) Floquet amplitude"
+   ],
+   "validity_region": "grid-wide (all 15 geometries)",
+   "independent_derivation": "sup norm and RMS of p₁ derived symbolically; η is the size of the exponent correction relative to A",
+   "numerical_method": "exact μ on the 15 geometries; error does not decay as q/A → 0.5 is enforced",
+   "counterexample_or_failure": "q/A is not the uniformity parameter: u ≈ 0.245·A, which is ≫ 1 already at A = 10",
+   "evidence_limit": "RETRACTED as stated: q/A is neither the right parameter nor the reason the number is uncontrolled. The grid fails the uniformity condition u ≪ 1 badly, yet η ≈ 0.06 keeps the exponent correction small, so the closed form is accurate to a few per cent by an accident of averaging — not because a small parameter is under control",
+   "label": "RETRACTED"
+  },
+  {
+   "id": "A5",
+   "claim": "on the P01 grid the modulation never pumps (μ < A row by row)",
+   "equation": "μ_exact(row) vs A = √|a|",
+   "assumptions": [
+    "the (a, q) reduction of the perturbation equation, H → 0"
+   ],
+   "validity_region": "13 of 15 geometries by two or three independent numerical routes; 2 geometries (A = 1.74e5, 5.50e6) only by the adiabatic limit",
+   "independent_derivation": "Riccati (N2), step-product monodromy (N1) and fundamental-matrix ODE (N3)",
+   "numerical_method": "routes agree to 1e-6 relative where two or more are available",
+   "counterexample_or_failure": "would be a row with μ ≥ A; the largest measured is μ/A = 0.999983 at A = 0.0174",
+   "evidence_limit": "numerical and row-by-row. It is NOT a theorem: the same computation finds μ/A = 1.52 at (A, q) = (1, 5), so the no-pumping statement belongs to the grid, not to the equation",
+   "label": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "id": "A6",
+   "claim": "for a < 0 the Mathieu equation is always unstable (the O4.2 working assumption)",
+   "equation": "|tr M|/2 > 1 for a < 0",
+   "assumptions": [
+    "none stated in O4.2"
+   ],
+   "validity_region": "true only inside the Sturm strip |a| ≥ 2|q|",
+   "independent_derivation": "not possible: the claim is false",
+   "numerical_method": "stability scan at a = −0.09 and a = −0.25 with two routes (N1, N3)",
+   "counterexample_or_failure": "a = −0.09 is stable for q ∈ [0.45, 0.80]; a = −0.25 is stable for q ∈ [0.80, 1.00]; the exponent is also non-monotone in q (a = −1: μ(1) = 0.844, μ(1.5) = 0.369, μ(2) = 0.755)",
+   "evidence_limit": "RETRACTED: 'a < 0 ⇒ unstable' holds only while q ≤ |a|/2. The grid sits at q = 0.981·|a|/2, i.e. just inside that strip, which is why every grid row happens to be unstable",
+   "label": "RETRACTED"
+  },
+  {
+   "id": "B1",
+   "claim": "Q = ½(dm_eff²/dt)ψ²",
+   "equation": "ψ row × ψ̇ + Φ row × Φ̇",
+   "assumptions": [
+    "homogeneous fields",
+    "k = 0 truncation",
+    "Einstein gravity with H² = ρ/3M²"
+   ],
+   "validity_region": "exact within the truncation",
+   "independent_derivation": "Euler–Lagrange from the action, then symbolic elimination of ψ̈",
+   "numerical_method": "finite-difference dm_eff²/dt against the closed form at three states",
+   "counterexample_or_failure": "a non-zero residual in the symbolic identity",
+   "evidence_limit": "a statement about two classical homogeneous fluids",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "id": "B2",
+   "claim": "sector continuity and total conservation",
+   "equation": "dρ_ψ/dt + 3H(ρ_ψ+p_ψ) = +Q, dρ_Φ/dt + 3H(ρ_Φ+p_Φ) = −Q",
+   "assumptions": [
+    "same as B1"
+   ],
+   "validity_region": "exact",
+   "independent_derivation": "symbolic",
+   "numerical_method": "finite-difference residual with this module's own functions",
+   "counterexample_or_failure": "non-zero total residual",
+   "evidence_limit": "no statement about particle number or entropy",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "id": "B3",
+   "claim": "the minimum-subtracted convention transfers Q − dV_min/dΦ·Φ̇",
+   "equation": "ρ_exc = ρ_raw − V_min, p_exc = p_raw + V_min",
+   "assumptions": [
+    "V_min = −|m_eff|⁴/(4λ_ψ) is Φ-only"
+   ],
+   "validity_region": "exact",
+   "independent_derivation": "∂V_exc/∂t at fixed ψ; and the shift identity",
+   "numerical_method": "both routes compared symbolically",
+   "counterexample_or_failure": "the two routes disagreeing",
+   "evidence_limit": "bookkeeping only; the total is unchanged",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "id": "B4",
+   "claim": "raw and subtracted ψ conventions are physically equivalent",
+   "equation": "V_ψ → V_ψ − V_min(Φ), V_eff → V_eff + V_min(Φ)",
+   "assumptions": [
+    "the shift is ψ-independent"
+   ],
+   "validity_region": "exact",
+   "independent_derivation": "the ψ row is unchanged because ∂V_min/∂ψ = 0; the Φ row changes by a total derivative of the same potential",
+   "numerical_method": "not needed (algebraic)",
+   "counterexample_or_failure": "the ψ row changing under the shift",
+   "evidence_limit": "equivalent for the dynamics, NOT for w: w_raw ≠ w_exc",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "id": "B5",
+   "claim": "while the well deepens the excitation energy rises",
+   "equation": "Q_exc = ½(dm_eff²/dt)(ψ² − ψ_min²)",
+   "assumptions": [
+    "the sentence was stated unconditionally in O4.2 §3"
+   ],
+   "validity_region": "holds only while |ψ| < ψ_min; above the bottom the excitation *loses* energy to Φ",
+   "independent_derivation": "Q_exc derived twice (shift identity and ∂V/∂t)",
+   "numerical_method": "sign table over |ψ|/ψ_min ∈ {0.25, 1, 2, 5}",
+   "counterexample_or_failure": "any state with |ψ| > ψ_min: Q_exc < 0 while the well deepens",
+   "evidence_limit": "RETRACTED as an unconditional statement; replaced by the closed form",
+   "label": "RETRACTED"
+  },
+  {
+   "id": "C1",
+   "claim": "G is an amplitude exponent and Δρ = ρ_δ(0)(e^{2G} − 1)",
+   "equation": "δψ ∝ e^G ⇒ ρ ∝ e^{2G}",
+   "assumptions": [
+    "linear regime"
+   ],
+   "validity_region": "until |δψ| ~ ψ_min",
+   "independent_derivation": "definition of G in the mode amplitude",
+   "numerical_method": "not needed",
+   "counterexample_or_failure": "none",
+   "evidence_limit": "no seed ⇒ no energy, whatever G is",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "id": "C2",
+   "claim": "the upper bound cannot prove sufficiency",
+   "equation": "G ≤ G_upper",
+   "assumptions": [
+    "—"
+   ],
+   "validity_region": "logic",
+   "independent_derivation": "a one-line order-theoretic argument",
+   "numerical_method": "not applicable",
+   "counterexample_or_failure": "—",
+   "evidence_limit": "none",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "id": "C3",
+   "claim": "G_lower ≤ G ≤ G_upper with G_lower the sufficiency certificate",
+   "equation": "G = ∫γ(|m_eff²(t)|)dt, γ monotone in |m_eff²|",
+   "assumptions": [
+    "|Φ| ≤ A_Φ throughout",
+    "m_eff² < 0 throughout",
+    "Φ conserves its own energy"
+   ],
+   "validity_region": "windows where (i)–(iii) hold",
+   "independent_derivation": "monotonicity of γ proved symbolically; bounds from the endpoints of |m_eff²|",
+   "numerical_method": "classification recomputed row by row",
+   "counterexample_or_failure": "the pre-registered initial condition puts Φ at (1+offset)Φ_c, so |Φ| > Φ_c for part of every half-cycle and the tachyon switches off there: the lower bound overstates the on-time",
+   "evidence_limit": "the bound is valid only for |Φ| < Φ_c at all times, which the campaign's own initial condition does not guarantee",
+   "label": "CONDITIONALLY_SUPPORTED"
+  },
+  {
+   "id": "C4",
+   "claim": "29 sufficient / 0 insufficient / 9 unresolved / 7 classically invalid",
+   "equation": "G_lower, G_upper, req = ln(ψ₀/(H/2π))",
+   "assumptions": [
+    "ρ_A = √(2V_c)/(m_ΦΦ_c) = 0.99516",
+    "H = H_potential",
+    "always-on tachyon"
+   ],
+   "validity_region": "the O4.2 definitions exactly",
+   "independent_derivation": "all quantities rebuilt from the action in this file",
+   "numerical_method": "row-by-row recomputation over the 45 grid points",
+   "counterexample_or_failure": "the counts change under other defensible choices (see classification_variants)",
+   "evidence_limit": "a classification result, not a property of the model",
+   "label": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "id": "C5",
+   "claim": "the Floquet reduction needs many periods; 27 of 45 windows hold less than one",
+   "equation": "N_periods = T·m_Φ/(2π)",
+   "assumptions": [
+    "periodic Φ with frequency m_Φ = √(2λ_φV0)/M_Pl"
+   ],
+   "validity_region": "all rows",
+   "independent_derivation": "own period count",
+   "numerical_method": "counted over the 45 rows",
+   "counterexample_or_failure": "—",
+   "evidence_limit": "where N_periods < 1 the Floquet exponent describes the infinite problem",
+   "label": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "id": "C6",
+   "claim": "m_eff² < 0 at all times on every grid row (instability is universal and permanent)",
+   "equation": "|Φ(t)| ≤ A_Φ < Φ_c",
+   "assumptions": [
+    "A_Φ = √(2V_c)/m_Φ (harmonic, zero kinetic energy at Φ_c)"
+   ],
+   "validity_region": "violated by the pre-registered start: A_Φ ≥ 1.010Φ_c for offset 0.01, ",
+   "independent_derivation": "energy conservation with the exact V_eff",
+   "numerical_method": "exact turning point from V(A_Φ) = E, E ≥ V(Φ₀)",
+   "counterexample_or_failure": "E ≥ V(1.01Φ_c) > V(Φ_c) ⇒ A_Φ > Φ_c ⇒ the stable branch is visited for 1 − duty of every half-cycle",
+   "evidence_limit": "RETRACTED as stated; the instability is intermittent with duty cycle ≈ 0.91 (offset 0.01) or ≈ 0.73 (offset 0.1)",
+   "label": "RETRACTED"
+  },
+  {
+   "id": "C7",
+   "claim": "29 of the 45 grid rows are proven sufficient for the growth requirement",
+   "equation": "G_lower = γ(|m_min|²)·T·duty ≥ ln(ψ₀/(H/2π))",
+   "assumptions": [
+    "A_Φ = 0.99516·Φ_c (a release-point amplitude)",
+    "m_eff² < 0 throughout the window (duty = 1)",
+    "H = √(V_c/(3M_Pl²))"
+   ],
+   "validity_region": "only under those three assumptions",
+   "independent_derivation": "γ monotone proved symbolically; every quantity rebuilt from the action",
+   "numerical_method": "the 45 rows recomputed from scratch: identical counts",
+   "counterexample_or_failure": "the pre-registered initial condition starts Φ at (1 + offset)Φ_c > Φ_c, so |Φ| crosses Φ_c every half-cycle, min|m_eff²| = 0 and G_lower = 0: the split becomes 0 / 0 / 38 / 7 (offset 0.01) or 35 / 0 / 3 / 7 (a 0.99 release-point amplitude with the tachyon kept on by hand)",
+   "evidence_limit": "CONDITIONALLY_SUPPORTED: the arithmetic is reproduced exactly, but '29 rows are proven sufficient' depends on an amplitude assumption that the campaign's own initial condition violates. It must not be transferred as physical evidence",
+   "label": "CONDITIONALLY_SUPPORTED"
+  },
+  {
+   "id": "D1",
+   "claim": "q = Q/2",
+   "equation": "q = ¼⟨s⁴⟩/(½|η|⟨s²⟩), Q = ⟨ψ⁴⟩/(ψ_min²⟨ψ²⟩)",
+   "assumptions": [
+    "λ_ψ cancels in ψ_min² = |m_eff²|/λ_ψ"
+   ],
+   "validity_region": "exact",
+   "independent_derivation": "algebra",
+   "numerical_method": "not needed",
+   "counterexample_or_failure": "—",
+   "evidence_limit": "a normalisation identity, not a physical statement",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "id": "D2",
+   "claim": "w = (Qy − 1)/(3Qy − 4y + 1)",
+   "equation": "w = p_exc/ρ_exc with the virial theorem 2⟨T⟩ = ⟨ψ∂V/∂ψ⟩",
+   "assumptions": [
+    "cycle-averaged, bounded, undamped orbit"
+   ],
+   "validity_region": "periodic orbit; not valid cycle-by-cycle with damping",
+   "independent_derivation": "symbolic, from the definitions",
+   "numerical_method": "published row reproduced",
+   "counterexample_or_failure": "a damped orbit, where the virial theorem carries a correction",
+   "evidence_limit": "the identity is a cycle-average statement",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "id": "D3",
+   "claim": "R = 1 − 1/Q",
+   "equation": "R = ⟨K⟩/(2⟨V4⟩)",
+   "assumptions": [
+    "same as D2",
+    "the code's virial ratio is ⟨K⟩/(2⟨V4⟩)"
+   ],
+   "validity_region": "cycle average",
+   "independent_derivation": "symbolic",
+   "numerical_method": "published rows: agreement to 4e-5 in the quartic row",
+   "counterexample_or_failure": "half-cycle sampling, where the virial theorem is not yet satisfied (Q ≈ 1 rows)",
+   "evidence_limit": "an identity given the virial theorem, not a measurement",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "id": "D4",
+   "claim": "T2 and T3 are not equivalent",
+   "equation": "T2 = f(Q,y), T3 = f(Q)",
+   "assumptions": [
+    "—"
+   ],
+   "validity_region": "all (Q,y)",
+   "independent_derivation": "closed forms Q*(y) = 10.2222 − 9.2222/y vs 10",
+   "numerical_method": "Q*(6.6357) = 8.832 reproduced",
+   "counterexample_or_failure": "they coincide only if Q*(y) = 10, which needs the single y = 41.5",
+   "evidence_limit": "—",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "id": "D5",
+   "claim": "T3 ⇒ T2 for y < 18.2 (nesting TRUE)",
+   "equation": "Q*(y) < 10  ⇔  y < 41.5",
+   "assumptions": [
+    "excitation convention"
+   ],
+   "validity_region": "y < 41.50, not 18.2",
+   "independent_derivation": "closed-form threshold",
+   "numerical_method": "root of Q*(y) = 10",
+   "counterexample_or_failure": "in the raw convention T2 is Q > 10.2222, so T3 never implies T2: the nesting verdict is convention-dependent",
+   "evidence_limit": "CORRECTED: the constant is 41.5, and the nesting claim holds only in the excitation convention",
+   "label": "CONDITIONALLY_SUPPORTED"
+  },
+  {
+   "id": "D6",
+   "claim": "the three criteria are not independent (one statistic)",
+   "equation": "T1, T3 depend on Q; T2 on (Q, y)",
+   "assumptions": [
+    "—"
+   ],
+   "validity_region": "all",
+   "independent_derivation": "each threshold reduces to an inequality in Q (plus y for T2)",
+   "numerical_method": "—",
+   "counterexample_or_failure": "—",
+   "evidence_limit": "two thresholds plus one hidden argument, not three independent tests",
+   "label": "MATHEMATICALLY_PROVEN"
+  },
+  {
+   "id": "D7",
+   "claim": "y ∈ [1, ∞), Qy ≥ 1, and w_exc is singular on a known locus",
+   "equation": "Cauchy–Schwarz on ⟨ψ⁴⟩ vs ⟨ψ²⟩²",
+   "assumptions": [
+    "bounded orbit about the minimum"
+   ],
+   "validity_region": "all physical orbits",
+   "independent_derivation": "inequalities",
+   "numerical_method": "—",
+   "counterexample_or_failure": "an orbit with ⟨ψ²⟩ < ψ_min² (not possible about the minimum)",
+   "evidence_limit": "the degenerate point (1,1) makes w formally 0/0",
+   "label": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "id": "D8",
+   "claim": "T2 is equivalent to the single inequality Q > Q*(y)",
+   "equation": "|w_exc − 1/3| < 0.05,  w_exc = (Qy − 1)/(3Qy − 4y + 1)",
+   "assumptions": [
+    "the denominator does not vanish on the solution set"
+   ],
+   "validity_region": "false on the strip 1 ≤ Q < 4/3",
+   "independent_derivation": "the pole locus solved from the denominator",
+   "numerical_method": "pole table (Q, y = 1/(4 − 3Q)) for Q = 1.00 … 1.30",
+   "counterexample_or_failure": "Q = 1.1, y = 1.4286 gives Qy = 1.571 ≥ 1 (allowed) and a vanishing denominator with a non-zero numerator: w_exc diverges, so the 'Q > Q*' reading of T2 fails well below Q*",
+   "evidence_limit": "CONDITIONALLY_SUPPORTED: the closed-form Q*(y) is exact where the denominator is bounded, and T2 has to be stated piecewise",
+   "label": "CONDITIONALLY_SUPPORTED"
+  },
+  {
+   "id": "E1",
+   "claim": "Φ_c is the ε_H = 1 endpoint of the single-field trajectory",
+   "equation": "ε_H(Φ) = (M²/2)(V'/V)²",
+   "assumptions": [
+    "single-field slow roll, ψ = 0"
+   ],
+   "validity_region": "—",
+   "independent_derivation": "direct evaluation of ε_H",
+   "numerical_method": "ε_H(Φ_c) = 2.02 (code convention) or 2.04 (pre-registration text)",
+   "counterexample_or_failure": "neither convention returns 1 at Φ_c",
+   "evidence_limit": "UNRESOLVED: Φ_c must be treated as an independent parameter",
+   "label": "UNRESOLVED"
+  },
+  {
+   "id": "E2",
+   "claim": "the pre-registration text and the code use the same V_eff",
+   "equation": "code: exp(−λΦ²/M²)   vs   text: exp(−λΦ²/(2M²))",
+   "assumptions": [
+    "—"
+   ],
+   "validity_region": "—",
+   "independent_derivation": "verbatim comparison of the two statements on record",
+   "numerical_method": "the two potentials differ by a factor 2 in the exponent: with λ_φ(Φ_c/M_Pl)² = 0.019453 the code has V_c = 1.9265e56 GeV⁴ and the text 9.6793e55 GeV⁴, a ratio of 1.9903",
+   "counterexample_or_failure": "V_eff(Φ_c) differs by 99 %, and H(Φ_c) by 41 % (3.291e9 vs 2.333e9 GeV); every growth bound is linear in H",
+   "evidence_limit": "UNRESOLVED: a documentation inconsistency in the frozen record; not repaired here",
+   "label": "UNRESOLVED"
+  }
+ ],
+ "label_counts": {
+  "MATHEMATICALLY_PROVEN": 12,
+  "ANALYTICALLY_DERIVED": 1,
+  "NUMERICALLY_REPRODUCED": 3,
+  "CONDITIONALLY_SUPPORTED": 5,
+  "UNRESOLVED": 2,
+  "RETRACTED": 5
+ }
+}

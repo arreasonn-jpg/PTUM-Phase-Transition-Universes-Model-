@@ -1,0 +1,119 @@
+{
+  "anchors_ok": true,
+  "components": [
+    {
+      "basis": "tamamlandi",
+      "component": "provenans (7 manifest + tex hash)",
+      "score": 1.0,
+      "weight": 0.05
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "kaynak haritasi + yokluk taramasi",
+      "score": 1.0,
+      "weight": 0.05
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "operator denetimi (boyut, gauge, Lorentz, kirallik)",
+      "score": 1.0,
+      "weight": 0.09
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "Dirac cebiri motoru ve ozdeslikler",
+      "score": 1.0,
+      "weight": 0.1
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "kirallik-kutle yapisi testleri",
+      "score": 1.0,
+      "weight": 0.06
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "diyagram sayimi (bacak/dongu muhasebesi)",
+      "score": 1.0,
+      "weight": 0.09
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "16 kirallik duzeninin iz hesabi",
+      "score": 1.0,
+      "weight": 0.12
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "integral kutup yapisi ve UV/IR ayrimi",
+      "score": 1.0,
+      "weight": 0.08
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "genlik montaji (grup faktorleri, flavour)",
+      "score": 1.0,
+      "weight": 0.08
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "karsiterim ve Z/gamma konvansiyonu",
+      "score": 1.0,
+      "weight": 0.05
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "kanonik/benchmark ayrimi ve varsayim defteri",
+      "score": 1.0,
+      "weight": 0.07
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "EOM/matching/vev ayrimi",
+      "score": 1.0,
+      "weight": 0.04
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "sayisal kontroller",
+      "score": 1.0,
+      "weight": 0.05
+    },
+    {
+      "basis": "tamamlandi",
+      "component": "iddia defteri",
+      "score": 1.0,
+      "weight": 0.03
+    },
+    {
+      "basis": "kapsam disi / kanonik girdi yok",
+      "component": "KANONIK PTUM Z/gamma/beta hesabi",
+      "score": 0.0,
+      "weight": 0.03
+    },
+    {
+      "basis": "kapsam disi / kanonik girdi yok",
+      "component": "iki-ilmek ve uzeri kanallar",
+      "score": 0.0,
+      "weight": 0.01
+    }
+  ],
+  "definition": "Muhendislik/numerik olgunluk = agirlikli bilesen skorlari. Fiziksel tamamlanma AYRI raporlanir.",
+  "engineering_maturity_pct": 96.0,
+  "evidence_gaps": [
+    "C_d ve Y_d degerleri",
+    "Lambda ve mu",
+    "alan Z'leri",
+    "CP(psi)",
+    "iki-ilmek kanallari",
+    "esik eslesmesi",
+    "ADM konvansiyonunun kanonik tanimi"
+  ],
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "n_anchors": 23,
+  "physics_completion_benchmark_note": "Benchmark hattinda bir UV kutbu hesaplandi, ama bu PTUM'un katsayisi DEGILDIR; kanonik fiziksel tamamlanma bu nedenle %0.0 kalir.",
+  "physics_completion_canonical_pct": 0.0,
+  "schema": "ptum.q53/v1.0",
+  "warning": "Yuzde, KANONIK PTUM katsayisinin HESAPLANMADIGINI gizlemez: fiziksel tamamlanma %0.0'dir. Benchmark kutbu PTUM sonucu degildir.",
+  "weight_sum": 1.0
+}

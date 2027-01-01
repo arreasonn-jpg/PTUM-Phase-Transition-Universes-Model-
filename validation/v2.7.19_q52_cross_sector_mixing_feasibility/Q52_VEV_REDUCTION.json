@@ -1,0 +1,53 @@
+{
+ "dim4_note": "3 tur (d,u,e) x {skaler (c^S), pseudoskalar (c^P)} = 6 dim-4 yapi",
+ "dim4_structures": 6,
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "n_objects": 4,
+ "objects": [
+  {
+   "dimension": 5,
+   "expression": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "id": "V1",
+   "is_uv_mixing": false,
+   "name": "simetri kirilmasi oncesi dim-5 tanim",
+   "note": "gauge-invariant, psi'de tek, tam tanim.",
+   "source": "main.tex:2149-2155",
+   "status": "CANONICAL"
+  },
+  {
+   "dimension": 4,
+   "expression": "\\psi\\bar f (y^S_{\\psi f} + i y^P_{\\psi f}\\gamma_5) f",
+   "id": "V2",
+   "is_uv_mixing": false,
+   "name": "Higgs vev'i sonrasi etkin dim-4 etkilesim",
+   "note": "y^S=c^S v/(sqrt2 Lambda), y^P=c^P v/(sqrt2 Lambda). Bu bir VEV indirgemesidir; UV karisim matrisi DEGILDIR.",
+   "source": "main.tex:2160-2173",
+   "status": "CANONICAL"
+  },
+  {
+   "dimension": 5,
+   "expression": "O_i^{\\rm bare}=Z_{ij}O_j^{\\rm ren},\\ \\gamma=Z^{-1}\\mu dZ/d\\mu",
+   "id": "V3",
+   "is_uv_mixing": true,
+   "name": "EFT bazinda gercek UV karisim",
+   "note": "UV karisim yalnizca Z/gamma uzerinden tanimlanir. Hicbir eleman hesaplanmadi; vev indirgemesi burada KANIT olarak KULLANILAMAZ.",
+   "source": "Q49/Q51 konvansiyonlari",
+   "status": "NOT_COMPUTED"
+  },
+  {
+   "dimension": 4,
+   "expression": "\\mathcal L_{\\rm eff}(\\mu\\sim v)\\ \\text{ile eslesme}",
+   "id": "V4",
+   "is_uv_mixing": false,
+   "name": "dusuk enerjili etkin etkilesim ve esik duzeltmesi",
+   "note": "Esik eslestirmesi ve finite matching kosullari metinde SECILMEMIS; hesaplanmadi.",
+   "source": "main.tex:5853-5857 (EFT girdileri secilmemis)",
+   "status": "NOT_COMPUTED"
+  }
+ ],
+ "physical_consequence": "Dusuk enerjide psi fbar f etkilesimi gozlenebilir; ancak bu, UV'de Z matrisinin capraz girisi oldugu anlamina GELMEZ.",
+ "purpose": "Vev indirgemesinin dort ayri nesne olarak ayrilmasi: dim-5 tanim, vev sonrasi dim-4 etkin etkilesim, UV karisim, dusuk enerji eslestirmesi.",
+ "schema": "ptum.q52/v1.0",
+ "separation_statement": "Vev indirgemesi UV renormalizasyonunda operator karisimi KANITI olarak kullanilmadi. Dim-4 sektorun dim-5 operatorlerle karisimi AYRI bir hesap gerektirir ve yapilmadi.",
+ "vev_used_as_uv_mixing_proof": false
+}

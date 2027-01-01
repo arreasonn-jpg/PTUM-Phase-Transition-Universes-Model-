@@ -1,0 +1,89 @@
+{
+  "analitik_turevler": "dogru: dV/dlam = phi^4/24 + M2 phi^2(2lg+1/2)/(64pi^2), dV/dm2 = phi^2/2 + M2(4lg+1)/(64pi^2), mu dV/dmu = -2M2^2/(64pi^2)",
+  "dal": "C_BASARISIZ_D_D",
+  "dis_girdi_MS_bar": {
+    "b_lam": 0.00018997721932938338,
+    "b_m2": 633.2573977646111,
+    "etiket": "EXTERNAL_INPUT",
+    "gamma": 0.0,
+    "kanonik_donusum": "lambda_canon = 6 lambda_psi => b_lampsi = 18 lambda_psi^2/(16 pi^2)",
+    "not": "lambda phi^4/4! normalizasyonu; kanonik metinden TURETILMEDI, standart literatur degeri olarak alindi"
+  },
+  "gorunur_calisma": {
+    "artik_rel": 8.518406129250891e-14,
+    "b_lam": -0.19977849504253442,
+    "b_m2": -1000000.0000000368,
+    "gamma": -0.5001587152760375,
+    "kapali_form": "b_m2^app = m^2/(ln(m^2/mu_R^2) - 1)",
+    "kapali_form_sapmasi": 3.674838211509268e-14,
+    "mu_taramasi": [
+      {
+        "artik_rel": 1.0535131255257286e-14,
+        "b_lam": 0.024332901606220474,
+        "b_m2": 121797.63014615451,
+        "b_m2_analitik_phi0": 121797.63014615502,
+        "gamma": 0.0609177022177512,
+        "mu": 10.0
+      },
+      {
+        "artik_rel": 2.2725783136340717e-14,
+        "b_lam": 0.055414848662000714,
+        "b_m2": 277379.4157864181,
+        "b_m2_analitik_phi0": 277379.4157864211,
+        "gamma": 0.1387332230075826,
+        "mu": 100.0
+      },
+      {
+        "artik_rel": 8.518406129250891e-14,
+        "b_lam": -0.19977849504253442,
+        "b_m2": -1000000.0000000368,
+        "b_m2_analitik_phi0": -1000000.0,
+        "gamma": -0.5001587152760375,
+        "mu": 1000.0
+      },
+      {
+        "artik_rel": 1.4899685632435305e-14,
+        "b_lam": -0.0356415597894589,
+        "b_m2": -178406.71501818538,
+        "b_m2_analitik_phi0": -178406.71501818422,
+        "gamma": -0.08923200572335105,
+        "mu": 10000.0
+      },
+      {
+        "artik_rel": 6.170576878079267e-15,
+        "b_lam": -0.013484109615417694,
+        "b_m2": -67496.83016913911,
+        "b_m2_analitik_phi0": -67496.83016913898,
+        "gamma": -0.03375951069140427,
+        "mu": 1000000.0
+      }
+    ],
+    "phi_degerleri": [
+      0.0,
+      5.0,
+      10.0,
+      20.0,
+      40.0,
+      80.0
+    ]
+  },
+  "leading_log_kimligi": {
+    "Q63_konvansiyon": "Q63'un cL_psi2_an = -g/(8 pi^2 a^2) formu ayni yapidadir ancak psi^2 normalizasyonunda 2 faktoru tasir; fark KONVANSIYON olarak raporlandi",
+    "d_dm2_cL_analitik": -6332.605640516,
+    "d_dm2_cL_sonlu_fark": -6332.605640411377,
+    "ifade": "-M^2/(16 pi^2) = d/dm2 [-2 M^4/(64 pi^2)]",
+    "rel": 1.6521339851749417e-11
+  },
+  "perturbatif_gecerlilik": {
+    "benchmark": 0.1,
+    "icerde": true,
+    "kenar": 10.527578027828648,
+    "kriter": "3 lam/(16 pi^2) < 1/5"
+  },
+  "plan": [
+    "S2: 1-loop CW RG degismezligi -> beta'lar",
+    "sonuc: gorunur calisma mu_R'ye bagimli -> gercek beta DEGIL"
+  ],
+  "schema": "ptum.q64/v1.0",
+  "yorum": "Dogrulanmis analitik turevlerle kesikli 1-loop RG denklemi TAM cozulebilir, ancak cozum mu_R'ye siddetle bagimlidir (isaret degistirir) ve kapali formu b_m2=2m^2/(4ln(m^2/mu_R^2)-5)'tir; gercek bir beta-fonksiyonu mu_R'den bagimsiz olmak zorundadir. Dolayisiyla beta'lar kanonik sektorden TURETILEMEZ. Yalnizca leading-log katsayilari kesin turetilebilir. Beta'lar DIS_INPUT olarak isaretlenmistir; SIFIR ile doldurulmamistir."
+}

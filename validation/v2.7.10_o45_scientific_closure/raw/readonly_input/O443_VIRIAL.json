@@ -1,0 +1,105 @@
+{
+  "answer": {
+    "where_invalid": "omega^2 <= 0 (PTUM'un tum enerji penceresi), tek periyottan az, gecis rejimi; bu bolgede formul TANIMSIZ",
+    "where_valid": "sabit veya yavas degisen katsayilar, omega^2 >> H^2, >=10 tam periyot, gecis sona ermis (sentetik test: 40-160 periyot, omega^2/H^2 ~ 2e5)"
+  },
+  "canonical_background_checks": {
+    "conditions": {
+      "a_slowly_varying_coefficients": {
+        "note": "omega^2<=0 bolgesinde tanimsiz; adiabatik parametre yalnizca osilatris bolgede anlamlidir",
+        "passes": false,
+        "test": "max |d(omega^2)/dt| / (2 omega^3)  (omega^2>0 bolgesinde)",
+        "value": null
+      },
+      "b_omega2_positive_and_large": {
+        "fraction_window_with_omega2_positive": 0.0,
+        "note": "t=0'da omega^2 < 0: psi asiri sonumlu, osilator yok",
+        "omega2_over_H2_at_t0": -1.029839437895769,
+        "omega2_over_H2_max": -1.029839437895769,
+        "passes": false,
+        "test": "omega^2/H^2 > 0 ve yeterince buyuk"
+      },
+      "c_many_periods": {
+        "note": "pencere T_full ~ 20.2 T_c; periyot sayisi 10'un cok altinda",
+        "passes": false,
+        "periods_in_T_c": 0.0,
+        "periods_in_full_window": 0.0,
+        "test": "N_periyot = int omega dt / 2pi"
+      },
+      "d_initial_transient_decayed": {
+        "note": "sonumleme yeterli, ama omega^2<0 oldugu icin 'sona eren gecis' bir osilasyon gecisi degil, tepelenme gecisidir",
+        "passes": false,
+        "test": "3 int H dt (sonumleme ussu)",
+        "value_T_c": 0.3155207062696205,
+        "value_full_window": 6.382004796088404
+      }
+    },
+    "geometry": {
+      "V0": 1e+63,
+      "lambda_psi": 0.01,
+      "m_psi": 10000000000000.0
+    },
+    "label": "ANALYTICALLY_DERIVED",
+    "n_samples": 8001,
+    "verdict": "UYGULANAMAZ",
+    "why": "omega^2/H^2 t=0'da negatif ve pencere basina ~0 periyot dusuyor; (a) ve (b) ve (c) ayni anda saglanmiyor",
+    "window": "T_full"
+  },
+  "derivation": {
+    "assumptions": [
+      "katsayilar yavas degisiyor (adiyabatik): |d omega^2/dt| << 2 omega^3",
+      "omega^2 > 0 ve yeterince buyuk (sonumleme osilasyonu sondurmemis)",
+      "pencere cok sayida tam periyot iceriyor",
+      "ilk gecis rejimi sona ermis (A, faz, genlik oturmus)",
+      "dogrusal denklem (kuvartik ihmal)"
+    ],
+    "formula": "R_Q = m2dot / (6 H omega^2),  omega^2 = m^2 - (9/4) H^2",
+    "label": "MATHEMATICALLY_PROVEN",
+    "steps": [
+      "Q = (1/2) m2dot psi^2 ; D = 3 H psidot^2",
+      "psi = A e^{-3Ht/2} cos(omega t + phi), omega^2 = m^2 - (9/4)H^2",
+      "<psi^2> = A^2/4 (pencere basina), <psidot^2> = A^2 omega^2/4",
+      "R_Q = <Q>/<D> = m2dot/(6 H omega^2)"
+    ]
+  },
+  "forced_agreement_warning": "gecersiz rejimde sayisal uyum zorlanmadi: PTUM penceresinde formul karsilastirmasi YAPILMADI",
+  "generated_utc": "2026-12-29T09:49:31.684576+00:00",
+  "purpose": "§5 — R_Q ~ m2dot/(6H omega^2) formulunun turetimi ve gecerlilik siniri",
+  "schema": "o443.virial/1",
+  "synthetic_check_where_1_to_4_percent_came_from": {
+    "checks": [
+      {
+        "R_analytic": 0.008161426651387953,
+        "R_numeric": 0.008081775509173078,
+        "omega2": 20.42126625475742,
+        "omega2_over_H2": 204212.66254757417,
+        "periods": 40,
+        "ratio": 0.9902405369040069
+      },
+      {
+        "R_analytic": 0.007996382752645968,
+        "R_numeric": 0.008060756799667829,
+        "omega2": 20.84275750951484,
+        "omega2_over_H2": 208427.57509514838,
+        "periods": 80,
+        "ratio": 1.0080503959118965
+      },
+      {
+        "R_analytic": 0.007685542043776844,
+        "R_numeric": 0.007729054157295285,
+        "omega2": 21.68574001902968,
+        "omega2_over_H2": 216857.4001902968,
+        "periods": 160,
+        "ratio": 1.0056615542886365
+      }
+    ],
+    "label": "NUMERICALLY_REPRODUCED",
+    "max_deviation": 0.00975946309599307,
+    "note": "%1-4 uyum PTUM'un HICBIR satirinda veya penceresinde elde EDILMEDI; sabit katsayili sentetik osilatorde, omega^2/H^2 ~ 1.8e5 ve 40/80/160 tam periyot ile elde edildi",
+    "parameters": {
+      "H": 0.01,
+      "m2dot": 0.01,
+      "m_sq_0": 20.0
+    }
+  }
+}

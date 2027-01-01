@@ -1,0 +1,66 @@
+{
+ "answers_to_research_questions": {
+  "hangi_dinamik_kosullar": "psi != 0 (yoksa tam sifir), Phi_dot != 0, ve psi'nin anlik minimumdan sapmasi (uyarma enerjisi); |Phi|<Phi_c tachyonik bolge",
+  "hangi_lagrangian_terimi": "U_Phi_psi = (alpha m_psi^2/(2E_th^2)) Phi^2 psi^2 (boyut-4, boyutsuz alpha)",
+  "isaret_ve_buyukluk": "Q_psi^0 = +(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot; kanonik yokus icin NEGATIF. Tipik |Q|^0 ~ 1e64 GeV^5, |int Q dt| ~ 1e52 GeV^4, eta_signed ~ 1e-11.",
+  "kuartik_icin_gereken": "|psi_init| >= ~200 psi_0 (kanonik olmayan) ve ~1.6e58 GeV^4 uyarma enerjisi; kanal kapasitesi bunun ~1e-3'u.",
+  "kuartik_kosullari_saglar_mi": "HAYIR. Kanonik olcekli seedlerde (<=5 psi_0) kuartik aday YOK; R4_tail ~ 0.33, w ~ 0. Alan anlik minimumu izler.",
+  "psi_genligini_ne_kadar_artirir": "Kanal genligi ARTIRMAZ; genlik tachyonik buyume ile artar ve psi_0,loc(Phi) = |m_eff|/sqrt(lambda_psi) ile sinirlidir (Phi->0 icin 7.09 psi_0)."
+ },
+ "labels_not_used": [
+  {
+   "label": "CANONICAL_TRANSFER_CHANNEL_IDENTIFIED",
+   "why_not": "Kanalin VARLIGI, Phi enerjisinin psi'ye AKTARILDIGI anlamina gelmez; isaret ve yon bunu desteklemiyor."
+  },
+  {
+   "label": "NO_DIRECT_CANONICAL_TRANSFER_CHANNEL",
+   "why_not": "Dogrudan operator VARDIR (U_Phi_psi); yokluk iddiasi yanlis olurdu."
+  },
+  {
+   "label": "INDIRECT_TRANSFER_ONLY",
+   "why_not": "Kanal dogrudan (potansiyel) terimdir, dolayli degil."
+  },
+  {
+   "label": "NUMERICALLY_UNRESOLVED",
+   "why_not": "Klasik homojen kesitte nicel sonuclar cozulmus ve dogrulanmistir."
+  }
+ ],
+ "module": "S9 research decision",
+ "next_single_task": "Q58-QUANTUM_SEED_AMPLITUDE_FROM_LINEAR_WATERFALL_MODES",
+ "primary_decision": {
+  "basis": [
+   "Dogrudan ve ACIK Phi-psi operatoru vardir: U_Phi_psi = alpha m_psi^2/(2 E_th^2) Phi^2 psi^2 (main.tex:2481, 2138, 355-360).",
+   "Aktarim akimi kapali formda verilmistir: Q_psi^0 = -Q_Phi^0 = +(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot (main.tex:2584-2586); Q korunumludur (toplam sifir), diss ipatif DEGILDIR.",
+   "Kanonik yokus boyunca (Phi>0, Phi_dot<0) isaret NEGATIFTIR: psi sektoru enerji kaybeder; psi'ye pozitif aktarim olarak sunulamaz (main.tex:2688-2691).",
+   "psi=0 dogal IC'de kanal TAM OLARAK etkisizdir (psi=0 tam cozumdur, main.tex:720); kuantum seed kanonik olarak hesaplanmamistir.",
+   "Sayisal olarak: eta_signed = -2.476e-11, kanal kapasitesi gereken uyarmanin ~8.8e-04 kati."
+  ],
+  "is_canonical_result": true,
+  "label": "CANONICAL_TRANSFER_EXISTS_BUT_INSUFFICIENT",
+  "numerically_resolved_in_classical_truncation": true
+ },
+ "q56_status": "ERTELENMELI (Q57 sonucu Q56'nin varsayacagi kuartik arka plani desteklemiyor)",
+ "qfa_connection": {
+  "new_information_vs_qfa": "Q57, QFA'nin 'enerji aktarim kanali modellenmedi' boslugunu kapatti: kanal kanonik olarak vardir, korunumludur, isareti psi'ye karsi calisir ve genligi artirmaz.",
+  "qfa_primary": "THRESHOLD_DYNAMICS_SUPPRESSES_QUARTIC_ACTIVATION",
+  "robustness": "Kanalin H uzerindeki etkisi |Q|/(H rho_Phi) ~ 9.9e-12 oldugundan 3H_c/(2mu)=4.2858 sonucu kanaldan BAGIMSIZDIR."
+ },
+ "quartic_activation_separate": {
+  "quartic_activation_claimed": false,
+  "statement": "Aktarim kanalinin varligi kuartik etkinlesmenin gerceklestigi anlamina GELMEZ; bu iki iddia ayri tutulmustur."
+ },
+ "schema": "ptum.q57/v1.0",
+ "scope_warning": "Bu karar KANONIK, homojen, klasik iki-alan kesiti icindir. Inhomojen/kuantum dinamik, SM reheating ve 3B nonlineer evrim YAPILMAMISTIR; sonuc bu nedenle 'tum parametre uzayinda imkansiz' anlamina GELMEZ.",
+ "secondary_limitations": [
+  {
+   "is_secondary": true,
+   "label": "INSUFFICIENT_CANONICAL_INPUTS",
+   "scope": "kuantum seed genligi, Lambda, g_psiH, C_f, E_th nokta degeri"
+  },
+  {
+   "is_secondary": true,
+   "label": "TRANSFER_CHANNEL_PRESENT_BUT_UNQUANTIFIED",
+   "scope": "kuantum mod uretimi (delta psi_k) ve psi->SM akisi"
+  }
+ ]
+}

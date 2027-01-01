@@ -1,0 +1,9 @@
+{
+ "total": 590,
+ "passed": 589,
+ "skipped": 1,
+ "failed": 0,
+ "v24": 17,
+ "command": "PYTHONPATH=. python -m pytest tests -q",
+ "note": "full local suite green with the §9 manifest in place; the v2.4 file contributes 17 checks (IN 6, SAME_IMPL 6, BOOKKEEPING 5). The first CI attempt failed for two reasons that are recorded here: mpmath was absent from requirements-ci.txt (collection error), and .gitignore line 40 swallowed every v2.4 *.json so the evidence never reached the runner — the same trap v2.1 documented. Both are fixed and guarded by a test."
+}

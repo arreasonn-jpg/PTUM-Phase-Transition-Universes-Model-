@@ -1,0 +1,2193 @@
+{
+ "schema": "ptum.o43.mathieu/v1.0",
+ "equation": "x'' + (a − 2q cos 2z) x = 0,  a = −A²,  A = √|a|,  z = m_Φ t/2",
+ "perturbed_quantity": "the linearised waterfall perturbation δψ (equivalently x = δψ as a function of z = m_Φ t/2, H neglected — the H → 0 reduction)",
+ "numeric_routes": {
+  "N1_step_product": "product of exact scaled one-step propagators over one period; the growing factor e^{θ} is accumulated in a log, the bounded factor in float64",
+  "N2_riccati": "r' = f − r², μ = (1/π)∫ r dz over the last of 3 periods (f > 0 domain only)"
+ },
+ "mathieu_from_model": {
+  "m_Phi": 259735331.43066773,
+  "rho": 0.99,
+  "a": -3023608288.7499995,
+  "q": 1452808355.625,
+  "q_over_abs_a": 0.48048828316501624,
+  "predicted_ratio": 0.48048828316501613
+ },
+ "coupling_ratio_derivation": "q/|a| = ρ²/(4(1 − ρ²/2)) with ρ = A_Φ/Φ_c. For ρ = 0.99516 (O4.2's amplitude) this is 0.49043 — the 'q = 0.4905 a' relation O4.2 quotes as a code fact; for ρ = 0.99 (this audit's grid rows) it is 0.48049. The relation is therefore a *derived* identity, not an independent numerical coincidence",
+ "routes": {
+  "A1_floquet_representation": {
+   "p1": "(A*sin(2*z) - cos(2*z))/(2*(A**2 + 1))",
+   "sigma": "-1/(4*A*(A**2 + 1))",
+   "difference_from_O42_formula": "0",
+   "identity_holds": true
+  },
+  "A2_hill_determinant": {
+   "neighbour_sum": "-1/(2*A**2 + 2)",
+   "sigma": "-1/(4*A*(A**2 + 1))",
+   "sigma_from_secular_condition": true,
+   "difference_from_formula": "0",
+   "identity_holds": true
+  },
+  "A3_adiabatic_average": {
+   "adiabatic_rate": "A - q**2/(4*A**3)",
+   "large_A_limit_of_formula": "A - q**2/(4*A**3)",
+   "formula_large_A_expansion": "-q**2/(4*A*(A**2 + 1))",
+   "agree_to_order_q2": true,
+   "formula_leading_large_A_term": "1",
+   "matches_formula_at_leading_order": true
+  }
+ },
+ "routes_all_agree": true,
+ "coefficient": {
+  "derived": "-1/(4A(1+A²))",
+  "numeric_table": [
+   {
+    "A": 0.5,
+    "q": 0.001,
+    "mu": 0.4999995999997551,
+    "status": "unstable",
+    "coefficient_measured": -0.4000002449267015,
+    "coefficient_derived": -0.4
+   },
+   {
+    "A": 0.5,
+    "q": 0.002,
+    "mu": 0.49999839999582063,
+    "status": "unstable",
+    "coefficient_measured": -0.40000104484239074,
+    "coefficient_derived": -0.4
+   },
+   {
+    "A": 0.5,
+    "q": 0.004,
+    "mu": 0.49999359993214393,
+    "status": "unstable",
+    "coefficient_measured": -0.40000424100447574,
+    "coefficient_derived": -0.4
+   },
+   {
+    "A": 1.0,
+    "q": 0.001,
+    "mu": 0.9999998749999828,
+    "status": "unstable",
+    "coefficient_measured": -0.12500001722592913,
+    "coefficient_derived": -0.125
+   },
+   {
+    "A": 1.0,
+    "q": 0.002,
+    "mu": 0.9999994999996614,
+    "status": "unstable",
+    "coefficient_measured": -0.1250000846442223,
+    "coefficient_derived": -0.125
+   },
+   {
+    "A": 1.0,
+    "q": 0.004,
+    "mu": 0.9999979999943039,
+    "status": "unstable",
+    "coefficient_measured": -0.1250003560035462,
+    "coefficient_derived": -0.125
+   },
+   {
+    "A": 2.0,
+    "q": 0.001,
+    "mu": 1.9999999749999966,
+    "status": "unstable",
+    "coefficient_measured": -0.025000003400776905,
+    "coefficient_derived": -0.025
+   },
+   {
+    "A": 2.0,
+    "q": 0.002,
+    "mu": 1.999999900000003,
+    "status": "unstable",
+    "coefficient_measured": -0.024999999237440562,
+    "coefficient_derived": -0.025
+   },
+   {
+    "A": 2.0,
+    "q": 0.004,
+    "mu": 1.9999995999998224,
+    "status": "unstable",
+    "coefficient_measured": -0.025000011102949138,
+    "coefficient_derived": -0.025
+   },
+   {
+    "A": 5.0,
+    "q": 0.001,
+    "mu": 4.999999998076914,
+    "status": "unstable",
+    "coefficient_measured": -0.0019230856906915506,
+    "coefficient_derived": -0.0019230769230769232
+   },
+   {
+    "A": 5.0,
+    "q": 0.002,
+    "mu": 4.999999992307693,
+    "status": "unstable",
+    "coefficient_measured": -0.0019230768089073536,
+    "coefficient_derived": -0.0019230769230769232
+   },
+   {
+    "A": 5.0,
+    "q": 0.004,
+    "mu": 4.999999969230772,
+    "status": "unstable",
+    "coefficient_measured": -0.0019230767533962023,
+    "coefficient_derived": -0.0019230769230769232
+   }
+  ],
+  "max_relative_deviation": 1.0602511189283792e-05
+ },
+ "small_parameters": {
+  "p1_sup_norm": "1/(2*sqrt(A**2 + 1))",
+  "p1_rms": "sqrt(2*A**2 + 2)/(4*sqrt(A**4 + 2*A**2 + 1))",
+  "u_uniformity": "q/(2*sqrt(A**2 + 1))",
+  "u_meaning": "u = q·sup|p₁| = q/(2√(1+A²)) controls the *uniformity* of the solution expansion: u ≪ 1 is what a perturbation series needs",
+  "eta_correction": "q**2/(4*A**2*(A**2 + 1))",
+  "eta_meaning": "η = |q²σ|/A = q²/(4A²(1+A²)) is the *size of the correction relative to the exponent* — the quantity the numerics actually measure",
+  "grid_values": [
+   {
+    "V0": 1e+55,
+    "m_psi": 100000000000.0,
+    "A": 549.8734662401887,
+    "q_over_1_plus_A2": 0.480486694048146,
+    "u": 132.10366042239133,
+    "eta": 0.05771705667670701
+   },
+   {
+    "V0": 1e+55,
+    "m_psi": 10000000000000.0,
+    "A": 54987.34662401887,
+    "q_over_1_plus_A2": 0.480488283006104,
+    "u": 13210.3878854027,
+    "eta": 0.057717247545627355
+   },
+   {
+    "V0": 1e+55,
+    "m_psi": 1000000000000000.0,
+    "A": 5498734.662401888,
+    "q_over_1_plus_A2": 0.4804882831650002,
+    "u": 1321038.7887587019,
+    "eta": 0.057717247564714275
+   },
+   {
+    "V0": 1e+58,
+    "m_psi": 100000000000.0,
+    "A": 17.388525782107006,
+    "q_over_1_plus_A2": 0.4789043994284543,
+    "u": 4.1706004155134275,
+    "eta": 0.057526988170387774
+   },
+   {
+    "V0": 1e+58,
+    "m_psi": 10000000000000.0,
+    "A": 1738.8525782107006,
+    "q_over_1_plus_A2": 0.48048812425285614,
+    "u": 417.74907590955024,
+    "eta": 0.05771722847585845
+   },
+   {
+    "V0": 1e+58,
+    "m_psi": 1000000000000000.0,
+    "A": 173885.25782107006,
+    "q_over_1_plus_A2": 0.4804882831491249,
+    "u": 41774.91449838526,
+    "eta": 0.05771724756280729
+   },
+   {
+    "V0": 1e+61,
+    "m_psi": 100000000000.0,
+    "A": 0.5498734662401888,
+    "q_over_1_plus_A2": 0.11155190815128853,
+    "u": 0.06365209035218414,
+    "eta": 0.013399846207848547
+   },
+   {
+    "V0": 1e+61,
+    "m_psi": 10000000000000.0,
+    "A": 54.987346624018876,
+    "q_over_1_plus_A2": 0.4803294234921944,
+    "u": 13.208203889079687,
+    "eta": 0.05769816501185161
+   },
+   {
+    "V0": 1e+61,
+    "m_psi": 1000000000000000.0,
+    "A": 5498.734662401887,
+    "q_over_1_plus_A2": 0.48048826727379546,
+    "u": 1321.0387669133222,
+    "eta": 0.057717245655829856
+   },
+   {
+    "V0": 1e+63,
+    "m_psi": 100000000000.0,
+    "A": 0.05498734662401887,
+    "q_over_1_plus_A2": 0.0014484288740756798,
+    "u": 0.0007253084810592074,
+    "eta": 0.00017398827574781518
+   },
+   {
+    "V0": 1e+63,
+    "m_psi": 10000000000000.0,
+    "A": 5.498734662401887,
+    "q_over_1_plus_A2": 0.4651058075551408,
+    "u": 1.2997207425691701,
+    "eta": 0.05586947274056202
+   },
+   {
+    "V0": 1e+63,
+    "m_psi": 1000000000000000.0,
+    "A": 549.8734662401888,
+    "q_over_1_plus_A2": 0.48048669404814587,
+    "u": 132.10366042239133,
+    "eta": 0.057717056676706985
+   },
+   {
+    "V0": 1e+64,
+    "m_psi": 100000000000.0,
+    "A": 0.017388525782107003,
+    "q_over_1_plus_A2": 0.00014523692160649978,
+    "u": 7.262943846250912e-05,
+    "eta": 1.744615977871978e-05
+   },
+   {
+    "V0": 1e+64,
+    "m_psi": 10000000000000.0,
+    "A": 1.7388525782107005,
+    "q_over_1_plus_A2": 0.3610710216715302,
+    "u": 0.3621349876974243,
+    "eta": 0.04337259882589797
+   },
+   {
+    "V0": 1e+64,
+    "m_psi": 1000000000000000.0,
+    "A": 173.88525782107004,
+    "q_over_1_plus_A2": 0.4804723924693114,
+    "u": 41.77422370393464,
+    "eta": 0.057715338741441816
+   }
+  ],
+  "O42_used": "q/A ≤ 0.5, described as a validity condition",
+  "verdict": "q/A is the wrong indicator. On the grid q/(1+A²) ≈ 0.48 and u ≈ 0.245·A, so the solution expansion is *not* uniform (u ≫ 1 for A ≳ 10) although η ≈ 0.06 keeps the exponent correction small. The closed form is therefore an uncontrolled but numerically accurate interpolation on the grid, not a controlled expansion"
+ },
+ "pumping_scan": [
+  {
+   "A": 0.1,
+   "points": [
+    {
+     "q_over_half_a": 0.1,
+     "q": 0.0005000000000000001,
+     "mu": 0.09999938118618155,
+     "status": "unstable",
+     "mu_over_A": 0.9999938118618155,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.3,
+     "q": 0.0015000000000000002,
+     "mu": 0.09999443053344119,
+     "status": "unstable",
+     "mu_over_A": 0.9999443053344118,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.5,
+     "q": 0.0025000000000000005,
+     "mu": 0.09998452846979357,
+     "status": "unstable",
+     "mu_over_A": 0.9998452846979357,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.8,
+     "q": 0.004000000000000001,
+     "mu": 0.09996038795275466,
+     "status": "unstable",
+     "mu_over_A": 0.9996038795275466,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.98,
+     "q": 0.004900000000000001,
+     "mu": 0.09994055109123696,
+     "status": "unstable",
+     "mu_over_A": 0.9994055109123696,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 1.02,
+     "q": 0.005100000000000001,
+     "mu": 0.09993559743376237,
+     "status": "unstable",
+     "mu_over_A": 0.9993559743376237,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 1.5,
+     "q": 0.0075000000000000015,
+     "mu": 0.09986066725860983,
+     "status": "unstable",
+     "mu_over_A": 0.9986066725860983,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 2.0,
+     "q": 0.010000000000000002,
+     "mu": 0.09975215862896948,
+     "status": "unstable",
+     "mu_over_A": 0.9975215862896948,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 3.0,
+     "q": 0.015000000000000003,
+     "mu": 0.09944146138801714,
+     "status": "unstable",
+     "mu_over_A": 0.9944146138801714,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 5.0,
+     "q": 0.025000000000000005,
+     "mu": 0.09844043780939477,
+     "status": "unstable",
+     "mu_over_A": 0.9844043780939477,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 10.0,
+     "q": 0.05000000000000001,
+     "mu": 0.09360120944335092,
+     "status": "unstable",
+     "mu_over_A": 0.9360120944335091,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 30.0,
+     "q": 0.15000000000000002,
+     "mu": 0.0,
+     "status": "stable",
+     "mu_over_A": 0.0,
+     "inside_sturm_region": false
+    }
+   ],
+   "first_pumping_point": null
+  },
+  {
+   "A": 0.5,
+   "points": [
+    {
+     "q_over_half_a": 0.1,
+     "q": 0.0125,
+     "mu": 0.4999374934994642,
+     "status": "unstable",
+     "mu_over_A": 0.9998749869989284,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.3,
+     "q": 0.0375,
+     "mu": 0.4994369725822634,
+     "status": "unstable",
+     "mu_over_A": 0.9988739451645268,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.5,
+     "q": 0.0625,
+     "mu": 0.4984334203077901,
+     "status": "unstable",
+     "mu_over_A": 0.9968668406155802,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.8,
+     "q": 0.1,
+     "mu": 0.4959731021544259,
+     "status": "unstable",
+     "mu_over_A": 0.9919462043088518,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.98,
+     "q": 0.1225,
+     "mu": 0.4939366277292549,
+     "status": "unstable",
+     "mu_over_A": 0.9878732554585098,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 1.02,
+     "q": 0.1275,
+     "mu": 0.49342597516437364,
+     "status": "unstable",
+     "mu_over_A": 0.9868519503287473,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 1.5,
+     "q": 0.1875,
+     "mu": 0.4855965294293296,
+     "status": "unstable",
+     "mu_over_A": 0.9711930588586593,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 2.0,
+     "q": 0.25,
+     "mu": 0.4738911221217179,
+     "status": "unstable",
+     "mu_over_A": 0.9477822442434358,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 3.0,
+     "q": 0.375,
+     "mu": 0.43761494847968146,
+     "status": "unstable",
+     "mu_over_A": 0.8752298969593629,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 5.0,
+     "q": 0.625,
+     "mu": 0.27204337087605346,
+     "status": "unstable",
+     "mu_over_A": 0.5440867417521069,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 10.0,
+     "q": 1.25,
+     "mu": 0.39510313988767937,
+     "status": "unstable",
+     "mu_over_A": 0.7902062797753587,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 30.0,
+     "q": 3.75,
+     "mu": 1.2766488826005111,
+     "status": "unstable",
+     "mu_over_A": 2.5532977652010223,
+     "inside_sturm_region": false
+    }
+   ],
+   "first_pumping_point": 30.0
+  },
+  {
+   "A": 1.0,
+   "points": [
+    {
+     "q_over_half_a": 0.1,
+     "q": 0.05,
+     "mu": 0.999687358325037,
+     "status": "unstable",
+     "mu_over_A": 0.999687358325037,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.3,
+     "q": 0.15,
+     "mu": 0.9971759648127198,
+     "status": "unstable",
+     "mu_over_A": 0.9971759648127198,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.5,
+     "q": 0.25,
+     "mu": 0.992097576871991,
+     "status": "unstable",
+     "mu_over_A": 0.992097576871991,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.8,
+     "q": 0.4,
+     "mu": 0.9793954345362912,
+     "status": "unstable",
+     "mu_over_A": 0.9793954345362912,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.98,
+     "q": 0.49,
+     "mu": 0.9685963403075044,
+     "status": "unstable",
+     "mu_over_A": 0.9685963403075044,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 1.02,
+     "q": 0.51,
+     "mu": 0.9658459325457128,
+     "status": "unstable",
+     "mu_over_A": 0.9658459325457128,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 1.5,
+     "q": 0.75,
+     "mu": 0.9213023757647179,
+     "status": "unstable",
+     "mu_over_A": 0.9213023757647179,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 2.0,
+     "q": 1.0,
+     "mu": 0.8442462330231374,
+     "status": "unstable",
+     "mu_over_A": 0.8442462330231374,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 3.0,
+     "q": 1.5,
+     "mu": 0.36869801963289284,
+     "status": "unstable",
+     "mu_over_A": 0.36869801963289284,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 5.0,
+     "q": 2.5,
+     "mu": 1.060089333500832,
+     "status": "unstable",
+     "mu_over_A": 1.060089333500832,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 10.0,
+     "q": 5.0,
+     "mu": 1.522343171278081,
+     "status": "unstable",
+     "mu_over_A": 1.522343171278081,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 30.0,
+     "q": 15.0,
+     "mu": 2.372125913937632,
+     "status": "unstable",
+     "mu_over_A": 2.372125913937632,
+     "inside_sturm_region": false
+    }
+   ],
+   "first_pumping_point": 5.0
+  },
+  {
+   "A": 2.0,
+   "points": [
+    {
+     "q_over_half_a": 0.1,
+     "q": 0.2,
+     "mu": 1.9989987853548958,
+     "status": "unstable",
+     "mu_over_A": 0.9994993926774479,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.3,
+     "q": 0.6,
+     "mu": 1.9909001597749332,
+     "status": "unstable",
+     "mu_over_A": 0.9954500798874666,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.5,
+     "q": 1.0,
+     "mu": 1.97420607536727,
+     "status": "unstable",
+     "mu_over_A": 0.987103037683635,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.8,
+     "q": 1.6,
+     "mu": 1.930370952708397,
+     "status": "unstable",
+     "mu_over_A": 0.9651854763541985,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.98,
+     "q": 1.96,
+     "mu": 1.8903475788047563,
+     "status": "unstable",
+     "mu_over_A": 0.9451737894023782,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 1.02,
+     "q": 2.04,
+     "mu": 1.8796806833238484,
+     "status": "unstable",
+     "mu_over_A": 0.9398403416619242,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 1.5,
+     "q": 3.0,
+     "mu": 1.6650417412242613,
+     "status": "unstable",
+     "mu_over_A": 0.8325208706121306,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 2.0,
+     "q": 4.0,
+     "mu": 1.2039932772742066,
+     "status": "unstable",
+     "mu_over_A": 0.6019966386371033,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 3.0,
+     "q": 6.0,
+     "mu": 1.9929181768746165,
+     "status": "unstable",
+     "mu_over_A": 0.9964590884373082,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 5.0,
+     "q": 10.0,
+     "mu": 2.031202144165352,
+     "status": "unstable",
+     "mu_over_A": 1.015601072082676,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 10.0,
+     "q": 20.0,
+     "mu": 2.8452245527439906,
+     "status": "unstable",
+     "mu_over_A": 1.4226122763719953,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 30.0,
+     "q": 60.0,
+     "mu": 4.5432954579834295,
+     "status": "unstable",
+     "mu_over_A": 2.2716477289917147,
+     "inside_sturm_region": false
+    }
+   ],
+   "first_pumping_point": 5.0
+  },
+  {
+   "A": 4.0,
+   "points": [
+    {
+     "q_over_half_a": 0.1,
+     "q": 0.8,
+     "mu": 3.997642558561086,
+     "status": "unstable",
+     "mu_over_A": 0.9994106396402715,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.3,
+     "q": 2.4,
+     "mu": 3.9784493905842333,
+     "status": "unstable",
+     "mu_over_A": 0.9946123476460583,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.5,
+     "q": 4.0,
+     "mu": 3.9381263996616944,
+     "status": "unstable",
+     "mu_over_A": 0.9845315999154236,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.8,
+     "q": 6.4,
+     "mu": 3.8260769522040694,
+     "status": "unstable",
+     "mu_over_A": 0.9565192380510174,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.98,
+     "q": 7.84,
+     "mu": 3.7124276282455257,
+     "status": "unstable",
+     "mu_over_A": 0.9281069070613814,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 1.02,
+     "q": 8.16,
+     "mu": 3.679499318157012,
+     "status": "unstable",
+     "mu_over_A": 0.919874829539253,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 1.5,
+     "q": 12.0,
+     "mu": 3.194259954938776,
+     "status": "unstable",
+     "mu_over_A": 0.798564988734694,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 2.0,
+     "q": 16.0,
+     "mu": 3.620102250345401,
+     "status": "unstable",
+     "mu_over_A": 0.9050255625863503,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 3.0,
+     "q": 24.0,
+     "mu": 3.7119038431277143,
+     "status": "unstable",
+     "mu_over_A": 0.9279759607819286,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 5.0,
+     "q": 40.0,
+     "mu": 4.200590386203451,
+     "status": "unstable",
+     "mu_over_A": 1.0501475965508626,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 10.0,
+     "q": 80.0,
+     "mu": 5.39363120939275,
+     "status": "unstable",
+     "mu_over_A": 1.3484078023481876,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 30.0,
+     "q": 240.0,
+     "mu": 8.874146476708754,
+     "status": "unstable",
+     "mu_over_A": 2.2185366191771885,
+     "inside_sturm_region": false
+    }
+   ],
+   "first_pumping_point": 5.0
+  },
+  {
+   "A": 10.0,
+   "points": [
+    {
+     "q_over_half_a": 0.1,
+     "q": 5.0,
+     "mu": 9.993797833097512,
+     "status": "unstable",
+     "mu_over_A": 0.9993797833097512,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.3,
+     "q": 15.0,
+     "mu": 9.943129663282003,
+     "status": "unstable",
+     "mu_over_A": 0.9943129663282002,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.5,
+     "q": 25.0,
+     "mu": 9.83551772483091,
+     "status": "unstable",
+     "mu_over_A": 0.9835517724830909,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.8,
+     "q": 40.0,
+     "mu": 9.523540579719791,
+     "status": "unstable",
+     "mu_over_A": 0.9523540579719791,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 0.98,
+     "q": 49.0,
+     "mu": 9.164171081757994,
+     "status": "unstable",
+     "mu_over_A": 0.9164171081757994,
+     "inside_sturm_region": true
+    },
+    {
+     "q_over_half_a": 1.02,
+     "q": 51.0,
+     "mu": 9.041501093113096,
+     "status": "unstable",
+     "mu_over_A": 0.9041501093113096,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 1.5,
+     "q": 75.0,
+     "mu": 7.773031686802048,
+     "status": "unstable",
+     "mu_over_A": 0.7773031686802048,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 2.0,
+     "q": 100.0,
+     "mu": 8.362632599648085,
+     "status": "unstable",
+     "mu_over_A": 0.8362632599648085,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 3.0,
+     "q": 150.0,
+     "mu": 9.190103740363451,
+     "status": "unstable",
+     "mu_over_A": 0.9190103740363451,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 5.0,
+     "q": 250.0,
+     "mu": 10.493864515936338,
+     "status": "unstable",
+     "mu_over_A": 1.0493864515936338,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 10.0,
+     "q": 500.0,
+     "mu": 13.510641347550193,
+     "status": "unstable",
+     "mu_over_A": 1.3510641347550192,
+     "inside_sturm_region": false
+    },
+    {
+     "q_over_half_a": 30.0,
+     "q": 1500.0,
+     "mu": 21.84535827645393,
+     "status": "unstable",
+     "mu_over_A": 2.184535827645393,
+     "inside_sturm_region": false
+    }
+   ],
+   "first_pumping_point": 5.0
+  }
+ ],
+ "pumping_counterexamples": [
+  {
+   "A": 1.0,
+   "a": -1.0,
+   "q": 5.0,
+   "mu": 1.522343171278081,
+   "status": "unstable",
+   "mu_over_A": 1.522343171278081
+  },
+  {
+   "A": 0.1,
+   "a": -0.010000000000000002,
+   "q": 1.0,
+   "mu": 0.27029167818806527,
+   "status": "unstable",
+   "mu_over_A": 2.7029167818806523
+  },
+  {
+   "A": 2.0,
+   "a": -4.0,
+   "q": 20.0,
+   "mu": 2.8452245527439906,
+   "status": "unstable",
+   "mu_over_A": 1.4226122763719953
+  }
+ ],
+ "grid_rows": [
+  {
+   "V0": 1e+55,
+   "m_psi": 100000000000.0,
+   "a": -302360.82887499995,
+   "q": 145280.83556249997,
+   "A": 549.8734662401887,
+   "stiffness_sqrt_fmax": 770.0146102510002,
+   "steps_per_period": 8000,
+   "mu_step_product": 504.16714049839135,
+   "status_step_product": "unstable",
+   "mu_riccati": 504.1671362012404,
+   "status_riccati": "ok",
+   "mu_ode": null,
+   "status_ode": "skipped_overflow_gate",
+   "n_routes": 2,
+   "routes_relative_difference": 8.5232666041416e-09,
+   "mu": 504.16714049839135,
+   "mu_source": "N1_step_product",
+   "m_Phi": 259735331.43066773,
+   "H_at_Phi_c": 104069656.2804129,
+   "gamma_undamped": 65475009666.90085,
+   "damping_correction_ratio": 0.002384184213408888,
+   "undamped_reduction_within_10pct": true,
+   "mu_over_A": 0.9168784665055424,
+   "adiabatic_limit": 504.16555331383825,
+   "adiabatic_over_A": 0.9168755800513843,
+   "deviation_from_adiabatic": 3.1481416028325e-06,
+   "closed_form": 518.1363882241864,
+   "closed_form_over_A": 0.942282943323293,
+   "sturm_low": 108.62392807296196,
+   "sturm_high": 770.0146102510002
+  },
+  {
+   "V0": 1e+55,
+   "m_psi": 10000000000000.0,
+   "a": -3023608288.7499995,
+   "q": 1452808355.625,
+   "A": 54987.34662401887,
+   "stiffness_sqrt_fmax": 77001.46102510004,
+   "steps_per_period": 483815,
+   "mu_step_product": null,
+   "status_step_product": "unresolved_step_count",
+   "mu_riccati": 50416.55534734114,
+   "status_riccati": "ok",
+   "mu_ode": null,
+   "status_ode": "skipped_overflow_gate",
+   "n_routes": 1,
+   "routes_relative_difference": null,
+   "mu": 50416.55534734114,
+   "mu_source": "N2_riccati",
+   "m_Phi": 259735331.43066773,
+   "H_at_Phi_c": 104069656.2804129,
+   "gamma_undamped": 6547480356367.127,
+   "damping_correction_ratio": 2.38419171840378e-05,
+   "undamped_reduction_within_10pct": true,
+   "mu_over_A": 0.916875580341584,
+   "adiabatic_limit": 50416.55533138367,
+   "adiabatic_over_A": 0.9168755800513814,
+   "deviation_from_adiabatic": 3.1651250394781046e-10,
+   "closed_form": 51813.62832704316,
+   "closed_form_over_A": 0.9422827524543727,
+   "sturm_low": 10862.392807296168,
+   "sturm_high": 77001.46102510004
+  },
+  {
+   "V0": 1e+55,
+   "m_psi": 1000000000000000.0,
+   "a": -30236082887499.996,
+   "q": 14528083556249.998,
+   "A": 5498734.662401888,
+   "stiffness_sqrt_fmax": 7700146.102510003,
+   "steps_per_period": 48381445,
+   "mu_step_product": null,
+   "status_step_product": "unresolved_step_count",
+   "mu_riccati": null,
+   "status_riccati": "skipped_stiff_cost_gate",
+   "mu_ode": null,
+   "status_ode": "skipped_overflow_gate",
+   "n_routes": 0,
+   "routes_relative_difference": null,
+   "mu": null,
+   "mu_source": "none",
+   "m_Phi": 259735331.43066773,
+   "H_at_Phi_c": 104069656.2804129,
+   "gamma_undamped": 654748035429477.1,
+   "damping_correction_ratio": 2.384191719158405e-07,
+   "undamped_reduction_within_10pct": true,
+   "mu_over_A": null,
+   "adiabatic_limit": 5041655.53313837,
+   "adiabatic_over_A": 0.9168755800513819,
+   "deviation_from_adiabatic": null,
+   "closed_form": 5181362.832599362,
+   "closed_form_over_A": 0.9422827524352857,
+   "sturm_low": 1086239.280729619,
+   "sturm_high": 7700146.102510003
+  },
+  {
+   "V0": 1e+58,
+   "m_psi": 100000000000.0,
+   "a": -302.36082887500004,
+   "q": 145.28083556250002,
+   "A": 17.388525782107006,
+   "stiffness_sqrt_fmax": 24.35,
+   "steps_per_period": 8000,
+   "mu_step_product": 15.97761691364205,
+   "status_step_product": "unstable",
+   "mu_riccati": 15.977616792694564,
+   "status_riccati": "ok",
+   "mu_ode": 15.977616792694267,
+   "status_ode": "unstable",
+   "n_routes": 3,
+   "routes_relative_difference": 7.569826213625246e-09,
+   "mu": 15.97761691364205,
+   "mu_source": "N1_step_product",
+   "m_Phi": 8213552361.396303,
+   "H_at_Phi_c": 3290971491.5695157,
+   "gamma_undamped": 65616496565.26509,
+   "damping_correction_ratio": 0.07523195378839304,
+   "undamped_reduction_within_10pct": true,
+   "mu_over_A": 0.9188597764902647,
+   "adiabatic_limit": 15.943114662707906,
+   "adiabatic_over_A": 0.9168755800513897,
+   "deviation_from_adiabatic": 0.0021640847264836924,
+   "closed_form": 16.388216265139253,
+   "closed_form_over_A": 0.9424730118296122,
+   "sturm_low": 3.434990211048644,
+   "sturm_high": 24.35
+  },
+  {
+   "V0": 1e+58,
+   "m_psi": 10000000000000.0,
+   "a": -3023608.2887500008,
+   "q": 1452808.3556250003,
+   "A": 1738.8525782107006,
+   "stiffness_sqrt_fmax": 2435.0000000000005,
+   "steps_per_period": 15300,
+   "mu_step_product": 1594.3119710019141,
+   "status_step_product": "unstable",
+   "mu_riccati": 1594.3119672945563,
+   "status_riccati": "ok",
+   "mu_ode": null,
+   "status_ode": "skipped_overflow_gate",
+   "n_routes": 2,
+   "routes_relative_difference": 2.325365335554271e-09,
+   "mu": 1594.3119710019141,
+   "mu_source": "N1_step_product",
+   "m_Phi": 8213552361.396303,
+   "H_at_Phi_c": 3290971491.5695157,
+   "gamma_undamped": 6547482427112.583,
+   "damping_correction_ratio": 0.0007539473824187466,
+   "undamped_reduction_within_10pct": true,
+   "mu_over_A": 0.916875870318161,
+   "adiabatic_limit": 1594.3114662707817,
+   "adiabatic_over_A": 0.9168755800513846,
+   "deviation_from_adiabatic": 3.165825142084287e-07,
+   "closed_form": 1638.490826668278,
+   "closed_form_over_A": 0.9422827715241415,
+   "sturm_low": 343.4990211048645,
+   "sturm_high": 2435.0000000000005
+  },
+  {
+   "V0": 1e+58,
+   "m_psi": 1000000000000000.0,
+   "a": -30236082887.500008,
+   "q": 14528083556.250002,
+   "A": 173885.25782107006,
+   "stiffness_sqrt_fmax": 243500.00000000003,
+   "steps_per_period": 1529956,
+   "mu_step_product": null,
+   "status_step_product": "unresolved_step_count",
+   "mu_riccati": null,
+   "status_riccati": "skipped_stiff_cost_gate",
+   "mu_ode": null,
+   "status_ode": "skipped_overflow_gate",
+   "n_routes": 0,
+   "routes_relative_difference": null,
+   "mu": null,
+   "mu_source": "none",
+   "m_Phi": 8213552361.396303,
+   "H_at_Phi_c": 3290971491.5695157,
+   "gamma_undamped": 654748035429479.2,
+   "damping_correction_ratio": 7.539476211053043e-06,
+   "undamped_reduction_within_10pct": true,
+   "mu_over_A": null,
+   "adiabatic_limit": 159431.1466270782,
+   "adiabatic_over_A": 0.9168755800513848,
+   "deviation_from_adiabatic": null,
+   "closed_form": 163849.0793478888,
+   "closed_form_over_A": 0.9422827524371927,
+   "sturm_low": 34349.90211048648,
+   "sturm_high": 243500.00000000003
+  },
+  {
+   "V0": 1e+61,
+   "m_psi": 100000000000.0,
+   "a": -0.30236082887500004,
+   "q": 0.14528083556250002,
+   "A": 0.5498734662401888,
+   "stiffness_sqrt_fmax": 0.7700146102510004,
+   "steps_per_period": 8000,
+   "mu_step_product": 0.5424158048541117,
+   "status_step_product": "unstable",
+   "mu_riccati": 0.5424171434531135,
+   "status_riccati": "ok",
+   "mu_ode": 0.5424158044660835,
+   "status_ode": "unstable",
+   "n_routes": 3,
+   "routes_relative_difference": 2.468555882114003e-06,
+   "mu": 0.5424158048541117,
+   "mu_source": "N1_step_product",
+   "m_Phi": 259735331430.6677,
+   "H_at_Phi_c": 104069656280.4129,
+   "gamma_undamped": 70442274423.50754,
+   "damping_correction_ratio": 2.2160625235082585,
+   "undamped_reduction_within_10pct": false,
+   "mu_over_A": 0.9864374954531455,
+   "adiabatic_limit": 0.5041655533138392,
+   "adiabatic_over_A": 0.9168755800513856,
+   "deviation_from_adiabatic": 0.07586843505839841,
+   "closed_form": 0.5425052463587937,
+   "closed_form_over_A": 0.9866001537921515,
+   "sturm_low": 0.10862392807296195,
+   "sturm_high": 0.7700146102510004
+  },
+  {
+   "V0": 1e+61,
+   "m_psi": 10000000000000.0,
+   "a": -3023.60828875,
+   "q": 1452.808355625,
+   "A": 54.987346624018876,
+   "stiffness_sqrt_fmax": 77.00146102510004,
+   "steps_per_period": 8000,
+   "mu_step_product": 50.43120082129074,
+   "status_step_product": "unstable",
+   "mu_riccati": 50.431200399820526,
+   "status_riccati": "ok",
+   "mu_ode": null,
+   "status_ode": "skipped_overflow_gate",
+   "n_routes": 2,
+   "routes_relative_difference": 8.357330477091395e-09,
+   "mu": 50.43120082129074,
+   "mu_source": "N1_step_product",
+   "m_Phi": 259735331430.6677,
+   "H_at_Phi_c": 104069656280.4129,
+   "gamma_undamped": 6549382329882.255,
+   "damping_correction_ratio": 0.023834993371569715,
+   "undamped_reduction_within_10pct": true,
+   "mu_over_A": 0.9171419229612731,
+   "adiabatic_limit": 50.41655533138405,
+   "adiabatic_over_A": 0.9168755800513883,
+   "deviation_from_adiabatic": 0.00029048969748964905,
+   "closed_form": 51.814677624942355,
+   "closed_form_over_A": 0.9423018349881485,
+   "sturm_low": 10.862392807296187,
+   "sturm_high": 77.00146102510004
+  },
+  {
+   "V0": 1e+61,
+   "m_psi": 1000000000000000.0,
+   "a": -30236082.887500003,
+   "q": 14528083.55625,
+   "A": 5498.734662401887,
+   "stiffness_sqrt_fmax": 7700.146102510003,
+   "steps_per_period": 48382,
+   "mu_step_product": 5041.655692763426,
+   "status_step_product": "unstable",
+   "mu_riccati": 5041.655691590964,
+   "status_riccati": "ok",
+   "mu_ode": null,
+   "status_ode": "skipped_overflow_gate",
+   "n_routes": 2,
+   "routes_relative_difference": 2.3255484384880632e-10,
+   "mu": 5041.655692763426,
+   "mu_source": "N1_step_product",
+   "m_Phi": 259735331430.6677,
+   "H_at_Phi_c": 104069656280.4129,
+   "gamma_undamped": 654748056159610.5,
+   "damping_correction_ratio": 0.00023841916436719463,
+   "undamped_reduction_within_10pct": true,
+   "mu_over_A": 0.9168756090807978,
+   "adiabatic_limit": 5041.65553313841,
+   "adiabatic_over_A": 0.9168755800513891,
+   "deviation_from_adiabatic": 3.166123008420344e-08,
+   "closed_form": 5181.362843095811,
+   "closed_form_over_A": 0.9422827543441701,
+   "sturm_low": 1086.23928072962,
+   "sturm_high": 7700.146102510003
+  },
+  {
+   "V0": 1e+63,
+   "m_psi": 100000000000.0,
+   "a": -0.0030236082887499997,
+   "q": 0.0014528083556249998,
+   "A": 0.05498734662401887,
+   "stiffness_sqrt_fmax": 0.07700146102510004,
+   "steps_per_period": 8000,
+   "mu_step_product": 0.05497777863060474,
+   "status_step_product": "unstable",
+   "mu_riccati": 0.05497812398854814,
+   "status_riccati": "ok",
+   "mu_ode": 0.05497777863011245,
+   "status_ode": "unstable",
+   "n_routes": 3,
+   "routes_relative_difference": 6.28174282122843e-06,
+   "mu": 0.05497777863060474,
+   "mu_source": "N1_step_product",
+   "m_Phi": 2597353314306.6772,
+   "H_at_Phi_c": 1040696562804.129,
+   "gamma_undamped": 71398357769.71002,
+   "damping_correction_ratio": 21.86387604657834,
+   "undamped_reduction_within_10pct": false,
+   "mu_over_A": 0.9998259964518827,
+   "adiabatic_limit": 0.050416555331383936,
+   "adiabatic_over_A": 0.9168755800513863,
+   "deviation_from_adiabatic": 0.09047074456476156,
+   "closed_form": 0.05497777947039181,
+   "closed_form_over_A": 0.9998260117242522,
+   "sturm_low": 0.010862392807296194,
+   "sturm_high": 0.07700146102510004
+  },
+  {
+   "V0": 1e+63,
+   "m_psi": 10000000000000.0,
+   "a": -30.236082887499997,
+   "q": 14.52808355625,
+   "A": 5.498734662401887,
+   "stiffness_sqrt_fmax": 7.700146102510003,
+   "steps_per_period": 8000,
+   "mu_step_product": 5.097398260744213,
+   "status_step_product": "unstable",
+   "mu_riccati": 5.0973982320368325,
+   "status_riccati": "ok",
+   "mu_ode": 5.097398232036874,
+   "status_ode": "unstable",
+   "n_routes": 3,
+   "routes_relative_difference": 5.6317711515422884e-09,
+   "mu": 5.097398260744213,
+   "mu_source": "N1_step_product",
+   "m_Phi": 2597353314306.6772,
+   "H_at_Phi_c": 1040696562804.129,
+   "gamma_undamped": 6619872133442.537,
+   "damping_correction_ratio": 0.23581193303115996,
+   "undamped_reduction_within_10pct": false,
+   "mu_over_A": 0.9270129536524376,
+   "adiabatic_limit": 5.041655533138424,
+   "adiabatic_over_A": 0.9168755800513917,
+   "deviation_from_adiabatic": 0.011056433197269545,
+   "closed_form": 5.191523256073241,
+   "closed_form_over_A": 0.9441305272594379,
+   "sturm_low": 1.086239280729618,
+   "sturm_high": 7.700146102510003
+  },
+  {
+   "V0": 1e+63,
+   "m_psi": 1000000000000000.0,
+   "a": -302360.828875,
+   "q": 145280.8355625,
+   "A": 549.8734662401888,
+   "stiffness_sqrt_fmax": 770.0146102510004,
+   "steps_per_period": 8000,
+   "mu_step_product": 504.16714049839146,
+   "status_step_product": "unstable",
+   "mu_riccati": 504.1671362012411,
+   "status_riccati": "ok",
+   "mu_ode": null,
+   "status_ode": "skipped_overflow_gate",
+   "n_routes": 2,
+   "routes_relative_difference": 8.523265476669887e-09,
+   "mu": 504.16714049839146,
+   "mu_source": "N1_step_product",
+   "m_Phi": 2597353314306.6772,
+   "H_at_Phi_c": 1040696562804.129,
+   "gamma_undamped": 654750096669008.6,
+   "damping_correction_ratio": 0.002384184213408888,
+   "undamped_reduction_within_10pct": true,
+   "mu_over_A": 0.9168784665055424,
+   "adiabatic_limit": 504.16555331383825,
+   "adiabatic_over_A": 0.916875580051384,
+   "deviation_from_adiabatic": 3.148141603057995e-06,
+   "closed_form": 518.1363882241865,
+   "closed_form_over_A": 0.942282943323293,
+   "sturm_low": 108.62392807296196,
+   "sturm_high": 770.0146102510004
+  },
+  {
+   "V0": 1e+64,
+   "m_psi": 100000000000.0,
+   "a": -0.000302360828875,
+   "q": 0.0001452808355625,
+   "A": 0.017388525782107003,
+   "stiffness_sqrt_fmax": 0.02435,
+   "steps_per_period": 8000,
+   "mu_step_product": 0.017388222416512784,
+   "status_step_product": "unstable",
+   "mu_riccati": 0.017388332675206057,
+   "status_riccati": "ok",
+   "mu_ode": 0.017388222416457176,
+   "status_ode": "unstable",
+   "n_routes": 3,
+   "routes_relative_difference": 6.340961548214448e-06,
+   "mu": 0.017388222416512784,
+   "mu_source": "N1_step_product",
+   "m_Phi": 8213552361396.304,
+   "H_at_Phi_c": 3290971491569.516,
+   "gamma_undamped": 71409537644.81636,
+   "damping_correction_ratio": 69.12882228572465,
+   "undamped_reduction_within_10pct": false,
+   "mu_over_A": 0.9999825536909788,
+   "adiabatic_limit": 0.015943114662707945,
+   "adiabatic_over_A": 0.9168755800513921,
+   "deviation_from_adiabatic": 0.09064149536508363,
+   "closed_form": 0.017388222419107893,
+   "closed_form_over_A": 0.9999825538402214,
+   "sturm_low": 0.0034349902110486458,
+   "sturm_high": 0.02435
+  },
+  {
+   "V0": 1e+64,
+   "m_psi": 10000000000000.0,
+   "a": -3.02360828875,
+   "q": 1.452808355625,
+   "A": 1.7388525782107005,
+   "stiffness_sqrt_fmax": 2.435,
+   "steps_per_period": 8000,
+   "mu_step_product": 1.654952592933868,
+   "status_step_product": "unstable",
+   "mu_riccati": 1.6549525881178935,
+   "status_riccati": "ok",
+   "mu_ode": 1.654952588110165,
+   "status_ode": "unstable",
+   "n_routes": 3,
+   "routes_relative_difference": 2.914707655791122e-09,
+   "mu": 1.654952592933868,
+   "mu_source": "N1_step_product",
+   "m_Phi": 8213552361396.304,
+   "H_at_Phi_c": 3290971491569.516,
+   "gamma_undamped": 6796519888845.453,
+   "damping_correction_ratio": 0.7263213112134137,
+   "undamped_reduction_within_10pct": false,
+   "mu_over_A": 0.9517497996505451,
+   "adiabatic_limit": 1.5943114662707842,
+   "adiabatic_over_A": 0.9168755800513861,
+   "deviation_from_adiabatic": 0.038035934599986256,
+   "closed_form": 1.6634340229185893,
+   "closed_form_over_A": 0.9566274011741019,
+   "sturm_low": 0.34349902110486463,
+   "sturm_high": 2.435
+  },
+  {
+   "V0": 1e+64,
+   "m_psi": 1000000000000000.0,
+   "a": -30236.0828875,
+   "q": 14528.08355625,
+   "A": 173.88525782107004,
+   "stiffness_sqrt_fmax": 243.5,
+   "steps_per_period": 8000,
+   "mu_step_product": 159.43610863771556,
+   "status_step_product": "unstable",
+   "mu_riccati": 159.436107280187,
+   "status_riccati": "ok",
+   "mu_ode": null,
+   "status_ode": "skipped_overflow_gate",
+   "n_routes": 2,
+   "routes_relative_difference": 8.5145615524243e-09,
+   "mu": 159.43610863771556,
+   "mu_source": "N1_step_product",
+   "m_Phi": 8213552361396.304,
+   "H_at_Phi_c": 3290971491569.516,
+   "gamma_undamped": 654768413296573.1,
+   "damping_correction_ratio": 0.0075392415655798255,
+   "undamped_reduction_within_10pct": true,
+   "mu_over_A": 0.9169041161716951,
+   "adiabatic_limit": 159.4311466270785,
+   "adiabatic_over_A": 0.9168755800513866,
+   "deviation_from_adiabatic": 3.112321991050327e-05,
+   "closed_form": 163.84941126378405,
+   "closed_form_over_A": 0.9422846612585583,
+   "sturm_low": 34.34990211048645,
+   "sturm_high": 243.5
+  }
+ ],
+ "grid_routes_max_relative_difference": 6.340961548214448e-06,
+ "grid_rows_with_two_or_more_routes": 12,
+ "grid_rows_unresolved": [
+  {
+   "V0": 1e+55,
+   "m_psi": 1000000000000000.0,
+   "A": 5498734.662401888,
+   "stiffness": 7700146.102510003,
+   "adiabatic_over_A": 0.9168755800513819
+  },
+  {
+   "V0": 1e+58,
+   "m_psi": 1000000000000000.0,
+   "A": 173885.25782107006,
+   "stiffness": 243500.00000000003,
+   "adiabatic_over_A": 0.9168755800513848
+  }
+ ],
+ "grid_rows_exact": 13,
+ "grid_pumping_max_mu_over_A": 0.9999825536909788,
+ "grid_pumping_rows_above_one": 0,
+ "grid_adiabatic_max_over_A": 0.9168755800513921,
+ "grid_adiabatic_rows_above_one": 0,
+ "grid_max_deviation_from_adiabatic": 0.09064149536508363,
+ "damping_and_validity": {
+  "statement": "the reduction drops 3H·δψ̇. With H/m_Φ = 0.4006 (V0-independent: both scale as √V0 in the code convention, 0.284 in the pre-registration text) the neglected term shifts the growth rate by 1.5H/γ, which is 1e-4 or less on the large-μ rows but exceeds 1 on the small-μ ones; the undamped reduction therefore describes the *equation*, not the model, on those rows",
+  "H_over_m_Phi": [
+   0.400676
+  ],
+  "rule": "damping can only lower the growth rate: with constant H, x = e^{−3Ht/2}y and y'' = (m_eff² + 9H²/4)y, so γ_x = γ_y − 3H/2 ≤ √|m_eff²|. Hence the undamped μ stays an upper bound and the no-pumping conclusion survives, but the closed-form value is not the model's growth rate",
+  "rows_within_10pct": 10,
+  "rows_beyond_10pct": [
+   {
+    "V0": 1e+61,
+    "m_psi": 100000000000.0,
+    "A": 0.5498734662401888,
+    "mu": 0.5424158048541117,
+    "damping_correction_ratio": 2.2160625235082585
+   },
+   {
+    "V0": 1e+63,
+    "m_psi": 100000000000.0,
+    "A": 0.05498734662401887,
+    "mu": 0.05497777863060474,
+    "damping_correction_ratio": 21.86387604657834
+   },
+   {
+    "V0": 1e+63,
+    "m_psi": 10000000000000.0,
+    "A": 5.498734662401887,
+    "mu": 5.097398260744213,
+    "damping_correction_ratio": 0.23581193303115996
+   },
+   {
+    "V0": 1e+64,
+    "m_psi": 100000000000.0,
+    "A": 0.017388525782107003,
+    "mu": 0.017388222416512784,
+    "damping_correction_ratio": 69.12882228572465
+   },
+   {
+    "V0": 1e+64,
+    "m_psi": 10000000000000.0,
+    "A": 1.7388525782107005,
+    "mu": 1.654952592933868,
+    "damping_correction_ratio": 0.7263213112134137
+   }
+  ]
+ },
+ "resonance_analysis": {
+  "finding": "for a < 0 the modulation is *not* resonant: the Mathieu tongues hang off a = n² > 0 (n ≥ 1), where the undriven solution oscillates, and no grid row is near one. The correct statement for a < 0 is weaker than 'always unstable': the exponent is real while q ≲ |a|/2 (the Sturm strip |a| ≥ 2|q|, where f = −a + 2q cos 2z keeps one sign), and inside the strip μ decreases from √|a| as q grows; for q beyond it stability islands appear (measured: a = −0.09 is stable for q ∈ [0.45, 0.80]) and μ can fall and rise again (a = −1: μ(1) = 0.844, μ(1.5) = 0.369, μ(2) = 0.755)",
+  "grid_position": "every grid row sits at q = 0.981·|a|/2, i.e. just inside the Sturm strip, so every row is unstable (μ real, μ < √|a|)",
+  "tests": [
+   {
+    "a": -1.0,
+    "q": 0.0,
+    "log_half_trace": 2.450311174258609,
+    "mu": 1.000000000000148,
+    "status": "unstable",
+    "mu_ode": 0.9999999999999927,
+    "status_ode": "unstable",
+    "unstable": true
+   },
+   {
+    "a": -1.0,
+    "q": 0.1,
+    "log_half_trace": 2.446391771807787,
+    "mu": 0.9987477287004366,
+    "status": "unstable",
+    "mu_ode": 0.9987477286359496,
+    "status_ode": "unstable",
+    "unstable": true
+   },
+   {
+    "a": -1.0,
+    "q": 1.0,
+    "log_half_trace": 1.964087184936438,
+    "mu": 0.8442462330231374,
+    "status": "unstable",
+    "mu_ode": 0.8442462228408498,
+    "status_ode": "unstable",
+    "unstable": true
+   },
+   {
+    "a": -1.0,
+    "q": 10.0,
+    "log_half_trace": 4.665518336533388,
+    "mu": 1.7057091576326795,
+    "status": "unstable",
+    "mu_ode": 1.705709232387731,
+    "status_ode": "unstable",
+    "unstable": true
+   },
+   {
+    "a": -1.0,
+    "q": 100.0,
+    "log_half_trace": 16.105732122854693,
+    "mu": 5.34724935908515,
+    "status": "unstable",
+    "mu_ode": 5.347249268635717,
+    "status_ode": "unstable",
+    "unstable": true
+   },
+   {
+    "a": -1.0,
+    "q": 1000.0,
+    "log_half_trace": 53.59545249075368,
+    "mu": 17.280597982453216,
+    "status": "unstable",
+    "mu_ode": 17.280598168186124,
+    "status_ode": "unstable",
+    "unstable": true
+   }
+  ],
+  "stability_scan": [
+   {
+    "a": -1.0,
+    "sturm_half": 0.5,
+    "points": [
+     {
+      "q": 0.1,
+      "q_over_sturm_half": 0.2,
+      "mu": 0.9987477287004366,
+      "status": "unstable",
+      "mu_ode": 0.9987477286359496,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.3,
+      "q_over_sturm_half": 0.6,
+      "mu": 0.9885622028663078,
+      "status": "unstable",
+      "mu_ode": 0.9885622022684655,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.4,
+      "q_over_sturm_half": 0.8,
+      "mu": 0.9793954345362912,
+      "status": "unstable",
+      "mu_ode": 0.9793954334447255,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.45,
+      "q_over_sturm_half": 0.9,
+      "mu": 0.973708003172444,
+      "status": "unstable",
+      "mu_ode": 0.9737080017678165,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.5,
+      "q_over_sturm_half": 1.0,
+      "mu": 0.9672376533639132,
+      "status": "unstable",
+      "mu_ode": 0.9672376515967155,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.55,
+      "q_over_sturm_half": 1.1,
+      "mu": 0.9599408165059435,
+      "status": "unstable",
+      "mu_ode": 0.9599408143214624,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.6,
+      "q_over_sturm_half": 1.2,
+      "mu": 0.9517658815507422,
+      "status": "unstable",
+      "mu_ode": 0.9517658788879574,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.7,
+      "q_over_sturm_half": 1.4,
+      "mu": 0.9325259699953422,
+      "status": "unstable",
+      "mu_ode": 0.9325259661599045,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.8,
+      "q_over_sturm_half": 1.6,
+      "mu": 0.9088779423146551,
+      "status": "unstable",
+      "mu_ode": 0.9088779369422175,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 1.0,
+      "q_over_sturm_half": 2.0,
+      "mu": 0.8442462330231374,
+      "status": "unstable",
+      "mu_ode": 0.8442462228408498,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 1.5,
+      "q_over_sturm_half": 3.0,
+      "mu": 0.36869801963289284,
+      "status": "unstable",
+      "mu_ode": 0.36869791151898224,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 2.0,
+      "q_over_sturm_half": 4.0,
+      "mu": 0.7553542433496728,
+      "status": "unstable",
+      "mu_ode": 0.7553542922000422,
+      "status_ode": "unstable",
+      "routes_agree": true
+     }
+    ],
+    "stable_q": []
+   },
+   {
+    "a": -0.25,
+    "sturm_half": 0.125,
+    "points": [
+     {
+      "q": 0.1,
+      "q_over_sturm_half": 0.8,
+      "mu": 0.4959731021544259,
+      "status": "unstable",
+      "mu_ode": 0.4959731019460092,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.3,
+      "q_over_sturm_half": 2.4,
+      "mu": 0.4616306743177284,
+      "status": "unstable",
+      "mu_ode": 0.4616306722113856,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.4,
+      "q_over_sturm_half": 3.2,
+      "mu": 0.42786546462520014,
+      "status": "unstable",
+      "mu_ode": 0.42786546041484547,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.45,
+      "q_over_sturm_half": 3.6,
+      "mu": 0.40522265240570976,
+      "status": "unstable",
+      "mu_ode": 0.4052226466290648,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.5,
+      "q_over_sturm_half": 4.0,
+      "mu": 0.3775092880904193,
+      "status": "unstable",
+      "mu_ode": 0.37750928019658436,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.55,
+      "q_over_sturm_half": 4.4,
+      "mu": 0.34311810674037657,
+      "status": "unstable",
+      "mu_ode": 0.34311809585035236,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.6,
+      "q_over_sturm_half": 4.8,
+      "mu": 0.29920456013109376,
+      "status": "unstable",
+      "mu_ode": 0.29920454464251023,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.7,
+      "q_over_sturm_half": 5.6,
+      "mu": 0.14493017034371147,
+      "status": "unstable",
+      "mu_ode": 0.144930122061636,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.8,
+      "q_over_sturm_half": 6.4,
+      "mu": 0.0,
+      "status": "stable",
+      "mu_ode": 0.0,
+      "status_ode": "stable",
+      "routes_agree": true
+     },
+     {
+      "q": 1.0,
+      "q_over_sturm_half": 8.0,
+      "mu": 0.0,
+      "status": "stable",
+      "mu_ode": 0.0,
+      "status_ode": "stable",
+      "routes_agree": true
+     },
+     {
+      "q": 1.5,
+      "q_over_sturm_half": 12.0,
+      "mu": 0.632746084230142,
+      "status": "unstable",
+      "mu_ode": 0.6327461114144892,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 2.0,
+      "q_over_sturm_half": 16.0,
+      "mu": 0.888432285819489,
+      "status": "unstable",
+      "mu_ode": 0.8884323056119849,
+      "status_ode": "unstable",
+      "routes_agree": true
+     }
+    ],
+    "stable_q": [
+     0.8,
+     1.0
+    ]
+   },
+   {
+    "a": -0.09,
+    "sturm_half": 0.045,
+    "points": [
+     {
+      "q": 0.1,
+      "q_over_sturm_half": 2.2222222222222223,
+      "mu": 0.2922281942000708,
+      "status": "unstable",
+      "mu_ode": 0.2922281937938697,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.3,
+      "q_over_sturm_half": 6.666666666666667,
+      "mu": 0.21771116496738485,
+      "status": "unstable",
+      "mu_ode": 0.21771115977406733,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.4,
+      "q_over_sturm_half": 8.88888888888889,
+      "mu": 0.11071337143437092,
+      "status": "unstable",
+      "mu_ode": 0.1107133522739846,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.45,
+      "q_over_sturm_half": 10.0,
+      "mu": 0.0,
+      "status": "stable",
+      "mu_ode": 0.0,
+      "status_ode": "stable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.5,
+      "q_over_sturm_half": 11.11111111111111,
+      "mu": 0.0,
+      "status": "stable",
+      "mu_ode": 0.0,
+      "status_ode": "stable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.55,
+      "q_over_sturm_half": 12.222222222222223,
+      "mu": 0.0,
+      "status": "stable",
+      "mu_ode": 0.0,
+      "status_ode": "stable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.6,
+      "q_over_sturm_half": 13.333333333333334,
+      "mu": 0.0,
+      "status": "stable",
+      "mu_ode": 0.0,
+      "status_ode": "stable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.7,
+      "q_over_sturm_half": 15.555555555555555,
+      "mu": 0.0,
+      "status": "stable",
+      "mu_ode": 0.0,
+      "status_ode": "stable",
+      "routes_agree": true
+     },
+     {
+      "q": 0.8,
+      "q_over_sturm_half": 17.77777777777778,
+      "mu": 0.0,
+      "status": "stable",
+      "mu_ode": 0.0,
+      "status_ode": "stable",
+      "routes_agree": true
+     },
+     {
+      "q": 1.0,
+      "q_over_sturm_half": 22.22222222222222,
+      "mu": 0.12931460217093768,
+      "status": "unstable",
+      "mu_ode": 0.12931470051574245,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 1.5,
+      "q_over_sturm_half": 33.333333333333336,
+      "mu": 0.668066832863278,
+      "status": "unstable",
+      "mu_ode": 0.6680668546769686,
+      "status_ode": "unstable",
+      "routes_agree": true
+     },
+     {
+      "q": 2.0,
+      "q_over_sturm_half": 44.44444444444444,
+      "mu": 0.8871568409623521,
+      "status": "unstable",
+      "mu_ode": 0.8871568587788746,
+      "status_ode": "unstable",
+      "routes_agree": true
+     }
+    ],
+    "stable_q": [
+     0.45,
+     0.5,
+     0.55,
+     0.6,
+     0.7,
+     0.8
+    ]
+   }
+  ],
+  "degeneracy": "the tongue tips are at a = n², n ≥ 1; near them the perturbation theory of A1–A3 fails (small divisors), and no grid row approaches one"
+ },
+ "error_map": [
+  {
+   "A": 0.3,
+   "q_over_one_plus_A2": 0.05,
+   "q": 0.05450000000000001,
+   "mu": 0.297718215133561,
+   "status": "unstable",
+   "closed_form": 0.29772916666666666,
+   "relative_error": 3.6784894403383996e-05,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 0.3,
+   "q_over_one_plus_A2": 0.1,
+   "q": 0.10900000000000001,
+   "mu": 0.2907370973216592,
+   "status": "unstable",
+   "closed_form": 0.29091666666666666,
+   "relative_error": 0.0006176347864159545,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 0.3,
+   "q_over_one_plus_A2": 0.3,
+   "q": 0.327,
+   "mu": 0.1976643523035163,
+   "status": "unstable",
+   "closed_form": 0.21825,
+   "relative_error": 0.10414446235036931,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 0.3,
+   "q_over_one_plus_A2": 0.5,
+   "q": 0.545,
+   "mu": 0.0,
+   "status": "stable",
+   "closed_form": 0.07291666666666663,
+   "relative_error": null,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 0.3,
+   "q_over_one_plus_A2": 1.0,
+   "q": 1.09,
+   "mu": 0.32121022887410583,
+   "status": "unstable",
+   "closed_form": -0.6083333333333334,
+   "relative_error": 2.8938790818263818,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 0.3,
+   "q_over_one_plus_A2": 3.0,
+   "q": 3.2700000000000005,
+   "mu": 1.1842074010486,
+   "status": "unstable",
+   "closed_form": -7.875000000000003,
+   "relative_error": 7.650017550157848,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 1.0,
+   "q_over_one_plus_A2": 0.05,
+   "q": 0.1,
+   "mu": 0.9987477287004366,
+   "status": "unstable",
+   "closed_form": 0.99875,
+   "relative_error": 2.2741474129639845e-06,
+   "inside_sturm_region": true
+  },
+  {
+   "A": 1.0,
+   "q_over_one_plus_A2": 0.1,
+   "q": 0.2,
+   "mu": 0.9949633797742129,
+   "status": "unstable",
+   "closed_form": 0.995,
+   "relative_error": 3.680560162466349e-05,
+   "inside_sturm_region": true
+  },
+  {
+   "A": 1.0,
+   "q_over_one_plus_A2": 0.3,
+   "q": 0.6,
+   "mu": 0.9517658815507422,
+   "status": "unstable",
+   "closed_form": 0.955,
+   "relative_error": 0.003398018895138744,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 1.0,
+   "q_over_one_plus_A2": 0.5,
+   "q": 1.0,
+   "mu": 0.8442462330231374,
+   "status": "unstable",
+   "closed_form": 0.875,
+   "relative_error": 0.03642748498472693,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 1.0,
+   "q_over_one_plus_A2": 1.0,
+   "q": 2.0,
+   "mu": 0.7553542433496728,
+   "status": "unstable",
+   "closed_form": 0.5,
+   "relative_error": 0.33805892479968874,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 1.0,
+   "q_over_one_plus_A2": 3.0,
+   "q": 6.0,
+   "mu": 1.5586128723092902,
+   "status": "unstable",
+   "closed_form": -3.5,
+   "relative_error": 3.2455864840987028,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 3.0,
+   "q_over_one_plus_A2": 0.05,
+   "q": 0.5,
+   "mu": 2.997912373652364,
+   "status": "unstable",
+   "closed_form": 2.997916666666667,
+   "relative_error": 1.4320012620929398e-06,
+   "inside_sturm_region": true
+  },
+  {
+   "A": 3.0,
+   "q_over_one_plus_A2": 0.1,
+   "q": 1.0,
+   "mu": 2.9915972922243967,
+   "status": "unstable",
+   "closed_form": 2.9916666666666667,
+   "relative_error": 2.318976636670592e-05,
+   "inside_sturm_region": true
+  },
+  {
+   "A": 3.0,
+   "q_over_one_plus_A2": 0.3,
+   "q": 3.0,
+   "mu": 2.9186968408923906,
+   "status": "unstable",
+   "closed_form": 2.925,
+   "relative_error": 0.002159579925978907,
+   "inside_sturm_region": true
+  },
+  {
+   "A": 3.0,
+   "q_over_one_plus_A2": 0.5,
+   "q": 5.0,
+   "mu": 2.72580285929401,
+   "status": "unstable",
+   "closed_form": 2.7916666666666665,
+   "relative_error": 0.02416308543667586,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 3.0,
+   "q_over_one_plus_A2": 1.0,
+   "q": 10.0,
+   "mu": 2.7843435999410553,
+   "status": "unstable",
+   "closed_form": 2.1666666666666665,
+   "relative_error": 0.22183933523415178,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 3.0,
+   "q_over_one_plus_A2": 3.0,
+   "q": 30.0,
+   "mu": 2.678133911254799,
+   "status": "unstable",
+   "closed_form": -4.5,
+   "relative_error": 2.680274455690527,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 10.0,
+   "q_over_one_plus_A2": 0.05,
+   "q": 5.050000000000001,
+   "mu": 9.993672880276648,
+   "status": "unstable",
+   "closed_form": 9.9936875,
+   "relative_error": 1.4628979282262335e-06,
+   "inside_sturm_region": true
+  },
+  {
+   "A": 10.0,
+   "q_over_one_plus_A2": 0.1,
+   "q": 10.100000000000001,
+   "mu": 9.974513066745015,
+   "status": "unstable",
+   "closed_form": 9.97475,
+   "relative_error": 2.3753866820361476e-05,
+   "inside_sturm_region": true
+  },
+  {
+   "A": 10.0,
+   "q_over_one_plus_A2": 0.3,
+   "q": 30.299999999999997,
+   "mu": 9.750344092857793,
+   "status": "unstable",
+   "closed_form": 9.77275,
+   "relative_error": 0.0022979606595238105,
+   "inside_sturm_region": true
+  },
+  {
+   "A": 10.0,
+   "q_over_one_plus_A2": 0.5,
+   "q": 50.5,
+   "mu": 9.074765520627768,
+   "status": "unstable",
+   "closed_form": 9.36875,
+   "relative_error": 0.03239582099438042,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 10.0,
+   "q_over_one_plus_A2": 1.0,
+   "q": 101.0,
+   "mu": 8.482380841918248,
+   "status": "unstable",
+   "closed_form": 7.475,
+   "relative_error": 0.11876156714633368,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 10.0,
+   "q_over_one_plus_A2": 3.0,
+   "q": 303.0,
+   "mu": 11.198903376456677,
+   "status": "unstable",
+   "closed_form": -12.725000000000001,
+   "relative_error": 2.136271969874445,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 100.0,
+   "q_over_one_plus_A2": 0.05,
+   "q": 500.05,
+   "mu": 99.93734663446308,
+   "status": "unstable",
+   "closed_form": 99.93749375,
+   "relative_error": 1.4720776753951344e-06,
+   "inside_sturm_region": true
+  },
+  {
+   "A": 100.0,
+   "q_over_one_plus_A2": 0.1,
+   "q": 1000.1,
+   "mu": 99.7475894847547,
+   "status": "unstable",
+   "closed_form": 99.749975,
+   "relative_error": 2.3915517734618094e-05,
+   "inside_sturm_region": true
+  },
+  {
+   "A": 100.0,
+   "q_over_one_plus_A2": 0.3,
+   "q": 3000.2999999999997,
+   "mu": 97.52220787571683,
+   "status": "unstable",
+   "closed_form": 97.749775,
+   "relative_error": 0.0023334902812411993,
+   "inside_sturm_region": true
+  },
+  {
+   "A": 100.0,
+   "q_over_one_plus_A2": 0.5,
+   "q": 5000.5,
+   "mu": 90.13526336172367,
+   "status": "unstable",
+   "closed_form": 93.749375,
+   "relative_error": 0.04009653384793987,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 100.0,
+   "q_over_one_plus_A2": 1.0,
+   "q": 10001.0,
+   "mu": 85.74583075571337,
+   "status": "unstable",
+   "closed_form": 74.9975,
+   "relative_error": 0.12535105976563404,
+   "inside_sturm_region": false
+  },
+  {
+   "A": 100.0,
+   "q_over_one_plus_A2": 3.0,
+   "q": 30003.0,
+   "mu": 110.84752229392191,
+   "status": "unstable",
+   "closed_form": -125.02250000000001,
+   "relative_error": 2.127878164642164,
+   "inside_sturm_region": false
+  }
+ ]
+}

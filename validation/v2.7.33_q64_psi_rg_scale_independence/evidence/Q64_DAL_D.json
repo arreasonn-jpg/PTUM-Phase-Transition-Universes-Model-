@@ -1,0 +1,58 @@
+{
+  "girdiler": [
+    {
+      "durum": "DIS_INPUT",
+      "gerekli": "4-nokta fonksiyonunun UV diverjansi veya 2-loop potansiyel",
+      "girdi": "b_lambda_psi (oz-etkilesim)",
+      "sifir_doldurma": "HAYIR",
+      "turetim": "KANONIK SEKTORDEN TURETILEMEZ"
+    },
+    {
+      "durum": "DIS_INPUT",
+      "gerekli": "2-nokta diverjansi / kutle karsi-terimi",
+      "girdi": "b_m2psi (kutle)",
+      "sifir_doldurma": "HAYIR",
+      "turetim": "KANONIK SEKTORDEN TURETILEMEZ"
+    },
+    {
+      "durum": "DIS_INPUT_1LOOP_SIFIR",
+      "gerekli": "2-loop Z_psi",
+      "girdi": "gamma_psi (alan anomal boyutu)",
+      "sifir_doldurma": "SIFIR=1-LOOP SONUCU (gerekce var)",
+      "turetim": "1-loop'da O(lam^2) -> 0; 2-loop degeri hesaplanmadi"
+    },
+    {
+      "durum": "HESAPLANAMAZ",
+      "gerekli": "karisik sektor karsi-terim hesabi",
+      "girdi": "b_h (Phi^2 psi^2 katsayisi)",
+      "sifir_doldurma": "HAYIR (sembolik h)",
+      "turetim": "Karisik 4-nokta diverjansi; kanonik metinde karsi-terim yok"
+    },
+    {
+      "durum": "HESAPLANAMAZ",
+      "gerekli": "operator bazisi + karsi-terim matrisi",
+      "girdi": "karisim matrisi (Phi^2 psi^2 <-> psi^4)",
+      "sifir_doldurma": "HAYIR",
+      "turetim": "operator bazisi tanimsiz (S1 R07)"
+    },
+    {
+      "durum": "KAPSAM_DISI",
+      "gerekli": "SM sektoru tanimi",
+      "girdi": "SM baglasim betalari",
+      "sifir_doldurma": "HAYIR",
+      "turetim": "psi-SM baglasimi kanonik metinde yok (S1 R06)"
+    },
+    {
+      "durum": "YOK",
+      "gerekli": "xi tanimi",
+      "girdi": "egrilik baglasimi xi (R psi^2)",
+      "sifir_doldurma": "HAYIR",
+      "turetim": "kanonik Lagrangiyen'de xi terimi yok"
+    }
+  ],
+  "ozet": {
+    "hesaplanamaz": 2,
+    "toplam": 7
+  },
+  "schema": "ptum.q64/v1.0"
+}

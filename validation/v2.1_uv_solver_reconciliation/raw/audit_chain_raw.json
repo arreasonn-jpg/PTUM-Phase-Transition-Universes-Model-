@@ -1,0 +1,515 @@
+{
+ "dimensional": {
+  "rows": [
+   {
+    "field": "omega_res",
+    "value": 10000000000.0,
+    "unit": "GeV",
+    "source_equation": "not derived anywhere in the repository",
+    "target_equation": "sets the PTUM unit scale: length = 1/omega_res, momentum = omega_res",
+    "conversion_formula": "boost from dimensionless omega_res=1 to GeV",
+    "independent_recomputation": null,
+    "rel_difference": null,
+    "dimensional_validity": "PASS",
+    "physical_correctness": "UNKNOWN",
+    "status": "EXTERNAL",
+    "note": "a benchmark, not a derivation: every GeV number downstream is conditional on it"
+   },
+   {
+    "field": "m_chi",
+    "value": 1000000000.0,
+    "unit": "GeV",
+    "source_equation": "m_chi = 0.1 omega_res (G6 input ratio)",
+    "target_equation": "m_chi in the mode ODE",
+    "conversion_formula": "m_chi_GeV = 0.1 * omega_res_GeV",
+    "independent_recomputation": 1000000000.0,
+    "rel_difference": 0.0,
+    "dimensional_validity": "PASS",
+    "physical_correctness": "UNKNOWN",
+    "status": "EXTERNAL",
+    "note": "ratio is a model input; the absolute value inherits G1"
+   },
+   {
+    "field": "a3n_chi",
+    "value": 0.01514178,
+    "unit": "omega_res^0 (comoving, dimensionless)",
+    "source_equation": "G6 mode ODE, band-limited sum",
+    "target_equation": "comoving number per unit omega_res^-3",
+    "conversion_formula": "direct from the G6 quadrature",
+    "independent_recomputation": 0.01514178,
+    "rel_difference": 0.0,
+    "dimensional_validity": "PASS",
+    "physical_correctness": "NO: band-limited, tail index p ~ 2.1 (see G6 artifact)",
+    "status": "PROVISIONAL",
+    "note": "k_max 4 -> 64 changes this by 8.023e-03; quote with the cutoff"
+   },
+   {
+    "field": "n_chi_physical",
+    "value": 3.8469191390025994e+27,
+    "unit": "GeV^3",
+    "source_equation": "n = a3n_chi * omega_res^3 / a_end^3",
+    "target_equation": "physical number density at a_end",
+    "conversion_formula": "a3n * omega_res^3 / a_end^3",
+    "independent_recomputation": 3.8469191390025994e+27,
+    "rel_difference": 0.0,
+    "dimensional_validity": "PASS",
+    "physical_correctness": "NO: inherits the cutoff divergence of a3n",
+    "status": "PROVISIONAL",
+    "note": "reproduces the v2.0 bridge value within 2.89e-03 (difference is the producer's grid)"
+   },
+   {
+    "field": "rho_chi",
+    "value": null,
+    "unit": "omega_res^4",
+    "source_equation": "G6 energy sum (bare - adiabatic reference)",
+    "target_equation": "energy density at a_end",
+    "conversion_formula": "not recomputed independently here",
+    "independent_recomputation": null,
+    "rel_difference": null,
+    "dimensional_validity": "PASS",
+    "physical_correctness": "NO: cutoff spread 2.5 % (order 0) to 24 % (order 2)",
+    "status": "PROVISIONAL",
+    "note": "see G6_UV_CONVERGENCE_CLOSURE_v2.1.json part_B.rho_chi_ladder"
+   },
+   {
+    "field": "Gamma_chi",
+    "value": 7.0375e-17,
+    "unit": "GeV",
+    "source_equation": "Wilson benchmark widths (unbroken and broken phase)",
+    "target_equation": "source term of the bath equation",
+    "conversion_formula": "sum of the quoted pair widths",
+    "independent_recomputation": null,
+    "rel_difference": null,
+    "dimensional_validity": "PASS",
+    "physical_correctness": "NO: operator not derived from the PTUM action; mixing of phases",
+    "status": "MISSING",
+    "note": "the number exists, the derivation does not"
+   },
+   {
+    "field": "T_reh",
+    "value": 7.0771,
+    "unit": "GeV",
+    "source_equation": "T = (30 rho_r/(pi^2 g_*))^(1/4)",
+    "target_equation": "temperature at H = Gamma",
+    "conversion_formula": "T = (45 s /(2 pi^2 g_*s))^(1/3)",
+    "independent_recomputation": 6.978045354360097,
+    "rel_difference": 0.013996502188735934,
+    "dimensional_validity": "PASS",
+    "physical_correctness": "CONDITIONAL: needs T << omega_res and an external Gamma",
+    "status": "DERIVED",
+    "note": "s -> T reproduces the quoted value to 1.40e-02; the ratio T_reh/omega_res = 7.077e-10 requires omega_res >> 7 GeV"
+   },
+   {
+    "field": "Y_chi",
+    "value": 5.204262537412127e+22,
+    "unit": "dimensionless",
+    "source_equation": "Y = D n/s with D the dilution from a_end to T_reh",
+    "target_equation": "yield at reheating",
+    "conversion_formula": "Y = D * n_chi_physical / s(T_reh), D = 0.18999309",
+    "independent_recomputation": 5.189245137705403e+22,
+    "rel_difference": 0.0028855961048790085,
+    "dimensional_validity": "PASS",
+    "physical_correctness": "NO: 5.2e22 is not a yield any thermal history can produce",
+    "status": "PROVISIONAL",
+    "note": "the value is a direct consequence of a cutoff-divergent n_chi divided by a small entropy"
+   },
+   {
+    "field": "Omega_chi_h2",
+    "value": 1.4279910296529695e+40,
+    "unit": "dimensionless",
+    "source_equation": "Omega h^2 = Y m_chi s0 / (rho_c/h^2)",
+    "target_equation": "relic abundance",
+    "conversion_formula": "Y * m * s0 / (rho_c/h^2)",
+    "independent_recomputation": 1.4238536150834071e+40,
+    "rel_difference": 0.0028973673389025545,
+    "dimensional_validity": "PASS",
+    "physical_correctness": "NO: 1.190e+41 times the observed cold dark matter density",
+    "status": "PROVISIONAL",
+    "note": "dimensionally valid, physically excluded; the chain's own link S4 fails"
+   }
+  ],
+  "independent_route": {
+   "n_phys": 3.8469191390025994e+27,
+   "T_reh": 6.978045354360097,
+   "Y": 5.189245137705403e+22,
+   "Omega_h2": 1.4238536150834071e+40,
+   "dilution_factor": 0.18999308859787623,
+   "note": "the yield and the abundance both include the post-end dilution D; omitting it is a factor 5.3 error, which is why it is written into the formula"
+  },
+  "sensitivity_to_the_external_scale": {
+   "d_log_Omega_d_log_omega_res": 4.0,
+   "why": "Y proportional to omega_res^3 through n_chi, m_chi proportional to omega_res, so Omega h^2 proportional to omega_res^4",
+   "one_decade": "a factor 1e4 in the relic abundance",
+   "reading": "the relic abundance of this model is set by the undetermined external scale, not by the model's dynamics: no prediction exists"
+  }
+ },
+ "channels": {
+  "rows": [
+   {
+    "id": "C1",
+    "name": "Phi -> chi chi (parametric resonance, multi-particle)",
+    "operator": "g Phi^2 chi^2",
+    "amplitude": "g = 4.0 (dimensionless, model input)",
+    "phase_space": "non-perturbative coherent production, no 2->2 phase space",
+    "width": "not defined (parametric); the transfer rate is computed from the mode ODE",
+    "provenance": "DERIVED from the model Lagrangian, integrated",
+    "validity": "band-limited: the number density diverges as k^{-2.1} in the UV (v2.1 §4)",
+    "status": "IMPLEMENTED_PARTIAL"
+   },
+   {
+    "id": "C2",
+    "name": "chi chi -> Phi Phi (inverse / back-reaction)",
+    "operator": "g Phi^2 chi^2",
+    "amplitude": "same coupling",
+    "phase_space": "Bose enhancement of the reverse reaction",
+    "width": "not computed",
+    "provenance": "MISSING",
+    "validity": "the Hartree mean-field backreaction on Phi is included; stimulated emission and the reverse reaction are not",
+    "status": "MISSING"
+   },
+   {
+    "id": "C3",
+    "name": "psi -> fbar H f (chiral three-body, unbroken phase)",
+    "operator": "L_int = -(C/Lambda) psi (fbar_L H f_R)",
+    "amplitude": "y_S = 1.739e-14 (chosen benchmark, EXTERNAL)",
+    "phase_space": "three-body",
+    "width": 0.6299127818984277,
+    "provenance": "DERIVED tree-level matching, benchmark amplitude EXTERNAL",
+    "validity": "unbroken phase only (massless fermions, no H v.e.v. insertions)",
+    "status": "PHASE_AMBIGUOUS"
+   },
+   {
+    "id": "C4",
+    "name": "psi -> t tbar (two-body, broken phase)",
+    "operator": "same",
+    "amplitude": "y_S = 1.739e-14",
+    "phase_space": "two-body with m_f",
+    "width": 3.611782701055927e-17,
+    "provenance": "DERIVED tree-level",
+    "validity": "broken phase; requires v != 0",
+    "status": "PHASE_AMBIGUOUS"
+   },
+   {
+    "id": "C5",
+    "name": "kinematically closed / near-threshold channel (m_f = 0.49 M)",
+    "operator": "same",
+    "amplitude": "y_S = 1.739e-14",
+    "phase_space": "two-body, closing as 2 M (1 - 4m^2/M^2)^{1/2}",
+    "width": 2.846193303182849e-19,
+    "provenance": "DERIVED tree-level",
+    "validity": "suppressed by 1.3e-2 against the massless channel",
+    "status": "IMPLEMENTED"
+   },
+   {
+    "id": "C6",
+    "name": "thermally blocked channels (T >~ m_f, Pauli/Bose blocking)",
+    "operator": "same",
+    "amplitude": "same",
+    "phase_space": "thermal, blocking factors",
+    "width": "not computed; policy flag thermal_blocking_or_inverse_decays_included = false",
+    "provenance": "MISSING",
+    "validity": "irrelevant only if T << m_f at all relevant times",
+    "status": "MISSING"
+   },
+   {
+    "id": "C7",
+    "name": "neglected interactions",
+    "operator": "chi^4 self-coupling, chi^2 H^2 portal, gravitational production, chi chi -> chi chi rescattering, metric backreaction",
+    "amplitude": "no coefficient derived",
+    "phase_space": "various",
+    "width": "not computed",
+    "provenance": "MISSING",
+    "validity": "none of these is shown to be negligible",
+    "status": "MISSING"
+   },
+   {
+    "id": "C8",
+    "name": "Phi -> SM directly (condensate decay to the bath)",
+    "operator": "same Wilson operator with psi -> Phi (not demonstrated)",
+    "amplitude": "reuses y_S",
+    "phase_space": "as C3/C4",
+    "width": 7.0375e-17,
+    "provenance": "ASSUMED, not derived for the condensate",
+    "validity": "the condensate and the chi field are different degrees of freedom; using one width for both is an assumption",
+    "status": "ASSUMED"
+   }
+  ],
+  "quoted_total_width_gev": 7.0375e-17,
+  "sum_of_quoted_pair_channels_gev": 7.037502110976669e-17,
+  "sum_matches_quoted": true,
+  "inventory_complete": false,
+  "missing_channels": [
+   "C2",
+   "C6",
+   "C7",
+   "C8"
+  ],
+  "phase_ambiguous_channels": [
+   "C3",
+   "C4"
+  ],
+  "may_be_called_total_width": false,
+  "why_not": "the inventory omits the reverse reaction, thermal blocking and every neglected interaction, and it mixes an unbroken-phase three-body benchmark (0.63 GeV) with broken-phase two-body widths (3.6e-17 GeV) that differ by 16 orders of magnitude. The number 7.0375e-17 GeV is the sum of the pair channels under one phase assumption; it is not a total width",
+  "consequence": "Gate 8 cannot use Gamma_total as an input to a complete thermal history; the G8 rollout is a one-channel bookkeeping exercise"
+ },
+ "e2e": {
+  "links": [
+   {
+    "id": "S1",
+    "description": "G6 configuration -> band-limited a^3 n_chi",
+    "inputs": {
+     "g_dm": 4.0,
+     "m_chi_over_omega": 0.1,
+     "k_max": 4.0,
+     "dk": 0.05
+    },
+    "output": {
+     "a3n_chi": 0.01514178
+    },
+    "sourced": true,
+    "unit_checked": true,
+    "hashed": true,
+    "limit": "band-limited; tail index p ~ 2.1, unbounded beyond k_max",
+    "status": "PASS_WITH_LIMIT"
+   },
+   {
+    "id": "S2",
+    "description": "comoving -> physical number density",
+    "inputs": {
+     "omega_res_GeV": 10000000000.0,
+     "a_end": 1.5789,
+     "status": "EXTERNAL"
+    },
+    "output": {
+     "n_chi_GeV3": 3.8469191390025994e+27
+    },
+    "sourced": true,
+    "unit_checked": true,
+    "hashed": true,
+    "limit": "omega_res is a benchmark; n inherits the cutoff divergence",
+    "status": "PASS_WITH_LIMIT"
+   },
+   {
+    "id": "S3",
+    "description": "n_chi -> yield at reheating",
+    "inputs": {
+     "s_at_T_reh_GeV3": 14084.66991652996
+    },
+    "output": {
+     "Y_chi": 5.189245137705403e+22,
+     "dilution_factor": 0.18999308859787623
+    },
+    "sourced": true,
+    "unit_checked": true,
+    "hashed": true,
+    "limit": "Y = 5.2e22 is outside any thermal-history range; it is a symptom, not a value",
+    "status": "PARTIAL"
+   },
+   {
+    "id": "S4",
+    "description": "yield -> relic abundance vs observed dark matter",
+    "inputs": {
+     "m_chi_GeV": 1000000000.0,
+     "s0_cm3": 2891.2,
+     "rho_c_over_h2": 1.0537e-05
+    },
+    "output": {
+     "Omega_chi_h2": 1.4238536150834071e+40,
+     "ratio_to_observed": 1.1865446792361726e+41
+    },
+    "sourced": true,
+    "unit_checked": true,
+    "hashed": true,
+    "limit": "excluded by 41 orders of magnitude AND proportional to omega_res^4",
+    "status": "FAIL"
+   },
+   {
+    "id": "S5",
+    "description": "Gamma_chi -> reheating temperature",
+    "inputs": {
+     "Gamma_GeV": 7.0375e-17,
+     "status": "MISSING derivation"
+    },
+    "output": {
+     "T_reh_GeV": 6.978045354360097
+    },
+    "sourced": false,
+    "unit_checked": true,
+    "hashed": true,
+    "limit": "the width has no derivation from the action",
+    "status": "PASS_WITH_LIMIT"
+   },
+   {
+    "id": "S6",
+    "description": "entropy conservation across the decay",
+    "inputs": {
+     "g_star_s": 94.49918927344109
+    },
+    "output": {
+     "entropy_drift": "see G8 artifact"
+    },
+    "sourced": true,
+    "unit_checked": true,
+    "hashed": true,
+    "limit": "constant-w_c and instantaneous thermalisation assumed",
+    "status": "PASS_WITH_LIMIT"
+   }
+  ],
+  "chain_closed": false,
+  "why_not_closed": "S4 fails by 41 orders of magnitude and depends on an external scale to the fourth power; S3 is a symptom of the cutoff divergence; S5 rests on an underived width",
+  "minimal_independent_chain_reproduced": true,
+  "note": "every link is re-derived here from its own inputs; the arithmetic closes, the physics does not"
+ },
+ "maturity": {
+  "schema": "ptum.maturity_reassessment/v2.1",
+  "generated_utc": "2026-12-25T18:58:20Z",
+  "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+  "boundaries": {
+   "gate5": "NOT MET",
+   "stage5": "CLOSED",
+   "gate6": "NOT MET",
+   "gate8": "PARTIAL",
+   "pr36": "OPEN",
+   "pr36_merged": false
+  },
+  "baseline": {
+   "points": 35.0,
+   "maximum": 40.0,
+   "percent": 87.5,
+   "source": "MATURITY_REASSESSMENT_v1.2.json (PR #36)"
+  },
+  "rubric": [
+   {
+    "gate": 1,
+    "points": 4,
+    "e4": true,
+    "note": "unchanged from v1.2"
+   },
+   {
+    "gate": 2,
+    "points": 4,
+    "e4": true,
+    "note": "unchanged: analytic solution + negative control"
+   },
+   {
+    "gate": 3,
+    "points": 3,
+    "e4": false,
+    "note": "rejected, algebraic by construction"
+   },
+   {
+    "gate": 4,
+    "points": 4,
+    "e4": true,
+    "note": "unchanged"
+   },
+   {
+    "gate": 5,
+    "points": 4,
+    "e4": true,
+    "note": "unchanged; Gate 5 remains NOT MET"
+   },
+   {
+    "gate": 6,
+    "points": 4,
+    "e4": true,
+    "note": "credit is finite-band free-field only; v2.1 shows the production number is cutoff divergent and does not extend that credit"
+   },
+   {
+    "gate": 7,
+    "points": 3,
+    "e4": false,
+    "note": "none"
+   },
+   {
+    "gate": 8,
+    "points": 3,
+    "e4": false,
+    "note": "M12-3 remains an E4-CANDIDATE; the decay inventory is still incomplete"
+   },
+   {
+    "gate": 9,
+    "points": 2.5,
+    "e4": false,
+    "note": "none"
+   },
+   {
+    "gate": 10,
+    "points": 3.5,
+    "e4": false,
+    "note": "none (figure reproducibility still 0/18)"
+   }
+  ],
+  "new_evidence": [
+   {
+    "id": "M21-1",
+    "artifact": "G6_UV_CONVERGENCE_CLOSURE_v2.1.json",
+    "independence_class": "INDEPENDENT_ANALYTIC (tail exponent, lower bound) + SAME_IMPL (ladders)",
+    "counted_as_e4": false,
+    "why": "a negative result: it proves no adiabatic order converges, which withdraws a claim rather than agreeing with a physical reference"
+   },
+   {
+    "id": "M21-2",
+    "artifact": "G8_BDF_ROBUSTNESS_v2.1.json",
+    "independence_class": "IN (RK4 in the fixed-g_* limit) + SAME_IMPL",
+    "counted_as_e4": false,
+    "why": "solver robustness, not physics: the equations' physical assumptions are untouched"
+   },
+   {
+    "id": "M21-3",
+    "artifact": "G6_G8_DIMENSIONAL_AND_PHYSICAL_AUDIT_v2.1.json",
+    "independence_class": "IN (independent arithmetic route)",
+    "counted_as_e4": false,
+    "why": "dimensional bookkeeping; the physical verdict is negative"
+   },
+   {
+    "id": "M21-4",
+    "artifact": "DECAY_CHANNEL_COMPLETENESS_v2.1.json",
+    "independence_class": "inventory",
+    "counted_as_e4": false,
+    "why": "an absence of evidence, not evidence"
+   },
+   {
+    "id": "M21-5",
+    "artifact": "END_TO_END_CHAIN_REPRODUCTION_v2.1.json",
+    "independence_class": "IN + SIMC",
+    "counted_as_e4": false,
+    "why": "the chain does not close (S4 FAIL)"
+   },
+   {
+    "id": "M21-6",
+    "artifact": "PROVENANCE_RECONCILIATION_v2.1.json / TEST_COUNT_RECONCILIATION_v2.1.json",
+    "independence_class": "bookkeeping",
+    "counted_as_e4": false,
+    "why": "file and test counts never create maturity credit"
+   }
+  ],
+  "score": {
+   "points": 35.0,
+   "maximum": 40.0,
+   "percent": 87.5,
+   "delta": 0.0,
+   "decision": "HOLD"
+  },
+  "gate_deltas": [],
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "why_hold": [
+   "no new physical evidence arrived; every v2.1 artifact is numerical, bookkeeping, or a negative result",
+   "the unit of credit is a producer-independent, referenced, traceable, error-bounded verification path; the new independent paths (tail exponent, lower bound, RK4 in the fixed-g_* limit) either confirm a defect or live outside the physical scope of the gate",
+   "test and file counts are reported but never scored"
+  ],
+  "what_would_raise": [
+   "Gamma_chi and the Wilson coefficient derived from the PTUM action (redeems Gate 8's E4-CANDIDATE)",
+   "a UV-finite, renormalised production observable with an independent interacting reference (Gate 6 beyond free-field scope)",
+   "a kinetic thermalisation calculation (Gate 8)",
+   "a complete decay inventory including the reverse reaction and thermal blocking"
+  ],
+  "residual_risk": {
+   "h1": "the relic abundance is proportional to omega_res^4 and omega_res is a benchmark: Y proportional to omega_res^3 through n_chi, m_chi proportional to omega_res, so Omega h^2 proportional to omega_res^4",
+   "h2": "the production number is cutoff divergent, so Y_chi is a lower bound at any stated cutoff",
+   "h3": "Gamma_total is not a total width (4 channels missing or assumed, 2 phase-ambiguous)"
+  },
+  "chain_closed": false
+ }
+}

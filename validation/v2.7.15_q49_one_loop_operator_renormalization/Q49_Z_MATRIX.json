@@ -1,0 +1,44 @@
+{
+ "computed": false,
+ "entries_computed": 0,
+ "entries_total": 729,
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "matrix_shape": [
+  27,
+  27
+ ],
+ "n_operators_flavour_level": 27,
+ "no_numeric_assignment": {
+  "Z_O": false,
+  "Z_Oi": false
+ },
+ "note": "Satir/sutun sayisi flavour-duzeyi YAPISAL sayimdir; C_f matrisinin boyutu metinde yazilmadigi icin bu sayi VARSAYIM olarak isaretlenmistir.",
+ "purpose": "Z matrisi: yalnizca SEMBOLIK yapi",
+ "schema": "ptum.q49/v1.0",
+ "structure": {
+  "field_factors_available": false,
+  "mixing_coefficients_available": false,
+  "mixing_part": "Z_Oi != 0 (i: Yukawa blogu A01 ve EOM/turev siniflari A02/A03)",
+  "multiplicative_part": "Z_O = Z_Q^{1/2} Z_d^{1/2} Z_H^{1/2} rho_d  (yapisal ayrisim; rho_d = indirgenemez vertex duzeltmesi)",
+  "vertex_factor_available": false
+ },
+ "symbolic_entries": {
+  "diagonal": {
+   "status": "NOT_COMPUTED",
+   "symbol": "1 + z_i^(1)/epsilon + O(1/epsilon^2)",
+   "value": null
+  },
+  "offdiagonal": {
+   "status": "NOT_COMPUTED",
+   "symbol": "z_ij^(1)/epsilon (i != j)",
+   "value": null
+  }
+ },
+ "why_not_computed": [
+  "gauge-fixing/propagator yok (IN-10, IN-11)",
+  "sema ve mu secilmemis (IN-14)",
+  "Z_f, Z_H yok (IN-15)",
+  "gamma5 semasi yok (IN-13)",
+  "bozonik boyut-5 bazis eksik (CL5)"
+ ]
+}

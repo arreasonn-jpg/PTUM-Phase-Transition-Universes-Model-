@@ -1,0 +1,67 @@
+{
+ "schema": "ptum.uv_divergence_attribution.g6_g8_decision/v2.2",
+ "generated_utc": "2026-12-25T20:58:53Z",
+ "git_head_at_generation": "255e35f4514fbb1c8f2d10e50299931b6e7ffae0",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "decision": {
+  "branch": "B",
+  "statement": "A particle number exists only under a specified definition and is not cutoff independent; it is classified as prescription dependent.",
+  "evidence": {
+   "instantaneous_number_exists": "yes, for every reference W (object B of PARTICLE_NUMBER_OBSERVABLE_AUDIT_v2.2.md)",
+   "cutoff_independence": "no - a^3 n grows with K (channel B dominates, see BACKGROUND_REGULARITY_AUDIT_v2.2.json part B)",
+   "definition_spread": 29.96147119232339,
+   "no_branch_A_possible": "branch A requires a cutoff-independent number; the analytic endpoint term of UV_ASYMPTOTIC_DERIVATION_v2.2.md makes the mode sum grow with the window and with K at every adiabatic order tested"
+  },
+  "consequences": {
+   "g6_relic_prediction": "NOT_AVAILABLE",
+   "g8_physical_relic_chain": "OPEN",
+   "input_handed_to_g8": null,
+   "why": "G8 may not be given a prescription-dependent number as a verified input; G6's relic abundance therefore cannot be computed in the current definition",
+   "new_physics_needed": "a model or interaction definition whose history is static at both ends (so that an asymptotic particle number exists), or a demonstration that the dark-matter field is in a Hadamard state at the epoch of interest"
+  },
+  "not_branch_C": "branch C requires that NO UV definition be constructible. A constructible definition exists (the instantaneous occupation in a stated reference) but it is not an observable, so the honest branch is B with C's consequences for G6/G8."
+ },
+ "gates": {
+  "gate_5": "NOT MET",
+  "stage_5": "CLOSED",
+  "stage_5_simulation_run": false,
+  "maturity_percent": 87.5,
+  "maturity_status": "HOLD",
+  "maturity_delta": 0.0,
+  "gate_advancement_claimed": false,
+  "maturity_credit_claimed": false,
+  "reason": "v2.2 is a negative/diagnostic result: the particle number is not an observable. Negative results earn no gate or maturity credit."
+ },
+ "pr36": "OPEN",
+ "pr37": "DRAFT",
+ "benchmark": {
+  "target": "Omega h^2 = 0.12",
+  "used": false,
+  "any_parameter_fitted": false
+ },
+ "evidence": {
+  "classification_sha": "58184fc7f86f223a42c2ffeddbff7df6716119aa641ff500ef0c55c0a61910e3",
+  "sources": {
+   "REPRODUCTION_v2.2.json": null,
+   "INITIAL_STATE_SENSITIVITY_v2.2.json": null,
+   "BACKGROUND_REGULARITY_AUDIT_v2.2.json": null,
+   "UV_ASYMPTOTIC_DERIVATION_v2.2.json": null,
+   "INDEPENDENT_ESTIMATOR_COMPARISON_v2.2.json": null
+  }
+ },
+ "run_directly_reproducible_with": [
+  "PYTHONPATH=. python ptum_v22_reproduce.py",
+  "PYTHONPATH=. python ptum_v22_state.py",
+  "PYTHONPATH=. python ptum_v22_background.py",
+  "PYTHONPATH=. python ptum_v22_asymptotic.py",
+  "PYTHONPATH=. python ptum_v22_estimators.py",
+  "PYTHONPATH=. python ptum_v22_classify.py"
+ ]
+}

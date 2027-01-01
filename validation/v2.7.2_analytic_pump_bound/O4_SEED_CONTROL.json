@@ -1,0 +1,48 @@
+{
+ "statement": "Q at the tail is monotone in the initial displacement ψ_init/ψ_min(t₀) and is independent of the pump rate. The tracking solution gives Q → 1 for every parameter point, so Q > 2 is an excitation criterion",
+ "Q_at_tracking_solution": 1.0,
+ "basin_at_offset_0p01_GeV": 4460941604639.07,
+ "basin_at_offset_0p1_GeV": 13784048752090.227,
+ "displacement_ratio_offset_0p01": {
+  "seed_5psi0": 5.0,
+  "seed_1psi0": 1.0,
+  "seed_0p1psi0": 0.1
+ },
+ "displacement_ratio_offset_0p1": {
+  "seed_5psi0": 1.618153593646645
+ },
+ "published_low_scale_rows": [
+  {
+   "seed_over_psi_0": 0.001,
+   "Q": 1.1842301063012894,
+   "w": -0.10088622915241957,
+   "quartic": false,
+   "n_osc": 6
+  },
+  {
+   "seed_over_psi_0": 0.1,
+   "Q": 1.1391130007663837,
+   "w": -0.06773542181141529,
+   "quartic": false,
+   "n_osc": 8
+  },
+  {
+   "seed_over_psi_0": 1.0,
+   "Q": 1.000119389233793,
+   "w": -0.0933024929974543,
+   "quartic": false,
+   "n_osc": 10
+  },
+  {
+   "seed_over_psi_0": 5.0,
+   "Q": 10.651062185683749,
+   "w": 0.373626740327475,
+   "quartic": true,
+   "n_osc": 25
+  }
+ ],
+ "adiabatic_decay_law": "for a field oscillating about ψ_min with amplitude A ≪ ψ_min, the adiabatic invariant J = E/ω with ω² = 2λ_ψψ_min² gives A ∝ ψ_min^(-1/2), hence Q − 1 ∝ (A/ψ_min)² ∝ ψ_min^(-3): the excitation is erased by the deepening of the well",
+ "prediction": "rows that pass the criteria in the 20 μ⁻¹ window will fall back to Q ≈ 1 and w ≈ 0 once Φ reaches 0 and the well stops deepening; the quartic phase is a transient of order the window itself",
+ "falsifiable_by": "re-running the five published quartic rows with t_max extended to a few 1/m_Φ — a NEW campaign, outside P01's frozen scope, not authorised here",
+ "label": "DERIVED_WITH_APPROXIMATIONS"
+}

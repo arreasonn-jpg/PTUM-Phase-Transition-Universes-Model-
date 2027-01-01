@@ -1,0 +1,46 @@
+{
+ "Qpsi_B": "2*Phi*Phidot*c*psi**2",
+ "Qpsi_A": "-2*Phi**2*c*psi*psidot",
+ "QPhi_rhoPhi": "-2*Phi*Phidot*c*psi**2",
+ "ident_QB_QA_dUdt": "0",
+ "QB_minus_claim": "0",
+ "QA_minus_claim": "0",
+ "QPhi_minus_claim": "0",
+ "dV_dpsi": "lambda_psi*psi**3 + 2*psi*(Phi**2*c - m_psi2/2)",
+ "dimensions": {
+  "[U]": "4",
+  "[m_eff2]": "2",
+  "[Q0]": "5",
+  "[c]": "0"
+ },
+ "psi0_invariant": "psi=0 => psi_iddot=0 => psi==0; QB=QA=0 identically",
+ "RG_tensor": {
+  "16pi2_beta_LamPhi4": "3*LamPhi4t**2 + 3*h**2",
+  "16pi2_beta_Lampsi4": "3*h**2 + 108*lambda_psi_q65**2",
+  "16pi2_beta_h": "LamPhi4t*h + 4*h**2 + 6*h*lambda_psi_q65",
+  "16pi2_beta_mPhi2": "LamPhi4t*mPhi2 + h*mpsi2",
+  "16pi2_beta_mpsi2": "h*mPhi2 + 6*lambda_psi_q65*mpsi2",
+  "gamma1": "0 (saf skaler 1-ilmek)"
+ },
+ "RG_numeric": {
+  "mine_b_lambda_psi": 0.0011398633159763003,
+  "mine_b_h": 1.3176770905585424e-13,
+  "mine_b_mpsi2": 3.799544386735823e+23,
+  "mine_b_mPhi2_LPplus": 22544579103758.117,
+  "mine_b_mPhi2_LPminus": 21377990571271.82,
+  "mine_b_V0": 4.60732154955869e+49,
+  "Q65": {
+   "b_lambda_psi": 0.0011398633159763003,
+   "b_h": 1.3176770905585434e-13,
+   "b_m_psi2": 3.799544386735823e+23,
+   "b_m_Phi2": 22544579103758.13,
+   "b_V0": 4.60732154955869e+49
+  },
+  "rel_mine_b_lambda_psi": 0.0,
+  "rel_mine_b_h": 7.771561172376096e-16,
+  "rel_mine_b_mpsi2": 0.0,
+  "rel_mine_b_mPhi2_LPplus": 5.551115123125783e-16,
+  "rel_mine_b_V0": 0.0,
+  "rel_b_mPhi2_sign_effect": 0.051745855494451876
+ }
+}

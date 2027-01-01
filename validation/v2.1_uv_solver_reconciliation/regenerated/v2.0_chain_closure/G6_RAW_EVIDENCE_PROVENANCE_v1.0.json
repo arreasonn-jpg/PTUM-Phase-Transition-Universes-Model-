@@ -1,0 +1,647 @@
+{
+ "schema": "ptum.g6_raw_evidence_provenance/v2",
+ "generated_utc": "2026-12-25T18:32:35Z",
+ "phase": "G6/G8 physical chain closure & numerical remediation v2.0",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Which Gate-6 production evidence can be recovered, which must be regenerated, and how is every input classified?",
+ "previous_package_verification": {
+  "available": true,
+  "recorded_head": "2ee8bcc10726df1ca7d98490ab3c70c626f434b1",
+  "observed_head": "2ee8bcc10726df1ca7d98490ab3c70c626f434b1",
+  "head_matches_recorded": true,
+  "manifest_path": "SHA256_MANIFEST_G6_G8_CHAIN_v1.0.txt",
+  "entries": 16,
+  "verified": 16,
+  "mismatched": [],
+  "absent": [],
+  "verified_paths": [
+   "ptum_g6_input_provenance.py",
+   "ptum_g6_independent_validation.py",
+   "ptum_g6_g8_transfer_audit.py",
+   "ptum_g8_thermal_decay_validation.py",
+   "ptum_boltzmann_cross_validation.py",
+   "validation/G6_INPUT_PROVENANCE_v1.0.json",
+   "validation/G6_INDEPENDENT_VALIDATION_v1.0.json",
+   "validation/G6_G8_TRANSFER_AUDIT_v1.0.json",
+   "validation/G8_THERMAL_DECAY_VALIDATION_v1.0.json",
+   "validation/BOLTZMANN_CROSS_VALIDATION_v1.0.json",
+   "validation/MATURITY_REASSESSMENT_v1.1.md",
+   "validation/MATURITY_REASSESSMENT_v1.1.json",
+   "validation/g6_g8_chain/g6_runs.json",
+   "validation/g6_g8_chain/g8_runs.json",
+   "validation/g6_g8_chain/boltzmann_runs.json",
+   "PTUM_G6_G8_INDEPENDENT_PHYSICAL_CHAIN_AUDIT_v1.0.md"
+  ],
+  "recent_commits_on_pr36": [
+   "2ee8bcc CI record: push2 (525268b) run 51441022814 success",
+   "525268b G6/G8 chain audit: main report + SHA256 manifest + CI record",
+   "7f69a9e G6/G8 independent physical chain validation v1.0: §2-§7 evidence"
+  ],
+  "all_verified": true
+ },
+ "recovered_artifacts": [
+  {
+   "path": "ptum_g6_input_provenance.py",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "ptum_g6_independent_validation.py",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "ptum_g6_g8_transfer_audit.py",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "ptum_g8_thermal_decay_validation.py",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "ptum_boltzmann_cross_validation.py",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "validation/G6_INPUT_PROVENANCE_v1.0.json",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "validation/G6_INDEPENDENT_VALIDATION_v1.0.json",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "validation/G6_G8_TRANSFER_AUDIT_v1.0.json",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "validation/G8_THERMAL_DECAY_VALIDATION_v1.0.json",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "validation/BOLTZMANN_CROSS_VALIDATION_v1.0.json",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "validation/MATURITY_REASSESSMENT_v1.1.md",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "validation/MATURITY_REASSESSMENT_v1.1.json",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "validation/g6_g8_chain/g6_runs.json",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "validation/g6_g8_chain/g8_runs.json",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "validation/g6_g8_chain/boltzmann_runs.json",
+   "status": "RECOVERED",
+   "sha256_match": true
+  },
+  {
+   "path": "PTUM_G6_G8_INDEPENDENT_PHYSICAL_CHAIN_AUDIT_v1.0.md",
+   "status": "RECOVERED",
+   "sha256_match": true
+  }
+ ],
+ "regenerated_artifacts": {
+  "note": "these artifacts were produced by this phase; they carry NEW identifiers and are NOT the original production logs",
+  "artifacts": [
+   {
+    "id": "v2-g6-uv-raw",
+    "path": "validation/v2.0_chain_closure/raw/g6_uv_convergence_raw.npz",
+    "status": "REGENERATED",
+    "sha256": "d8d8c5ecc3052891fae0e2d19b971f5acc8cc634fc5da40b3da6a0bccdc8b692",
+    "exists": true
+   },
+   {
+    "id": "v2-g6-uv-raw-json",
+    "path": "validation/v2.0_chain_closure/raw/g6_uv_convergence_raw.json",
+    "status": "REGENERATED",
+    "sha256": null,
+    "exists": false
+   },
+   {
+    "id": "v2-bdf-raw",
+    "path": "validation/v2.0_chain_closure/raw/bdf_tolerance_remediation_raw.json",
+    "status": "REGENERATED",
+    "sha256": null,
+    "exists": false
+   },
+   {
+    "id": "v2-bridge-raw",
+    "path": "validation/v2.0_chain_closure/raw/g6_g8_bridge_raw.json",
+    "status": "REGENERATED",
+    "sha256": null,
+    "exists": false
+   }
+  ]
+ },
+ "input_classification": [
+  {
+   "id": "Q1",
+   "quantity": "g_dm",
+   "value": 4.0,
+   "class": "EXTERNAL",
+   "why": "dimensionless chi-Phi coupling of the renormalisable quartic g_dm phi^2 chi^2; no PTUM action derivation in the repository",
+   "definition_sites": [
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 30,
+     "text": "``g_dm``/``m_chi``/``T_reh`` are assumed; ``Omega_chi h^2`` is a conditional"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 78,
+     "text": "g_dm: float,"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 96,
+     "text": "``m_eff^2(chi) = m_chi^2 + 2 g_dm Phi_res^2``, giving Mathieu parameter"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 97,
+     "text": "``q = -g_dm Phi_amp^2 / 2``."
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 109,
+     "text": "if not math.isfinite(float(g_dm)) or float(g_dm) < 0.0:"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 110,
+     "text": "raise ValueError(\"g_dm must be finite and non-negative\")"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 128,
+     "text": "g = float(g_dm)"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 289,
+     "text": "\"g_dm\": g,"
+    }
+   ],
+   "evidence": "ptum_resonance_relic.run_backreacting_resonance(g_dm=...)"
+  },
+  {
+   "id": "Q2",
+   "quantity": "m_chi/omega_res",
+   "value": 0.1,
+   "class": "EXTERNAL",
+   "why": "ratio only; the absolute mass needs omega_res in GeV (EXTERNAL)",
+   "definition_sites": [
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 79,
+     "text": "m_chi_over_omega: float,"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 111,
+     "text": "if not math.isfinite(float(m_chi_over_omega)) or float(m_chi_over_omega) < 0.0:"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 112,
+     "text": "raise ValueError(\"m_chi_over_omega must be finite and non-negative\")"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 129,
+     "text": "m_chi = float(m_chi_over_omega)"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 290,
+     "text": "\"m_chi_over_omega\": m_chi,"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 324,
+     "text": "m_chi_over_omega: float,"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 343,
+     "text": "m_chi_over_omega=m_chi_over_omega,"
+    },
+    {
+     "file": "tests/test_ptum_resonance_relic.py",
+     "line": 37,
+     "text": "m_chi_over_omega=0.1,"
+    }
+   ],
+   "evidence": "baseline config in tests/test_ptum_resonance_relic.py"
+  },
+  {
+   "id": "Q3",
+   "quantity": "N_k (momentum grid)",
+   "value": 24,
+   "class": "DERIVED",
+   "why": "numerical resolution parameter; convergence measured (v1.0 T5, v2.0 §2 part C: finest-pair 9.65e-5)",
+   "definition_sites": [
+    {
+     "file": "tests/test_ptum_resonance_relic.py",
+     "line": 34,
+     "text": "k = np.linspace(0.05, 2.0, 32)"
+    },
+    {
+     "file": "tests/test_ptum_resonance_relic.py",
+     "line": 75,
+     "text": "k = np.linspace(0.05, 2.0, 24)"
+    }
+   ],
+   "evidence": "tests/test_ptum_consistency.py finite-band convergence test"
+  },
+  {
+   "id": "Q4",
+   "quantity": "k_min/omega_res",
+   "value": 0.05,
+   "class": "DERIVED",
+   "why": "IR edge; the v1.0 phase recorded the sweep but pinned no test. This phase adds an explicit test-pin (tests/test_ptum_g6_g8_closure_v2.py) and re-measures the spread in §2 part C",
+   "definition_sites": [
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 327,
+     "text": "k_min_over_omega: float = 0.05,"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 340,
+     "text": "k_grid = np.linspace(float(k_min_over_omega), float(k_max_over_omega), n_k)"
+    },
+    {
+     "file": "tests/test_ptum_resonance_relic.py",
+     "line": 28,
+     "text": "diag = floquet_diagnostic(1.0, 0.05)"
+    },
+    {
+     "file": "tests/test_ptum_resonance_relic.py",
+     "line": 30,
+     "text": "assert math.isclose(float(diag[\"mu_z\"]) / 0.05, 0.5, rel_tol=0.02)"
+    },
+    {
+     "file": "tests/test_ptum_resonance_relic.py",
+     "line": 34,
+     "text": "k = np.linspace(0.05, 2.0, 32)"
+    },
+    {
+     "file": "tests/test_ptum_resonance_relic.py",
+     "line": 75,
+     "text": "k = np.linspace(0.05, 2.0, 24)"
+    },
+    {
+     "file": "tests/test_ptum_consistency.py",
+     "line": 1024,
+     "text": "params, start_fraction=0.05, t_end_mu=1.0, n_points=1001"
+    },
+    {
+     "file": "tests/test_ptum_consistency.py",
+     "line": 1040,
+     "text": "start_fraction=0.05,"
+    }
+   ],
+   "evidence": "V2 §2 part C k_min ladder: k_min in [0.001, 0.1]"
+  },
+  {
+   "id": "Q5",
+   "quantity": "k_max/omega_res",
+   "value": 2.0,
+   "class": "PROVISIONAL (physically insufficient)",
+   "why": "the pinned window truncates 9.3% of the comoving number and the estimator's UV tail is an adiabatic-vacuum artefact (v2.0 §2). UV convergence cannot be claimed with the order-0 subtraction",
+   "definition_sites": [
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 18,
+     "text": "refining ``N_k`` and ``k_max`` choices to measure numerical convergence of"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 68,
+     "text": "omega_dot = (dm_eff_sq_dt0 - 2.0 * h0 * (k / a0) ** 2) / (2.0 * omega)"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 69,
+     "text": "x0 = 1.0 / np.sqrt(2.0 * omega)"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 132,
+     "text": "phase_pref = float(coupling_mode_norm) / (2.0 * math.pi**2)"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 141,
+     "text": "m_eff_sq0 = m_chi**2 + 2.0 * g * phi0**2"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 167,
+     "text": "m_eff_sq = m_chi**2 + 2.0 * g * phi**2"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 172,
+     "text": "chi_sq_ren_k = (np.abs(chi) ** 2) - 1.0 / (2.0 * a3 * omega)"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 176,
+     "text": "rho_k_vac = omega / (2.0 * a3)"
+    }
+   ],
+   "evidence": "G6_UV_CONVERGENCE_v1.0.json"
+  },
+  {
+   "id": "Q6",
+   "quantity": "Wronskian normalisation",
+   "value": "W = 1",
+   "class": "DERIVED",
+   "why": "W[a^{3/2}chi, a^{3/2}chi*] = 1 follows from the positive-frequency IC; verified to 1e-13 in the independent RK4 and <=7.2e-8 in the producer (v1.0 T1, re-checked in v2.0 §2/§4)",
+   "definition_sites": [
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 196,
+     "text": "wronskian = x * np.conjugate(x_dot) - np.conjugate(x) * x_dot"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 197,
+     "text": "return chi_var_ren, rho_phi, rho_chi_ren, p_tot, h_now, rho_tot, n_k, wronskian"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 307,
+     "text": "\"max_wronskian_error\": max_w_err,"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 358,
+     "text": "\"max_wronskian_error\": float(res[\"max_wronskian_error\"]),"
+    },
+    {
+     "file": "ptum_floquet.py",
+     "line": 155,
+     "text": "wronskian_tolerance: float = 1.0e-7,"
+    },
+    {
+     "file": "ptum_floquet.py",
+     "line": 177,
+     "text": "|Omegadot/Omega^2| is below max_final_adiabaticity, and the Wronskian"
+    },
+    {
+     "file": "ptum_floquet.py",
+     "line": 210,
+     "text": "wronskian_tolerance],"
+    },
+    {
+     "file": "ptum_floquet.py",
+     "line": 220,
+     "text": "or wronskian_tolerance <= 0.0):"
+    }
+   ],
+   "evidence": "run_backreacting_resonance max_wronskian_error"
+  },
+  {
+   "id": "Q7",
+   "quantity": "initial vacuum",
+   "value": "1st-order adiabatic",
+   "class": "DERIVED",
+   "why": "standard instantaneous-adiabatic positive-frequency IC; the residual mismatch is exactly the O((omega'/omega^2)^2) tail measured in §2",
+   "definition_sites": [
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 56,
+     "text": "def _initial_adiabatic_chi("
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 143,
+     "text": "chi0, chid0, _omega0 = _initial_adiabatic_chi(k, 1.0, h0, m_eff_sq0, dm_eff_sq_dt0)"
+    }
+   ],
+   "evidence": "ptum_resonance_relic._initial_adiabatic_chi"
+  },
+  {
+   "id": "Q8",
+   "quantity": "Hartree backreaction",
+   "value": "mean-field",
+   "class": "DERIVED (approximation)",
+   "why": "2 g <chi^2>_ren in the phi equation; validated only against the same package's 3D lattice (cross-implementation, not independent)",
+   "definition_sites": [
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 215,
+     "text": "eff_var = chi_var_ren if include_backreaction else 0.0"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 216,
+     "text": "phi_dd = -3.0 * h_now * phid - (1.0 + 2.0 * g * eff_var) * phi"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 298,
+     "text": "\"chi_variance_ren\": var_h.tolist(),"
+    }
+   ],
+   "evidence": "v1.0 Hartree-vs-lattice ratio 2.362 (SAME_IMPL, not E4)"
+  },
+  {
+   "id": "Q9",
+   "quantity": "energy transfer / continuity",
+   "value": "audited",
+   "class": "DERIVED",
+   "why": "d rho_tot/dt + 3H(rho+p) = 0 checked on the output grid",
+   "definition_sites": [
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 268,
+     "text": "rho_cont_res = ("
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 275,
+     "text": "max_continuity_rel = float(np.max(np.abs(rho_cont_res[interior])) / rho_scale)"
+    }
+   ],
+   "evidence": "max_continuity_residual_relative (reported per run)"
+  },
+  {
+   "id": "Q10",
+   "quantity": "a^3 n_chi and Omega h^2",
+   "value": "conditional",
+   "class": "DERIVED (estimator) + MISSING (UV closure)",
+   "why": "the integral is the order-0 estimator; its UV tail diverges, so the value is a lower-bound-style truncation, not a converged relic",
+   "definition_sites": [
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 22,
+     "text": "(``compute_relic_abundance_budget``): converts a supplied comoving number"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 302,
+     "text": "\"n_chi_comoving\": n_chi_comov_h.tolist(),"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 304,
+     "text": "\"n_chi_comoving_final\": float(n_chi_comov_h[-1]),"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 334,
+     "text": "\"\"\"Measure ``n_chi_comoving`` and ``rho_chi_ren`` convergence vs ``N_k``.\"\"\""
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 355,
+     "text": "\"n_chi_comoving_final\": float(res[\"n_chi_comoving_final\"]),"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 361,
+     "text": "finest = float(rows[-1][\"n_chi_comoving_final\"])"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 362,
+     "text": "prev = float(rows[-2][\"n_chi_comoving_final\"])"
+    },
+    {
+     "file": "ptum_resonance_relic.py",
+     "line": 377,
+     "text": "def compute_relic_abundance_budget("
+    }
+   ],
+   "evidence": "G6_UV_CONVERGENCE_v1.0.json + G6_G8_AUTOMATED_TRANSFER_v1.0.json"
+  }
+ ],
+ "gaps_not_improvable": [
+  {
+   "gap": "original production raw log/NPZ",
+   "status": "MISSING",
+   "why": "the v1.0 phase did not archive the production run; regenerating it does not recover it. The v2.0 runs are labelled REGENERATED."
+  },
+  {
+   "gap": "k_min sweep test-pin",
+   "status": "CLOSED in v2.0",
+   "why": "tests/test_ptum_g6_g8_closure_v2.py pins the k_min insensitivity."
+  },
+  {
+   "gap": "thermalisation of the transferred energy",
+   "status": "MISSING",
+   "why": "assumed instant and complete; no kinetic calculation exists."
+  },
+  {
+   "gap": "omega_res in GeV, m_chi in GeV, Gamma_chi",
+   "status": "EXTERNAL/MISSING",
+   "why": "see G6_G8_AUTOMATED_TRANSFER_v1.0.json gaps G1-G3."
+  }
+ ],
+ "checks": {
+  "P1_previous_package_hashes_verified": {
+   "pass": true,
+   "detail": {
+    "available": true,
+    "entries": 16,
+    "verified": 16,
+    "mismatched": [],
+    "absent": [],
+    "head_matches_recorded": true
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "P2_no_regenerated_data_labelled_recovered": {
+   "pass": true,
+   "detail": {
+    "regenerated_ids": [
+     "v2-g6-uv-raw",
+     "v2-g6-uv-raw-json",
+     "v2-bdf-raw",
+     "v2-bridge-raw"
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "P3_every_quantity_classified": {
+   "pass": true,
+   "detail": {
+    "classes": {
+     "Q1": "EXTERNAL",
+     "Q2": "EXTERNAL",
+     "Q3": "DERIVED",
+     "Q4": "DERIVED",
+     "Q5": "PROVISIONAL (physically insufficient)",
+     "Q6": "DERIVED",
+     "Q7": "DERIVED",
+     "Q8": "DERIVED (approximation)",
+     "Q9": "DERIVED",
+     "Q10": "DERIVED (estimator) + MISSING (UV closure)"
+    }
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "P4_gaps_explicit": {
+   "pass": true,
+   "detail": {
+    "gaps": [
+     "original production raw log/NPZ",
+     "k_min sweep test-pin",
+     "thermalisation of the transferred energy",
+     "omega_res in GeV, m_chi in GeV, Gamma_chi"
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  }
+ },
+ "all_checks_pass": true,
+ "verdict": {
+  "recovered": 16,
+  "regenerated": 4,
+  "classes": {
+   "EXTERNAL": 2,
+   "DERIVED": 7,
+   "PROVISIONAL": 1,
+   "MISSING": 1
+  },
+  "gate6_status": "NOT MET (unchanged)",
+  "statement": "no free-field oracle result is presented as Hartree/interacting validation; the production log remains unrecovered."
+ },
+ "evidence_sha256": {
+  "raw_json": "fede31896d1b1f29db443ac632f556bfc7a5e5042d1f22b84a1a691c8a28ca47",
+  "own_hash_note": "this file's own SHA256 is recorded in SHA256_MANIFEST_v1.0.txt: a self-embedded hash cannot match the file that contains it"
+ }
+}

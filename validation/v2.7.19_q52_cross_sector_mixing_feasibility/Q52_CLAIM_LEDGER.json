@@ -1,0 +1,269 @@
+{
+ "claims": [
+  {
+   "claim": "psi denklemi -O_SM/Lambda terimini icerir",
+   "evidence": "main.tex:2096-2102",
+   "id": "Q52-L01",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "kaynak"
+  },
+  {
+   "claim": "psi denklemi O_SM uzerinden fermiyonik operatoru kaynaklar",
+   "evidence": "N12",
+   "id": "Q52-L02",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "EOM"
+  },
+  {
+   "claim": "O_SM = Qbar C_d H d_R + Qbar C_u Htilde u_R + Lbar C_e H e_R + h.c.",
+   "evidence": "main.tex:2149-2155",
+   "id": "Q52-L03",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "envanter"
+  },
+  {
+   "claim": "C_f icin 3x3 boyutu metinde YAZILMAMISTIR",
+   "evidence": "main.tex:2157",
+   "id": "Q52-L04",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "flavour"
+  },
+  {
+   "claim": "flavour texture'lari belirtilmemistir",
+   "evidence": "main.tex:2184-2186",
+   "id": "Q52-L05",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "flavour"
+  },
+  {
+   "claim": "psi-giydirilmis fermiyon operatoru psi'de tektir",
+   "evidence": "main.tex:2181-2184",
+   "id": "Q52-L06",
+   "kind": "CO",
+   "label": "EP",
+   "topic": "Z2"
+  },
+  {
+   "claim": "metinde 'fermion number' / 'Noether' / 'Grassmann' HIC gecmiyor",
+   "evidence": "yokluk taramasi",
+   "id": "Q52-L07",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "yokluk"
+  },
+  {
+   "claim": "mod-2 fermiyon paritesi iki blokta ayni (+1)",
+   "evidence": "N3",
+   "id": "Q52-L08",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "R7 denetimi"
+  },
+  {
+   "claim": "U(1)_F iki blokta ayni (0)",
+   "evidence": "N4",
+   "id": "Q52-L09",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "R7 denetimi"
+  },
+  {
+   "claim": "psi-paritesi iki blokta ayni (-1)",
+   "evidence": "N10",
+   "id": "Q52-L10",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "R7 denetimi"
+  },
+  {
+   "claim": "harici fermiyon bacak sayisi GENEL OLARAK korunmaz (4 -> 2)",
+   "evidence": "CX1/N5",
+   "id": "Q52-L11",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "R7 denetimi"
+  },
+  {
+   "claim": "R7'nin onculu sonucu gerektirmez -> etiket geri cekildi",
+   "evidence": "N7",
+   "id": "Q52-L12",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "R7 denetimi"
+  },
+  {
+   "claim": "T1 alan sayimi: dim-5 fermiyonik -> bosonik karisiterim cikmaz",
+   "evidence": "N6",
+   "id": "Q52-L13",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "topoloji"
+  },
+  {
+   "claim": "T1 bir alan sayimi argumanidir, diverjans hesabi degildir",
+   "evidence": "T1",
+   "id": "Q52-L14",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "topoloji"
+  },
+  {
+   "claim": "hicbir kurulmus simetri iki blogu ayirt etmiyor",
+   "evidence": "N1",
+   "id": "Q52-L15",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "simetri aramasi"
+  },
+  {
+   "claim": "27 ciftin hicbiri FORBIDDEN_BY_ESTABLISHED_SYMMETRY degil",
+   "evidence": "N1",
+   "id": "Q52-L16",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "cift matrisi"
+  },
+  {
+   "claim": "27 ciftin tamami NOT_ASSESSED olarak siniflandirildi",
+   "evidence": "N0",
+   "id": "Q52-L17",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "cift matrisi"
+  },
+  {
+   "claim": "karisim matrisi tanimi karsiterim bacak eslesmesini gerektirir",
+   "evidence": "Q6",
+   "id": "Q52-L18",
+   "kind": "DEF",
+   "label": "MP",
+   "topic": "tanim"
+  },
+  {
+   "claim": "bu tanim bir SIMETRI degildir",
+   "evidence": "N17",
+   "id": "Q52-L19",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "tanim"
+  },
+  {
+   "claim": "hicbir cift COMPUTED degil; 0 katsayi uretildi",
+   "evidence": "N2/N16",
+   "id": "Q52-L20",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "kapsam"
+  },
+  {
+   "claim": "vev indirgemesi 6 dim-4 yapi uretir (3 tur x 2 bilesen)",
+   "evidence": "N14",
+   "id": "Q52-L21",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "vev"
+  },
+  {
+   "claim": "vev indirgemesi UV karisim kaniti DEGILDIR",
+   "evidence": "N14",
+   "id": "Q52-L22",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "vev"
+  },
+  {
+   "claim": "psi EOM'u iki sektoru baglar; alan yeniden tanimi >= 8 alanli",
+   "evidence": "N13",
+   "id": "Q52-L23",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "EOM"
+  },
+  {
+   "claim": "boyut dusuren iki kanal (CH1, CH2) MUMKUN ama hesaplanmadi",
+   "evidence": "N20",
+   "id": "Q52-L24",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "kanallar"
+  },
+  {
+   "claim": "16 on kosul kaleminin 0'i tam belirtilmis",
+   "evidence": "N15",
+   "id": "Q52-L25",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "on kosullar"
+  },
+  {
+   "claim": "Q51'in R7 dayanakli 9/9 sonucu DOGRULANMAMISTIR",
+   "evidence": "N17",
+   "id": "Q52-L26",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "Q51 duzeltmesi"
+  },
+  {
+   "claim": "Q51 paketi degistirilmedi; yalnizca alt karar duzeltildi",
+   "evidence": "N17",
+   "id": "Q52-L27",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "provenans"
+  },
+  {
+   "claim": "Q51 ana karari (COMBINED_BASIS_PARTIAL) capraz iddiaya dayanmadigi icin etkilenmez",
+   "evidence": "S8",
+   "id": "Q52-L28",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "Q51 duzeltmesi"
+  },
+  {
+   "claim": "yedi diyagram sinifi kaydedildi; hicbiri hesaplanmadi",
+   "evidence": "N16",
+   "id": "Q52-L29",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "diyagramlar"
+  },
+  {
+   "claim": "gamma_5/evanescent semasi olmadan dual sektor hesabi TANIMSIZ",
+   "evidence": "R09/R10/R16",
+   "id": "Q52-L30",
+   "kind": "AN",
+   "label": "MP",
+   "topic": "on kosullar"
+  },
+  {
+   "claim": "Q47/Q48/Q49/Q50/Q50.1/Q51 ana kararlari korunur",
+   "evidence": "S11",
+   "id": "Q52-L31",
+   "kind": "CO",
+   "label": "MP",
+   "topic": "degismezler"
+  }
+ ],
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "ids_unique": true,
+ "label_counts": {
+  "EP": 5,
+  "MP": 26
+ },
+ "legend": {
+  "AN": "analitik/sembolik",
+  "CO": "kaynak/capa dayanakli",
+  "DEF": "tanim duzeyinde",
+  "EP": "kaynak metinde acikca yazili",
+  "MP": "Q52'nin matematiksel/sembolik cikarimi"
+ },
+ "n_claims": 31,
+ "purpose": "Q52 iddia defteri; her iddia bir kanita baglanir.",
+ "relation_to_prior": "Q51'in R7 dayanakli capraz karisim sonucu GERI CEKILIR; hicbir onceki paket dosyasi degistirilmez.",
+ "schema": "ptum.q52/v1.0"
+}

@@ -1,0 +1,211 @@
+{
+  "frozen_constants": {
+    "E_th": 1e+16,
+    "M_Pl": 2.435e+18,
+    "Phi_c": 2.401465382399408e+18,
+    "alpha": 1.7339929956594507e-05,
+    "lambda_phi": 0.02,
+    "phi_offset": 0.01,
+    "representative_row": {
+      "V0": 1e+63,
+      "lambda_psi": 0.01,
+      "m_psi": 10000000000000.0
+    },
+    "rho_norm": 0.99,
+    "window_mu_inverse": 20.0
+  },
+  "generated_utc": "2026-12-29T09:49:09.876163+00:00",
+  "no_import_statement": "O4–O4.4.2 modüllerinden, ptum_task1_simulation'dan ve ptum_inflation_background'dan hiçbir import yoktur",
+  "preregistration_cross_check": {
+    "E_th": true,
+    "M_Pl": true,
+    "control_arm_grid_values": true,
+    "control_arm_velocity_grid": true,
+    "lambda_phi": true,
+    "phi_initial_is_state_at_field_value": true,
+    "phi_initial_uses_1_plus_offset": true,
+    "phi_offset_values": true,
+    "primary_arm_is_zero_seed": true,
+    "window_20": true
+  },
+  "readonly_inputs": {
+    "v2.7.5_o43_independent_falsification/O43_CLAIMS.json": {
+      "bytes": 19947,
+      "sha256": "b9aa88878aba45ff2b20938278f758594e83208c3fe491c31a7275b1e4258fbc"
+    },
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_CLAIMS.json": {
+      "bytes": 5770,
+      "sha256": "cc2d55b952b0774189c9651e5f152d43ec1ebe23c75937f05a89b49e8cc4275f"
+    },
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_ENERGY.json": {
+      "bytes": 4432,
+      "sha256": "5d17eb85100b2e2b616b6fc843f4debc865d8c1ee45976c2e8145048ecc28846"
+    },
+    "v2.7.6_o44_damped_nonautonomous_audit/O44_ROWS.json": {
+      "bytes": 41181,
+      "sha256": "d9ae17810b8ef9dd3925456e4c1b8a112066bdb66b40e1730f1ace2ec8e53205"
+    },
+    "v2.7.7_o441_background_consistency/O441_CLAIMS.json": {
+      "bytes": 8340,
+      "sha256": "c8bf3d900a98fb21d405b5e30b0b3505acfd172c2d884d00b310d7e881acba84"
+    },
+    "v2.7.7_o441_background_consistency/O441_ENERGY.json": {
+      "bytes": 13268,
+      "sha256": "2a237c4a873162754a0fb354d9fcd693dbedbf68fc9b71005a51178bd249615d"
+    },
+    "v2.7.7_o441_background_consistency/O441_NONLINEAR.json": {
+      "bytes": 10077,
+      "sha256": "40f1ea9b2b6e72ff19501e7c9a35eaf3ec8f4a05e8d48052955223b2abe09af4"
+    },
+    "v2.7.7_o441_background_consistency/O441_ROWS.json": {
+      "bytes": 48200,
+      "sha256": "4811c2923879d2abcce4212767233c18461dd71788d47fc1bb31fd5767b12340"
+    },
+    "v2.7.8_o442_quantitative_closure/O442_BACKREACTION.json": {
+      "bytes": 37506,
+      "sha256": "56f5ba08f3bc44e1bb0d535f0345287b2e525d22bfbeb01b758191e94a998e4b"
+    },
+    "v2.7.8_o442_quantitative_closure/O442_CLAIMS.json": {
+      "bytes": 7318,
+      "sha256": "1887beeac64ddf47c1fac0dbc9e74638b298770a62f088122910c76c1e2f6e8c"
+    },
+    "v2.7.8_o442_quantitative_closure/O442_ENERGY_TRANSFER.json": {
+      "bytes": 19357,
+      "sha256": "565001692dc4bdb34b84fa53fa727cb96113124bc5d11f384f2977e56f7463cf"
+    },
+    "v2.7.8_o442_quantitative_closure/O442_GRONWALL_SETS.json": {
+      "bytes": 6331,
+      "sha256": "0a4b86a1fdfd42e24bf5db7960273abbbdf3b6385e9089c8a5fa63635fe0b6e8"
+    }
+  },
+  "schema": "o443.frozen_inputs/1",
+  "sources": {
+    "P01_PREREGISTRATION_v1.0.json": {
+      "fixed_parameters": {
+        "E_th_GeV": 1e+16,
+        "M_Pl_GeV": 2.435e+18,
+        "Phi_c": "0.9862280831209068 M_Pl (exact epsilon_H = 1 endpoint of the single-field trajectory)",
+        "V0_GeV4": "scanned, see below",
+        "alpha": "(E_th/Phi_c)^2, i.e. fixed by the threshold condition m_eff^2(Phi_c) = 0",
+        "lambda_phi": 0.02,
+        "lambda_psi": "scanned, see below",
+        "m_psi_GeV": "scanned, see below"
+      },
+      "initial_conditions": {
+        "control_arm_seeded": {
+          "psi_dot_over_mu_psi0": [
+            0.0,
+            0.5,
+            1.0,
+            2.0,
+            5.0
+          ],
+          "psi_over_psi0": [
+            0.0,
+            0.5,
+            1.0,
+            2.0,
+            5.0
+          ],
+          "why": "the published grid; it is reused unchanged so that the positive control (a quartic row that already exists) stays inside the campaign"
+        },
+        "phi_initial": "state_at_field_value((1 + phi_offset) Phi_c) along the integrated inflationary trajectory, i.e. the same initialization as ptum_task1_scan",
+        "primary_arm_zero_seed": {
+          "psi": 0.0,
+          "psi_dot": 0.0,
+          "why": "this is the hypothesis: the invariant point, no hand-imposed seed"
+        },
+        "seed_policy": "no random seed is used anywhere in the primary arm: the homogeneous problem is deterministic. The seeded control arm is a 5x5 grid, enumerated, not sampled. Any future stochastic extension must record the RNG, its seed and the draw count"
+      },
+      "scanned_parameters_phi_offset": {
+        "values": [
+          0.01,
+          0.1
+        ],
+        "why": "the two offsets used by the existing scan, so that the new grid contains and can be compared with the published rows"
+      },
+      "sha256": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d"
+    },
+    "ptum_inflation_background.py": {
+      "sha256": "ba5cd14a9b9fe945905961928dfa1d4dee4fd9fc1ef86bfa6070860d075e8b56",
+      "spans": {
+        "background_rhs": {
+          "end_lineno": 63,
+          "file": "ptum_inflation_background.py",
+          "lineno": 56,
+          "snippet_sha256": "f981d14f2c5ab6022b655c4469e7366e83fc7ba3fe225d70ab1cd0f455bfd0ae"
+        },
+        "epsilon_potential": {
+          "end_lineno": 45,
+          "file": "ptum_inflation_background.py",
+          "lineno": 40,
+          "snippet_sha256": "2e00f1af02017cbe2a4f152a2030a522476f9bacc4888c9c65985d7114bc2a93"
+        },
+        "find_initial_field": {
+          "end_lineno": 144,
+          "file": "ptum_inflation_background.py",
+          "lineno": 100,
+          "snippet_sha256": "c544ef0bb10a8d92eb705e4f18eca09b29af4023ee0afb74701e2e1692fa8df4"
+        },
+        "logarithmic_slope": {
+          "end_lineno": 37,
+          "file": "ptum_inflation_background.py",
+          "lineno": 31,
+          "snippet_sha256": "d12a5145aa1354f5f631e76532a77effea4f9149706a9ac18cef336fbed8bfd0"
+        },
+        "potential_fraction": {
+          "end_lineno": 28,
+          "file": "ptum_inflation_background.py",
+          "lineno": 24,
+          "snippet_sha256": "da5dd73b64ab838b7d5a8f69ce6f69675d345b57d81bc66929d41a2dd32c42df"
+        },
+        "state_at_field_value": {
+          "end_lineno": 282,
+          "file": "ptum_inflation_background.py",
+          "lineno": 221,
+          "snippet_sha256": "18e6182ee71695ea8ade41500a4cfdb7ab87944fec3137130aa8ea1f64be3db2"
+        }
+      }
+    },
+    "ptum_task1_simulation.py": {
+      "code_facts": {
+        "code_points_to_state_at_field_value": true,
+        "create_initial_conditions_is_declared_exploratory": true,
+        "create_initial_conditions_phi_is_below_threshold": true
+      },
+      "sha256": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9",
+      "spans": {
+        "PTUMParameters": {
+          "end_lineno": 143,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 76,
+          "snippet_sha256": "463acc5d8be06806162009dd936a7ae0dc9991085a32c83039ac3679c4eb1dc0"
+        },
+        "create_initial_conditions": {
+          "end_lineno": 1107,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 1067,
+          "snippet_sha256": "ecec8bd2f51af49c34abd2b20065e785edac5fa6f3d6bc1bc10f2a7fbbabc331"
+        },
+        "dveff_dphi": {
+          "end_lineno": 193,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 189,
+          "snippet_sha256": "b2ae726e950efd2a080f3936621755e09d82b48e67bfbeed6958e0890e9b0563"
+        },
+        "meff_sq_psi": {
+          "end_lineno": 198,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 196,
+          "snippet_sha256": "4c19224c46a1284ac8ee5bf4da5bce863a8e0c7359ed9351aa9716544444090d"
+        },
+        "veff_phi": {
+          "end_lineno": 186,
+          "file": "ptum_task1_simulation.py",
+          "lineno": 178,
+          "snippet_sha256": "dec062fdd12f7c093043e68e50175787b578cd5f611d10250a72ba1c42d00f4c"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+ "schema": "ptum.o43.counterexamples/v1.0",
+ "items": [
+  {
+   "id": "X1",
+   "refutes": "A3 (universal no-pumping)",
+   "statement": "μ(A = 1, q = 5) = 1.522 > A = 1",
+   "numbers": {
+    "A": 1.0,
+    "a": -1.0,
+    "q": 5.0,
+    "mu": 1.522343171278081,
+    "status": "unstable",
+    "mu_over_A": 1.522343171278081
+   }
+  },
+  {
+   "id": "X2",
+   "refutes": "A3 (universal no-pumping), small-A corner",
+   "statement": "μ(A = 0.1, q = 1) = 0.270 > A = 0.1",
+   "numbers": {
+    "A": 0.1,
+    "a": -0.010000000000000002,
+    "q": 1.0,
+    "mu": 0.27029167818806527,
+    "status": "unstable",
+    "mu_over_A": 2.7029167818806523
+   }
+  },
+  {
+   "id": "X3",
+   "refutes": "A3 at large A",
+   "statement": "μ(A = 2, q = 20) > 2A",
+   "numbers": {
+    "A": 2.0,
+    "a": -4.0,
+    "q": 20.0,
+    "mu": 2.8452245527439906,
+    "status": "unstable",
+    "mu_over_A": 1.4226122763719953
+   }
+  },
+  {
+   "id": "X4",
+   "refutes": "B5 (excitation energy always rises)",
+   "statement": "for |ψ| > ψ_min and dm_eff²/dt < 0, Q_exc = ½(dm²/dt)(ψ² − ψ_min²) < 0",
+   "numbers": [
+    {
+     "psi_over_psi_min": 0.25,
+     "Q_raw": -4.450407687876663e+58,
+     "Q_excitation": 6.675611531814994e+59,
+     "raw_loses_energy": true,
+     "excitation_loses_energy": false
+    },
+    {
+     "psi_over_psi_min": 1.0,
+     "Q_raw": -7.12065230060266e+59,
+     "Q_excitation": 1.2877039476747621e+44,
+     "raw_loses_energy": true,
+     "excitation_loses_energy": false
+    },
+    {
+     "psi_over_psi_min": 2.0,
+     "Q_raw": -2.848260920241064e+60,
+     "Q_excitation": -2.136195690180798e+60,
+     "raw_loses_energy": true,
+     "excitation_loses_energy": true
+    },
+    {
+     "psi_over_psi_min": 5.0,
+     "Q_raw": -1.780163075150665e+61,
+     "Q_excitation": -1.7089565521446384e+61,
+     "raw_loses_energy": true,
+     "excitation_loses_energy": true
+    }
+   ]
+  },
+  {
+   "id": "X5",
+   "refutes": "C3/C6 (tachyon always on)",
+   "statement": "A_Φ ≥ 1.010Φ_c (offset 0.01) and ≥ 1.100Φ_c (offset 0.1) from the pre-registered start, so |Φ| > Φ_c part of every cycle",
+   "numbers": {
+    "offset_0.01": {
+     "phi_offset": 0.01,
+     "rho_min": 1.01,
+     "rho_max": 1.2400979226739688,
+     "duty_cycle_min": 0.910341098228958,
+     "duty_cycle_max": 1.0,
+     "exceeds_Phi_c": true,
+     "eps_H_at_Phi0_code": 1.9760601568527774,
+     "eps_H_at_Phi0_text": 1.9958132551486154,
+     "eps_H_at_Phi_c_code": 2.01656987906336,
+     "eps_H_at_Phi_c_text": 2.036327820160718,
+     "note": "with Φ₀ > Φ_c the field spends part of every half-cycle in the stable branch (m_eff² > 0), so 'the tachyon is on at all times' cannot hold for this initial condition"
+    },
+    "offset_0.1": {
+     "phi_offset": 0.1,
+     "rho_min": 1.1,
+     "rho_max": 1.351240443758685,
+     "duty_cycle_min": 0.7264446963482545,
+     "duty_cycle_max": 1.0,
+     "exceeds_Phi_c": true,
+     "eps_H_at_Phi0_code": 1.6597680789690723,
+     "eps_H_at_Phi0_text": 1.6794754674973293,
+     "eps_H_at_Phi_c_code": 2.01656987906336,
+     "eps_H_at_Phi_c_text": 2.036327820160718,
+     "note": "with Φ₀ > Φ_c the field spends part of every half-cycle in the stable branch (m_eff² > 0), so 'the tachyon is on at all times' cannot hold for this initial condition"
+    }
+   }
+  },
+  {
+   "id": "X6",
+   "refutes": "D5 (nesting constant 18.2)",
+   "statement": "T3 ⇒ T2 fails only beyond y = 41.5; and in the raw convention it fails everywhere",
+   "numbers": {
+    "y_cross": 41.5,
+    "Q_star_raw": 10.222222222222221
+   }
+  },
+  {
+   "id": "X7",
+   "refutes": "the formal limit 'y → 1 ⇒ w → 1/3 for every Q'",
+   "statement": "the limit is a path at fixed Q; no physical orbit approaches y = 1 with Q > 1, because Q = 1 exactly when y = 1 (static field at the bottom), where w is 0/0",
+   "numbers": {
+    "degenerate_point": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "X8",
+   "refutes": "E1 (Φ_c provenance)",
+   "statement": "ε_H(Φ_c) = 2.0166 (code convention) / 2.0363 (pre-registration text), not 1",
+   "numbers": {
+    "eps_at_Phi_c_code": 2.01656987906336,
+    "eps_at_Phi_c_text": 2.036327820160718,
+    "eps_at_1_01_Phi_c_code": 1.9760601568527774
+   }
+  },
+  {
+   "id": "X9",
+   "refutes": "A6 ('a < 0 is always unstable')",
+   "statement": "a = −0.09 is stable for q ∈ [0.45, 0.80] and a = −0.25 for q ∈ [0.80, 1.00]",
+   "numbers": [
+    {
+     "a": -1.0,
+     "stable_q": []
+    },
+    {
+     "a": -0.25,
+     "stable_q": [
+      0.8,
+      1.0
+     ]
+    },
+    {
+     "a": -0.09,
+     "stable_q": [
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.7,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X10",
+   "refutes": "D8 (T2 as a single inequality)",
+   "statement": "Q = 1.1, y = 1/0.7 = 1.4286 makes 3Qy − 4y + 1 = 0 with Qy − 1 = 0.571 ≠ 0",
+   "numbers": [
+    {
+     "Q": 1.0,
+     "y_pole": 1.0,
+     "Q_times_y": 1.0,
+     "numerator_at_pole": 0.0
+    },
+    {
+     "Q": 1.05,
+     "y_pole": 1.1764705882352946,
+     "Q_times_y": 1.2352941176470593,
+     "numerator_at_pole": 0.23529411764705932
+    },
+    {
+     "Q": 1.1,
+     "y_pole": 1.428571428571429,
+     "Q_times_y": 1.571428571428572,
+     "numerator_at_pole": 0.5714285714285721
+    },
+    {
+     "Q": 1.2,
+     "y_pole": 2.499999999999998,
+     "Q_times_y": 2.9999999999999973,
+     "numerator_at_pole": 1.9999999999999973
+    },
+    {
+     "Q": 1.3,
+     "y_pole": 10.000000000000036,
+     "Q_times_y": 13.000000000000046,
+     "numerator_at_pole": 12.000000000000046
+    }
+   ]
+  },
+  {
+   "id": "X11",
+   "refutes": "C7 (the 29 sufficient rows)",
+   "statement": "with Φ₀ = 1.01·Φ_c the minimum of |m_eff²| over the trajectory is 0, hence G_lower = 0 and no row is sufficient",
+   "numbers": {
+    "base": {
+     "proven_sufficient": 29,
+     "proven_insufficient": 0,
+     "unresolved": 9,
+     "classically_invalid": 7
+    },
+    "prereg_IC_offset_0.01": {
+     "proven_sufficient": 0,
+     "proven_insufficient": 0,
+     "unresolved": 38,
+     "classically_invalid": 7
+    },
+    "prereg_IC_offset_0.1": {
+     "proven_sufficient": 0,
+     "proven_insufficient": 0,
+     "unresolved": 38,
+     "classically_invalid": 7
+    }
+   }
+  }
+ ],
+ "n_items": 11,
+ "rule": "every retracted or narrowed claim must appear here with the number that kills it"
+}

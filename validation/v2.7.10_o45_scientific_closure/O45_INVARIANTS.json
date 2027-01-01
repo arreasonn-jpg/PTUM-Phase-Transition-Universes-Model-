@@ -1,0 +1,24 @@
+{
+ "gate_status": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "gate_status_changed": false,
+ "generated_utc": "2026-12-29T10:56:42.300937+00:00",
+ "label": "MATHEMATICALLY_PROVEN",
+ "new_physical_validation_declared": false,
+ "new_simulation_or_wide_scan_run": false,
+ "o4_to_o443_packages_readonly": true,
+ "p01": "NOT STARTED",
+ "p01_v1_0_hash": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+ "p01_v1_0_hash_unchanged": true,
+ "p01_v1_1_opened": false,
+ "pr_36": "OPEN",
+ "pr_37": "OPEN (DRAFT)",
+ "previous_evidence_overwritten": false,
+ "purpose": "§1 — degismezler",
+ "schema": "o45.invariants/1",
+ "stage_5": "CLOSED"
+}

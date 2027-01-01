@@ -1,0 +1,152 @@
+{
+ "schema": "ptum.maturity_reassessment/v2.1",
+ "generated_utc": "2026-12-25T18:58:20Z",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "baseline": {
+  "points": 35.0,
+  "maximum": 40.0,
+  "percent": 87.5,
+  "source": "MATURITY_REASSESSMENT_v1.2.json (PR #36)"
+ },
+ "rubric": [
+  {
+   "gate": 1,
+   "points": 4,
+   "e4": true,
+   "note": "unchanged from v1.2"
+  },
+  {
+   "gate": 2,
+   "points": 4,
+   "e4": true,
+   "note": "unchanged: analytic solution + negative control"
+  },
+  {
+   "gate": 3,
+   "points": 3,
+   "e4": false,
+   "note": "rejected, algebraic by construction"
+  },
+  {
+   "gate": 4,
+   "points": 4,
+   "e4": true,
+   "note": "unchanged"
+  },
+  {
+   "gate": 5,
+   "points": 4,
+   "e4": true,
+   "note": "unchanged; Gate 5 remains NOT MET"
+  },
+  {
+   "gate": 6,
+   "points": 4,
+   "e4": true,
+   "note": "credit is finite-band free-field only; v2.1 shows the production number is cutoff divergent and does not extend that credit"
+  },
+  {
+   "gate": 7,
+   "points": 3,
+   "e4": false,
+   "note": "none"
+  },
+  {
+   "gate": 8,
+   "points": 3,
+   "e4": false,
+   "note": "M12-3 remains an E4-CANDIDATE; the decay inventory is still incomplete"
+  },
+  {
+   "gate": 9,
+   "points": 2.5,
+   "e4": false,
+   "note": "none"
+  },
+  {
+   "gate": 10,
+   "points": 3.5,
+   "e4": false,
+   "note": "none (figure reproducibility still 0/18)"
+  }
+ ],
+ "new_evidence": [
+  {
+   "id": "M21-1",
+   "artifact": "G6_UV_CONVERGENCE_CLOSURE_v2.1.json",
+   "independence_class": "INDEPENDENT_ANALYTIC (tail exponent, lower bound) + SAME_IMPL (ladders)",
+   "counted_as_e4": false,
+   "why": "a negative result: it proves no adiabatic order converges, which withdraws a claim rather than agreeing with a physical reference"
+  },
+  {
+   "id": "M21-2",
+   "artifact": "G8_BDF_ROBUSTNESS_v2.1.json",
+   "independence_class": "IN (RK4 in the fixed-g_* limit) + SAME_IMPL",
+   "counted_as_e4": false,
+   "why": "solver robustness, not physics: the equations' physical assumptions are untouched"
+  },
+  {
+   "id": "M21-3",
+   "artifact": "G6_G8_DIMENSIONAL_AND_PHYSICAL_AUDIT_v2.1.json",
+   "independence_class": "IN (independent arithmetic route)",
+   "counted_as_e4": false,
+   "why": "dimensional bookkeeping; the physical verdict is negative"
+  },
+  {
+   "id": "M21-4",
+   "artifact": "DECAY_CHANNEL_COMPLETENESS_v2.1.json",
+   "independence_class": "inventory",
+   "counted_as_e4": false,
+   "why": "an absence of evidence, not evidence"
+  },
+  {
+   "id": "M21-5",
+   "artifact": "END_TO_END_CHAIN_REPRODUCTION_v2.1.json",
+   "independence_class": "IN + SIMC",
+   "counted_as_e4": false,
+   "why": "the chain does not close (S4 FAIL)"
+  },
+  {
+   "id": "M21-6",
+   "artifact": "PROVENANCE_RECONCILIATION_v2.1.json / TEST_COUNT_RECONCILIATION_v2.1.json",
+   "independence_class": "bookkeeping",
+   "counted_as_e4": false,
+   "why": "file and test counts never create maturity credit"
+  }
+ ],
+ "score": {
+  "points": 35.0,
+  "maximum": 40.0,
+  "percent": 87.5,
+  "delta": 0.0,
+  "decision": "HOLD"
+ },
+ "gate_deltas": [],
+ "gate5": "NOT MET",
+ "stage5": "CLOSED",
+ "why_hold": [
+  "no new physical evidence arrived; every v2.1 artifact is numerical, bookkeeping, or a negative result",
+  "the unit of credit is a producer-independent, referenced, traceable, error-bounded verification path; the new independent paths (tail exponent, lower bound, RK4 in the fixed-g_* limit) either confirm a defect or live outside the physical scope of the gate",
+  "test and file counts are reported but never scored"
+ ],
+ "what_would_raise": [
+  "Gamma_chi and the Wilson coefficient derived from the PTUM action (redeems Gate 8's E4-CANDIDATE)",
+  "a UV-finite, renormalised production observable with an independent interacting reference (Gate 6 beyond free-field scope)",
+  "a kinetic thermalisation calculation (Gate 8)",
+  "a complete decay inventory including the reverse reaction and thermal blocking"
+ ],
+ "residual_risk": {
+  "h1": "the relic abundance is proportional to omega_res^4 and omega_res is a benchmark: Y proportional to omega_res^3 through n_chi, m_chi proportional to omega_res, so Omega h^2 proportional to omega_res^4",
+  "h2": "the production number is cutoff divergent, so Y_chi is a lower bound at any stated cutoff",
+  "h3": "Gamma_total is not a total width (4 channels missing or assumed, 2 phase-ambiguous)"
+ },
+ "chain_closed": false
+}

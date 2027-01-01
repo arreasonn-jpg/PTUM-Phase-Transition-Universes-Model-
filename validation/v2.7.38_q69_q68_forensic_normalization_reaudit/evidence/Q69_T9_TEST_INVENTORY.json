@@ -1,0 +1,6 @@
+{
+ "collected": 3238,
+ "baseline_Q67": "3233 passed / 1 skipped (3234 collected at Q67)",
+ "arithmetic": "3234 + 4 (Q68) = 3238 collect (Q69 testleri eklenmeden onceki olcum)",
+ "q68_engine_checks": "31/32 PASS (tek FAIL: Q68_S0e onceden var SHA uyumsuzlugu) \u2014 32/32 DEGIL"
+}

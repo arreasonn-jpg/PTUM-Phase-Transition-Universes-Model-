@@ -1,0 +1,219 @@
+{
+  "claims": [
+    {
+      "claim": "Sabit A icin inf_{W>0} mu_W(A) = alpha(A) (spektral abscissa), tam.",
+      "evidence": "numeric_constant_coefficient[*].setB_blind_minus_alpha ~ 0",
+      "id": "O442-1",
+      "label": "MATHEMATICALLY_PROVEN",
+      "paths": [
+        "cebirsel alt sinir (spektral yaricap)",
+        "ozvektor/Jordan tabani erisilebilirlik",
+        "uc rejimde sayisal koni optimizasyonu"
+      ]
+    },
+    {
+      "claim": "O4.4.1'in 'noktasal infimum = 0 (m²>0)' ifadesi YALNIZCA Set A icin dogrudur.",
+      "evidence": "derivation.diagonal_family_is_strict_subset",
+      "id": "O442-2",
+      "label": "MATHEMATICALLY_PROVEN",
+      "paths": [
+        "k0=√m² icin mu=0 (kapali form)",
+        "spektral abscissa alpha<0"
+      ]
+    },
+    {
+      "claim": "O4.4'un '-3H/2' degeri Set B'de osilatris rejimde (m²≥9H²/4) TAM dogrudur.",
+      "evidence": "numeric_constant_coefficient[2]",
+      "id": "O442-3",
+      "label": "MATHEMATICALLY_PROVEN",
+      "paths": [
+        "karmasik eslenik ozdeger + gercek Jordan tabani",
+        "sayisal (mu_star - alpha ~ 0)"
+      ]
+    },
+    {
+      "claim": "Zamanla degisen agirlik sinifi (Set C) DonguselDIR: D(t)=Phi(t)^-1 ile mu≡0.",
+      "evidence": "set_C_numeric",
+      "id": "O442-4",
+      "label": "MATHEMATICALLY_PROVEN",
+      "paths": [
+        "cebirsel (D A D^-1 + D_dot D^-1 ≡ 0)",
+        "sayisal (max|mu_C| ~ 1e-13)"
+      ]
+    },
+    {
+      "claim": "PTUM yorungesinde (Set D) en iyi sabit W, Set A'ya gore daha iyi ama int alpha dt tabanina inmez.",
+      "evidence": "ptum_set_D",
+      "id": "O442-5",
+      "label": "ANALYTICALLY_DERIVED",
+      "paths": [
+        "koni optimizasyonu (Nelder-Mead)",
+        "izgara taramasi (Set A)"
+      ]
+    },
+    {
+      "claim": "(1-rho^2)^-2 = 2525.19, D_full/D_proxy oranidir; potansiyel derinligi orani DEGILDIR.",
+      "evidence": "algebra",
+      "id": "O442-6",
+      "label": "MATHEMATICALLY_PROVEN",
+      "paths": [
+        "sembolik sadelestirme",
+        "sayisal (satir 20)",
+        "gercek derinlik orani rho^2(2-rho^2)=0.9996"
+      ]
+    },
+    {
+      "claim": "2525.19 ancak iki beta ayni rho_Phi'yi paylastiginda orana uygulanabilir; fiziksel geri tepme buyuklugu degildir.",
+      "evidence": "conclusions.can_it_be_applied_to_beta",
+      "id": "O442-7",
+      "label": "MATHEMATICALLY_PROVEN",
+      "paths": [
+        "rho_Phi sadelesmesi"
+      ]
+    },
+    {
+      "claim": "Satir 20 gercekten GECERSIZ arka plandir (beta_actual >= 1).",
+      "evidence": "row20",
+      "id": "O442-8",
+      "label": "NUMERICALLY_REPRODUCED",
+      "paths": [
+        "yorunge enerjisi (dogrudan)",
+        "|V_min|/rho_Phi kriteri (yeterli kosul)"
+      ]
+    },
+    {
+      "claim": "O4.4 (-0.394) ile O4.4.1 (+0.0485) arasindaki fark, arka planin ILK HIZINDAN kaynaklanir.",
+      "evidence": "same_window_resolution + phi_dot_scan",
+      "id": "O442-9",
+      "label": "NUMERICALLY_REPRODUCED",
+      "paths": [
+        "rest tohumu O4.4 degerini %1 icinde uretir",
+        "slowroll tohumu O4.4.1 degerini birebir uretir",
+        "Phi_dot_0 taramasi isareti cevirir"
+      ]
+    },
+    {
+      "claim": "<=0.015 degerleri farkli (20x uzun) pencerede hesaplandigi icin -0.394 ile karsilastirilamaz.",
+      "evidence": "window_scan_rest",
+      "id": "O442-10",
+      "label": "NUMERICALLY_REPRODUCED",
+      "paths": [
+        "pencere orani T_full/T_c",
+        "pencere taramasi"
+      ]
+    },
+    {
+      "claim": "R_Q = m2dot/(6H omega^2) adiabatik sinirda; omega^2<0 ise gecersiz.",
+      "evidence": "virial",
+      "id": "O442-11",
+      "label": "MATHEMATICALLY_PROVEN",
+      "paths": [
+        "virial turetimi",
+        "sentetik osilator (40/80/160 periyot, %4 icinde)"
+      ]
+    },
+    {
+      "claim": "R_Q, PTUM'un enerji penceresinde bir virial orani degil; gecici denge oranidir.",
+      "evidence": "by_init[*].omega2_over_H2_at_0",
+      "id": "O442-12",
+      "label": "ANALYTICALLY_DERIVED",
+      "paths": [
+        "omega^2<0 tanisi",
+        "tohum ve pencere duyarliligi"
+      ]
+    },
+    {
+      "claim": "O4.4'un Phi_dot_0 = 0 ve O4.4.1'in Phi_dot_0 = -V'/(3H) tohumlari P01'in on-kayitli tohumu DEGILDIR.",
+      "evidence": "frozen_inputs.sources.P01...initial_conditions",
+      "id": "O442-13",
+      "label": "ANALYTICALLY_DERIVED",
+      "paths": [
+        "P01 metni state_at_field_value",
+        "kanonik tohum sayisal olarak kuruldu"
+      ]
+    },
+    {
+      "claim": "Kanonik P01 tohumu (attractor) saglamdir ve epsilon_H ~ 1 noktasinda iyi kosulludur.",
+      "evidence": "by_init.attractor",
+      "id": "O442-14",
+      "label": "NUMERICALLY_REPRODUCED",
+      "paths": [
+        "60 e-kat + x_target olay cozumu"
+      ]
+    },
+    {
+      "claim": "Satir kararlari tohum konvansiyonundan bagimsizdir.",
+      "evidence": "init_sensitivity",
+      "id": "O442-15",
+      "label": "CONDITIONALLY_SUPPORTED",
+      "paths": [
+        "8 satir x 3 tohum G_upper"
+      ]
+    },
+    {
+      "claim": "O4.4'un 'net enerji aktarimi kucuk' ifadesi tohumdan bagimsiz fiziksel sonuc DEGILDIR.",
+      "evidence": "same_window_resolution",
+      "id": "O442-16",
+      "label": "RETRACTED",
+      "paths": [
+        "ayni pencerede isaret degisimi"
+      ]
+    }
+  ],
+  "gate_status_unchanged": {
+    "Gate 5": "NOT MET",
+    "Gate 6": "NOT MET",
+    "Gate 8": "PARTIAL",
+    "Gate 9": "NOT MET"
+  },
+  "generated_utc": "2026-12-29T07:38:06.467391+00:00",
+  "label_counts": {
+    "ANALYTICALLY_DERIVED": 3,
+    "CONDITIONALLY_SUPPORTED": 1,
+    "MATHEMATICALLY_PROVEN": 7,
+    "NUMERICALLY_REPRODUCED": 4,
+    "RETRACTED": 1,
+    "UNRESOLVED": 0
+  },
+  "labels": [
+    "MATHEMATICALLY_PROVEN",
+    "ANALYTICALLY_DERIVED",
+    "NUMERICALLY_REPRODUCED",
+    "CONDITIONALLY_SUPPORTED",
+    "UNRESOLVED",
+    "RETRACTED"
+  ],
+  "no_physical_validation_declared": true,
+  "o441_claim_count": 18,
+  "o441_refinements": [
+    {
+      "effect": "KAPSAM DUZELTMESI (iddia korunur, kume belirtilir)",
+      "label": "MATHEMATICALLY_PROVEN",
+      "new": "Set A (diagonal aile) icin dogru; Set B icin alpha(A); Set C dongusel",
+      "o441_id": "O441-6",
+      "old": "noktasal infimum = gamma (m²<0), 0 (m²>0)"
+    },
+    {
+      "effect": "KISMI GERI ALMA (retraction -> kume atfi duzeltmesi)",
+      "label": "MATHEMATICALLY_PROVEN",
+      "new": "-3H/2 Set A'da yanlis, Set B'de osilatris rejimde tam dogru; geri cekme 'yanlis atif' olarak yeniden yazilir",
+      "o441_id": "O441-7",
+      "old": "O4.4'un -3H/2'si geri cekildi"
+    },
+    {
+      "effect": "IFADE DUZELTMESI (sonuc korunur, gerekce degisir)",
+      "label": "MATHEMATICALLY_PROVEN",
+      "new": "faktor (1-rho^2)^-2 = 2525.19 olarak dogru; ama bu bir KUTLE-PROKSISI oranidir, gercek derinlik orani 0.9996'dir; satir 20 yine gecersizdir (dogrudan beta)",
+      "o441_id": "O441-18/2525.3",
+      "old": "derinlik orani 2525.3 = (1-0.99²)^-2, satir 20'yi gecersiz kilar"
+    },
+    {
+      "effect": "KOSULLU HALE GETIRME",
+      "label": "CONDITIONALLY_SUPPORTED",
+      "new": "pencere ve tohuma bagli; T_c'de isaret degistirir; adiabatik sinirda R_Q=m2dot/(6H omega^2) ve omega^2<0 oldugundan virial orani degildir",
+      "o441_id": "enerji",
+      "old": "net enerji aktarimi kucuk (<=0.015)"
+    }
+  ],
+  "schema": "o442.claims/1"
+}

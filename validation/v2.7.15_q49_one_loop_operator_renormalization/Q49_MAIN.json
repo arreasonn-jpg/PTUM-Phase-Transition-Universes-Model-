@@ -1,0 +1,222 @@
+{
+ "answer": "HAYIR - tam tek-ilmek hesabi mevcut kanonik girdilerle yapilamaz. Gauge-fixing terimi, propagator tanimi, O_SM icin sema, gamma5 semasi ve Z_f/Z_H metinde yoktur. Buna karsin operator bazisi siniflandirmasi, grup-teorisi kapanisi, karsiterim siniflarinin yapisi ve RG konvansiyonlari SEMBOLIK olarak kurulabilir ve kurulmustur.",
+ "completion": {
+  "definition": "Yalnizca MUHENDISLIK ve NUMERIK DOGRULAMA olgunlugu; teorinin dogrulugunu veya fiziksel gercekligini OLCMEZ.",
+  "engineering_maturity_pct": 88.0,
+  "physics_completion_pct": 0.0
+ },
+ "decisions": {
+  "Z_O": {
+   "decision": "NOT_COMPUTED",
+   "reason": "gauge-fixing/propagator/sema/Z_f yok (IN-10, IN-11, IN-14, IN-15)",
+   "value": null
+  },
+  "Z_Oi": {
+   "decision": "NOT_COMPUTED",
+   "mandatory_mixing_structural": true,
+   "value": null
+  },
+  "gamma_O": {
+   "decision": "NOT_COMPUTED",
+   "formalism": "tanimli ve cebirsel olarak tutarli; katsayi yok",
+   "value": null
+  },
+  "operator_basis_closure": {
+   "decision": "PARTIAL",
+   "detail": {
+    "dim4_fermionic": "CLOSED",
+    "dim5_physical": "NOT_CLOSED",
+    "missing_classes": 6
+   }
+  },
+  "physical_source_expectation": {
+   "decision": "UNDEFINED",
+   "reason": "kuantum durumu + termal gecmis + C_f/Lambda yok"
+  },
+  "wilson_rg_flow": {
+   "decision": "SYMBOLIC_ONLY",
+   "values": null
+  }
+ },
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "invariants": {
+  "claims_prior": {
+   "o45": 45,
+   "o46": 25,
+   "o47": 23,
+   "q47": 24,
+   "q48": 26
+  },
+  "gate_status": {
+   "Gate 5": "NOT MET",
+   "Gate 6": "NOT MET",
+   "Gate 8": "PARTIAL",
+   "Gate 9": "NOT MET"
+  },
+  "gate_status_changed": false,
+  "legend": {
+   "AD": "ANALYTICALLY_DERIVED",
+   "AF": "ABSENCE_EVIDENCE",
+   "CS": "CONDITIONALLY_SUPPORTED",
+   "MP": "MATHEMATICALLY_PROVEN",
+   "NR": "NUMERICALLY_REPRODUCED",
+   "RETRACTED": "RETRACTED",
+   "UNRESOLVED": "UNRESOLVED"
+  },
+  "no_invented_coefficient": true,
+  "no_new_parameter_added": true,
+  "no_new_physics": true,
+  "no_new_source_term_added": true,
+  "no_ode_solution": true,
+  "no_parameter_scan": true,
+  "no_simulation": true,
+  "numeric_assignment_audit": {
+   "C_d": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "C_e": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "C_f": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "C_u": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "Lambda": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "Y_f": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "Z_O": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "Z_Oi": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "beta(C_f)": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "g": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "g'": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "g_psiH": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "g_s": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   },
+   "gamma_O": {
+    "assigned": false,
+    "reason": "metinde deger yok; Q49 de atamaz"
+   }
+  },
+  "numeric_assignments": 0,
+  "p01": "NOT STARTED",
+  "p01_v1_0_hash": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+  "p01_v1_0_hash_unchanged": true,
+  "p01_v1_1_opened": false,
+  "pr_state_changed_by_this_package": false,
+  "pr_state_declared": {
+   "#36": "OPEN",
+   "#37": "DRAFT"
+  },
+  "prior_packages_read_only": [
+   "validation/v2.7.10_o45_scientific_closure",
+   "validation/v2.7.11_o46_psi_seed_admissibility",
+   "validation/v2.7.12_o47_z2_source_reconciliation",
+   "validation/v2.7.13_q47_cf_provenance",
+   "validation/v2.7.14_q48_osm_renormalized_definition"
+  ],
+  "purpose": "Q49 boyunca degismemesi gereken sinirlar",
+  "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+  "q47_verdict_changed": false,
+  "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+  "q48_verdict_updated": false,
+  "s1_changed": false,
+  "s1_status": "SUSPENDED_PENDING_PREREQUISITE",
+  "stage_5": "CLOSED",
+  "stage_5_changed": false
+ },
+ "manifest": {
+  "all_match": true,
+  "bad": [],
+  "exists": true,
+  "mismatches": 0,
+  "n_entries": 26
+ },
+ "next_question": "Q50-PSI-DIM5-BOSONIC-BASIS",
+ "no_new_physics": true,
+ "no_simulation": true,
+ "numeric_assignments": 0,
+ "purpose": "Q49 ozeti",
+ "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+ "q47_verdict_changed": false,
+ "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+ "q48_verdict_updated": false,
+ "research_question": "psi*O_SM bilesik operatorunun (eylemde 1/Lambda koeftizyenli) tek-ilmek renormalizasyonu, operator karisimi ve anormal boyutu mevcut kaynaklardan BAGIMSIZ olarak turetilabilir mi?",
+ "s1_status": "SUSPENDED_PENDING_PREREQUISITE",
+ "schema": "ptum.q49/v1.0",
+ "sections": {
+  "absence_all_zero": true,
+  "additional_classes": 6,
+  "anchors": 44,
+  "claims": 28,
+  "closure": {
+   "dim4_fermionic": "CLOSED",
+   "dim5_physical": "NOT_CLOSED",
+   "eom_derivative": "BASIS_NOT_REDUCED",
+   "lower_dim": "NOT_APPLICABLE",
+   "yukawa_block": "MANDATORY_MIXING_STRUCTURAL"
+  },
+  "counterterm_classes": 12,
+  "counterterm_computed": 0,
+  "engineering_maturity_pct": 88.0,
+  "gamma_O_computed": false,
+  "input_items": 24,
+  "input_status": {
+   "AVAILABLE": 8,
+   "MISSING_INPUT": 11,
+   "NOT_APPLICABLE": 1,
+   "PARTIAL": 4
+  },
+  "missing_operator_classes": 6,
+  "operators": 3,
+  "physics_completion_pct": 0.0,
+  "provenance": "TAM DOGRULANDI",
+  "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+  "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+  "q48_verdict_updated": false,
+  "verdict": "SYMBOLIC_STRUCTURE_ONLY",
+  "wilson_rg_symbolic": true,
+  "z_entries_computed": 0,
+  "z_shape": [
+   27,
+   27
+  ]
+ },
+ "verdict": "SYMBOLIC_STRUCTURE_ONLY",
+ "verdict_options": [
+  "ONE_LOOP_RENORMALIZATION_COMPLETED",
+  "PARTIAL_ONE_LOOP_RESULT",
+  "SYMBOLIC_STRUCTURE_ONLY",
+  "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS"
+ ]
+}

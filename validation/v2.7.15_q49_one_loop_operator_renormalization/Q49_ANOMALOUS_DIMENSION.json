@@ -1,0 +1,64 @@
+{
+ "computed_for_operator": false,
+ "conventions": {
+  "anomalous_dimension": "gamma_O := -mu d/dmu ln Z_O  (Q49 tarafindan secildi)",
+  "field_vs_composite": "alan anormal boyutlari gamma_f = (1/2) mu d ln Z_f/dmu; bilesik operator boyutu gamma_O bunlardan AYRIDIR",
+  "operator": "O_i^R = Z_ij O_j^B",
+  "rg_equation": "mu d/dmu O_R = -gamma_O O_R",
+  "sign_convention": "pozitif z1 (yani Z = 1 + z1 g^2/eps, z1>0) -> pozitif gamma_O^{(1)}",
+  "stated_in_manuscript": false,
+  "transpose_convention": "karisim matrisi Z_ij soldan carpar (O^R = Z O^B); Wilson katsayisi sagdan carpar (C O), bu nedenle beta(C) = C gamma (transpozesiz) - bkz. Q49_WILSON_RG_FLOW"
+ },
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "matrix_status": {
+  "entries_computed": 0,
+  "note": "gamma matrisi Z'den turetilir; Z hesaplanmadigi icin gamma da YOK",
+  "shape": [
+   27,
+   27
+  ]
+ },
+ "ms_pole_identity": {
+  "check_passed": true,
+  "derivation_in_module": true,
+  "gamma_O_finite_g2": 0.74,
+  "gamma_Z_finite_g2": -0.74,
+  "gamma_Z_g4_pole_with_arbitrary_z2": 0.44799999999999995,
+  "gamma_Z_g4_pole_with_required_z2": 0.0,
+  "inputs": {
+   "b0": 0.83,
+   "note": "YALNIZCA keyfi test sayilari",
+   "z1": 0.37,
+   "z2": 0.11
+  },
+  "interpretation": "Once secilen konvansiyonda, Z'nin yalnizca basit ve ikili kutuplari tutuldugunda gamma_O^{(1)} = +2 z1 ve z2 iliskisi ZORUNLUDUR. Bu bir cebirsel tutarlilik ozdesligidir; QCD/QED katsayisi DEGILDIR.",
+  "required_relation": "z2 = z1 (z1 + b0) / 2",
+  "z2_required": 0.222
+ },
+ "no_numeric_assignment": {
+  "beta": false,
+  "gamma_O": false,
+  "gamma_f": false
+ },
+ "purpose": "anormal boyut: konvansiyon tanimi + MS kutup-yapisi tutarlilik ozdesligi",
+ "schema": "ptum.q49/v1.0",
+ "separations": {
+  "composite_anomalous_dimension": {
+   "gamma_O": null,
+   "status": "NOT_COMPUTED"
+  },
+  "field_anomalous_dimensions": {
+   "gamma_f, gamma_H, gamma_A": null,
+   "status": "NOT_COMPUTED"
+  },
+  "lambda_role": "Lambda bir olcek parametresidir; EFT icinde kosmaz (bkz. Q49_WILSON_RG_FLOW)",
+  "source_rg_invariance": {
+   "statement": "d/dlnmu[(C_f/Lambda) <O>_R] = 0",
+   "status": "SYMBOLIC_ONLY"
+  },
+  "wilson_beta_function": {
+   "beta(C_f)": null,
+   "status": "SYMBOLIC_ONLY"
+  }
+ }
+}

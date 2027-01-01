@@ -1,0 +1,43 @@
+{
+ "completion": {
+  "definition": "Yalnizca MUHENDISLIK ve NUMERIK DOGRULAMA olgunlugu. PTUM teorisinin dogruluguna veya fiziksel gercekligine dair bir puan DEGILDIR.",
+  "engineering_maturity_pct": 87.0,
+  "physical_input_completeness_pct": 35.0
+ },
+ "design_parameters_declared": [],
+ "gate_status": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "generated_utc": "2026-12-29T13:18:01Z",
+ "manifest": {
+  "all_match": true,
+  "bad": [],
+  "exists": true,
+  "mismatches": 0,
+  "n_entries": 19
+ },
+ "next_question_is_prerequisite_of_s1": true,
+ "next_research_question": "Q46-PSI-SEED-DERIVATION",
+ "no_new_physics": true,
+ "no_ode_solution": true,
+ "no_physical_validation": true,
+ "no_simulation": true,
+ "no_wide_scan": true,
+ "p01": "NOT STARTED",
+ "purpose": "O4.6 ozeti",
+ "s1_status": "SUSPENDED_PENDING_PREREQUISITE",
+ "s1_verdict": "NOT_ADMISSIBLE_IN_CURRENT_MODEL",
+ "schema": "ptum.o46/v1.0",
+ "sections": {
+  "claims": 25,
+  "mechanisms": 13,
+  "next_question": "Q46-PSI-SEED-DERIVATION",
+  "provenance": "TAM DOGRULANDI",
+  "s1_verdict": "NOT_ADMISSIBLE_IN_CURRENT_MODEL",
+  "source_map_entries": 28
+ },
+ "stage5_closed": true
+}

@@ -1,0 +1,78 @@
+{
+ "branch_initial_amplitude_squared": [
+  {
+   "X_kappa_0.1": 4.394443910947624e-26,
+   "X_kappa_10": 4.394443910947623e-28,
+   "branch": "B0_CANONICAL_1ST_ORDER"
+  },
+  {
+   "X_kappa_0.1": 4.394443910947624e-26,
+   "X_kappa_10": 4.394443910947623e-28,
+   "branch": "B1_ZEROTH_ORDER_WKB"
+  },
+  {
+   "X_kappa_0.1": 4.394443910947624e-26,
+   "X_kappa_10": 4.394443910947623e-28,
+   "branch": "B2_SECOND_ORDER_ADIABATIC"
+  },
+  {
+   "X_kappa_0.1": 4.394443910947624e-26,
+   "X_kappa_10": 4.394443910947623e-28,
+   "branch": "B3_GENERAL_GAUSSIAN"
+  },
+  {
+   "X_kappa_0.1": 1.6400287946668212e-25,
+   "X_kappa_10": 1.640028794666821e-27,
+   "branch": "B4_NON_HADAMARD"
+  }
+ ],
+ "common_hypersurface": {
+  "N_i": -59.996309334804415,
+  "exists": true,
+  "note": "t_i kural tarafindan belirlenir; sayisal deger bir SECIMDIR",
+  "per_mode": [
+   {
+    "Omega2_i_over_mu2": 1.294589729706014e+48,
+    "adiabaticity_i": 1.401193991106597e-23,
+    "kappa": 0.01,
+    "omega2_i_over_mu2": 1.294589729706014e+48
+   },
+   {
+    "Omega2_i_over_mu2": 1.2945897297060143e+50,
+    "adiabaticity_i": 1.401193991106597e-24,
+    "kappa": 0.1,
+    "omega2_i_over_mu2": 1.2945897297060143e+50
+   },
+   {
+    "Omega2_i_over_mu2": 1.294589729706014e+52,
+    "adiabaticity_i": 1.4011939911065972e-25,
+    "kappa": 1.0,
+    "omega2_i_over_mu2": 1.294589729706014e+52
+   },
+   {
+    "Omega2_i_over_mu2": 1.294589729706014e+54,
+    "adiabaticity_i": 1.401193991106597e-26,
+    "kappa": 10.0,
+    "omega2_i_over_mu2": 1.294589729706014e+54
+   },
+   {
+    "Omega2_i_over_mu2": 1.294589729706014e+56,
+    "adiabaticity_i": 1.401193991106597e-27,
+    "kappa": 100.0,
+    "omega2_i_over_mu2": 1.294589729706014e+56
+   }
+  ],
+  "tau_i": 0.0,
+  "worst_adiabaticity": 1.401193991106597e-23
+ },
+ "kappas_probed": [
+  0.01,
+  0.1,
+  1.0,
+  10.0,
+  100.0
+ ],
+ "rule": "Omega_k^2(t_i)>0 ve |Omegadot_k/Omega_k^2| < 0.1 (main.tex:744-750)",
+ "schema": "ptum.q60/v1.0",
+ "title": "Baslangic durumu dallari ve ortak baslangic hiperyuzeyi"
+}

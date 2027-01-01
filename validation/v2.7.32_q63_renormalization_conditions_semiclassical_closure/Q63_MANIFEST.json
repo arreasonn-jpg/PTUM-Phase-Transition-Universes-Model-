@@ -1,0 +1,188 @@
+{
+  "campaign": "Q63",
+  "count": 36,
+  "files": [
+    {
+      "bytes": 3542,
+      "path": "README.md",
+      "sha256": "a7df692690d96e36f789fd1a66d2d02197cb2ed3e55fa7d5a77e1a4d0af9fc4e"
+    },
+    {
+      "bytes": 6432,
+      "path": "TR-00_FINAL_RAPOR.md",
+      "sha256": "2b0c4f63e2d18d759c876759d4dc83170e5a458292d97b17594424bfdbc2d648"
+    },
+    {
+      "bytes": 4064,
+      "path": "TR-01_YONETICI_OZET.md",
+      "sha256": "b59d8ae3209b5b6c58022e97de88fe43075ac8d7583200c3072c31bddf8ef334"
+    },
+    {
+      "bytes": 2234,
+      "path": "TR-02_KANONIK_KOSULLAR.md",
+      "sha256": "61ee5c6a1105f3eaa7ed3e842d276ba7864474ee85caccbe0fa27dd6dee721d4"
+    },
+    {
+      "bytes": 1170,
+      "path": "TR-03_HADAMARD_DURUM.md",
+      "sha256": "640fd554a6708de2c7e2de75840f6cc55417e33621bd6f1e2950e6ce697af693"
+    },
+    {
+      "bytes": 1946,
+      "path": "TR-04_NOKTASAL_AYIRMA.md",
+      "sha256": "13079b2b91a7335d63239d928022b51692b7fcba255b90932a1e84afbad50ac9"
+    },
+    {
+      "bytes": 1202,
+      "path": "TR-05_ADIYABATIK_NOKTASAL.md",
+      "sha256": "b1ec2954f873e626866dc9cda94f5908172da36bfc6a89b56691bc54ba68ac95"
+    },
+    {
+      "bytes": 1006,
+      "path": "TR-06_PSI2_REN.md",
+      "sha256": "352d73e4e51e2624712db25f202b6247818002657b0d7eb8cff4f8f2327d20f2"
+    },
+    {
+      "bytes": 870,
+      "path": "TR-07_RHO_REN.md",
+      "sha256": "2a7ba964ecfc7aa79fa6014b27335f2063d6afd1db166dc568fb28647e2076b9"
+    },
+    {
+      "bytes": 1063,
+      "path": "TR-08_P_REN.md",
+      "sha256": "9b2c150d60c10882e94c3a7868779edc237971219e2ee680011a27c4388e2fcf"
+    },
+    {
+      "bytes": 1137,
+      "path": "TR-09_UV_YAKINSAMA.md",
+      "sha256": "f0dae5a27fa1e13061f4d31ac27f391d0859e4fbab02869b4ab0d25709e9367b"
+    },
+    {
+      "bytes": 1319,
+      "path": "TR-10_KORUNUM.md",
+      "sha256": "7423be60776a1a3d2e30e514c1d51e923f27b1f2c42629efb980e0d06687c807"
+    },
+    {
+      "bytes": 974,
+      "path": "TR-11_PHI_KAYNAGI_GERI_TEPME.md",
+      "sha256": "7164e9b01d762f7d44a41c48614ca029ab26c4af23a57d13708a84e40e0a6b01"
+    },
+    {
+      "bytes": 1207,
+      "path": "TR-12_KOSULLU_SONUCLAR.md",
+      "sha256": "92df05f37f0f090f8996571f3d4a61765e983673573640f99a2651a84e3ec4a4"
+    },
+    {
+      "bytes": 7096,
+      "path": "TR-13_DALLANMA_GUNLUGU.md",
+      "sha256": "ad7a60a4b9a1b2e1d6bb08ca7278f7a81968a3819755b154dc02bc92abb7da8c"
+    },
+    {
+      "bytes": 1252,
+      "path": "TR-14_MUHENDISLIK_PROVENANCE.md",
+      "sha256": "640ab8cefd995c897b2005fe4be053ca391103bc10c9423e2743d72ae65a46af"
+    },
+    {
+      "bytes": 1733,
+      "path": "TR-15_KALANLAR_Q64.md",
+      "sha256": "711a002f000d7f14bed059885a35545755975189e290afcb7fc25db262d4d200"
+    },
+    {
+      "bytes": 6709,
+      "path": "TR-16_KONTROL_TABLOSU.md",
+      "sha256": "776ba05c26f515889534d68fea2aa9060cb3c423b9be081927772c351f9a06f9"
+    },
+    {
+      "bytes": 2003,
+      "path": "TR-17_ALTERNATIF_YONTEM_PROTOKOLU.md",
+      "sha256": "20f9ae1c29d569e91caf90407f76221fafa1e9bc525ef797367ac3ec381c8eb7"
+    },
+    {
+      "bytes": 42381,
+      "path": "code/make_reports.py",
+      "sha256": "92d88ea8cd30d3534fe5fcdb14e99ca6d9f60dba235a1e574a468b6590af3fb0"
+    },
+    {
+      "bytes": 80443,
+      "path": "code/ptum_q63_semiclassical_closure.py",
+      "sha256": "6d797544b1e8ff399d1cbd2a564f508680e8d6d1a161a20115994560dd2b6b2b"
+    },
+    {
+      "bytes": 1112,
+      "path": "evidence/Q63_BACKREACTION.json",
+      "sha256": "a7fe231660d934924d4cb2af3a4c2df59f633615bfd2c7e197927681bc3024ab"
+    },
+    {
+      "bytes": 4256,
+      "path": "evidence/Q63_CANONICAL_CONDITIONS.json",
+      "sha256": "7126eb1b68be285af188e6cd4bb8aa98a7e5f95debfbb47611471219bad817a6"
+    },
+    {
+      "bytes": 10282,
+      "path": "evidence/Q63_CHECKS.json",
+      "sha256": "2121f2b29edca2ea7cc9bdfab1db749e4556e574593d9d9ad7e0a851d39eee3f"
+    },
+    {
+      "bytes": 4610,
+      "path": "evidence/Q63_CLOSURE_MATRIX.json",
+      "sha256": "bc70c5ae1e8d6953128dc2203ee8738e65fce69617a86150cd1265b4f8c8667f"
+    },
+    {
+      "bytes": 2841,
+      "path": "evidence/Q63_CONSERVATION.json",
+      "sha256": "d5cd2600329147f34953554bc2549479a5e91c11a6468763a2ec0b436a2a070a"
+    },
+    {
+      "bytes": 1837,
+      "path": "evidence/Q63_CORE_VERIFICATION.json",
+      "sha256": "5b95f2cf19ac8207ba2b9d3b8bad0dfe93ec094f92b0a1372ac8ad68df201c67"
+    },
+    {
+      "bytes": 1496,
+      "path": "evidence/Q63_LEGACY_Q61_REPRODUCTION.json",
+      "sha256": "c796e15a9a4b381a196b32015bd04427836867fcfba155cfad2bdf97f7f5cfa5"
+    },
+    {
+      "bytes": 5141,
+      "path": "evidence/Q63_OBSERVABLES.json",
+      "sha256": "868912e479209a3697178c52e07c297a3c9dcde22bea91a2540f936d2f8c8cff"
+    },
+    {
+      "bytes": 20799,
+      "path": "evidence/Q63_POINT_SPLIT.json",
+      "sha256": "77c7aa681b2b12d6b9e863f5a7cbbe7186edc1d52229359056d9ec3d891a2865"
+    },
+    {
+      "bytes": 2015,
+      "path": "evidence/Q63_PROVENANCE.json",
+      "sha256": "fa1a714d8b33a6fe250fd294654b8a6ee511b145b5ef73f02ec4825e9f9cfda5"
+    },
+    {
+      "bytes": 3805,
+      "path": "evidence/Q63_Q61_EXPONENT_STUDY.json",
+      "sha256": "56af6fc953bc5b899883e7fae6cc130ed68a7ea77cae07c32eaf02412c664010"
+    },
+    {
+      "bytes": 3177,
+      "path": "evidence/Q63_SCHEME_FAMILIES.json",
+      "sha256": "b004facea6f1138af18a38f0f8c393548817ad30d08c0e7a2926c3ada023d50b"
+    },
+    {
+      "bytes": 1758,
+      "path": "evidence/Q63_STATE_FAMILIES.json",
+      "sha256": "70d8ea61e310cba3af8951d3d2842a36fe1639f5ae1342298a9b02d525fcb777"
+    },
+    {
+      "bytes": 16702,
+      "path": "evidence/Q63_SUMMARY.json",
+      "sha256": "a0c85b0bd490419ff85b21cc8a5b01b4bdcb5d024baf6f80fb438c96cdba287d"
+    },
+    {
+      "bytes": 683,
+      "path": "tests/README.md",
+      "sha256": "64e28118bd202703764148468f3f140bd1fe534ad34285f2e7429a3315bf34e5"
+    }
+  ],
+  "note": "manifest EN SON yazilir; kendisini ve SHA256SUMS'i icermez",
+  "schema": "ptum.q63/v1.0"
+}

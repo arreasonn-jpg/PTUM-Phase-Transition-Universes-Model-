@@ -1,0 +1,100 @@
+{
+  "Lambda": 512.0,
+  "branches": {
+    "B0_ADIABATIC_1": {
+      "H0": 15.92989288591,
+      "bare": {
+        "3H_rho_plus_p": 550067995.4047568,
+        "drho": -550246028.1055233,
+        "mass_source": -149206.5782260525,
+        "p_0": 2314592.138945951,
+        "psi2_0": 369.43153014664574,
+        "residual_raw": -178032.70076656342,
+        "residual_with_source": -28826.12254051093,
+        "rho_0": 9195591.876819199,
+        "rho_dot_source_ratio": -0.0002711633898381151
+      },
+      "mdot2": -807.7630957315688,
+      "o4": {
+        "3H_rho_plus_p": 8.78785309230796,
+        "drho": 38.97957891846696,
+        "mass_source": -0.0652446646594715,
+        "p_0": -0.2663194271735847,
+        "psi2_0": 0.00016154405915358439,
+        "residual_raw": 47.767432010774925,
+        "residual_with_source": 47.8326766754344,
+        "rho_0": 0.45020543225109577,
+        "rho_dot_source_ratio": -0.0016738165590742488
+      },
+      "o8": {
+        "3H_rho_plus_p": -38.97175564782611,
+        "drho": 38.764855513970055,
+        "mass_source": -0.11180696760770559,
+        "p_0": -1.2584293191321194,
+        "psi2_0": 0.0002768310862393264,
+        "residual_raw": -0.20690013385605255,
+        "residual_with_source": -0.09509316624834696,
+        "rho_0": 0.4429445378482342,
+        "rho_dot_source_ratio": -0.0028842353757106785
+      },
+      "ren": {}
+    },
+    "B5_ADIABATIC_4": {
+      "H0": 15.92989288591,
+      "bare": {
+        "3H_rho_plus_p": 550068025.9213767,
+        "drho": -550246058.522646,
+        "mass_source": -149206.47590223176,
+        "p_0": 2314593.2302126586,
+        "psi2_0": 369.43127679557966,
+        "residual_raw": -178032.60126924515,
+        "residual_with_source": -28826.12536701339,
+        "rho_0": 9195591.424113385,
+        "rho_dot_source_ratio": -0.00027116318888832354
+      },
+      "mdot2": -807.7630957315688,
+      "o4": {
+        "3H_rho_plus_p": 39.30447301735124,
+        "drho": 8.56245479856928,
+        "mass_source": 0.037079156061665494,
+        "p_0": 0.824947280343622,
+        "psi2_0": -9.180700692468236e-05,
+        "residual_raw": 47.86692781592052,
+        "residual_with_source": 47.829848659858854,
+        "rho_0": -0.0025003813207149506,
+        "rho_dot_source_ratio": 0.004330435247128094
+      },
+      "o8": {
+        "3H_rho_plus_p": -8.45513572278283,
+        "drho": 8.347731394072373,
+        "mass_source": -0.009483146886568598,
+        "p_0": -0.16716261161491275,
+        "psi2_0": 2.3480020161059656e-05,
+        "residual_raw": -0.10740432871045691,
+        "residual_with_source": -0.09792118182388831,
+        "rho_0": -0.009761275723576546,
+        "rho_dot_source_ratio": -0.0011360148570787112
+      },
+      "ren": {}
+    }
+  },
+  "dt_cosmic": 0.0002,
+  "eta_0": 0.039663213276629056,
+  "eta_m": 0.0395894227207427,
+  "eta_p": 0.03973657955826513,
+  "etas": {
+    "0": 0.039663142173245056,
+    "m1": 0.0395894227207427,
+    "m2": 0.03951552567139127,
+    "p1": 0.03973657955826513,
+    "p2": 0.0398098214969939
+  },
+  "fd": "5-nokta merkezi",
+  "levels": {
+    "level1_total": "psi+Phi toplam sistem: nabla_mu(T^munu_psi + T^munu_Phi) = 0 (Phi EOM saglandiginda, Q57.1'de dogrulandi; burada tekrar kanitlanmadi)",
+    "level2_psi_sector": "psi sektoru tek basina korunmaz: nabla_mu T^munu_psi = 0.5 (d m^2/dt) <psi^2> (olculen kaynak)",
+    "level3_convention": "kaynak teriminin Phi'ye aktarim payi konvansiyona baglidir (Q57.1 A/B); konvansiyona bagli sektor kaynagi KORUNUM IHLALI olarak siniflandirilmaz",
+    "not_mixed_with": "Q57.1 enerji paylastirma tartismasi ile karistirilmadi"
+  },
+  "order4_residual_rel": 5.435620225898625
+}

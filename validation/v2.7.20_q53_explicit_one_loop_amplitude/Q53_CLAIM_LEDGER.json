@@ -1,0 +1,299 @@
+{
+  "benchmark_claims_marked": [
+    "Q53-L24",
+    "Q53-L25"
+  ],
+  "claims": [
+    {
+      "claim": "O_SM = Qbar_L C_d H d_R + Qbar_L C_u Htilde u_R + Lbar_L C_e H e_R + h.c.",
+      "evidence": "main.tex:2149-2155",
+      "id": "Q53-L01",
+      "kind": "CO",
+      "label": "EP",
+      "topic": "kaynak"
+    },
+    {
+      "claim": "L_psiSM^(5) = -(psi/Lambda) O_SM",
+      "evidence": "main.tex:2154-2155",
+      "id": "Q53-L02",
+      "kind": "CO",
+      "label": "EP",
+      "topic": "kaynak"
+    },
+    {
+      "claim": "C_f boyutsuzdur; boyut 3x3 YAZILMAMISTIR",
+      "evidence": "main.tex:2157, 2360",
+      "id": "Q53-L03",
+      "kind": "CO",
+      "label": "EP",
+      "topic": "flavour"
+    },
+    {
+      "claim": "Y_f 3x3 karmasiktir, degerleri verilmemistir",
+      "evidence": "main.tex:2255-2260",
+      "id": "Q53-L04",
+      "kind": "CO",
+      "label": "EP",
+      "topic": "flavour"
+    },
+    {
+      "claim": "psi O_SM yapisi boyut 5, Lagrangian terimi boyut 4",
+      "evidence": "main.tex:2345-2360",
+      "id": "Q53-L05",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "boyut"
+    },
+    {
+      "claim": "A1 = psi (H^dag H)^2 yapi boyutu 5, Lagrangian terimi boyut 4",
+      "evidence": "Q50.1 Q50_1_OPERATOR_SPACE.json",
+      "id": "Q53-L06",
+      "kind": "CO",
+      "label": "EP",
+      "topic": "boyut"
+    },
+    {
+      "claim": "A1 kanonik Lagrangian'da YOKTUR (aday baz operatoru)",
+      "evidence": "main.tex'te yokluk",
+      "id": "Q53-L07",
+      "kind": "CO",
+      "label": "EP",
+      "topic": "kapsam"
+    },
+    {
+      "claim": "Iki operator de SU(3) x SU(2) x U(1) singletidir",
+      "evidence": {
+        "su2": "\\epsilon_{\\alpha\\beta}\\bar Q_L^{\\alpha}H^{\\beta}:\\ \\epsilon_{12}=+1",
+        "su3": "\\bar q^{a}(T)_{ab}q^{b}:\\ \\delta^{a}{}_{b} izi -> 1",
+        "u1": "-1/6+1/2-1/3=0"
+      },
+      "id": "Q53-L08",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "gauge"
+    },
+    {
+      "claim": "Iki operator de skaler Lorentz yapisindadir, turev yok",
+      "evidence": "audit",
+      "id": "Q53-L09",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "Lorentz"
+    },
+    {
+      "claim": "Qbar_L gamma5 d_R = 0 -> dim-5 seviyesinde pseudoskalar bilesen YOK",
+      "evidence": "Dirac cebiri + main.tex:2160-2173",
+      "id": "Q53-L10",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "kirallik"
+    },
+    {
+      "claim": "F_d direct vertex matrisi P_R, h.c. vertex matrisi P_L",
+      "evidence": "Qbar_L = Qbar P_R, d_R = P_R d",
+      "id": "Q53-L11",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "kirallik"
+    },
+    {
+      "claim": "P_R k_slash P_R = 0 (Dirac ozdesligi, kesirli aritmetikle dogrulandi)",
+      "evidence": "N5",
+      "id": "Q53-L12",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "cebir"
+    },
+    {
+      "claim": "Bir-ilmekte psi+4H dis alan yapisina YALNIZCA 3-Yukawa halkasi ulasir",
+      "evidence": "N7",
+      "id": "Q53-L13",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "topoloji"
+    },
+    {
+      "claim": "A1 uyumlu 6 diyagramdan 2'si log diverjan, 4'u UV sonlu",
+      "evidence": "N8/N9/N10",
+      "id": "Q53-L14",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "genlik"
+    },
+    {
+      "claim": "Diverjan olanlar tam olarak alternatif projektor duzenleridir",
+      "evidence": "N9",
+      "id": "Q53-L15",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "genlik"
+    },
+    {
+      "claim": "Diverjan diyagramlarda Dirac izi k^4 katsayisi 2'dir",
+      "evidence": "N11",
+      "id": "Q53-L16",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "genlik"
+    },
+    {
+      "claim": "Flavour yapisi: tr[C_d Y^dag Y Y^dag] + h.c. = 2 Re[...]",
+      "evidence": "N12",
+      "id": "Q53-L17",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "flavour"
+    },
+    {
+      "claim": "Yerel faktor 12 = 2 x 3 x 2 (iz, renk, SU(2))",
+      "evidence": "N13",
+      "id": "Q53-L18",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "grup teorisi"
+    },
+    {
+      "claim": "1/eps kutbu kutleden BAGIMSIZDIR",
+      "evidence": "N15",
+      "id": "Q53-L19",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "integral"
+    },
+    {
+      "claim": "Kutup yapisi gamma5 recetesinden bagimsizdir (bu genlikte gamma5 yok)",
+      "evidence": "N16",
+      "id": "Q53-L20",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "sema"
+    },
+    {
+      "claim": "Olcek-siz integralin sifiri UV kutbu yoklugu olarak OKUNMAZ",
+      "evidence": "N16",
+      "id": "Q53-L21",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "UV/IR"
+    },
+    {
+      "claim": "Boyut-3 kanal (psi H^dag H) HER kirallik duzeninde kutup uretir",
+      "evidence": "N17/N18",
+      "id": "Q53-L22",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "pozitif kontrol"
+    },
+    {
+      "claim": "Karsiterim psi(H^dag H)^2 yapisindadir ve A1 ile ayni dis alan icerigine sahiptir",
+      "evidence": "N19",
+      "id": "Q53-L23",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "karsiterim"
+    },
+    {
+      "claim": "Z_{A1,F_d} = -(12/(16 pi^2 eps)) Re tr[C_d Y^dag Y Y^dag] (kosullu)",
+      "evidence": "cterm",
+      "id": "Q53-L24",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "Z matrisi"
+    },
+    {
+      "claim": "gamma^(0)_{A1,F_d} = -2 x (1/eps katsayisi) (kosullu)",
+      "evidence": "N20",
+      "id": "Q53-L25",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "anormal boyut"
+    },
+    {
+      "claim": "Kanonik PTUM hesabi YAPILAMAZ (16 girdinin 0'i tam)",
+      "evidence": "N21",
+      "id": "Q53-L26",
+      "kind": "CO",
+      "label": "MP",
+      "topic": "kanonik karar"
+    },
+    {
+      "claim": "Benchmark sonucu kanonik karar olarak RAPORLANAMAZ",
+      "evidence": "N23",
+      "id": "Q53-L27",
+      "kind": "CO",
+      "label": "MP",
+      "topic": "ayrim"
+    },
+    {
+      "claim": "PTUM icin hicbir sayisal katsayi atanmadi",
+      "evidence": "N24",
+      "id": "Q53-L28",
+      "kind": "CO",
+      "label": "MP",
+      "topic": "kapsam"
+    },
+    {
+      "claim": "psi EOM ve vev indirgemesi UV karisim sayilmaz",
+      "evidence": "N25",
+      "id": "Q53-L29",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "EOM/vev"
+    },
+    {
+      "claim": "Q51'in 9/9 yasak iddiasi kanonik olarak dogrulanmis DEGILDIR; benchmark kutbu bunu desteklemez",
+      "evidence": "Q52 + bu paket",
+      "id": "Q53-L30",
+      "kind": "AN",
+      "label": "MP",
+      "topic": "Q51 baglantisi"
+    },
+    {
+      "claim": "Q47-Q52 kararlari degismedi",
+      "evidence": "N27",
+      "id": "Q53-L31",
+      "kind": "CO",
+      "label": "MP",
+      "topic": "degismezler"
+    },
+    {
+      "claim": "Iki-ilmek ve uzeri kanallar hesaplanmadi",
+      "evidence": "S9",
+      "id": "Q53-L32",
+      "kind": "CO",
+      "label": "MP",
+      "topic": "kapsam"
+    },
+    {
+      "claim": "Alan renormalizasyonlari hesaba katilmadi",
+      "evidence": "AS9",
+      "id": "Q53-L33",
+      "kind": "CO",
+      "label": "MP",
+      "topic": "kapsam"
+    },
+    {
+      "claim": "CP(psi) tanimli olmadigi icin A1'in CP yorumu yapilamaz",
+      "evidence": "N26 + KI10",
+      "id": "Q53-L34",
+      "kind": "CO",
+      "label": "MP",
+      "topic": "CP"
+    }
+  ],
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "ids_unique": true,
+  "label_counts": {
+    "EP": 6,
+    "MP": 28
+  },
+  "legend": {
+    "AN": "analitik/sembolik",
+    "CO": "kaynak/capa dayanakli",
+    "EP": "kaynak metinde acikca yazili",
+    "MP": "Q53'un matematiksel cikarimi"
+  },
+  "n_claims": 34,
+  "purpose": "Q53 iddia defteri; her iddia bir kanita baglanir.",
+  "schema": "ptum.q53/v1.0"
+}

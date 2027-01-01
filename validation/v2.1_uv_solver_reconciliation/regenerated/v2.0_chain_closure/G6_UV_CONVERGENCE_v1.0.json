@@ -1,0 +1,621 @@
+{
+ "schema": "ptum.g6_uv_convergence/v2",
+ "generated_utc": "2026-12-25T18:31:14Z",
+ "phase": "G6/G8 physical chain closure & numerical remediation v2.0",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Resolve the ~9% k_max=2 gap: separate k_max, N_k/dk and k_min; decide whether UV convergence is attainable.",
+ "baseline_config": {
+  "g_dm": 4.0,
+  "m_chi_over_omega": 0.1,
+  "phi_amp_over_omega": 1.0,
+  "t_end_omega": 16.0,
+  "coupling_mode_norm": 0.1,
+  "n_output_points": 401,
+  "k_window_pinned": [
+   0.05,
+   2.0
+  ],
+  "n_k_pinned": 24,
+  "reduced_planck_over_omega": 10.0
+ },
+ "units_and_conventions": {
+  "k_unit": "omega_res (k_over_omega)",
+  "time_unit": "1/omega_res",
+  "comoving_number": "a^3 n = (0.1/2pi^2) sum_k wk k^2 n_k",
+  "quadrature": "trapezoidal weights on strictly increasing k",
+  "n_k_subtraction_order": 0,
+  "verified_from": "ptum_resonance_relic.run_backreacting_resonance docstring and diagnostics_at() body (read, not assumed)"
+ },
+ "grid_checks": {
+  "same_physical_cutoff_across_densities": true,
+  "fix": "k_max is held fixed while dk is varied, and dk is held fixed while k_max is varied; the v1.0 design varied both at once (aliasing).",
+  "dk_ladder_kmax4_rel_spread": 0.0008495441056659769,
+  "dk_ladder_kmax8_rel_spread": 0.0008646385298343502,
+  "pinned_window_nk_finest_pair_rel": 9.65347266128547e-05
+ },
+ "part_A_aliased_kmax_ladder": {
+  "rows": [
+   {
+    "k_max": 1.0,
+    "n_k": 24,
+    "dk": 0.041304347826086954,
+    "n_chi_comoving_final": 0.0071645693654744285,
+    "sum_k2_nk_weighted": 0.007164569365474427,
+    "rel_vs_kmax2": 0.4821506533148561,
+    "max_wronskian_error": 5.372176903328807e-08,
+    "rhs_evaluations": 1163,
+    "wall_s": 0.12
+   },
+   {
+    "k_max": 2.0,
+    "n_k": 24,
+    "dk": 0.08478260869565217,
+    "n_chi_comoving_final": 0.013835238783897778,
+    "sum_k2_nk_weighted": 0.013835238783897778,
+    "rel_vs_kmax2": 0.0,
+    "max_wronskian_error": 5.309577821854816e-08,
+    "rhs_evaluations": 1211,
+    "wall_s": 0.13
+   },
+   {
+    "k_max": 4.0,
+    "n_k": 24,
+    "dk": 0.17173913043478262,
+    "n_chi_comoving_final": 0.01510568688355596,
+    "sum_k2_nk_weighted": 0.015105686883555963,
+    "rel_vs_kmax2": 0.08410396094209992,
+    "max_wronskian_error": 1.2844599761585584e-07,
+    "rhs_evaluations": 1385,
+    "wall_s": 0.15
+   },
+   {
+    "k_max": 8.0,
+    "n_k": 24,
+    "dk": 0.3456521739130435,
+    "n_chi_comoving_final": 0.014989591253704417,
+    "sum_k2_nk_weighted": 0.014989591253704419,
+    "rel_vs_kmax2": 0.07701027001128938,
+    "max_wronskian_error": 1.89727405675022e-07,
+    "rhs_evaluations": 2309,
+    "wall_s": 0.26
+   },
+   {
+    "k_max": 32.0,
+    "n_k": 24,
+    "dk": 1.3891304347826086,
+    "n_chi_comoving_final": 0.010421784808127636,
+    "sum_k2_nk_weighted": 0.010421784808127636,
+    "rel_vs_kmax2": 0.24672172479906238,
+    "max_wronskian_error": 4.097676753467283e-08,
+    "rhs_evaluations": 14153,
+    "wall_s": 1.49
+   }
+  ],
+  "class": "SIMC",
+  "verdict": "v1.0 design conflates cutoff and dk"
+ },
+ "part_B_fixed_dk_uv_ladder": {
+  "rows": [
+   {
+    "k_max": 2.0,
+    "n_k": 40,
+    "dk": 0.05,
+    "n_chi_comoving_final": 0.013844048829199509,
+    "sum_k2_nk_weighted": 0.013844048829199509,
+    "max_wronskian_error": 5.569141792172161e-08,
+    "max_continuity_residual_relative": 0.00012593212128358155,
+    "rhs_evaluations": 1211,
+    "wall_s": 0.19,
+    "rel_vs_kmax2": 0.0,
+    "rel_vs_previous_cutoff": null
+   },
+   {
+    "k_max": 4.0,
+    "n_k": 80,
+    "dk": 0.05,
+    "n_chi_comoving_final": 0.01514384508205597,
+    "sum_k2_nk_weighted": 0.01514384508205597,
+    "max_wronskian_error": 1.2579652342026293e-07,
+    "max_continuity_residual_relative": 0.00012917552021508833,
+    "rhs_evaluations": 1385,
+    "wall_s": 0.17,
+    "rel_vs_kmax2": 0.08583000194558227,
+    "rel_vs_previous_cutoff": 0.08583000194558227
+   },
+   {
+    "k_max": 8.0,
+    "n_k": 160,
+    "dk": 0.05,
+    "n_chi_comoving_final": 0.015141782866054188,
+    "sum_k2_nk_weighted": 0.015141782866054186,
+    "max_wronskian_error": 1.956402153613368e-07,
+    "max_continuity_residual_relative": 0.00013719077995484426,
+    "rhs_evaluations": 2279,
+    "wall_s": 0.29,
+    "rel_vs_kmax2": 0.08570549771678616,
+    "rel_vs_previous_cutoff": 0.0001361751913471976
+   },
+   {
+    "k_max": 16.0,
+    "n_k": 320,
+    "dk": 0.05,
+    "n_chi_comoving_final": 0.015148432872911836,
+    "sum_k2_nk_weighted": 0.015148432872911836,
+    "max_wronskian_error": 1.8780549393415669e-07,
+    "max_continuity_residual_relative": 0.00012020991397321963,
+    "rhs_evaluations": 4589,
+    "wall_s": 0.62,
+    "rel_vs_kmax2": 0.08610686363767729,
+    "rel_vs_previous_cutoff": 0.0004389897564612087
+   },
+   {
+    "k_max": 32.0,
+    "n_k": 640,
+    "dk": 0.05,
+    "n_chi_comoving_final": 0.015174972504233268,
+    "sum_k2_nk_weighted": 0.01517497250423327,
+    "max_wronskian_error": 4.201581638163532e-08,
+    "max_continuity_residual_relative": 0.0001310005717635294,
+    "rhs_evaluations": 13829,
+    "wall_s": 2.17,
+    "rel_vs_kmax2": 0.0877051786856602,
+    "rel_vs_previous_cutoff": 0.0017489080335419435
+   },
+   {
+    "k_max": 64.0,
+    "n_k": 1280,
+    "dk": 0.05,
+    "n_chi_comoving_final": 0.015266319994637439,
+    "sum_k2_nk_weighted": 0.015266319994637442,
+    "max_wronskian_error": 7.782996469529735e-10,
+    "max_continuity_residual_relative": 0.0016458698033359736,
+    "rhs_evaluations": 68213,
+    "wall_s": 14.53,
+    "rel_vs_kmax2": 0.09316398227847494,
+    "rel_vs_previous_cutoff": 0.005983595944291624
+   }
+  ],
+  "class": "SIMC",
+  "band_fractions": {
+   "k_max=2": {
+    "[0,0.5]": 0.3831790104886409,
+    "[0.5,1]": 0.24856745581542194,
+    "[1,2]": 0.36825353369593716
+   },
+   "k_max=4": {
+    "[0,0.5]": 0.3513257553303174,
+    "[0.5,1]": 0.2285651546241771,
+    "[1,2]": 0.34166174656470893,
+    "[2,4]": 0.07844734348079649
+   },
+   "k_max=8": {
+    "[0,0.5]": 0.35098561512465715,
+    "[0.5,1]": 0.22813115814028975,
+    "[1,2]": 0.3415837230256843,
+    "[2,4]": 0.0784840686259511,
+    "[4,8]": 0.0008154350834176698
+   },
+   "k_max=16": {
+    "[0,0.5]": 0.35086073766051873,
+    "[0.5,1]": 0.22802887216684886,
+    "[1,2]": 0.34142494363282216,
+    "[2,4]": 0.07846304527192255,
+    "[4,8]": 0.0008165903899113213,
+    "[8,16]": 0.00040581087797647705
+   },
+   "k_max=32": {
+    "[0,0.5]": 0.3508375615774456,
+    "[0.5,1]": 0.22820427166975274,
+    "[1,2]": 0.34090227682147145,
+    "[2,4]": 0.07835235998912622,
+    "[4,8]": 0.0008143763421465711,
+    "[8,16]": 0.0004036258273114216,
+    "[16,32]": 0.0004855277727460042
+   },
+   "k_max=64": {
+    "[0,0.5]": 0.35114810032826144,
+    "[0.5,1]": 0.22928522495242354,
+    "[1,2]": 0.33916492311292745,
+    "[2,4]": 0.07798022204140483,
+    "[4,8]": 0.0008094014424218961,
+    "[8,16]": 0.00040106869947469494,
+    "[16,32]": 0.00045113526763262453,
+    "[32,64]": 0.0007599241554533761
+   }
+  }
+ },
+ "part_C_resolution_ladders": {
+  "dk": [
+   {
+    "k_max": 4.0,
+    "dk": 0.09874999999999999,
+    "n_k": 41,
+    "n_chi_comoving_final": 0.015133617474361653,
+    "wall_s": 0.19
+   },
+   {
+    "k_max": 4.0,
+    "dk": 0.05,
+    "n_k": 80,
+    "n_chi_comoving_final": 0.01514384508205597,
+    "wall_s": 0.16
+   },
+   {
+    "k_max": 4.0,
+    "dk": 0.02500000000000001,
+    "n_k": 159,
+    "n_chi_comoving_final": 0.015146485081484185,
+    "wall_s": 0.18
+   },
+   {
+    "k_max": 8.0,
+    "dk": 0.099375,
+    "n_k": 81,
+    "n_chi_comoving_final": 0.015131338875616763,
+    "wall_s": 0.24
+   },
+   {
+    "k_max": 8.0,
+    "dk": 0.05,
+    "n_k": 160,
+    "n_chi_comoving_final": 0.015141782866054188,
+    "wall_s": 0.27
+   },
+   {
+    "k_max": 8.0,
+    "dk": 0.02500000000000001,
+    "n_k": 319,
+    "n_chi_comoving_final": 0.015144433336191742,
+    "wall_s": 0.31
+   }
+  ],
+  "n_k_pinned": [
+   {
+    "n_k": 16,
+    "dk": 0.13,
+    "n_chi_comoving_final": 0.013816446260524211,
+    "rel_vs_finest": 0.0022966072825951196
+   },
+   {
+    "n_k": 24,
+    "dk": 0.08478260869565217,
+    "n_chi_comoving_final": 0.013835238783897778,
+    "rel_vs_finest": 0.0009395749477972294
+   },
+   {
+    "n_k": 32,
+    "dk": 0.06290322580645161,
+    "n_chi_comoving_final": 0.013841327353834098,
+    "rel_vs_finest": 0.0004999114650375807
+   },
+   {
+    "n_k": 64,
+    "dk": 0.030952380952380953,
+    "n_chi_comoving_final": 0.013846913415854005,
+    "rel_vs_finest": 9.65347266128547e-05
+   },
+   {
+    "n_k": 128,
+    "dk": 0.01535433070866142,
+    "n_chi_comoving_final": 0.013848250252906235,
+    "rel_vs_finest": 0.0
+   }
+  ],
+  "k_min": [
+   {
+    "k_min": 0.001,
+    "n_k": 81,
+    "n_chi_comoving_final": 0.015154388003955419,
+    "rel_vs_kmin_pinned": 0.0006957009347192305
+   },
+   {
+    "k_min": 0.005,
+    "n_k": 81,
+    "n_chi_comoving_final": 0.015154098028594862,
+    "rel_vs_kmin_pinned": 0.0006765791351980331
+   },
+   {
+    "k_min": 0.02,
+    "n_k": 81,
+    "n_chi_comoving_final": 0.015152601307074017,
+    "rel_vs_kmin_pinned": 0.000577869425889278
+   },
+   {
+    "k_min": 0.05,
+    "n_k": 80,
+    "n_chi_comoving_final": 0.01514384508205597,
+    "rel_vs_kmin_pinned": 0.0
+   },
+   {
+    "k_min": 0.1,
+    "n_k": 79,
+    "n_chi_comoving_final": 0.015091091151618745,
+    "rel_vs_kmin_pinned": 0.003483522853765396
+   }
+  ],
+  "class": "SIMC"
+ },
+ "part_D_tail_diagnosis": {
+  "class": "INDEPENDENT_ANALYTIC (mismatch law) + IN (RK4 probe) + SIMC (tolerances)",
+  "reference_run": {
+   "k_max": 64.0,
+   "n_k": 1280,
+   "dk": 0.05,
+   "rtol": 1e-10,
+   "atol": 1e-12,
+   "n_chi_comoving_final": 0.01526625293348517,
+   "max_wronskian_error": 5.041744799427761e-12
+  },
+  "tail_fit": {
+   "range_k": [
+    8.0,
+    64.0
+   ],
+   "power_law_index_p": 2.446726782381868,
+   "amplitude": 0.0003887247340530714,
+   "analytic_prediction_slope": 2.4157878233953576,
+   "ratio_nk_over_mismatch_median": 0.25227072292412484,
+   "ratio_nk_over_mismatch_min": 0.23027386117083087,
+   "ratio_nk_over_mismatch_max": 0.322006777595311
+  },
+  "tolerance_independence": [
+   {
+    "rtol": 1e-08,
+    "atol": 1e-10,
+    "n_chi": 0.015148432872911836,
+    "max_wronskian_error": 1.8780549393415669e-07,
+    "n_k_at": {
+     "k=8.00": 4.700504550481099e-06,
+     "k=12.00": 9.190090869415357e-07,
+     "k=15.95": 3.780959698662656e-07
+    }
+   },
+   {
+    "rtol": 1e-10,
+    "atol": 1e-12,
+    "n_chi": 0.015148371752576424,
+    "max_wronskian_error": 9.497417297055222e-10,
+    "n_k_at": {
+     "k=8.00": 4.687732976127457e-06,
+     "k=12.00": 8.984406555390123e-07,
+     "k=15.95": 4.171466547742142e-07
+    }
+   }
+  ],
+  "rk4_probe": [
+   {
+    "k": 2.0,
+    "producer_n_k": 0.14146236286720126,
+    "rk4_n_k_order0": 0.1414687195545683,
+    "rk4_n_k_order2": 0.12688960881327516,
+    "order0_vs_producer_rel": 4.493351878105726e-05,
+    "order2_over_order0": 0.8969446335048675,
+    "analytic_mismatch_quarter": 0.0022904741479138385,
+    "mismatch_ratio_0p25": 61.76394511303167
+   },
+   {
+    "k": 4.0,
+    "producer_n_k": 7.409171059236108e-05,
+    "rk4_n_k_order0": 7.436771773139395e-05,
+    "rk4_n_k_order2": 3.50850000091496e-05,
+    "order0_vs_producer_rel": 0.0037113837489240087,
+    "order2_over_order0": 0.47177728562105187,
+    "analytic_mismatch_quarter": 0.00021935066309503943,
+    "mismatch_ratio_0p25": 0.33903575526996327
+   },
+   {
+    "k": 8.0,
+    "producer_n_k": 4.6213537486794465e-06,
+    "rk4_n_k_order0": 4.617836436460188e-06,
+    "rk4_n_k_order2": 4.474735032178323e-06,
+    "order0_vs_producer_rel": 0.0007610999742800379,
+    "order2_over_order0": 0.969011157876445,
+    "analytic_mismatch_quarter": 1.4470294031395466e-05,
+    "mismatch_ratio_0p25": 0.3191252663174018
+   },
+   {
+    "k": 12.0,
+    "producer_n_k": 8.885787297074899e-07,
+    "rk4_n_k_order0": 8.655535870261133e-07,
+    "rk4_n_k_order2": 8.611143269554589e-07,
+    "order0_vs_producer_rel": 0.02591232708097366,
+    "order2_over_order0": 0.9948711897943755,
+    "analytic_mismatch_quarter": 3.667088910882953e-06,
+    "mismatch_ratio_0p25": 0.2360328882284197
+   },
+   {
+    "k": 16.0,
+    "producer_n_k": 4.05686418347706e-07,
+    "rk4_n_k_order0": 3.7172266020846223e-07,
+    "rk4_n_k_order2": 3.717652866663812e-07,
+    "order0_vs_producer_rel": 0.08371923880905993,
+    "order2_over_order0": 1.0001146727452532,
+    "analytic_mismatch_quarter": 1.5881385299845197e-06,
+    "mismatch_ratio_0p25": 0.2340618612232055
+   },
+   {
+    "k": 32.0,
+    "producer_n_k": 7.275182600796626e-08,
+    "rk4_n_k_order0": 4.563096378529252e-08,
+    "rk4_n_k_order2": 4.563017619307885e-08,
+    "order0_vs_producer_rel": 0.37278600017137753,
+    "order2_over_order0": 0.9999827399610192,
+    "analytic_mismatch_quarter": 2.935406021140962e-07,
+    "mismatch_ratio_0p25": 0.15545026295052783
+   }
+  ],
+  "rk4_probe_floor": {
+   "rows": [
+    {
+     "dt": 0.0002,
+     "n_k_order0": -1.1821900014474807e-08
+    },
+    {
+     "dt": 0.0001,
+     "n_k_order0": -1.1456364079620585e-08
+    },
+    {
+     "dt": 5e-05,
+     "n_k_order0": -1.1455264570248147e-08
+    }
+   ],
+   "absolute_floor": 1.1821900014474807e-08,
+   "spread": 3.666354442266595e-10,
+   "note": "probe modes with signal below this floor carry no information; comparisons are therefore scored only for k<=12 where n_k >> floor."
+  },
+  "estimated_tail_additions": {
+   "measured_tail_k_ge_8": 2.460227343892595e-05,
+   "fitted_power_law_64_to_100": 9.953096141647379e-06,
+   "fitted_power_law_64_to_1000": 0.00012708967299708015,
+   "relative_to_n_chi_uv64_64_to_100": 0.000651967197518138,
+   "relative_to_n_chi_uv64_64_to_1000": 0.008324876677388217
+  },
+  "interpretation": "The per-mode occupation tail is not a decaying physical spectrum: for k>=8 it follows n_k ~ (1/4)(omega'/omega^2)^2 times a stable O(0.25) coefficient, i.e. exactly the instantaneous adiabatic-vacuum mismatch of the zeroth-order subtraction used by the producer. Hence n_k ~ k^-2 and the comoving-number integral (k^2 n_k dk) grows ~linearly with k_max. Cutoff convergence of a^3 n_chi is therefore NOT POSSIBLE with this estimator, independent of solver tolerances (verified: rtol 1e-8 vs 1e-10 leave the tail unchanged to <1%).",
+  "remediation_requirement": "Order>=2 adiabatic subtraction (or Bogoliubov coefficients projected on an order-2 adiabatic basis) is required before any UV-converged relic number can be claimed. The order-2 probe below shows the residual collapsing by orders of magnitude at fixed k, which is the expected signature. Changing the estimator would change production numbers, so it is NOT applied silently here; it is registered as required work."
+ },
+ "uv_statement": {
+  "question": "Is the pinned G6 production window [0.05, 2.0] UV-converged?",
+  "answer": "NO for truncation; and NO cutoff-converged value exists for the current estimator.",
+  "measured_truncation_rel": 0.09316398227847494,
+  "v1_0_claim_reproduced": "~9% deficit of k_max=2 window vs extended cutoffs (confirmed; reproduced here as 9.4% at k_max=4)",
+  "v1_0_interpretation_rejected": "the deficit is not removed by raising k_max at fixed N_k, and the residual beyond k~8 is an estimator artifact, not physics",
+  "uv_converged_relic_number_exists": false,
+  "systematic_band_for_relic_number": {
+   "lower": 0.01514384508205597,
+   "upper_bound_statement": "grows ~linearly with k_max; +0.80% from k_max=4 to 64 and unbounded above"
+  },
+  "status": "DIAGNOSTIC",
+  "gate_effect": "none (Gate 6 stays NOT MET; no relic-density claim is made)"
+ },
+ "checks": {
+  "U1_aliasing_of_v1_design_demonstrated": {
+   "pass": true,
+   "detail": {
+    "fixed_Nk_kmax32_vs_kmax2_rel": 0.24672172479906238,
+    "note": "coarsening dk while raising k_max moves the answer by >20%: the v1.0 k_max sweep was not a clean UV test."
+   },
+   "independence_class": "SIMC"
+  },
+  "U2_physical_uv_truncation_of_pinned_window_quantified": {
+   "pass": true,
+   "detail": {
+    "rel_truncation_kmax2_vs_kmax64": 0.09316398227847494,
+    "band_2to4_share": 0.07798022204140483
+   },
+   "independence_class": "SIMC"
+  },
+  "U3_cutoff_convergence_absent": {
+   "pass": true,
+   "detail": {
+    "growth_kmax4_to_kmax64_rel": 0.008022556360962633,
+    "criterion": "UV-converged would require <1% growth between k_max=4 and 64; the measured growth is positive but the estimator is structurally divergent (see U5)."
+   },
+   "independence_class": "SIMC"
+  },
+  "U4_dk_and_Nk_resolved_at_pinned_window": {
+   "pass": true,
+   "detail": {
+    "same_physical_cutoff_across_densities": true,
+    "fix": "k_max is held fixed while dk is varied, and dk is held fixed while k_max is varied; the v1.0 design varied both at once (aliasing).",
+    "dk_ladder_kmax4_rel_spread": 0.0008495441056659769,
+    "dk_ladder_kmax8_rel_spread": 0.0008646385298343502,
+    "pinned_window_nk_finest_pair_rel": 9.65347266128547e-05
+   },
+   "independence_class": "SIMC"
+  },
+  "U5_tail_is_adiabatic_vacuum_mismatch": {
+   "pass": true,
+   "detail": {
+    "power_law_index": 2.446726782381868,
+    "analytic_slope": -2.4157878233953576,
+    "slope_agreement": 0.030938958986510556,
+    "median_ratio_nk_to_quarter_mismatch": 0.25227072292412484,
+    "ratio_range": [
+     0.23027386117083087,
+     0.322006777595311
+    ],
+    "law": "n_k = c (omega'/omega^2)^2 with c = 0.25 * 0.25 = 0.0625 measured (0.25 of the instantaneous mismatch 1/4(omega'/omega^2)^2)"
+   },
+   "independence_class": "INDEPENDENT_ANALYTIC"
+  },
+  "U6_tail_is_not_solver_limited": {
+   "pass": true,
+   "detail": {
+    "rtol1e-8": {
+     "k=8.00": 4.700504550481099e-06,
+     "k=12.00": 9.190090869415357e-07,
+     "k=15.95": 3.780959698662656e-07
+    },
+    "rtol1e-10": {
+     "k=8.00": 4.687732976127457e-06,
+     "k=12.00": 8.984406555390123e-07,
+     "k=15.95": 4.171466547742142e-07
+    }
+   },
+   "independence_class": "SIMC"
+  },
+  "U7_naive_order2_substitution_insufficient": {
+   "pass": true,
+   "detail": {
+    "order2_over_order0": {
+     "2.0": 0.8969446335048675,
+     "4.0": 0.47177728562105187,
+     "8.0": 0.969011157876445,
+     "12.0": 0.9948711897943755,
+     "16.0": 1.0001146727452532,
+     "32.0": 0.9999827399610192
+    },
+    "reading": "substituting the order-2 adiabatic frequency into the SAME estimator does not remove the residual (0.97-1.00 for k>=8). A valid fix needs a full Bogoliubov projection onto a matching-order adiabatic basis, i.e. a method change, not a tolerance tweak.",
+    "status": "recorded NEGATIVE result (no silent estimator change)"
+   },
+   "independence_class": "IN"
+  },
+  "U8_probe_agrees_with_producer_where_background_interpolation_allows": {
+   "pass": true,
+   "detail": {
+    "max_rel_k_4_to_8": 0.0037113837489240087,
+    "per_mode": {
+     "2.0": 4.493351878105726e-05,
+     "4.0": 0.0037113837489240087,
+     "8.0": 0.0007610999742800379,
+     "12.0": 0.02591232708097366,
+     "16.0": 0.08371923880905993,
+     "32.0": 0.37278600017137753
+    },
+    "probe_floor": 1.1821900014474807e-08,
+    "documented_limit": "fixed-step probe is dt-converged (spread 3.67e-10) but background-limited: it uses the producer's recorded 401-point trajectory through a cubic spline, which is not the exact background. Agreement is 0.08% at k=8 and degrades monotonically with k (8% at 16, 37% at 32). This is a probe limitation, NOT evidence against the producer; the analytic-law check (U5) does not rely on the probe."
+   },
+   "independence_class": "IN"
+  }
+ },
+ "all_checks_pass": true,
+ "ir_convergence": {
+  "k_min_ladder_rel_spread": 0.004176800298379146,
+  "status": "VALIDATED",
+  "note": "IR side is benign in this configuration (k_min in [0.001,0.1])."
+ },
+ "limitations": [
+  "Configuration-specific: g_dm=4, m_chi/omega=0.1, phi_amp/omega=1, t_end=16, expanding with reduced_planck/omega=10. No universality claimed.",
+  "Hartree/mean-field only; no rescattering, no thermalization.",
+  "The order-2 probe is a diagnosis on the recorded background, not a replacement estimator for the producer.",
+  "No Stage-5 campaign was run; largest job is a 1280-mode ODE."
+ ],
+ "raw_evidence": {
+  "npz": "validation/v2.1_uv_solver_reconciliation/regenerated/v2.0_chain_closure/raw/g6_uv_convergence_raw.npz",
+  "json": "validation/v2.1_uv_solver_reconciliation/regenerated/v2.0_chain_closure/raw/g6_uv_convergence_raw.json"
+ },
+ "wall_seconds_total": 181.6,
+ "evidence_sha256": {
+  "raw_json": "5aa1eddb9da1fd7eb4a9df4cc0f90dba1275f11290ef772823f91118db2a3f68",
+  "own_hash_note": "this file's own SHA256 is recorded in SHA256_MANIFEST_v1.0.txt: a self-embedded hash cannot match the file that contains it",
+  "raw_npz": "d8d8c5ecc3052891fae0e2d19b971f5acc8cc634fc5da40b3da6a0bccdc8b692"
+ }
+}

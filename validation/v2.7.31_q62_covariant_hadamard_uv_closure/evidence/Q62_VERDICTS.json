@@ -1,0 +1,39 @@
+{
+  "ADIABATIC_SUBTRACTION_VALIDITY": "ADIABATIC_SUBTRACTION_CONVERGENT_AT_ORDER_6_8_IN_VALIDITY_WINDOW",
+  "BACKREACTION_CLOSURE_STATUS": "BACKREACTION_NOT_ESTABLISHED",
+  "CANONICAL_INPUT_COMPLETENESS": "INCOMPLETE",
+  "COVARIANT_CONSERVATION_STATUS": "EXACT_AT_INTEGRAND_LEVEL_CONDITIONAL_AFTER_RENORMALIZATION",
+  "FORBIDDEN_CLAIMS_HELD": {
+    "B4_non_hadamard_without_uv_proof": "analitik |beta|^2 kaniti verildi",
+    "adaptive_grid_as_uv_proof": "kullanilmadi",
+    "benchmark_as_canonical": "kullanilmadi (CONDITIONAL_BENCHMARK)",
+    "exact_mode_solution_as_all_orders_proof": "kullanilmadi (yalnizca sayisal referans)",
+    "physical_backreaction_without_renormalized_stress_energy": "ilan edilmedi (BACKREACTION_NOT_ESTABLISHED)",
+    "unrenormalizability_from_order4_failure": "ilan edilmedi"
+  },
+  "HADAMARD_STATE_CLASSIFICATION": {
+    "B0_ADIABATIC_1": "ADIABATIC_ORDER_FINITE",
+    "B1_PHASE_INVERTED": "NON_HADAMARD_ESTABLISHED",
+    "B2_ADIABATIC_2": "ADIABATIC_ORDER_FINITE",
+    "B3_SQUEEZED_2": "NON_HADAMARD_ESTABLISHED",
+    "B4_REAL_REST": "NON_HADAMARD_ESTABLISHED",
+    "B5_ADIABATIC_4": "ADIABATIC_ORDER_FINITE"
+  },
+  "HADAMARD_STRUCTURE_DERIVED": "DERIVED_AND_NUMERICALLY_CONFIRMED_PARTIAL",
+  "OVERALL_CONDITIONS": [
+    "durum sonlu mertebe adiyabatik vakuum sinifinda (B0/B2/B5); B1/B3/B4 HARIC",
+    "gecerlilik bolgesi: Lambda >= 10 m_eff = 764.5 mu",
+    "faz cozunurlugu: adim basina kappa*deta <= 0.4 (n >= 2.5 Lambda deta)",
+    "hassasiyet: clongdouble (~1e-19) gerekli; cift hassasiyet Lambda>1e4 mu'de yetersiz",
+    "cikarma mertebesi >= 6 (4. mertebe semasinda korunum O(1) ihlal edilir)",
+    "sonlu kisim icin renormalizasyon kosulu (mu_R + sonlu sabitler) GEREKLI",
+    "noktasal ayirma limiti sayisal olarak kurulmadi",
+    "geri tepme iddiasi icin renormalize stres-tensoru kapanisi GEREKLI (yok)"
+  ],
+  "OVERALL_Q62": "CONDITIONALLY_CLOSED",
+  "POINT_SPLITTING_VALIDITY": "LOCAL_STRUCTURE_VERIFIED_FULL_SPLIT_NOT_IMPLEMENTED",
+  "Q62_RESEARCH_QUESTION": "PTUM psi-sektoru icin kovaryant Hadamard yeniden normalizasyonu saglanabilir mi? -> KOSULLU EVET: UV iraksamalari sonlu mertebede cikarilabilir ve cikarma hem Lambda hem mertebe bakimindan yakinsar; ancak sonlu kisim kanonik olarak belirlenemez ve noktasal ayirma/geri tepme kapanisi yoktur.",
+  "RENORMALIZED_PSI2_STATUS": "CONDITIONALLY_RENORMALIZED_SCHEME_DEPENDENT",
+  "RENORMALIZED_STRESS_ENERGY_STATUS": "CONDITIONALLY_RENORMALIZED_SCHEME_DEPENDENT",
+  "UV_CONVERGENCE_STATUS": "ADIABATIC_SUBTRACTION_CONVERGENT_AT_ORDER_6_8_IN_VALIDITY_WINDOW"
+}

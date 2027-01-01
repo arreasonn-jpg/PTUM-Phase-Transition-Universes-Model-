@@ -1,0 +1,376 @@
+{
+ "claims": [
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "L_rh, L_full'un parcasi olarak yazilmistir"
+   ],
+   "evidence": "KAYNAK METNI",
+   "id": "O47-L01",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "Katsayilar sabitlenmemis"
+   ],
+   "source": "main.tex:2140-2142",
+   "statement": "L_rh = -(psi/Lambda) O_SM - (1/2) g_psiH psi^2 H^dagger H"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Gauge-invariant yazim"
+   ],
+   "evidence": "KAYNAK METNI",
+   "id": "O47-L02",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "Flavor yapisi verilmemis"
+   ],
+   "source": "main.tex:2148-2156",
+   "statement": "O_SM = Qbar_L C_d H d_R + Qbar_L C_u Htilde u_R + Lbar_L C_e H e_R + h.c."
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "dim(psi)=dim(Lambda)=1"
+   ],
+   "evidence": "BOYUT MUHASEBESI",
+   "id": "O47-L03",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "-"
+   ],
+   "source": "main.tex:2146-2156",
+   "statement": "Operator boyutu: dim(O_SM)=4, dim(psi/Lambda)=1 -> toplam 5"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Metin kendi eksigini bildirir"
+   ],
+   "evidence": "KAYNAK METNI",
+   "id": "O47-L04",
+   "label": "UNRESOLVED",
+   "label_code": "UNRESOLVED",
+   "limitations": [
+    "C_f = 0 mi? bilinmiyor"
+   ],
+   "source": "main.tex:2157, 2827-2830",
+   "statement": "C_{u,d,e} boyutsuz flavor matrisleridir; sayisal deger VERILMEMISTIR"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Tek-flavor kutle bazisi",
+    "Diyagonal C_f"
+   ],
+   "evidence": "KAYNAK METNI",
+   "id": "O47-L05",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [
+    "Kirilmis faz gerekir"
+   ],
+   "source": "main.tex:2162-2170",
+   "statement": "EWSB sonrasi: L_psi f = -psi fbar(y^S + i y^P gamma5) f, y^S = c^S v/(sqrt2 Lambda)"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Denge toplulugu"
+   ],
+   "evidence": "KAYNAK METNI",
+   "id": "O47-L06",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [
+    "Kosullu tek-ilmek tahmini"
+   ],
+   "source": "main.tex:2171-2175",
+   "statement": "CP-even toplulukta <fbar i gamma5 f>_T = 0; ideal-gaz bias yalnizca y^S kullanir"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "SM alanlari donusmez"
+   ],
+   "evidence": "KAYNAK METNI + PARITE",
+   "id": "O47-L07",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "-"
+   ],
+   "source": "main.tex:2181-2184",
+   "statement": "Boyut-5 terim psi'de TEKTIR: Z2 (psi -> -psi) simetrisini ACIKCA kirar"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "-"
+   ],
+   "evidence": "KAYNAK METNI",
+   "id": "O47-L08",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "-"
+   ],
+   "source": "main.tex:2177-2180",
+   "statement": "Higgs portali psi'de CIFTTIR; tek psi uretimini yasaklar"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "Ortalama-alan (<O_SM>)",
+    "L = -1/2(dpsi)^2 - V_act + L_int"
+   ],
+   "evidence": "ANALITIK TURETIM",
+   "id": "O47-L09",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [
+    "<O_SM> bir beklenti degeridir; tam kuantum islem yapilmadi"
+   ],
+   "source": "main.tex:452-460, 2154-2155",
+   "statement": "Operatorun psi EOM katkisi TEK adimda: dV_tot/dpsi = V_act' + <O_SM>/Lambda"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "<O_SM> != 0"
+   ],
+   "evidence": "ANALITIK TURETIM",
+   "id": "O47-L10",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [
+    "<O_SM> degeri verilmemis"
+   ],
+   "source": "main.tex:2154-2155 + O47-L09",
+   "statement": "psi=0'da kaynak terimi <O_SM>/Lambda'dir; <O_SM> != 0 ise SFIR DEGILDIR"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "O_SM'de Phi yok"
+   ],
+   "evidence": "ANALITIK (alan icerigi)",
+   "id": "O47-L11",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [
+    "Uzaysal <O_SM>(x) degisebilir"
+   ],
+   "source": "main.tex:2148-2156",
+   "statement": "Kaynak psi-bagimsizdir (psi^0) ve Phi icermez: gradyan/Phi bastirmasi YOK"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "O4.6 metni oldugu gibi alinir"
+   ],
+   "evidence": "SENTEZ",
+   "id": "O47-L12",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [
+    "O4.6 paketi degistirilmedi"
+   ],
+   "source": "main.tex:719-720, 2137-2142; O4.6 O46-L07",
+   "statement": "O46-L07 kapsam duzeltmesi: psi=0 degismezligi L_PTUM^(0) skaler sektoru icin, <O_SM> ihmal edildiginde (veya C_f=0) gecerlidir"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "-"
+   ],
+   "evidence": "MANTIKSAL AYRIM",
+   "id": "O47-L13",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "psi^2 tipi Z2-kirici terimler kaynak uretmez"
+   ],
+   "source": "main.tex:2181-2184 + O47-L10",
+   "statement": "Z2 kirilmasi tek basina psi=0 degismezligini bozmaz; bozan sey tadpole'dur"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "Agac duzeyi",
+    "Higgs kondensati yok"
+   ],
+   "evidence": "ALAN ICERIGI",
+   "id": "O47-L14",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [
+    "Dongu/termal katkilar dislanmadi"
+   ],
+   "source": "main.tex:2148-2156, 2820-2827",
+   "statement": "Elektrozayif simetrik fazda <H>=0 -> <O_SM>`in agac-duzeyi degeri sifir (her monomial tek H icerir)"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "C_f=0 veya operator yok"
+   ],
+   "evidence": "DURUM ANALIZI",
+   "id": "O47-L15",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [
+    "-"
+   ],
+   "source": "bu paket: O47_MODEL_CASE_MATRIX.json",
+   "statement": "M0 (operator etkin degil): kaynak yok, psi=0 degismez, O4.6 karari AYNEN gecerli"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "<O_SM> kucuk (perturbatif tadpole)"
+   ],
+   "evidence": "ANALITIK",
+   "id": "O47-L16",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [
+    "Buyukluk sayisal olarak hesaplanmadi"
+   ],
+   "source": "bu paket: O47_OPERATOR_DERIVATION.json",
+   "statement": "M1 (operator etkin, <O_SM>!=0): psi=0 cozum degil; psi_* = -<O_SM>/(Lambda m_eff^2)"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Metin kendi eksigini bildirir"
+   ],
+   "evidence": "KAYNAK METNI",
+   "id": "O47-L17",
+   "label": "UNRESOLVED",
+   "label_code": "UNRESOLVED",
+   "limitations": [
+    "Kesin fiziksel hukum verilemez"
+   ],
+   "source": "main.tex:2827-2830",
+   "statement": "M2 (katsayi belirsiz): C_f, Lambda, <O_SM>, g_psiH, termal gecmis MISSING_INPUT"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Yeni katsayi eklenmedi"
+   ],
+   "evidence": "SENTEZ (O47-L09..L17)",
+   "id": "O47-L18",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [
+    "Kosullu ifade; kesin hukum degil"
+   ],
+   "source": "bu paket: O47_DECISION_REVIEW.json",
+   "statement": "O4.6 karari: CONDITIONAL_ON_Cf — M0'da gecerli, M1'de askida, M2'de karar verilemez"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Dosya tests/ altinda"
+   ],
+   "evidence": "WORKFLOW METNI",
+   "id": "O47-L19",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "Toplandigi logla gosterilemedi"
+   ],
+   "source": ".github/workflows/ptum-scientific-tests.yml:36",
+   "statement": "CI: `python -m pytest -q tests` tum tests/ dizinini toplar; O4.6 dosyasi 67 test icerir"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Anlik goruntu run 52529033253'e aittir"
+   ],
+   "evidence": "GITHUB API ANLIK GORUNTUSU",
+   "id": "O47-L20",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "-"
+   ],
+   "source": "raw/gh_run_52529033253.json",
+   "statement": "8 pass / 4 skip JOB sayimidir (12 job); test sayimi degildir"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "-"
+   ],
+   "evidence": "TEST KAYNAGI",
+   "id": "O47-L21",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "-"
+   ],
+   "source": "tests/test_ptum_consistency.py:6182",
+   "statement": "Test duzeyinde 1 atlama vardir: PTUM.zip izlenen agacta yok"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "-"
+   ],
+   "evidence": "KANIT BOSLUGU",
+   "id": "O47-L22",
+   "label": "UNRESOLVED",
+   "label_code": "UNRESOLVED",
+   "limitations": [
+    "Log host'u erisilemez"
+   ],
+   "source": "raw/ci_log_fetch_error.txt",
+   "statement": "O4.6 testlerinin CI'da gectigi YALNIZCA dolayli kanitlanabilir; pytest ozet satiri indirilemedi"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "Anlik goruntu run 52529033253'e aittir"
+   ],
+   "evidence": "GITHUB API ANLIK GORUNTUSU",
+   "id": "O47-L23",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "Zaman damgalari guvenilmez"
+   ],
+   "source": "raw/gh_run_52529033253.json",
+   "statement": "CI anlik goruntusundeki zaman damgalari kendi icinde tutarsizdir (latex-build bitisi baslangicindan once; python-regression 5 s, yerelde 441 s) -> sure tabanli hicbir cikarim yapilmaz"
+  }
+ ],
+ "generated_utc": "2026-12-29T13:50:22Z",
+ "ids_unique": true,
+ "label_counts": {
+  "ANALYTICALLY_DERIVED": 10,
+  "CONDITIONALLY_SUPPORTED": 0,
+  "MATHEMATICALLY_PROVEN": 10,
+  "NUMERICALLY_REPRODUCED": 0,
+  "RETRACTED": 0,
+  "UNRESOLVED": 3
+ },
+ "n_claims": 23,
+ "purpose": "O4.7'nin kendi kanit defteri (O4.5 45 ve O4.6 25 iddiasi DEGISTIRILMEZ)",
+ "relation_to_prior": {
+  "modified": false,
+  "o45_n_claims": 45,
+  "o46_n_claims": 25
+ },
+ "schema": "ptum.o47/v1.0",
+ "scope_of_claims": {
+  "BOTH": 16,
+  "CONTROL": 0,
+  "DENKLEM_DUZEYI": 7,
+  "PRIMARY": 0
+ }
+}

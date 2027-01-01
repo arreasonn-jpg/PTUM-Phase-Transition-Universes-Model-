@@ -1,0 +1,80 @@
+{
+ "combined_declared": false,
+ "combined_declared_size": null,
+ "cross_block_transformations": 0,
+ "eom_cross_sector": {
+  "dimension_check": "1+1+1+3+1 = 7 (Lambda ile 6); dim-5 degil",
+  "exists": false,
+  "status": "EXCLUDED_BY_DIMENSION_COUNTING",
+  "why": "EOM kaynakli capraz donusum, EOM'in fermiyonik kismi ile carpilan bir X alani gerektirir: psi H^dag (psi Qbar d/Lambda) boyut 6'dir, yani 1/Lambda ile dim-5 olmaz (dim-6 operator gerekir). dim-5 kapsaminda EOM capraz donusumu YOKTUR."
+ },
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "levels": [
+  {
+   "bosonic": 13,
+   "combined": 40,
+   "fermionic": 27,
+   "id": "L0",
+   "name": "ham aday uzay (raw)",
+   "note": "fermiyonik: 3 tur x 9 karmasik giris (kosullu); bosonik: Q50.1'in 13 ham adayi"
+  },
+  {
+   "bosonic": 13,
+   "combined": 40,
+   "fermionic": 27,
+   "id": "L1",
+   "name": "gauge-invariant uzay",
+   "note": "fermiyonik: eksen 3bar x 3 ve 2 x 2 tekliyor; bosonik: Q50.1'de 2 yapi elendi (X1, X2) - burada 13 'aday' sayilir ve 2'si gecersizdir"
+  },
+  {
+   "bosonic": 12,
+   "combined": 39,
+   "fermionic": 27,
+   "id": "L2",
+   "name": "IBP-indirgenmis uzay",
+   "note": "fermiyonik: turev yok -> 0 IBP adimi; bosonik: C4 = TD - C2 -> 12"
+  },
+  {
+   "bosonic": 9,
+   "combined": 36,
+   "fermionic": 27,
+   "id": "L3",
+   "name": "EOM-indirgenmis uzay",
+   "note": "fermiyonik: 0 EOM adimi (boyut argumani); bosonik: 3 EOM -> 9"
+  },
+  {
+   "bosonic": 9,
+   "combined": "9 + (<= 27)",
+   "fermionic": "<= 27 (kosullu)",
+   "id": "L4",
+   "name": "fiziksel bagimsiz uzay",
+   "note": "fermiyonik tarafta flavour rotasyonlariyla indirgeme YAPILAMAZ cunku Y_f ve C_f texture'lari metinde belirtilmemistir (main.tex:2184-2186). Bu yuzden ust sinir 27'dir, kesin sayi DEGILDIR."
+  },
+  {
+   "bosonic": null,
+   "combined": null,
+   "fermionic": null,
+   "id": "L5",
+   "name": "renormalizasyon icin gerekli genisletilmis uzay",
+   "note": "TANIMSIZ: evanescent operatorler, gamma_5 semasi, boyut-3 psi H^dag H, boyut-7 karsiliklar ve diger PTUM skalerleri eklenmeden genisletilmis uzay tanimlanamaz."
+  }
+ ],
+ "n_levels": 6,
+ "naive_sum_warning": "9 + 27 = 36 aritmetigi DOGRU bir toplama degildir; bu paket 36'yi baz olarak ILAN ETMEZ. Q49'un 27'si Q50.1'in 9'u ile otomatik toplanamaz.",
+ "purpose": "Alti seviyeli kapanis merdiveni. Fermiyonik ve bosonik sektorler AYNI boyut (dim-5) altinda birlestirilir, fakat 36 elemanli bir baz ILAN EDILMEZ.",
+ "schema": "ptum.q51/v1.0",
+ "vev_reduction": {
+  "consequence": "dim-4 psi fbar f operatorleri dim-5 blokla KARISABILIR (ayni harici alan icerigi)",
+  "dim4_note": "3 tur x {skaler, pseudoskalar} = 6 dim-4 yapi; katsayilar y^S, y^P (atama 0)",
+  "dim4_structures": 6,
+  "exists": true,
+  "source": "main.tex:2160-2173",
+  "statement": "EWSB sonrasi psi-O_SM -> psi fbar (y^S + i y^P gamma_5) f (main.tex:2160-2173); bu EOM degil VAKUM BEKLENEN DEGER indirgemesidir ve boyutu 5'ten 4'e dusurur."
+ },
+ "why_no_declaration": [
+  "fermiyonik 27 KOSULLU (C_f 3x3 boyutu metinde yazilmamis)",
+  "fermiyonik fiziksel bagimsizlik (flavour indirgemesi) KANITLANMADI",
+  "L5 (genisletilmis uzay) TANIMSIZ",
+  "C kumesi (dim-7, diger skalerler, 4-fermiyon) kapsam disi"
+ ]
+}

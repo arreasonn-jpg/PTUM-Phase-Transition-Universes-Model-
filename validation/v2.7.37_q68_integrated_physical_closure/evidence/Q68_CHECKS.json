@@ -1,0 +1,166 @@
+{
+ "n": 32,
+ "n_pass": 31,
+ "checks": [
+  {
+   "id": "Q68_S0a",
+   "pass": true,
+   "detail": "tracked-clean=True (untracked: Q68 paketi+.venv), HEAD=35ffd72fed94"
+  },
+  {
+   "id": "Q68_S0b",
+   "pass": true,
+   "detail": "Q67 SHA256: 36 OK, bad=[]"
+  },
+  {
+   "id": "Q68_S0c",
+   "pass": true,
+   "detail": "PR36 OPEN unmerged={'headRefName': 'arena/1663d800-ptum-phase-transition-universe', 'isDraft': False, 'mergedAt': None, 'number': 36, 'state': 'OPEN'}"
+  },
+  {
+   "id": "Q68_S0d",
+   "pass": true,
+   "detail": "PR37 OPEN DRAFT={'headRefName': 'arena/df1d29e2-ptum-phase-transition-universe', 'isDraft': True, 'mergedAt': None, 'number': 37, 'state': 'OPEN'}"
+  },
+  {
+   "id": "Q68_S0e",
+   "pass": false,
+   "detail": "Q47-Q67 SHA: bozuk=3 paketler=['v2.7.30_q61_quantum_renormalization_backreaction_campaign', 'v2.7.31_q62_covariant_hadamard_uv_closure', 'v2.7.32_q63_renormalization_conditions_semiclassical_closure'], eksik=0, SHA'siz=25"
+  },
+  {
+   "id": "Q68_S1a",
+   "pass": true,
+   "detail": "A/B kaynaklari + QB-QA=dU/dt sembolik ozdeslikleri (0)"
+  },
+  {
+   "id": "Q68_S1b",
+   "pass": true,
+   "detail": "MV tensor betalar Q65 ile ayni buyukluk (rel<=1e-9): {'mine_b_lambda_psi': 0.0, 'mine_b_h': 7.771561172376096e-16, 'mine_b_mpsi2': 0.0, 'mine_b_V0': 0.0}"
+  },
+  {
+   "id": "Q68_S1c",
+   "pass": true,
+   "detail": "Plato isareti (LamPhi4<0) b_mPhi2'yi %5.2 degistirir; Q65 +lam_eff kullanmis"
+  },
+  {
+   "id": "Q68_S2a",
+   "pass": true,
+   "detail": "8 satir x_end + XC kesisimi"
+  },
+  {
+   "id": "Q68_S2b",
+   "pass": true,
+   "detail": "HJ vs kozmik x_end rel=6.9e-11"
+  },
+  {
+   "id": "Q68_S2c",
+   "pass": true,
+   "detail": "lam=0.02 x_end/XC-1=8.41e-08, N_after_cross=-5.87e-08 efold \u2014 esik=ucnokta yalniz bu satirda (alpha ayari)"
+  },
+  {
+   "id": "Q68_S2d",
+   "pass": true,
+   "detail": "lam>0.02 N_after_cross=[0.022, 0.054, 0.106, 0.22, 0.36, 0.625, 2.35] efold (esik biti\u015ften ONCE, 0.02-2.35 efold)"
+  },
+  {
+   "id": "Q68_S3a",
+   "pass": true,
+   "detail": "MS-HF tilt farki: {'0.02': '+4.1e-04', '0.1': '+5.9e-04', '0.5': '+6.0e-04', '2.0': '+5.8e-04'}"
+  },
+  {
+   "id": "Q68_S3b",
+   "pass": true,
+   "detail": "IC sirasi kaymalari ord0=-2.58e-05 ord1=+2.49e-08 (ord2'ye gore)"
+  },
+  {
+   "id": "Q68_S3c",
+   "pass": true,
+   "detail": "q0/rtol kaymalari: {'q0_50': -1.6e-07, 'q0_1000': 1.4e-07, 'q0_5000': 3.5e-07, 'rtol1e-08': -4.1e-09, 'rtol1e-12': 4.2e-08}"
+  },
+  {
+   "id": "Q68_S3d",
+   "pass": true,
+   "detail": "pencere-fit - pivot = {'0.02': 0.000585, '0.1': 0.000652, '0.5': 0.000639, '2.0': 0.000618} (konvansiyon etkisi)"
+  },
+  {
+   "id": "Q68_S3e",
+   "pass": true,
+   "detail": "PR pivot As<=%20 icinde: {'0.02': 1.03, '0.1': 1.033, '0.5': 1.032, '2.0': 1.031}"
+  },
+  {
+   "id": "Q68_S4a",
+   "pass": true,
+   "detail": "psi=0: intQB=intQA=0 tam (invariant manifold)"
+  },
+  {
+   "id": "Q68_S4b",
+   "pass": true,
+   "detail": "eta: [(0.0, '+0.00e+00', '+0.00e+00'), (1e-06, '-3.89e-24', '+2.08e-21'), (1.0, '-3.89e-12', '+2.08e-09'), (200.0, '-1.91e-07', '+8.32e-05')]"
+  },
+  {
+   "id": "Q68_S4c",
+   "pass": true,
+   "detail": "QB-QA=dU/dt sayisal: [(0.0, None), (1e-06, 0.9999999999816722), (1.0, 0.999999999997523), (200.0, 0.9999999999710827)]"
+  },
+  {
+   "id": "Q68_S5a",
+   "pass": true,
+   "detail": "psi modlari=25, tachyonik-final=14, beta-tanimli=11"
+  },
+  {
+   "id": "Q68_S5b",
+   "pass": true,
+   "detail": "<psi\u00b2>_bare/MPSi\u00b2(kesme)={'0.5': '1.87e-03', '1': '1.20e-02', '2': '6.60e-02', '4': '3.25e-01', '8': '1.56e+00', '16': '7.35e+00', '32': '3.47e+01'} egim=2.343336975800745"
+  },
+  {
+   "id": "Q68_S5c",
+   "pass": true,
+   "detail": "Hartree bare proxy dm\u00b2/mu\u00b2(kc<=2)=1.98e-02; mPhi/mpsi=0.427"
+  },
+  {
+   "id": "Q68_S6a",
+   "pass": true,
+   "detail": "max |VCW|/V(star)=1.11e-09"
+  },
+  {
+   "id": "Q68_S6b",
+   "pass": true,
+   "detail": "CW kaymasi: rel_dxend=-1.0289973317867407e-09, dNcross=1.326403804569054e-07"
+  },
+  {
+   "id": "Q68_S6c",
+   "pass": true,
+   "detail": "dogal-olma log orani delta_mPhi2/mPhi2=1.66e-11"
+  },
+  {
+   "id": "Q68_S7a",
+   "pass": true,
+   "detail": "L^(0) reheating-disarda; L_full=L0+LSM+Lrh yazili (dim5+portal) ama sayisal parametre/evrim yok"
+  },
+  {
+   "id": "Q68_S7b",
+   "pass": true,
+   "detail": "Lambda/g degeri yok; extA Lambda_max(C=1)=2.75e+19 GeV, extB g_min=8.00e-18"
+  },
+  {
+   "id": "Q68_S8a",
+   "pass": true,
+   "detail": "DE default=[89.7816555772201, 95.27369813949791] (metin 89.6/95.1); hassasiyet={'hi2.5': [84.78836535479215, 90.08682966516574], 'hi4': [96.05144006945126, 100.0], 'box1e-3..1e1': [73.81908694032585, 80.78509852696614], 'c=1': [88.02994384360373, 91.00920977367554]}"
+  },
+  {
+   "id": "Q68_S8b",
+   "pass": true,
+   "detail": "DeltaN katsayisi(rad)=0.134243 faktor=2.446; Q67 TR-09 0.188/fakt\u00f6r1.75 ile UYUMSUZ"
+  },
+  {
+   "id": "Q68_S8c",
+   "pass": true,
+   "detail": "CLASS yamasi: ['LICENSE', 'README.md', 'build_and_test_log.txt', 'clean_tree_apply_log.txt', 'patched_files.sha256', 'ptum_pfd_class_v3.2.0.patch']"
+  },
+  {
+   "id": "Q68_S9a",
+   "pass": true,
+   "detail": "H* hesaplanan 3.54e+11..1.16e+13 GeV; fNL={'0.9559': 0.0184, '0.9564': 0.0182, '0.9599': 0.0167, '0.9602': 0.0166, '0.961': 0.0163}"
+  }
+ ]
+}

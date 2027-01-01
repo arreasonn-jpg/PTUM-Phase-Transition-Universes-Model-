@@ -1,0 +1,90 @@
+{
+  "Z_matrix": {
+    "diagonal_entries": "hesaplanmadi",
+    "entry": "Z_{A1,F_d} = -(1/eps)(12/16 pi^2) Re tr[C_d Y_d^dag Y_d Y_d^dag]  (C-a)",
+    "field_renormalization": "hesaplanmadi (Z_psi, Z_H, Z_f)",
+    "numeric_value": null,
+    "separation": "operator karisimi (bu) / alan renormalizasyonu (yok) / kutle yeniden tanimi (yok) ayri tutulur"
+  },
+  "amplitude_pole": "M|pole = -(1/Lambda)(1/16 pi^2 eps) * 12 * Re tr[C_d Y_d^dag Y_d Y_d^dag] * psi(H^dag H)^2",
+  "anomalous_dimension": {
+    "definition": "gamma = -2 Delta  (Z = 1 + Delta/eps, O^{bare} = Z O^{ren})",
+    "is_ptum_anomalous_dimension": false,
+    "magnitude": 24,
+    "numeric_value": null,
+    "relation_to_pole": "|gamma| = 2 x (kutup katsayisi) = 2 x 12",
+    "value_C_a": "+24/(16 pi^2) Re tr[C_d Y_d^dag Y_d Y_d^dag]",
+    "value_C_b": "-24/(16 pi^2) Re tr[C_d Y_d^dag Y_d Y_d^dag]"
+  },
+  "beta_function": {
+    "derived": false,
+    "why": "C_f ve Lambda PTUM'da serbest; alan Z'leri ve diyagonal Z girdileri yok; olcek mu tanimli degil"
+  },
+  "conventions": [
+    {
+      "Z_definition": "O^{bare} = Z O^{ren}",
+      "Z_pole_entry": "-(1/eps)(12/16pi^2) ReT",
+      "consistent_with_amplitude_sign": true,
+      "gamma_rule": "gamma = -2 Delta (Delta = Z^{(1)})",
+      "gamma_value": "+24/(16 pi^2) ReT",
+      "id": "C-a"
+    },
+    {
+      "Z_definition": "O^{ren} = Z O^{bare}",
+      "Z_pole_entry": "+(1/eps)(12/16pi^2) ReT",
+      "consistent_with_amplitude_sign": true,
+      "gamma_rule": "gamma = +2 Delta",
+      "gamma_value": "-24/(16 pi^2) ReT",
+      "id": "C-b"
+    }
+  ],
+  "counterterm": {
+    "field_content_matches_A1": true,
+    "no_derivative": true,
+    "required_delta_L": "+(1/Lambda)(1/16 pi^2 eps) * 12 * Re tr[...] * psi(H^dag H)^2",
+    "sign_note": "isaret, genlik kutbunun isaretini iptal edecek sekilde secilir"
+  },
+  "gamma_sign_consistency_rule": "bir (Z, gamma) cifti tutarli olmali: Z = -(1/eps)(12/16pi^2)ReT ise gamma = +24/(16pi^2)ReT (C-a); Z = +(1/eps)(12/16pi^2)ReT ise gamma = -24/(16pi^2)ReT (C-b). Karisik kullanim TUTARSIZDIR.",
+  "module": "S10 counterterm and anomalous dimension",
+  "schema": "ptum.q54/v1.0",
+  "separation_of_contributions": {
+    "eom_reduction": "UV karisim SAYILMAZ",
+    "field_renormalization": "hesaplanmadi",
+    "mass_renormalization": "hesaplanmadi",
+    "operator_mixing": "hesaplandi (kosullu benchmark)",
+    "threshold_matching": "hesaplanmadi",
+    "vev_reduction": "UV karisim SAYILMAZ"
+  },
+  "sign_chain": [
+    {
+      "count": "4 vertex -> (-i)^4 = +1",
+      "object": "vertex faktoru",
+      "step": 1,
+      "value": "-i x (kuping) x (Dirac/renk/flavour yapisi)"
+    },
+    {
+      "count": "4 propagator -> i^4 = +1",
+      "object": "propagator",
+      "step": 2,
+      "value": "i (k_slash + m)/(k^2 - m^2)"
+    },
+    {
+      "count": "-1",
+      "object": "kapali fermiyon halkasi",
+      "step": 3,
+      "value": "-1"
+    },
+    {
+      "count": "int d^d k/(2 pi)^d (k^2)^2/(k^2-Delta)^4 -> i/(16 pi^2 eps)",
+      "object": "dongu integrali (Minkowski)",
+      "step": 4,
+      "value": "i/(16 pi^2 eps)"
+    },
+    {
+      "count": "(-i)^4 i^4 (-1) x i = -i -> M = Re(-i x i x ...) = -(...)",
+      "object": "genlik",
+      "step": 5,
+      "value": "M = -(1/Lambda)(1/16 pi^2 eps) 12 Re tr[...] psi(H^dag H)^2"
+    }
+  ]
+}

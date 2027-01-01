@@ -1,0 +1,27 @@
+{
+ "generated_utc": "2026-12-29T10:56:42.301795+00:00",
+ "n_readonly_inputs": 12,
+ "no_import_of_previous_modules": true,
+ "no_scipy_numpy": true,
+ "prereg_sha256_now": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+ "prereg_unchanged": true,
+ "python": "3.11.2",
+ "readonly_inputs_match_frozen": true,
+ "readonly_inputs_untouched": {
+  "O441_NONLINEAR.json": "40f1ea9b2b6e72ff19501e7c9a35eaf3ec8f4a05e8d48052955223b2abe09af4",
+  "O441_ROWS.json": "4811c2923879d2abcce4212767233c18461dd71788d47fc1bb31fd5767b12340",
+  "O442_BACKREACTION.json": "56f5ba08f3bc44e1bb0d535f0345287b2e525d22bfbeb01b758191e94a998e4b",
+  "O442_ENERGY_TRANSFER.json": "565001692dc4bdb34b84fa53fa727cb96113124bc5d11f384f2977e56f7463cf",
+  "O443_ANSWERS.json": "be7cb1c951cf95c99ca1a711bc00e91e935e47e18f85dc819a79d338261e7f2b",
+  "O443_AXES.json": "843c23d3438ff2fd112fc2979e31cf4153ef1a06ec51973c6bd409d1b5a915d2",
+  "O443_ENERGY.json": "2a8d9b81ff86473cec4a4e855a152aa9aa7155834c917ba4bf589691db205b91",
+  "O443_FROZEN_INPUTS.json": "5c4b3d8c0735ab3869ad115f337605e3cf99b38e862af8e860c710a90f76cc33",
+  "O443_LEDGER.json": "f7161b73eef3da1b369da386e12e4d24048ec7acf49258a909d3a46797f20bd8",
+  "O443_NONLINEAR.json": "e39a7a6b9fe904110c7e2da4be821bab00911c91b44116aafee232bb53a266f9",
+  "O443_SEED.json": "8af2287a7d4e75e2609861f5ec913518b90f7be1389675a76fb20e8c21040577",
+  "O443_VIRIAL.json": "c17f4755a2a26b2fb1b8c65966cb03b7e16f849ad590d3327958729cfd04f240"
+ },
+ "schema": "o45.invariance/1",
+ "sim_sha256_now": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9",
+ "sim_unchanged": true
+}

@@ -1,0 +1,44 @@
+{
+  "Q62_kalinti": {
+    "deger": -0.095,
+    "yorum": "Q62'nin -0.095 degeri Q63'un [25.869, 2.7418] ciftiyle AYNI normalizasyonda degil (fark faktoru ~ -0.243e3); ORTALAMA ALINMAZ, fark kaydedilir."
+  },
+  "Q63_kalinti": {
+    "Q64_raporlanan_oran": 9.435,
+    "degerler": [
+      25.869,
+      2.7418
+    ],
+    "oran": 9.435042672696769
+  },
+  "ROC_kimlikleri": {
+    "ROC_Phi_on_shell": "h*Phi(t)*psi(t)**2*Derivative(Phi(t), t)/2",
+    "ROC_int": "h*(Phi(t)*Derivative(psi(t), t) + psi(t)*Derivative(Phi(t), t))*Phi(t)*psi(t)/2",
+    "ROC_psi_on_shell": "h*Phi(t)**2*psi(t)*Derivative(psi(t), t)/2",
+    "sektor_toplami": "-h*(Phi(t)*Derivative(psi(t), t) + psi(t)*Derivative(Phi(t), t))*Phi(t)*psi(t)/2",
+    "toplam": "0"
+  },
+  "fark_kaynaklari": [
+    "cozunurluk (mod sayisi / Lambda_r tavani)",
+    "sema (cikarma noktasi ve sonlu parca)",
+    "kaynak tanimi (Q isaret ve normalizasyon konvansiyonu)",
+    "turev yaklasimi (sonlu fark / Richardson)"
+  ],
+  "korunum": {
+    "kaynak_ifadesi": "Q^mu_psi = -(h/2) Phi^2 psi d^mu psi",
+    "sektor": "ROC_psi|on-shell = -(h/2) Phi^2 psi psidot ; ROC_Phi|on-shell = -(h/2) Phi psi^2 Phidot ; ikisi + etkilesim terimi = 0",
+    "sonuc": "Q63/Q64'te gorulen sifir olmayan korunum kalintilari, vakum kapanisinin degil, parcacik uretiminin (ve mod cozunurlugunun) isaretidir.",
+    "toplam": "sembolik OLARAK sifir: ROC_Phi + ROC_psi + ROC_int = 0 (Her iki EOM ile, S8/C40)",
+    "vakum_katkisi": "Duragan (stationary) vakum icin <psi psidot> = 0 (CPT/zaman-tersinirlik) -> vakum parcasi SIFIR transfer yapar. Q != 0 yalnizca URETILEN parcaciklardan gelir."
+  },
+  "potansiyel": "V(Phi) = M2 Phi^2/2 + g4 Phi^4/4 (sembolik)",
+  "schema": "ptum.q65/v1.0",
+  "zincir": [
+    "1 Hadamard/nokta-ayirma -> yerel UV acilimi + a_1,a_2 katsayilari",
+    "2 Karsi-terimler -> delta Lambda, delta G, delta m^2, delta xi",
+    "3 Sonlu sema secimi (cikarma noktasi mu_0) -> sonlu parca",
+    "4 rho_psi, p_psi, iz <T> = -rho+3p, <psi^2>_ren",
+    "5 Nabla_mu <T^{mu nu}>: TOPLAM sifir, SEKTOR bazinda DEGIL",
+    "6 Phi-psi transfer kaynagi Q (bu bolumde tam ifade)"
+  ]
+}

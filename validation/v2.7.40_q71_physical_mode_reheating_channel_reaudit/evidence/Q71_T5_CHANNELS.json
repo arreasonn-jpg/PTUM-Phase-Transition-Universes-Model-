@@ -1,0 +1,69 @@
+{
+ "trace_tests": [
+  {
+   "case": "massless",
+   "tot": 11.346702597374032,
+   "d_only": 6.397608911285357,
+   "u_only": 4.9490936860886725,
+   "cross": 1.7763568394002505e-15,
+   "cross_over_2p1p2": 1.471595306836254e-16,
+   "pred_cross_massive": 0.0
+  },
+  {
+   "case": "massless",
+   "tot": 11.995942799494166,
+   "d_only": 6.763669876310539,
+   "u_only": 5.2322729231836265,
+   "cross": 8.881784197001252e-16,
+   "cross_over_2p1p2": 6.95975071299375e-17,
+   "pred_cross_massive": 0.0
+  },
+  {
+   "case": "massless",
+   "tot": 9.689013266274586,
+   "d_only": 5.4629542884314155,
+   "u_only": 4.226058977843171,
+   "cross": -8.881784197001252e-16,
+   "cross_over_2p1p2": -8.616849740769639e-17,
+   "pred_cross_massive": 0.0
+  },
+  {
+   "case": "massive",
+   "tot": 5.215658353511596,
+   "d_only": 2.889322263150155,
+   "u_only": 2.235136090361441,
+   "cross": 0.09120000000000061,
+   "cross_over_2p1p2": 0.01672918269328005,
+   "pred_cross_massive": 0.0912
+  },
+  {
+   "case": "massive",
+   "tot": 1.1332030671926423,
+   "d_only": 0.5875123676724469,
+   "u_only": 0.45449069952019494,
+   "cross": 0.0912000000000005,
+   "cross_over_2p1p2": 0.08227231060938085,
+   "pred_cross_massive": 0.0912
+  },
+  {
+   "case": "massive",
+   "tot": 9.03627869888194,
+   "d_only": 5.043501819582371,
+   "u_only": 3.9015768792995704,
+   "cross": 0.09119999999999884,
+   "cross_over_2p1p2": 0.009583817301765513,
+   "pred_cross_massive": 0.0912
+  }
+ ],
+ "max_cross_massless": 1.7763568394002505e-15,
+ "I_D_numeric": 0.020833333333333336,
+ "kappa1": 2.0997092729947587e-05,
+ "conclusion": "Kutlesiz limitte Cd-Cu* carpi\u015fma terimi SIFIR (trace: Tr[p1 PR p2 PR]=0); massive cross = +4 m1 m2 Re(Cd Cu) for vertex A=Cd PR - Cu* PL (measured == predicted); suppressed by m1m2/m_osc^2 ~ 1e-21. Q70'un |Cd-Cu*|^2 koherent toplami YANLIS; dogru: |Cd|^2+|Cu|^2. W=12Tr(CdCd)+12Tr(CuCu)+4Tr(CeCe) DOGRU (kanal sayimi Q71 T5b).",
+ "channel_table": {
+  "neutral_down": "psi->d dbar H0bar (Od) + psi->d dbar H0 (Od h.c.): 2*Nc*|Cd|^2",
+  "neutral_up": "psi->u ubar H0 (Ou) + psi->u ubar H0bar (Ou h.c.): 2*Nc*|Cu|^2",
+  "charged": "psi->u dbar H- (|Cd|^2+|Cu|^2, girisimsiz) + psi->d ubar H+ (|Cu|^2+|Cd|^2): 2*Nc*(|Cd|^2+|Cu|^2)",
+  "lepton": "psi->e ebar H0/H0bar + nu ebar H- + nubar e H+: 4*|Ce|^2",
+  "per_generation_quark_total": "Nc*[2+2+2]*(|Cd|^2+|Cu|^2) -> 12*(|Cd|^2+|Cu|^2) (Nc=3)"
+ }
+}

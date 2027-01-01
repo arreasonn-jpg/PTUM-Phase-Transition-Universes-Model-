@@ -1,0 +1,62 @@
+{
+  "definitions": {
+    "amplitude_growth_factor": {
+      "formula": "G_amp = exp(Gcal)",
+      "note": "Gcal > 690 ise double araliginda temsil edilemez; o zaman G_amp=null ve log10(G_amp) raporlanir.",
+      "type": "CUMULATIVE",
+      "units": "boyutsuz"
+    },
+    "cumulative_exponent": {
+      "formula": "Gcal(t) = ln[|delta psi_k(t)|/|delta psi_k(t_i)|] = int gamma_N dN",
+      "type": "CUMULATIVE",
+      "units": "boyutsuz (e-kat)"
+    },
+    "gamma_X_inst": {
+      "formula": "gamma_X(t) = d ln|X_k|/dN = gamma_N + 3/2",
+      "note": "X=a^{3/2}delta psi kanonik degiskeni; +3/2 terimi olcek faktorunden gelir.",
+      "type": "INSTANTANEOUS",
+      "units": "efold^-1"
+    },
+    "gamma_analytic_tachyonic": {
+      "formula": "lambda/H = [-3H + sqrt(9H^2 + 4|m_eff^2|)]/(2H)",
+      "note": "Sabit m_eff^2 ve H varsayiminda GECERLI; kanonik arka planda katsayilar zaman bagimlidir, bu yuzden yalnizca yerel referanstir.",
+      "type": "INSTANTANEOUS (analitik, sabit katsayi)",
+      "units": "efold^-1"
+    },
+    "gamma_inst": {
+      "formula": "gamma_N(t) = d ln|delta psi_k|/dN = Re(psi'/psi)/h",
+      "note": "Isaret degistirebilir; salinimli rejimde osilasyonludur. HUBBLE SURTUNMESI DAHILdir (denklemin cozumu uzerinden).",
+      "type": "INSTANTANEOUS",
+      "units": "efold^-1 (boyutsuz)"
+    },
+    "hubble_dilution": {
+      "formula": "Gcal_Hubble = -3/2 * (N_2 - N_1)",
+      "note": "delta psi = a^{-3/2} X oldugu icin buyume ussunun bir kismi genlesme seyrelmesidir.",
+      "type": "CUMULATIVE (olcek faktoru katkisi)",
+      "units": "e-kat"
+    },
+    "instability_window": {
+      "formula": "Delta N_tach = N(w_k^2<0 son) - N(w_k^2<0 ilk)",
+      "type": "WINDOW DURATION",
+      "units": "e-kat / (1/mu) / GeV^-1 / s"
+    },
+    "power_growth_factor": {
+      "formula": "G_pow = G_amp^2 = exp(2 Gcal)",
+      "type": "CUMULATIVE",
+      "units": "boyutsuz"
+    }
+  },
+  "q58_metric_identified": {
+    "classification": "TRUNCATED_LOCAL_INSTANTANEOUS_RATE (birikimli DEGIL, zaman ortalamasi DEGIL)",
+    "consequences": [
+      "e^40 kesme kurali pencereyi kisaltir; raporlanan deger tam pencerenin maksimum hizi DEGILDIR.",
+      "duzlestirme genisligi pencerenin %25'i oldugu icin kucuk pencerede (kappa=100: ~0.2 e-kat) yerel bir ortalama, buyuk pencerede (kappa=1e-3: ~4 e-kat) kaba bir ortalamadir; modlar arasi karsilastirma bu nedenle TUTARSIZDIR.",
+      "deger H -> 0 limitinde 1/H gibi buyur; gec-zaman arka planina duyarlidir."
+    ],
+    "definition_in_q58": "dln|psi|/dN egrisinin, pencere uzunlugunun %25'i genisliginde hareketli ortalama ile duzlestirilmis halinin PENCERE ICINDEKI MAKSIMUMU; integrasyon |psi|/|psi_i| = e^40 olunca DURDURULUR.",
+    "name": "rate_max_local_per_efold"
+  },
+  "schema": "ptum.q59/v1.0",
+  "separation_policy": "Anlik hiz, birikimli us, genlik faktoru ve guc faktoru HER ZAMAN ayri alanlarda raporlanir; hicbiri digerinin yerine kullanilmaz.",
+  "title": "Buyume metriklerinin tanimi ve siniflandirmasi"
+}

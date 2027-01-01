@@ -1,0 +1,36 @@
+{
+  "mismatch": 0,
+  "missing": 0,
+  "note": "Q47-Q61 paketleri DEGISTIRILMEDI; bu tarama manifest+dosya hash'lerini yeniden dogrular.",
+  "prior_manifests": [
+    {
+      "mismatch": 0,
+      "missing": 0,
+      "ok": 28,
+      "package": "validation/v2.7.27_q58_linear_psi_perturbation_stability",
+      "total": 28
+    },
+    {
+      "mismatch": 0,
+      "missing": 0,
+      "ok": 35,
+      "package": "validation/v2.7.28_q59_tachyonic_growth_nonlinear_onset",
+      "total": 35
+    },
+    {
+      "mismatch": 0,
+      "missing": 0,
+      "ok": 25,
+      "package": "validation/v2.7.29_q60_quantum_state_stress_energy_closure",
+      "total": 25
+    },
+    {
+      "mismatch": 0,
+      "missing": 0,
+      "ok": 23,
+      "package": "validation/v2.7.30_q61_quantum_renormalization_backreaction_campaign",
+      "total": 23
+    }
+  ],
+  "total_files": 111
+}

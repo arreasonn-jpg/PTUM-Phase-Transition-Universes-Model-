@@ -1,0 +1,118 @@
+{
+ "claims_prior": {
+  "o45": 45,
+  "o46": 25,
+  "o47": 23,
+  "q47": 24,
+  "q48": 26
+ },
+ "gate_status": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "gate_status_changed": false,
+ "generated_utc": "2026-12-29T15:19:56Z",
+ "legend": {
+  "AD": "ANALYTICALLY_DERIVED",
+  "AF": "ABSENCE_EVIDENCE",
+  "CS": "CONDITIONALLY_SUPPORTED",
+  "MP": "MATHEMATICALLY_PROVEN",
+  "NR": "NUMERICALLY_REPRODUCED",
+  "RETRACTED": "RETRACTED",
+  "UNRESOLVED": "UNRESOLVED"
+ },
+ "no_invented_coefficient": true,
+ "no_new_parameter_added": true,
+ "no_new_physics": true,
+ "no_new_source_term_added": true,
+ "no_ode_solution": true,
+ "no_parameter_scan": true,
+ "no_simulation": true,
+ "numeric_assignment_audit": {
+  "C_d": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "C_e": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "C_f": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "C_u": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "Lambda": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "Y_f": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "Z_O": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "Z_Oi": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "beta(C_f)": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "g": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "g'": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "g_psiH": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "g_s": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  },
+  "gamma_O": {
+   "assigned": false,
+   "reason": "metinde deger yok; Q49 de atamaz"
+  }
+ },
+ "numeric_assignments": 0,
+ "p01": "NOT STARTED",
+ "p01_v1_0_hash": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+ "p01_v1_0_hash_unchanged": true,
+ "p01_v1_1_opened": false,
+ "pr_state_changed_by_this_package": false,
+ "pr_state_declared": {
+  "#36": "OPEN",
+  "#37": "DRAFT"
+ },
+ "prior_packages_read_only": [
+  "validation/v2.7.10_o45_scientific_closure",
+  "validation/v2.7.11_o46_psi_seed_admissibility",
+  "validation/v2.7.12_o47_z2_source_reconciliation",
+  "validation/v2.7.13_q47_cf_provenance",
+  "validation/v2.7.14_q48_osm_renormalized_definition"
+ ],
+ "purpose": "Q49 boyunca degismemesi gereken sinirlar",
+ "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+ "q47_verdict_changed": false,
+ "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+ "q48_verdict_updated": false,
+ "s1_changed": false,
+ "s1_status": "SUSPENDED_PENDING_PREREQUISITE",
+ "schema": "ptum.q49/v1.0",
+ "stage_5": "CLOSED",
+ "stage_5_changed": false
+}

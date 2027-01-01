@@ -1,0 +1,265 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "id": "N0",
+   "max_abs_diff": 0.0,
+   "name": "27 cift, her biri TAM olarak bir etiket",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "labels": {
+     "NOT_ASSESSED": 27
+    },
+    "n_pairs": 27
+   }
+  },
+  {
+   "consequence": "hicbir cift FORBIDDEN_BY_ESTABLISHED_SYMMETRY etiketi alamaz",
+   "id": "N1",
+   "max_abs_diff": 0.0,
+   "name": "kurulmus simetriyle yasaklanan cift sayisi 0",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "n_forbidden": 0
+   }
+  },
+  {
+   "id": "N2",
+   "max_abs_diff": 0.0,
+   "name": "hicbir cift COMPUTED degil (gercek diverjans hesabi yok)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "n_computed": 0
+   }
+  },
+  {
+   "id": "N3",
+   "max_abs_diff": 0.0,
+   "name": "mod-2 fermiyon paritesi iki blokta ayni (+1) -> ayirt etmez",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "bosonic_block": 1,
+    "fermionic_block": 1
+   }
+  },
+  {
+   "id": "N4",
+   "max_abs_diff": 0.0,
+   "name": "U(1)_F iki blokta ayni (0) -> ayirt etmez",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "bosonic_block": 0,
+    "fermionic_block": 0
+   }
+  },
+  {
+   "consequence": "R7'nin onculu sonucu gerektirmez -> etiket geri cekildi",
+   "id": "N5",
+   "max_abs_diff": 0.0,
+   "name": "karsi ornek: 4 fermiyon bacagi -> 2 (bacak sayisi KORUNMAZ)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "after": 2,
+    "before": 4,
+    "delta": -2
+   }
+  },
+  {
+   "id": "N6",
+   "max_abs_diff": 0.0,
+   "name": "T1: n=0..4 icin karisiterim her zaman fermiyonik (2 bacak)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "rows": [
+     [
+      0,
+      5.0,
+      false
+     ],
+     [
+      1,
+      6.0,
+      false
+     ],
+     [
+      2,
+      7.0,
+      false
+     ],
+     [
+      3,
+      8.0,
+      false
+     ],
+     [
+      4,
+      9.0,
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "id": "N7",
+   "max_abs_diff": 0.0,
+   "name": "R7 geri cekildi ve yerine YENI kural konmadi",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "replacement": false,
+    "status": "WITHDRAWN_AS_STATED"
+   }
+  },
+  {
+   "id": "N8",
+   "max_abs_diff": 0.0,
+   "name": "27 ciftte boyut esitligi (5 = 5)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "n": 27
+   }
+  },
+  {
+   "id": "N9",
+   "max_abs_diff": 0.0,
+   "name": "27 ciftte gauge tekil (iki blok da singlet)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "n": 27
+   }
+  },
+  {
+   "id": "N10",
+   "max_abs_diff": 0.0,
+   "name": "27 ciftte psi-paritesi ayni (-1)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "n": 27
+   }
+  },
+  {
+   "id": "N11",
+   "max_abs_diff": 0.0,
+   "name": "CP iki blokta da ayirt etmiyor (CP(psi) tanimsiz)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "n": 27
+   }
+  },
+  {
+   "consequence": "iki sektor EOM duzeyinde bagli (CH3)",
+   "id": "N12",
+   "max_abs_diff": 0.0,
+   "name": "psi EOM'u O_SM/Lambda icerir (kanonik capa)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "line": 2096
+   }
+  },
+  {
+   "id": "N13",
+   "max_abs_diff": 0.0,
+   "name": "EOM alan yeniden tanimi dim-5 baz disi (>= 8 alan)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "channels": 4
+   }
+  },
+  {
+   "id": "N14",
+   "max_abs_diff": 0.0,
+   "name": "vev indirgemesi UV karisim kaniti olarak kullanilmadi",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "dim4": 6
+   }
+  },
+  {
+   "id": "N15",
+   "max_abs_diff": 0.0,
+   "name": "on kosul matrisi: 16 kalem, tam belirtilen 0",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "NOT_SPECIFIED": 11,
+    "PARTIALLY_SPECIFIED": 5
+   }
+  },
+  {
+   "id": "N16",
+   "max_abs_diff": 0.0,
+   "name": "hicbir Z / gamma / beta elemani uretilmedi",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "n_computed": 0
+   }
+  },
+  {
+   "id": "N17",
+   "max_abs_diff": 0.0,
+   "name": "Q51 duzeltmesi: 1 geri cekme, 4 revizyon, 4 onay, 1 duzeltme, 1 eksik",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "CONFIRMED": 4,
+    "CORRECTED": 1,
+    "MISSED": 1,
+    "REVISED": 4,
+    "WITHDRAWN": 1
+   }
+  },
+  {
+   "id": "N18",
+   "max_abs_diff": 0.0,
+   "name": "provenans: 9 manifest 0 uyusmazlik, 3 kanonik hash",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "failing": [],
+    "n_manifests": 9
+   }
+  },
+  {
+   "id": "N19",
+   "max_abs_diff": 0.0,
+   "name": "kanonik metinde 'fermion number' YOK (yokluk taramasi)",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "absence_all_zero": true
+   }
+  },
+  {
+   "id": "N20",
+   "max_abs_diff": 0.0,
+   "name": "kanal tablosu: 2 acik/hesaplanmamis kanal, UV karisim kanali 0",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "open": 2,
+    "uv": 0
+   }
+  }
+ ],
+ "explicit_limit": "Bu kontroller secim kurallarinin, etiketlerin ve konvansiyonlarin tutarliligini dogrular; hicbir Z/gamma/beta elemani hesaplanmadi.",
+ "failing": [],
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "n_checks": 21,
+ "purpose": "Sembolik/cebirsel ve yapisal kontroller. Hicbiri fiziksel gerceklesme, katsayi veya renormalizasyon kaniti DEGILDIR.",
+ "schema": "ptum.q52/v1.0"
+}

@@ -1,0 +1,63 @@
+{
+ "components": [
+  {
+   "basis": "19/19 capa + token dogrulandi",
+   "component": "operator kaynak capalari",
+   "score": 1.0,
+   "weight": 0.2
+  },
+  {
+   "basis": "8 adim; isaret farki 1.11e-16",
+   "component": "EL turetimi ve isaret dogrulamasi",
+   "score": 1.0,
+   "weight": 0.15
+  },
+  {
+   "basis": "3 durum x 6 kolon dolu",
+   "component": "model durumu matrisi",
+   "score": 1.0,
+   "weight": 0.12
+  },
+  {
+   "basis": "tek etiket: CONDITIONAL_ON_Cf",
+   "component": "karar tekilligi",
+   "score": 1.0,
+   "weight": 0.08
+  },
+  {
+   "basis": "job sayimi tam; zaman damgalari tutarsiz ve pytest ozet satiri yok (-0.2)",
+   "component": "CI muhasebesi",
+   "score": 0.8,
+   "weight": 0.15
+  },
+  {
+   "basis": "direct_log_evidence=false + evidence_grade alanlari mevcut",
+   "component": "kanit derecelendirmesi (log boslugunun acikca yazilmasi)",
+   "score": 1.0,
+   "weight": 0.05
+  },
+  {
+   "basis": "10/10 kontrol",
+   "component": "provenance",
+   "score": 1.0,
+   "weight": 0.15
+  },
+  {
+   "basis": "mekanizma analitik olarak tam belirli; C_f ve <O_SM> degeri olmadigi icin SAYI URETILEMEZ",
+   "component": "M1'in sayisal uygulanabilirligi",
+   "score": 0.25,
+   "weight": 0.1
+  }
+ ],
+ "definition": "Yalnizca MUHENDISLIK ve NUMERIK DOGRULAMA olgunlugu. PTUM teorisinin dogruluguna veya fiziksel gercekligine dair bir puan DEGILDIR.",
+ "engineering_maturity_pct": 89.5,
+ "evidence_gaps": [
+  "CI pytest ozet satiri (log host'u erisilemez) — dolayli kanitla sinirli",
+  "C_f, Lambda, <O_SM>, g_psiH, termal gecmis degerleri (M2)"
+ ],
+ "generated_utc": "2026-12-29T13:50:22Z",
+ "missing_input_count": 5,
+ "schema": "ptum.o47/v1.0",
+ "warning": "Mekanik muhasebe tamligi yuksek olsa da fiziksel girdiler eksiktir; yuzde bilimsel icerik boslugunu gizlemez.",
+ "weight_sum": 1.0
+}

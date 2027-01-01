@@ -1,0 +1,61 @@
+{
+  "O_beta2_sapma_yuzde": 3.376531991114806,
+  "alpha_integral_beta": 1.0551969857915687e-11,
+  "alpha_lineer_tahmin": 1.0208852845236565e-11,
+  "alpha_sayisal_kayma": 1.0553558027481813e-11,
+  "aralik": "ln(mu/MU0) in [0, 13.815511] (1e6 olcek)",
+  "b_alpha_uzerinden_alpha": 7.389414095414255e-13,
+  "baslangic": {
+    "alpha": 1.733993547887318e-05,
+    "h": 3.4679870957746373e-11,
+    "lambda_Phi": 2.275590566841326e-13,
+    "lambda_psi": 0.1,
+    "m_Phi2": 6.74624423933988e+25,
+    "m_psi2": 1e+26,
+    "mu_0": 1410673597966.5894
+  },
+  "schema": "ptum.q65/v1.0",
+  "tablo": [
+    {
+      "alpha": 1.7339935478873186e-05,
+      "alpha_goreli_kayma": 4.440892098500626e-16,
+      "h": 3.4679870957746373e-11,
+      "lambda_Phi": 2.275590566841326e-13,
+      "lambda_psi": 0.1,
+      "lnmu": 0.0,
+      "m_Phi2": 6.74624423933988e+25,
+      "m_psi2": 1e+26
+    },
+    {
+      "alpha": 1.733993547890286e-05,
+      "alpha_goreli_kayma": 1.7117418593670664e-12,
+      "h": 3.498869698766553e-11,
+      "lambda_Phi": 2.2755905669299243e-13,
+      "lambda_psi": 0.1026953759876411,
+      "lnmu": 2.3025850929940455,
+      "m_Phi2": 6.746244239345114e+25,
+      "m_psi2": 1.008905051297208e+26
+    },
+    {
+      "alpha": 1.733993547896313e-05,
+      "alpha_goreli_kayma": 5.1876281048635065e-12,
+      "h": 3.5641002044969715e-11,
+      "lambda_Phi": 2.275590567112013e-13,
+      "lambda_psi": 0.10854686844230135,
+      "lnmu": 6.907755278982137,
+      "m_Phi2": 6.746244239355875e+25,
+      "m_psi2": 1.027714378989746e+26
+    },
+    {
+      "alpha": 1.733993547905618e-05,
+      "alpha_goreli_kayma": 1.0553558027481813e-11,
+      "h": 3.671839690044443e-11,
+      "lambda_Phi": 2.275590567398569e-13,
+      "lambda_psi": 0.11869125375309679,
+      "lnmu": 13.815510557964274,
+      "m_Phi2": 6.746244239372776e+25,
+      "m_psi2": 1.0587812435863524e+26
+    }
+  ],
+  "yorum": "alpha 1e6 olcek araliginda 1.055e-11 goreli kayar; bu, Q64'un 6.1e-6 'betasi'nin 1e6 olcekte uretecegi kaymanin ~1e-13'u kadardir. Kanonik parametrizasyon pratikte RG-degismezdir."
+}

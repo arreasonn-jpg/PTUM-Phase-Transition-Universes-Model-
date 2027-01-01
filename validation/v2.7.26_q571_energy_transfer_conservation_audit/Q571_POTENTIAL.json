@@ -1,0 +1,44 @@
+{
+  "C_A_relation": "C_A (Q57) = alpha m_psi^2/E_th^2 = 2c",
+  "U_Phi_psi": "U_Phi_psi = (alpha m_psi^2 / (2 E_th^2)) Phi^2 psi^2 = c Phi^2 psi^2",
+  "c_definition": "c = alpha m_psi^2 / (2 E_th^2)",
+  "c_dimension": 0,
+  "c_value": 8.669964978297253e-12,
+  "derivatives": {
+    "dU_dPhi": {
+      "equals_q57_eom_term": "main.tex:414 ile ayni",
+      "formula": "2 c Phi psi^2"
+    },
+    "dU_dpsi": {
+      "formula": "2 c Phi^2 psi"
+    },
+    "numeric_check_rel_error_phi": 6.46742378657478e-11,
+    "numeric_check_rel_error_psi": 2.1580292643082654e-11
+  },
+  "dimension_check": "[c Phi^2 psi^2] = 0+2+2 = 4",
+  "eom": {
+    "Phi": "Phi_ddot + 3H Phi_dot + dV_eff/dPhi + 2 c Phi psi^2 = 0",
+    "note": "psi denkleminde Phi'ye bagli tek terim m_eff^2(Phi)psi'dir; tek kuvvetli (psi^1) capraz terim YOKTUR",
+    "psi": "psi_ddot + 3H psi_dot + m_eff^2(Phi) psi + lambda_psi psi^3 = 0"
+  },
+  "field_dimensions": {
+    "Phi": 1,
+    "U_Phi_psi": 4,
+    "c": 0,
+    "psi": 1
+  },
+  "m_eff_sq_at": {
+    "Phi_c": 0.0,
+    "Phi_zero": -1e+26
+  },
+  "m_eff_sq_relation": "m_eff^2(Phi) = 2 c Phi^2 - m_psi^2 = m_psi^2(alpha Phi^2/E_th^2 - 1)",
+  "module": "S1 potential and field equations",
+  "schema": "ptum.q571/v1.0",
+  "sign_convention": {
+    "Q57_ile_ayni": true,
+    "U_sign": "U_Phi_psi >= 0 (alpha>0) ve L'de -U olarak girer; V'de +U",
+    "lagrangian": "L = -1/2(dPhi)^2 - V_eff(Phi) - 1/2(dpsi)^2 - U_Phi_psi - (lambda_psi/4)psi^4 + ...",
+    "metric": "(-,+,+,+) (main.tex:2602)"
+  },
+  "source": "main.tex:355-360 (L_activation), 2481 (U_Phi_psi), 414 (EOM capraz terim), 2350 (boyut notu)"
+}

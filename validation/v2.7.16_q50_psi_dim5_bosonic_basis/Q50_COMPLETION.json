@@ -1,0 +1,91 @@
+{
+ "anchors_ok": true,
+ "components": [
+  {
+   "basis": "18 kontrol, failing=0",
+   "component": "provenance (Q49 commit + 6 manifest + 3 donmus hash)",
+   "score": 1.0,
+   "weight": 0.07
+  },
+  {
+   "basis": "21 capa + 15 yokluk kalemi",
+   "component": "capa haritasi + yokluk taramasi",
+   "score": 1.0,
+   "weight": 0.06
+  },
+  {
+   "basis": "26 ham aday (15 kapsam ici)",
+   "component": "operator uzayinin ham numaralandirmasi (bildirilen kapsam)",
+   "score": 1.0,
+   "weight": 0.14
+  },
+  {
+   "basis": "6 indirgeme adimi, her biri ozdeslik + numerik kontrol ile",
+   "component": "IBP / toplam turev indirgemesi",
+   "score": 1.0,
+   "weight": 0.12
+  },
+  {
+   "basis": "11 bagimsiz operator",
+   "component": "EOM indirgemesi + bagimsiz baz",
+   "score": 1.0,
+   "weight": 0.12
+  },
+  {
+   "basis": "15 operator, 7 CP-even / 4 CP-odd",
+   "component": "simetri / CP siniflandirmasi",
+   "score": 1.0,
+   "weight": 0.1
+  },
+  {
+   "basis": "15 kapsam ici satir + 5 egrilik + 6 diger skaler",
+   "component": "main.tex kapanis denetimi (7 statu)",
+   "score": 1.0,
+   "weight": 0.11
+  },
+  {
+   "basis": "5/5 soru yanitlandi; Q49 karari degismedi",
+   "component": "Q49 uzlastirmasi (5 soru)",
+   "score": 1.0,
+   "weight": 0.08
+  },
+  {
+   "basis": "13 kontrol, failing=0",
+   "component": "numerik/cebirsel kontroller",
+   "score": 1.0,
+   "weight": 0.1
+  },
+  {
+   "basis": "28 iddia, 8 alan",
+   "component": "iddia defteri",
+   "score": 1.0,
+   "weight": 0.05
+  },
+  {
+   "basis": "kapsam disi: Q50 operator uzayini kapatir, katsayi hesaplamaz",
+   "component": "GERCEK katsayi hesabi (c_i) ve bir-ilmek renormalizasyon",
+   "score": 0.0,
+   "weight": 0.03
+  },
+  {
+   "basis": "hicbir katsayi degeri yok",
+   "component": "fiziksel gerceklesme / gozlem baglantisi",
+   "score": 0.0,
+   "weight": 0.02
+  }
+ ],
+ "definition": "Yalnizca MUHENDISLIK, SEMBOLIK ve NUMERIK dogrulama olgunlugu; teorinin dogrulugunu veya fiziksel gerceklesme olasiligini OLCMEZ.",
+ "engineering_maturity_pct": 95.0,
+ "evidence_gaps": [
+  "operator katsayilari (11 adet) yok",
+  "egrilik sektoru kapsam disi",
+  "diger PTUM skalerleri kapsam disi",
+  "bir-ilmek Z matrisi yok"
+ ],
+ "generated_utc": "2026-12-29T15:49:04Z",
+ "n_anchors": 21,
+ "physics_completion_pct": 0.0,
+ "schema": "ptum.q50/v1.0",
+ "warning": "Yuzde, katsayi hesabinin YAPILMADIGINI gizlemez: fizik tamamlanmasi 0.0'dir. Operator uzayi kapali olsa da hicbir Wilson katsayisi hesaplanmamistir.",
+ "weight_sum": 1.0
+}

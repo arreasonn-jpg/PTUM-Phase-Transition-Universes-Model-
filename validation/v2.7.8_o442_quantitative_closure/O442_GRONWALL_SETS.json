@@ -1,0 +1,143 @@
+{
+  "correction_to_o441": {
+    "new_label": "CONDITIONALLY_SUPPORTED",
+    "o441_claim_O441_6_scope": "O4.4.1'in 'noktasal infimum = gamma (m^2<0), 0 (m^2>0)' ifadesi Set A icin dogrudur; TUM kumeler icin degil.",
+    "o441_claim_O441_7_refinement": "O4.4'un '-3H/2' degeri Set A'da YANLIS, ama Set B'de osilatris rejiminde (m^2 >= 9H^2/4) TAM DOGRUDUR. Yani geri cekme 'yanlis' degil 'yanlis atif' olarak yeniden yazilmalidir."
+  },
+  "derivation": {
+    "achievability": "alpha(A) tam olarak elde edilir: A'nin ozvektor/Jordan tabaninda (gercek) T ile D = T^{-1} alinir.  Karmasik eslenik ozdeger ciftinde T^{-1}AT = [[alpha, omega], [-omega, alpha]] ve simetrik parcasi alpha*I'dir; gercek ve farkli ozdegerlerde T^{-1}AT = diag(l1,l2) ve mu = max = alpha.",
+    "consequence_constant": "sabit A icin inf_{W>0 sabit} mu_W(A) = alpha(A) TAM olarak; ne daha kucuk (alt sinir), ne daha buyuk (erisilebilirlik).",
+    "diagonal_family_is_strict_subset": "W = diag(k0^2,1) tek parametreli bir alt kumedir; m^2>0 icin k0 = sqrt(m^2) secildiginde mu = 0 > alpha. Yani '0' sonucu ailenin kisitliliginin urunudur.",
+    "lower_bound": "her W icin mu_W(A) >= alpha(A).  Kanit: ||e^{At}||_W >= rho(e^{At}) = e^{alpha t} (spektral yaricap) ve log-norm esitsizligi ||e^{At}||_W <= e^{mu_W t} verir; e^{alpha t} <= e^{mu_W t} => mu_W >= alpha."
+  },
+  "generated_utc": "2026-12-29T07:35:18.456958+00:00",
+  "labels_used": [
+    "MATHEMATICALLY_PROVEN",
+    "ANALYTICALLY_DERIVED",
+    "NUMERICALLY_REPRODUCED"
+  ],
+  "numeric_constant_coefficient": [
+    {
+      "H": 0.25,
+      "alpha_spectral_abscissa": 0.9058688457449497,
+      "case": "tachyonik (m^2<0)",
+      "m_sq": -1.5,
+      "random_weights_below_alpha": 0,
+      "setA_diag_family_min": 0.9058694866714505,
+      "setA_gap_to_alpha": 6.409265007611964e-07,
+      "setB_blind_minus_alpha": -2.220446049250313e-16,
+      "setB_blind_optimisation": 0.9058688457449495,
+      "setB_blind_params": [
+        0.08503714037664475,
+        -0.017803349019050837,
+        -0.11179886953810535
+      ],
+      "setB_eigenbasis_minus_alpha": 0.0,
+      "setB_eigenbasis_mu": 0.9058688457449497
+    },
+    {
+      "H": 0.25,
+      "alpha_spectral_abscissa": -0.375,
+      "case": "hafif kararsiz (0<m^2<9H^2/4)",
+      "m_sq": 0.25,
+      "random_weights_below_alpha": 0,
+      "setA_diag_family_min": 3.904035833501851e-07,
+      "setA_gap_to_alpha": 0.37500039040358335,
+      "setB_blind_minus_alpha": 0.0,
+      "setB_blind_optimisation": -0.375,
+      "setB_blind_params": [
+        -0.6221019043495825,
+        0.8052223755272494,
+        -0.3422940198592038
+      ],
+      "setB_eigenbasis_minus_alpha": 0.0,
+      "setB_eigenbasis_mu": -0.375
+    },
+    {
+      "H": 0.25,
+      "alpha_spectral_abscissa": -0.375,
+      "case": "osilatris (m^2>9H^2/4)",
+      "m_sq": 2.0,
+      "random_weights_below_alpha": 0,
+      "setA_diag_family_min": 3.749807241493208e-06,
+      "setA_gap_to_alpha": 0.3750037498072415,
+      "setB_blind_minus_alpha": 0.0,
+      "setB_blind_optimisation": -0.375,
+      "setB_blind_params": [
+        0.048834658173365124,
+        0.19688375979934075,
+        -0.33419231718888426
+      ],
+      "setB_eigenbasis_minus_alpha": 0.0,
+      "setB_eigenbasis_mu": -0.375
+    }
+  ],
+  "ptum_set_D": {
+    "exact_growth_from_fundamental_matrix": 17.33646331254342,
+    "geometry": {
+      "V0": 1e+61,
+      "m_psi": 100000000000.0
+    },
+    "init": "rest",
+    "integral_alpha_floor": 136.78297092762867,
+    "n_samples": 801,
+    "reading": "Set B, Set A'ya gore daha iyi (daha kucuk) bir ust sinir verir; ama int alpha dt tabanina tam inemez, cunku tek bir sabit W butun t icin noktasal optimal olamaz.",
+    "setA_best_k0": 99999999999.96391,
+    "setA_integral": 136.80565805331062,
+    "setB_improvement_over_setA": 0.013420581320644942,
+    "setB_integral": 136.79223747198998,
+    "setB_minus_floor": 0.009266544361310025,
+    "setB_params (log d1, off, log d3)": [
+      26.35296730214216,
+      0.38671078745045684,
+      1.0107693859432616
+    ],
+    "window": 1.4177624100166706e-09
+  },
+  "purpose": "§2 — dort optimizasyon kumesinin matematiksel tanimi ve bagimsiz dogrulanmasi",
+  "schema": "o442.gronwall_sets/1",
+  "set_C_numeric": {
+    "condition_number_max": 1.9744011049882831e+18,
+    "det_Phi_end": 0.043060982134180574,
+    "integral_mu_C": 0.0,
+    "mu_max_abs": 0.0,
+    "mu_mean": 0.0,
+    "n_points_used": 214,
+    "verdict": "D(t) = Phi(t)^{-1} icin mu ~ 0 (makine hassasiyeti): zamanla degisen agirlik siniri bilgi tasimaz, DONGUSELDIR",
+    "window": 2.0489532804015383e-10
+  },
+  "sets": {
+    "A_diagonal_constant": {
+      "definition": "W = diag(k0^2, 1), k0 > 0;  mu_A(t) = lambda_max(sym(D A(t) D^-1)); optimizasyon kumesi K_A = {k0 > 0} (tek parametre)",
+      "sharpness": "m^2<0 icin keskin (gamma = alpha); m^2>0 icin KESKIN DEGIL (alpha < 0)",
+      "value_constant_coefficients": "m^2<0: gamma;  m^2>0: 0 (k0 = sqrt(m^2))"
+    },
+    "B_all_constant_pd": {
+      "definition": "W pozitif belirli, 2x2, sabit (3 parametre); K_B = {W in R^{2x2}: W = W^T, W > 0}",
+      "sharpness": "tam; ozvektor/Jordan tabani ile elde edilir",
+      "value_constant_coefficients": "alpha(A) = max Re lambda(A) (tam)"
+    },
+    "C_time_varying": {
+      "definition": "W(t) pozitif belirli, turevlenebilir; K_C = {W: [0,T] -> PD} ;  mu_C = lambda_max(sym(D A D^-1 + D_dot D^-1))",
+      "sharpness": "sinirsiz keskin ama bilgi tasimaz",
+      "value": "inf = 0, D(t) = Phi(t)^{-1} ile (TRIVIAL ve DONGUSEL)"
+    },
+    "D_ptum_trajectory": {
+      "definition": "A(t) PTUM'un gercek (H(t), m^2(t)) yorungesi uzerinde; sabit W icin inf_W int mu_W dt (sayisal koni optimizasyonu)",
+      "sharpness": "int alpha dt alt sinirina ne kadar yaklastigi raporlanir",
+      "value": "asagida (satir 0 geometrisi)"
+    }
+  },
+  "symbolic": {
+    "alpha_equals_minus_three_halves_H_when": "m^2 >= 9H^2/4",
+    "diagonal_family_infimum_m2_negative": "-3*H/2 + sqrt(9*H**2 - 4*m2n)/2",
+    "diagonal_family_infimum_m2_positive": "0",
+    "eigenvalues": [
+      "-3*H/2 - sqrt(9*H**2 - 4*m^2)/2",
+      "-3*H/2 + sqrt(9*H**2 - 4*m^2)/2"
+    ],
+    "mu_diagonal_closed_form": "(-3*H*k0 + sqrt(9*H**2*k0**2 + (k0**2 - m^2)**2))/(2*k0)",
+    "mu_diagonal_reverified_from_trace_det": true,
+    "spectral_abscissa_oscillatory_regime": "-3*H/2"
+  }
+}

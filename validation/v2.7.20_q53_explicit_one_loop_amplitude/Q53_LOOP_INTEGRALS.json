@@ -1,0 +1,86 @@
+{
+  "d": "4 - 2 eps",
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "identities": {
+    "I2_over_2prop": {
+      "degree_of_divergence": 0,
+      "finite_part": "-(gamma_E + ln m^2)",
+      "integrand": "1/(k^2+m^2)^2",
+      "note": "log diverjans, kutup m'den bagimsiz.",
+      "pole_terms": [
+        {
+          "gamma": "Gamma(eps)",
+          "mass_power": 0,
+          "pole": 1,
+          "prefactor": 1
+        }
+      ],
+      "pole_total": 1
+    },
+    "I2k_over_2prop": {
+      "decomposition": "(k^2+m^2)/P^2 - m^2/P^2",
+      "degree_of_divergence": 2,
+      "integrand": "k^2/(k^2+m^2)^2",
+      "note": "kuadratik diverjans -> m^2/eps kutbu (kutup m^2 ile orantili).",
+      "pole_terms": [
+        {
+          "gamma": "Gamma(-1+eps)",
+          "mass_power": 1,
+          "pole": -1,
+          "prefactor": 1
+        },
+        {
+          "gamma": "Gamma(eps)",
+          "mass_power": 2,
+          "pole": -1,
+          "prefactor": -1
+        }
+      ],
+      "pole_total": -2
+    },
+    "I4_k4_over_4prop": {
+      "decomposition": "(k^2+m^2)^2 - 2 m^2 (k^2+m^2) + m^4",
+      "degree_of_divergence": 0,
+      "finite_part": "-(gamma_E + ln m^2 + 5/6)",
+      "integrand": "(k^2)^2/(k^2+m^2)^4",
+      "mass_dependent_pole_part": 0,
+      "mass_independent": true,
+      "note": "kutup yalnizca mass_power=0 teriminden gelir -> m'den BAGIMSIZ.",
+      "pole_terms": [
+        {
+          "gamma": "Gamma(eps)",
+          "mass_power": 0,
+          "pole": 1,
+          "prefactor": 1
+        },
+        {
+          "gamma": "Gamma(1+eps)",
+          "mass_power": 2,
+          "pole": 0,
+          "prefactor": -2
+        },
+        {
+          "gamma": "Gamma(2+eps)",
+          "mass_power": 4,
+          "pole": 0,
+          "prefactor": 1
+        }
+      ],
+      "pole_total": 1
+    }
+  },
+  "mass_independence_argument": {
+    "statement": "Kutup, integralin buyuk-k limitindeki davranisla belirlenir ve bu limit kutleden bagimsizdir; d/d(m^2) alindiginda integrand derecesi -2 olur, yani kutup terimi degismez.",
+    "verified_by": "pole_terms ayrisimi (mass_power != 0 terimlerin kutbu 0)"
+  },
+  "measure": "int d^d k_E/(2 pi)^d",
+  "pole_sign_note": "Isaret ve i faktorleri konvansiyona baglidir; degismez olan kutbun SIFIRDAN FARKLI olmasidir.",
+  "purpose": "Bir-ilmek integrallerinin UV kutup yapisi. Olcek-siz (scaleless) integral dimensional regularization'da SIFIRDIR; bu UV diverjansinin yoklugu DEGILDIR.",
+  "scaleless_statement": {
+    "how_separated_here": "Kutlesiz limit yerine m != 0 (IR regulator) ve/veya off-shell dis momentum kullanildi; geriye yalnizca UV kutbu kalir.",
+    "identity": "int d^d k (k^2)^r/(k^2)^a = 0 (dimensional regularization)",
+    "interpretation": "Olcek-siz integral ayni anda UV ve IR kutup tasir; dim-reg ikisini tam olarak goturur. 'scaleless = 0' sonucu 'UV diverjansi yok' olarak OKUNMAZ."
+  },
+  "schema": "ptum.q53/v1.0",
+  "unit": "kutup katsayilari 1/(16 pi^2 eps) biriminde"
+}

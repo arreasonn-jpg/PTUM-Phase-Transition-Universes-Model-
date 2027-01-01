@@ -1,0 +1,326 @@
+{
+ "claims": [
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "KAYNAK METNI",
+   "id": "Q47-L01",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [],
+   "source": "main.tex:2149",
+   "statement": "O_SM = Qbar_L C_d H d_R + Qbar_L C_u Htilde u_R + Lbar_L C_e H e_R + h.c."
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "psi gercek gauge singlet"
+   ],
+   "evidence": "KAYNAK METNI",
+   "id": "Q47-L02",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "katsayilar sabit degil"
+   ],
+   "source": "main.tex:2294",
+   "statement": "Operator eylemde -U_Y olarak bulunur; U_Y = psi O_SM/Lambda"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "KAYNAK METNI",
+   "id": "Q47-L03",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [],
+   "source": "main.tex:2157, 2356",
+   "statement": "C_{u,d,e} boyutsuz flavor matrisleridir; [C_f]=0"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "KAYNAK METNI",
+   "id": "Q47-L04",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [],
+   "source": "main.tex:2356, 2827",
+   "statement": "Lambda kutle boyutundadir; [Lambda]=1 ve degeri VERILMEMISTIR"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "KAYNAK METNI",
+   "id": "Q47-L05",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [],
+   "source": "main.tex:2358",
+   "statement": "Fiziksel boyut-5 katsayisi C_f/Lambda'dir (boyut -1)"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "metinde C_f=1/Lambda esitligi yok"
+   ],
+   "evidence": "BOYUT MUHASEBESI",
+   "id": "Q47-L06",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "-"
+   ],
+   "source": "main.tex:2157, 2358",
+   "statement": "C_f ile 1/Lambda AYNI katsayinin iki gosterimi DEGILDIR; ikisi bagimsiz girdidir"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "KAYNAK METNI",
+   "id": "Q47-L07",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "C_f, Lambda degerleri"
+   ],
+   "source": "main.tex:2827",
+   "statement": "Katsayi zincirinde HICBIR sayisal deger yoktur (13 kalem, 0 sayi)"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "KARSILASTIRMA",
+   "id": "Q47-L08",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [],
+   "source": "main.tex:2255 vs 2149",
+   "statement": "O_SM yapisal olarak U_{SM,Y} ile ayni operator ailesidir (Y -> C); C=Y esitligi iddia EDILMEZ"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "BOYUT MUHASEBESI",
+   "id": "Q47-L09",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [],
+   "source": "main.tex:2356",
+   "statement": "[O_SM]=4 ve her monomial tek Higgs icerir"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "renormalize kondensat verilmemis"
+   ],
+   "evidence": "KAYNAK METNI",
+   "id": "Q47-L10",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [
+    "sema/subtraction yok"
+   ],
+   "source": "main.tex:1285",
+   "statement": "Vakuum beklenti degeri <O_SM>_0 modelde TANIMSIZDIR"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [
+    "kirilmis faz",
+    "denge termal ortam"
+   ],
+   "evidence": "KAYNAK METNI",
+   "id": "Q47-L11",
+   "label": "CONDITIONALLY_SUPPORTED",
+   "label_code": "CS",
+   "limitations": [
+    "gauge/QCD, termal kutle, non-equilibrium yok"
+   ],
+   "source": "main.tex:1299, 1325",
+   "statement": "Termal beklenti degeri yalnizca KOSULLU ideal-gaz tek-ilmek bicimiyle verilmistir"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "KAYNAK METNI",
+   "id": "Q47-L12",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [],
+   "source": "main.tex:2449",
+   "statement": "Zamanla degisen <O_SM>(t) TANIMSIZDIR (SM alanlari evrilmez)"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "KAYNAK METNI",
+   "id": "Q47-L13",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [],
+   "source": "main.tex:1288",
+   "statement": "Renormalize bilesik operator tanimi ve operator karisimi YOKTUR"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "KAYNAK METNI",
+   "id": "Q47-L14",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [],
+   "source": "main.tex:719",
+   "statement": "Klasik alan karsiliginda kaynak SIFIR KABUL EDILIR (hesaplanmaz)"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "ortalama-alan <O_SM>"
+   ],
+   "evidence": "ANALITIK TURETIM",
+   "id": "Q47-L15",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [
+    "<O_SM> degeri verilmemis"
+   ],
+   "source": "bu paket: Q47_SOURCE_TERM.json",
+   "statement": "psi EOM turetimi: dL_int/dpsi = -O_SM/Lambda; EOM'e +<O_SM>/Lambda eklenir"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [],
+   "evidence": "BOYUT MUHASEBESI",
+   "id": "Q47-L16",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [],
+   "source": "main.tex:1190",
+   "statement": "J_psi = <O_SM>/Lambda boyutu 3'tur; [eps_bias]=3 ile uyumludur"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [],
+   "evidence": "ANALITIK TURETIM",
+   "id": "Q47-L17",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [],
+   "source": "main.tex:1190, 1285",
+   "statement": "Isaret: eps_bias = -<O_SM>/Lambda; V_bias = -eps_bias psi"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "keyfi matematiksel sondalar"
+   ],
+   "evidence": "KIMLIK DOGRULAMASI",
+   "id": "Q47-L18",
+   "label": "NUMERICALLY_REPRODUCED",
+   "label_code": "NR",
+   "limitations": [
+    "fiziksel girdi yok"
+   ],
+   "source": "main.tex:1325 vs Q47 turetimi",
+   "statement": "Metnin eps^(T) = -sum y^eff Delta_T<fbar f> formulu, -J_psi ile CEBBIRSEL AYNI ifadedir"
+  },
+  {
+   "arm_scope": "DENKLEM_DUZEYI",
+   "assumptions": [
+    "keyfi m/T sondalari"
+   ],
+   "evidence": "NUMERIK ISARET TARAMASI",
+   "id": "Q47-L19",
+   "label": "NUMERICALLY_REPRODUCED",
+   "label_code": "NR",
+   "limitations": [
+    "C_f isareti bilinmiyor"
+   ],
+   "source": "main.tex:1299",
+   "statement": "Delta_T<fbar f> integrali m_f>0 icin pozitiftir; isaret yasasi turetilmistir"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "SENTEZ",
+   "id": "Q47-L20",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [
+    "fiziksel hukum verilemez"
+   ],
+   "source": "main.tex:2827",
+   "statement": "Yazili durum F4'tur: etkinlik ve beklenti degeri bilinmiyor"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "SENTEZ (L01-L20)",
+   "id": "Q47-L21",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [],
+   "source": "bu paket: Q47_PHYSICAL_CASE_MATRIX.json",
+   "statement": "Nihai etiket OPERATOR_NOT_PHYSICALLY_SPECIFIED (tek etiket)"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "KARAR UZLASTIRMASI",
+   "id": "Q47-L22",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [],
+   "source": "O4.6/O4.7 paketleri (salt-okunur)",
+   "statement": "O4.6 M0 karari ve O4.7 CONDITIONAL_ON_Cf etiketi DEGISMEDI"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "SINIFLANDIRMA",
+   "id": "Q47-L23",
+   "label": "ANALYTICALLY_DERIVED",
+   "label_code": "AD",
+   "limitations": [],
+   "source": "bu paket: Q47_RESEARCH_DECISION.json",
+   "statement": "Eksik girdiler 6 kalem: 3 MODEL_EXTENSION, 3 CANONICAL_COMPLETION"
+  },
+  {
+   "arm_scope": "BOTH",
+   "assumptions": [],
+   "evidence": "KAPSAM BEYANI",
+   "id": "Q47-L24",
+   "label": "MATHEMATICALLY_PROVEN",
+   "label_code": "MP",
+   "limitations": [],
+   "source": "bu paket: Q47_SOURCE_TERM.json",
+   "statement": "Kaynak buyuklugu icin hicbir sayi uretilmemistir (simulasyon/ODE yok)"
+  }
+ ],
+ "generated_utc": "2026-12-29T14:10:52Z",
+ "ids_unique": true,
+ "label_counts": {
+  "ANALYTICALLY_DERIVED": 7,
+  "CONDITIONALLY_SUPPORTED": 1,
+  "MATHEMATICALLY_PROVEN": 14,
+  "NUMERICALLY_REPRODUCED": 2,
+  "RETRACTED": 0,
+  "UNRESOLVED": 0
+ },
+ "n_claims": 24,
+ "purpose": "Q47'nin kendi kanit defteri (O4.5/O4.6/O4.7 iddialari DEGISTIRILMEZ)",
+ "relation_to_prior": {
+  "modified": false,
+  "o45_n_claims": 45,
+  "o46_n_claims": 25,
+  "o47_n_claims": 23
+ },
+ "schema": "ptum.q47/v1.0",
+ "scope_of_claims": {
+  "BOTH": 19,
+  "CONTROL": 0,
+  "DENKLEM_DUZEYI": 5,
+  "PRIMARY": 0
+ }
+}

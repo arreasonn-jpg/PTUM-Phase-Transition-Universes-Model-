@@ -1,0 +1,463 @@
+{
+ "all_pairings_forbidden": true,
+ "block_diagonal": true,
+ "block_diagonal_basis": "R7 (harici alan icerigi) - TAM simetri degil, kinematik secim kurali",
+ "caveat": "Simetri tarafindan izin verilmesi katsayinin sifirdan farkli oldugunu KANITLAMAZ; tersine, R7 nedeniyle capraz blok katsayilari TANIMSIZDIR (diyagram yok).",
+ "cross_block_possible_count": 0,
+ "decision_label_extension": {
+  "justification": "Istenen besli etiketten hicbiri bu cift icin DOGRU DEGILDIR: tam simetri yok (R1-R6 yasaklamaz), gauge temsili yasaklamaz (ikisi de singlet), diyagram 'gerekli' degil cunku diyagram YOK, 'mumkun' degil, 'siniflandirilamaz' degil cunku siniflandirma kesin. Bu yuzden acikca bildirilen TEK bir ek etiket kullanilir.",
+  "label": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+  "vocabulary_extended": true
+ },
+ "decision_labels_requested": [
+  "FORBIDDEN_BY_EXACT_SYMMETRY",
+  "FORBIDDEN_BY_GAUGE_REPRESENTATION",
+  "POSSIBLE_BY_SYMMETRY",
+  "DIAGRAM_REQUIRED",
+  "NOT_CLASSIFIABLE_FROM_CANONICAL_INPUTS"
+ ],
+ "generated_utc": "2026-12-29T16:45:41Z",
+ "higgs_basis_sizes": {
+  "bosonic": 9,
+  "fermionic_complex_entries": 27
+ },
+ "in_block_pairings": [
+  {
+   "coefficient": "HESAPLANMADI",
+   "decision": "POSSIBLE_BY_SYMMETRY",
+   "id": "B1",
+   "pair": [
+    "A1",
+    "G1"
+   ],
+   "why": "ikisi de 0 fermiyon, 0 turev, gauge singlet, dim-5; R1-R6 hicbiri yasaklamaz, R7 esit (0=0)"
+  },
+  {
+   "coefficient": "HESAPLANMADI",
+   "decision": "POSSIBLE_BY_SYMMETRY",
+   "id": "B2",
+   "pair": [
+    "G1",
+    "W1"
+   ],
+   "why": "farkli gauge gruplari ama ikisi de singlet; karisim simetri tarafindan yasakli degil"
+  },
+  {
+   "coefficient": "HESAPLANMADI",
+   "decision": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+   "id": "B3",
+   "pair": [
+    "F_d",
+    "F_u"
+   ],
+   "why": "iki fermiyon bacagi iki fermiyon bacagiyla eslesir; ancak harici ALAN ICERIGI farkli (Qbar H d vs Qbar Htilde u)"
+  }
+ ],
+ "in_block_possible_count": 2,
+ "n_pairings": 9,
+ "n_rules": 7,
+ "n_rules_forbidding": 1,
+ "only_rule_forbidding": "R7",
+ "pairings": [
+  {
+   "bosonic": "A1",
+   "bosonic_latex": "\\psi(H^\\dagger H)^2",
+   "coefficient_status": "HESAPLANMADI (karisim diyagrami YOK; katsayi tanimsiz)",
+   "coefficient_zero_proven": false,
+   "decision": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+   "decision_is_extension": true,
+   "decision_vocabulary": [
+    "FORBIDDEN_BY_EXACT_SYMMETRY",
+    "FORBIDDEN_BY_GAUGE_REPRESENTATION",
+    "POSSIBLE_BY_SYMMETRY",
+    "DIAGRAM_REQUIRED",
+    "NOT_CLASSIFIABLE_FROM_CANONICAL_INPUTS"
+   ],
+   "diagram_exists": false,
+   "external_fermion_legs": {
+    "bosonic": 0,
+    "fermionic": 2
+   },
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "forbidden_by_exact_symmetry": false,
+   "id": "P1",
+   "kinematic_reason": "Karsiterim harici bacaklarla ayni alan icerigini tasimak zorundadir; 2 fermiyon bacagi 0 fermiyona donusemez cunku her vertex 0 veya 2 fermiyon bacagi icerir.",
+   "rules_forbidding": [
+    "R7"
+   ],
+   "rules_not_forbidding": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "symmetry_reason": "Qbar_L H d_R ve psi(H^dag H)^2 ayni F, ayni Z2 fermiyon paritesi, ayni psi-paritesi, ayni gauge temsili ve ayni Lorentz yapisina sahiptir; hicbir TAM simetri bu cifti yasaklamaz."
+  },
+  {
+   "bosonic": "A1",
+   "bosonic_latex": "\\psi(H^\\dagger H)^2",
+   "coefficient_status": "HESAPLANMADI (karisim diyagrami YOK; katsayi tanimsiz)",
+   "coefficient_zero_proven": false,
+   "decision": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+   "decision_is_extension": true,
+   "decision_vocabulary": [
+    "FORBIDDEN_BY_EXACT_SYMMETRY",
+    "FORBIDDEN_BY_GAUGE_REPRESENTATION",
+    "POSSIBLE_BY_SYMMETRY",
+    "DIAGRAM_REQUIRED",
+    "NOT_CLASSIFIABLE_FROM_CANONICAL_INPUTS"
+   ],
+   "diagram_exists": false,
+   "external_fermion_legs": {
+    "bosonic": 0,
+    "fermionic": 2
+   },
+   "fermionic": "F_u",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_u \\widetilde H u_R",
+   "forbidden_by_exact_symmetry": false,
+   "id": "P2",
+   "kinematic_reason": "Karsiterim harici bacaklarla ayni alan icerigini tasimak zorundadir; 2 fermiyon bacagi 0 fermiyona donusemez cunku her vertex 0 veya 2 fermiyon bacagi icerir.",
+   "rules_forbidding": [
+    "R7"
+   ],
+   "rules_not_forbidding": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "symmetry_reason": "Qbar_L H d_R ve psi(H^dag H)^2 ayni F, ayni Z2 fermiyon paritesi, ayni psi-paritesi, ayni gauge temsili ve ayni Lorentz yapisina sahiptir; hicbir TAM simetri bu cifti yasaklamaz."
+  },
+  {
+   "bosonic": "A1",
+   "bosonic_latex": "\\psi(H^\\dagger H)^2",
+   "coefficient_status": "HESAPLANMADI (karisim diyagrami YOK; katsayi tanimsiz)",
+   "coefficient_zero_proven": false,
+   "decision": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+   "decision_is_extension": true,
+   "decision_vocabulary": [
+    "FORBIDDEN_BY_EXACT_SYMMETRY",
+    "FORBIDDEN_BY_GAUGE_REPRESENTATION",
+    "POSSIBLE_BY_SYMMETRY",
+    "DIAGRAM_REQUIRED",
+    "NOT_CLASSIFIABLE_FROM_CANONICAL_INPUTS"
+   ],
+   "diagram_exists": false,
+   "external_fermion_legs": {
+    "bosonic": 0,
+    "fermionic": 2
+   },
+   "fermionic": "F_e",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar L_L C_e H e_R",
+   "forbidden_by_exact_symmetry": false,
+   "id": "P3",
+   "kinematic_reason": "Karsiterim harici bacaklarla ayni alan icerigini tasimak zorundadir; 2 fermiyon bacagi 0 fermiyona donusemez cunku her vertex 0 veya 2 fermiyon bacagi icerir.",
+   "rules_forbidding": [
+    "R7"
+   ],
+   "rules_not_forbidding": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "symmetry_reason": "Qbar_L H d_R ve psi(H^dag H)^2 ayni F, ayni Z2 fermiyon paritesi, ayni psi-paritesi, ayni gauge temsili ve ayni Lorentz yapisina sahiptir; hicbir TAM simetri bu cifti yasaklamaz."
+  },
+  {
+   "bosonic": "psiHH_dim3",
+   "bosonic_latex": "\\psi H^\\dagger H\\ (\\text{boyut }3)",
+   "coefficient_status": "HESAPLANMADI (karisim diyagrami YOK; katsayi tanimsiz)",
+   "coefficient_zero_proven": false,
+   "decision": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+   "decision_is_extension": true,
+   "decision_vocabulary": [
+    "FORBIDDEN_BY_EXACT_SYMMETRY",
+    "FORBIDDEN_BY_GAUGE_REPRESENTATION",
+    "POSSIBLE_BY_SYMMETRY",
+    "DIAGRAM_REQUIRED",
+    "NOT_CLASSIFIABLE_FROM_CANONICAL_INPUTS"
+   ],
+   "diagram_exists": false,
+   "external_fermion_legs": {
+    "bosonic": 0,
+    "fermionic": 2
+   },
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "forbidden_by_exact_symmetry": false,
+   "id": "P4",
+   "kinematic_reason": "Karsiterim harici bacaklarla ayni alan icerigini tasimak zorundadir; 2 fermiyon bacagi 0 fermiyona donusemez cunku her vertex 0 veya 2 fermiyon bacagi icerir.",
+   "rules_forbidding": [
+    "R7"
+   ],
+   "rules_not_forbidding": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "symmetry_reason": "Qbar_L H d_R ve psi(H^dag H)^2 ayni F, ayni Z2 fermiyon paritesi, ayni psi-paritesi, ayni gauge temsili ve ayni Lorentz yapisina sahiptir; hicbir TAM simetri bu cifti yasaklamaz."
+  },
+  {
+   "bosonic": "G1",
+   "bosonic_latex": "\\psi G^A_{\\mu\\nu}G^{A\\mu\\nu}",
+   "coefficient_status": "HESAPLANMADI (karisim diyagrami YOK; katsayi tanimsiz)",
+   "coefficient_zero_proven": false,
+   "decision": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+   "decision_is_extension": true,
+   "decision_vocabulary": [
+    "FORBIDDEN_BY_EXACT_SYMMETRY",
+    "FORBIDDEN_BY_GAUGE_REPRESENTATION",
+    "POSSIBLE_BY_SYMMETRY",
+    "DIAGRAM_REQUIRED",
+    "NOT_CLASSIFIABLE_FROM_CANONICAL_INPUTS"
+   ],
+   "diagram_exists": false,
+   "external_fermion_legs": {
+    "bosonic": 0,
+    "fermionic": 2
+   },
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "forbidden_by_exact_symmetry": false,
+   "id": "P5",
+   "kinematic_reason": "Karsiterim harici bacaklarla ayni alan icerigini tasimak zorundadir; 2 fermiyon bacagi 0 fermiyona donusemez cunku her vertex 0 veya 2 fermiyon bacagi icerir.",
+   "rules_forbidding": [
+    "R7"
+   ],
+   "rules_not_forbidding": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "symmetry_reason": "Qbar_L H d_R ve psi(H^dag H)^2 ayni F, ayni Z2 fermiyon paritesi, ayni psi-paritesi, ayni gauge temsili ve ayni Lorentz yapisina sahiptir; hicbir TAM simetri bu cifti yasaklamaz."
+  },
+  {
+   "bosonic": "W1",
+   "bosonic_latex": "\\psi W^I_{\\mu\\nu}W^{I\\mu\\nu}",
+   "coefficient_status": "HESAPLANMADI (karisim diyagrami YOK; katsayi tanimsiz)",
+   "coefficient_zero_proven": false,
+   "decision": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+   "decision_is_extension": true,
+   "decision_vocabulary": [
+    "FORBIDDEN_BY_EXACT_SYMMETRY",
+    "FORBIDDEN_BY_GAUGE_REPRESENTATION",
+    "POSSIBLE_BY_SYMMETRY",
+    "DIAGRAM_REQUIRED",
+    "NOT_CLASSIFIABLE_FROM_CANONICAL_INPUTS"
+   ],
+   "diagram_exists": false,
+   "external_fermion_legs": {
+    "bosonic": 0,
+    "fermionic": 2
+   },
+   "fermionic": "F_u",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_u \\widetilde H u_R",
+   "forbidden_by_exact_symmetry": false,
+   "id": "P6",
+   "kinematic_reason": "Karsiterim harici bacaklarla ayni alan icerigini tasimak zorundadir; 2 fermiyon bacagi 0 fermiyona donusemez cunku her vertex 0 veya 2 fermiyon bacagi icerir.",
+   "rules_forbidding": [
+    "R7"
+   ],
+   "rules_not_forbidding": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "symmetry_reason": "Qbar_L H d_R ve psi(H^dag H)^2 ayni F, ayni Z2 fermiyon paritesi, ayni psi-paritesi, ayni gauge temsili ve ayni Lorentz yapisina sahiptir; hicbir TAM simetri bu cifti yasaklamaz."
+  },
+  {
+   "bosonic": "B1",
+   "bosonic_latex": "\\psi B_{\\mu\\nu}B^{\\mu\\nu}",
+   "coefficient_status": "HESAPLANMADI (karisim diyagrami YOK; katsayi tanimsiz)",
+   "coefficient_zero_proven": false,
+   "decision": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+   "decision_is_extension": true,
+   "decision_vocabulary": [
+    "FORBIDDEN_BY_EXACT_SYMMETRY",
+    "FORBIDDEN_BY_GAUGE_REPRESENTATION",
+    "POSSIBLE_BY_SYMMETRY",
+    "DIAGRAM_REQUIRED",
+    "NOT_CLASSIFIABLE_FROM_CANONICAL_INPUTS"
+   ],
+   "diagram_exists": false,
+   "external_fermion_legs": {
+    "bosonic": 0,
+    "fermionic": 2
+   },
+   "fermionic": "F_e",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar L_L C_e H e_R",
+   "forbidden_by_exact_symmetry": false,
+   "id": "P7",
+   "kinematic_reason": "Karsiterim harici bacaklarla ayni alan icerigini tasimak zorundadir; 2 fermiyon bacagi 0 fermiyona donusemez cunku her vertex 0 veya 2 fermiyon bacagi icerir.",
+   "rules_forbidding": [
+    "R7"
+   ],
+   "rules_not_forbidding": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "symmetry_reason": "Qbar_L H d_R ve psi(H^dag H)^2 ayni F, ayni Z2 fermiyon paritesi, ayni psi-paritesi, ayni gauge temsili ve ayni Lorentz yapisina sahiptir; hicbir TAM simetri bu cifti yasaklamaz."
+  },
+  {
+   "bosonic": "G2+W2+B2",
+   "bosonic_latex": "\\psi F\\widetilde F",
+   "coefficient_status": "HESAPLANMADI (karisim diyagrami YOK; katsayi tanimsiz)",
+   "coefficient_zero_proven": false,
+   "decision": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+   "decision_is_extension": true,
+   "decision_vocabulary": [
+    "FORBIDDEN_BY_EXACT_SYMMETRY",
+    "FORBIDDEN_BY_GAUGE_REPRESENTATION",
+    "POSSIBLE_BY_SYMMETRY",
+    "DIAGRAM_REQUIRED",
+    "NOT_CLASSIFIABLE_FROM_CANONICAL_INPUTS"
+   ],
+   "diagram_exists": false,
+   "external_fermion_legs": {
+    "bosonic": 0,
+    "fermionic": 2
+   },
+   "fermionic": "F_all_CP_odd",
+   "fermionic_latex": "i c^P_{fi}\\,\\psi\\bar f\\gamma_5 f",
+   "forbidden_by_exact_symmetry": false,
+   "id": "P8",
+   "kinematic_reason": "Karsiterim harici bacaklarla ayni alan icerigini tasimak zorundadir; 2 fermiyon bacagi 0 fermiyona donusemez cunku her vertex 0 veya 2 fermiyon bacagi icerir.",
+   "rules_forbidding": [
+    "R7"
+   ],
+   "rules_not_forbidding": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "symmetry_reason": "Qbar_L H d_R ve psi(H^dag H)^2 ayni F, ayni Z2 fermiyon paritesi, ayni psi-paritesi, ayni gauge temsili ve ayni Lorentz yapisina sahiptir; hicbir TAM simetri bu cifti yasaklamaz."
+  },
+  {
+   "bosonic": "M2",
+   "bosonic_latex": "\\psi^5",
+   "coefficient_status": "HESAPLANMADI (karisim diyagrami YOK; katsayi tanimsiz)",
+   "coefficient_zero_proven": false,
+   "decision": "FORBIDDEN_BY_FIELD_CONTENT_KINEMATICS",
+   "decision_is_extension": true,
+   "decision_vocabulary": [
+    "FORBIDDEN_BY_EXACT_SYMMETRY",
+    "FORBIDDEN_BY_GAUGE_REPRESENTATION",
+    "POSSIBLE_BY_SYMMETRY",
+    "DIAGRAM_REQUIRED",
+    "NOT_CLASSIFIABLE_FROM_CANONICAL_INPUTS"
+   ],
+   "diagram_exists": false,
+   "external_fermion_legs": {
+    "bosonic": 0,
+    "fermionic": 2
+   },
+   "fermionic": "F_d",
+   "fermionic_latex": "(\\psi/\\Lambda)\\bar Q_L C_d H d_R",
+   "forbidden_by_exact_symmetry": false,
+   "id": "P9",
+   "kinematic_reason": "Karsiterim harici bacaklarla ayni alan icerigini tasimak zorundadir; 2 fermiyon bacagi 0 fermiyona donusemez cunku her vertex 0 veya 2 fermiyon bacagi icerir.",
+   "rules_forbidding": [
+    "R7"
+   ],
+   "rules_not_forbidding": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "symmetry_reason": "Qbar_L H d_R ve psi(H^dag H)^2 ayni F, ayni Z2 fermiyon paritesi, ayni psi-paritesi, ayni gauge temsili ve ayni Lorentz yapisina sahiptir; hicbir TAM simetri bu cifti yasaklamaz."
+  }
+ ],
+ "purpose": "27 + 9 blok-kosegen iddiasinin BAGIMSIZ denetimi: yedi secim kurali tek tek sinanir; her cift icin karar kaydedilir.",
+ "q501_reason_status": {
+  "conclusion_corrected_reason": "R7: harici fermiyon bacak sayisi (2 != 0) korunur",
+  "conclusion_preserved": true,
+  "q501_claim": "fermiyon sayisi mod 2 nedeniyle fermiyonik ve bosonik sektorler karisamaz",
+  "status": "INSUFFICIENT_MISATTRIBUTED",
+  "why": "Qbar_L H d_R iki fermiyon alani tasir -> mod 2 parite +1; psi(H^dag H)^2 sifir fermiyon -> +1. Iki blok AYNI pariteye sahiptir, dolayisiyla mod-2 parite bu cifti YASAKLAYAMAZ. Q50.1'in sonucu (blok-kosegen) dogru, gerekcesi yanlis atfedilmistir."
+ },
+ "schema": "ptum.q51/v1.0",
+ "selection_rules": [
+  {
+   "bosonic_value": 0,
+   "fermionic_value": 0,
+   "forbids": false,
+   "id": "R1",
+   "name": "U(1)_F toplam fermiyon sayisi (tam)",
+   "why": "Qbar_L F=-1, d_R F=+1 -> toplam 0; bosonik blokta fermiyon yok -> 0. AYNI. Yasaklamaz."
+  },
+  {
+   "bosonic_value": 1,
+   "fermionic_value": 1,
+   "forbids": false,
+   "id": "R2",
+   "name": "Z2 fermiyon paritesi (-1)^{#fermiyon alani}",
+   "why": "iki fermiyon alani -> (-1)^2=+1; sifir fermiyon -> +1. AYNI. Q50.1'in dayandigi kural BUDUR ve YASAKLAMAZ."
+  },
+  {
+   "bosonic_value": -1,
+   "fermionic_value": -1,
+   "forbids": false,
+   "id": "R3",
+   "name": "Z2 psi-paritesi (psi -> -psi)",
+   "why": "her iki blokta tek sayida psi -> ikisi de tek. AYNI. Yasaklamaz."
+  },
+  {
+   "bosonic_value": "even+odd",
+   "fermionic_value": "even+odd (c^S / c^P)",
+   "forbids": false,
+   "id": "R4",
+   "name": "CP (kosullu dallar)",
+   "why": "iki blokta da CP-even ve CP-odd yapilar var (c^S, c^P ve F Ftilde ciftleri). Yasaklamaz."
+  },
+  {
+   "bosonic_value": "singlet",
+   "fermionic_value": "singlet",
+   "forbids": false,
+   "id": "R5",
+   "name": "gauge temsili (SU(3) x SU(2) x U(1))",
+   "why": "iki blok da gauge singleti (F_d: 3bar x 3, 2 x 2 -> 1; psiF^2 ve psi(H^dag H)^2 singlet). Yasaklamaz."
+  },
+  {
+   "bosonic_value": "skaler",
+   "fermionic_value": "skaler (fbar ... f)",
+   "forbids": false,
+   "id": "R6",
+   "name": "Lorentz yapisi",
+   "why": "iki blok da Lorentz skaleri. Yasaklamaz."
+  },
+  {
+   "bosonic_value": 0,
+   "fermionic_value": 2,
+   "forbids": true,
+   "id": "R7",
+   "name": "harici alan icerigi / fermiyon bacak sayisi (kinematik)",
+   "why": "Her vertex 0 veya 2 fermiyon bacagi tasir; bir fermiyon cizgisi etkilesimle acilamaz veya kapanamaz. Karsiterim, duzeltilen Green fonksiyonunun harici bacaklariyla AYNI alan icerigine sahip olmak zorundadir. 2 != 0 -> karisim YASAK."
+  }
+ ]
+}

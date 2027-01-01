@@ -1,0 +1,30 @@
+{
+ "schema": "ptum.o43.immutability/v1.0",
+ "packages": {
+  "validation/v2.7.2_analytic_pump_bound": {
+   "manifest": "SHA256_MANIFEST_O4.json",
+   "files": 24,
+   "mismatches": [],
+   "ok": true
+  },
+  "validation/v2.7.3_mathieu_floquet_audit": {
+   "manifest": "SHA256_MANIFEST_O41.json",
+   "files": 20,
+   "mismatches": [],
+   "ok": true
+  },
+  "validation/v2.7.4_energy_transfer_audit": {
+   "manifest": "SHA256_MANIFEST_O42.json",
+   "files": 24,
+   "mismatches": [],
+   "ok": true
+  }
+ },
+ "all_frozen_packages_ok": true,
+ "prereg_sha256_before": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+ "prereg_sha256_after": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+ "threshold_block_sha256": "fd233d2befde5952ffbc1ee9731475126bb7294c1897c057a486b8b5cdde05ef",
+ "threshold_block_matches_recorded": true,
+ "previous_reports_modified": false,
+ "note": "O4, O4.1 and O4.2 are read-only subjects; corrections are documented in O4.3, not patched into them"
+}

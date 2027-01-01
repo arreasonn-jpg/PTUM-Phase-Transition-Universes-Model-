@@ -1,0 +1,187 @@
+{
+ "schema": "ptum.o4.theory/v1.0",
+ "generated_utc": null,
+ "git_head_at_generation": "a6397b2cb9ed400d27d0793a1cd27acb6e4006a4",
+ "theorem": {
+  "claim": "ψ ≡ 0 is an exact solution of the coded system for every parameter point, every Φ, and every Φ̇: the ψ-sector right-hand side is homogeneous of degree 1 in ψ with no ψ-independent forcing term, so ψ = ψ̇ = 0 is preserved exactly (not approximately)",
+  "mechanism": "the only term that could seed ψ is the quartic interaction, and it enters the ψ equation as ∝ψ, and the Φ equation as ∝ψ². Both vanish at ψ = 0",
+  "points_checked": 60,
+  "all_exact_zero": true,
+  "max_abs_psi_ddot": 0.0,
+  "linearity_check": [
+   {
+    "psi": 1e-30,
+    "psi_ddot_over_psi": 1.9899999999999807e+24
+   },
+   {
+    "psi": 1e-20,
+    "psi_ddot_over_psi": 1.989999999999981e+24
+   },
+   {
+    "psi": 1e-10,
+    "psi_ddot_over_psi": 1.9899999999999807e+24
+   }
+  ],
+  "linear_in_psi": false,
+  "corroboration_in_the_repository": [
+   "ptum_task1_scan.run_scan metadata: zero_seed_rows_are_exact_classical_invariant_controls = True",
+   "ptum_task1_scan.run_scan metadata: quantum_vacuum_seeded = False",
+   "PTUM_10_OF_10_ACCEPTANCE.md:1875 — the two zero-seed rows of the 50-row high-scale scan are classified 'insufficient oscillation data' (Q undefined), which is the numerical shadow of this theorem"
+  ],
+  "label": "ANALYTICALLY_DERIVED",
+  "consequence_for_P01": "the zero-seed primary arm (90 of 190 pre-registered rows) has no dynamics to discover: it can only confirm an identity. A positive row there would be a defect signal, not evidence"
+ },
+ "theory": {
+  "action": "S = ∫ d⁴x √(−g)[ M_Pl²R/2 − ½(∂Φ)² − ½(∂ψ)² − V_eff(Φ) − U_int(Φ,ψ) − ¼λ_ψψ⁴ ]",
+  "metric_signature": "(−,+,+,+)",
+  "friedmann": "H² = (ρ_Φ + ρ_ψ)/(3M_Pl²),  M_Pl = 2.435e18 GeV (reduced)",
+  "V_eff": "V_eff(Φ) = V₀(1 − exp(−λ_φΦ²/(2M_Pl²)))",
+  "U_int": "U_int = α m_ψ²Φ²ψ²/(2E_th²),  α ≡ (E_th/Φ_c)²",
+  "V_psi": "V_ψ(Φ,ψ) = ½m_eff²(Φ)ψ² + ¼λ_ψψ⁴,  m_eff²(Φ) = m_ψ²(αΦ²/E_th² − 1) = m_ψ²(Φ²/Φ_c² − 1)",
+  "Phi_eom": "Φ̈ + 3HΦ̇ + dV_eff/dΦ + (αm_ψ²/E_th²)Φψ² = 0",
+  "psi_eom": "ψ̈ + 3Hψ̇ + m_eff²(Φ)ψ + λ_ψψ³ = 0",
+  "source_files": {
+   "Φ EOM": "ptum_task1_simulation.background_equations (Phi_ddot line)",
+   "ψ EOM": "ptum_task1_simulation.background_equations (psi_ddot line)",
+   "V_eff": "ptum_task1_simulation.veff_phi",
+   "dV_eff/dΦ": "ptum_task1_simulation.dveff_dphi",
+   "m_eff²": "ptum_task1_simulation.meff_sq_psi",
+   "ρ_ψ, p_ψ": "ptum_task1_simulation.rho_psi / pressure_psi",
+   "minimum-subtracted potential": "ptum_task1_simulation.psi_excitation_potential",
+   "Q": "ptum_task1_simulation.compute_quartic_dominance",
+   "R_vir": "ptum_task1_simulation.compute_quartic_virial_ratio",
+   "classifier": "ptum_task1_simulation.classify_outcome",
+   "no-go": "ptum_gate7_nogo_audit.measure_quantum_seeded_excitation_eos",
+   "scan grid + zero-seed declaration": "ptum_task1_scan.build_scan_scenarios / run_scan"
+  },
+  "approximations_and_dropped_terms": [
+   "homogeneous truncation: no k-modes, no spatial gradients, no domain walls",
+   "classical: no quantum source term; the scan declares quantum_vacuum_seeded = False",
+   "no χ dark matter, no residual Φ energy, no Standard Model radiation, no fermions",
+   "no backreaction of ψ on the expansion beyond its own homogeneous ρ_ψ",
+   "tree level: no loop corrections, no running of λ_ψ or m_ψ",
+   "minimal coupling to curvature (ξ = 0); no Ricci-coupled Φ²ψ² operator",
+   "the Φ-ψ interaction is assigned once, to ρ_ψ (bookkeeping convention of the code)"
+  ],
+  "dimension_table": [
+   {
+    "symbol": "Φ, ψ",
+    "dimension": "mass",
+    "unit": "GeV",
+    "note": "canonical scalars"
+   },
+   {
+    "symbol": "Φ̇, ψ̇",
+    "dimension": "mass²",
+    "unit": "GeV²",
+    "note": "derivative wrt cosmic time"
+   },
+   {
+    "symbol": "V, V₀, V_eff",
+    "dimension": "mass⁴",
+    "unit": "GeV⁴",
+    "note": "potential energy density"
+   },
+   {
+    "symbol": "m_ψ, m_Φ, m_eff, μ",
+    "dimension": "mass",
+    "unit": "GeV",
+    "note": "μ² ≡ |m_eff²(0.99Φ_c)|"
+   },
+   {
+    "symbol": "λ_φ, λ_ψ",
+    "dimension": "0",
+    "unit": "—",
+    "note": "λ_φ enters V_eff with 1/M_Pl²"
+   },
+   {
+    "symbol": "α",
+    "dimension": "0",
+    "unit": "—",
+    "note": "α = (E_th/Φ_c)²"
+   },
+   {
+    "symbol": "E_th",
+    "dimension": "mass",
+    "unit": "GeV",
+    "note": "threshold scale"
+   },
+   {
+    "symbol": "H",
+    "dimension": "mass",
+    "unit": "GeV",
+    "note": "H² = ρ/3M_Pl²"
+   },
+   {
+    "symbol": "t, T, 1/ω",
+    "dimension": "mass⁻¹",
+    "unit": "GeV⁻¹ (reported in μ⁻¹)",
+    "note": "τ ≡ μt"
+   },
+   {
+    "symbol": "Q",
+    "dimension": "0",
+    "unit": "—",
+    "note": "λ_ψ cancels: Q = ⟨ψ⁴⟩/(ψ_min²⟨ψ²⟩)"
+   },
+   {
+    "symbol": "R_vir, w_exc",
+    "dimension": "0",
+    "unit": "—",
+    "note": "ratios of densities"
+   },
+   {
+    "symbol": "λ (growth rate)",
+    "dimension": "mass",
+    "unit": "GeV",
+    "note": "eigenvalue of the damped tachyon"
+   },
+   {
+    "symbol": "G (exponent)",
+    "dimension": "0",
+    "unit": "e-folds",
+    "note": "G = ∫λdt"
+   },
+   {
+    "symbol": "𝒜 = |ω̇|/ω²",
+    "dimension": "0",
+    "unit": "—",
+    "note": "adiabaticity; 𝒜 ≪ 1 = adiabatic"
+   },
+   {
+    "symbol": "ψ/ψ_min",
+    "dimension": "0",
+    "unit": "—",
+    "note": "the only dimensionless group that controls Q"
+   }
+  ]
+ },
+ "ladders_as_declared": {
+  "V0_GeV4": [
+   1e+55,
+   1e+58,
+   1e+61,
+   1e+63,
+   1e+64
+  ],
+  "lambda_psi": [
+   0.01,
+   0.1,
+   1.0
+  ],
+  "m_psi_GeV": [
+   100000000000.0,
+   10000000000000.0,
+   1000000000000000.0
+  ],
+  "phi_offset": [
+   0.01,
+   0.1
+  ],
+  "t_max_over_mu_inverse": 20.0,
+  "Phi_c_Mpl": 0.9862280831209068,
+  "lambda_phi": 0.02,
+  "E_th_GeV": 1e+16,
+  "M_Pl_GeV": 2.435e+18
+ }
+}

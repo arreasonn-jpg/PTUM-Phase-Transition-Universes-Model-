@@ -1,0 +1,27 @@
+{
+  "b_convention_not_quantum_proof": {
+    "q571_eta_signed_B": -2.4748e-11,
+    "statement": "Q57'nin B konvansiyonundaki sayisal aktarimi (eta_signed=-2.4748e-11) kuantum mod uretiminin KANITI DEGILDIR: o hesap ELLE konulan homojen bir klasik seed (psi_init=psi_0) uzerinde yapilmistir."
+  },
+  "conventions": {
+    "q571_primary": "Q57_TRANSFER_TERM_VERIFIED_UNDER_EFFECTIVE_MASS_SPLIT",
+    "q58_note": "A/B bolusturme konvansiyonlari TOPLAM T^{munu} korunumunu etkilemez (Q57.1: toplamlar <=5e-16 farkla ayni). Q58'in lineer modlari da toplam korunuma tabidir; bolusturme secimi yalnizca kaynak terimlerin gorunumunu degistirir."
+  },
+  "distinct_questions": {
+    "homogeneous_transfer": "Q57/Q57.1: homojen klasik alanlarin enerji aktarimi (rho_psi uzerinden, A/B bolusturmesi).",
+    "linear_modes": "Q58: psi=0 etrafindaki lineer modlarin buyumesi ve (kosullu) parcacik uretimi.",
+    "why_distinct": "Modlarin enerjisi <T^{munu}> icinde kuantum katkisidir ve renormalizasyon gerektirir; homojen aktarim ise klasik arka plan enerjisidir. Ikisi ayni nicelik DEGILDIR."
+  },
+  "files_modified": false,
+  "psi_zero_invariance": {
+    "q571_all_sources_zero_at_psi_zero": true,
+    "q571_statement": "main.tex:720 (zero-field exact solution)",
+    "q58_statement": "psi=0 homojen klasik alt-manifold DEGISMEZ kalir; ancak bu, kuantum/lineer modlarin sifir olmasini GEREKTIRMEZ. psi=0 arka plani, modlar icin bir 'vakum' degil bir ARKA PLANDIR."
+  },
+  "qfa": {
+    "q571_verdict": "QFA_RESULT_UNCHANGED",
+    "q58_statement": "Q58 QFA sonucunu DEGISTIRMEZ; degistirmeyi gerektiren bir bulgu da yoktur. QFA_RESULT_UNCHANGED korunur."
+  },
+  "schema": "ptum.q58/v1.0",
+  "title": "Q57.1 ile tutarlilik (yalnizca referans; dosyalar degistirilmedi)"
+}

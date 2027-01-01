@@ -1,0 +1,39 @@
+{
+ "generated_utc": "2026-12-29T16:12:24Z",
+ "next_question": "Q51-PSI-DIM5-ONE-LOOP-PREREQUISITES",
+ "numeric_assignments": 0,
+ "read_only_prior_packages": true,
+ "schema": "ptum.q50.1/v1.0",
+ "sections": {
+  "absence_all_zero": true,
+  "anchors": 16,
+  "checks": 14,
+  "checks_passed": true,
+  "claims": 26,
+  "cp_branch_A": [
+   6,
+   3
+  ],
+  "cp_branch_B": [
+   3,
+   6
+  ],
+  "dim5_candidates": 13,
+  "dim7": 2,
+  "engineering_maturity_pct": 96.0,
+  "eom_reduced": 9,
+  "ibp_reduced": 12,
+  "independent_basis": 9,
+  "off_shell": 13,
+  "physics_completion_pct": 0.0,
+  "provenance": "TAM DOGRULANDI",
+  "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+  "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+  "q49_verdict": "SYMBOLIC_STRUCTURE_ONLY",
+  "q50_verdict": "COMPLETE_BOSONIC_DIM5_BASIS",
+  "q50_verdict_updated": false,
+  "rejected": 2,
+  "verdict": "Q50_BASIS_CORRECTED"
+ },
+ "title": "Q50.1 - gauge-invariant basis correction"
+}

@@ -1,0 +1,141 @@
+{
+ "branch": "arena/df1d29e2-ptum-phase-transition-universe",
+ "ci_durumu": null,
+ "dirty_files": 0,
+ "gate_matrisi": [
+  {
+   "gate": 1,
+   "scope": "classical tree-level EFT",
+   "status": "MET",
+   "title": "Complete action and conventions"
+  },
+  {
+   "gate": 2,
+   "scope": null,
+   "status": "PARTIAL",
+   "title": "Inflation-to-waterfall connection"
+  },
+  {
+   "gate": 3,
+   "scope": null,
+   "status": "PARTIAL",
+   "title": "Hilbert tensors and conservation"
+  },
+  {
+   "gate": 4,
+   "scope": "the homogeneous two-field post-threshold background domain",
+   "status": "MET",
+   "title": "Background numerical solution"
+  },
+  {
+   "gate": 5,
+   "scope": null,
+   "status": "NOT MET",
+   "title": "Waterfall/tachyonic dynamics"
+  },
+  {
+   "gate": 6,
+   "scope": null,
+   "status": "NOT MET",
+   "title": "Resonance and relic abundance"
+  },
+  {
+   "gate": 7,
+   "scope": null,
+   "status": "NOT MET",
+   "title": "Proxy-fluid realization"
+  },
+  {
+   "gate": 8,
+   "scope": null,
+   "status": "PARTIAL",
+   "title": "Reheating and entropy"
+  },
+  {
+   "gate": 9,
+   "scope": null,
+   "status": "NOT MET",
+   "title": "Observational reproducibility"
+  },
+  {
+   "gate": 10,
+   "scope": null,
+   "status": "PARTIAL",
+   "title": "Software and manuscript reproducibility"
+  }
+ ],
+ "git_head": "90c5873315660d952dde06bb1c707d575f25f10f",
+ "kanonik_kaynak_karari": "main.tex (bu HEAD) kanonik bilimsel kaynaktir. main.pdf bir derleme ciktisidir; bilimsel kaynak olarak KULLANILMAZ. Onceki Q paketleri SALT OKUNUR kanit olarak okunur.",
+ "main_pdf_is_build_artifact": true,
+ "main_pdf_sha256": "dff3bfb0141518e782514b71f53c2675851762e546c1fc82bab0d2bb64dd5ff3",
+ "main_tex_bytes": 288597,
+ "main_tex_lines": 6319,
+ "main_tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+ "manifest_denetimi": [
+  {
+   "eksik": 0,
+   "ok": 28,
+   "paket": "v2.7.27_q58_linear_psi_perturbation_stability",
+   "uyusmazlik": 0
+  },
+  {
+   "eksik": 0,
+   "ok": 35,
+   "paket": "v2.7.28_q59_tachyonic_growth_nonlinear_onset",
+   "uyusmazlik": 0
+  },
+  {
+   "eksik": 0,
+   "ok": 25,
+   "paket": "v2.7.29_q60_quantum_state_stress_energy_closure",
+   "uyusmazlik": 0
+  },
+  {
+   "eksik": 0,
+   "ok": 23,
+   "paket": "v2.7.30_q61_quantum_renormalization_backreaction_campaign",
+   "uyusmazlik": 0
+  },
+  {
+   "eksik": 0,
+   "ok": 32,
+   "paket": "v2.7.31_q62_covariant_hadamard_uv_closure",
+   "uyusmazlik": 0
+  },
+  {
+   "eksik": 0,
+   "ok": 36,
+   "paket": "v2.7.32_q63_renormalization_conditions_semiclassical_closure",
+   "uyusmazlik": 0
+  },
+  {
+   "eksik": 0,
+   "ok": 35,
+   "paket": "v2.7.33_q64_psi_rg_scale_independence",
+   "uyusmazlik": 0
+  },
+  {
+   "eksik": 0,
+   "ok": 35,
+   "paket": "v2.7.34_q65_mixed_rg_semiclassical_closure",
+   "uyusmazlik": 0
+  },
+  {
+   "eksik": 0,
+   "ok": 28,
+   "paket": "v2.7.35_q66_hadamard_stress_energy_closure",
+   "uyusmazlik": 0
+  }
+ ],
+ "manifest_ozet": {
+  "eksik": 0,
+  "ok": 277,
+  "paket": 9,
+  "uyusmazlik": 0
+ },
+ "schema": "ptum.q67/v1.0",
+ "test_envanteri": {
+  "dosya": 88,
+  "fonksiyon": 2519
+ }
+}

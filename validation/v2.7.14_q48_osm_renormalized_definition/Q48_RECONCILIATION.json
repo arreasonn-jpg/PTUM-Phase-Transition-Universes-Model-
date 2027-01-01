@@ -1,0 +1,79 @@
+{
+ "generated_utc": "2026-12-29T14:35:17Z",
+ "invariants_unchanged": {
+  "claims_prior": {
+   "o45": 45,
+   "o46": 25,
+   "o47": 23,
+   "q47": 24
+  },
+  "gate_status": {
+   "Gate 5": "NOT MET",
+   "Gate 6": "NOT MET",
+   "Gate 8": "PARTIAL",
+   "Gate 9": "NOT MET"
+  },
+  "p01": "NOT STARTED",
+  "pr_state": {
+   "#36": "OPEN",
+   "#37": "DRAFT"
+  },
+  "stage_5": "CLOSED"
+ },
+ "levels_summary": {
+  "A": "TAMAM",
+  "B": "EKSIK",
+  "C": "TANIMSIZ"
+ },
+ "no_physics_claim": "Q48 yeni bir fiziksel sonuc uretmez; yalnizca tanim/eksik-girdi analizi yapar.",
+ "progression": {
+  "FORMAL_OPERATOR_DEFINED": {
+   "achieved": true,
+   "level": "A",
+   "note": "Q48'de elde edildi"
+  },
+  "OPERATOR_NOT_PHYSICALLY_SPECIFIED": {
+   "achieved": true,
+   "level": "B/C",
+   "note": "Q47 etiketi; DEGISMEDI"
+  },
+  "PHYSICAL_EXPECTATION_UNDEFINED": {
+   "achieved": true,
+   "level": "C",
+   "note": "ek olarak dogrudur (Level C tanimsiz)"
+  },
+  "RENORMALIZATION_INCOMPLETE": {
+   "achieved": true,
+   "level": "B",
+   "note": "Q48'nin nihai etiketi"
+  },
+  "RENORMALIZED_OPERATOR_DEFINED": {
+   "achieved": false,
+   "level": "B",
+   "why": "Z_O/Z_Oi/gamma_O/sema/mu yok"
+  }
+ },
+ "purpose": "Q47 kararinin Q48 kanitlari karsisinda yeniden degerlendirilmesi",
+ "q47_change_condition": "Ancak Level B (renormalize operator) ve Level C (fiziksel beklenti) tamamlanirsa degistirilir; Q48 bunlari tamamlamamistir.",
+ "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+ "q47_verdict_changed": false,
+ "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+ "q48_verdict_options": [
+  "FORMAL_OPERATOR_DEFINED",
+  "RENORMALIZED_OPERATOR_DEFINED",
+  "RENORMALIZATION_INCOMPLETE",
+  "PHYSICAL_EXPECTATION_UNDEFINED",
+  "OPERATOR_NOT_PHYSICALLY_SPECIFIED"
+ ],
+ "q48_verdict_reason": "Level A tamamlandi (formal operator tanimi kaynakta tamdir ve bu pakette yeniden olusturuldu). Level B EKSIK: Z_O, Z_Oi, gamma_O, sema ve mu O_SM icin tanimli degil; karisim hesabi yok. Level C TANIMSIZ: kuantum durumu, termal/Higgs gecmisi ve renormalize beklenti degeri yok. Bu nedenle operator RENORMALIZE edilmis bicimde TANIMLI DEGILDIR.",
+ "s1_status": "S1 hala baslatilamaz: kaynak ne tanimli (Level B eksik) ne de hesaplanabilir (Level C tanimsiz). O4.6'nin SUSPENDED_PENDING_PREREQUISITE durumu DEGISMEZ.",
+ "schema": "ptum.q48/v1.0",
+ "why_not_downgrade_to_formal_only": "Level A tamam olsa da operator fiziksel olarak hala tanimlanmamistir; bu nedenle yalnizca FORMAL_OPERATOR_DEFINED demek eksik kalir.",
+ "why_not_upgrade": [
+  "Z_O ve Z_Oi icin hicbir hesaplama metinde yok",
+  "anormal boyut gamma_O yok",
+  "O_SM icin sema ve mu beyani yok",
+  "EOM-redundant operatorler sistematik olarak belirlenmemis",
+  "kuantum durumu ve termal gecmis tanimli degil"
+ ]
+}

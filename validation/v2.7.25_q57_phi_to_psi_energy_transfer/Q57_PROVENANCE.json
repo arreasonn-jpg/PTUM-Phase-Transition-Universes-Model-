@@ -1,0 +1,159 @@
+{
+ "actions_infrastructure": {
+  "note": "altyapinin calismasi bu paketin testlerinin gectigi anlamina GELMEZ; workflow sonucu ayri raporlanir",
+  "status": "CALISIYOR"
+ },
+ "module": "S0 provenance",
+ "no_overwrite_of_raw_evidence": true,
+ "prior_packages": [
+  {
+   "manifest": "validation/v2.7.13_q47_cf_provenance/Q47_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n": 19
+  },
+  {
+   "manifest": "validation/v2.7.14_q48_osm_renormalized_definition/Q48_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n": 24
+  },
+  {
+   "manifest": "validation/v2.7.15_q49_one_loop_operator_renormalization/Q49_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n": 26
+  },
+  {
+   "manifest": "validation/v2.7.16_q50_psi_dim5_bosonic_basis/Q50_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n": 23
+  },
+  {
+   "manifest": "validation/v2.7.17_q501_gauge_invariant_basis_correction/Q50_1_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n": 21
+  },
+  {
+   "manifest": "validation/v2.7.18_q51_combined_dim5_basis_prerequisites/Q51_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n": 27
+  },
+  {
+   "manifest": "validation/v2.7.19_q52_cross_sector_mixing_feasibility/Q52_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n": 25
+  },
+  {
+   "manifest": "validation/v2.7.20_q53_explicit_one_loop_amplitude/Q53_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n": 29
+  },
+  {
+   "manifest": "validation/v2.7.21_q54_independent_one_loop_reproduction/Q54_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n": 32
+  },
+  {
+   "manifest": "validation/v2.7.22_q55_renormalization_closure/Q55_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n": 28
+  },
+  {
+   "manifest": "validation/v2.7.24_quartic_regime_feasibility_audit/QFA_SHA256_MANIFEST.txt",
+   "mismatches": [],
+   "n": 29
+  }
+ ],
+ "prior_packages_mismatched": [],
+ "prior_packages_verified": 11,
+ "pull_requests": {
+  "declared": {
+   "merge": "NONE",
+   "pr36": "OPEN",
+   "pr37": "DRAFT"
+  },
+  "pr36": {
+   "isDraft": false,
+   "number": 36,
+   "state": "OPEN",
+   "title": "Gate-5 Stage-3 executed (45/45) + Stage-2 regeneration verified equivalent"
+  },
+  "pr37": {
+   "isDraft": true,
+   "number": 37,
+   "state": "OPEN",
+   "title": "Q47-Q55 + QFA quartic regime audit (DRAFT, no merge)"
+  }
+ },
+ "qfa": {
+  "commit": "14ada3e172adb7232fd0a36a28f430273620a527",
+  "decision_primary": null,
+  "decision_secondary": null,
+  "manifest_verified": true,
+  "package": "validation/v2.7.24_quartic_regime_feasibility_audit"
+ },
+ "quartic_evidence_inventory": [
+  {
+   "exists": true,
+   "file": "main.tex",
+   "sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+  },
+  {
+   "exists": true,
+   "file": "ptum_task1_simulation.py",
+   "sha256": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9"
+  },
+  {
+   "exists": true,
+   "file": "ptum_task1_scan.py",
+   "sha256": "93e892bd3a5743754a2b53088c8b5231ae103ae78f41e2bb5ba0e785d150b4af"
+  },
+  {
+   "exists": true,
+   "file": "ptum_inflation_background.py",
+   "sha256": "ba5cd14a9b9fe945905961928dfa1d4dee4fd9fc1ef86bfa6070860d075e8b56"
+  },
+  {
+   "exists": true,
+   "file": "TASK1_FINDINGS_SUMMARY.md",
+   "sha256": "4ac8f33ad512dda5f57e716027708aec465b4abec4bb7b88a35e38907b0d803e"
+  },
+  {
+   "exists": true,
+   "file": "TASK1_TACHYONIC_QUARTIC_RESEARCH_PLAN.md",
+   "sha256": "c84883ef35212af970dc92a5049cc55635e16aa6ea2263e2d8b88a064b6f1a8d"
+  },
+  {
+   "exists": true,
+   "file": "PTUM_CLAIM_BOUNDARY.md",
+   "sha256": "bcf7cdb21e368388b79130314b803b2a6d7830db9f2e22aff83ce075f69cdccc"
+  },
+  {
+   "exists": true,
+   "file": "PTUM_SCIENTIFIC_CORRECTIONS_2026-11-13.md",
+   "sha256": "4ae7441a274e999385c33f3afe7444b03fbc98ae81defbad987be77662e312db"
+  },
+  {
+   "exists": true,
+   "file": "PTUM_THEORETICAL_INVENTORY_REPORT.md",
+   "sha256": "ee21db3806f59d32a2d0a2b347ac8e1f44ef29ce2d97fb3dda63422cd957339a"
+  },
+  {
+   "exists": true,
+   "file": "audit/ptum_work_package_verification.py",
+   "sha256": "d7b0fffd5ed7c8d7c7b7acb1632fc216128dae9b3a9532b7a22b4d42e3b9c323"
+  }
+ ],
+ "repository": {
+  "branch": "arena/df1d29e2-ptum-phase-transition-universe",
+  "head_at_generation": "fd0ba368e6b43924a2445336826bb18911d3df90",
+  "tree_at_generation": "4497de910e3855b96592f36e7630bdd1cc54d066",
+  "worktree_note": "uretim aninda yalnizca bu paketin yeni dosyalari ve test dosyasi",
+  "worktree_status_lines": 2
+ },
+ "schema": "ptum.q57/v1.0",
+ "test_file": {
+  "exists": true,
+  "path": "tests/test_ptum_q57_phi_to_psi_energy_transfer.py",
+  "sha256": "4531a2ffb435b3bb27d371f9276e87e85d116cd09f78d818d29e77088f0620d3"
+ },
+ "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}

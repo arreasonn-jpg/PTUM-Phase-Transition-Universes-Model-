@@ -1,0 +1,273 @@
+{
+ "constant_coefficient_systems": [
+  {
+   "label": "const_positive_underdamped",
+   "H": 3.0,
+   "m2": 4.0,
+   "T": 1.0,
+   "note": "synthetic: analytically prescribed coefficients, not PTUM physics and not evidence for it",
+   "max_relative_error_vs_analytic": 1.2359962582686555e-15,
+   "ok": true,
+   "analytic_exponent": -0.41236039075593317,
+   "gamma_formula_times_T": 0.0,
+   "log_norm_bound": 0.0,
+   "bound_not_violated": true
+  },
+  {
+   "label": "const_positive_overdamped",
+   "H": 3.0,
+   "m2": 1.0,
+   "T": 1.0,
+   "note": "synthetic: analytically prescribed coefficients, not PTUM physics and not evidence for it",
+   "max_relative_error_vs_analytic": 1.570342077616903e-15,
+   "ok": true,
+   "analytic_exponent": -0.09977868232603382,
+   "gamma_formula_times_T": 0.0,
+   "log_norm_bound": 0.0,
+   "bound_not_violated": true
+  },
+  {
+   "label": "const_negative_mass",
+   "H": 1.0,
+   "m2": -4.0,
+   "T": 2.0,
+   "note": "synthetic: analytically prescribed coefficients, not PTUM physics and not evidence for it",
+   "max_relative_error_vs_analytic": 2.5334994764471333e-15,
+   "ok": true,
+   "analytic_exponent": 1.7768677986038202,
+   "gamma_formula_times_T": 2.0,
+   "log_norm_bound": 2.0,
+   "bound_not_violated": true
+  },
+  {
+   "label": "const_negative_mass_no_damping",
+   "H": 0.0,
+   "m2": -4.0,
+   "T": 2.0,
+   "note": "synthetic: analytically prescribed coefficients, not PTUM physics and not evidence for it",
+   "max_relative_error_vs_analytic": 1.4860729184080828e-15,
+   "ok": true,
+   "analytic_exponent": 3.3071882258129506,
+   "gamma_formula_times_T": 4.0,
+   "log_norm_bound": 4.0,
+   "bound_not_violated": true
+  }
+ ],
+ "all_analytic_checks_ok": true,
+ "all_bounds_hold": true,
+ "damping_suppression_scan": {
+  "rows": [
+   {
+    "H_over_kappa": 0.0,
+    "G_analytic": 1.3250027473578645,
+    "G_damping_free": 2.0,
+    "ratio_to_damping_free": 0.6625013736789322,
+    "gamma_formula": 2.0,
+    "bound_not_violated": true
+   },
+   {
+    "H_over_kappa": 0.25,
+    "G_analytic": 1.0004691449153202,
+    "G_damping_free": 2.0,
+    "ratio_to_damping_free": 0.5002345724576601,
+    "gamma_formula": 1.3860009363293828,
+    "bound_not_violated": true
+   },
+   {
+    "H_over_kappa": 0.5,
+    "G_analytic": 0.7785395182789876,
+    "G_damping_free": 2.0,
+    "ratio_to_damping_free": 0.3892697591394938,
+    "gamma_formula": 1.0,
+    "bound_not_violated": true
+   },
+   {
+    "H_over_kappa": 1.0,
+    "G_analytic": 0.5179074978792182,
+    "G_damping_free": 2.0,
+    "ratio_to_damping_free": 0.2589537489396091,
+    "gamma_formula": 0.6055512754639892,
+    "bound_not_violated": true
+   },
+   {
+    "H_over_kappa": 2.0,
+    "G_analytic": 0.29856213705502316,
+    "G_damping_free": 2.0,
+    "ratio_to_damping_free": 0.14928106852751158,
+    "gamma_formula": 0.32455532033675866,
+    "bound_not_violated": true
+   },
+   {
+    "H_over_kappa": 5.0,
+    "G_analytic": 0.128350253828781,
+    "G_damping_free": 2.0,
+    "ratio_to_damping_free": 0.0641751269143905,
+    "gamma_formula": 0.13274595042155593,
+    "bound_not_violated": true
+   },
+   {
+    "H_over_kappa": 20.0,
+    "G_analytic": 0.03304649418095369,
+    "G_damping_free": 2.0,
+    "ratio_to_damping_free": 0.016523247090476846,
+    "gamma_formula": 0.033324079214537526,
+    "bound_not_violated": true
+   }
+  ],
+  "monotone_suppression_with_H": true,
+  "note": "synthetic: analytically prescribed coefficients, not PTUM physics and not evidence for it",
+  "conclusion": "Hubble damping reduces the exponent monotonically but never to zero: for every finite H the growth rate is gamma > 0, so damping alone suppresses growth only in the sense that gamma T falls below the requirement"
+ },
+ "periodic_with_damping": [
+  {
+   "label": "periodic_mass_with_damping",
+   "note": "synthetic: analytically prescribed coefficients, not PTUM physics and not evidence for it",
+   "H": 0.0,
+   "m0_sq": 1.0,
+   "eps": 0.2,
+   "omega": 2.0,
+   "periods": 40,
+   "G_state_expm": 6.273107342338704,
+   "G_state_dop853": 6.275638434068285,
+   "routes_agree": true,
+   "G_amplitude": 5.579838660037549,
+   "log_norm_bound": 8.322354875372817,
+   "bound_not_violated": true,
+   "adiabatic_estimate": 0.0,
+   "leading_order_mathieu_estimate": 6.283185307179586,
+   "leading_order_relative_error": 0.001603957920732798,
+   "damping_over_pumping": 0.0,
+   "verdict": "parametric growth can exceed the adiabatic estimate when a resonance is hit; the adiabatic integral is then a lower estimate, not a bound"
+  },
+  {
+   "label": "periodic_mass_with_damping",
+   "note": "synthetic: analytically prescribed coefficients, not PTUM physics and not evidence for it",
+   "H": 0.3,
+   "m0_sq": 1.0,
+   "eps": 0.2,
+   "omega": 2.0,
+   "periods": 40,
+   "G_state_expm": -55.7889508262182,
+   "G_state_dop853": -55.788020092777685,
+   "routes_agree": true,
+   "G_amplitude": -56.30607900082235,
+   "log_norm_bound": 0.8407119524560026,
+   "bound_not_violated": true,
+   "adiabatic_estimate": 0.0,
+   "leading_order_mathieu_estimate": 6.283185307179586,
+   "leading_order_relative_error": 9.879087293903305,
+   "damping_over_pumping": 8.999999999999998,
+   "verdict": "parametric growth can exceed the adiabatic estimate when a resonance is hit; the adiabatic integral is then a lower estimate, not a bound"
+  },
+  {
+   "label": "periodic_mass_with_damping",
+   "note": "synthetic: analytically prescribed coefficients, not PTUM physics and not evidence for it",
+   "H": 0.3,
+   "m0_sq": 1.0,
+   "eps": 0.05,
+   "omega": 2.0,
+   "periods": 40,
+   "G_state_expm": -56.155594981837204,
+   "G_state_dop853": -56.155607889167115,
+   "routes_agree": true,
+   "G_amplitude": -57.67560435978622,
+   "log_norm_bound": 0.15750079245172235,
+   "bound_not_violated": true,
+   "adiabatic_estimate": 0.0,
+   "leading_order_mathieu_estimate": 1.5707963267948966,
+   "leading_order_relative_error": 36.749762094503296,
+   "damping_over_pumping": 35.99999999999999,
+   "verdict": "parametric growth can exceed the adiabatic estimate when a resonance is hit; the adiabatic integral is then a lower estimate, not a bound"
+  }
+ ],
+ "slowly_varying": {
+  "rows": [
+   {
+    "s": 0.002,
+    "eps_adiabatic": 0.008,
+    "G_numeric_state_norm": 2.416764535534003,
+    "G_adiabatic_integral": 2.415844069423076,
+    "absolute_error": 0.0009204661109269985,
+    "relative_error": 0.00038086710450822397,
+    "bound_holds": true
+   },
+   {
+    "s": 0.01,
+    "eps_adiabatic": 0.04,
+    "G_numeric_state_norm": 2.408800985703737,
+    "G_adiabatic_integral": 2.408422415237532,
+    "absolute_error": 0.0003785704662049305,
+    "relative_error": 0.00015716137134273476,
+    "bound_holds": true
+   },
+   {
+    "s": 0.05,
+    "eps_adiabatic": 0.2,
+    "G_numeric_state_norm": 2.375131273696808,
+    "G_adiabatic_integral": 2.3750149363054014,
+    "absolute_error": 0.00011633739140659571,
+    "relative_error": 4.898145744404294e-05,
+    "bound_holds": true
+   },
+   {
+    "s": 0.2,
+    "eps_adiabatic": 0.8,
+    "G_numeric_state_norm": 2.287666488342637,
+    "G_adiabatic_integral": 2.286727894790764,
+    "absolute_error": 0.0009385935518730903,
+    "relative_error": 0.00041028425981493494,
+    "bound_holds": true
+   },
+   {
+    "s": 0.5,
+    "eps_adiabatic": 2.0,
+    "G_numeric_state_norm": 2.223161653461823,
+    "G_adiabatic_integral": 2.191572851889237,
+    "absolute_error": 0.031588801572586256,
+    "relative_error": 0.01420895395681073,
+    "bound_holds": true
+   },
+   {
+    "s": 1.0,
+    "eps_adiabatic": 4.0,
+    "G_numeric_state_norm": 2.1617002909426355,
+    "G_adiabatic_integral": 2.1151553377600707,
+    "absolute_error": 0.0465449531825648,
+    "relative_error": 0.021531640337740025,
+    "bound_holds": true
+   },
+   {
+    "s": 2.0,
+    "eps_adiabatic": 8.0,
+    "G_numeric_state_norm": 2.114496168102381,
+    "G_adiabatic_integral": 2.0484126930396194,
+    "absolute_error": 0.06608347506276147,
+    "relative_error": 0.03125258681460131,
+    "bound_holds": true
+   }
+  ],
+  "note": "synthetic: analytically prescribed coefficients, not PTUM physics and not evidence for it",
+  "adiabatic_accurate_for_eps_below_0.8": true,
+  "adiabatic_breaks_for_eps_above_2": true,
+  "reading": "the error is not monotone in s: it stays below 1e-3 for eps <= 0.8, reaches a minimum near eps = 0.2 and grows to 1e-2 - 3e-2 for eps >= 2. The crossover is at eps of order one, which is where the local-Floquet reading stops being admissible. No convergence order is claimed, and the bounds hold in every case.",
+  "ok": true
+ },
+ "slowly_varying_ok": true,
+ "nonperiodic_quench": {
+  "label": "quench_nonperiodic",
+  "note": "synthetic: analytically prescribed coefficients, not PTUM physics and not evidence for it",
+  "kappa": 1.0,
+  "m1_sq": 1.0,
+  "H": 0.3,
+  "T": 4.0,
+  "relative_error_step_product_vs_exact": 1.4998585832029046e-12,
+  "ok": true,
+  "G_amplitude_exact": 0.02228552375281453,
+  "m2_negative_fraction": 0.49987503124218946,
+  "log_norm_bound": 1.3015323008896116,
+  "bound_not_violated": true,
+  "note_on_duty": "a bound that only uses the tachyonic half of the window predicts about twice the growth that actually occurs: the positive-mass half cannot be counted"
+ },
+ "note": "synthetic: analytically prescribed coefficients, not PTUM physics and not evidence for it",
+ "methods": "constant-coefficient systems: closed-form solution vs adaptive integration; periodic systems: matrix-exponential product vs adaptive matrix ODE (two independent numeric routes) plus the Grönwall bound; slow variation: numeric vs the adiabatic integral with the error measured against the adiabatic parameter; quench: step product vs an exact product of two matrix exponentials"
+}

@@ -1,0 +1,100 @@
+{
+ "basis_size_in_scope": 11,
+ "frozen_decisions": {
+  "gate_5": "NOT MET",
+  "gate_6": "NOT MET",
+  "gate_8": "PARTIAL",
+  "gate_9": "NOT MET",
+  "p01": "NOT STARTED",
+  "pr_36": "OPEN",
+  "pr_37": "DRAFT",
+  "q47_verdict": "OPERATOR_NOT_PHYSICALLY_SPECIFIED",
+  "q48_verdict": "RENORMALIZATION_INCOMPLETE",
+  "q49_verdict": "SYMBOLIC_STRUCTURE_ONLY",
+  "s1": "SUSPENDED_PENDING_PREREQUISITE",
+  "stage_5": "CLOSED"
+ },
+ "gate_status": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "generated_utc": "2026-12-29T15:49:04Z",
+ "no_invented_coefficient": true,
+ "no_new_operator_added_to_lagrangian": true,
+ "no_new_parameter_added": true,
+ "no_new_physics": true,
+ "no_new_source_term_added": true,
+ "no_ode_solution": true,
+ "no_parameter_scan": true,
+ "no_simulation": true,
+ "numeric_assignment_audit": {
+  "C_f": {
+   "assigned": false
+  },
+  "E_th": {
+   "assigned": false
+  },
+  "Lambda": {
+   "assigned": false
+  },
+  "Y_f": {
+   "assigned": false
+  },
+  "alpha": {
+   "assigned": false
+  },
+  "c_i (Q50 operator katsayilari)": {
+   "assigned": false
+  },
+  "g": {
+   "assigned": false
+  },
+  "g'": {
+   "assigned": false
+  },
+  "g_psiH": {
+   "assigned": false
+  },
+  "g_s": {
+   "assigned": false
+  },
+  "lambda_H": {
+   "assigned": false
+  },
+  "lambda_psi": {
+   "assigned": false
+  },
+  "m_psi": {
+   "assigned": false
+  },
+  "mu_H": {
+   "assigned": false
+  }
+ },
+ "numeric_assignments": 0,
+ "p01": "NOT STARTED",
+ "p01_v1_1_opened": false,
+ "pr_state_declared": {
+  "#36": "OPEN",
+  "#37": "DRAFT"
+ },
+ "prior_claim_counts": {
+  "o45": 45,
+  "o46": 25,
+  "o47": 23,
+  "q47": 24,
+  "q48": 26,
+  "q49": 28
+ },
+ "prior_claim_counts_modified": false,
+ "q47_verdict_changed": false,
+ "q48_verdict_updated": false,
+ "q49_verdict_updated": false,
+ "s1_status": "SUSPENDED_PENDING_PREREQUISITE",
+ "schema": "ptum.q50/v1.0",
+ "stage_5": "CLOSED",
+ "statement": "Operator uzayi kapatildi; Lagrangian'a HICBIR operator eklenmedi ve hicbir katsayi atamasi yapilmadi.",
+ "verdict": "COMPLETE_BOSONIC_DIM5_BASIS"
+}

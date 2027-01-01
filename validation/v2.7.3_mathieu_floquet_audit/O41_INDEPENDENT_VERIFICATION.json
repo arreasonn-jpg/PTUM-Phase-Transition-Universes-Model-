@@ -1,0 +1,358 @@
+{
+ "routes": {
+  "A_virial_theorem": "the O4 derivation: multiply the EOM by ψ and average over a period",
+  "B_exact_elliptic": "pure-quartic cn solution + elliptic integrals; scale invariance gives w = 1/3",
+  "C_jacobian": "differentiate the real 4-D right-hand side; the ψ-block reproduces the operator",
+  "D_monodromy": "Floquet multipliers from the fundamental matrix over one period",
+  "E_numeric_orbit": "integrate a synthetic mixed-potential orbit and measure R, w directly",
+  "F_published": "re-read published per-row measurements"
+ },
+ "which_are_genuinely_independent": {
+  "B": "yes for the pure quartic limit only (it says nothing at finite Q)",
+  "C": "yes for the linear operator (a different mathematical operation from symbol pushing)",
+  "D": "yes for the growth rate (Floquet theory, not the characteristic polynomial)",
+  "E": "no as a derivation; yes as a numerical verification",
+  "F": "yes as an external measurement"
+ },
+ "pure_quartic_elliptic": {
+  "solution": "ψ = A cn(Ωt, 1/2), Ω = A√λ_ψ, exact for V = ¼λ_ψψ⁴",
+  "equation_residual_max": 8.118505867571457e-16,
+  "integration_rule": "periodic trapezoid over exactly one period 4K(m)/Ω",
+  "K_avg": 0.16666666666666666,
+  "V4_avg": 0.08333333333333336,
+  "R_vir": 0.9999999999999997,
+  "R_predicted": 1.0,
+  "w_exc": 0.3333333333333332,
+  "w_predicted": 0.3333333333333333,
+  "route": "exact elliptic solution; scale invariance gives w = 1/3 and ⟨ψ̇²⟩ = λ_ψ⟨ψ⁴⟩ without the virial theorem",
+  "agreement": {
+   "R": 3.3306690738754696e-16,
+   "w": 1.1102230246251565e-16
+  },
+  "label": "ANALYTICALLY_DERIVED"
+ },
+ "numeric_orbit": {
+  "equation": "ψ̈ = −m_eff²ψ − λ_ψψ³ with m_eff² = −1, λ_ψ = 1 (dimensionless synthetic orbit)",
+  "averaging_window": "between two turning points separated by an even number of half-cycles, so the boundary term [ψψ̇] in the virial identity vanishes at both ends; integrals by trapezoid on 20001 samples",
+  "note": "this verifies the identities *numerically* on a solution found without using them. It is not an independent derivation: the identities are the virial theorem and the orbit obeys it. Its purpose is to pin down which of the two w conventions the code uses",
+  "rows": [
+   {
+    "amplitude": 0.5,
+    "n_half_cycles_used": 8,
+    "window": [
+     577.490520747283,
+     598.1151822025372
+    ],
+    "Q_measured": 1.156758346775213,
+    "y_psi2_over_psi_min2": 0.8259002941269867,
+    "R_measured": 0.13551520696800975,
+    "R_identity": 0.13551520696800734,
+    "R_abs_error": 2.4147350785597155e-15,
+    "w_raw_measured": -2.1836961344738737,
+    "w_raw_identity": -2.18369613447384,
+    "w_raw_abs_error": 3.375077994860476e-14,
+    "w_shifted_measured": -0.07934745095931667,
+    "w_shifted_predicted": -0.07934745095932551,
+    "w_shifted_abs_error": 8.840150833577809e-15,
+    "shift_induced_error_vs_w_raw_identity": 2.104348683514523
+   },
+   {
+    "amplitude": 1.0,
+    "status": "TOO_FEW_TURNING_POINTS",
+    "n_roots": 0
+   },
+   {
+    "amplitude": 2.0,
+    "n_half_cycles_used": 8,
+    "window": [
+     581.0243617373114,
+     599.7670830836935
+    ],
+    "Q_measured": 2.8751552507845406,
+    "y_psi2_over_psi_min2": 1.7295555579190194,
+    "R_measured": 0.6521926947328507,
+    "R_identity": 0.6521926947328736,
+    "R_abs_error": 2.2870594307278225e-14,
+    "w_raw_measured": 0.6215925929883919,
+    "w_raw_identity": 0.6215925929884027,
+    "w_raw_abs_error": 1.0880185641326534e-14,
+    "w_shifted_measured": 0.44141563821084395,
+    "w_shifted_predicted": 0.44141563821085816,
+    "w_shifted_abs_error": 1.4210854715202004e-14,
+    "shift_induced_error_vs_w_raw_identity": 0.1801769547775588
+   },
+   {
+    "amplitude": 3.0,
+    "n_half_cycles_used": 8,
+    "window": [
+     589.1553910789471,
+     599.9655817409623
+    ],
+    "Q_measured": 6.532547445944577,
+    "y_psi2_over_psi_min2": 4.039071972208345,
+    "R_measured": 0.8469203617310295,
+    "R_identity": 0.8469203617310422,
+    "R_abs_error": 1.27675647831893e-14,
+    "w_raw_measured": 0.4188163380371337,
+    "w_raw_identity": 0.41881633803713986,
+    "w_raw_abs_error": 6.161737786669619e-15,
+    "w_shifted_measured": 0.396647332755052,
+    "w_shifted_predicted": 0.39664733275505826,
+    "w_shifted_abs_error": 6.2727600891321345e-15,
+    "shift_induced_error_vs_w_raw_identity": 0.022169005282087872
+   },
+   {
+    "amplitude": 5.0,
+    "n_half_cycles_used": 8,
+    "window": [
+     593.8592497168318,
+     599.973630666271
+    ],
+    "Q_measured": 18.20767508771123,
+    "y_psi2_over_psi_min2": 11.358467753168563,
+    "R_measured": 0.9450781060628076,
+    "R_identity": 0.9450781060633643,
+    "R_abs_error": 5.566658245470535e-13,
+    "w_raw_measured": 0.3596718092815765,
+    "w_raw_identity": 0.35967180928183295,
+    "w_raw_abs_error": 2.5646151868841116e-13,
+    "w_shifted_measured": 0.35731126794609575,
+    "w_shifted_predicted": 0.3573112679463526,
+    "w_shifted_abs_error": 2.5685009674702997e-13,
+    "shift_induced_error_vs_w_raw_identity": 0.0023605413357372096
+   }
+  ],
+  "max_R_abs_error": 5.566658245470535e-13,
+  "max_w_raw_abs_error": 2.5646151868841116e-13,
+  "max_w_shifted_abs_error": 2.5685009674702997e-13,
+  "max_shift_induced_error": 2.104348683514523,
+  "verdict": "R = 1 − 1/Q holds to integration accuracy. w = 1/(3 − 4/Q) is the *unshifted* (raw-potential) identity; the code uses the minimum-subtracted potential, so its w obeys w = (Qy − 1)/(3Qy − 4y + 1) with y = ⟨ψ²⟩/ψ_min². The difference between the two is the whole of O4's unexplained 2% drift",
+  "label": "NUMERICALLY_SUPPORTED_ONLY"
+ },
+ "published": {
+  "source": "reports/ptum_work_package_verification_2026-12-10.json",
+  "rows": [
+   {
+    "V0": 1e+64,
+    "seed_over_psi_0": 0.001,
+    "Q": 1.0022872364042696,
+    "R_measured": 0.00229355185819335,
+    "R_identity": 0.002282016892158789,
+    "R_dev": 1.1534966034561049e-05,
+    "w_measured": -0.0009422626624142599,
+    "w_identity": -1.0092121567579748,
+    "w_dev": 1.0082698940955606,
+    "y_implied": 0.9977093936786834,
+    "w_implied_by_y": -0.0009422626623995762
+   },
+   {
+    "V0": 1e+64,
+    "seed_over_psi_0": 0.1,
+    "Q": 1.0007350240993171,
+    "R_measured": 0.0007412696327625148,
+    "R_identity": 0.0007344842357033254,
+    "R_dev": 6.785397059189385e-06,
+    "w_measured": -0.0003329699056534721,
+    "w_identity": -1.00294659384974,
+    "w_dev": 1.0026136239440864,
+    "y_implied": 0.999264537913577,
+    "w_implied_by_y": -0.0003329699056555494
+   },
+   {
+    "V0": 1e+64,
+    "seed_over_psi_0": 1.0,
+    "Q": 1.000185221718546,
+    "R_measured": 0.00018848800992939002,
+    "R_identity": 0.00018518741781425874,
+    "R_dev": 3.3005921151312847e-06,
+    "w_measured": -0.00011393924176397523,
+    "w_identity": -1.0007412987880906,
+    "w_dev": 1.0006273595463266,
+    "y_implied": 0.9998147281877511,
+    "w_implied_by_y": -0.00011393924162268076
+   },
+   {
+    "V0": 1e+64,
+    "seed_over_psi_0": 5.0,
+    "Q": 1.000035503682884,
+    "R_measured": 4.281580213071452e-05,
+    "R_identity": 3.5502422417343915e-05,
+    "R_dev": 7.3133797133706054e-06,
+    "w_measured": -0.00039278826414949864,
+    "w_identity": -1.0001420298592856,
+    "w_dev": 0.9997492415951361,
+    "y_implied": 0.9999644417779092,
+    "w_implied_by_y": -0.00039278826344079596
+   },
+   {
+    "V0": 1e+56,
+    "seed_over_psi_0": 0.001,
+    "Q": 1.1842301063012894,
+    "R_measured": 0.155476168377018,
+    "R_identity": 0.1555695175464641,
+    "R_dev": 9.334916944608862e-05,
+    "w_measured": -0.10088622915241957,
+    "w_identity": -2.6474502036247816,
+    "w_dev": 2.546563974472362,
+    "y_implied": 0.789317552845918,
+    "w_implied_by_y": -0.10088622915241938
+   },
+   {
+    "V0": 1e+56,
+    "seed_over_psi_0": 0.1,
+    "Q": 1.1391130007663837,
+    "R_measured": 0.12206644132127246,
+    "R_identity": 0.12212396897655442,
+    "R_dev": 5.752765528195536e-05,
+    "w_measured": -0.06773542181141529,
+    "w_identity": -1.9550184502845842,
+    "w_dev": 1.887283028473169,
+    "y_implied": 0.8477859221892468,
+    "w_implied_by_y": -0.06773542181141523
+   },
+   {
+    "V0": 1e+56,
+    "seed_over_psi_0": 1.0,
+    "Q": 1.000119389233793,
+    "R_measured": 0.00012277877591570987,
+    "R_identity": 0.00011937498170533356,
+    "R_dev": 3.4037942103763057e-06,
+    "w_measured": -0.0933024929974543,
+    "w_identity": -1.0004777280419264,
+    "w_dev": 0.9071752350444721,
+    "y_implied": 0.9998314968072965,
+    "w_implied_by_y": -0.09330249299734608
+   },
+   {
+    "V0": 1e+56,
+    "seed_over_psi_0": 5.0,
+    "Q": 10.651062185683749,
+    "R_measured": 0.9060744323949296,
+    "R_identity": 0.9061126503097395,
+    "R_dev": 3.8217914809957065e-05,
+    "w_measured": 0.373626740327475,
+    "w_identity": 0.3810321289826972,
+    "w_dev": 0.0074053886552222226,
+    "y_implied": 6.635742994310369,
+    "w_implied_by_y": 0.37362674032747495
+   }
+  ],
+  "max_R_dev": 9.334916944608862e-05,
+  "max_w_dev": 2.546563974472362,
+  "max_w_dev_quartic_rows_only": 0.0074053886552222226,
+  "note_on_max_w_dev": "the raw maximum is dominated by the Q ≈ 1 rows, where the one-argument formula w = 1/(3 − 4/Q) diverges and is meaningless; the physically meaningful comparison is the quartic rows",
+  "acceptance_doc_ranges": {
+   "Q": [
+    10.65,
+    11.07
+   ],
+   "R": [
+    0.9061,
+    0.9096
+   ],
+   "w": [
+    0.3722,
+    0.3736
+   ],
+   "source": "PTUM_10_OF_10_ACCEPTANCE.md:15"
+  },
+  "implied_from_Q": {
+   "R": [
+    0.9061032863849765,
+    0.9096657633242999
+   ],
+   "w": [
+    0.3810375670840787,
+    0.37897980143786375
+   ]
+  },
+  "range_check": {
+   "R_inside_measured_range": true,
+   "w_gap": [
+    0.007437567084078722,
+    0.005379801437863763
+   ]
+  },
+  "w_convention_resolution": {
+   "finding": "O4's 2% w drift is neither a physical effect nor a moving-minimum effect: it is a potential-shift convention. ptum_task1_simulation.psi_excitation_potential measures the ψ potential from the well minimum, ¼λ(ψ² − ψ_min²)², which adds the constant C = ¼|m_eff²|²/λ. Repeating the O4 algebra with that constant gives w = ¼(A − C)/(¾A − B + ¼C) with A = λ⟨ψ⁴⟩, B = |m_eff²|⟨ψ²⟩, i.e. w = (Qy − 1)/(3Qy − 4y + 1) with y = ⟨ψ²⟩/ψ_min²",
+   "limit": "y → ∞ (⟨ψ²⟩ ≫ ψ_min²) recovers w = 1/(3 − 4/Q), which is O4's formula",
+   "why_R_is_unaffected": "R = ⟨K⟩/(2⟨V4⟩) contains no constant term, so the shift cannot touch it; that is why the same rows reproduce R to 1e-4 and w only to 2e-2",
+   "second_argument": "y is not reported in the published rows, so w is not a function of the reported Q alone. Inverting each published (Q, w) pair yields the y that row would need; the values are listed below",
+   "inverse_y": [
+    {
+     "Q": 1.0022872364042696,
+     "w": -0.0009422626624142599,
+     "R": 0.00229355185819335,
+     "y_implied": 0.9977093936786834,
+     "w_with_y": -0.0009422626623995762,
+     "w_from_Q_alone": -1.0092121567579748
+    },
+    {
+     "Q": 1.0007350240993171,
+     "w": -0.0003329699056534721,
+     "R": 0.0007412696327625148,
+     "y_implied": 0.999264537913577,
+     "w_with_y": -0.0003329699056555494,
+     "w_from_Q_alone": -1.00294659384974
+    },
+    {
+     "Q": 1.000185221718546,
+     "w": -0.00011393924176397523,
+     "R": 0.00018848800992939002,
+     "y_implied": 0.9998147281877511,
+     "w_with_y": -0.00011393924162268076,
+     "w_from_Q_alone": -1.0007412987880906
+    },
+    {
+     "Q": 1.000035503682884,
+     "w": -0.00039278826414949864,
+     "R": 4.281580213071452e-05,
+     "y_implied": 0.9999644417779092,
+     "w_with_y": -0.00039278826344079596,
+     "w_from_Q_alone": -1.0001420298592856
+    },
+    {
+     "Q": 1.1842301063012894,
+     "w": -0.10088622915241957,
+     "R": 0.155476168377018,
+     "y_implied": 0.789317552845918,
+     "w_with_y": -0.10088622915241938,
+     "w_from_Q_alone": -2.6474502036247816
+    },
+    {
+     "Q": 1.1391130007663837,
+     "w": -0.06773542181141529,
+     "R": 0.12206644132127246,
+     "y_implied": 0.8477859221892468,
+     "w_with_y": -0.06773542181141523,
+     "w_from_Q_alone": -1.9550184502845842
+    },
+    {
+     "Q": 1.000119389233793,
+     "w": -0.0933024929974543,
+     "R": 0.00012277877591570987,
+     "y_implied": 0.9998314968072965,
+     "w_with_y": -0.09330249299734608,
+     "w_from_Q_alone": -1.0004777280419264
+    },
+    {
+     "Q": 10.651062185683749,
+     "w": 0.373626740327475,
+     "R": 0.9060744323949296,
+     "y_implied": 6.635742994310369,
+     "w_with_y": 0.37362674032747495,
+     "w_from_Q_alone": 0.3810321289826972
+    }
+   ],
+   "status": "the convention difference is now closed exactly. Whether the code's convention is the physically appropriate one is a separate question this audit does not settle, other than noting that energy measured above the well minimum is the standard definition of excitation energy"
+  },
+  "mismatch_reported": "R matches to 9.3e-5. w under O4's one-argument formula is off by 2%, fully accounted for by the potential-shift constant above and not by any physical effect",
+  "label": "ANALYTICALLY_DERIVED"
+ },
+ "floquet": {
+  "n_with_monodromy": 18,
+  "max_floquet_vs_adiabatic_rel": 0.0989945480200018,
+  "min_rate_over_constant_coefficient": 0.9099185273487311
+ },
+ "label": "ANALYTICALLY_DERIVED"
+}

@@ -1,0 +1,113 @@
+{
+ "schema": "ptum.o41.manifest/v1.0",
+ "git_head_at_generation": "2a47c642f320233e59641a5a270d9e5d0bea32b9",
+ "self_excluded": "SHA256_MANIFEST_O41.json",
+ "preregistration_unchanged": true,
+ "threshold_block_sha256": "fd233d2befde5952ffbc1ee9731475126bb7294c1897c057a486b8b5cdde05ef",
+ "o4_package_unchanged": true,
+ "files": {
+  "validation/v2.7.3_mathieu_floquet_audit/code/ptum_o41_floquet.py": {
+   "sha256": "a26e5bd23dfb10145ae896dbe867f1a47339f6968671b9e53379cd03d93d23a6",
+   "bytes": 75655
+  },
+  "tests/test_ptum_o41_floquet.py": {
+   "sha256": "91543b77f9b13e9324fbc2acba4137f948bd83c3c0f1d55d1355f3a446ad6a27",
+   "bytes": 20656
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/RAPOR_O41_MATHIEU_FLOQUET.md": {
+   "sha256": "2d86527cf4dff1f70bd6291592b62c2b0e6cbbe76d51536c0664a1caa1a42ccd",
+   "bytes": 32849
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/LINEER_PERTURBASYON_O41.md": {
+   "sha256": "4e983ddcd5d69252f5c6d7004ca944d9b0f381fb9002f3944c67ca407bd9fa9a",
+   "bytes": 10917
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/MATHIEU_FLOQUET_O41.md": {
+   "sha256": "1fde168676a24ee1a175de4fc4ae6c6c62eddf9570de7c8c239640ce9ad62c94",
+   "bytes": 13159
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/G_VE_MARJ_DENETIMI_O41.md": {
+   "sha256": "c940cddbbf9e99975462253199e0191f38b5fd4d476aa1eb42bf01870ad928bd",
+   "bytes": 10671
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/P01_KRITER_CEBIRI_O41.md": {
+   "sha256": "919b2548a487281aee26349b123c325db004e318cbd613acccda613f1d315063",
+   "bytes": 10303
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/BAGIMSIZ_DOGRULAMA_O41.md": {
+   "sha256": "541efd30eaf8050d3f5b48d160d34ae9b1251642e0594488ef82a94b2e4b3d8e",
+   "bytes": 10944
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/TEST_VE_MANIFEST_O41.md": {
+   "sha256": "495ec7867808dfbe6d51fb43a610d572695860b550ce45b904ee4185f6217a3d",
+   "bytes": 9948
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/O41_CRITERIA_ALGEBRA.json": {
+   "sha256": "c8f95eda79cce995e47b3815f687bcb6b1bce604feb61c71d1a9e3c05a0e046b",
+   "bytes": 6480
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/O41_EVIDENCE_LEDGER.json": {
+   "sha256": "ab96a82dfea27c828efcb3746ab4e9eaf68d0593e44675de153928b3b5fda722",
+   "bytes": 1466
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/O41_FINAL_ANSWERS.json": {
+   "sha256": "88663f676abcdb602de0a9243cfdf06190b998b45ce71014155e15e04868a3de",
+   "bytes": 3358
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/O41_G_AUDIT.json": {
+   "sha256": "ae106941e2e37f5e75a0040dc2df1e5d83c9d951b971ca7753bfdc15564a7e24",
+   "bytes": 41805
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/O41_IMMUTABILITY.json": {
+   "sha256": "7c0db790297b10f75bed75b8cf5275ec78728a7e2bd6a696c445d617cab5b74e",
+   "bytes": 1757
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/O41_INDEPENDENT_VERIFICATION.json": {
+   "sha256": "81f55750afc180d85bc633d726ed0d2f7dcc851501b99c7d1a303149fe533f73",
+   "bytes": 13263
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/O41_INVARIANCE.json": {
+   "sha256": "5bc4ae71d75360be397b0424bb4e76cbc8faf0980fc86ad7533c73a39a2fb532",
+   "bytes": 1181
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/O41_LABELS.json": {
+   "sha256": "0549f6758bad2681de59c0c8d926538c3701e4a13456efe9abe78166ff167502",
+   "bytes": 2361
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/O41_LINEAR_STABILITY.json": {
+   "sha256": "23afae21ec036ec0ec90110dfad80ef149fc9f419c5ad9a981ec9f718c5d0fa2",
+   "bytes": 4089
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/O41_MATHIEU_FLOQUET.json": {
+   "sha256": "ba48f2e0c21764130dc2ea72f7c31ba554346b30bab2dacce7029aaffb14d4f4",
+   "bytes": 40820
+  },
+  "validation/v2.7.3_mathieu_floquet_audit/O41_PSI_EQUATION_SCOPE.json": {
+   "sha256": "e159d0516ebc0a2ceaa7cc22a7149ad755d2b384a5c4212a45dbc10e70a55e06",
+   "bytes": 7725
+  }
+ },
+ "missing": [],
+ "untracked": [
+  "tests/test_ptum_o41_floquet.py",
+  "validation/v2.7.3_mathieu_floquet_audit/BAGIMSIZ_DOGRULAMA_O41.md",
+  "validation/v2.7.3_mathieu_floquet_audit/G_VE_MARJ_DENETIMI_O41.md",
+  "validation/v2.7.3_mathieu_floquet_audit/LINEER_PERTURBASYON_O41.md",
+  "validation/v2.7.3_mathieu_floquet_audit/MATHIEU_FLOQUET_O41.md",
+  "validation/v2.7.3_mathieu_floquet_audit/O41_CRITERIA_ALGEBRA.json",
+  "validation/v2.7.3_mathieu_floquet_audit/O41_EVIDENCE_LEDGER.json",
+  "validation/v2.7.3_mathieu_floquet_audit/O41_FINAL_ANSWERS.json",
+  "validation/v2.7.3_mathieu_floquet_audit/O41_G_AUDIT.json",
+  "validation/v2.7.3_mathieu_floquet_audit/O41_IMMUTABILITY.json",
+  "validation/v2.7.3_mathieu_floquet_audit/O41_INDEPENDENT_VERIFICATION.json",
+  "validation/v2.7.3_mathieu_floquet_audit/O41_INVARIANCE.json",
+  "validation/v2.7.3_mathieu_floquet_audit/O41_LABELS.json",
+  "validation/v2.7.3_mathieu_floquet_audit/O41_LINEAR_STABILITY.json",
+  "validation/v2.7.3_mathieu_floquet_audit/O41_MATHIEU_FLOQUET.json",
+  "validation/v2.7.3_mathieu_floquet_audit/O41_PSI_EQUATION_SCOPE.json",
+  "validation/v2.7.3_mathieu_floquet_audit/P01_KRITER_CEBIRI_O41.md",
+  "validation/v2.7.3_mathieu_floquet_audit/RAPOR_O41_MATHIEU_FLOQUET.md",
+  "validation/v2.7.3_mathieu_floquet_audit/TEST_VE_MANIFEST_O41.md",
+  "validation/v2.7.3_mathieu_floquet_audit/code/ptum_o41_floquet.py"
+ ]
+}

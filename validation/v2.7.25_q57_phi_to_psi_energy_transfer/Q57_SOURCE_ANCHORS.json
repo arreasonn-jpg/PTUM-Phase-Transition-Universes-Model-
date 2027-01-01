@@ -1,0 +1,616 @@
+{
+ "all_tokens_ok": true,
+ "anchors": [
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "L_act = -1/2 (d psi)^2 - (m_psi^2/2) psi^2 (alpha Phi^2/E_th^2 - 1) - (lambda_psi/4) psi^4",
+   "file": "main.tex",
+   "id": "A01",
+   "label": "activation Lagrangian",
+   "line": 355,
+   "line_window": [
+    353,
+    357
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\mathcal{L}_{\\rm activation}",
+    "\\partial_\\mu\\psi\\partial_\\nu\\psi"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "-(m_psi^2/2) psi^2 (alpha Phi^2/E_th^2 - 1)",
+   "file": "main.tex",
+   "id": "A02",
+   "label": "psi kutle terimi (Phi bagimli)",
+   "line": 357,
+   "line_window": [
+    355,
+    359
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "m_eff^2(Phi) = m_psi^2 (alpha Phi^2/E_th^2 - 1)",
+   "file": "main.tex",
+   "id": "A03",
+   "label": "etkin psi kutlesi",
+   "line": 363,
+   "line_window": [
+    361,
+    365
+   ],
+   "token_check": true,
+   "tokens": [
+    "m_{\\rm eff}^2(\\Phi)",
+    "m_\\psi^2"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "|Phi| < Phi_c = E_th/sqrt(alpha)",
+   "file": "main.tex",
+   "id": "A04",
+   "label": "esik kosulu",
+   "line": 371,
+   "line_window": [
+    369,
+    373
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\Phi_c\\equiv",
+    "\\frac{E_{\\rm th}}{\\sqrt{\\alpha}}"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "3H_c/(2mu) ~ 4.29 (esik-eslesmeli benchmark)",
+   "file": "main.tex",
+   "id": "A05",
+   "label": "sonum orani 4.29",
+   "line": 378,
+   "line_window": [
+    376,
+    380
+   ],
+   "token_check": true,
+   "tokens": [
+    "3H_c/(2\\mu)\\simeq4.29"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_DERIVED",
+   "expression": "Phi_ddot + 3H Phi_dot + dV_eff/dPhi + (alpha m_psi^2/E_th^2) Phi psi^2 = 0",
+   "file": "main.tex",
+   "id": "A06",
+   "label": "Phi EOM capraz terimi",
+   "line": 414,
+   "line_window": [
+    412,
+    416
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}\\Phi\\psi^2"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "psi_ddot + 3H psi_dot + m_psi^2(alpha Phi^2/E_th^2 - 1) psi + lambda_psi psi^3 = 0",
+   "file": "main.tex",
+   "id": "A07",
+   "label": "psi EOM",
+   "line": 419,
+   "line_window": [
+    417,
+    421
+   ],
+   "token_check": true,
+   "tokens": [
+    "m_\\psi^2\\!\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "U_Phi_psi = alpha m_psi^2/(2 E_th^2) Phi^2 psi^2 (boyut-4 operator, boyutsuz katsayi)",
+   "file": "main.tex",
+   "id": "A08",
+   "label": "tek dogrudan Phi-psi operatoru",
+   "line": 2481,
+   "line_window": [
+    2479,
+    2483
+   ],
+   "token_check": true,
+   "tokens": [
+    "U_{\\Phi\\psi}&=",
+    "\\frac{\\alpha m_\\psi^2}{2E_{\\rm th}^2}\\Phi^2\\psi^2"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "V_min(Phi) = -[max(-m_eff^2,0)]^2/(4 lambda_psi)",
+   "file": "main.tex",
+   "id": "A09",
+   "label": "psi potansiyelinin minimumu",
+   "line": 2523,
+   "line_window": [
+    2521,
+    2525
+   ],
+   "token_check": true,
+   "tokens": [
+    "V_{\\min}(\\Phi)&=",
+    "m_{\\rm eff}^2"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "Q_psi_exc^0 = Q_psi^0 - dV_min/dt (kayit tutma kaydirmasi)",
+   "file": "main.tex",
+   "id": "A10",
+   "label": "uyarma kaydirilmis kaynak",
+   "line": 2547,
+   "line_window": [
+    2545,
+    2549
+   ],
+   "token_check": true,
+   "tokens": [
+    "Q_{\\psi,\\rm exc}^{0}=Q_\\psi^0-\\dot V_{\\min}"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "Q_psi^nu = -alpha m_psi^2 (Phi/E_th^2) psi^2 d^nu Phi + psi-SM terimleri",
+   "file": "main.tex",
+   "id": "A11",
+   "label": "Q_psi^nu (kontravaryant)",
+   "line": 2565,
+   "line_window": [
+    2563,
+    2567
+   ],
+   "token_check": true,
+   "tokens": [
+    "Q_\\psi^\\nu &= -\\alpha m_\\psi^2 \\frac{\\Phi}{E_{\\rm th}^2} \\psi^2 \\partial^\\nu\\Phi"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "Q_Phi^nu = +alpha m_psi^2 (Phi/E_th^2) psi^2 d^nu Phi",
+   "file": "main.tex",
+   "id": "A12",
+   "label": "Q_Phi^nu (kontravaryant)",
+   "line": 2569,
+   "line_window": [
+    2567,
+    2571
+   ],
+   "token_check": true,
+   "tokens": [
+    "Q_\\Phi^\\nu &= +\\alpha m_\\psi^2 \\frac{\\Phi}{E_{\\rm th}^2} \\psi^2 \\partial^\\nu\\Phi"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "Q_psi^0 = +(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot",
+   "file": "main.tex",
+   "id": "A13",
+   "label": "Q_psi^0 (zaman bileseni)",
+   "line": 2584,
+   "line_window": [
+    2582,
+    2586
+   ],
+   "token_check": true,
+   "tokens": [
+    "Q_\\psi^0=+\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}",
+    "\\Phi\\psi^2\\dot\\Phi"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "Q_Phi^0 = -(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot = -Q_psi^0",
+   "file": "main.tex",
+   "id": "A14",
+   "label": "Q_Phi^0 (zaman bileseni)",
+   "line": 2586,
+   "line_window": [
+    2584,
+    2588
+   ],
+   "token_check": true,
+   "tokens": [
+    "Q_\\Phi^0=-\\frac{\\alpha m_\\psi^2}{E_{\\rm th}^2}"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "(-,+,+,+) imzada nabla^0 phi = -phi_dot; Q_i^0, rho_dot_i+3H(rho_i+p_i)=Q_i^0 icinde",
+   "file": "main.tex",
+   "id": "A15",
+   "label": "isaret konvansiyonu",
+   "line": 2603,
+   "line_window": [
+    2601,
+    2605
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\nabla^0\\varphi=-\\dot\\varphi",
+    "(-+++)"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "Phi_dot<0 icin Q_psi^0 < 0; 'proksi sektore pozitif enerji aktarimi' olarak SUNULAMAZ",
+   "file": "main.tex",
+   "id": "A16",
+   "label": "kaynak isareti uyarisi",
+   "line": 2688,
+   "line_window": [
+    2686,
+    2690
+   ],
+   "token_check": true,
+   "tokens": [
+    "must not be described as positive energy transfer into the proxy"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CONDITIONAL",
+   "expression": "perturbatif yaklasimda Q_SM ~ -Q_psi ~ Gamma_psi rho_psi_exc (psi'den SM'e akis)",
+   "file": "main.tex",
+   "id": "A17",
+   "label": "reheating kaynagi (psi'den cikan)",
+   "line": 2702,
+   "line_window": [
+    2700,
+    2704
+   ],
+   "token_check": true,
+   "tokens": [
+    "Q_{\\rm SM}\\simeq -Q_\\psi\\simeq\\Gamma_\\psi\\rho_{\\psi,\\rm exc}"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "L_int^{psi Phi} = -(1/2) alpha m_psi^2 (Phi^2/E_th^2) psi^2",
+   "file": "main.tex",
+   "id": "A18",
+   "label": "etkilesim terimi (tekrar sayim yasagi)",
+   "line": 2138,
+   "line_window": [
+    2136,
+    2140
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\mathcal{L}_{\\rm int}^{\\psi\\Phi} &= -\\frac{1}{2}\\alpha m_\\psi^2 \\frac{\\Phi^2}{E_{\\rm th}^2} \\psi^2"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "L_rh = -(psi/Lambda) O_SM - (1/2) g_psiH psi^2 H^dag H",
+   "file": "main.tex",
+   "id": "A19",
+   "label": "reheating operatorleri",
+   "line": 2140,
+   "line_window": [
+    2138,
+    2142
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\mathcal{L}_{\\rm rh} &=",
+    "\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "-(1/2) g_psiH psi^2 H^dag H (boyut-4 portal)",
+   "file": "main.tex",
+   "id": "A20",
+   "label": "Higgs portali",
+   "line": 2141,
+   "line_window": [
+    2139,
+    2143
+   ],
+   "token_check": true,
+   "tokens": [
+    "g_{\\psi H}\\psi^2 H^\\dagger H"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "MISSING",
+   "expression": "xi phi^2 R veya xi_H H^dag H R terimleri DAHIL EDILMEMIS (acik bildirim)",
+   "file": "main.tex",
+   "id": "A21",
+   "label": "egri uzay baglasmasi YOK",
+   "line": 2213,
+   "line_window": [
+    2211,
+    2215
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\xi_\\varphi\\varphi^2R",
+    "no"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "U_psiH, Phi^2psi^2 ve chi^2 Phi_res^2 terimleri boyut 4; [alpha]=[lambda_psi]=0",
+   "file": "main.tex",
+   "id": "A22",
+   "label": "boyut bildirimi",
+   "line": 2350,
+   "line_window": [
+    2348,
+    2352
+   ],
+   "token_check": true,
+   "tokens": [
+    "interaction also have dimension",
+    "four"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "psi=0 homojen klasik cozum, m_eff^2 isaret degistirse bile TAM cozumdur",
+   "file": "main.tex",
+   "id": "A23",
+   "label": "sifir-alan tam cozum",
+   "line": 720,
+   "line_window": [
+    718,
+    722
+   ],
+   "token_check": true,
+   "tokens": [
+    "zero-field solution remains an exact classical solution"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "mevcut taramada kuantum vakum seed'i YOK; sifir-seed satirlari klasik degismez kontrol",
+   "file": "main.tex",
+   "id": "A24",
+   "label": "kuantum seed yok",
+   "line": 880,
+   "line_window": [
+    878,
+    882
+   ],
+   "token_check": true,
+   "tokens": [
+    "quantum\\_vacuum\\_seeded=false"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "lambda_psi psi^4 >> mu^2 psi^2 <=> |psi| >> psi_0",
+   "file": "main.tex",
+   "id": "A25",
+   "label": "quartik baskinlik kosulu",
+   "line": 672,
+   "line_window": [
+    670,
+    674
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\lambda_\\psi\\psi^4\\gg\\mu^2\\psi^2"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "rho_psi = psi_dot^2/2 + U(psi), p_psi = psi_dot^2/2 - U(psi) (uyarma enerjisi)",
+   "file": "main.tex",
+   "id": "A26",
+   "label": "psi enerji yogunlugu",
+   "line": 691,
+   "line_window": [
+    689,
+    693
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\rho_\\psi&=\\frac12\\dot\\psi^2+U(\\psi)"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "quartik baskinlik + omega >> H + kucuk enerji transferi + perturbation kapanisi",
+   "file": "main.tex",
+   "id": "A27",
+   "label": "gecerlilik kosullari",
+   "line": 831,
+   "line_window": [
+    829,
+    833
+   ],
+   "token_check": true,
+   "tokens": [
+    "quartic dominance over the field range sampled by the orbit"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CONDITIONAL",
+   "expression": "Phi'nin psi'ye rescattering ile enerji aktarmasi bir VARSAYIM olarak listelenir",
+   "file": "main.tex",
+   "id": "A28",
+   "label": "surdurulen aktarim = VARSAYIM",
+   "line": 953,
+   "line_window": [
+    951,
+    955
+   ],
+   "token_check": true,
+   "tokens": [
+    "Sustained energy transfer",
+    "rescattering"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "V_0 ~ 1e64 GeV^4",
+   "file": "main.tex",
+   "id": "A29",
+   "label": "yuksek olcek benchmark",
+   "line": 950,
+   "line_window": [
+    948,
+    952
+   ],
+   "token_check": true,
+   "tokens": [
+    "V_0\\sim10^{64}"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "lambda_psi ~ 0.1, psi_0 ~ 1e13 GeV (mertebe duzeyi)",
+   "file": "main.tex",
+   "id": "A30",
+   "label": "psi sektoru mertebeleri",
+   "line": 841,
+   "line_window": [
+    839,
+    843
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\lambda_\\psi\\sim0.1",
+    "\\psi_0\\sim10^{13}"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "m_psi = 1e13 GeV",
+   "file": "main.tex",
+   "id": "A31",
+   "label": "psi kutlesi",
+   "line": 1242,
+   "line_window": [
+    1240,
+    1244
+   ],
+   "token_check": true,
+   "tokens": [
+    "m_\\psi=10^{13}"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "E_th = 1e15 - 1e16 GeV",
+   "file": "main.tex",
+   "id": "A32",
+   "label": "E_th araligi",
+   "line": 1476,
+   "line_window": [
+    1474,
+    1478
+   ],
+   "token_check": true,
+   "tokens": [
+    "E_{\\rm th}=10^{15}$--$10^{16}"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "Phi_c = E_th/sqrt(alpha)",
+   "file": "main.tex",
+   "id": "A33",
+   "label": "esik tanimi (tekrar)",
+   "line": 1466,
+   "line_window": [
+    1464,
+    1468
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\Phi_c=\\frac{E_{\\rm th}}{\\sqrt{\\alpha}}"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_EXPLICIT",
+   "expression": "E_th, V_0^{1/4} mertebesinde (sayisal esitlik DEGIL)",
+   "file": "main.tex",
+   "id": "A34",
+   "label": "E_th ~ V0^{1/4}",
+   "line": 3856,
+   "line_window": [
+    3854,
+    3858
+   ],
+   "token_check": true,
+   "tokens": [
+    "E_{\\rm th} \\sim V_0^{1/4}"
+   ],
+   "tokens_missing": []
+  },
+  {
+   "classification": "CANONICAL_DERIVED",
+   "expression": "dpsi_k: X_k'' + Omega_k^2 X_k = 0, Omega_k^2 = k^2/a^2 + m_eff^2 - 3H_dot/2 - 9H^2/4",
+   "file": "main.tex",
+   "id": "A35",
+   "label": "linear waterfall mod denklemi",
+   "line": 736,
+   "line_window": [
+    734,
+    738
+   ],
+   "token_check": true,
+   "tokens": [
+    "\\Omega_k^2=\\frac{k^2}{a^2}+m_{\\rm eff}^2"
+   ],
+   "tokens_missing": []
+  }
+ ],
+ "module": "S1 source anchors",
+ "n_anchors": 35,
+ "schema": "ptum.q57/v1.0",
+ "scope": "CANONICAL_SOURCE_ONLY (main.tex)"
+}

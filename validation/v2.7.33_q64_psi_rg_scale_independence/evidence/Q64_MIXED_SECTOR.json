@@ -1,0 +1,25 @@
+{
+  "Phi_over_PHI_C": [
+    1.2,
+    1.5,
+    2.0,
+    3.0,
+    4.0
+  ],
+  "dx": "m_eff^2 = m_psi^2 (alpha Phi^2/E_th^2 - 1). Karisik sektorun CW potansiyeli tek calisma parametresi ile kapanmaz; (b_m2, b_alpha) ile TAM kapanir. Ancak alpha kanonik sabitlerle TANIMLANDIGI icin b_alpha bagimsiz bir baglasim betasi degildir: bulunan deger, kapanis icin GEREKLI KOSULDUR, kanonik sektorden TURETILMIS degildir (Dal D).",
+  "iki_parametre": {
+    "artik_rel": 0.0036700157043043726,
+    "b_alpha": 6.112983838658514e-06,
+    "b_m2": -1.9817651950216283e+25
+  },
+  "schema": "ptum.q64/v1.0",
+  "secenek": "MIXED_CONDITION_2PAR",
+  "tek_parametre": {
+    "artik_rel": 0.029800620040072574,
+    "b_m2": 1.7917268091847921e+25
+  },
+  "test_noktasi": {
+    "m_psi^2": 1e+26,
+    "mu": 1410673597966.5894
+  }
+}

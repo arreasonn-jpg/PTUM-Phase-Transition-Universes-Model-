@@ -1,0 +1,63 @@
+{
+  "audit_verdict": "CORRECT_IN_CONVENTION_B__CONVENTION_DEPENDENT_INTERPRETATION",
+  "checks": {
+    "all_passed": true,
+    "n_checks": 56
+  },
+  "files": [
+    "Q571_AUDIT.json",
+    "Q571_CLAIM_LEDGER.json",
+    "Q571_COVARIANT.json",
+    "Q571_DECISION.json",
+    "Q571_DIAGNOSTICS.json",
+    "Q571_DIRECTION.json",
+    "Q571_EFFICIENCY.json",
+    "Q571_ENERGY_SPLITS.json",
+    "Q571_INVARIANTS.json",
+    "Q571_MATURITY.json",
+    "Q571_NUMERICS.json",
+    "Q571_POTENTIAL.json",
+    "Q571_PROVENANCE.json",
+    "Q571_QFA_IMPACT.json",
+    "Q571_SHA256_MANIFEST.txt"
+  ],
+  "key_numbers": {
+    "C_A_dimensionless": 1.7339929956594505e-11,
+    "c_dimensionless": 8.669964978297253e-12,
+    "delta_U_GeV4": -9.044409291463883e+50,
+    "eta_abs_A": 2.877788033959415e-11,
+    "eta_abs_B": 6.797229704403353e-11,
+    "eta_signed_A": -2.1617712051059665e-11,
+    "eta_signed_B": -2.4747555577228832e-11,
+    "gross_transfer_vs_psi_energy": 1984.0079250501585,
+    "int_Q_psi_A_GeV4": -6.246940150593941e+51,
+    "int_Q_psi_B_GeV4": -7.151381154457913e+51,
+    "max_Q_over_H_rho_phi_B": 1.501485587414941e-08,
+    "mu_GeV": 1410673597966.5894,
+    "psi_0_GeV": 4460941604639.096,
+    "qfa_damping_ratio": 4.285825362442728,
+    "rho_phi_0_GeV4": 2.889732334226242e+62
+  },
+  "maturity": {
+    "Fiziksel dogrulama": "NONE",
+    "Sayisal dogrulama": "MODERATE",
+    "Teorik/matematiksel kapanis": "MODERATE_STRONG",
+    "Yazilim ve kanit kokeni": "STRONG"
+  },
+  "module": "S14 main summary",
+  "not_claimed": [
+    "kuartik etkinlesme",
+    "yeni aktarim mekanizmasi",
+    "QFA kararinin degistigi",
+    "Q58'in baslatildigi"
+  ],
+  "primary_decision": "Q57_TRANSFER_TERM_VERIFIED_UNDER_EFFECTIVE_MASS_SPLIT",
+  "q57_decision_retained": "CANONICAL_TRANSFER_EXISTS_BUT_INSUFFICIENT",
+  "qfa_verdict": "QFA_RESULT_UNCHANGED",
+  "schema": "ptum.q571/v1.0",
+  "secondary_labels": [
+    "CONVENTION_DEPENDENT_ENERGY_SPLIT",
+    "DIRECTION_NOT_CONVENTION_INDEPENDENT",
+    "QFA_RESULT_UNCHANGED"
+  ]
+}

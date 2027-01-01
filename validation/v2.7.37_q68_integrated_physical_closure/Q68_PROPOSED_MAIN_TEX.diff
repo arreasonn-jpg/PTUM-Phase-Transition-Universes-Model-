@@ -1,0 +1,33 @@
+# Q68 onerilen main.tex duzeltmeleri (UYGULANMADI; main.tex degistirilmedi)
+# Kaynak: Q67'nin 5 hunk'i + Q68 revizyonlari. Satir numaralari Q67/Q68'de sabit sha ile dogrulandi.
+--- main.tex:5075
++++ main.tex:5075 (oneri)
+@@ -1 +1 @@
+-& \(z = a\dot\Phi/H\) & \([{\rm GeV}]^{-1/2}\) \\
++& \(z = a\dot\Phi/H\) & \([{\rm GeV}]\) \\
+--- main.tex:1921
++++ main.tex:1921 (oneri)
+@@ -1 +1 @@
+-\frac{\rho_\psi}{\rho_{\rm rad}} \label{eq:tbl_dNfluid} =\frac{\Delta N_{\rm fluid}}{N_{\rm eff}^{\rm std}}
++\frac{\rho_\psi}{\rho_{\rm rad}} \label{eq:tbl_dNfluid} =\Delta N_{\rm fluid}\,\frac{7}{8}\Big(\frac{4}{11}\Big)^{4/3}\frac{\rho_\gamma}{\rho_{\rm rad}} \simeq 0.134\,\Delta N_{\rm fluid}
+--- main.tex:1577
++++ main.tex:1577 (oneri)
+@@ -1 +1 @@
+-=\tfrac{5}{12}(1-n_s)\sim0.017\text{--}0.018,\qquad
++=\tfrac{5}{12}(1-n_s)\sim0.016\text{--}0.018,\qquad
+--- main.tex:1565
++++ main.tex:1565 (oneri)
+@@ -1 +1 @@
+-PTUM creation sector naturally predicts \(n_s\sim0.957\)--\(0.961\)
++PTUM creation sector naturally predicts \(n_s\sim0.956\)--\(0.960\)
+--- main.tex:1679
++++ main.tex:1679 (oneri)
+@@ -1 +1 @@
+-H_*\sim10^{12}\text{--}10^{13}\ {\rm GeV}.
++H_*\sim10^{12}\text{--}4\times10^{13}\ {\rm GeV}.
+# --- Q68 ek onerileri (metinsel notlar; sayisal etki raporda belirtildi) ---
+# ERR-06 (L347 yakinlari): CW esik cumlesine 'one-loop-level threshold shift is O(1e-9) in x_end for the psi loop' sinirlamasi.
+# ERR-07 (MS bolumu): ns_fit'in pencere-merkezine ait oldugu ve pivot degerinin ~6e-4 farkli oldugu yazilmali.
+# ERR-08 REVIZE (Q68): '1st-order IC tilt'i 1.6e-3 kaydirir' cumlesi Q68 bagimsiz IC'leriyle (<=2.6e-5) uretilemedi; buyukluk duzeltilmeden YAZILMAMALI.
+# NR-1 (L66/L162 yakinlari): Phi_c = epsilon_H=1 endpoint cakismasinin lambda_Phi=0.02 benchmarkuna ozgu oldugu; diger satirlarda esik bitisten 0.02-2.35 efold once gecer.
+# ERR-09 (L2955): 3H_c/(2mu)=4.29 satirinin rho_psi ~ 0.5 V(Phi_c) varsayimi aciklanmali.

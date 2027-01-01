@@ -1,0 +1,346 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "desc": "onceki 12 manifest dogrulandi (Q47-Q55 + QFA + Q57)",
+      "detail": "321 dosya, 0 uyusmazlik",
+      "id": "N1",
+      "passed": true
+    },
+    {
+      "desc": "Q57 paketi manifesti 12 manifest listesinde ve dogrulandi",
+      "detail": "38",
+      "id": "N2",
+      "passed": true
+    },
+    {
+      "desc": "main.tex hash kayitli",
+      "detail": "0d326d5ed388a3bd",
+      "id": "N3",
+      "passed": true
+    },
+    {
+      "desc": "c = alpha m_psi^2/(2 E_th^2) ve boyutsuz",
+      "detail": "8.669965e-12",
+      "id": "N4",
+      "passed": true
+    },
+    {
+      "desc": "dU/dPhi = 2c Phi psi^2 (sayisal turev)",
+      "detail": "6.47e-11",
+      "id": "N5",
+      "passed": true
+    },
+    {
+      "desc": "dU/dpsi = 2c Phi^2 psi (sayisal turev)",
+      "detail": "2.16e-11",
+      "id": "N6",
+      "passed": true
+    },
+    {
+      "desc": "alan boyutlari [Phi]=[psi]=1, [c]=0, [U]=4",
+      "detail": "",
+      "id": "N7",
+      "passed": true
+    },
+    {
+      "desc": "m_eff^2(0) = -m_psi^2 ve m_eff^2(Phi_c) = 0",
+      "detail": "-1.000e+26 / 0.000e+00",
+      "id": "N8",
+      "passed": true
+    },
+    {
+      "desc": "iki konvansiyon ayni toplam enerjiyi veriyor",
+      "detail": "0.00e+00",
+      "id": "N9",
+      "passed": true
+    },
+    {
+      "desc": "iki konvansiyon ayni toplam basinci veriyor",
+      "detail": "0.00e+00",
+      "id": "N10",
+      "passed": true
+    },
+    {
+      "desc": "Q_psi^B - Q_psi^A = dU/dt (cebirsel ozdeslik)",
+      "detail": "1.45e+76",
+      "id": "N11",
+      "passed": true
+    },
+    {
+      "desc": "Q_Phi + Q_psi^B = 0 (konvansiyon B antisimetrik)",
+      "detail": "0.00e+00",
+      "id": "N12",
+      "passed": true
+    },
+    {
+      "desc": "Q_Phi + Q_psi^A = -dU/dt (konvansiyon A)",
+      "detail": "1.45e+76",
+      "id": "N13",
+      "passed": true
+    },
+    {
+      "desc": "Phi sureklilik kaynagi = -dU/dPhi Phi_dot (decimal, 80 basamak)",
+      "detail": "1.84e-34",
+      "id": "N14",
+      "passed": true
+    },
+    {
+      "desc": "psi sureklilik kaynagi (B) = +2c Phi psi^2 Phi_dot",
+      "detail": "9.68e-54",
+      "id": "N15",
+      "passed": true
+    },
+    {
+      "desc": "psi sureklilik kaynagi (A) = -dU/dpsi psi_dot",
+      "detail": "2.88e-17",
+      "id": "N16",
+      "passed": true
+    },
+    {
+      "desc": "toplam enerji korunumu (A): artik ~ 0",
+      "detail": "4.10e-57",
+      "id": "N17",
+      "passed": true
+    },
+    {
+      "desc": "toplam enerji korunumu (B): artik ~ 0",
+      "detail": "4.71e-80",
+      "id": "N18",
+      "passed": true
+    },
+    {
+      "desc": "isaret zinciri: Q^0 = -2c Phi psi^2 d^0 Phi = +2c Phi psi^2 Phi_dot",
+      "detail": "",
+      "id": "N19",
+      "passed": true
+    },
+    {
+      "desc": "psi=0 alt-manifoldunda tum kaynaklar tam sifir",
+      "detail": "",
+      "id": "N20",
+      "passed": true
+    },
+    {
+      "desc": "kanonik yokusta Q_Phi > 0 ve Q_psi^B < 0",
+      "detail": "",
+      "id": "N21",
+      "passed": true
+    },
+    {
+      "desc": "konvansiyonlar psi isaretinde celisebilir (kayitli)",
+      "detail": "",
+      "id": "N22",
+      "passed": true
+    },
+    {
+      "desc": "4 seed kosusu basarili",
+      "detail": "",
+      "id": "N23",
+      "passed": true
+    },
+    {
+      "desc": "psi=0 kosusunda tum kaynak integralleri tam sifir",
+      "detail": "",
+      "id": "N24",
+      "passed": true
+    },
+    {
+      "desc": "kaynak toplami (A) = 0 ve (B) = 0 (noktasal, <=1e-12)",
+      "detail": "2.80e-16 / 2.22e-16",
+      "id": "N25",
+      "passed": true
+    },
+    {
+      "desc": "Phi sureklilik artigi <= 2e-2 (izgara gradyan hatasi)",
+      "detail": "7.08e-03",
+      "id": "N26",
+      "passed": true
+    },
+    {
+      "desc": "psi(B) ve psi(A) sureklilik artiklari <= 5e-2 (izgara gradyan hatasi)",
+      "detail": "4.54e-04 / 1.68e-02",
+      "id": "N27",
+      "passed": true
+    },
+    {
+      "desc": "toplam enerji artik (izgara) <= 2e-2",
+      "detail": "7.08e-03",
+      "id": "N28",
+      "passed": true
+    },
+    {
+      "desc": "integral B - integral A = Delta U (<=1e-2 goreli)",
+      "detail": "-7.47e+43 vs -9.04e+50",
+      "id": "N29",
+      "passed": true
+    },
+    {
+      "desc": "cozucu bagimsizligi: integral B yayilimi <= 1e-4",
+      "detail": "8.05e-13",
+      "id": "N30",
+      "passed": true
+    },
+    {
+      "desc": "cozucu bagimsizligi: integral A yayilimi <= 1e-4",
+      "detail": "2.54e-13",
+      "id": "N31",
+      "passed": true
+    },
+    {
+      "desc": "izgara yakinsamasi: integral B kaymasi <= 1e-2",
+      "detail": "1.11e-06",
+      "id": "N32",
+      "passed": true
+    },
+    {
+      "desc": "izgara yakinsamasi: integral A kaymasi <= 1e-2",
+      "detail": "7.85e-08",
+      "id": "N33",
+      "passed": true
+    },
+    {
+      "desc": "Delta rho_psi^B = integral Q_B - Hubble seyrelmesi (<=1e-6 goreli)",
+      "detail": "7.791e+43",
+      "id": "N34",
+      "passed": true
+    },
+    {
+      "desc": "tum Q57 kayitli degerleri listelendi ve siniflandirildi",
+      "detail": "",
+      "id": "N35",
+      "passed": true
+    },
+    {
+      "desc": "B degerleri Q57 ile 1e-3 icinde yeniden uretildi",
+      "detail": "",
+      "id": "N36",
+      "passed": true
+    },
+    {
+      "desc": "konvansiyon A degeri eta icin hesaplandi",
+      "detail": "",
+      "id": "N37",
+      "passed": true
+    },
+    {
+      "desc": "analitik kapasite (A) null birakildi (uydurulmadi)",
+      "detail": "",
+      "id": "N38",
+      "passed": true
+    },
+    {
+      "desc": "gereken uyarma konvansiyondan bagimsiz",
+      "detail": "",
+      "id": "N39",
+      "passed": true
+    },
+    {
+      "desc": "H etkisi ile aktarim buyuklugu ayri iddia olarak kayitli",
+      "detail": "",
+      "id": "N40",
+      "passed": true
+    },
+    {
+      "desc": "QFA damping orani degismedi (4.2858)",
+      "detail": "4.285825362443 (K_end yuvarlamasi ile 4.285825006689)",
+      "id": "N41",
+      "passed": true
+    },
+    {
+      "desc": "QFA dogal IC R4=1/2 degismedi",
+      "detail": "",
+      "id": "N42",
+      "passed": true
+    },
+    {
+      "desc": "QFA yuksek olcekli quartic satirlari degismedi",
+      "detail": "",
+      "id": "N43",
+      "passed": true
+    },
+    {
+      "desc": "denetlenen iddia ifadesi Q57 kaynagiyla ayni",
+      "detail": "",
+      "id": "N44",
+      "passed": true
+    },
+    {
+      "desc": "5 denetim sorusu yanitlandi",
+      "detail": "",
+      "id": "N45",
+      "passed": true
+    },
+    {
+      "desc": "karar konvansiyona baglilik olarak kayitli",
+      "detail": "",
+      "id": "N46",
+      "passed": true
+    },
+    {
+      "desc": "buyuk seed'de isaret celiskisi kayitli (A vs B)",
+      "detail": "-4.279e-08 / 9.492e-08",
+      "id": "N47",
+      "passed": true
+    },
+    {
+      "desc": "birincil karar kayitli ve tek",
+      "detail": "",
+      "id": "N48",
+      "passed": true
+    },
+    {
+      "desc": "Q57 karari korunuyor",
+      "detail": "",
+      "id": "N49",
+      "passed": true
+    },
+    {
+      "desc": "6 nihai soru yanitlandi",
+      "detail": "",
+      "id": "N50",
+      "passed": true
+    },
+    {
+      "desc": "Gate/Stage-5/P01 degismedi",
+      "detail": "",
+      "id": "N51",
+      "passed": true
+    },
+    {
+      "desc": "yeni kampanya baslatilmadi",
+      "detail": "",
+      "id": "N52",
+      "passed": true
+    },
+    {
+      "desc": "yeni katsayi atanmadi, null sifira cevrilmedi",
+      "detail": "",
+      "id": "N53",
+      "passed": true
+    },
+    {
+      "desc": "fiziksel tamamlanma yuzdesi iddia edilmedi",
+      "detail": "",
+      "id": "N54",
+      "passed": true
+    },
+    {
+      "desc": "defterde kanit/kismi ayrimi tutarli",
+      "detail": "",
+      "id": "N55",
+      "passed": true
+    },
+    {
+      "desc": "dort olgunluk boyutu etiketli",
+      "detail": "",
+      "id": "N56",
+      "passed": true
+    }
+  ],
+  "failed": [],
+  "module": "S13 audit checks",
+  "n_checks": 56,
+  "n_passed": 56,
+  "schema": "ptum.q571/v1.0"
+}

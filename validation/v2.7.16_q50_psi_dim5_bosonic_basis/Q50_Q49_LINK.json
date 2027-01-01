@@ -1,0 +1,36 @@
+{
+ "generated_utc": "2026-12-29T15:49:04Z",
+ "no_anomalous_dimension_computed": true,
+ "no_counterterm_computed": true,
+ "purpose": "Q49'un sembolik matrisi ile Q50 bazinin uzlastirilmasi",
+ "q49_verdict_preserved": true,
+ "questions": [
+  {
+   "a": "27 = 3 tur (O_d, O_u, O_e) x 3 nesil^2 = 9 karmasik operator; YALNIZCA fermiyonik dim-4 sektoru temsil eder. 3x3 flavour matris boyutu main.tex'te YAZILMAZ (Q49 'YAPISAL' isaretler); bu bir varsayimdir. Bosonik sektor tamamen disaridadir.",
+   "evidence": "Q49 matrix_shape=[27, 27], entries_computed=0",
+   "q": "1) Q49'un 27x27 matrisi hangi operator uzayini temsil ediyordu?"
+  },
+  {
+   "a": "11 (tek-psi 9 + coklu-psi 2). Off-shell 15, IBP-sonrasi 14 ve EOM-sonrasi 11 listeleri ayri tutulur. Kapsam disi: egrilik 5 aday, diger PTUM skalerleri 6 aday.",
+   "evidence": "Q50_REDUCTION.json",
+   "q": "2) Yeni bagimsiz bazin boyutu kac?"
+  },
+  {
+   "a": "9 tek-psi bosonik (MOC-1..MOC-9; Q49'un 6'lik listesi 3 dual/karisik-dual operatoru kacirmisti) + 2 coklu-psi (MOC-10, MOC-11) = 11. Fermiyonik 27'lik blok degismez.",
+   "evidence": "Q50_CLOSURE_AUDIT.json -> q49_moc_comparison",
+   "q": "3) Q49 bazina eklenmesi gereken bagimsiz operatorler hangileri?"
+  },
+  {
+   "a": "Siniflandirmayi DEGISTIRMEZ: Q49 CL5 zaten NOT_CLOSED idi ve Q49 'gamma_O' icin sayisal deger uretmedi. Genisletme iki sey ekler: (i) eksik sinif sayisi 6 -> 11, (ii) Z matrisinin blok yapisi: fermiyonik 27x27 + bosonik 11x11, ve iki blok ARASINDA karisim OLAMAZ (fermiyon sayisi mod 2 korunur). Q49 verdict 'SYMBOLIC_STRUCTURE_ONLY' KORUNUR.",
+   "evidence": "Q49_CLOSURE.json CL5 + Q50 sym/psi-parity",
+   "q": "4) Baz genisletmesi Q49'un renormalizasyon siniflandirmasini nasil degistiriyor?"
+  },
+  {
+   "a": "Q49'un 5 engeli (gauge-fixing, propagator, sema, gamma5, Z_f/Z_H) aynen gecerli. Ek olarak: (a) psi'nin kendi alan renormalizasyonu Z_psi, (b) 11 katsayinin CP yapisi, (c) alt-boyut psi H^dag H karisiminin izlenmesi, (d) egrilik sektorunun kapsam karari. Bunlarin hicbiri metinde yoktur.",
+   "evidence": "Q49_INPUT_AVAILABILITY.json + Q50 scope",
+   "q": "5) Yeni baz icin bir-ilmek hesabi hangi ek girdileri gerektiriyor?"
+  }
+ ],
+ "schema": "ptum.q50/v1.0",
+ "statement": "Q50'de karsiterim ve anormal boyut matrisi HESAPLANMADI; yalnizca operator uzayi kapatildi."
+}

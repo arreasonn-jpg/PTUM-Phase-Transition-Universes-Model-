@@ -1,0 +1,37 @@
+{
+  "schema": "ptum.q70_error_gap_register/v1.0",
+  "errors_inherited_from_q69_and_earlier": [
+    {"id": "Q70-ERR-01", "where": "Q69 engine Hstar_of + BG.H_GeV",
+     "error": "Friedmann denominator (1-3X^2) instead of (1-X^2). Spurious divergence at epsilon_H=1.",
+     "impact": "Pivot H error 0.046% (epsH*~1.4e-3); at Nb_end-0.05 ratio Hwrong/Hcorrect=2.976; diverges at endpoint. Polluted aHtilde, m_eff^2/H^2 splines near end and the omega^2<0 mode classification. Repo ptum_ms_modes.py had the correct (1-X^2) all along."},
+    {"id": "Q70-ERR-02", "where": "Q69 normalization (epsH-based V0) + main.tex epsilon_*",
+     "error": "main.tex never defines epsilon_* (3 occurrences, no definition line); context suggests epsilon_V (defined l.1556, potential-SR table). Q69 silently adopted epsilon_H. Repo script ptum_ms_modes.py uses exact-MS rescale (c).",
+     "impact": "epsV/epsH=1.013-1.015 all rows; exact-MS benchmark V0 differs from epsH norm by 1/1.029-1.033. lambda=0.02: V0 2.702e64 -> 2.625e64 GeV^4; V0^1/4=1.273e16 (closest to manuscript table 1.27e16). Manuscript ambiguity reported, not hidden."},
+    {"id": "Q70-ERR-03", "where": "Q69 mode classification (17/25 'tachyonic')",
+     "error": "omega_k^2<0 at final time labelled tachyonic/waterfall. With correct H the count is 15/25 at the same stop point, all pump-only: m_eff^2>0 there (pre-threshold), mass-tachyonic duration in the Nb segment = 0 for every mode (lambda=0.02).",
+     "impact": "No mass-tachyonic production occurs before the endpoint at lambda=0.02; threshold crossed 3.25e-7 H_*^-1 AFTER epsilon_H=1. Genuine mass tachyonicity exists post-endpoint (and pre-endpoint at lambda>=0.05, dur 0.22-2.35 efolds)."},
+    {"id": "Q70-ERR-04", "where": "Q69 reheating report + proposed patch P5",
+     "error": "BBN inequality direction reversed: 'Lambda >= 4.89e19 GeV (Sigma=1)'. Correct: Lambda <= Lambda_max(Sigma)=4.885e19 sqrt(Sigma). Companion claim 'Lambda<=Mpl and Sigma<24 auto-satisfies BBN' inverted the logic: requirement is Sigma >= Sigma_min(Lambda); Sigma_min(Mpl)=2.49e-3.",
+     "impact": "Superseded by Q70_T6 independent recomputation."},
+    {"id": "Q70-ERR-05", "where": "Q69 reheating report portal comparison",
+     "error": "Quoted 'Q68: 8.9e-19' for g_min_BBN. Q68 evidence (Q68_S7_REHEATING.json) records 7.995381863802648e-18 from Gamma_est=g^2 psi0^2/(64 pi m_osc) (order-of-magnitude estimate) with old Gamma_BBN(g*=106.75). 8.9e-19 has no source in Q68.",
+     "impact": "Decomposition: 7.995e-18 / (sqrt(8)*sqrt(Gamma_old/Gamma_new)=5.021) = 1.592e-18 (Q70 correct coefficient (g psi0)^2/(8 pi m_eta) verified by amplitude counting)."},
+    {"id": "Q70-ERR-06", "where": "Q69 reheating examples (broken-phase 2-body width at T_rh~1100 GeV)",
+     "error": "Two-body width with v=246 GeV used at T_rh above EW restoration (~160 GeV): self-inconsistent regime.",
+     "impact": "Q70 self-consistent iteration: Lambda=1e14 (universal C=1 or Sigma=1 patterns) -> unbroken 3-body channel, T_rh~7-8e12 GeV (vacuum-width estimate; thermal masses neglected -> CONDITIONAL)."},
+    {"id": "Q70-ERR-07", "where": "Q69 chain labels",
+     "error": "K1-K7 renumbered with shifted meanings vs Q68 (e.g. Q69 K3=perturbation vs Q68 K3=transfer->reheating->thermalization; Q69 K6=renormalization vs Q68 K6=reheating->BBN chain).",
+     "impact": "Q70_CHAIN_MATRIX.json restores Q68 identities verbatim; K3/K6 FAILED restored (q69 relabelling had effectively upgraded them)."},
+    {"id": "Q70-ERR-08", "where": "Q69 SHA manifest hygiene",
+     "error": "Q69_SHA256SUMS lists a transient __pycache__ .pyc (created by an import during Q69 exploration), now absent. All 20 content files verify OK; no Q69 content altered (package read-only in Q70).",
+     "impact": "Provenance note only."}
+  ],
+  "open_gaps": [
+    {"id": "Q70-GAP-01", "gap": "Canonical T_rh NOT COMPUTABLE: Lambda, g_psiH, C_f have no numerical values in main.tex. Extension benchmarks are conditional illustrations, not predictions."},
+    {"id": "Q70-GAP-02", "gap": "Finite <Tmunu>_ren and backreaction: no justified finite renormalization condition; K4/K5 PARTIAL stands."},
+    {"id": "Q70-GAP-03", "gap": "Post-endpoint linear delta-psi growth is huge (lambda=0.02: x1e8 over 80 H_*^-1 for low-k; lambda=0.5 far larger): linear theory self-destructs; nonlinear completion NOT COMPUTABLE in scope (Stage-5 closed, no lattice)."},
+    {"id": "Q70-GAP-04", "gap": "Thermal masses, Bose/Fermi factors and plasma scattering neglected in Gamma3; vacuum widths only. Thermalization rate not computed (only Gamma>=H at solution by construction)."},
+    {"id": "Q70-GAP-05", "gap": "Yukawa-shift bounds assume no tuned cancellation between delta y_f = psi0 C_f/Lambda and measured y_f; with cancellation allowed the bounds evaporate (stated assumption)."},
+    {"id": "Q70-GAP-06", "gap": "Q61-Q63 tests/README.md SHA inconsistency (inherited, S0e in Q68/Q69): old packages untouched per constraints."}
+  ]
+}

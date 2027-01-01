@@ -1,0 +1,189 @@
+{
+ "classes": [
+  {
+   "coefficient_produced": false,
+   "cross_sector_output_possible": false,
+   "dimension_counting": "n=0..4 icin karisiterim 1 psi + 2 fermiyon + (1+n) H tasir",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "external_fields": {
+    "fermions": 2,
+    "higgs": 1,
+    "psi": 1
+   },
+   "id": "D1",
+   "loop_topology": "fermiyon halkasi + n Yukawa bacagi",
+   "missing_inputs": [
+    "C_f",
+    "Y_f",
+    "Lambda",
+    "sema"
+   ],
+   "name": "Yukawa vertex'leriyle fermiyon cizgilerinin kapanmasi (halka)",
+   "status": "REGISTERED_NOT_COMPUTED",
+   "symmetry_obstruction": "YOK (simetri yasaklamaz)",
+   "vertices": [
+    "\\bar Q_L H d_R (Yukawa)",
+    "(\\psi/\\Lambda)\\bar Q_L H d_R (psi-giydirilmis)"
+   ]
+  },
+  {
+   "coefficient_produced": false,
+   "cross_sector_output_possible": false,
+   "dimension_counting": "psi(H^dag H)^2 = 5 (bosonik eklemeden bosonik cikti)",
+   "evidence_level": "ESTABLISHED_MATHEMATICS",
+   "external_fields": {
+    "fermions": 0,
+    "higgs": 4,
+    "psi": 1
+   },
+   "id": "D2",
+   "loop_topology": "fermiyon dongusu + higgs bacaklari",
+   "missing_inputs": [
+    "C_f",
+    "Y_f",
+    "lambda_H"
+   ],
+   "name": "Higgs dis alanlari ureten fermiyon donguleri",
+   "status": "REGISTERED_NOT_COMPUTED",
+   "symmetry_obstruction": "YOK",
+   "vertices": [
+    "Yukawa",
+    "\\lambda_H (H^\\dagger H)^2"
+   ]
+  },
+  {
+   "coefficient_produced": false,
+   "cross_sector_output_possible": false,
+   "dimension_counting": "psi F^2 = 5",
+   "evidence_level": "ESTABLISHED_MATHEMATICS",
+   "external_fields": {
+    "fermions": 0,
+    "gauge": 2,
+    "higgs": 0,
+    "psi": 1
+   },
+   "id": "D3",
+   "loop_topology": "iki ilmekli fermiyon dongusu",
+   "missing_inputs": [
+    "C_f",
+    "g, g_s, g'",
+    "sema"
+   ],
+   "name": "Gauge vertex'leri iceren fermiyon donguleri",
+   "status": "REGISTERED_NOT_COMPUTED",
+   "symmetry_obstruction": "YOK",
+   "vertices": [
+    "gauge f f",
+    "Yukawa",
+    "g_{\\psi H}\\psi^2 H^\\dagger H"
+   ]
+  },
+  {
+   "coefficient_produced": false,
+   "cross_sector_output_possible": false,
+   "dimension_counting": "psi^3 H^dag H ve psi(H^dag H)^2 = 5",
+   "evidence_level": "ESTABLISHED_MATHEMATICS",
+   "external_fields": {
+    "fermions": 0,
+    "higgs": 4,
+    "psi": 1
+   },
+   "id": "D4",
+   "loop_topology": "balik/sekiz topolojisi",
+   "missing_inputs": [
+    "lambda_psi",
+    "lambda_H",
+    "g_{psi H}"
+   ],
+   "name": "Skaler etkilesimlerle ek Higgs bacaklari",
+   "status": "REGISTERED_NOT_COMPUTED",
+   "symmetry_obstruction": "YOK",
+   "vertices": [
+    "\\lambda_\\psi\\psi^4",
+    "g_{\\psi H}\\psi^2H^\\dagger H",
+    "\\lambda_H(H^\\dagger H)^2"
+   ]
+  },
+  {
+   "coefficient_produced": false,
+   "cross_sector_output_possible": false,
+   "dimension_counting": "psi F Ftilde = 5",
+   "evidence_level": "DEFINITIONAL",
+   "external_fields": {
+    "fermions": 2,
+    "psi": 1
+   },
+   "id": "D5",
+   "loop_topology": "tek ilmek + epsilon tensor",
+   "missing_inputs": [
+    "gamma_5 recetesi",
+    "evanescent taban",
+    "C_f"
+   ],
+   "name": "CP-tek / CP-cift ayrimi (gamma5 ve dual operatorler)",
+   "status": "REGISTERED_NOT_COMPUTED",
+   "symmetry_obstruction": "YOK; gamma5 semasi secilmeden TANIMSIZ",
+   "vertices": [
+    "\\psi\\bar f i\\gamma_5 f (c^P)",
+    "\\psi F\\widetilde F",
+    "gauge f f"
+   ]
+  },
+  {
+   "coefficient_produced": false,
+   "cross_sector_output_possible": false,
+   "dimension_counting": "alan sayimi >= 8 -> dim-5 baz disi (CH4)",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "external_fields": {
+    "fermions": 2,
+    "psi": 2
+   },
+   "id": "D6",
+   "loop_topology": "yok (yeniden yazim)",
+   "missing_inputs": [
+    "redundant operator tabani",
+    "m_eff^2 ifadesi"
+   ],
+   "name": "EOM ve IBP donusumlerinin karisim uzerindeki etkisi",
+   "status": "REGISTERED_NOT_COMPUTED",
+   "symmetry_obstruction": "YOK; ama baz disi",
+   "vertices": [
+    "\\Box\\psi (psi EOM)",
+    "\\mathcal O_{\\rm SM}/\\Lambda (psi EOM terimi)"
+   ]
+  },
+  {
+   "coefficient_produced": false,
+   "cross_sector_output_possible": true,
+   "dimension_counting": "dim-4 x dim-4 -> dim-4 (psi fbar f)",
+   "evidence_level": "ESTABLISHED_ARGUMENT_NOT_FORMALISED",
+   "external_fields": {
+    "fermions": 2,
+    "psi": 1
+   },
+   "id": "D7",
+   "loop_topology": "tek ilmek (dim-4 operator karisimi)",
+   "missing_inputs": [
+    "y^S, y^P",
+    "C_f",
+    "esik semasi",
+    "mu"
+   ],
+   "name": "Vev sonrasi dim-4 psi fbar f sektoru",
+   "status": "REGISTERED_NOT_COMPUTED",
+   "symmetry_obstruction": "YOK: ayni harici alan icerigi -> karisim MUMKUN",
+   "vertices": [
+    "\\psi\\bar f (y^S + i y^P\\gamma_5) f",
+    "gauge f f",
+    "Yukawa"
+   ]
+  }
+ ],
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "n_classes": 7,
+ "n_computed": 0,
+ "n_cross_sector_output_possible": 1,
+ "purpose": "Yedi diyagram sinifi: gerekli vertexler, dis alan sayisi, dongu topolojisi, boyut sayimi, olasi simetri engeli ve eksik girdiler.",
+ "schema": "ptum.q52/v1.0",
+ "statement": "Diyagram CIZIMI/TOPOLOJISI ile gercek Feynman genligi hesabi ayridir. Hicbir genlik hesaplanmadi; hicbir katsayi uretilmedi."
+}

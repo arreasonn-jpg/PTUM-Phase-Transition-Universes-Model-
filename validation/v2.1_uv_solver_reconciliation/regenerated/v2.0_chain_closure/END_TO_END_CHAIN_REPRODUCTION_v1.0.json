@@ -1,0 +1,187 @@
+{
+ "schema": "ptum.end_to_end_chain_reproduction/v2",
+ "generated_utc": "2026-12-25T18:32:41Z",
+ "phase": "G6/G8 physical chain closure & numerical remediation v2.0",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "Can the smallest complete PTUM chain be reproduced end to end with one provenance trail?",
+ "chain": "G6 production -> relic bookkeeping -> G8 initial conditions -> thermal/decay evolution -> final thermal result",
+ "units_used": {
+  "omega_res_gev": 10000000000.0,
+  "m_chi_gev": 1000000000.0
+ },
+ "segments": [
+  {
+   "id": "S1",
+   "from": "PTUM resonance ODE",
+   "to": "a^3 n_chi(t_end)",
+   "status": "PASS",
+   "class": "SIMC (producer) + IN (RK4 cross-check, v1.0 T1-T8)",
+   "evidence": "G6_UV_CONVERGENCE_v1.0.json / G6_BDF_* (Wronskian, continuity)",
+   "value": 0.01514384508205597,
+   "limitation": "order-0 adiabatic estimator; UV tail divergent (9.3% window truncation measured)"
+  },
+  {
+   "id": "S2",
+   "from": "a^3 n_chi",
+   "to": "Y_chi and Omega_chi h^2",
+   "status": "PARTIAL",
+   "class": "IN (bridge, independent second arithmetic route)",
+   "evidence": "G6_G8_AUTOMATED_TRANSFER_v1.0.json links L1/L2",
+   "value": 5.204262537412127e+22,
+   "limitation": "requires EXTERNAL omega_res and m_chi; result is conditional"
+  },
+  {
+   "id": "S3",
+   "from": "G6 energy budget",
+   "to": "G8 initial conditions",
+   "status": "PARTIAL",
+   "class": "assumption, not derived",
+   "evidence": "energy accounting table; bridge link L3 is ACCOUNTING_ONLY",
+   "value": {
+    "condensate_fraction": 0.9550696066034159,
+    "bath_fraction": 0.044930393396584015
+   },
+   "limitation": "no chi -> SM operator; the split is an explicit assumption"
+  },
+  {
+   "id": "S4",
+   "from": "PTUM action",
+   "to": "Gamma_chi (decay width)",
+   "status": "FAIL",
+   "class": "MISSING",
+   "evidence": "WILSON_DECAY_DERIVATION_AUDIT_v1.0.json (C is EXTERNAL)",
+   "value": null,
+   "limitation": "the action has no dim-5 portal; Gamma_chi is an external input"
+  },
+  {
+   "id": "S5",
+   "from": "Gamma_chi and initial conditions",
+   "to": "T_reh, N_RD, entropy history",
+   "status": "PASS",
+   "class": "IN (independent integrators, closure report §5)",
+   "evidence": "G8_ENTROPY_THERMODYNAMICS_AUDIT_v1.0.json checks S1-S5",
+   "value": {
+    "T_reh_gev": 6.9780453543600975,
+    "entropy_drift": 2.1416722240943182e-07
+   },
+   "limitation": "output-grid localisation bias in T_reh; CALIBRATED g_*(T)"
+  },
+  {
+   "id": "S6",
+   "from": "T_reh",
+   "to": "relic budget (closing the loop)",
+   "status": "PASS",
+   "class": "IN (automatic transfer, no manual copy)",
+   "evidence": "bridge link L7 and the dilution link L5",
+   "value": {
+    "D": 0.18999308859787623,
+    "omega_chi_h2": 1.4279910296529695e+40
+   },
+   "limitation": "Omega h^2 uses illustrative (placeholder) units here; it is a bookkeeping demonstration, not a prediction"
+  }
+ ],
+ "energy_accounting": {
+  "g6_total_at_end_gev4": 1.2901540264754274e+39,
+  "g8_initial_total_gev4": 1.2901540264754274e+39,
+  "rel_difference": 0.0,
+  "note": "the G8 initial condition is built from the G6 energy budget, so the total is identical by construction; the non-trivial part is the split between condensate and bath, which is an assumption.",
+  "split": {
+   "condensate_fraction": 0.9550696066034159,
+   "bath_fraction": 0.044930393396584015
+  }
+ },
+ "bridge_payload_sha256": "41f518d6176d4fe9cf4288b8d2b251385ec5bd5a6e8baf2972ea00bf2adc0db1",
+ "chain_evidence": {
+  "g6_record_sha256": "946bdf8420ee99bbfaeaccaf47246441cbf426b1b348b1e500e9b75051a8d7c5",
+  "g8_record_sha256": "4bb01e2b847598d04891b276118c42a88713e1a4f353c2cfc3b29e5952822d01"
+ },
+ "checks": {
+  "E1_chain_segments_explicit": {
+   "pass": true,
+   "detail": {
+    "statuses": {
+     "S1": "PASS",
+     "S2": "PARTIAL",
+     "S3": "PARTIAL",
+     "S4": "FAIL",
+     "S5": "PASS",
+     "S6": "PASS"
+    }
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "E2_at_least_one_independent_recomputation": {
+   "pass": true,
+   "detail": {
+    "where": "bridge independent second arithmetic route (B3) and §5 S1-S5"
+   },
+   "independence_class": "IN"
+  },
+  "E3_units_preserved_end_to_end": {
+   "pass": true,
+   "detail": {
+    "g6_total_at_end_gev4": 1.2901540264754274e+39,
+    "g8_initial_total_gev4": 1.2901540264754274e+39,
+    "rel_difference": 0.0,
+    "note": "the G8 initial condition is built from the G6 energy budget, so the total is identical by construction; the non-trivial part is the split between condensate and bath, which is an assumption.",
+    "split": {
+     "condensate_fraction": 0.9550696066034159,
+     "bath_fraction": 0.044930393396584015
+    }
+   },
+   "independence_class": "SAME_IMPL"
+  },
+  "E4_missing_physics_not_marked_pass": {
+   "pass": true,
+   "detail": {
+    "failed": [
+     "S4"
+    ]
+   },
+   "independence_class": "SAME_IMPL"
+  }
+ },
+ "all_checks_pass": true,
+ "chain_closed": false,
+ "chain_observation": {
+  "chain_closed": false,
+  "why": "S4 (Gamma_chi from the PTUM action) fails and S3 is an assumption, so the chain is NOT closed and no integrated PTUM relic/thermal prediction is claimed.",
+  "note": "recorded as an observation, not as a failing verification check: the open segment IS the deliverable's finding."
+ },
+ "blocking_dependency": "Gamma_chi (and its Wilson coefficient) from the PTUM action; secondarily the chi -> SM thermalisation operator needed to justify S3.",
+ "verdict": {
+  "reproducible_segments": [
+   "S1",
+   "S5",
+   "S6"
+  ],
+  "partial_segments": [
+   "S2",
+   "S3"
+  ],
+  "failed_segments": [
+   "S4"
+  ],
+  "status": "PROVISIONAL",
+  "statement": "the numeric bookkeeping chain is now automated and traceable from S1 to S6, but the physical chain is broken at S4 and assumption-dependent at S3. No integrated PTUM prediction is claimed."
+ },
+ "limitations": [
+  "Illustrative external units (omega_res=1e10 GeV, m_chi=1e9 GeV) are placeholders for the transfer demonstration, not PTUM values.",
+  "Single configuration family; no scan."
+ ],
+ "raw_evidence": {
+  "json": "validation/v2.1_uv_solver_reconciliation/regenerated/v2.0_chain_closure/raw/qcd_scope_e2e_raw.json"
+ },
+ "evidence_sha256": {
+  "raw_json": "0ad6c67bfa2740eb55baeb16a105c0db56a8ce7649a66e8c905a96c85fa4a370",
+  "own_hash_note": "this file's own SHA256 is recorded in SHA256_MANIFEST_v1.0.txt: a self-embedded hash cannot match the file that contains it"
+ }
+}

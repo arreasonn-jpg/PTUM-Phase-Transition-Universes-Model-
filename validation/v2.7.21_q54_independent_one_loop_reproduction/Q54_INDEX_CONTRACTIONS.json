@@ -1,0 +1,1693 @@
+{
+  "arrangements": [
+    {
+      "alternating": true,
+      "flavour_value": "46-20i",
+      "insertion_leg": "H(0)",
+      "insertion_matrix": "C_d",
+      "perm": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sequence": "DCDC"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "50-48i",
+      "insertion_leg": "H(0)",
+      "insertion_matrix": "C_d",
+      "perm": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "sequence": "DCCD"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "54-44i",
+      "insertion_leg": "H(0)",
+      "insertion_matrix": "C_d",
+      "perm": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "sequence": "DDCC"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "54-44i",
+      "insertion_leg": "H(0)",
+      "insertion_matrix": "C_d",
+      "perm": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "sequence": "DDCC"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "50-48i",
+      "insertion_leg": "H(0)",
+      "insertion_matrix": "C_d",
+      "perm": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "sequence": "DCCD"
+    },
+    {
+      "alternating": true,
+      "flavour_value": "46-20i",
+      "insertion_leg": "H(0)",
+      "insertion_matrix": "C_d",
+      "perm": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "sequence": "DCDC"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "50+48i",
+      "insertion_leg": "Hc(1)",
+      "insertion_matrix": "C_d^*",
+      "perm": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "sequence": "CDDC"
+    },
+    {
+      "alternating": true,
+      "flavour_value": "46+20i",
+      "insertion_leg": "Hc(1)",
+      "insertion_matrix": "C_d^*",
+      "perm": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "sequence": "CDCD"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "50+48i",
+      "insertion_leg": "Hc(1)",
+      "insertion_matrix": "C_d^*",
+      "perm": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "sequence": "CDDC"
+    },
+    {
+      "alternating": true,
+      "flavour_value": "46+20i",
+      "insertion_leg": "Hc(1)",
+      "insertion_matrix": "C_d^*",
+      "perm": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "sequence": "CDCD"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "54+44i",
+      "insertion_leg": "Hc(1)",
+      "insertion_matrix": "C_d^*",
+      "perm": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "sequence": "CCDD"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "54+44i",
+      "insertion_leg": "Hc(1)",
+      "insertion_matrix": "C_d^*",
+      "perm": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "sequence": "CCDD"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "54-44i",
+      "insertion_leg": "H(2)",
+      "insertion_matrix": "C_d",
+      "perm": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "sequence": "DDCC"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "54-44i",
+      "insertion_leg": "H(2)",
+      "insertion_matrix": "C_d",
+      "perm": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "sequence": "DDCC"
+    },
+    {
+      "alternating": true,
+      "flavour_value": "46-20i",
+      "insertion_leg": "H(2)",
+      "insertion_matrix": "C_d",
+      "perm": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "sequence": "DCDC"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "50-48i",
+      "insertion_leg": "H(2)",
+      "insertion_matrix": "C_d",
+      "perm": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "sequence": "DCCD"
+    },
+    {
+      "alternating": true,
+      "flavour_value": "46-20i",
+      "insertion_leg": "H(2)",
+      "insertion_matrix": "C_d",
+      "perm": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "sequence": "DCDC"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "50-48i",
+      "insertion_leg": "H(2)",
+      "insertion_matrix": "C_d",
+      "perm": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "sequence": "DCCD"
+    },
+    {
+      "alternating": true,
+      "flavour_value": "46+20i",
+      "insertion_leg": "Hc(3)",
+      "insertion_matrix": "C_d^*",
+      "perm": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "sequence": "CDCD"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "50+48i",
+      "insertion_leg": "Hc(3)",
+      "insertion_matrix": "C_d^*",
+      "perm": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "sequence": "CDDC"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "54+44i",
+      "insertion_leg": "Hc(3)",
+      "insertion_matrix": "C_d^*",
+      "perm": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "sequence": "CCDD"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "54+44i",
+      "insertion_leg": "Hc(3)",
+      "insertion_matrix": "C_d^*",
+      "perm": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "sequence": "CCDD"
+    },
+    {
+      "alternating": false,
+      "flavour_value": "50+48i",
+      "insertion_leg": "Hc(3)",
+      "insertion_matrix": "C_d^*",
+      "perm": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "sequence": "CDDC"
+    },
+    {
+      "alternating": true,
+      "flavour_value": "46+20i",
+      "insertion_leg": "Hc(3)",
+      "insertion_matrix": "C_d^*",
+      "perm": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "sequence": "CDCD"
+    }
+  ],
+  "closed_forms": {
+    "tr[C_d Y_d Y_d^dag Y_d^dag]": "106-35i",
+    "tr[C_d Y_d^dag Y_d Y_d^dag]": "46-20i",
+    "tr[C_d Y_d^dag Y_d^dag Y_d]": "102-45i",
+    "tr[C_d^dag Y_d Y_d Y_d^dag]": "106+35i",
+    "tr[C_d^dag Y_d Y_d^dag Y_d]": "46+20i",
+    "tr[C_d^dag Y_d^dag Y_d Y_d]": "102+45i"
+  },
+  "colour": {
+    "comes_from": "gauge (SU(3)) indisi kontraksiyonu",
+    "derivation": "her vertex renk-singlet: delta^a{}_b; kapali kuark halkasi tr_c[delta] = sum_a 1 = N_c = 3 (QCD, main.tex:2193)",
+    "double_count_risk": "yok: renk izi diyagram basina BIR kez alinir",
+    "factor": 3,
+    "is_wick_contraction_count": false
+  },
+  "conjugate_value": "46+20i",
+  "contributions": [
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46-20i",
+      "insertion_leg": "H(0)",
+      "sequence": "DCDC",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50-48i",
+      "insertion_leg": "H(0)",
+      "sequence": "DCCD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54-44i",
+      "insertion_leg": "H(0)",
+      "sequence": "DDCC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54-44i",
+      "insertion_leg": "H(0)",
+      "sequence": "DDCC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50-48i",
+      "insertion_leg": "H(0)",
+      "sequence": "DCCD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46-20i",
+      "insertion_leg": "H(0)",
+      "sequence": "DCDC",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50+48i",
+      "insertion_leg": "Hc(1)",
+      "sequence": "CDDC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46+20i",
+      "insertion_leg": "Hc(1)",
+      "sequence": "CDCD",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50+48i",
+      "insertion_leg": "Hc(1)",
+      "sequence": "CDDC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46+20i",
+      "insertion_leg": "Hc(1)",
+      "sequence": "CDCD",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54+44i",
+      "insertion_leg": "Hc(1)",
+      "sequence": "CCDD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54+44i",
+      "insertion_leg": "Hc(1)",
+      "sequence": "CCDD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54-44i",
+      "insertion_leg": "H(2)",
+      "sequence": "DDCC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54-44i",
+      "insertion_leg": "H(2)",
+      "sequence": "DDCC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46-20i",
+      "insertion_leg": "H(2)",
+      "sequence": "DCDC",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50-48i",
+      "insertion_leg": "H(2)",
+      "sequence": "DCCD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46-20i",
+      "insertion_leg": "H(2)",
+      "sequence": "DCDC",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50-48i",
+      "insertion_leg": "H(2)",
+      "sequence": "DCCD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46+20i",
+      "insertion_leg": "Hc(3)",
+      "sequence": "CDCD",
+      "su2_factor_for_HdagH2": 1
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50+48i",
+      "insertion_leg": "Hc(3)",
+      "sequence": "CDDC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54+44i",
+      "insertion_leg": "Hc(3)",
+      "sequence": "CCDD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "54+44i",
+      "insertion_leg": "Hc(3)",
+      "sequence": "CCDD",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "0",
+      "dirac_x_colour": "0",
+      "flavour_value(sample 0)": "50+48i",
+      "insertion_leg": "Hc(3)",
+      "sequence": "CDDC",
+      "su2_factor_for_HdagH2": 0
+    },
+    {
+      "colour": 3,
+      "dirac_a": "2",
+      "dirac_x_colour": "6",
+      "flavour_value(sample 0)": "46+20i",
+      "insertion_leg": "Hc(3)",
+      "sequence": "CDCD",
+      "su2_factor_for_HdagH2": 1
+    }
+  ],
+  "decomposition": {
+    "alternating_diagrams": 2,
+    "colour": 3,
+    "dirac": 2,
+    "note": "12 = 2 (Dirac izi) x 3 (renk) x 1 (SU(2) indis kontraksiyonu) x 2 (iki sirali desen = h.c. cifti). Q53'un '2 x 3 x 2' carpimi DOGRU, ama ikinci 2'nin kaynagi eps_{ab}eps^{ab} DEGIL, h.c. ciftidir.",
+    "product": 12,
+    "su2_index_contraction": 1
+  },
+  "expected_12ReT": "552",
+  "expected_total_6T_plus_6Tconj": "552",
+  "flavour_rule": {
+    "all_verify": true,
+    "n_verifications": 48,
+    "rule": "tr[M1 M4^T M3 M2^T]",
+    "verification_rows": [
+      {
+        "agree": true,
+        "brute_force": "142-84i",
+        "rule_value": "142-84i",
+        "sample": 0,
+        "sequence": "CCCC"
+      },
+      {
+        "agree": true,
+        "brute_force": "10-94i",
+        "rule_value": "10-94i",
+        "sample": 0,
+        "sequence": "DCCC"
+      },
+      {
+        "agree": true,
+        "brute_force": "82-34i",
+        "rule_value": "82-34i",
+        "sample": 0,
+        "sequence": "CDCC"
+      },
+      {
+        "agree": true,
+        "brute_force": "54-44i",
+        "rule_value": "54-44i",
+        "sample": 0,
+        "sequence": "DDCC"
+      },
+      {
+        "agree": true,
+        "brute_force": "146-18i",
+        "rule_value": "146-18i",
+        "sample": 0,
+        "sequence": "CCDC"
+      },
+      {
+        "agree": true,
+        "brute_force": "46-20i",
+        "rule_value": "46-20i",
+        "sample": 0,
+        "sequence": "DCDC"
+      },
+      {
+        "agree": true,
+        "brute_force": "50+48i",
+        "rule_value": "50+48i",
+        "sample": 0,
+        "sequence": "CDDC"
+      },
+      {
+        "agree": true,
+        "brute_force": "86+38i",
+        "rule_value": "86+38i",
+        "sample": 0,
+        "sequence": "DDDC"
+      },
+      {
+        "agree": true,
+        "brute_force": "86-38i",
+        "rule_value": "86-38i",
+        "sample": 0,
+        "sequence": "CCCD"
+      },
+      {
+        "agree": true,
+        "brute_force": "50-48i",
+        "rule_value": "50-48i",
+        "sample": 0,
+        "sequence": "DCCD"
+      },
+      {
+        "agree": true,
+        "brute_force": "46+20i",
+        "rule_value": "46+20i",
+        "sample": 0,
+        "sequence": "CDCD"
+      },
+      {
+        "agree": true,
+        "brute_force": "146+18i",
+        "rule_value": "146+18i",
+        "sample": 0,
+        "sequence": "DDCD"
+      },
+      {
+        "agree": true,
+        "brute_force": "54+44i",
+        "rule_value": "54+44i",
+        "sample": 0,
+        "sequence": "CCDD"
+      },
+      {
+        "agree": true,
+        "brute_force": "82+34i",
+        "rule_value": "82+34i",
+        "sample": 0,
+        "sequence": "DCDD"
+      },
+      {
+        "agree": true,
+        "brute_force": "10+94i",
+        "rule_value": "10+94i",
+        "sample": 0,
+        "sequence": "CDDD"
+      },
+      {
+        "agree": true,
+        "brute_force": "142+84i",
+        "rule_value": "142+84i",
+        "sample": 0,
+        "sequence": "DDDD"
+      },
+      {
+        "agree": true,
+        "brute_force": "52-60i",
+        "rule_value": "52-60i",
+        "sample": 1,
+        "sequence": "CCCC"
+      },
+      {
+        "agree": true,
+        "brute_force": "78+14i",
+        "rule_value": "78+14i",
+        "sample": 1,
+        "sequence": "DCCC"
+      },
+      {
+        "agree": true,
+        "brute_force": "62-32i",
+        "rule_value": "62-32i",
+        "sample": 1,
+        "sequence": "CDCC"
+      },
+      {
+        "agree": true,
+        "brute_force": "84+38i",
+        "rule_value": "84+38i",
+        "sample": 1,
+        "sequence": "DDCC"
+      },
+      {
+        "agree": true,
+        "brute_force": "74-56i",
+        "rule_value": "74-56i",
+        "sample": 1,
+        "sequence": "CCDC"
+      },
+      {
+        "agree": true,
+        "brute_force": "84+26i",
+        "rule_value": "84+26i",
+        "sample": 1,
+        "sequence": "DCDC"
+      },
+      {
+        "agree": true,
+        "brute_force": "68-32i",
+        "rule_value": "68-32i",
+        "sample": 1,
+        "sequence": "CDDC"
+      },
+      {
+        "agree": true,
+        "brute_force": "74+54i",
+        "rule_value": "74+54i",
+        "sample": 1,
+        "sequence": "DDDC"
+      },
+      {
+        "agree": true,
+        "brute_force": "74-54i",
+        "rule_value": "74-54i",
+        "sample": 1,
+        "sequence": "CCCD"
+      },
+      {
+        "agree": true,
+        "brute_force": "68+32i",
+        "rule_value": "68+32i",
+        "sample": 1,
+        "sequence": "DCCD"
+      },
+      {
+        "agree": true,
+        "brute_force": "84-26i",
+        "rule_value": "84-26i",
+        "sample": 1,
+        "sequence": "CDCD"
+      },
+      {
+        "agree": true,
+        "brute_force": "74+56i",
+        "rule_value": "74+56i",
+        "sample": 1,
+        "sequence": "DDCD"
+      },
+      {
+        "agree": true,
+        "brute_force": "84-38i",
+        "rule_value": "84-38i",
+        "sample": 1,
+        "sequence": "CCDD"
+      },
+      {
+        "agree": true,
+        "brute_force": "62+32i",
+        "rule_value": "62+32i",
+        "sample": 1,
+        "sequence": "DCDD"
+      },
+      {
+        "agree": true,
+        "brute_force": "78-14i",
+        "rule_value": "78-14i",
+        "sample": 1,
+        "sequence": "CDDD"
+      },
+      {
+        "agree": true,
+        "brute_force": "52+60i",
+        "rule_value": "52+60i",
+        "sample": 1,
+        "sequence": "DDDD"
+      },
+      {
+        "agree": true,
+        "brute_force": "-152+1176i",
+        "rule_value": "-152+1176i",
+        "sample": 2,
+        "sequence": "CCCC"
+      },
+      {
+        "agree": true,
+        "brute_force": "-538+992i",
+        "rule_value": "-538+992i",
+        "sample": 2,
+        "sequence": "DCCC"
+      },
+      {
+        "agree": true,
+        "brute_force": "40-1308i",
+        "rule_value": "40-1308i",
+        "sample": 2,
+        "sequence": "CDCC"
+      },
+      {
+        "agree": true,
+        "brute_force": "430-1096i",
+        "rule_value": "430-1096i",
+        "sample": 2,
+        "sequence": "DDCC"
+      },
+      {
+        "agree": true,
+        "brute_force": "200-1294i",
+        "rule_value": "200-1294i",
+        "sample": 2,
+        "sequence": "CCDC"
+      },
+      {
+        "agree": true,
+        "brute_force": "690-1126i",
+        "rule_value": "690-1126i",
+        "sample": 2,
+        "sequence": "DCDC"
+      },
+      {
+        "agree": true,
+        "brute_force": "108+1290i",
+        "rule_value": "108+1290i",
+        "sample": 2,
+        "sequence": "CDDC"
+      },
+      {
+        "agree": true,
+        "brute_force": "-210+950i",
+        "rule_value": "-210+950i",
+        "sample": 2,
+        "sequence": "DDDC"
+      },
+      {
+        "agree": true,
+        "brute_force": "-210-950i",
+        "rule_value": "-210-950i",
+        "sample": 2,
+        "sequence": "CCCD"
+      },
+      {
+        "agree": true,
+        "brute_force": "108-1290i",
+        "rule_value": "108-1290i",
+        "sample": 2,
+        "sequence": "DCCD"
+      },
+      {
+        "agree": true,
+        "brute_force": "690+1126i",
+        "rule_value": "690+1126i",
+        "sample": 2,
+        "sequence": "CDCD"
+      },
+      {
+        "agree": true,
+        "brute_force": "200+1294i",
+        "rule_value": "200+1294i",
+        "sample": 2,
+        "sequence": "DDCD"
+      },
+      {
+        "agree": true,
+        "brute_force": "430+1096i",
+        "rule_value": "430+1096i",
+        "sample": 2,
+        "sequence": "CCDD"
+      },
+      {
+        "agree": true,
+        "brute_force": "40+1308i",
+        "rule_value": "40+1308i",
+        "sample": 2,
+        "sequence": "DCDD"
+      },
+      {
+        "agree": true,
+        "brute_force": "-538-992i",
+        "rule_value": "-538-992i",
+        "sample": 2,
+        "sequence": "CDDD"
+      },
+      {
+        "agree": true,
+        "brute_force": "-152-1176i",
+        "rule_value": "-152-1176i",
+        "sample": 2,
+        "sequence": "DDDD"
+      }
+    ],
+    "why": "Q kenarlari (1-2) ve (3-4), d kenarlari (2-3) ve (4-1) olan dongu icin acik indis toplami bu ifadeyi verir; M_v = C_d / C_d^* / Y_d / Y_d^*"
+  },
+  "h_c_relation": {
+    "consequence": "iki sirali desen birbirinin kompleks eslenigi -> toplam 2 Re",
+    "statement": "M^{h.c.} = eleman-eleman eslenik (transpoz DEGIL)",
+    "why": "h.c. terim -(M^dag)_{ji} dbar_j H^dag Q_i; (i=Q, j=d) konvansiyonunda bu M^* verir"
+  },
+  "module": "S7b index contractions and assembly",
+  "n_arrangements": 24,
+  "schema": "ptum.q54/v1.0",
+  "su2": {
+    "all_pairings_as_expected": true,
+    "alternating_gives_HdagH_squared": true,
+    "alternating_subset_of_index_ok": true,
+    "does_not_give_HdagH_squared_count": 12,
+    "factor_per_alternating_diagram": 1,
+    "gives_HdagH_squared_sequences": [
+      "DCDC",
+      "CDDC",
+      "DCCD",
+      "CDCD"
+    ],
+    "n_gives_HdagH_squared": 4,
+    "note": "Sirali olmayan desenlerin Dirac katsayisi a=0'dir; dolayisiyla kutbe katkida bulunmazlar (S6).",
+    "q_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "rows": [
+      {
+        "expected": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": false,
+        "sequence": "CCCC",
+        "structure_is_HdagH_squared": false,
+        "values": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": false,
+        "sequence": "DCCC",
+        "structure_is_HdagH_squared": false,
+        "values": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": false,
+        "sequence": "CDCC",
+        "structure_is_HdagH_squared": false,
+        "values": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": false,
+        "sequence": "DDCC",
+        "structure_is_HdagH_squared": false,
+        "values": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": false,
+        "sequence": "CCDC",
+        "structure_is_HdagH_squared": false,
+        "values": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": true,
+        "sequence": "DCDC",
+        "structure_is_HdagH_squared": true,
+        "values": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": true,
+        "sequence": "CDDC",
+        "structure_is_HdagH_squared": true,
+        "values": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": false,
+        "sequence": "DDDC",
+        "structure_is_HdagH_squared": false,
+        "values": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": false,
+        "sequence": "CCCD",
+        "structure_is_HdagH_squared": false,
+        "values": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": true,
+        "sequence": "DCCD",
+        "structure_is_HdagH_squared": true,
+        "values": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": true,
+        "sequence": "CDCD",
+        "structure_is_HdagH_squared": true,
+        "values": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": false,
+        "sequence": "DDCD",
+        "structure_is_HdagH_squared": false,
+        "values": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": false,
+        "sequence": "CCDD",
+        "structure_is_HdagH_squared": false,
+        "values": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": false,
+        "sequence": "DCDD",
+        "structure_is_HdagH_squared": false,
+        "values": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": false,
+        "sequence": "CDDD",
+        "structure_is_HdagH_squared": false,
+        "values": {
+          "0000": "-1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "-1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "-1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "-1"
+        }
+      },
+      {
+        "expected": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        },
+        "matches_expected_pairing": true,
+        "pairs_D_with_C_on_every_edge": false,
+        "sequence": "DDDD",
+        "structure_is_HdagH_squared": false,
+        "values": {
+          "0000": "1",
+          "0001": "0",
+          "0010": "0",
+          "0011": "1",
+          "0100": "0",
+          "0101": "0",
+          "0110": "0",
+          "0111": "0",
+          "1000": "0",
+          "1001": "0",
+          "1010": "0",
+          "1011": "0",
+          "1100": "1",
+          "1101": "0",
+          "1110": "0",
+          "1111": "1"
+        }
+      }
+    ],
+    "why": "Q-propagatoru iki Q bacagini delta^{alpha alpha'} ile baglar. sum_alpha eps_{alpha b} eps^{alpha c} = delta_b{}^c oldugu icin D-C cifti (H^dag H) verir. D-D cifti delta_{b b'} (H-H), C-C cifti delta^{b b'} (H^dag-H^dag) verir; bunlar A1 operator yapisi DEGILDIR. Yalnizca sirali desenlerde her Q kenari D-C ciftidir."
+  },
+  "target_form": "tr[C_d Y_d^dag Y_d Y_d^dag]",
+  "target_value": "46-20i",
+  "tensor_check": {
+    "is_proportional_to_operator": true,
+    "ratios": [
+      {
+        "T": "2",
+        "amplitude": "2208",
+        "index_assignment": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ratio": "1104"
+      },
+      {
+        "T": "1",
+        "amplitude": "1104",
+        "index_assignment": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "ratio": "1104"
+      },
+      {
+        "T": "1",
+        "amplitude": "1104",
+        "index_assignment": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "ratio": "1104"
+      },
+      {
+        "T": "2",
+        "amplitude": "2208",
+        "index_assignment": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "ratio": "1104"
+      },
+      {
+        "T": "1",
+        "amplitude": "1104",
+        "index_assignment": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "ratio": "1104"
+      },
+      {
+        "T": "1",
+        "amplitude": "1104",
+        "index_assignment": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "ratio": "1104"
+      }
+    ],
+    "tensor": "T = delta_{g2}^{b1} delta_{g4}^{b3} + delta_{g2}^{b3} delta_{g4}^{b1}",
+    "unique_ratios": [
+      "1104"
+    ]
+  },
+  "trace_reality": {
+    "non_commuting": "C_d ve Y_d matrisleri KOMUTATIF VARSAYILMADI; iz sirasi sabittir ve numunelerde non-abelian kontroller yapildi.",
+    "why_Re": "Iki sirali desen (DCDC ve CDCD) kompleks eslenik cift olusturur; fiziksel genlik ikisinin toplamidir -> 2 Re tr[...]; Re almak bir 'secim' degil, h.c. ciftin toplaminin sonucudur."
+  }
+}

@@ -1,0 +1,125 @@
+{
+ "schema": "ptum.o42.independent/v1.0",
+ "git_head_at_generation": "55eecba91554cb057907bb0e4b7dc0e9b739ca21",
+ "routes": {
+  "A_main": "solve the linear equation and read off the exponent (O4.1 and §2)",
+  "B_hamiltonian": "vary the quadratic Hamiltonian and identify the source term",
+  "C_wronskian": "Liouville/Wronskian on the damped equation, no solution needed",
+  "D_continuity": "sector continuity equations from the full RHS of the source"
+ },
+ "which_are_genuinely_independent": {
+  "B": "yes for the exchange term (variational rather than term-by-term bookkeeping)",
+  "C": "yes for the amplitude decay and the multiplier product (no linear solve in z)",
+  "D": "yes for the conservation statements (uses the real right-hand side, not my algebra)"
+ },
+ "wronskian_rows": [
+  {
+   "V0_GeV4": 1e+58,
+   "m_psi_GeV": 100000000000.0,
+   "H_over_m_Phi": 0.4006757790985886,
+   "multiplier_product": 0.0005247647429211656,
+   "amplitude_decay_from_product": 0.022907744169192338,
+   "amplitude_decay_from_formula": 0.02290774416919235,
+   "identity_residual": 1.0408340855860843e-17,
+   "sum_of_exponents_per_period": -7.552560504524957
+  },
+  {
+   "V0_GeV4": 1e+64,
+   "m_psi_GeV": 10000000000000.0,
+   "H_over_m_Phi": 0.4006757790985886,
+   "multiplier_product": 0.0005247647429211651,
+   "amplitude_decay_from_product": 0.022907744169192328,
+   "amplitude_decay_from_formula": 0.022907744169192338,
+   "identity_residual": 1.0408340855860843e-17,
+   "sum_of_exponents_per_period": -7.5525605045249575
+  },
+  {
+   "V0_GeV4": 1e+61,
+   "m_psi_GeV": 100000000000.0,
+   "H_over_m_Phi": 0.4006757790985886,
+   "multiplier_product": 0.0005247647429211656,
+   "amplitude_decay_from_product": 0.022907744169192338,
+   "amplitude_decay_from_formula": 0.02290774416919235,
+   "identity_residual": 1.0408340855860843e-17,
+   "sum_of_exponents_per_period": -7.552560504524957
+  }
+ ],
+ "wronskian_numerical": {
+  "a": -0.7483,
+  "q": -0.367,
+  "H_over_m_Phi": 0.4006757790985886,
+  "W_start": 1.0,
+  "W_end": 0.02290774416919339,
+  "W_expected": 0.02290774416919235,
+  "relative_residual": 4.543590490179551e-14,
+  "multipliers": [
+   0.0058074325914905245,
+   3.944556188695037
+  ],
+  "product_of_multipliers": 0.022907744169193205,
+  "product_expected": 0.02290774416919235
+ },
+ "hamiltonian_route": {
+  "definition": "H_δ = ½δψ̇² + ½m_eff²δψ²   (the raw, unshifted quadratic Hamiltonian)",
+  "derived": "dH_δ/dt = −3Hδψ̇² + ½(dm_eff²/dt)δψ²",
+  "reading": "the first term is expansion (always a loss); the second is the exchange with Φ, whose sign is set by the sign of dm_eff²/dt. While the tachyon deepens, dm_eff²/dt < 0 and the perturbation's raw energy decreases even as its amplitude grows",
+  "adiabatic_invariant": "I = H_δ/ω with ω² = |m_eff²| would be conserved for slow variation; here d ln|m_eff|/dt ~ m_Φ is not slow compared with the growth rate, so I is not conserved and no invariant-based shortcut exists",
+  "why_the_energy_can_be_negative": "m_eff² < 0 makes the quadratic Hamiltonian unbounded below; a growing tachyon mode is the field rolling off a maximum, i.e. lowering its own energy density"
+ },
+ "continuity_route": {
+  "sector_equations": [
+   "dρ_ψ/dt + 3H(ρ_ψ + p_ψ) = +Q",
+   "dρ_Φ/dt + 3H(ρ_Φ + p_Φ) = −Q",
+   "dρ_total/dt + 3H(ρ_total + p_total) = 0 (identically)"
+  ],
+  "checks": [
+   {
+    "Phi_over_Phi_c": 0.9,
+    "psi": 1000000000000.0,
+    "psi_dot": 300000.0,
+    "Q_GeV4": -3.7477117371592954e+57,
+    "psi_continuity_residual": 0.0,
+    "psi_relative_residual": 0.0,
+    "phi_continuity_residual": 7.183756473259856e+48,
+    "phi_relative_residual": 1.9168380540134675e-09,
+    "total_residual": 7.183756473259856e+48,
+    "total_relative_residual": 1.9168380540134675e-09,
+    "rho_psi": -9.475000000000009e+48,
+    "rho_phi": 1.5633872575041243e+56
+   },
+   {
+    "Phi_over_Phi_c": 0.5,
+    "psi": 5000000000000.0,
+    "psi_dot": -2000000.0,
+    "Q_GeV4": -5.2051551904990225e+57,
+    "psi_continuity_residual": 0.0,
+    "psi_relative_residual": 0.0,
+    "phi_continuity_residual": 1.0829594498939922e+49,
+    "phi_relative_residual": 2.080551703570183e-09,
+    "total_residual": 1.0829594498939922e+49,
+    "total_relative_residual": 2.080551703570183e-09,
+    "rho_psi": -9.218750000000002e+50,
+    "rho_phi": 4.8514278075045573e+55
+   },
+   {
+    "Phi_over_Phi_c": 0.2,
+    "psi": -4000000000000.0,
+    "psi_dot": 700000.0,
+    "Q_GeV4": 1.3325197287677496e+56,
+    "psi_continuity_residual": 0.0,
+    "psi_relative_residual": 0.0,
+    "phi_continuity_residual": 1.9876883300762345e+48,
+    "phi_relative_residual": 1.491676473649177e-08,
+    "total_residual": 1.9876883300762345e+48,
+    "total_relative_residual": 1.491676473649177e-08,
+    "rho_psi": -7.616e+50,
+    "rho_phi": 7.778140612816679e+54
+   }
+  ],
+  "max_psi_relative_residual": 0.0,
+  "max_phi_relative_residual": 1.491676473649177e-08,
+  "max_total_relative_residual": 1.491676473649177e-08
+ },
+ "synthetic_disclaimer": "the Wronskian numerical check integrates a prescribed Mathieu coefficient, not a PTUM parameter set. It confirms the implementation; it is not physical evidence",
+ "label": "ANALYTICALLY_DERIVED"
+}

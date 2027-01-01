@@ -1,0 +1,208 @@
+{
+ "checks": {
+  "frozen_invariants": {
+   "match": true,
+   "observed_gate_status": {
+    "Gate 5": "NOT MET",
+    "Gate 6": "NOT MET",
+    "Gate 8": "PARTIAL",
+    "Gate 9": "NOT MET"
+   },
+   "observed_p01": "NOT STARTED",
+   "observed_s1": "SUSPENDED_PENDING_PREREQUISITE",
+   "observed_stage_5": "CLOSED"
+  },
+  "o45_manifest": {
+   "bad": [],
+   "expected_entries": 34,
+   "match": true,
+   "mismatches": 0,
+   "observed": 34
+  },
+  "o46_manifest": {
+   "bad": [],
+   "expected_entries": 19,
+   "match": true,
+   "mismatches": 0,
+   "observed": 19
+  },
+  "o47_manifest": {
+   "bad": [],
+   "expected_entries": 26,
+   "match": true,
+   "mismatches": 0,
+   "observed": 26
+  },
+  "prereg_hash": {
+   "expected": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+   "match": true,
+   "observed": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d"
+  },
+  "prior_packages_untouched": {
+   "match": true,
+   "note": "dokuz paket (Q51 dahil) yalnizca okunur",
+   "unexpected_lines": []
+  },
+  "q47_manifest": {
+   "bad": [],
+   "expected_entries": 19,
+   "match": true,
+   "mismatches": 0,
+   "observed": 19
+  },
+  "q48_manifest": {
+   "bad": [],
+   "expected_entries": 24,
+   "match": true,
+   "mismatches": 0,
+   "observed": 24
+  },
+  "q48_verdict_recorded": {
+   "expected": "RENORMALIZATION_INCOMPLETE",
+   "match": true,
+   "observed": "RENORMALIZATION_INCOMPLETE"
+  },
+  "q49_basis_recorded": {
+   "expected": {
+    "complex": 27,
+    "species": 3
+   },
+   "match": true,
+   "observed": {
+    "complex": 27,
+    "species": 3
+   }
+  },
+  "q49_commit_present": {
+   "expected": "00d3a4f",
+   "is_ancestor_of_head": true,
+   "match": true,
+   "note": "sabit SHA'ya capalanir; HEAD ile karsilastirilmaz",
+   "observed": "00d3a4f"
+  },
+  "q49_manifest": {
+   "bad": [],
+   "expected_entries": 26,
+   "match": true,
+   "mismatches": 0,
+   "observed": 26
+  },
+  "q501_manifest": {
+   "bad": [],
+   "expected_entries": 21,
+   "match": true,
+   "mismatches": 0,
+   "observed": 21
+  },
+  "q501_verdict_recorded": {
+   "expected": "Q50_BASIS_CORRECTED",
+   "match": true,
+   "observed": "Q50_BASIS_CORRECTED"
+  },
+  "q50_base_present": {
+   "expected": "329acaf",
+   "is_ancestor_of_head": true,
+   "match": true,
+   "note": "sabit SHA'ya capalanir; HEAD ile karsilastirilmaz",
+   "observed": "329acaf"
+  },
+  "q50_change_scope": {
+   "expected": [
+    24,
+    0,
+    0
+   ],
+   "match": true,
+   "observed": [
+    24,
+    0,
+    0
+   ]
+  },
+  "q50_head_present": {
+   "expected": "1a4179c",
+   "is_ancestor_of_head": true,
+   "match": true,
+   "note": "sabit SHA'ya capalanir; HEAD ile karsilastirilmaz",
+   "observed": "1a4179c"
+  },
+  "q50_manifest": {
+   "bad": [],
+   "expected_entries": 23,
+   "match": true,
+   "mismatches": 0,
+   "observed": 23
+  },
+  "q51_change_scope": {
+   "expected": [
+    28,
+    0,
+    0
+   ],
+   "match": true,
+   "observed": [
+    28,
+    0,
+    0
+   ]
+  },
+  "q51_cross_decision_recorded": {
+   "expected": "FORBIDDEN_ALL_PAIRINGS",
+   "match": true,
+   "observed": "FORBIDDEN_ALL_PAIRINGS"
+  },
+  "q51_head_present": {
+   "expected": "af1b918",
+   "is_ancestor_of_head": true,
+   "match": true,
+   "note": "sabit SHA'ya capalanir; HEAD ile karsilastirilmaz",
+   "observed": "af1b918"
+  },
+  "q51_manifest": {
+   "bad": [],
+   "expected_entries": 27,
+   "match": true,
+   "mismatches": 0,
+   "observed": 27
+  },
+  "q51_parent_is_q501": {
+   "expected": "515ba28",
+   "match": true,
+   "observed": "515ba28"
+  },
+  "q51_parent_present": {
+   "expected": "515ba28",
+   "is_ancestor_of_head": true,
+   "match": true,
+   "note": "sabit SHA'ya capalanir; HEAD ile karsilastirilmaz",
+   "observed": "515ba28"
+  },
+  "q51_verdict_recorded": {
+   "expected": "COMBINED_BASIS_PARTIAL",
+   "match": true,
+   "observed": "COMBINED_BASIS_PARTIAL"
+  },
+  "sim_hash": {
+   "expected": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9",
+   "match": true,
+   "observed": "c957bbe5aa51eb380247a960e57f358824b849d5229bb9d718be13a12a9974a9"
+  },
+  "tex_hash": {
+   "expected": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+   "match": true,
+   "observed": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+  }
+ },
+ "failing_checks": [],
+ "generated_utc": "2026-12-29T17:14:38Z",
+ "q49_commit": "00d3a4f",
+ "q50_base": "329acaf",
+ "q50_head": "1a4179c",
+ "q51_head": "af1b918",
+ "q51_parent": "515ba28",
+ "q52_parent": "af1b918",
+ "read_only_policy": "Q52 hicbir onceki paket dosyasini yazmaz; yalnizca okur.",
+ "schema": "ptum.q52/v1.0",
+ "separation_note": "Bu dosya yalnizca depo duzeyi dogrulama icerir; hicbir fiziksel iddia bu dosyaya dayandirilmaz (Q52 MD 'PROVENANS_VE_DEGISMEZLER_Q52.md').",
+ "verdict": "TAM DOGRULANDI"
+}

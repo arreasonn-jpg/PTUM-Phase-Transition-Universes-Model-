@@ -1,0 +1,169 @@
+{
+  "evidence_checks_ok": false,
+  "fully_specified_ids": [
+    "KC01"
+  ],
+  "how_determined": "Her kalem icin main.tex'te kanit arandi: tanim satiri, yokluk taramasi veya sayisal deger. Durumlar kanita gore atandi; hicbir deger uydurulmadi.",
+  "items": [
+    {
+      "check": true,
+      "evidence": "main.tex:2149-2155",
+      "id": "KC01",
+      "item": "F_d operator tanimi",
+      "status": "SPECIFIED"
+    },
+    {
+      "evidence": "main.tex:2157 yalnizca 'flavour matrices' der",
+      "found": false,
+      "id": "KC02",
+      "item": "C_d matris boyutu (3x3?)",
+      "searched": [
+        "3\\times3 C_d"
+      ],
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "evidence": "main.tex:2184-2186 'unspecified'",
+      "found": true,
+      "id": "KC03",
+      "item": "C_d texture ve degerleri",
+      "searched": [
+        "texture"
+      ],
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "check": true,
+      "evidence": "main.tex:2255-2260 (sembolik Yukawa sektoru)",
+      "id": "KC04",
+      "item": "Y_d degerleri",
+      "status": "PARTIALLY_SPECIFIED"
+    },
+    {
+      "check": false,
+      "evidence": "main.tex:2360 'free parameters'",
+      "id": "KC05",
+      "item": "Lambda degeri / Wilson normalizasyonu",
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "evidence": "main.tex:5543 yalnizca skaler CW baglami",
+      "found": true,
+      "id": "KC06",
+      "item": "MS-bar operator renormalizasyon recetesi",
+      "searched": [
+        "operator renormalization",
+        "MS-bar scheme"
+      ],
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "evidence": "main.tex:5532 yalnizca skaler isi cekirdegi",
+      "found": false,
+      "id": "KC07",
+      "item": "dim-5 sektoru icin d=4-2eps",
+      "searched": [
+        "4-2\\epsilon"
+      ],
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "found": false,
+      "id": "KC08",
+      "item": "gamma5 / evanescent recetesi",
+      "searched": [
+        "evanescent",
+        "NDR"
+      ],
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "found": false,
+      "id": "KC09",
+      "item": "alan Z'leri (Z_psi, Z_H, Z_f)",
+      "searched": [
+        "wavefunction renormalization"
+      ],
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "found": false,
+      "id": "KC10",
+      "item": "CP(psi)",
+      "searched": [
+        "CP of"
+      ],
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "evidence": "main.tex:2176-2186",
+      "id": "KC11",
+      "item": "psi-paritesi: tam mi kirik mi",
+      "status": "PARTIALLY_SPECIFIED"
+    },
+    {
+      "evidence": "main.tex:2096-2102 EOM var, taban secimi yok",
+      "found": false,
+      "id": "KC12",
+      "item": "EOM/IBP redundant taban secimi",
+      "searched": [
+        "integration by parts"
+      ],
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "found": false,
+      "id": "KC13",
+      "item": "gauge fixing / bagimsizlik",
+      "searched": [
+        "Feynman gauge",
+        "gauge fixing"
+      ],
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "found": true,
+      "id": "KC14",
+      "item": "matching / esik kosullari",
+      "searched": [
+        "matching conditions"
+      ],
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "found": false,
+      "id": "KC15",
+      "item": "farkli-bacak ADM konvansiyonu",
+      "searched": [
+        "operator mixing",
+        "anomalous dimension matrix"
+      ],
+      "status": "NOT_SPECIFIED"
+    },
+    {
+      "evidence": "main.tex:2255-2260 (kutle = Y v/sqrt2; sayi yok)",
+      "id": "KC16",
+      "item": "kuark kutleleri (IR regulateur)",
+      "status": "PARTIALLY_SPECIFIED"
+    }
+  ],
+  "module": "S12 canonical inputs",
+  "n_fully_specified": 1,
+  "n_inputs": 16,
+  "schema": "ptum.q54/v1.0",
+  "searched_not_found": [
+    "KC02",
+    "KC07",
+    "KC08",
+    "KC09",
+    "KC10",
+    "KC12",
+    "KC13",
+    "KC15"
+  ],
+  "status_counts": {
+    "NOT_SPECIFIED": 12,
+    "PARTIALLY_SPECIFIED": 3,
+    "SPECIFIED": 1
+  }
+}

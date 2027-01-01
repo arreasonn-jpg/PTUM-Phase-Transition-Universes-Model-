@@ -1,0 +1,190 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "bad": [],
+   "id": "N0",
+   "max_abs_diff": 0.0,
+   "name": "tum operatorlerin kutle boyutu 5",
+   "ok": true,
+   "tolerance": 0.0,
+   "values": {
+    "D5-A1": 5,
+    "D5-B1": 5,
+    "D5-B2": 5,
+    "D5-B3": 5,
+    "D5-B4": 5,
+    "D5-B5": 5,
+    "D5-B6": 5,
+    "D5-B7": 5,
+    "D5-B8": 5,
+    "D5-C1": 5,
+    "D5-C2": 5,
+    "D5-C3": 5,
+    "D5-C4": 5,
+    "D5-M1": 5,
+    "D5-M2": 5
+   }
+  },
+  {
+   "id": "N1",
+   "max_abs_diff": 0.0,
+   "name": "U(1)_Y singletlik (psi, H^dag H, alan siddetleri)",
+   "ok": true,
+   "tolerance": 1e-12,
+   "values": {
+    "B_munu": 0.0,
+    "G_munu": 0.0,
+    "H_dag_H (Y(H^dag)+Y(H))": 0.0,
+    "O_d": 5.551115123125783e-17,
+    "O_e": 0.0,
+    "O_u": 0.0,
+    "W_munu": 0.0,
+    "psi": 0.0
+   }
+  },
+  {
+   "failing": [],
+   "id": "N2",
+   "max_abs_diff": 0.0,
+   "n_checked": 26,
+   "name": "Lorentz/adjoint indeks dengesi (LaTeX ayristirma)",
+   "ok": true,
+   "tolerance": 0.0
+  },
+  {
+   "consequence": "psi Wtilde B = psi W Btilde oldugu icin karisik sektorde yalnizca 2 bagimsiz operator vardir: psi W B ve psi W Btilde",
+   "id": "N3",
+   "identities": [
+    "Ftilde.Gtilde = F.G",
+    "Ftilde.G = F.Gtilde"
+   ],
+   "max_abs_diff": 8.881784197001252e-16,
+   "name": "dual alan siddeti ozdeslikleri",
+   "ok": true,
+   "tolerance": 1e-10,
+   "vals": {
+    "FtG_minus_FGt": 0.0,
+    "FtGt_minus_FG": 8.881784197001252e-16
+   }
+  },
+  {
+   "id": "N4",
+   "max_abs_diff": 8.881784197001252e-16,
+   "name": "karisik sektor rank = 2",
+   "ok": true,
+   "rank": 2,
+   "residual": 8.881784197001252e-16,
+   "tolerance": 1e-10
+  },
+  {
+   "cp_even": 7,
+   "cp_odd": 4,
+   "id": "N5",
+   "max_abs_diff": 0.0,
+   "n": 15,
+   "name": "CP = P x C (tum operatorler C-even)",
+   "ok": true,
+   "tolerance": 0.0
+  },
+  {
+   "abs_diff": 0.0,
+   "consequence": "J^mu gercek ve gauge-invariant; C1/C2/C3 iliskisi bu ozdeslige dayanir",
+   "id": "N6",
+   "imag_J": 0.0,
+   "lhs": [
+    -0.2819596401732358,
+    0.6672962470060206
+   ],
+   "max_abs_diff": 0.0,
+   "name": "(D H)^dag H = 1/2 d(H^dag H) + (i/2) J",
+   "ok": true,
+   "rhs": [
+    -0.2819596401732358,
+    0.6672962470060206
+   ],
+   "tolerance": 1e-12
+  },
+  {
+   "consequence": "C3 (d psi J) hareket denklemi uzerinde toplam tureve iner",
+   "divJ_on_eom": 6.661338147750939e-16,
+   "id": "N7",
+   "identity_residual": 0.0,
+   "max_abs_diff": 6.661338147750939e-16,
+   "name": "div J = i[H^dag D^2 H - h.c.]; H EOM uzerinde 0",
+   "ok": true,
+   "tolerance": 1e-12
+  },
+  {
+   "abs_diff": 2.7755575615628914e-17,
+   "consequence": "C1 bagimsiz degil (off-shell C sinifi boyutu 2)",
+   "id": "N8",
+   "lhs": 0.16702586558027777,
+   "max_abs_diff": 2.7755575615628914e-17,
+   "name": "IBP zinciri: psi(DH)^2 = TD - dpsi(DH)^dag H - psi(D^2H)^dag H",
+   "ok": true,
+   "reconstructed": 0.16702586558027774,
+   "tolerance": 1e-10
+  },
+  {
+   "id": "N9",
+   "max_abs_diff": 0.0,
+   "n": 15,
+   "n_unique": 15,
+   "name": "mukerrer operator yok",
+   "ok": true,
+   "tolerance": 0.0
+  },
+  {
+   "id": "N10",
+   "max_abs_diff": 0.0,
+   "n_psi": {
+    "D5-A1": 1,
+    "D5-B1": 1,
+    "D5-B2": 1,
+    "D5-B3": 1,
+    "D5-B4": 1,
+    "D5-B5": 1,
+    "D5-B6": 1,
+    "D5-B7": 1,
+    "D5-B8": 1,
+    "D5-C1": 1,
+    "D5-C2": 1,
+    "D5-C3": 1,
+    "D5-C4": 1,
+    "D5-M1": 3,
+    "D5-M2": 5
+   },
+   "name": "tum operatorler psi-tek",
+   "ok": true,
+   "tolerance": 0.0
+  },
+  {
+   "abs_diff": 2.220446049250313e-16,
+   "after": 0.8921253847489281,
+   "before": 0.8921253847489279,
+   "consequence": "B-W karisimi YALNIZCA adjoint cifti ile gauge-invarianttir",
+   "id": "N11",
+   "max_abs_diff": 2.220446049250313e-16,
+   "name": "psi W^I B^I adjoint kontraksiyonunun degismezligi",
+   "ok": true,
+   "tolerance": 1e-12
+  },
+  {
+   "eom": 11,
+   "ibp": 14,
+   "id": "N12",
+   "max_abs_diff": 0.0,
+   "name": "liste sayimi tutarliligi",
+   "off_shell": 15,
+   "ok": true,
+   "tolerance": 0.0
+  }
+ ],
+ "explicit_limit": "Bu kontroller operator UZAYININ ve sembolik cebirin tutarliligini dogrular; fiziksel katsayilarin degerini veya operatorlerin dogada gerceklesmesini DOGRULUGUNU kanitlamaz.",
+ "failing": [],
+ "generated_utc": "2026-12-29T15:49:04Z",
+ "n_checks": 13,
+ "purpose": "Sayisal/cebirsel kontroller: boyut, gauge, Lorentz, CP, EOM/IBP ozdeslikleri, mukerrerlik, psi paritesi",
+ "schema": "ptum.q50/v1.0"
+}

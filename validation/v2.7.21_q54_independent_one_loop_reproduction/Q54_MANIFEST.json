@@ -1,0 +1,11 @@
+{
+  "module": "S18 manifest",
+  "n_entries": 32,
+  "path": "Q54_SHA256_MANIFEST.txt",
+  "schema": "ptum.q54/v1.0",
+  "verified": {
+    "mismatches": [],
+    "n": 32,
+    "ok": true
+  }
+}

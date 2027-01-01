@@ -1,0 +1,38 @@
+{
+  "backreaction": "hesaplanamaz (0/5)",
+  "canonical_source_modified": false,
+  "gates": {
+    "gate_5": "NOT MET",
+    "gate_6": "NOT MET",
+    "gate_8": "PARTIAL",
+    "gate_9": "NOT MET"
+  },
+  "n_k_zero_not_used": true,
+  "new_campaigns_started": {
+    "3d_lattice": false,
+    "quantum_seed": false,
+    "stage_5": false,
+    "waterfall": false
+  },
+  "new_coefficients_assigned": false,
+  "null_replaced_by_zero": false,
+  "p01": "NOT STARTED",
+  "particle_number": "null (hesaplanamaz)",
+  "physical_completion_claim_pct": null,
+  "prior_packages_modified": false,
+  "pull_requests": {
+    "merge": "NONE",
+    "pr_36": "OPEN",
+    "pr_37": "DRAFT"
+  },
+  "q56_started": false,
+  "q571_conventions": "A/B karistirilmadi",
+  "q57_b_convention": "kuantum mod uretiminin kaniti DEGIL",
+  "q58_modified": false,
+  "q59_started": true,
+  "q60_started": false,
+  "qfa": "QFA_RESULT_UNCHANGED",
+  "schema": "ptum.q59/v1.0",
+  "stage_5": "CLOSED",
+  "title": "Q59 degismezleri"
+}

@@ -1,0 +1,126 @@
+{
+  "Q61_yayimlanan_ussu": 1.7943307602844807,
+  "faktor_2x2": {
+    "HER_IKISI": {
+      "aciklama": "clongdouble + kappa*deta<=0.4 adim",
+      "egimler": [
+        8.680659352497921e-05,
+        0.004596495897629284,
+        -0.0020524900899487287
+      ],
+      "ladder": [
+        2048.0,
+        4096.0,
+        8192.0,
+        16384.0
+      ],
+      "ren4": [
+        0.4279298782348633,
+        0.42795562744140625,
+        0.4293212890625,
+        0.4287109375
+      ],
+      "ust_egim": -0.0020524900899487287
+    },
+    "Q61_BENZERI": {
+      "aciklama": "double hassasiyet + sabit 700 adim",
+      "egimler": [
+        8.439522873078188e-05,
+        0.011349069937020841,
+        0.6225087424730033
+      ],
+      "ladder": [
+        2048.0,
+        4096.0,
+        8192.0,
+        16384.0
+      ],
+      "ren4": [
+        0.4279305934906006,
+        0.42795562744140625,
+        0.43133544921875,
+        0.6640625
+      ],
+      "ust_egim": 0.6225087424730033
+    },
+    "SADECE_COZUNURLUK": {
+      "aciklama": "double + kappa*deta<=0.4 adim",
+      "egimler": [
+        8.439522873078188e-05,
+        0.004801584396217488,
+        -0.002257578588536825
+      ],
+      "ladder": [
+        2048.0,
+        4096.0,
+        8192.0,
+        16384.0
+      ],
+      "ren4": [
+        0.4279305934906006,
+        0.42795562744140625,
+        0.42938232421875,
+        0.4287109375
+      ],
+      "ust_egim": -0.002257578588536825
+    },
+    "SADECE_HASSASIYET": {
+      "aciklama": "clongdouble + sabit 700 adim",
+      "egimler": [
+        8.680659352497921e-05,
+        0.011349069937020841,
+        0.6225087424730033
+      ],
+      "ladder": [
+        2048.0,
+        4096.0,
+        8192.0,
+        16384.0
+      ],
+      "ren4": [
+        0.4279298782348633,
+        0.42795562744140625,
+        0.43133544921875,
+        0.6640625
+      ],
+      "ust_egim": 0.6225087424730033
+    }
+  },
+  "legacy_kopya": {
+    "amaci": "Q61 motorunun degistirilmemis kopyasi ile 1.7943 ussunun birebir yeniden uretimi",
+    "anahtar_sayilar": {
+      "delta_m_phi2_over_m_phi2_at_Mpl": 0.019301610637115593,
+      "exchange_psi2_exponent": 2.1496571824629833,
+      "h_i": 15.939735659009884,
+      "m2_i_over_mu2": 5881.413769704381,
+      "mixed_counterterm_ratio": 2.712707544390977,
+      "p_ren_B0_L4096": 499018.68845939636,
+      "psi2_ren_B0_L4096": 5.603707889753423,
+      "rho_bare_exponent": 3.8554414187468997,
+      "rho_ren_B0_L4096": 2029645.4358711243,
+      "rho_ren_exponent_B0_order4": 1.7943307602844807
+    },
+    "birebir_ayni": true,
+    "kopya_denetim_ozeti": {
+      "CLOSED": 3,
+      "CONDITIONALLY_CLOSED": 4,
+      "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS": 1,
+      "NOT_ESTABLISHED": 2,
+      "NOT_STARTED": 1,
+      "PARTIAL": 2
+    },
+    "kopya_ortam_notu": "Kopya repo disinda calistigi icin yalnizca depo-bagimli denetimler (manifest/provenance/main.tex hash) basarisiz olur; fiziksel sayilar deterministik olarak aynidir.",
+    "kopya_sha256_kaynak": "orijinal dosya degistirilmedi",
+    "psi2_exponent": 2.1496571824629833,
+    "psi2_ren_B0_L4096": 5.603707889753423,
+    "rho_bare_exponent": 3.8554414187468997,
+    "rho_ren_B0_L4096": 2029645.4358711243,
+    "schema": "ptum.q63/v1.0",
+    "ussu_q61": 1.7943307602844807,
+    "ussu_q61_yayimlanan": 1.7943307602844807,
+    "yontem": "validation/v2.7.30_.../code/ptum_q61_quantum_renormalization.py dosyasi salt-okunur kopyalandi, /tmp/q61_legacy/code altinda calistirildi; Q61 kaniti UZERINE YAZILMADI (yazma yollari kopyanin kendi agaci)"
+  },
+  "schema": "ptum.q63/v1.0",
+  "sinif": "NOT_A_STABLE_ASYMPTOTIC_EXPONENT",
+  "yorum": "Q61'in 1.79'u sabit ayrim (Lambda) ile artefakt bir usstur; hassasiyet ve faz cozunurlugu ayri ayri ussu dusurur, birlikte sifirlar. Bu, Q62'nin teshisini bagimsiz olarak dogrular."
+}

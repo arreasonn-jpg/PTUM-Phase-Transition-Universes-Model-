@@ -1,0 +1,74 @@
+{
+ "answer": "HESAPLANABILIR DEGIL. Yalnizca KOSULLU bir kaynak mekanizmasi vardir: J_psi = <O_SM>/Lambda. Mekanizma turetilmistir ve metnin kendi ideal-gaz formuluyle ic tutarlidir; ancak ne katsayilar ne de renormalize beklenti degeri mevcuttur.",
+ "classification_counts": {
+  "CANONICAL_COMPLETION": 3,
+  "MODEL_EXTENSION": 3
+ },
+ "generated_utc": "2026-12-29T14:10:52Z",
+ "magnitude_estimation_attempted": false,
+ "n_inputs": 6,
+ "next_question": {
+  "candidates_considered": 3,
+  "deferred": [
+   {
+    "name": "Q48X-WILSON-UV-COMPLETION",
+    "reason": "UV modeli gerektirir (model uzantisi)"
+   },
+   {
+    "name": "Q48X-THERMAL-HISTORY-COUPLING",
+    "reason": "termal gecmis simulasyonu gerektirir"
+   }
+  ],
+  "name": "Q48-OSM-RENORMALIZED-DEFINITION",
+  "question": "O_SM bilesik operatorunun renormalize tanimi (sema, subtraction, boyut-5 karisim matrisi) kanonik EFT icinde tamamlanabilir mi; tamamlanirsa <O_SM>'in isareti ve buyuklugu hangi termal gecmiste hesaplanabilir hale gelir?",
+  "why_this_one": "Q47, kaynagin TANIM sorununu katsayi sorunundan ayirdi. Katsayilar (C_f, Lambda) UV uzantisi gerektirirken, renormalize tanim kanonik tamamlama ile kapatilabilir; bu yuzden once bu soru gelir."
+ },
+ "purpose": "Q47 arastirma karari ve eksik fiziksel girdilerin onem sirasi",
+ "question": "PTUM'un boyut-5 etkilesimi, mevcut fiziksel girdilerle psi icin hesaplanabilir bir kaynak tanimliyor mu, yoksa yalnizca kosullu bir kaynak mekanizmasi mi sunuyor?",
+ "ranked_missing_inputs": [
+  {
+   "classification": "MODEL_EXTENSION",
+   "decisiveness": "kaynak VAR/YOK sorusunu belirler (C_f=0 mi?)",
+   "input": "C_{u,d,e} Wilson matrislerinin degerleri ve flavor yapisi",
+   "rank": 1,
+   "why": "UV tamamlanma gerektirir; metin 'remain free parameters' der (main.tex:2359-2361)"
+  },
+  {
+   "classification": "MODEL_EXTENSION",
+   "decisiveness": "J_psi = <O_SM>/Lambda buyuklugunu dogrudan olceklendirir",
+   "input": "Lambda kesme degeri (ve UV moc donemi)",
+   "rank": 2,
+   "why": "UV fizigidir; metin deger vermez (main.tex:2827-2830)"
+  },
+  {
+   "classification": "CANONICAL_COMPLETION",
+   "decisiveness": "<O_SM> sonlu ve sema-bagimsiz mi sorusunu belirler",
+   "input": "O_SM bilesik operatorunun renormalize tanimi (sema, subtraction, karisim)",
+   "rank": 3,
+   "why": "mevcut kanonik EFT icinde tanimlanabilir; yeni UV fizigi gerekmez"
+  },
+  {
+   "classification": "CANONICAL_COMPLETION",
+   "decisiveness": "J_psi'nin isaretini ve buyuklugunu belirler",
+   "input": "<O_SM> beklenti degerinin ilgili durumda hesaplanmasi (vakuum/termal/kozmolojik)",
+   "rank": 4,
+   "why": "termal ideal-gaz parcasi yazilmistir; tamami icin termal alan teorisi tamamlanmali"
+  },
+  {
+   "classification": "CANONICAL_COMPLETION",
+   "decisiveness": "J_psi(t) zaman profilini belirler",
+   "input": "Termal gecmis ve T(t), v_H(T) (elektrozayif crossover dahil)",
+   "rank": 5,
+   "why": "termal gecmis metinde sabit degil (main.tex:1335-1337)"
+  },
+  {
+   "classification": "MODEL_EXTENSION",
+   "decisiveness": "kaynagi DEGISTIRMEZ; psi potansiyeli ve dinamigini etkiler",
+   "input": "g_{psi H} Higgs-portal katsayisi",
+   "rank": 6,
+   "why": "psi'de cift oldugu icin psi=0 kaynagi uretmez (main.tex:2177-2180)"
+  }
+ ],
+ "s1_status": "SUSPENDED_PENDING_PREREQUISITE (degismedi)",
+ "schema": "ptum.q47/v1.0"
+}

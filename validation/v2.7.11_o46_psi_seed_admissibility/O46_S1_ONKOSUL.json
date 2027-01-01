@@ -1,0 +1,133 @@
+{
+ "allowed_verdicts": [
+  "READY",
+  "CONDITIONAL",
+  "NOT_ADMISSIBLE_IN_CURRENT_MODEL"
+ ],
+ "arm_scope_all_pass": true,
+ "evidence_chain": [
+  "O46-L04",
+  "O46-L05",
+  "O46-L06",
+  "O46-L07",
+  "O46-L14",
+  "O46-L17",
+  "O46-L20",
+  "O46-L23"
+ ],
+ "gate_status_unchanged": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "generated_utc": "2026-12-29T13:18:01Z",
+ "mechanism_summary": {
+  "MATHEMATICALLY_ALLOWED_BUT_NOT_SPECIFIED": 5,
+  "NOT_A_SOURCE_MECHANISM": 5,
+  "PRESENT_IN_CANONICAL_MODEL": 0,
+  "REQUIRES_MODEL_EXTENSION": 2,
+  "UNRESOLVED": 1
+ },
+ "must_not_be_presented_as": "mevcut modelin dogrulanmis devami",
+ "not_a_claim": [
+  "Bu karar 'psi uretilemez' seklinde bir fiziksel olanaksizlik iddiasi DEGILDIR.",
+  "Bu karar kuantum vakum dalgalanmalarinin yoklugunu iddia ETMEZ.",
+  "Bu karar S1'i iptal etmez; S1'in onkosulunun karsilanmadigini kaydeder.",
+  "Bu karar gate durumlarini veya P01'i degistirmez."
+ ],
+ "one_line": "Kanonik PTUM eyleminde psi'yi sifirdan cikaran bir kaynak yoktur; psi = 0 tam klasik dinamiğin degismez altuzayidir. S1 yalnizca ek (ve acikca belirtilmemis) bir kuantum/klasiklestirme veya acik Z2-kirici kaynak varsayimiyla baslatilabilir.",
+ "purpose": "S1 icin tek karar: READY / CONDITIONAL / NOT_ADMISSIBLE_IN_CURRENT_MODEL",
+ "rationale": [
+  {
+   "kind": "MATEMATIK",
+   "point": "psi = 0 degismez altuzay",
+   "support": [
+    "O46-L04",
+    "O46-L05",
+    "O46-L07"
+   ]
+  },
+  {
+   "kind": "MATEMATIK",
+   "point": "Homojen ve uzaysal denklemde psi-bagimsiz kaynak terimi yok",
+   "support": [
+    "O46-L04",
+    "O46-L05",
+    "O46-L06"
+   ]
+  },
+  {
+   "kind": "MATEMATIK",
+   "point": "Kararsizlik bir yumsaltec; tohum saglamaz",
+   "support": [
+    "O46-L20"
+   ]
+  },
+  {
+   "kind": "FORMALIZM",
+   "point": "Kuantum varyansi klasik homojen tohuma ceviren formalizm modelde tanimli degil",
+   "support": [
+    "O46-L15",
+    "O46-L16",
+    "O46-L17",
+    "O46-L18"
+   ]
+  },
+  {
+   "kind": "KAYNAK",
+   "point": "Z2-kirici kaynak ve termal bias kosullu/belirtilmemis; kanonik eylemde yok",
+   "support": [
+    "O46-L09",
+    "O46-L10",
+    "O46-L11",
+    "O46-L12",
+    "O46-L14"
+   ]
+  },
+  {
+   "kind": "KAPSAM",
+   "point": "Kontrol kolu bir baslangic kosuludur, uretim kaniti degildir",
+   "support": [
+    "O46-L21",
+    "O46-L22",
+    "O46-L23"
+   ]
+  }
+ ],
+ "s1_status_after_decision": "SUSPENDED_PENDING_PREREQUISITE",
+ "schema": "ptum.o46/v1.0",
+ "verdict": "NOT_ADMISSIBLE_IN_CURRENT_MODEL",
+ "what_would_make_it_conditional": [
+  {
+   "assumption": "Vakum varyansindan renormalize edilmis bir klasik etkin tohum tanimi (<psi^2>_ren -> psi_eff, homojen geri tepme) acikca belirtilirse",
+   "id": "A-QUANTUM-VARIANCE",
+   "missing": [
+    "renormalizasyon semasi",
+    "vakum cikarma",
+    "klasiklestirme/ortalama-alan haritasi"
+   ],
+   "type": "model disi varsayim (yeni formalizm)"
+  },
+  {
+   "assumption": "Boyut-5 operatorun renormalize vakum bias'i |eps_bias| ve isareti hesaplanip sabitlenirse",
+   "id": "B-EXPLICIT-BIAS",
+   "missing": [
+    "Wilson katsayilari C_f",
+    "renormalize <O_SM>",
+    "termal gecmis"
+   ],
+   "type": "eksik model girdisi (kosullu)"
+  },
+  {
+   "assumption": "Stokastik/termal banyo terimi kanonik eyleme eklenip parametreleri sabitlenirse",
+   "id": "C-ENVIRONMENTAL",
+   "missing": [
+    "gurultu spektrumu",
+    "dissipasyon cekirdegi",
+    "banyo sicakligi"
+   ],
+   "type": "model uzantisi (yeni arastirma kolu)"
+  }
+ ]
+}

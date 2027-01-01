@@ -1,0 +1,126 @@
+{
+ "schema": "ptum.decay_channel_completeness/v2.1",
+ "generated_utc": "2026-12-25T18:58:20Z",
+ "git_head_at_generation": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "boundaries": {
+  "gate5": "NOT MET",
+  "stage5": "CLOSED",
+  "gate6": "NOT MET",
+  "gate8": "PARTIAL",
+  "pr36": "OPEN",
+  "pr36_merged": false
+ },
+ "research_question": "May any number in this model be called a total decay width?",
+ "rows": [
+  {
+   "id": "C1",
+   "name": "Phi -> chi chi (parametric resonance, multi-particle)",
+   "operator": "g Phi^2 chi^2",
+   "amplitude": "g = 4.0 (dimensionless, model input)",
+   "phase_space": "non-perturbative coherent production, no 2->2 phase space",
+   "width": "not defined (parametric); the transfer rate is computed from the mode ODE",
+   "provenance": "DERIVED from the model Lagrangian, integrated",
+   "validity": "band-limited: the number density diverges as k^{-2.1} in the UV (v2.1 §4)",
+   "status": "IMPLEMENTED_PARTIAL"
+  },
+  {
+   "id": "C2",
+   "name": "chi chi -> Phi Phi (inverse / back-reaction)",
+   "operator": "g Phi^2 chi^2",
+   "amplitude": "same coupling",
+   "phase_space": "Bose enhancement of the reverse reaction",
+   "width": "not computed",
+   "provenance": "MISSING",
+   "validity": "the Hartree mean-field backreaction on Phi is included; stimulated emission and the reverse reaction are not",
+   "status": "MISSING"
+  },
+  {
+   "id": "C3",
+   "name": "psi -> fbar H f (chiral three-body, unbroken phase)",
+   "operator": "L_int = -(C/Lambda) psi (fbar_L H f_R)",
+   "amplitude": "y_S = 1.739e-14 (chosen benchmark, EXTERNAL)",
+   "phase_space": "three-body",
+   "width": 0.6299127818984277,
+   "provenance": "DERIVED tree-level matching, benchmark amplitude EXTERNAL",
+   "validity": "unbroken phase only (massless fermions, no H v.e.v. insertions)",
+   "status": "PHASE_AMBIGUOUS"
+  },
+  {
+   "id": "C4",
+   "name": "psi -> t tbar (two-body, broken phase)",
+   "operator": "same",
+   "amplitude": "y_S = 1.739e-14",
+   "phase_space": "two-body with m_f",
+   "width": 3.611782701055927e-17,
+   "provenance": "DERIVED tree-level",
+   "validity": "broken phase; requires v != 0",
+   "status": "PHASE_AMBIGUOUS"
+  },
+  {
+   "id": "C5",
+   "name": "kinematically closed / near-threshold channel (m_f = 0.49 M)",
+   "operator": "same",
+   "amplitude": "y_S = 1.739e-14",
+   "phase_space": "two-body, closing as 2 M (1 - 4m^2/M^2)^{1/2}",
+   "width": 2.846193303182849e-19,
+   "provenance": "DERIVED tree-level",
+   "validity": "suppressed by 1.3e-2 against the massless channel",
+   "status": "IMPLEMENTED"
+  },
+  {
+   "id": "C6",
+   "name": "thermally blocked channels (T >~ m_f, Pauli/Bose blocking)",
+   "operator": "same",
+   "amplitude": "same",
+   "phase_space": "thermal, blocking factors",
+   "width": "not computed; policy flag thermal_blocking_or_inverse_decays_included = false",
+   "provenance": "MISSING",
+   "validity": "irrelevant only if T << m_f at all relevant times",
+   "status": "MISSING"
+  },
+  {
+   "id": "C7",
+   "name": "neglected interactions",
+   "operator": "chi^4 self-coupling, chi^2 H^2 portal, gravitational production, chi chi -> chi chi rescattering, metric backreaction",
+   "amplitude": "no coefficient derived",
+   "phase_space": "various",
+   "width": "not computed",
+   "provenance": "MISSING",
+   "validity": "none of these is shown to be negligible",
+   "status": "MISSING"
+  },
+  {
+   "id": "C8",
+   "name": "Phi -> SM directly (condensate decay to the bath)",
+   "operator": "same Wilson operator with psi -> Phi (not demonstrated)",
+   "amplitude": "reuses y_S",
+   "phase_space": "as C3/C4",
+   "width": 7.0375e-17,
+   "provenance": "ASSUMED, not derived for the condensate",
+   "validity": "the condensate and the chi field are different degrees of freedom; using one width for both is an assumption",
+   "status": "ASSUMED"
+  }
+ ],
+ "quoted_total_width_gev": 7.0375e-17,
+ "sum_of_quoted_pair_channels_gev": 7.037502110976669e-17,
+ "sum_matches_quoted": true,
+ "inventory_complete": false,
+ "missing_channels": [
+  "C2",
+  "C6",
+  "C7",
+  "C8"
+ ],
+ "phase_ambiguous_channels": [
+  "C3",
+  "C4"
+ ],
+ "may_be_called_total_width": false,
+ "why_not": "the inventory omits the reverse reaction, thermal blocking and every neglected interaction, and it mixes an unbroken-phase three-body benchmark (0.63 GeV) with broken-phase two-body widths (3.6e-17 GeV) that differ by 16 orders of magnitude. The number 7.0375e-17 GeV is the sum of the pair channels under one phase assumption; it is not a total width",
+ "consequence": "Gate 8 cannot use Gamma_total as an input to a complete thermal history; the G8 rollout is a one-channel bookkeeping exercise",
+ "verdict": {
+  "status": "MISSING",
+  "gate8": "PARTIAL (unchanged)",
+  "statement": "no: the inventory is incomplete and phase-ambiguous"
+ }
+}

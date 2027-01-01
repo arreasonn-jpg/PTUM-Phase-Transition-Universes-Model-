@@ -1,0 +1,849 @@
+{
+ "class_counts": {
+  "A_higgs_potential": 1,
+  "B_gauge": 6,
+  "C_higgs_derivative": 4,
+  "M_multi_psi": 2
+ },
+ "dim5_candidates": [
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "HH",
+     []
+    ],
+    [
+     "HH",
+     []
+    ]
+   ],
+   "class": "A_higgs_potential",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "A1",
+   "index_occurrences": {},
+   "latex": "\\psi\\,(H^\\dagger H)^2",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "G",
+     [
+      "+A",
+      "-mu",
+      "-nu"
+     ]
+    ],
+    [
+     "G",
+     [
+      "+A",
+      "+mu",
+      "+nu"
+     ]
+    ]
+   ],
+   "class": "B_gauge",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "G1",
+   "index_occurrences": {
+    "A": [
+     "+G",
+     "+G"
+    ],
+    "mu": [
+     "-G",
+     "+G"
+    ],
+    "nu": [
+     "-G",
+     "+G"
+    ]
+   },
+   "latex": "\\psi\\,G^A_{\\mu\\nu}G^{A\\mu\\nu}",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "G",
+     [
+      "+A",
+      "-mu",
+      "-nu"
+     ]
+    ],
+    [
+     "G",
+     [
+      "+A",
+      "+mu",
+      "+nu"
+     ]
+    ]
+   ],
+   "class": "B_gauge",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "G2",
+   "index_occurrences": {
+    "A": [
+     "+G",
+     "+G"
+    ],
+    "mu": [
+     "-G",
+     "+G"
+    ],
+    "nu": [
+     "-G",
+     "+G"
+    ]
+   },
+   "latex": "\\psi\\,G^A_{\\mu\\nu}\\widetilde G^{A\\mu\\nu}",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "W",
+     [
+      "+I",
+      "-mu",
+      "-nu"
+     ]
+    ],
+    [
+     "W",
+     [
+      "+I",
+      "+mu",
+      "+nu"
+     ]
+    ]
+   ],
+   "class": "B_gauge",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "W1",
+   "index_occurrences": {
+    "I": [
+     "+W",
+     "+W"
+    ],
+    "mu": [
+     "-W",
+     "+W"
+    ],
+    "nu": [
+     "-W",
+     "+W"
+    ]
+   },
+   "latex": "\\psi\\,W^I_{\\mu\\nu}W^{I\\mu\\nu}",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "W",
+     [
+      "+I",
+      "-mu",
+      "-nu"
+     ]
+    ],
+    [
+     "W",
+     [
+      "+I",
+      "+mu",
+      "+nu"
+     ]
+    ]
+   ],
+   "class": "B_gauge",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "W2",
+   "index_occurrences": {
+    "I": [
+     "+W",
+     "+W"
+    ],
+    "mu": [
+     "-W",
+     "+W"
+    ],
+    "nu": [
+     "-W",
+     "+W"
+    ]
+   },
+   "latex": "\\psi\\,W^I_{\\mu\\nu}\\widetilde W^{I\\mu\\nu}",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "B",
+     [
+      "-mu",
+      "-nu"
+     ]
+    ],
+    [
+     "B",
+     [
+      "+mu",
+      "+nu"
+     ]
+    ]
+   ],
+   "class": "B_gauge",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "B1",
+   "index_occurrences": {
+    "mu": [
+     "-B",
+     "+B"
+    ],
+    "nu": [
+     "-B",
+     "+B"
+    ]
+   },
+   "latex": "\\psi\\,B_{\\mu\\nu}B^{\\mu\\nu}",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "B",
+     [
+      "-mu",
+      "-nu"
+     ]
+    ],
+    [
+     "B",
+     [
+      "+mu",
+      "+nu"
+     ]
+    ]
+   ],
+   "class": "B_gauge",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "B2",
+   "index_occurrences": {
+    "mu": [
+     "-B",
+     "+B"
+    ],
+    "nu": [
+     "-B",
+     "+B"
+    ]
+   },
+   "latex": "\\psi\\,B_{\\mu\\nu}\\widetilde B^{\\mu\\nu}",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "D",
+     [
+      "-mu"
+     ]
+    ],
+    [
+     "H",
+     [
+      "alpha"
+     ]
+    ],
+    [
+     "D",
+     [
+      "+mu"
+     ]
+    ],
+    [
+     "Hdag",
+     [
+      "alpha"
+     ]
+    ]
+   ],
+   "class": "C_higgs_derivative",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "C1",
+   "index_occurrences": {
+    "alpha": [
+     "+H",
+     "+Hdag"
+    ],
+    "mu": [
+     "-D",
+     "+D"
+    ]
+   },
+   "latex": "\\psi\\,(D_\\mu H)^\\dagger D^\\mu H",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "D",
+     [
+      "-mu"
+     ]
+    ],
+    [
+     "D",
+     [
+      "+mu"
+     ]
+    ],
+    [
+     "HH",
+     []
+    ]
+   ],
+   "class": "C_higgs_derivative",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "C2",
+   "index_occurrences": {
+    "mu": [
+     "-D",
+     "+D"
+    ]
+   },
+   "latex": "\\partial_\\mu\\psi\\,\\partial^\\mu(H^\\dagger H)",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "D",
+     [
+      "-mu"
+     ]
+    ],
+    [
+     "J",
+     [
+      "+mu"
+     ]
+    ]
+   ],
+   "class": "C_higgs_derivative",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "C3",
+   "index_occurrences": {
+    "mu": [
+     "-D",
+     "+J"
+    ]
+   },
+   "latex": "\\partial_\\mu\\psi\\,J^\\mu,\\;\\;J^\\mu=i(H^\\dagger D^\\mu H-(D^\\mu H)^\\dagger H)",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "D",
+     [
+      "+mu"
+     ]
+    ],
+    [
+     "D",
+     [
+      "-mu"
+     ]
+    ],
+    [
+     "HH",
+     []
+    ]
+   ],
+   "class": "C_higgs_derivative",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "C4",
+   "index_occurrences": {
+    "mu": [
+     "+D",
+     "-D"
+    ]
+   },
+   "latex": "\\psi\\,\\Box(H^\\dagger H)",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "psi",
+     []
+    ],
+    [
+     "psi",
+     []
+    ],
+    [
+     "HH",
+     []
+    ]
+   ],
+   "class": "M_multi_psi",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "M1",
+   "index_occurrences": {},
+   "latex": "\\psi^3 H^\\dagger H",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "psi",
+     []
+    ],
+    [
+     "psi",
+     []
+    ],
+    [
+     "psi",
+     []
+    ],
+    [
+     "psi",
+     []
+    ]
+   ],
+   "class": "M_multi_psi",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "M2",
+   "index_occurrences": {},
+   "latex": "\\psi^5",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  }
+ ],
+ "dim7_registry": [
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "HtauH",
+     [
+      "+I"
+     ]
+    ],
+    [
+     "B",
+     [
+      "-mu",
+      "-nu"
+     ]
+    ],
+    [
+     "W",
+     [
+      "+I",
+      "+mu",
+      "+nu"
+     ]
+    ]
+   ],
+   "class": "D7_higgs_dressed",
+   "dimension": 7,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "D7-1",
+   "index_occurrences": {
+    "I": [
+     "+HtauH",
+     "+W"
+    ],
+    "mu": [
+     "-B",
+     "+W"
+    ],
+    "nu": [
+     "-B",
+     "+W"
+    ]
+   },
+   "latex": "\\psi\\,(H^\\dagger\\tau^I H)B_{\\mu\\nu}W^{I\\mu\\nu}",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "HtauH",
+     [
+      "+I"
+     ]
+    ],
+    [
+     "B",
+     [
+      "-mu",
+      "-nu"
+     ]
+    ],
+    [
+     "W",
+     [
+      "+I",
+      "+mu",
+      "+nu"
+     ]
+    ]
+   ],
+   "class": "D7_higgs_dressed",
+   "dimension": 7,
+   "free_indices": [],
+   "gauge_invariant": true,
+   "hypercharge": 0.0,
+   "id": "D7-2",
+   "index_occurrences": {
+    "I": [
+     "+HtauH",
+     "+W"
+    ],
+    "mu": [
+     "-B",
+     "+W"
+    ],
+    "nu": [
+     "-B",
+     "+W"
+    ]
+   },
+   "latex": "\\psi\\,(H^\\dagger\\tau^I H)B_{\\mu\\nu}\\widetilde W^{I\\mu\\nu}",
+   "su2_singlet": true,
+   "type_errors": [],
+   "u1_neutral": true
+  }
+ ],
+ "field_spec": {
+  "B": {
+   "allowed_indices": [],
+   "dim": 2,
+   "su2": "1",
+   "su3": "1",
+   "y": 0.0
+  },
+  "D": {
+   "allowed_indices": [],
+   "dim": 1,
+   "su2": "1",
+   "su3": "1",
+   "y": 0.0
+  },
+  "G": {
+   "allowed_indices": [
+    "A"
+   ],
+   "dim": 2,
+   "su2": "1",
+   "su3": "8",
+   "y": 0.0
+  },
+  "H": {
+   "allowed_indices": [
+    "alpha",
+    "beta"
+   ],
+   "dim": 1,
+   "su2": "2",
+   "su3": "1",
+   "y": 0.5
+  },
+  "HH": {
+   "allowed_indices": [],
+   "dim": 2,
+   "su2": "1",
+   "su3": "1",
+   "y": 0.0
+  },
+  "Hdag": {
+   "allowed_indices": [
+    "alpha",
+    "beta"
+   ],
+   "dim": 1,
+   "su2": "2",
+   "su3": "1",
+   "y": -0.5
+  },
+  "HtauH": {
+   "allowed_indices": [
+    "I"
+   ],
+   "dim": 2,
+   "su2": "3",
+   "su3": "1",
+   "y": 0.0
+  },
+  "J": {
+   "allowed_indices": [],
+   "dim": 3,
+   "su2": "1",
+   "su3": "1",
+   "y": 0.0
+  },
+  "W": {
+   "allowed_indices": [
+    "I"
+   ],
+   "dim": 2,
+   "su2": "3",
+   "su3": "1",
+   "y": 0.0
+  },
+  "psi": {
+   "allowed_indices": [],
+   "dim": 1,
+   "su2": "1",
+   "su3": "1",
+   "y": 0.0
+  }
+ },
+ "generated_utc": "2026-12-29T16:12:24Z",
+ "independent_of_q50": true,
+ "n_dim5_candidates": 13,
+ "n_dim7": 2,
+ "n_rejected": 2,
+ "no_coefficient_claimed": true,
+ "purpose": "Q50.1 bagimsiz operator uzayi: yeniden kurulan adaylar + reddedilenler + dim-7",
+ "rejected": [
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "W",
+     [
+      "+I",
+      "-mu",
+      "-nu"
+     ]
+    ],
+    [
+     "B",
+     [
+      "+I",
+      "+mu",
+      "+nu"
+     ]
+    ]
+   ],
+   "class": "B_gauge",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": false,
+   "hypercharge": 0.0,
+   "id": "X1",
+   "index_occurrences": {
+    "I": [
+     "+W",
+     "+B"
+    ],
+    "mu": [
+     "-W",
+     "+B"
+    ],
+    "nu": [
+     "-W",
+     "+B"
+    ]
+   },
+   "latex": "\\psi\\,W^I_{\\mu\\nu}B^{I\\mu\\nu}",
+   "su2_singlet": false,
+   "type_errors": [
+    "B alani 'I' indeksini TASIMAZ (SU(3)=1, SU(2)=1, Y=0.0); tasidigi indeksler=[]"
+   ],
+   "u1_neutral": true
+  },
+  {
+   "blocks": [
+    [
+     "psi",
+     []
+    ],
+    [
+     "W",
+     [
+      "+I",
+      "-mu",
+      "-nu"
+     ]
+    ],
+    [
+     "B",
+     [
+      "+I",
+      "+mu",
+      "+nu"
+     ]
+    ]
+   ],
+   "class": "B_gauge",
+   "dimension": 5,
+   "free_indices": [],
+   "gauge_invariant": false,
+   "hypercharge": 0.0,
+   "id": "X2",
+   "index_occurrences": {
+    "I": [
+     "+W",
+     "+B"
+    ],
+    "mu": [
+     "-W",
+     "+B"
+    ],
+    "nu": [
+     "-W",
+     "+B"
+    ]
+   },
+   "latex": "\\psi\\,W^I_{\\mu\\nu}\\widetilde B^{I\\mu\\nu}",
+   "su2_singlet": false,
+   "type_errors": [
+    "B alani 'I' indeksini TASIMAZ (SU(3)=1, SU(2)=1, Y=0.0); tasidigi indeksler=[]"
+   ],
+   "u1_neutral": true
+  }
+ ],
+ "schema": "ptum.q50.1/v1.0"
+}

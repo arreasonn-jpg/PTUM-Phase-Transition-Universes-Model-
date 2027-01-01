@@ -1,0 +1,196 @@
+{
+  "benchmark_assumptions": [
+    {
+      "assumption": "d=4-2eps ve MS-bar benzeri kutup cikarimi",
+      "id": "BQ55-1",
+      "in_canonical_source": "no"
+    },
+    {
+      "assumption": "C_d 3x3 karmasik, en az bir girdi sifirdan farkli",
+      "id": "BQ55-2",
+      "in_canonical_source": "no"
+    },
+    {
+      "assumption": "Y_d 3x3 karmasik ve sifirdan farkli",
+      "id": "BQ55-3",
+      "in_canonical_source": "partial"
+    },
+    {
+      "assumption": "operator normalizasyonu main.tex:2154-2155 ile ayni",
+      "id": "BQ55-4",
+      "in_canonical_source": "yes"
+    },
+    {
+      "assumption": "fermiyon kutleleri sifirdan farkli (IR regulateur)",
+      "id": "BQ55-5",
+      "in_canonical_source": "partial"
+    },
+    {
+      "assumption": "karisim = psi H^4 Green fonksiyonundaki kutbun A1'e sogurulmasi",
+      "id": "BQ55-6",
+      "in_canonical_source": "no"
+    },
+    {
+      "assumption": "psi + 4H icerigindeki tek dim-5 operator A1'dir",
+      "id": "BQ55-7",
+      "in_canonical_source": "partial"
+    },
+    {
+      "assumption": "gamma5 semasi gerekmez (genlikte gamma5 yok)",
+      "id": "BQ55-8",
+      "in_canonical_source": "yes"
+    },
+    {
+      "assumption": "alan Z'leri genlige katilmaz (yalnizca karisim hesaplanir)",
+      "id": "BQ55-9",
+      "in_canonical_source": "no"
+    },
+    {
+      "assumption": "Z yonu O_0 = Z O_R ve gamma = -2 Delta (Q55'te TURETILDI)",
+      "id": "BQ55-10",
+      "in_canonical_source": "no"
+    }
+  ],
+  "benchmark_counts": {
+    "no": 5,
+    "partial": 3,
+    "yes": 2
+  },
+  "benchmark_verdict": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO",
+  "canonical_checks": {
+    "gamma5_scheme": "YOK",
+    "lambda_H_value": "YOK",
+    "msbar_scheme": "YOK",
+    "mu": "YOK",
+    "z_H": "YOK",
+    "z_gamma_relation": "Q55'te TURETILDI (kanonik girdi degil, cebirsel sonuc)",
+    "z_lambdaH": "YOK",
+    "z_psi": "YOK"
+  },
+  "canonical_verdict": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+  "d1_verdict": "SIGN_CONVENTION_RECONCILED",
+  "field_entries_null": 15,
+  "may_be_reported_as_ptum_result": false,
+  "module": "S10 canonical vs benchmark",
+  "n_benchmark_assumptions": 10,
+  "n_canonical_available": 1,
+  "n_renorm_inputs": 16,
+  "numeric_coefficients_for_ptum": 0,
+  "one_loop_renormalization_closure": {
+    "is_canonical": false,
+    "status": "CLOSED_CONDITIONALLY",
+    "what_is_closed": [
+      "Z-gamma isaret iliskisi (S4, turetildi)",
+      "bare/renormalize operator iliskisi ve Wilson katsayisi yonu (S3)",
+      "epsilon konvansiyonu donusumu ve degismezligi (S5)",
+      "operator normalizasyonu ve h.c. carpani (S6)",
+      "alan renormalizasyonu envanteri (S7, hesaplanmadi ama listelendi)"
+    ],
+    "what_is_not_closed": [
+      "kanonik Z_psi, Z_H, Z_lambdaH (girdi yok)",
+      "beta fonksiyonu (mu ve alan Z'leri yok)",
+      "iki-ilmek katsayisi (S8: NOT_READY)"
+    ]
+  },
+  "physics_completion_canonical_pct": 0.0,
+  "renormalization_inputs": [
+    {
+      "canonical": false,
+      "evidence": "main.tex'te alan renormalizasyonu YOK",
+      "item": "Z_psi degeri",
+      "needed_for": "mean-field/kanonik deger"
+    },
+    {
+      "canonical": false,
+      "evidence": "kanonikte lambda_H sayisal degeri YOK",
+      "item": "Z_H degeri",
+      "needed_for": "lambda_H ve Yukawa degerleri"
+    },
+    {
+      "canonical": false,
+      "evidence": "main.tex:2250 yalnizca tanim; deger YOK",
+      "item": "Z_lambdaH (Higgs kuartik)",
+      "needed_for": "lambda_H"
+    },
+    {
+      "canonical": false,
+      "evidence": "yalnizca isareti/pozitifligi var",
+      "item": "lambda_H sayisal degeri",
+      "needed_for": "kuartik coupling"
+    },
+    {
+      "canonical": false,
+      "evidence": "main.tex:5543 yalnizca skaler baglam",
+      "item": "mu renormalizasyon olcegi",
+      "needed_for": "olcek tanimi"
+    },
+    {
+      "canonical": false,
+      "evidence": "kanonikte YOK",
+      "item": "MS-bar operatorel sema",
+      "needed_for": "sema tanimi"
+    },
+    {
+      "canonical": false,
+      "evidence": "kanonikte YOK",
+      "item": "gamma5 / evanescent recetesi",
+      "needed_for": "iki-ilmek guvenligi"
+    },
+    {
+      "canonical": true,
+      "evidence": "Q55 S4'te TURETILDI (sema degil, cebir)",
+      "item": "Z_gamma sema bagi",
+      "needed_for": "Z-gamma iliskisi"
+    },
+    {
+      "canonical": false,
+      "evidence": "main.tex:2361 'remain free parameters'",
+      "item": "g_s, g, g' degerleri",
+      "needed_for": "gauge donguleri"
+    },
+    {
+      "canonical": false,
+      "evidence": "sembolik; sayisal deger YOK",
+      "item": "y_d, C_d sayisal degerleri",
+      "needed_for": "flavour izleri"
+    },
+    {
+      "canonical": false,
+      "evidence": "serbest parametre",
+      "item": "Lambda (cutoff)",
+      "needed_for": "boyut analizi"
+    },
+    {
+      "canonical": false,
+      "evidence": "kanonikte YOK",
+      "item": "gauge-fixing parametresi",
+      "needed_for": "gauge sektoru"
+    },
+    {
+      "canonical": false,
+      "evidence": "kanonikte YOK",
+      "item": "ghost sektoru",
+      "needed_for": "iki-ilmek gauge donguleri"
+    },
+    {
+      "canonical": false,
+      "evidence": "kanonikte YOK",
+      "item": "EOM/IBP operator tabani",
+      "needed_for": "karisim tabani"
+    },
+    {
+      "canonical": false,
+      "evidence": "hesaplanmadi",
+      "item": "diyagonal Z girdileri",
+      "needed_for": "diagonal renormalizasyon"
+    },
+    {
+      "canonical": false,
+      "evidence": "kanonikte YOK",
+      "item": "iki-ilmek subtraction semasi",
+      "needed_for": "iki-ilmek kutuplari"
+    }
+  ],
+  "schema": "ptum.q55/v1.0",
+  "two_loop_verdict": "TWO_LOOP_NOT_READY"
+}

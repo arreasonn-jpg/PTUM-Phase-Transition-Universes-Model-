@@ -1,0 +1,89 @@
+{
+ "problemler": [
+  {
+   "id": "NEW-01",
+   "is_haftasi": 6,
+   "onem": "yuksek",
+   "problem": "Tachyonic psi buyumesinin nonlineer kapanisi (mode-mode kuplaj, geri tepme)",
+   "yontem": "lattice 3+1D simulasyon; <psi^2>(t) ve enerji yogunlugu"
+  },
+  {
+   "id": "NEW-02",
+   "is_haftasi": 4,
+   "onem": "kritik",
+   "problem": "Reheating: Gamma(Phi->psi psi), Gamma(psi->SM), dallanma oranlari",
+   "yontem": "perturbatif bozunma genislikleri + Boltzmann denklemleri"
+  },
+  {
+   "id": "NEW-03",
+   "is_haftasi": 6,
+   "onem": "kritik",
+   "problem": "Termalizasyon ve T_rh: enerji paylasiminin kendi-kendine tutarli cozumu",
+   "yontem": "coupled Boltzmann + Friedman sistemi"
+  },
+  {
+   "id": "NEW-04",
+   "is_haftasi": 3,
+   "onem": "yuksek",
+   "problem": "CLASS/Cobaya olabilirlik analizinin bagimsiz yeniden uretimi",
+   "yontem": "Pantheon+DESI+Planck veri zinciri, MCMC"
+  },
+  {
+   "id": "NEW-05",
+   "is_haftasi": 3,
+   "onem": "yuksek",
+   "problem": "Delta N_fluid'in mikroskobik normalizasyonu (pfd uretim gecmisi)",
+   "yontem": "psi sektorunun faz-uzayi dagilimi -> rho_pfd"
+  },
+  {
+   "id": "NEW-06",
+   "is_haftasi": 4,
+   "onem": "orta",
+   "problem": "chi relik bollugu: Omega_chi h^2 = 0.12 turetilebilir mi?",
+   "yontem": "frozen-out/gravitational production hesabi"
+  },
+  {
+   "id": "NEW-07",
+   "is_haftasi": 3,
+   "onem": "orta",
+   "problem": "Phi_res yorungesinin tam cozumu (w_DE(z) ve itki)",
+   "yontem": "kappa, lambda_res grid + yorunge taramasi"
+  },
+  {
+   "id": "NEW-08",
+   "is_haftasi": 3,
+   "onem": "orta",
+   "problem": "Iki-halka esik kaymasi ve RG-iyilestirilmis V_eff",
+   "yontem": "2-loop CW + running; esik kaymasi O(1/16pi^2)"
+  },
+  {
+   "id": "NEW-09",
+   "is_haftasi": 8,
+   "onem": "yuksek",
+   "problem": "UV tamamlanma / EFT kesme: H_*/M_Pl < 1e-4 yeterli mi?",
+   "yontem": "gravitational production, higher-dim operatorler"
+  },
+  {
+   "id": "NEW-10",
+   "is_haftasi": 4,
+   "onem": "orta",
+   "problem": "Domain wall aginin uzun-donem evrimi ve bias'in BBN'e etkisi",
+   "yontem": "network simulasyonu + bias taramasi"
+  },
+  {
+   "id": "NEW-11",
+   "is_haftasi": 1,
+   "onem": "dusuk",
+   "problem": "Mukhanov-Sasaki penceresi ve pivot konvansiyonunun standardizasyonu",
+   "yontem": "pivot merkezli fit + 2. mertebe WKB (bu motorda yapildi)"
+  },
+  {
+   "id": "NEW-12",
+   "is_haftasi": 2,
+   "onem": "orta",
+   "problem": "Gozlemsel ongoru: CMB-S4/LiteBIRD icin (n_s,r) bandinin haritalanmasi",
+   "yontem": "lambda_Phi -> (n_s,r) eslemesi + fisher forecast"
+  }
+ ],
+ "schema": "ptum.q67/v1.0"
+}

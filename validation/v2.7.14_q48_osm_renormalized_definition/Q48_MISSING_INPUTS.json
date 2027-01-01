@@ -1,0 +1,144 @@
+{
+ "class_counts": {
+  "CANONICAL_THEORY_COMPLETION": 2,
+  "FUTURE_MODEL_EXTENSIONS": 2,
+  "QUANTUM_STATE_DETERMINATION": 2,
+  "SCHEME_AND_OPERATOR_BASIS": 3,
+  "THERMAL_COSMOLOGICAL_HISTORY": 2,
+  "WILSON_COEFFICIENT_FIXING": 3
+ },
+ "critical_first": [
+  "MI-05 (Z_O/Z_Oi/gamma_O)",
+  "MI-06 (kuantum durumu)",
+  "MI-10 (C_f)",
+  "MI-11 (Lambda)"
+ ],
+ "does_not_change": [
+  "Gate durumlari",
+  "Stage-5",
+  "P01 v1.0",
+  "O4.5/O4.6/O4.7/Q47 iddialari"
+ ],
+ "generated_utc": "2026-12-29T14:35:17Z",
+ "items": [
+  {
+   "class": "CANONICAL_THEORY_COMPLETION",
+   "decisiveness": "yuksek",
+   "id": "MI-01",
+   "input": "Z_psi (psi dalga fonksiyonu) ve psi kutle/portal kosmasi",
+   "why": "kaynak katsayisi Z_psi^{1/2} ile carpilir"
+  },
+  {
+   "class": "CANONICAL_THEORY_COMPLETION",
+   "decisiveness": "yuksek",
+   "id": "MI-02",
+   "input": "fermiyon ve Higgs dalga fonksiyonu renormalizasyonu (Z_f, Z_H)",
+   "why": "bilesik operatorun Z_O'su bu faktorlerle karisir"
+  },
+  {
+   "class": "SCHEME_AND_OPERATOR_BASIS",
+   "decisiveness": "yuksek",
+   "id": "MI-03",
+   "input": "O_SM icin sema ve mu secimi",
+   "why": "renormalize tanim semaya baglidir"
+  },
+  {
+   "class": "SCHEME_AND_OPERATOR_BASIS",
+   "decisiveness": "yuksek",
+   "id": "MI-04",
+   "input": "operator bazisi + EOM-redundant operatorlerin cikarilmasi",
+   "why": "karisim matrisinin boyutu baza bagli"
+  },
+  {
+   "class": "SCHEME_AND_OPERATOR_BASIS",
+   "decisiveness": "kritik",
+   "id": "MI-05",
+   "input": "Z_O ve Z_Oi (tek-ilmek en az) + anormal boyut gamma_O",
+   "why": "renormalize operatorun kendisi"
+  },
+  {
+   "class": "QUANTUM_STATE_DETERMINATION",
+   "decisiveness": "kritik",
+   "id": "MI-06",
+   "input": "hangi kuantum durumu (vakuum / termal denge / non-equilibrium) ve ilk kosullar",
+   "why": "beklenti degeri duruma baglidir"
+  },
+  {
+   "class": "QUANTUM_STATE_DETERMINATION",
+   "decisiveness": "yuksek",
+   "id": "MI-07",
+   "input": "in-in (CTP) formalizmi ve vakum cikarma kurali",
+   "why": "gercek-zamanli beklenti degeri icin gerekli; metin disliyor"
+  },
+  {
+   "class": "THERMAL_COSMOLOGICAL_HISTORY",
+   "decisiveness": "yuksek",
+   "id": "MI-08",
+   "input": "T(t), g_*(T) ve termal denge varsayiminin gecerlilik araligi",
+   "why": "Delta_T<fbar f> sicakliga bagli"
+  },
+  {
+   "class": "THERMAL_COSMOLOGICAL_HISTORY",
+   "decisiveness": "yuksek",
+   "id": "MI-09",
+   "input": "v_H(T) ve elektrozayif crossover islem",
+   "why": "kirilmis faz varsayimi v_H gerektirir"
+  },
+  {
+   "class": "WILSON_COEFFICIENT_FIXING",
+   "decisiveness": "kritik",
+   "id": "MI-10",
+   "input": "C_{u,d,e} degerleri ve flavor yapisi",
+   "why": "kaynak katsayisinin buyuklugu ve isareti"
+  },
+  {
+   "class": "WILSON_COEFFICIENT_FIXING",
+   "decisiveness": "kritik",
+   "id": "MI-11",
+   "input": "Lambda degeri ve UV mocu",
+   "why": "C_f/Lambda olcegi"
+  },
+  {
+   "class": "WILSON_COEFFICIENT_FIXING",
+   "decisiveness": "orta",
+   "id": "MI-12",
+   "input": "Y_f ve C_f'nin birlikte kosmasi (zorunlu karisim)",
+   "why": "fiziksel olarak yalnizca toplam katsayi gorunur"
+  },
+  {
+   "class": "FUTURE_MODEL_EXTENSIONS",
+   "decisiveness": "orta",
+   "id": "MI-13",
+   "input": "UV tamamlanma (C_f ve Lambda'yi sabitleyen model)",
+   "why": "katsayilarin fiziksel kokenini belirler"
+  },
+  {
+   "class": "FUTURE_MODEL_EXTENSIONS",
+   "decisiveness": "orta",
+   "id": "MI-14",
+   "input": "psi sektorunun tamamlanmasi (psi'nin kendi semasi, olasi Z2-restorasyonu)",
+   "why": "psi renormalizasyonu ve simetri yapisi"
+  }
+ ],
+ "n_items": 14,
+ "next_question": {
+  "candidates_considered": 3,
+  "deferred": [
+   {
+    "name": "Q49X-THERMAL-SCHEME-INDEPENDENCE",
+    "reason": "termal alan teorisi ve termal gecmis girdisi gerektirir"
+   },
+   {
+    "name": "Q49X-CF-UV-COMPLETION",
+    "reason": "model uzantisi (UV tamamlanma) gerektirir"
+   }
+  ],
+  "name": "Q49-OSM-ONE-LOOP-ANOMALOUS-DIMENSION",
+  "question": "O_SM bilesik operatorunun tek-ilmek Z_O/Z_Oi karisim matrisi ve anormal boyutu, belirlenmis bir semada (ornegin MS-bar) ve EOM-redundant operatorler bazdan cikarilarak hesaplanabilir mi; psi'ye bagli fermiyon kutle kaymasi sema-bagimsiz mi?",
+  "why_this_one": "Q48, Level B'nin tamamlanmasi icin gereken ilk somut adimin Z_O/Z_Oi/gamma_O oldugunu gosterdi; bu adim yeni UV fizigi veya simulasyon gerektirmez."
+ },
+ "purpose": "renormalize O_SM'in vakuum/termal beklenti degerlerini hesaplamak icin eksik girdiler",
+ "research_question": "Renormalize edilmis O_SM operatorunun vakum ve termal beklenti degerlerini PTUM'un kozmolojik arka planinda hesaplamak icin hangi kesin fiziksel ve kuantum alan kurami girdileri eksiktir?",
+ "schema": "ptum.q48/v1.0",
+ "summary": "14 girdi alti sinifa ayrildi: 2 kanonik tamamlama, 2 kuantum durumu, 3 sema/baz, 2 termal gecmis, 3 Wilson katsayisi, 2 gelecek model uzantisi."
+}

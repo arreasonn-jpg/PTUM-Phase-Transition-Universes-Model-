@@ -1,0 +1,33 @@
+{
+ "files": [
+  "tests/test_ptum_q60_quantum_state_stress_energy.py",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/README.md",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/TR-1_YONETICI_OZET.md",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/TR-2_KUANTUM_BASLANGIC_DURUMU.md",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/TR-3_STRES_ENERJI_RENORMALIZASYONU.md",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/TR-4_GERI_TEPME_KAPANISI.md",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/TR-5_BAGIMLILIK_VE_KABUL_MATRISI.md",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/TR-6_SINIRLAR_VE_SONRAKI_ARASTIRMA.md",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/code/ptum_q60_quantum_stress_energy.py",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_BACKGROUND.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_BOGOLIUBOV.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_CLOSURE_MATRIX.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_DECISIONS.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_ENERGY_EXCHANGE.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_LATE_TIME.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_MODE_EQUATION.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_PROVENANCE.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_Q59_CONTROL_AUDIT.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_QUENCH_TEST.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_STATE_AND_CUTOFF.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_STATE_AUDIT.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_STATE_BRANCHES.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_STRESS_ENERGY.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/evidence/Q60_SUMMARY.json",
+  "validation/v2.7.29_q60_quantum_state_stress_energy_closure/tests/README.md"
+ ],
+ "manifest": "SHA256SUMS",
+ "n_files": 25,
+ "note": "SHA256SUMS kendisini ve Q60_MANIFEST.json'u icermez",
+ "schema": "ptum.q60/v1.0"
+}

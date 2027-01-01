@@ -1,0 +1,26 @@
+{
+ "schema": "ptum.o4.invariance/v1.0",
+ "git_head_at_generation": "a6397b2cb9ed400d27d0793a1cd27acb6e4006a4",
+ "gates": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Stage-5": "CLOSED"
+ },
+ "pr_36": "OPEN, not merged",
+ "pr_37": "DRAFT",
+ "campaign_started": false,
+ "campaign_rows_integrated": 0,
+ "thresholds_changed": false,
+ "preregistration_file_sha256_before": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+ "preregistration_file_sha256_after": "e384e6f1a3ab015db298aff2267b68a6d5813aead496c48f291ad4270f5f375d",
+ "preregistration_unchanged": true,
+ "threshold_block_sha256": "fd233d2befde5952ffbc1ee9731475126bb7294c1897c057a486b8b5cdde05ef",
+ "threshold_block_matches_recorded": true,
+ "maturity": {
+  "historical": "87.5 % HOLD delta 0.0",
+  "single_percentage": null
+ },
+ "new_physical_result": false,
+ "reason": "O4 is a theory task: closed-form algebra plus re-reading of published artifacts. No row of any campaign was integrated, and no pre-registered number was touched"
+}

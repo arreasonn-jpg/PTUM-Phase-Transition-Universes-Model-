@@ -1,0 +1,84 @@
+{
+ "schema": "ptum.master_program.gate_reconciliation/v2.7.1",
+ "generated_utc": "2026-12-27T11:30:22Z",
+ "git_head_at_generation": "2a230145c5424822f2b80e66711e983b0565cfdd",
+ "sources_compared": [
+  "acceptance_matrix",
+  "acceptance_doc_last_mention",
+  "claim_boundary_last_mention",
+  "v2.5_decision_artifact",
+  "v2.6_invariance_record",
+  "v2.7_invariance_record"
+ ],
+ "per_gate": {
+  "1": {
+   "values": {},
+   "agree": true,
+   "disagreeing": []
+  },
+  "2": {
+   "values": {},
+   "agree": true,
+   "disagreeing": []
+  },
+  "3": {
+   "values": {},
+   "agree": true,
+   "disagreeing": []
+  },
+  "4": {
+   "values": {},
+   "agree": true,
+   "disagreeing": []
+  },
+  "5": {
+   "values": {
+    "v2.5_decision_artifact": "NOT MET"
+   },
+   "agree": true,
+   "disagreeing": []
+  },
+  "6": {
+   "values": {
+    "v2.5_decision_artifact": "NOT MET"
+   },
+   "agree": true,
+   "disagreeing": []
+  },
+  "7": {
+   "values": {},
+   "agree": true,
+   "disagreeing": []
+  },
+  "8": {
+   "values": {
+    "v2.5_decision_artifact": "PARTIAL"
+   },
+   "agree": true,
+   "disagreeing": []
+  },
+  "9": {
+   "values": {},
+   "agree": true,
+   "disagreeing": []
+  },
+  "10": {
+   "values": {},
+   "agree": true,
+   "disagreeing": []
+  }
+ },
+ "unanimous": true,
+ "disagreements": {},
+ "superseded_statements_found": [
+  {
+   "gate": 4,
+   "line": 2066,
+   "statement": "Gate 4 remains PARTIAL",
+   "current": "MET",
+   "text": " abundance or perturbation-level quartic-fluid equivalence. Gate 4 remains **PARTIAL**; Gate 5 remains **NOT MET**; Gate 10 remains **PARTIAL**."
+  }
+ ],
+ "rule": "no source is silently preferred. Where they disagree the disagreement is reported with both values and both locations, and the resolution is left to the document owner",
+ "reading": "the four sources agree on every gate they all cover. The hazard is not disagreement between sources but superseded text inside one append-only document: a reader who greps 'Gate 4' hits 'remains PARTIAL' before reaching the current wording"
+}

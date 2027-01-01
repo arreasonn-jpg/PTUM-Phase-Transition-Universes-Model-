@@ -1,0 +1,34 @@
+{
+ "axes": [
+  {
+   "axis": "Yazilim ve provenance",
+   "basis": "10 manifest dogrulandi, 20 capa, ASCII modul, manifest+test, ham kanit envanteri",
+   "score_pct": 100.0,
+   "status": "TAMAM"
+  },
+  {
+   "axis": "Numerik dogrulama",
+   "basis": "3 solver, 3 tolerans, 3 izgara, IC perturasyonu, enerji korunumu; eksik: kuantum seed ve inhomojen modlar YOK",
+   "score_pct": 90.0,
+   "status": "YUKSEK"
+  },
+  {
+   "axis": "Teorik kapanis",
+   "basis": "quartic kriteri, enerji integrali ve sonum esigi analitik turetildi; eksik: Phi->psi aktarim kanali ve backreaction",
+   "score_pct": 70.0,
+   "status": "ORTA"
+  },
+  {
+   "axis": "Fiziksel gecetleme (dogrulama)",
+   "basis": "kanonik yuksek olcekte quartik rejim kanitlanmadi; proxy-fluid kapanisi hala kosullu",
+   "score_pct": 0.0,
+   "status": "YOK"
+  }
+ ],
+ "engineering_axes_mean_pct": 86.7,
+ "module": "S14 maturity (ayri eksenler)",
+ "note": "Talep uzerine TEK bir yuzdeye indirgenmedi; dort eksen ayri raporlanir. Fiziksel gecetleme %0.0 olmadan hicbir ust skor 'PTUM kaniti' sayilmaz.",
+ "physical_validation_pct": 0.0,
+ "schema": "ptum.qfa/v1.0",
+ "single_collapsed_percentage": null
+}

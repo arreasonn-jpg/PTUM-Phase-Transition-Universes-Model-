@@ -1,0 +1,30 @@
+{
+  "all_ok": true,
+  "checks": {
+    "PR_slash_PL_equals_slash_PL": true,
+    "PR_slash_PR_is_zero": true,
+    "P_L_squared": true,
+    "P_L_times_P_R_zero": true,
+    "P_R_plus_P_L_identity": true,
+    "P_R_squared": true,
+    "g5_anticommutes_g0": true,
+    "g5_anticommutes_g1": true,
+    "g5_anticommutes_g2": true,
+    "g5_anticommutes_g3": true,
+    "g5_squared_is_identity": true,
+    "trace_P_R_is_2": true,
+    "trace_g5_is_zero": true
+  },
+  "conventions": {
+    "P_L": "(1-g5)/2",
+    "P_R": "(1+g5)/2",
+    "k_slash": "k_mu g^mu",
+    "metric": "(+,-,-,-)"
+  },
+  "decisive_identity": "P_R k_slash P_R = 0 -> komsu ayni projektorlu propagator yalnizca kutle verir",
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "n_checks": 13,
+  "purpose": "Dirac matrislerinin ve kirallik projektorlerinin kesirli aritmetikle dogrulanmasi.",
+  "representation": "chiral (Weyl) taban, mostly-minus metrik, g5 = diag(-1,-1,1,1)",
+  "schema": "ptum.q53/v1.0"
+}

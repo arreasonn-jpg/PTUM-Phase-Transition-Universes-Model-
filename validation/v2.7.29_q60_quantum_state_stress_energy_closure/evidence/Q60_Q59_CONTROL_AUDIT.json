@@ -1,0 +1,24 @@
+{
+ "duplicates_between_controls_and_diagnostics": 12,
+ "engine_add_call_sites": 40,
+ "engine_dynamic_template_calls": 12,
+ "engine_static_add_ids": 39,
+ "engine_total_registered_checks": 51,
+ "gap_explained": true,
+ "late_registered_not_in_diagnostics_json": [
+  "N35",
+  "N40"
+ ],
+ "n_controls_json_rows": 12,
+ "n_diagnostics_json_rows": 49,
+ "n_diagnostics_mirror_rows_C_C": 12,
+ "n_unique_N_checks_in_diagnostics_json": 37,
+ "naive_sum_12_plus_49": 61,
+ "note": "N35 ve N40 kimlikleri Q59 tani JSON'unda yer almaz (dump sirasi); motorun kendi ciktisinda 51/51 gecmektedir.",
+ "q59_files_modified": false,
+ "reconciliation": "naif toplam 61 = 12 kontrol + 49 tani; 49'un 12'si C_C_* aynalaridir (C1-C12 kopyasi). Tekil = 12 + 37 = 49; motorun CHECKS listesi ayrica 2 gec-kayitli kontrol icerdigi icin 51 olur.",
+ "schema": "ptum.q60/v1.0",
+ "scientific_effect": "HICBIR KONTROL KAYBOLMUS DEGILDIR; yalnizca raporlama kopyasi (C_C_*) naif toplama iki kez girmistir ve iki kontrol Q59_DIAGNOSTICS.json'a yazilmadan kaydedilmistir.",
+ "status": "AUDITED",
+ "title": "Q59 kontrol envanteri denetimi (salt-okunur)"
+}

@@ -1,0 +1,48 @@
+{
+  "arithmetic": "kimlik kontrolleri decimal (prec=80) ile; float iptali onlenir",
+  "convention_A": {
+    "Q_Phi^nu": "+2 c Phi^2 psi d^nu Phi (degismez)",
+    "Q_psi^0": "-2 c Phi^2 psi psi_dot",
+    "Q_psi^nu": "+2 c Phi^2 psi d^nu psi",
+    "V_psi": "-m_psi^2 psi^2/2 + lambda_psi psi^4/4  (Phi bagimsiz)",
+    "interaction_energy": "U ayri tutulur; nabla_mu T^{mu nu}_total = 0 ancak U dahil edilince saglanir"
+  },
+  "convention_B": {
+    "Q_Phi^nu": "+2 c Phi psi^2 d^nu Phi",
+    "Q_psi^0": "+2 c Phi psi^2 Phi_dot  (= Q57 ifadesi)",
+    "Q_psi^nu": "-2 c Phi psi^2 d^nu Phi",
+    "T_Phi_source": "nabla_mu T_Phi^{mu nu} = +2 c Phi psi^2 d^nu Phi = -Q_psi^nu",
+    "V_psi": "m_eff^2(Phi) psi^2/2 + lambda_psi psi^4/4",
+    "dV_dPhi": "2 c Phi psi^2",
+    "sum": "nabla_mu (T_Phi + T_psi)^{mu nu} = 0"
+  },
+  "emt": {
+    "T_Phi": "d^mu Phi d^nu Phi + g^{mu nu} L_Phi,  L_Phi = -1/2(dPhi)^2 - V_eff",
+    "T_psi": "d^mu psi d^nu psi + g^{mu nu} L_psi,  L_psi = -1/2(dpsi)^2 - V_psi"
+  },
+  "float_cancellation_note": "S3 float kontrolu bu haliyle kullanilmaz: 3H Phi_dot terimi kaynak terimden 1e12+ mertebe buyuktur; bu yuzden kimlikler decimal ile dogrulanmistir.",
+  "identity": "nabla_mu T_psi^{mu nu} = d^nu psi (Box psi - dV_psi/dpsi) - (dV_psi/dPhi) d^nu Phi ; psi'nin hareket denklemi ilk terimi yok eder (psi denkleminde capraz kuvvet YOK)",
+  "metric": "(-,+,+,+), homojen alanlar, FRW",
+  "module": "S3 covariant derivation",
+  "numeric_residuals_max_rel": {
+    "phi": 1.8404147822198457e-34,
+    "psiA": 2.883517991431368e-17,
+    "psiB": 9.684641800809852e-54,
+    "totalA": 4.1010492116779557e-57,
+    "totalB": 4.710472404390049e-80
+  },
+  "residual_floor_note": "decimal aritmetigi 80 basamak, ancak alpha/lambda_psi gibi kanonik sabitler 16-17 basamak float olarak alindigi icin artik taban cizgisi ~1e-16'dir; esik 1e-15",
+  "schema": "ptum.q571/v1.0",
+  "sign_chain": {
+    "d_0": "d_0 Phi = Phi_dot (kovaryant zaman bileseni)",
+    "numeric": {
+      "Q_from_0_form": -1.3871943965275604e+89,
+      "Q_from_nu_form": -1.3871943965275604e+89,
+      "d0_Phi": 2e+57,
+      "equal": true
+    },
+    "q_0": "Q_psi^0 = -2c Phi psi^2 d^0 Phi = +2c Phi psi^2 Phi_dot",
+    "raise": "d^0 Phi = g^{00} d_0 Phi = -Phi_dot",
+    "warning": "isaret yalnizca fiziksel yon yorumundan degil, bu zincirden belirlenir"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "delta_U_GeV4": -9.044409291463883e+50,
+  "derivation_reference": {
+    "check": "sum_i Q_i^0 = 0 [main.tex:2668-2672]",
+    "statement": "Q_Phi^0 + Q_psi^0 = 0 ayni sekilde saglanir; aktarim KORUNUMLU bir kutle-karisim akimidir, dissipatif bir bozunma degildir."
+  },
+  "identity_check": "int Q_B - int Q_A = Delta U (S5'te sayisal dogrulandi)",
+  "module": "S6 efficiency recalculation",
+  "new_convention_A_values": {
+    "analytic_capacity_A": null,
+    "eta_abs_A": 2.877788033959415e-11,
+    "eta_signed_A": -2.1617712051059665e-11,
+    "int_Q_psi_A_GeV4": -6.246940150593941e+51,
+    "note": "A icin kapali form analitik sinir turetilmedi; null birakildi"
+  },
+  "policy": "Eski deger SILINMEDI. Her deger tanimi ve konvansiyonu ile birlikte siniflandirildi; yeni degerler yaninda verildi. Hesaplanamayan nicelik null.",
+  "q57_source_values_unchanged": {
+    "capacity": 9.949999999999901e+50,
+    "eta_absolute": 6.798316029390551e-11,
+    "eta_signed": -2.475848052649531e-11,
+    "file": "Q57_EFFICIENCY_BOUNDS.json"
+  },
+  "rows": [
+    {
+      "classification": "CONVENTION_DEPENDENT (B) + CONFIRMED",
+      "definition": "int Q_psi^0 dt / rho_Phi(0); Q_psi^0 = Q^B",
+      "name": "eta_signed",
+      "note": "isaretli integral; konvansiyon A'da farkli deger verir",
+      "recomputed_convention_A": -2.1617712051059665e-11,
+      "recomputed_convention_B": -2.4747555577228832e-11,
+      "recorded": -2.475848052649531e-11,
+      "recorded_source": "Q57_EFFICIENCY_BOUNDS.json -> computed.eta_signed"
+    },
+    {
+      "classification": "CONVENTION_DEPENDENT (B) + CONFIRMED",
+      "definition": "int |Q_psi^0| dt / rho_Phi(0)",
+      "name": "eta_absolute",
+      "note": "",
+      "recomputed_convention_A": 2.877788033959415e-11,
+      "recomputed_convention_B": 6.797229704403353e-11,
+      "recorded": 6.798316029390551e-11,
+      "recorded_source": "Q57_EFFICIENCY_BOUNDS.json -> computed.eta_absolute"
+    },
+    {
+      "classification": "CONVENTION_DEPENDENT (B) + CONFIRMED",
+      "definition": "int Q_psi^0 dt [GeV^4]",
+      "name": "int_Q_psi0_dt",
+      "note": "",
+      "recomputed_convention_A": -6.246940150593941e+51,
+      "recomputed_convention_B": -7.151381154457913e+51,
+      "recorded": -7.154554575481987e+51,
+      "recorded_source": "Q57_EFFICIENCY_BOUNDS.json -> computed.int_Q_dt_GeV4"
+    },
+    {
+      "classification": "CONVENTION_DEPENDENT (B) + CONFIRMED",
+      "definition": "int |Q_psi^0| dt [GeV^4]",
+      "name": "int_absQ_psi0_dt",
+      "note": "",
+      "recomputed_convention_A": 8.31603713278189e+51,
+      "recomputed_convention_B": 1.964217445997745e+52,
+      "recorded": 1.9645358688954158e+52,
+      "recorded_source": "Q57_EFFICIENCY_BOUNDS.json -> computed.int_absQ_dt_GeV4"
+    },
+    {
+      "classification": "CONVENTION_DEPENDENT (B) + CONFIRMED",
+      "definition": "C_A psi_max^2 |Delta(Phi^2)|/2 (yalnizca konvansiyon B icin turetilmis)",
+      "name": "analytic_capacity",
+      "note": "konvansiyon A icin kapali form turetilmedi -> null",
+      "recomputed_convention_A": null,
+      "recomputed_convention_B": 9.950000000000014e+50,
+      "recorded": 9.949999999999901e+50,
+      "recorded_source": "Q57_EFFICIENCY_BOUNDS.json -> analytic_bounds.capacity_GeV4"
+    },
+    {
+      "classification": "CONVENTION_INDEPENDENT + CONFIRMED",
+      "definition": "U(sqrt2 psi_0) = mu^4/(4 lambda_psi)",
+      "name": "required_excitation",
+      "note": "",
+      "recomputed_convention_A": 9.900250000000025e+48,
+      "recomputed_convention_B": 9.900250000000025e+48,
+      "recorded": 9.900249999999806e+48,
+      "recorded_source": "Q57_EFFICIENCY_BOUNDS.json -> analytic_bounds.excitation_energy_for_quartic_GeV4"
+    },
+    {
+      "classification": "CONVENTION_DEPENDENT (oran) + CONFIRMED",
+      "definition": "esik aninda |Q_psi^0| / (H rho_Phi); boyutsuz oran",
+      "name": "H_impact_ratio_at_threshold",
+      "note": "ayni nokta (t=0) yeniden uretildi",
+      "recomputed_convention_A": 0.0,
+      "recomputed_convention_B": 9.874884483942508e-12,
+      "recorded": 9.874883664346521e-12,
+      "recorded_source": "Q57_QFA_CONNECTION.json -> damping_robustness.q_over_H_rho_phi_at_threshold"
+    },
+    {
+      "classification": "CONVENTION_DEPENDENT (oran) + CONFIRMED",
+      "definition": "kosu boyunca max |Q_psi^0| / (H rho_Phi)",
+      "name": "H_impact_ratio_run_max",
+      "note": "kucuk oran psi aktariminin kucuk oldugunu KANITLAMAZ (ayri iddia)",
+      "recomputed_convention_A": 1.9545783529333508e-09,
+      "recomputed_convention_B": 1.501485587414941e-08,
+      "recorded": 1.5014838051237252e-08,
+      "recorded_source": "Q57_NUMERICAL.json -> reference_run.diagnostics.Q_over_H_rho_phi_max"
+    }
+  ],
+  "schema": "ptum.q571/v1.0",
+  "separation_of_claims": {
+    "H_impact_at_threshold": 9.874884483942508e-12,
+    "H_impact_run_max": 1.501485587414941e-08,
+    "gross_transfer_vs_psi_own_energy": 1984.0079250501585,
+    "statement": "|Q|/(H rho_Phi) ~ 1e-8 olmasi, psi sektorune giden/ondan alinan enerjinin kucuk oldugunu gostermez; bu iki iddia ayridir ve ayri raporlanir."
+  }
+}

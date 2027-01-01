@@ -1,0 +1,646 @@
+{
+ "schema": "ptum.o42.energy_transfer/v1.0",
+ "git_head_at_generation": "55eecba91554cb057907bb0e4b7dc0e9b739ca21",
+ "energy_definitions": {
+  "background": "ρ_Φ = ½Φ̇² + V_eff(Φ),  p_Φ = ½Φ̇² − V_eff(Φ)",
+  "perturbation_raw": "ρ_δ = ½δψ̇² + ½m_eff²δψ²  (the code's rho_psi convention; enters H and therefore Einstein's equations)",
+  "perturbation_shifted": "ρ_exc = ½δψ̇² + ¼λ_ψ(δψ² − ψ_min²)²  (the convention psi_excitation_potential uses for w); positive definite",
+  "difference": "ρ_exc − ρ_δ = −½|m_eff²|δψ² − ½|m_eff²|ψ_min² + ¼λ_ψψ_min⁴, i.e. the two differ by both a state-dependent and a constant piece. They are not interchangeable and the code uses them in different places",
+  "why_it_matters": "ρ_δ can be negative while |m_eff| is large and δψ̇ small — a tachyonic perturbation lowers the energy, it does not add to it. ρ_exc cannot be negative. A claim about 'energy transfer' must say which one it means"
+ },
+ "exchange_term": {
+  "derived": "Q = ½(dm_eff²/dt)ψ² = (α m_ψ²/E_th²)ΦΦ̇ψ²",
+  "sector_equations": [
+   "dρ_ψ/dt + 3H(ρ_ψ + p_ψ) = +Q",
+   "dρ_Φ/dt + 3H(ρ_Φ + p_Φ) = −Q",
+   "dρ_total/dt + 3H(ρ_total + p_total) = 0 (identically)"
+  ],
+  "sign": "during the roll Φ̇Φ < 0, so Q < 0: the ψ sector loses energy to Φ while the tachyon deepens. The *excitation* energy above the well bottom rises instead, which is why the raw and shifted bookkeeping must be kept apart",
+  "checks": [
+   {
+    "Phi_over_Phi_c": 0.9,
+    "psi": 1000000000000.0,
+    "psi_dot": 300000.0,
+    "Q_GeV4": -3.7477117371592954e+57,
+    "psi_continuity_residual": 0.0,
+    "psi_relative_residual": 0.0,
+    "phi_continuity_residual": 7.183756473259856e+48,
+    "phi_relative_residual": 1.9168380540134675e-09,
+    "total_residual": 7.183756473259856e+48,
+    "total_relative_residual": 1.9168380540134675e-09,
+    "rho_psi": -9.475000000000009e+48,
+    "rho_phi": 1.5633872575041243e+56
+   },
+   {
+    "Phi_over_Phi_c": 0.5,
+    "psi": 5000000000000.0,
+    "psi_dot": -2000000.0,
+    "Q_GeV4": -5.2051551904990225e+57,
+    "psi_continuity_residual": 0.0,
+    "psi_relative_residual": 0.0,
+    "phi_continuity_residual": 1.0829594498939922e+49,
+    "phi_relative_residual": 2.080551703570183e-09,
+    "total_residual": 1.0829594498939922e+49,
+    "total_relative_residual": 2.080551703570183e-09,
+    "rho_psi": -9.218750000000002e+50,
+    "rho_phi": 4.8514278075045573e+55
+   },
+   {
+    "Phi_over_Phi_c": 0.2,
+    "psi": -4000000000000.0,
+    "psi_dot": 700000.0,
+    "Q_GeV4": 1.3325197287677496e+56,
+    "psi_continuity_residual": 0.0,
+    "psi_relative_residual": 0.0,
+    "phi_continuity_residual": 1.9876883300762345e+48,
+    "phi_relative_residual": 1.491676473649177e-08,
+    "total_residual": 1.9876883300762345e+48,
+    "total_relative_residual": 1.491676473649177e-08,
+    "rho_psi": -7.616e+50,
+    "rho_phi": 7.778140612816679e+54
+   }
+  ],
+  "max_psi_relative_residual": 0.0,
+  "max_phi_relative_residual": 1.491676473649177e-08,
+  "max_total_relative_residual": 1.491676473649177e-08,
+  "vanishes_at_zero_seed": "Q ∝ ψ², so on the zero-seed surface the two sectors are exactly decoupled. The zero-seed theorem has an energy counterpart: no seed, no exchange, whatever the growth exponent"
+ },
+ "growth_is_not_transfer": {
+  "relation": "for a growing linear mode δψ ∝ e^{G(t)}:  Δρ_δ = ρ_δ(0)·(e^{2G} − 1)",
+  "consequence": "G multiplies the seed energy, it does not create it. ρ_δ(0) = 0 ⇒ Δρ = 0 for any G, including G = 141.8",
+  "ceiling": "the most the ψ sector can hold is the well depth |V_min| = |m_eff|⁴/(4λ_ψ) ≤ m_ψ⁴/(4λ_ψ); no exponent can exceed it",
+  "worked_example": "with the campaign's G_upper = 141.78 the amplification factor is e^{2·141.78} = 1.397e+123 — a number that says nothing about energy until it is multiplied by a seed, and the only seed in the code is a classical one"
+ },
+ "backreaction": {
+  "perturbation_level": {
+   "statement": "δψ enters ρ at second order, so its backreaction on H is O(δψ²/H²); with the quantum floor δψ ~ H/2π the ratio is m_ψ²/(24π²M_Pl²)",
+   "max_over_grid": 7.12018178614812e-10,
+   "verdict": "negligible everywhere"
+  },
+  "saturation_level": {
+   "statement": "if the ψ field settles into the well, the energy it can draw is |V_min| = |m_eff|⁴/(4λ_ψ); the fixed-background approximation requires this to be ≪ ρ_Φ",
+   "condition": "|V_min|/ρ_Φ = m_ψ⁴/(4λ_ψ·3H²M_Pl²) ≪ 1",
+   "grid_rows": [
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 1.2976948541151795e-08,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5000000000000003e+45,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 1.2976948541151793e-09,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5000000000000002e+44,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1.2976948541151795e-10,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5e+43,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 1.2976948541151792,
+     "zero_point_over_rho_phi": 7.120181786148119e-14,
+     "well_depth_GeV4": 2.4999999999999998e+53,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 0.12976948541151792,
+     "zero_point_over_rho_phi": 7.120181786148119e-14,
+     "well_depth_GeV4": 2.5e+52,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 0.012976948541151792,
+     "zero_point_over_rho_phi": 7.120181786148119e-14,
+     "well_depth_GeV4": 2.5e+51,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 129769485.41151792,
+     "zero_point_over_rho_phi": 7.120181786148119e-10,
+     "well_depth_GeV4": 2.4999999999999998e+61,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 12976948.541151792,
+     "zero_point_over_rho_phi": 7.120181786148119e-10,
+     "well_depth_GeV4": 2.5e+60,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1297694.8541151793,
+     "zero_point_over_rho_phi": 7.120181786148119e-10,
+     "well_depth_GeV4": 2.5e+59,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+58,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 1.2976948541151794e-11,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5000000000000003e+45,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+58,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 1.2976948541151794e-12,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5000000000000002e+44,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+58,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1.2976948541151793e-13,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5e+43,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+58,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 0.0012976948541151793,
+     "zero_point_over_rho_phi": 7.12018178614812e-14,
+     "well_depth_GeV4": 2.4999999999999998e+53,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+58,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 0.00012976948541151793,
+     "zero_point_over_rho_phi": 7.12018178614812e-14,
+     "well_depth_GeV4": 2.5e+52,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+58,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1.2976948541151793e-05,
+     "zero_point_over_rho_phi": 7.12018178614812e-14,
+     "well_depth_GeV4": 2.5e+51,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+58,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 129769.48541151792,
+     "zero_point_over_rho_phi": 7.120181786148119e-10,
+     "well_depth_GeV4": 2.4999999999999998e+61,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+58,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 12976.948541151793,
+     "zero_point_over_rho_phi": 7.120181786148119e-10,
+     "well_depth_GeV4": 2.5e+60,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+58,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1297.6948541151792,
+     "zero_point_over_rho_phi": 7.120181786148119e-10,
+     "well_depth_GeV4": 2.5e+59,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+61,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 1.2976948541151794e-14,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5000000000000003e+45,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+61,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 1.2976948541151794e-15,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5000000000000002e+44,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+61,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1.2976948541151792e-16,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5e+43,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+61,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 1.2976948541151792e-06,
+     "zero_point_over_rho_phi": 7.120181786148119e-14,
+     "well_depth_GeV4": 2.4999999999999998e+53,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+61,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 1.2976948541151792e-07,
+     "zero_point_over_rho_phi": 7.120181786148119e-14,
+     "well_depth_GeV4": 2.5e+52,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+61,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1.2976948541151792e-08,
+     "zero_point_over_rho_phi": 7.120181786148119e-14,
+     "well_depth_GeV4": 2.5e+51,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+61,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 129.7694854115179,
+     "zero_point_over_rho_phi": 7.120181786148119e-10,
+     "well_depth_GeV4": 2.4999999999999998e+61,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+61,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 12.976948541151792,
+     "zero_point_over_rho_phi": 7.120181786148119e-10,
+     "well_depth_GeV4": 2.5e+60,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+61,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1.2976948541151792,
+     "zero_point_over_rho_phi": 7.120181786148119e-10,
+     "well_depth_GeV4": 2.5e+59,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+63,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 1.2976948541151792e-16,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5000000000000003e+45,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+63,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 1.2976948541151793e-17,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5000000000000002e+44,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+63,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1.2976948541151793e-18,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5e+43,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+63,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 1.297694854115179e-08,
+     "zero_point_over_rho_phi": 7.120181786148119e-14,
+     "well_depth_GeV4": 2.4999999999999998e+53,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+63,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 1.297694854115179e-09,
+     "zero_point_over_rho_phi": 7.120181786148119e-14,
+     "well_depth_GeV4": 2.5e+52,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+63,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1.2976948541151792e-10,
+     "zero_point_over_rho_phi": 7.120181786148119e-14,
+     "well_depth_GeV4": 2.5e+51,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+63,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 1.2976948541151792,
+     "zero_point_over_rho_phi": 7.120181786148119e-10,
+     "well_depth_GeV4": 2.4999999999999998e+61,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+63,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 0.12976948541151792,
+     "zero_point_over_rho_phi": 7.120181786148119e-10,
+     "well_depth_GeV4": 2.5e+60,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+63,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 0.01297694854115179,
+     "zero_point_over_rho_phi": 7.120181786148119e-10,
+     "well_depth_GeV4": 2.5e+59,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+64,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 1.2976948541151793e-17,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5000000000000003e+45,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+64,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 1.2976948541151793e-18,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5000000000000002e+44,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+64,
+     "m_psi_GeV": 100000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1.2976948541151792e-19,
+     "zero_point_over_rho_phi": 7.120181786148119e-18,
+     "well_depth_GeV4": 2.5e+43,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+64,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 1.297694854115179e-09,
+     "zero_point_over_rho_phi": 7.120181786148119e-14,
+     "well_depth_GeV4": 2.4999999999999998e+53,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+64,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 1.2976948541151792e-10,
+     "zero_point_over_rho_phi": 7.120181786148119e-14,
+     "well_depth_GeV4": 2.5e+52,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+64,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1.297694854115179e-11,
+     "zero_point_over_rho_phi": 7.120181786148119e-14,
+     "well_depth_GeV4": 2.5e+51,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+64,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 0.1297694854115179,
+     "zero_point_over_rho_phi": 7.12018178614812e-10,
+     "well_depth_GeV4": 2.4999999999999998e+61,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+64,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 0.01297694854115179,
+     "zero_point_over_rho_phi": 7.12018178614812e-10,
+     "well_depth_GeV4": 2.5e+60,
+     "saturation_backreaction_negligible": false,
+     "zero_point_backreaction_negligible": true
+    },
+    {
+     "V0_GeV4": 1e+64,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 0.001297694854115179,
+     "zero_point_over_rho_phi": 7.12018178614812e-10,
+     "well_depth_GeV4": 2.5e+59,
+     "saturation_backreaction_negligible": true,
+     "zero_point_backreaction_negligible": true
+    }
+   ],
+   "n_violating": 17,
+   "violating_rows": [
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 1.2976948541151792
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 0.12976948541151792
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 10000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 0.012976948541151792
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 129769485.41151792
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 12976948.541151792
+    },
+    {
+     "V0_GeV4": 1e+55,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1297694.8541151793
+    },
+    {
+     "V0_GeV4": 1e+58,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 129769.48541151792
+    },
+    {
+     "V0_GeV4": 1e+58,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 12976.948541151793
+    },
+    {
+     "V0_GeV4": 1e+58,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1297.6948541151792
+    },
+    {
+     "V0_GeV4": 1e+61,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 129.7694854115179
+    },
+    {
+     "V0_GeV4": 1e+61,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 12.976948541151792
+    },
+    {
+     "V0_GeV4": 1e+61,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 1.2976948541151792
+    },
+    {
+     "V0_GeV4": 1e+63,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 1.2976948541151792
+    },
+    {
+     "V0_GeV4": 1e+63,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 0.12976948541151792
+    },
+    {
+     "V0_GeV4": 1e+63,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 1.0,
+     "well_depth_over_rho_phi": 0.01297694854115179
+    },
+    {
+     "V0_GeV4": 1e+64,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.01,
+     "well_depth_over_rho_phi": 0.1297694854115179
+    },
+    {
+     "V0_GeV4": 1e+64,
+     "m_psi_GeV": 1000000000000000.0,
+     "lambda_psi": 0.1,
+     "well_depth_over_rho_phi": 0.01297694854115179
+    }
+   ],
+   "max_ratio": 129769485.41151792,
+   "verdict": "NOT negligible in 17 of 45 rows (up to 1.30e+08 times ρ_Φ): in those rows the ψ sector's vacuum energy would dominate the expansion, so the fixed background is inconsistent and any conclusion drawn there is a statement about the truncation, not about the model"
+  }
+ },
+ "interpretation_limit": "an energy-transfer statement here is a statement about two classical homogeneous fluids. It is not a particle-production rate, not a reheating temperature, and not a relic density",
+ "label": "ANALYTICALLY_DERIVED"
+}

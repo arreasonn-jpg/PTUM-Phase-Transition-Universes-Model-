@@ -1,0 +1,125 @@
+{
+  "assumptions": [
+    {
+      "assumption": "d = 4 - 2 eps dimensional regularization + MS-bar benzeri kutup cikarimi",
+      "effect_on_result": "Kutbun VARLIGI degismez; yalnizca sonlu kisim ve sema bagimli terimler degisir",
+      "id": "AS1",
+      "in_canonical_source": false,
+      "why_needed": "Kutup tanimi icin zorunlu",
+      "would_change_if": "Kanonik metin bir operator renormalizasyon recetesi tanimlarsa"
+    },
+    {
+      "assumption": "C_d 3x3 karmasik bir flavour matrisidir ve en az bir girisi sifirdan farklidir",
+      "effect_on_result": "C_d = 0 ise butun capraz kutup sifir olur",
+      "id": "AS2",
+      "in_canonical_source": false,
+      "why_needed": "Kutbun sifirdan farkli olmasi C_d != 0 gerektirir",
+      "would_change_if": "main.tex C_f icin 3x3 yapisi ve texture'i belirtirse"
+    },
+    {
+      "assumption": "Y_d 3x3 karmasik, genel girislidir (Y_d != 0)",
+      "effect_on_result": "Y_d = 0 ise diyagram yoktur",
+      "id": "AS3",
+      "in_canonical_source": "kismen",
+      "why_needed": "Uc Yukawa vertex'i Y_d tasir",
+      "would_change_if": "Y_d degerleri verilirse (sayisal)"
+    },
+    {
+      "assumption": "F_d eklemesinin operator normalizasyonu main.tex:2154-2155 ile AYNIDIR (1/Lambda)",
+      "effect_on_result": "Normalizasyon degisirse kutup katsayisi olceklenir",
+      "id": "AS4",
+      "in_canonical_source": true,
+      "why_needed": "Normalizasyon kanonik",
+      "would_change_if": "Kanonik metin degisirse"
+    },
+    {
+      "assumption": "m_Q, m_d != 0 (IR regulator olarak kutle)",
+      "effect_on_result": "m -> 0 ile kutup IR kutbuyla birlikte kaybolur; UV kutbu YOK OLMAZ",
+      "id": "AS5",
+      "in_canonical_source": "kismen",
+      "why_needed": "Kutlesiz limitte butun halka olcek-siz olur (dim-reg'de 0)",
+      "would_change_if": "Kuark kutleleri icin sayisal deger verilirse"
+    },
+    {
+      "assumption": "F_d ile A1 arasindaki capraz karisim, psi H^4 Green fonksiyonundaki 1/eps kutbunun A1 karsiterimiyle sogurulmasi olarak TANIMLANIR",
+      "effect_on_result": "Baska bir tanim (orn. ayni-bacak ADM) secilirse bu giris TANIMSIZ olur",
+      "id": "AS6",
+      "in_canonical_source": false,
+      "why_needed": "Farkli dis bacak icerigi nedeniyle 'karisim' tanimi gerekiyor",
+      "would_change_if": "main.tex veya bir PTUM belgesi ADM konvansiyonunu tanimlarsa"
+    },
+    {
+      "assumption": "psi + 4 Higgs dis alan yapisina sahip BASKA bir dim-5 operator yoktur (karsiterim yalnizca A1'dir)",
+      "effect_on_result": "Baska operator varsa kutup paylasilir",
+      "id": "AS7",
+      "in_canonical_source": "kismen",
+      "why_needed": "Karsiterimin tek anlamli olmasi icin",
+      "would_change_if": "Q50.1 sonrasi baz tamamlanirsa"
+    },
+    {
+      "assumption": "gamma5 semasi gerekmez: bu genlikte gamma5 HIC gecmez",
+      "effect_on_result": "Sonuc gamma5 recetesinden BAGIMSIZ",
+      "id": "AS8",
+      "in_canonical_source": true,
+      "why_needed": "Dirac izinde gamma5 yok",
+      "would_change_if": "Yalnizca baska operatorler icin (CC/dual)"
+    },
+    {
+      "assumption": "Alan renormalizasyonlari (Z_psi, Z_H) bu hesaba KATILMAZ",
+      "effect_on_result": "Kutbun tamami operator karisimindan gelir; alan terimleri eksik",
+      "id": "AS9",
+      "in_canonical_source": false,
+      "why_needed": "Alan Z'leri tanimli degil",
+      "would_change_if": "Z_psi, Z_H hesaplanirsa"
+    },
+    {
+      "assumption": "CP(psi) kutbun yorumu icin gerekli DEGILDIR; kutup katsayisi gercek sayidir",
+      "effect_on_result": "Kutup buyuklugu degismez, yalnizca A1'in CP yorumu degisir",
+      "id": "AS10",
+      "in_canonical_source": false,
+      "why_needed": "CP(psi) tanimli degil",
+      "would_change_if": "CP(psi) tanimlanirsa"
+    }
+  ],
+  "benchmark_is_not_canonical": true,
+  "computation": {
+    "a1_compatible_diagrams": 6,
+    "flavour_structure": "tr[C_d Y_d^dagger Y_d Y_d^dagger] + h.c. = 2 Re tr[C_d Y_d^dagger Y_d Y_d^dagger] - GERCEK (real) bir yapi",
+    "gamma5_free": true,
+    "log_divergent_diagrams": 2,
+    "mass_independent_pole": true,
+    "pole_coefficient_16pi2_eps": 12,
+    "topology": "ekleme + 3 Yukawa vertex'li halka (S9'un tek 1-ilmek cozumu)",
+    "uv_finite_diagrams": 4,
+    "uv_pole_nonzero": true
+  },
+  "counts": {
+    "computed_benchmark_entries": 1,
+    "computed_poles": 1,
+    "numeric_coefficients_for_ptum": 0
+  },
+  "explicit_warning": "Bu sonuc KOSULLU BENCHMARK'tir. Kanonik modelin eksiklerini KAPATMAZ ve hicbir kosulda 'kanonik PTUM karari' olarak raporlanamaz.",
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "may_be_reported_as_ptum_result": false,
+  "n_assumptions": 10,
+  "n_in_canonical_source": 2,
+  "n_not_in_canonical_source": 5,
+  "n_partially": 3,
+  "purpose": "KOSULLU BENCHMARK hatti: kanonik hesap yapilamadigi icin, gerekli varsayimlar acikca listelenerek yurutulen gercek bir-ilmek hesabi.",
+  "schema": "ptum.q53/v1.0",
+  "verdict": "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO",
+  "verdict_options": [
+    "CONDITIONAL_BENCHMARK_COMPUTED_NONZERO",
+    "CONDITIONAL_BENCHMARK_COMPUTED_ZERO"
+  ],
+  "why_nonzero": [
+    "Sirali (alternating) kirallik duzeninde Dirac izi k^4 payi verir (katsayi 2).",
+    "4 propagatorlu halka + k^4 pay -> derece 0 (log) diverjans.",
+    "Integral kutbu 1/(16 pi^2 eps) ve kutleden BAGIMSIZ.",
+    "Renk 3 x SU(2) 2 x iz 2 = 12 yerel faktor."
+  ],
+  "why_other_diagrams_are_finite": [
+    "Komsu ayni projektorlu propagator P_R k_slash P_R = 0 nedeniyle kutle terimine iner.",
+    "Kalan integrand derecesi -4 -> UV sonlu (m^2 mertebesinde, kutup yok)."
+  ]
+}

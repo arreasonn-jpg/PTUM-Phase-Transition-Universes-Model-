@@ -1,0 +1,34 @@
+{
+ "schema": "ptum.q63/v1.0",
+ "amaci": "Q61 motorunun degistirilmemis kopyasi ile 1.7943 ussunun birebir yeniden uretimi",
+ "yontem": "validation/v2.7.30_.../code/ptum_q61_quantum_renormalization.py dosyasi salt-okunur kopyalandi, /tmp/q61_legacy/code altinda calistirildi; Q61 kaniti UZERINE YAZILMADI (yazma yollari kopyanin kendi agaci)",
+ "kopya_sha256_kaynak": "orijinal dosya degistirilmedi",
+ "ussu_q61": 1.7943307602844807,
+ "ussu_q61_yayimlanan": 1.7943307602844807,
+ "birebir_ayni": true,
+ "rho_ren_B0_L4096": 2029645.4358711243,
+ "rho_bare_exponent": 3.8554414187468997,
+ "psi2_ren_B0_L4096": 5.603707889753423,
+ "psi2_exponent": 2.1496571824629833,
+ "anahtar_sayilar": {
+  "delta_m_phi2_over_m_phi2_at_Mpl": 0.019301610637115593,
+  "exchange_psi2_exponent": 2.1496571824629833,
+  "h_i": 15.939735659009884,
+  "m2_i_over_mu2": 5881.413769704381,
+  "mixed_counterterm_ratio": 2.712707544390977,
+  "p_ren_B0_L4096": 499018.68845939636,
+  "psi2_ren_B0_L4096": 5.603707889753423,
+  "rho_bare_exponent": 3.8554414187468997,
+  "rho_ren_B0_L4096": 2029645.4358711243,
+  "rho_ren_exponent_B0_order4": 1.7943307602844807
+ },
+ "kopya_ortam_notu": "Kopya repo disinda calistigi icin yalnizca depo-bagimli denetimler (manifest/provenance/main.tex hash) basarisiz olur; fiziksel sayilar deterministik olarak aynidir.",
+ "kopya_denetim_ozeti": {
+  "CLOSED": 3,
+  "CONDITIONALLY_CLOSED": 4,
+  "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS": 1,
+  "NOT_ESTABLISHED": 2,
+  "NOT_STARTED": 1,
+  "PARTIAL": 2
+ }
+}

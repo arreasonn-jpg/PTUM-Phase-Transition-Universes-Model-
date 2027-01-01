@@ -1,0 +1,83 @@
+{
+  "girdiler": [
+    {
+      "b_alpha_etkisi": "YOK (6 lambda_psi terimi TAM IPTAL, C28/C29)",
+      "durum": "NOT_SPECIFIED",
+      "en_ileri_sembolik_beta": "(h^2 + 36 lambda_psi^2)/(32 pi^2)",
+      "girdi": "lambda_psi (psi^4)",
+      "hangi_terimi_belirler": "b_lambda_psi, b_h ve b_m_psi2'nin lambda_psi kisimlari",
+      "kaynak": "kanonik metinde YOK; Q63/Q64 benchmark 0.1"
+    },
+    {
+      "b_alpha_etkisi": "6 lambda_Phi/(16 pi^2)",
+      "durum": "RG_DERIVED (hilltop acilimi)",
+      "en_ileri_sembolik_beta": "(h^2+36 lp^2)/(32 pi^2)",
+      "girdi": "lambda_Phi^eff (Phi^4)",
+      "hangi_terimi_belirler": "b_h, b_alpha, b_lambda_Phi",
+      "kaynak": "V_0 lambda_Phi^2/M_Pl^4 -> 2 V_0 lambda_Phi^2/M_Pl^4"
+    },
+    {
+      "b_alpha_etkisi": "h m_Phi^2/m_psi^2 terimi",
+      "durum": "CANONICAL",
+      "en_ileri_sembolik_beta": "(h m_psi^2 + 6 lp m_Phi^2)/(16 pi^2)",
+      "girdi": "m_Phi^2, m_psi^2",
+      "hangi_terimi_belirler": "b_m_Phi2, b_m_psi2, b_V0",
+      "kaynak": "hilltop egriligi / kanonik kutle"
+    },
+    {
+      "b_alpha_etkisi": "4h terimi (baskin)",
+      "durum": "CANONICAL_TURETILMIS",
+      "en_ileri_sembolik_beta": "h(2h+3 lp+3 ls)/(8 pi^2)",
+      "girdi": "h (Phi^2 psi^2)",
+      "hangi_terimi_belirler": "tum karisik betalar",
+      "kaynak": "h = 2 m_psi^2/Phi_c^2 (alpha tanimi)"
+    },
+    {
+      "b_alpha_etkisi": "dolayli: O(Phi^2/M_Pl^2) duzeltme; yeniden-normalize edilemez kuyruk",
+      "durum": "NOT_COMPUTABLE_FROM_CANONICAL_INPUTS",
+      "en_ileri_sembolik_beta": "SEMBOLIK BILE YAZILAMAZ (katsayilar kanonik degil)",
+      "girdi": "hilltop ust-operatorler (boyut 6+)",
+      "hangi_terimi_belirler": "Phi^6, Phi^8, ... betalari; 2-loop karisimi",
+      "kaynak": "exp aciliminin kuyrugu"
+    },
+    {
+      "b_alpha_etkisi": "YOK (RG betasi degil)",
+      "durum": "NOT_SPECIFIED",
+      "en_ileri_sembolik_beta": "gerekmiyor",
+      "girdi": "psi vakum sonlu kosulu",
+      "hangi_terimi_belirler": "rho_psi, p_psi, <psi^2>_ren sabitleri",
+      "kaynak": "kanonik metin yalnizca V_1'(Phi_c)=0 veriyor"
+    },
+    {
+      "b_alpha_etkisi": "YOK",
+      "durum": "NUMERICAL (4096)",
+      "en_ileri_sembolik_beta": "gerekmiyor",
+      "girdi": "mod merdiveni tavani Lambda_r",
+      "hangi_terimi_belirler": "Lambda/Hcal oranini",
+      "kaynak": "Q63/Q64 sayisal kurulumu"
+    },
+    {
+      "b_alpha_etkisi": "YOK",
+      "durum": "NOT_COMPUTABLE",
+      "en_ileri_sembolik_beta": "yerel acilim var, IR parcasi yok",
+      "girdi": "sigma->0 (nokta cakismasi) limiti",
+      "hangi_terimi_belirler": "<T_munu>'nin IR parcasi",
+      "kaynak": "analitik Hadamard ile sinirli"
+    },
+    {
+      "b_alpha_etkisi": "O(h^3) duzeltme",
+      "durum": "NOT_COMPUTABLE (bu calismada turetIlmedi)",
+      "en_ileri_sembolik_beta": "yok",
+      "girdi": "2-loop sabitleri",
+      "hangi_terimi_belirler": "O(hbar^2) betalar",
+      "kaynak": "yok"
+    }
+  ],
+  "ozet": {
+    "CANONICAL": 3,
+    "NOT_COMPUTABLE": 3,
+    "NOT_SPECIFIED": 2,
+    "toplam": 9
+  },
+  "schema": "ptum.q65/v1.0"
+}

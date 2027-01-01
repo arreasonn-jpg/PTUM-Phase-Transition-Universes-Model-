@@ -1,0 +1,189 @@
+{
+ "schema": "ptum.v21.start_inventory/v1",
+ "generated_utc": "2026-12-25T18:42:14Z",
+ "phase": "UV convergence closure, solver robustness & evidence reconciliation v2.1",
+ "start_commit": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+ "branch": "arena/df1d29e2-ptum-phase-transition-universe",
+ "remote_main": "55668f07e88dc146673e8d9e011117c0bd94ac4b",
+ "pull_requests": {
+  "pr36": {
+   "state": "OPEN",
+   "head": "2ee8bcc10726df1ca7d98490ab3c70c626f434b1",
+   "note": "reference chain-validation package; must stay open and unmerged"
+  },
+  "pr37": {
+   "state": "OPEN (draft)",
+   "head": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+   "note": "v2.0 package under review; CI green on all three recorded runs"
+  }
+ },
+ "ci_runs_v20": [
+  {
+   "run": 51815844611,
+   "sha": "279792d919e52086707aa82b24cc595a1d1ce494",
+   "conclusion": "success"
+  },
+  {
+   "run": 51816771516,
+   "sha": "dafa2b935917648aa10472f9edd9b845e5797a32",
+   "conclusion": "success"
+  },
+  {
+   "run": 51817988681,
+   "sha": "ea8bc4ef0312ee07082ce93ab012f4b398cee8aa",
+   "conclusion": "success"
+  }
+ ],
+ "v20_manifest_verification": {
+  "manifest": "validation/v2.0_chain_closure/SHA256_MANIFEST_v1.0.txt",
+  "entries": 18,
+  "verified_present": 3,
+  "missing": 15,
+  "rows": [
+   {
+    "path": "END_TO_END_CHAIN_REPRODUCTION_v1.0.json",
+    "expected": "c0ec7a9b63718329c6cf025e75a3df275dc23ff89fd746f9062bf5ef1bf120b2",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "G6_BDF_TOLERANCE_REMEDIATION_v1.0.json",
+    "expected": "f167679c5eae588c3a4c48d510d92ea83c531644e5cae09bc296e32bb239ae33",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "G6_G8_AUTOMATED_TRANSFER_v1.0.json",
+    "expected": "c4257f41c63a92f51f2614e1df7c9474b2ac636fe1f57fc6ffbc9f91ca632de9",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "G6_RAW_EVIDENCE_PROVENANCE_v1.0.json",
+    "expected": "110bf3780766b2cd17d3c4f523396854f62b73eeb5e05cf7373b547da033d4b3",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "G6_UV_CONVERGENCE_v1.0.json",
+    "expected": "fec71122e7cf7908cd14121777ad2e3360122ee48f272a972ef21f1d6585c9f1",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "G8_ENTROPY_THERMODYNAMICS_AUDIT_v1.0.json",
+    "expected": "308e5bb4f52c8b894ca2078c699047ed76ad035572076b76bba72c2d44143fbe",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "MATURITY_REASSESSMENT_v1.2.json",
+    "expected": "2c338eb7579e22edc7b4baaea7436e86fbae633648b82f9d5d435b074b053359",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "MATURITY_REASSESSMENT_v1.2.md",
+    "expected": "09a7a72cf673b4d1c033a4d6058fc900dd9584305e99d73a803dc188592e20c0",
+    "observed": "09a7a72cf673b4d1c033a4d6058fc900dd9584305e99d73a803dc188592e20c0",
+    "status": "OK"
+   },
+   {
+    "path": "PTUM_G6_G8_PHYSICAL_CHAIN_CLOSURE_v1.0.md",
+    "expected": "c2dc987f8a72bcca4ce3b0f1f338aaaf34e43ee4054dadad53e06228f2381608",
+    "observed": "c2dc987f8a72bcca4ce3b0f1f338aaaf34e43ee4054dadad53e06228f2381608",
+    "status": "OK"
+   },
+   {
+    "path": "QCD_THERMAL_SCOPE_AUDIT_v1.0.json",
+    "expected": "ba0153ec6d93f73118f903038f92575a368f916d0c82ff742c0ca3b798a7309b",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "WILSON_DECAY_DERIVATION_AUDIT_v1.0.json",
+    "expected": "68a60373877a0213853ba7b640564ca062f966ab8c75c589ee5a96d6e801050f",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "raw/bdf_tolerance_remediation_raw.json",
+    "expected": "82d02de671592f475163a09d95a87d653280e37e5cd2320efeb04dac034fcd3c",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "raw/entropy_thermo_raw.json",
+    "expected": "839291913673dc20efdd256a842d4e492dbc3c30a9b2ea6b0abe232633874e1b",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "raw/g6_g8_bridge_raw.json",
+    "expected": "72d87373df81db766ea03863f07902ec07974c4aa782ba94a313a91d324d2df8",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "raw/g6_uv_convergence_raw.json",
+    "expected": "15ee2c3c81d92caf433d76721124085d34d0647998ba4e0cd9298d4faffb3bd1",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "raw/g6_uv_convergence_raw.npz",
+    "expected": "d8d8c5ecc3052891fae0e2d19b971f5acc8cc634fc5da40b3da6a0bccdc8b692",
+    "observed": "d8d8c5ecc3052891fae0e2d19b971f5acc8cc634fc5da40b3da6a0bccdc8b692",
+    "status": "OK"
+   },
+   {
+    "path": "raw/provenance_wilson_raw.json",
+    "expected": "fb09238a72525dda62989b7132fd58a56ca08945397e98611869c8d2a9307f3d",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   },
+   {
+    "path": "raw/qcd_scope_e2e_raw.json",
+    "expected": "d6988293762f69f335e54ede461947b2ed15dd460be5d9a3dc30a2e3d4077ded",
+    "observed": null,
+    "status": "ABSENT_NOT_IN_GIT"
+   }
+  ],
+  "verdict": "FAILED"
+ },
+ "v20_evidence_status": {
+  "tracked_json_artifacts": 0,
+  "tracked_files_under_v20": [
+   "validation/v2.0_chain_closure/MATURITY_REASSESSMENT_v1.2.md",
+   "validation/v2.0_chain_closure/PTUM_G6_G8_PHYSICAL_CHAIN_CLOSURE_v1.0.md",
+   "validation/v2.0_chain_closure/SHA256_MANIFEST_v1.0.txt",
+   "validation/v2.0_chain_closure/raw/g6_uv_convergence_raw.npz"
+  ],
+  "root_cause": {
+   "file": ".gitignore",
+   "line": 40,
+   "rule": "*.json",
+   "negations": [
+    "!task1_parameter_scan_results.json",
+    "!colab_environment.json",
+    "!ptum_task1_18point_scan_colab.json",
+    "!reports/*.json"
+   ],
+   "why_the_negations_do_not_help": "they are root-level or reports/-only; validation/**/*.json is matched by the bare *.json rule, so §10 evidence written by the v2.0 scripts was never staged even by `git add -A`",
+   "observed": ".gitignore:40:*.json\tvalidation/v2.0_chain_closure/raw/g6_uv_convergence_raw.json",
+   "recurrence": "PR #36 .gitignore carries the comment '(lost once on 2026-12-18 because of the bare *.json rule - never again)': this is the second occurrence of the same defect"
+  }
+ },
+ "raw_files_surviving": [
+  "validation/v2.0_chain_closure/raw/g6_uv_convergence_raw.npz"
+ ],
+ "worktree_clean_at_start": false,
+ "environment": {
+  "python": "3.11 (venv)",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "pytest": "9.2.0",
+  "invocation": "PYTHONPATH=. python -m pytest tests"
+ },
+ "new_workspace": "validation/v2.1_uv_solver_reconciliation"
+}

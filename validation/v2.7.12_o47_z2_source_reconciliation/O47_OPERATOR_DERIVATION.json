@@ -1,0 +1,136 @@
+{
+ "convention": {
+  "frw_homogeneous": "ddot phi + 3H dotphi + dV/dphi = 0",
+  "general_EL": "(1/sqrt(-g)) d_mu( sqrt(-g) g^{mu nu} d_nu phi ) - dV/dphi = 0",
+  "source": "main.tex:452-460"
+ },
+ "dimension_check": {
+  "note": "Boyut muhasebesi tutarlidir; sayisal deger URETILMEMISTIR.",
+  "psi_star": "psi_* = -<O_SM>/(Lambda m_eff^2): dim 4 - (1 + 2) = 1  -> psi boyutu ile uyumlu",
+  "tadpole_term": "(psi/Lambda)<O_SM>: dim 1 - 1 + 4 = 4  -> Lagrangian boyutu ile uyumlu"
+ },
+ "evaluations": {
+  "1_at_psi_zero": {
+   "answer": "SFIR DEGIL (genel halde)",
+   "condition_to_vanish": "<O_SM> = 0 veya C_f = 0 veya Lambda -> sonsuz",
+   "consequence": "psi=0 artik duragan nokta degildir; kaynak <O_SM>/Lambda'dir",
+   "math": "dV_tot/dpsi |_{psi=0} = <O_SM>/Lambda"
+  },
+  "2_homogeneous_background": {
+   "answer": "SFIR DEGIL (homojen <O_SM>(t) icin)",
+   "math": "dV_tot/dpsi = V_act'(psi) + <O_SM>(t)/Lambda ; homojen arka planda kaynak homojendir",
+   "note": "Homojen bir arka planda kaynak homojendir; kuculten bir faktor yoktur."
+  },
+  "3_spatially_varying_Phi": {
+   "answer": "PHI'DEN BAGIMSIZ: gradyan bastirmasi YOK",
+   "math": "O_SM, Phi icermez -> d/dPhi [(psi/Lambda)<O_SM>] = 0",
+   "note": "Phi'nin uzaysal degisimi kaynagi degistirmez; kaynak SM sektorunun durumuna (Higgs VEV'i, fermiyon kondensati) baglidir. <O_SM> uzaysal degisirse kaynak da uzaysal degisir (defekt agi)."
+  },
+  "4_linear_psi_source": {
+   "answer": "EVET: potansiyelde LINEER psi terimi (tadpole)",
+   "distinction": "'psi ile orantili' (kutle terimi) DEGILDIR; 'psi'nin BIRINCI kuvveti' olarak lineerdir, yani psi=0'da kaynak uretir.",
+   "math": "V_tot = V_act(psi) + (psi/Lambda)<O_SM>  (psi^1 tadpole); V_bias = -eps psi ile eps = -<O_SM>/Lambda"
+  },
+  "5_z2_broken_but_psi0_invariant": {
+   "answer": "HAYIR: tadpole varsa psi=0 degismez altuzay DEGILDIR",
+   "conditional": "Ancak <O_SM> = 0 ise (ornegin elektrozayif simetrik fazda <H> = 0) psi=0 degismezligi KORUNUR.",
+   "math": "psi=0'da dV_tot/dpsi = <O_SM>/Lambda != 0 -> TEK COZUM degil; minimum psi_* = -<O_SM>/(Lambda m_eff^2) + O(psi^3)",
+   "textual_support": "main.tex:719-720: 'with the expectation value of the SM source operator neglected, the zero-field solution remains an exact classical solution'"
+  }
+ },
+ "generated_utc": "2026-12-29T13:50:22Z",
+ "no_number_produced": {
+  "statement": "<O_SM>, C_f ve Lambda degerleri verilmedigi icin psi_* ve eps_bias icin SAYISAL deger hesaplanmamistir; bu pakette hicbir simulasyon veya ODE cozumu yapilmaz.",
+  "true": true
+ },
+ "polynomial_view": {
+  "degree_zero_terms": [
+   "<O_SM>/Lambda"
+  ],
+  "note": "psi-polinomu TEK degildir: derece-0 terim Z2'yi kiran kaynagin kendisidir.",
+  "odd_in_psi": false,
+  "psi_degrees": {
+   "0": "<O_SM>/Lambda",
+   "1": "ddot psi + 3H dot psi + m_eff^2 psi",
+   "3": "lambda_psi psi^3"
+  },
+  "source_exists": true
+ },
+ "purpose": "boyut-5 operatorun psi Euler-Lagrange katkisi (sembolik adimlar + isaret dogrulamasi)",
+ "schema": "ptum.o47/v1.0",
+ "sign_check": {
+  "cases": [
+   {
+    "A": 1.0,
+    "abs_diff": 0.0,
+    "dL_dpsi_expected": -0.3333333333333333,
+    "dL_dpsi_measured": -0.3333333333333333,
+    "eom_source_term": 0.3333333333333333,
+    "potential_slope_dU_dpsi": 0.3333333333333333
+   },
+   {
+    "A": -2.5,
+    "abs_diff": 1.1102230246251565e-16,
+    "dL_dpsi_expected": 0.8333333333333334,
+    "dL_dpsi_measured": 0.8333333333333333,
+    "eom_source_term": -0.8333333333333333,
+    "potential_slope_dU_dpsi": -0.8333333333333333
+   },
+   {
+    "A": 0.0,
+    "abs_diff": 0.0,
+    "dL_dpsi_expected": -0.0,
+    "dL_dpsi_measured": -0.0,
+    "eom_source_term": 0.0,
+    "potential_slope_dU_dpsi": 0.0
+   }
+  ],
+  "consistent": true,
+  "max_abs_diff": 1.1102230246251565e-16,
+  "method": "L(psi) = -(psi/Lambda)A uzerinde merkezi fark turevi (h=1e-6); ODE cozulmedi"
+ },
+ "sign_convention_note": "L = -1/2 (d psi)^2 - V_act(psi) - (psi/Lambda) O_SM yazimiyla EL denklemi psi'' + 3H psi' + V_act'(psi) + <O_SM>/Lambda = 0 verir; yani EOM'e EKLENEN kaynak terimi +<O_SM>/Lambda'dir.",
+ "source_term": {
+  "expression": "<O_SM>/Lambda",
+  "psi_dependence": "YOK (psi^0): psi'den BAGIMSIZ kaynak",
+  "statistically": "sifir olmayan deger icin <O_SM> != 0 gerekir"
+ },
+ "steps": [
+  {
+   "source": "main.tex:2154-2155",
+   "statement": "L_int = -(psi/Lambda) O_SM",
+   "step": 1
+  },
+  {
+   "note": "psi'ye gore turev; O_SM psi icermez (psi^0)",
+   "statement": "dL_int/dpsi = -O_SM/Lambda",
+   "step": 2
+  },
+  {
+   "note": "ortalama-alan duzeyinde; <O_SM> bir kaynak beklentisidir",
+   "statement": "V_tot(psi) = V_act(psi) + (psi/Lambda) <O_SM>",
+   "step": 3
+  },
+  {
+   "statement": "dV_tot/dpsi = V_act'(psi) + <O_SM>/Lambda",
+   "step": 4
+  },
+  {
+   "source": "main.tex:452-460 (genel EL) + 418-422 (FRW bicimi)",
+   "statement": "psi EOM: ddot psi + 3H dot psi + dV_tot/dpsi = 0",
+   "step": 5
+  },
+  {
+   "statement": "=> ddot psi + 3H dot psi + m_eff^2 psi + lambda_psi psi^3 + <O_SM>/Lambda = 0",
+   "step": 6
+  },
+  {
+   "statement": "psi=0'da kalan terim: <O_SM>/Lambda",
+   "step": 7
+  },
+  {
+   "statement": "einstein: V_bias = -eps_bias psi (main.tex:1189) ile karsilastirilirsa eps_bias = -<O_SM>/Lambda",
+   "step": 8
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "canonical_physics_answers": {
+  "hangi_dinamik_kosullar": "psi != 0 (yoksa tam sifir), Phi_dot != 0, ve psi'nin anlik minimumdan sapmasi (uyarma enerjisi); |Phi|<Phi_c tachyonik bolge",
+  "hangi_lagrangian_terimi": "U_Phi_psi = (alpha m_psi^2/(2E_th^2)) Phi^2 psi^2 (boyut-4, boyutsuz alpha)",
+  "isaret_ve_buyukluk": "Q_psi^0 = +(alpha m_psi^2/E_th^2) Phi psi^2 Phi_dot; kanonik yokus icin NEGATIF. Tipik |Q|^0 ~ 1e64 GeV^5, |int Q dt| ~ 1e52 GeV^4, eta_signed ~ 1e-11.",
+  "kuartik_icin_gereken": "|psi_init| >= ~200 psi_0 (kanonik olmayan) ve ~1.6e58 GeV^4 uyarma enerjisi; kanal kapasitesi bunun ~1e-3'u.",
+  "kuartik_kosullari_saglar_mi": "HAYIR. Kanonik olcekli seedlerde (<=5 psi_0) kuartik aday YOK; R4_tail ~ 0.33, w ~ 0. Alan anlik minimumu izler.",
+  "psi_genligini_ne_kadar_artirir": "Kanal genligi ARTIRMAZ; genlik tachyonik buyume ile artar ve psi_0,loc(Phi) = |m_eff|/sqrt(lambda_psi) ile sinirlidir (Phi->0 icin 7.09 psi_0)."
+ },
+ "files": [
+  "Q57_PROVENANCE",
+  "Q57_SOURCE_ANCHORS",
+  "Q57_INTERACTION_INVENTORY",
+  "Q57_PARAMETER_SETS",
+  "Q57_TRANSFER_DERIVATION",
+  "Q57_CHANNEL_CLASSIFICATION",
+  "Q57_QFA_CONNECTION",
+  "Q57_NUMERICAL",
+  "Q57_EFFICIENCY_BOUNDS",
+  "Q57_MISSING_MECHANISMS",
+  "Q57_DECISION",
+  "Q57_DIAGNOSTICS",
+  "Q57_CLAIM_LEDGER",
+  "Q57_MATURITY",
+  "Q57_INVARIANTS",
+  "Q57_MAIN",
+  "Q57_MANIFEST"
+ ],
+ "key_numbers": {
+  "C_A_dimensionless": 1.7339929956594505e-11,
+  "E_excitation_required_GeV4": 1.5840399999999685e+58,
+  "H_c_GeV": 4030600456195.6963,
+  "Q_peak_GeV5": 1.1501655378149381e+64,
+  "Rho_phi_at_threshold_GeV4": 2.889738959475131e+62,
+  "V0_GeV4": 1e+64,
+  "alpha": 1.7339929956594507e-05,
+  "capacity_over_requirement": 0.0008762368547996527,
+  "critical_seed_over_psi_0": [
+   100.0,
+   200.0
+  ],
+  "damping_ratio": 4.285825362442751,
+  "eta_signed": -2.475848052649531e-11,
+  "int_absQ_dt_GeV4_reference": 1.9645358688954158e+52,
+  "mu_GeV": 1410673597966.5815,
+  "psi_0_GeV": 4460941604639.07
+ },
+ "module": "S14 main summary",
+ "not_claimed": [
+  "kuartik etkinlesmenin gerceklestigi",
+  "Phi enerjisinin psi'ye aktarildigi",
+  "kuantum seed genliginin hesaplandigi",
+  "Gate durumlarinin degistigi",
+  "Q56'nin baslatilmasi"
+ ],
+ "primary_decision": "CANONICAL_TRANSFER_EXISTS_BUT_INSUFFICIENT",
+ "schema": "ptum.q57/v1.0",
+ "secondary_labels": [
+  "INSUFFICIENT_CANONICAL_INPUTS",
+  "TRANSFER_CHANNEL_PRESENT_BUT_UNQUANTIFIED"
+ ],
+ "tests": {
+  "all_passed": true,
+  "n_checks": 64,
+  "n_passed": 64
+ }
+}

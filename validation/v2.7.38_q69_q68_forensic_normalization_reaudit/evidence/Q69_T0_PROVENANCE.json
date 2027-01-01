@@ -1,0 +1,37 @@
+{
+ "head": "ee92fa8621bbfd5832ebf889ddf0536304af0b92",
+ "branch": "arena/2d8f2440-ptum-phase-transition-universe",
+ "tracked_clean_except_q69": true,
+ "ancestry_Q67_to_HEAD": true,
+ "log_Q67_to_HEAD": "ee92fa8 Q68: add evidence/matrix JSONs (force-add past repo *.json ignore rule, consistent with Q67 package)\n26b1b4e Q68: Integrated physical closure campaign - threshold coincidence scoped to lambda=0.02, MS error budget decomposed, A/B transfer verified, reheating NOT COMPUTABLE (params undefined)",
+ "PR37": {
+  "headRefName": "arena/df1d29e2-ptum-phase-transition-universe",
+  "headRefOid": "ee92fa8621bbfd5832ebf889ddf0536304af0b92",
+  "isDraft": true,
+  "number": 37,
+  "state": "OPEN",
+  "title": "Q57-Q67 audit chain + Q67 full-manuscript stress test (DRAFT, no merge)"
+ },
+ "PR36": {
+  "mergedAt": null,
+  "number": 36,
+  "state": "OPEN"
+ },
+ "CI_runs_for_ee92fa8": [
+  {
+   "name": "PTUM scientific regression tests",
+   "status": "in_progress",
+   "conclusion": null,
+   "event": "pull_request",
+   "created_at": "2027-01-01T00:41:34Z"
+  }
+ ],
+ "main_tex_As_2.1e-9_count": 5,
+ "Q67_engine_A_S_OBS": "2.1e-9",
+ "ptum_ms_modes_A_S": "2.1e-9",
+ "Q68_engine_AS_OBS_WRONG": "2.10e-10",
+ "main_tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+ "Q68_sha_ok": 33,
+ "Q68_sha_bad": 0,
+ "Q68_sha_bad_examples": []
+}

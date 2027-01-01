@@ -1,0 +1,467 @@
+{
+  "absence_all_zero": true,
+  "absence_note": "Bu ifadeler main.tex icinde HIC gecmiyor: kanonik metin operator karisimi, NDR/evanescent taban veya gauge-fixing semasi TANIMLAMIYOR. MS-bar ve d=4-epsilon yalnizca skaler isi cekirdegi baglaminda gecer (S20, S21) - yani 'metinde renormalizasyon yok' DEGIL, 'kapsam disi'.",
+  "absence_scan": [
+    {
+      "count": 0,
+      "pattern": "anomalous dimension"
+    },
+    {
+      "count": 0,
+      "pattern": "operator mixing"
+    },
+    {
+      "count": 0,
+      "pattern": "mixing matrix"
+    },
+    {
+      "count": 0,
+      "pattern": "evanescent"
+    },
+    {
+      "count": 0,
+      "pattern": "NDR"
+    },
+    {
+      "count": 0,
+      "pattern": "Fierz"
+    },
+    {
+      "count": 0,
+      "pattern": "Feynman gauge"
+    },
+    {
+      "count": 0,
+      "pattern": "t Hooft"
+    },
+    {
+      "count": 0,
+      "pattern": "regularization scheme"
+    }
+  ],
+  "all_tokens_ok": true,
+  "decisive_anchor": {
+    "kind": "canonical_dimension_table",
+    "line": 2345,
+    "why": "[U_Y]=[psi]+[O_SM]-[Lambda]=4 ve [C_f]=[Y_f]=0 ifadeleri boyut muhasebesinin kanonik kaynagidir."
+  },
+  "entries": [
+    {
+      "file": "main.tex",
+      "id": "Q53-S01",
+      "kind": "gauge_group",
+      "line": 2193,
+      "missing_tokens": [],
+      "required_tokens": [
+        "SU(3)_c\\times SU(2)_L\\times U(1)_Y",
+        "Q_{\\rm em}=T_3+Y"
+      ],
+      "span": [
+        2193,
+        2195
+      ],
+      "text": "We take the gauge group to be\n\\(\\mathcal G_{\\rm SM}=SU(3)_c\\times SU(2)_L\\times U(1)_Y\\),\nwith electric charge normalized as \\(Q_{\\rm em}=T_3+Y\\), three",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S02",
+      "kind": "rh_lagrangian",
+      "line": 2138,
+      "missing_tokens": [],
+      "required_tokens": [
+        "\\mathcal{L}_{\\rm rh}",
+        "\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}",
+        "g_{\\psi H}\\psi^2 H^\\dagger H"
+      ],
+      "span": [
+        2138,
+        2144
+      ],
+      "text": "\\mathcal{L}_{\\rm int}^{\\psi\\Phi} &= -\\frac{1}{2}\\alpha m_\\psi^2 \\frac{\\Phi^2}{E_{\\rm th}^2} \\psi^2, \\\\\n\\mathcal{L}_{\\rm int}^{\\chi\\Phi_{\\rm res}} &= -g_{\\rm DM} \\chi^2 \\Phi_{\\rm res}^2, \\\\\n\\mathcal{L}_{\\rm rh} &= -\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}\n-\\frac{1}{2}g_{\\psi H}\\psi^2 H^\\dagger H,\n\\end{align}\n\n\\paragraph{Gauge-invariance scope of the reheating operators.}",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S03",
+      "kind": "osm_definition",
+      "line": 2149,
+      "missing_tokens": [],
+      "required_tokens": [
+        "\\mathcal{O}_{\\rm SM}={}",
+        "\\bar Q_L C_d H d_R",
+        "\\bar Q_L C_u\\widetilde H u_R",
+        "\\bar L_L C_e H e_R",
+        "\\mathrm{h.c.}"
+      ],
+      "span": [
+        2149,
+        2157
+      ],
+      "text": "\\mathcal{O}_{\\rm SM}={}&\n\\bar Q_L C_d H d_R\n+\\bar Q_L C_u\\widetilde H u_R\n+\\bar L_L C_e H e_R+\\mathrm{h.c.},\n\\\\\n\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}\n={}&-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM},\n\\end{align}\nwhere $C_{u,d,e}$ are dimensionless flavour matrices and",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S04",
+      "kind": "psi_osm_term",
+      "line": 2154,
+      "missing_tokens": [],
+      "required_tokens": [
+        "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}",
+        "-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM}"
+      ],
+      "span": [
+        2154,
+        2157
+      ],
+      "text": "\\mathcal{L}_{\\psi{\\rm SM}}^{(5)}\n={}&-\\frac{\\psi}{\\Lambda}\\mathcal{O}_{\\rm SM},\n\\end{align}\nwhere $C_{u,d,e}$ are dimensionless flavour matrices and",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S05",
+      "kind": "cf_dimensionless_flavour",
+      "line": 2157,
+      "missing_tokens": [],
+      "required_tokens": [
+        "C_{u,d,e}",
+        "dimensionless flavour matrices"
+      ],
+      "span": [
+        2157,
+        2159
+      ],
+      "text": "where $C_{u,d,e}$ are dimensionless flavour matrices and\n$\\widetilde H=i\\sigma_2H^*$. After electroweak symmetry breaking,\nin a single-flavour mass basis and for a diagonal coefficient",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S06",
+      "kind": "vev_reduced_cs_cp",
+      "line": 2160,
+      "missing_tokens": [],
+      "required_tokens": [
+        "\\mathcal{L}_{\\psi f}",
+        "i y^P_{\\psi f}\\gamma_5",
+        "c^S_{fi}",
+        "c^P_{fi}"
+      ],
+      "span": [
+        2160,
+        2172
+      ],
+      "text": "$C_{f,ii}=c^S_{fi}+i c^P_{fi}$, the interaction is\n\\begin{equation}\n\\begin{aligned}\n\\mathcal{L}_{\\psi f}\n&=-\\psi\\bar f\\left(y^S_{\\psi f}\n+i y^P_{\\psi f}\\gamma_5\\right)f,\\\\\ny^S_{\\psi f}&=\\frac{c^S_{fi}v}{\\sqrt{2}\\Lambda},\\\\\ny^P_{\\psi f}&=\\frac{c^P_{fi}v}{\\sqrt{2}\\Lambda}.\n\\end{aligned}\n\\label{eq:ptum_broken_phase_scalar_pseudoscalar}\n\\end{equation}\nIn a CP-even equilibrium ensemble the pseudoscalar one-point function\n$\\langle\\bar f i\\gamma_5 f\\rangle_T$ vanishes, so the ideal-gas",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S07",
+      "kind": "psi_parity_odd",
+      "line": 2176,
+      "missing_tokens": [],
+      "required_tokens": [
+        "\\psi^2H^\\dagger H",
+        "dimension-five fermion operator is odd in",
+        "g_{\\psi H}"
+      ],
+      "span": [
+        2176,
+        2187
+      ],
+      "text": "\nThe scalar portal is specified as the gauge-invariant operator\n$-\\tfrac12g_{\\psi H}\\psi^2H^\\dagger H$. It allows Higgs-pair\nproduction and coherent Higgs-mode excitation; by itself, an exact\n$\\psi\\mapsto-\\psi$ symmetry forbids a single-$\\psi$ decay. The\ndimension-five fermion operator is odd in $\\psi$ and breaks that\nsymmetry for generation-universal SM charges: the ordinary Yukawa\nterms require each shared fermion-Higgs monomial to be even, whereas\nthe $\\psi$-dressed copy is odd. A generation-dependent assignment\nhas not been demonstrated because the flavour matrices and their\nmixing constraints are unspecified. The operator's contribution to\nthe two-vacuum bias and domain-wall evolution must therefore be",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S08",
+      "kind": "psi_eom",
+      "line": 2096,
+      "missing_tokens": [],
+      "required_tokens": [
+        "\\Box\\psi",
+        "\\mathcal O_{\\rm SM}",
+        "\\Lambda"
+      ],
+      "span": [
+        2096,
+        2104
+      ],
+      "text": "\\Box\\psi\n-m_\\psi^2\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi\n-\\lambda_\\psi\\psi^3\n-g_{\\psi H}\\psi H^\\dagger H\n-\\frac{\\mathcal O_{\\rm SM}}{\\Lambda}=0.\n\\label{eq:psi_full_reheating_eom}\n\\end{equation}\nThe Higgs equation, treating \\(H\\) and \\(H^\\dagger\\) as independent\nvariables, is",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S09",
+      "kind": "higgs_potential",
+      "line": 2249,
+      "missing_tokens": [],
+      "required_tokens": [
+        "V_H(H)=-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2"
+      ],
+      "span": [
+        2249,
+        2251
+      ],
+      "text": "\\widetilde H=i\\tau^2H^*,\\qquad\nV_H(H)=-\\mu_H^2H^\\dagger H+\\lambda_H(H^\\dagger H)^2,\n\\end{equation}",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S10",
+      "kind": "yukawa_potential",
+      "line": 2255,
+      "missing_tokens": [],
+      "required_tokens": [
+        "U_{{\\rm SM},Y}",
+        "\\bar Q_LY_dHd_R",
+        "\\bar Q_LY_u\\widetilde H u_R",
+        "\\bar L_LY_eHe_R"
+      ],
+      "span": [
+        2255,
+        2261
+      ],
+      "text": "U_{{\\rm SM},Y}=\n\\bar Q_LY_dHd_R+\\bar Q_LY_u\\widetilde H u_R\n+\\bar L_LY_eHe_R+\\mathrm{h.c.},\n\\label{eq:sm_yukawa_potential}\n\\end{equation}\nwhere \\(Y_{u,d,e}\\) are dimensionless complex \\(3\\times3\\)\nflavour matrices. The curved-spacetime SM matter Lagrangian is",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S11",
+      "kind": "yukawa_3x3_complex",
+      "line": 2260,
+      "missing_tokens": [],
+      "required_tokens": [
+        "3\\times3",
+        "flavour matrices"
+      ],
+      "span": [
+        2260,
+        2262
+      ],
+      "text": "where \\(Y_{u,d,e}\\) are dimensionless complex \\(3\\times3\\)\nflavour matrices. The curved-spacetime SM matter Lagrangian is\n\\begin{align}",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S12",
+      "kind": "canonical_dimension_table",
+      "line": 2345,
+      "missing_tokens": [],
+      "required_tokens": [
+        "[\\mathcal O_{\\rm SM}]",
+        "[U_Y]=[\\psi]+[\\mathcal O_{\\rm SM}]-[\\Lambda]=4",
+        "[C_f]",
+        "[Y_f]"
+      ],
+      "span": [
+        2345,
+        2372
+      ],
+      "text": "dimensions \\([\\Phi]=[\\psi]=[\\chi]=[\\Phi_{\\rm res}]=[H]=1\\),\n\\([f]=3/2\\), and \\([A_\\mu]=1\\), each term in\n\\(\\mathcal O_{\\rm SM}\\) has dimension four and\n\\([U_Y]=[\\psi]+[\\mathcal O_{\\rm SM}]-[\\Lambda]=4\\).\nThe portal \\(U_{\\psi H}\\), the \\(\\Phi^2\\psi^2\\) interaction,\nand the \\(\\chi^2\\Phi_{\\rm res}^2\\) interaction also have dimension\nfour. The independent parameter dimensions are\n\\([m_\\psi]=[m_\\chi]=[E_{\\rm th}]=[\\Lambda]=[M_{\\rm Pl}]\n=[\\mu_H]=[\\Lambda_{\\rm NP}]=[f_{\\rm res}]=1\\),\n\\([V_0]=[W_0]=4\\),\n\\([\\alpha]=[\\lambda_\\Phi]=[\\lambda_\\psi]=[g_{\\rm DM}]\n=[g_{\\psi H}]=[\\lambda_H]=[Y_f]=[C_f]=[g_s]=[g]=[g']=0\\), and\n\\([\\kappa]=[\\lambda_{\\rm res}]=-2\\), while \\(S_E\\) is dimensionless.\nThus the chiral operator is a dimension-five EFT interaction with\ncoefficient \\(C_f/\\Lambda\\), not a renormalizable\n\\(\\psi\\bar f f\\) Yukawa coupling. Its Wilson matrices and cutoff\nremain free parameters; no numerical reheating rate follows until\nthey are fixed.\n\nAt tree level, variation with respect to the vierbein gives the\nsymmetric Hilbert (Belinfante) tensor. Define\n\\begin{align}\nT_{\\rm gauge}^{\\mu\\nu}={}&\n\\sum_A\\left(G^{A\\mu\\rho}G^{A\\nu}{}_\\rho\n-\\tfrac14g^{\\mu\\nu}G_{\\rho\\sigma}^AG_A^{\\rho\\sigma}\\right)\n\\nonumber\\\\\n&+\\sum_I\\left(W^{I\\mu\\rho}W^{I\\nu}{}_\\rho\n-\\tfrac14g^{\\mu\\nu}W_{\\rho\\sigma}^IW_I^{\\rho\\sigma}\\right)",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S13",
+      "kind": "dimension_five_eft_statement",
+      "line": 2358,
+      "missing_tokens": [],
+      "required_tokens": [
+        "dimension-five EFT interaction",
+        "C_f/\\Lambda",
+        "not a renormalizable"
+      ],
+      "span": [
+        2358,
+        2362
+      ],
+      "text": "Thus the chiral operator is a dimension-five EFT interaction with\ncoefficient \\(C_f/\\Lambda\\), not a renormalizable\n\\(\\psi\\bar f f\\) Yukawa coupling. Its Wilson matrices and cutoff\nremain free parameters; no numerical reheating rate follows until\nthey are fixed.",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S14",
+      "kind": "fermion_gauge_current",
+      "line": 2269,
+      "missing_tokens": [],
+      "required_tokens": [
+        "\\overleftrightarrow{\\mathscr D}_\\mu"
+      ],
+      "span": [
+        2269,
+        2277
+      ],
+      "text": "\\bar f\\gamma^\\mu\\overleftrightarrow{\\mathscr D}_\\mu f\n-U_{{\\rm SM},Y}.\n\\label{eq:sm_curved_action}\n\\end{align}\nHere \\(f\\in\\{Q_L,u_R,d_R,L_L,e_R\\}\\), with the derivative\nappropriate to each representation, and\n\\(\\bar f\\gamma^\\mu\\overleftrightarrow{\\mathscr D}_\\mu f\n\\equiv\\bar f\\gamma^\\mu\\mathscr D_\\mu f\n-(\\mathscr D_\\mu\\bar f)\\gamma^\\mu f\\).",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S15",
+      "kind": "gauge_field_strengths",
+      "line": 2238,
+      "missing_tokens": [],
+      "required_tokens": [
+        "G_{\\mu\\nu}^A",
+        "W_{\\mu\\nu}^I",
+        "B_{\\mu\\nu}"
+      ],
+      "span": [
+        2238,
+        2246
+      ],
+      "text": "\\end{equation}\nThe gauge field strengths are\n\\begin{align}\nG_{\\mu\\nu}^A&=2\\partial_{[\\mu}G_{\\nu]}^A\n+g_s f^{ABC}G_\\mu^B G_\\nu^C,\\nonumber\\\\\nW_{\\mu\\nu}^I&=2\\partial_{[\\mu}W_{\\nu]}^I\n+g\\epsilon^{IJK}W_\\mu^J W_\\nu^K,\\qquad\nB_{\\mu\\nu}=2\\partial_{[\\mu}B_{\\nu]} .\n\\end{align}",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S16",
+      "kind": "three_generations",
+      "line": 2195,
+      "missing_tokens": [],
+      "required_tokens": [
+        "three",
+        "generations"
+      ],
+      "span": [
+        2195,
+        2198
+      ],
+      "text": "with electric charge normalized as \\(Q_{\\rm em}=T_3+Y\\), three\nfermion generations, and no right-handed neutrino in the minimal\nfield content. The representations are\n\\begin{equation}",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S17",
+      "kind": "no_right_handed_neutrino",
+      "line": 2196,
+      "missing_tokens": [],
+      "required_tokens": [
+        "right-handed neutrino"
+      ],
+      "span": [
+        2196,
+        2199
+      ],
+      "text": "fermion generations, and no right-handed neutrino in the minimal\nfield content. The representations are\n\\begin{equation}\n\\begin{array}{c|ccc}",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S18",
+      "kind": "psi_portal_vertex",
+      "line": 2482,
+      "missing_tokens": [],
+      "required_tokens": [
+        "U_{\\psi H}",
+        "g_{\\psi H}\\psi^2H^\\dagger H"
+      ],
+      "span": [
+        2482,
+        2485
+      ],
+      "text": "U_{\\psi H}&=\\frac12g_{\\psi H}\\psi^2H^\\dagger H,\\\\\nU_Y&=\\frac{\\psi}{\\Lambda}\\mathcal O_{\\rm SM}.\n\\end{aligned}\n\\]",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S19",
+      "kind": "psi_mass_potential",
+      "line": 2097,
+      "missing_tokens": [],
+      "required_tokens": [
+        "m_\\psi^2",
+        "\\lambda_\\psi\\psi^3"
+      ],
+      "span": [
+        2097,
+        2101
+      ],
+      "text": "-m_\\psi^2\\left(\\frac{\\alpha\\Phi^2}{E_{\\rm th}^2}-1\\right)\\psi\n-\\lambda_\\psi\\psi^3\n-g_{\\psi H}\\psi H^\\dagger H\n-\\frac{\\mathcal O_{\\rm SM}}{\\Lambda}=0.\n\\label{eq:psi_full_reheating_eom}",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S20",
+      "kind": "msbar_scope_statement",
+      "line": 5543,
+      "missing_tokens": [],
+      "required_tokens": [
+        "\\overline{\\mathrm{MS}}",
+        "no renormalization scale",
+        "1/\\epsilon"
+      ],
+      "span": [
+        5543,
+        5546
+      ],
+      "text": "$1/\\epsilon$; no renormalization scale or $\\overline{\\mathrm{MS}}$\nfinite constant is inserted. The curvature inputs and $\\xi_I$ must use\nthe same Euclidean operator convention. Total derivatives, boundary\nand initial-surface terms are not included in Eq.~\\eqref{eq:ptum_scalar_heat_kernel_a2}.",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S21",
+      "kind": "dimreg_scope_oracle",
+      "line": 5532,
+      "missing_tokens": [],
+      "required_tokens": [
+        "4-\\epsilon",
+        "d=4"
+      ],
+      "span": [
+        5532,
+        5538
+      ],
+      "text": "dimensional regularization with $d=4-\\epsilon$ and $\\epsilon=4-d$,\nthe scalar-sector bulk pole and its cancelling local counterterm are\n\\begin{align}\n\\frac{\\Gamma_{E,\\mathrm{div}}^{(1)}}{\\int d^4x\\sqrt{g_E}}\n&=-\\frac{a_2^{\\rm bulk}}{16\\pi^2\\epsilon},\\\\\n\\mathcal L_{E,\\mathrm{ct}}^{(1)}\n&=+\\frac{a_2^{\\rm bulk}}{16\\pi^2\\epsilon}.",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S22",
+      "kind": "osm_normalization_free",
+      "line": 2360,
+      "missing_tokens": [],
+      "required_tokens": [
+        "Wilson matrices",
+        "cutoff",
+        "free parameters"
+      ],
+      "span": [
+        2360,
+        2364
+      ],
+      "text": "\\(\\psi\\bar f f\\) Yukawa coupling. Its Wilson matrices and cutoff\nremain free parameters; no numerical reheating rate follows until\nthey are fixed.\n\nAt tree level, variation with respect to the vierbein gives the",
+      "tokens_ok": true
+    },
+    {
+      "file": "main.tex",
+      "id": "Q53-S23",
+      "kind": "beta_function_oracle",
+      "line": 5853,
+      "missing_tokens": [],
+      "required_tokens": [
+        "MS-bar",
+        "oracle"
+      ],
+      "span": [
+        5853,
+        5856
+      ],
+      "text": "a one-loop MS-bar beta-function oracle for the polynomial scalar\ncontrol model only. The non-polynomial PTUM plateau instead retains\nthe functional structures $[V_{\\rm eff}''(\\Phi)]^2$ and\n$R_E V_{\\rm eff}''(\\Phi)$; replacing those by a finite quartic",
+      "tokens_ok": true
+    }
+  ],
+  "generated_utc": "2026-12-29T18:22:39Z",
+  "key_lines": {
+    "dimension_table": 2345,
+    "fd_definition": 2149,
+    "psi_eom": 2096,
+    "psi_osm_term": 2154,
+    "yukawa_potential": 2255
+  },
+  "missing_tokens": [],
+  "n_entries": 23,
+  "purpose": "F_d ve A1 tanimlari icin kanonik capalar. Her capa gercek satir numarasi, span ve zorunlu token listesiyle baglidir.",
+  "schema": "ptum.q53/v1.0",
+  "tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+}

@@ -1,0 +1,52 @@
+{
+ "completion": {
+  "definition": "Yalnizca MUHENDISLIK ve NUMERIK DOGRULAMA olgunlugu. PTUM teorisinin dogruluguna veya fiziksel gercekligine dair bir puan DEGILDIR.",
+  "engineering_maturity_pct": 89.5
+ },
+ "gate_status": {
+  "Gate 5": "NOT MET",
+  "Gate 6": "NOT MET",
+  "Gate 8": "PARTIAL",
+  "Gate 9": "NOT MET"
+ },
+ "generated_utc": "2026-12-29T13:50:22Z",
+ "manifest": {
+  "all_match": true,
+  "bad": [],
+  "exists": true,
+  "mismatches": 0,
+  "n_entries": 26
+ },
+ "missing_inputs": [
+  "C_{u,d,e} Wilson katsayilari (deger ve flavor yapisi)",
+  "Lambda cutoff degeri",
+  "<O_SM> renormalize beklentisi ve faz (EW kirilmis/simetrik)",
+  "g_psiH Higgs-portal katsayisi",
+  "ilgili devirdeki termal gecmis (kirilmis faz mi?)"
+ ],
+ "next_question": "Q47-CF-PROVENANCE",
+ "no_new_parameter_added": true,
+ "no_new_physics": true,
+ "no_new_source_term_added": true,
+ "no_ode_solution": true,
+ "no_parameter_scan": true,
+ "no_simulation": true,
+ "o46_verdict": "NOT_ADMISSIBLE_IN_CURRENT_MODEL",
+ "o47_review_verdict": "CONDITIONAL_ON_Cf",
+ "p01": "NOT STARTED",
+ "purpose": "O4.7 ozeti",
+ "s1_status": "S1 hala baslatilamaz: M0'da kaynak yok; M1'de kaynak katsayiye bagli ve degerler verilmemis; M2'de karar verilemez. O4.6'nin SUSPENDED_PENDING_PREREQUISITE durumu DEGISMEZ.",
+ "schema": "ptum.o47/v1.0",
+ "sections": {
+  "ci_direct_log_evidence": false,
+  "ci_jobs": 12,
+  "claims": 23,
+  "el_steps": 8,
+  "engineering_maturity_pct": 89.5,
+  "model_cases": 3,
+  "o46_review": "CONDITIONAL_ON_Cf",
+  "operator_entries": 19,
+  "provenance": "TAM DOGRULANDI"
+ },
+ "stage5_closed": true
+}

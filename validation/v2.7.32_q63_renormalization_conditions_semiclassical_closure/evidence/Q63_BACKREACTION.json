@@ -1,0 +1,29 @@
+{
+  "C_coupling": 8.669966439734935e-12,
+  "Hcal_ref": 43.301804928059106,
+  "Phi_ref_GeV": 2.6010947475877794e+19,
+  "dm2_dphi": 4.532945561438559e-16,
+  "kaynak_aileleri": {
+    "R1": {
+      "kaynak_2CPhi_psi2": 261673455971.40353,
+      "kaynak_dm2dphi": 1.3149419898060463e-13,
+      "psi2_ren": 580.1710927182373
+    },
+    "R2": {
+      "kaynak_2CPhi_psi2": 57802526062.47585,
+      "kaynak_dm2dphi": 2.90464955087818e-14,
+      "psi2_ren": 128.15726602092133
+    },
+    "R3": {
+      "kaynak_2CPhi_psi2": 125191.79843142642,
+      "kaynak_dm2dphi": 6.291045147307852e-20,
+      "psi2_ren": 0.00027756985218729824
+    }
+  },
+  "kaynak_over_Hcal2": 7.012850737465957e-17,
+  "mu_GeV": 1410673597966.5894,
+  "schema": "ptum.q63/v1.0",
+  "secenek": "L_GERI_TEPME_KAPANMADI",
+  "sema_yayilimi": 2090180.5010392494,
+  "yorum": "Phi kuantum kaynagi <psi^2>_ren ile dogru orantilidir; <psi^2>_ren sema aileleri arasinda buyuk degisim gosterdiginden kaynak kanonik olarak tanimli degildir. Bu nedenle yari-klasik geri tepme KAPANMAMISTIR (Dal L). Geri tepme 'kucuk oldugu icin ihmal' argumani kullanilmamistir."
+}

@@ -1,0 +1,115 @@
+{
+ "Gamma_BBN": 7.134341061432985e-24,
+ "beta_top_correction": 1.0,
+ "broken_phase": {
+  "Lambda_max_Sigma1": 4.8851819608352055e+19,
+  "Sigma_min_at_Mpl": 0.0024844853579350044,
+  "Sigma_min_at_1e14": 4.190236258423326e-12,
+  "inequality_direction": "Lambda <= Lambda_max(Sigma) = 4.885e19 sqrt(Sigma); Q69 raporu NE yonde hataliydi (Lambda >= yazmisti)"
+ },
+ "unbroken_3body": {
+  "kappa1_analytic": 2.0997092729947587e-05,
+  "I_D_numeric": 0.020833333333333336,
+  "I_D_analytic": 0.020833333333333332,
+  "channels_per_generation": "notr 2|Cd|^2+2|Cu|^2 (Nc=3), charged |Cd-Cu*|^2+|Cu-Cd*|^2 (Nc=3, girisimli), lepton 4|Ce|^2 (Nc=1)",
+  "thermal_masses_BoseFermi": "IHMAL (vakum genislikleri; T~m_osc'a yaklasinca CONDITIONAL)"
+ },
+ "benchmarks": {
+  "Lam1e14_universalC1": {
+   "Gamma2": 3.575482456124475e-11,
+   "T_rh_if_broken": 5044.411749413911,
+   "Gamma3": 95021994.58911166,
+   "T_rh_if_unbroken": 8223473060646.162,
+   "W3": 16.0,
+   "regime_self_consistent": "unbroken (3-body)",
+   "T_rh": 8223473060646.162,
+   "EFT_ok_mosc_lt_Lambda": true,
+   "EFT_ok_Trh_lt_Lambda": true
+  },
+  "Lam1e14_singleSigma1": {
+   "Gamma2": 1.7026106933926074e-12,
+   "T_rh_if_broken": 1100.7808894387551,
+   "Gamma3": 71266495.94183375,
+   "T_rh_if_unbroken": 7121736577856.546,
+   "W3": 12.0,
+   "regime_self_consistent": "unbroken (3-body)",
+   "T_rh": 7121736577856.546,
+   "EFT_ok_mosc_lt_Lambda": true,
+   "EFT_ok_Trh_lt_Lambda": true
+  },
+  "Lam1e16_universalC1": {
+   "Gamma2": 3.575482456124475e-15,
+   "T_rh_if_broken": 50.44411749413912,
+   "Gamma3": 9502.199458911165,
+   "T_rh_if_unbroken": 82234730606.46161,
+   "W3": 16.0,
+   "regime_self_consistent": "broken (2-body)",
+   "T_rh": 50.44411749413912,
+   "EFT_ok_mosc_lt_Lambda": true,
+   "EFT_ok_Trh_lt_Lambda": true
+  },
+  "LamMpl_universalC1": {
+   "Gamma2": 6.030269480622637e-20,
+   "T_rh_if_broken": 0.23754412481196185,
+   "Gamma3": 0.16026039590184493,
+   "T_rh_if_unbroken": 337719632.8807459,
+   "W3": 16.0,
+   "regime_self_consistent": "broken (2-body)",
+   "T_rh": 0.23754412481196185,
+   "EFT_ok_mosc_lt_Lambda": true,
+   "EFT_ok_Trh_lt_Lambda": true
+  }
+ },
+ "yukawa_shift_max_C": {
+  "1e+14": {
+   "t": 3.1306548835666956,
+   "b": 0.0758946638440411,
+   "c": 0.02308462691922917,
+   "s": 0.001707629936490925,
+   "u": 4.1109609582188935e-05,
+   "d": 8.538149682454624e-05,
+   "tau": 0.032255232133717476,
+   "mu": 0.0019289893727027115,
+   "e": 9.1706052144883e-06
+  },
+  "1e+16": {
+   "t": 313.06548835666956,
+   "b": 7.58946638440411,
+   "c": 2.3084626919229168,
+   "s": 0.17076299364909248,
+   "u": 0.0041109609582188926,
+   "d": 0.008538149682454624,
+   "tau": 3.225523213371747,
+   "mu": 0.19289893727027113,
+   "e": 0.00091706052144883
+  },
+  "2e+18": {
+   "t": 76231.44641484904,
+   "b": 1848.035064602401,
+   "c": 562.1106654832303,
+   "s": 41.58078895355402,
+   "u": 1.0010189933263005,
+   "d": 2.079039447677701,
+   "tau": 785.4149024560204,
+   "mu": 46.97089122531102,
+   "e": 0.22330423697279012
+  }
+ },
+ "Y2_sum_Nc_y2": 2.9422931596024102,
+ "Sigma_max_from_yukawa": {
+  "1e+14": 29.422931596024107,
+  "1e+16": 294229.3159602411,
+  "2e+18": 17445518159.243603
+ },
+ "portal": {
+  "Q68_value_recomputed": 7.995381863802648e-18,
+  "Q68_recorded": 7.995381863802648e-18,
+  "factor_coefficient_64pi_to_8pi": 2.8284271247461903,
+  "factor_GBBN_correction": 1.775169611938291,
+  "product": 5.020937881431431,
+  "g_min_Q70_correct": 1.5924080426032333e-18,
+  "Q69_report_claimed_Q68_value": 8.9e-19,
+  "Q69_claim_status": "YANLIS: Q68 kaydi 7.995e-18; 8.9e-19'un Q68'de kaynagi yok (Q69 hata defteri)"
+ },
+ "verdict": "Lambda/g/Cf kanonik degeri yok => T_rh kanonik NOT COMPUTABLE. Uzanti benchmarklari rejim-oz-tutarliligiyla raporlu."
+}

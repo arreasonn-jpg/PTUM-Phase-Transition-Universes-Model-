@@ -1,0 +1,132 @@
+{
+  "entries": [
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/COVARIANT_DERIVATION.md",
+      "sha256": "9f3ca0a25884efdf82c1592240c284c1209a25396b5ad821b65f0e05a9b46069"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/EFFICIENCY_RECALCULATION.md",
+      "sha256": "9ad2eccf1fac5b5fcb38307e7edf7feb46c8bfc9129203ba2790b0eaadaf5117"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/ENERGY_SPLIT_CONVENTIONS.md",
+      "sha256": "5713fb5813ed5e5c1f6d74f09dd29e990bb382e77f562d72ca7be5099a91df3d"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/PROVENANCE_AND_INVARIANTS.md",
+      "sha256": "103513471b14d75951ddaca62a653acc06c0c7f30d4cbf44ee9e0ad7b70c8e60"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_AUDIT.json",
+      "sha256": "610c994df9be8df316ac6c46a978e24a735543a8ad0b9967b4a75ebfbe2a0148"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_CLAIM_LEDGER.json",
+      "sha256": "d1759d9b65063533315a1495bae679555a1889ffe5e2800e23b2f16f821dd60f"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_COVARIANT.json",
+      "sha256": "3b1c40f3f18c8433f22e376c1fd2f5688e99a03f76ffd651e1497da4a0f2bc7d"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_DECISION.json",
+      "sha256": "fc58c989dd21d2da5b7f90e4d718c8166b87ed4eb0fc7dcb66612e702249ac04"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_DIAGNOSTICS.json",
+      "sha256": "94c86c2e009523fcaa828067e45c90fc42ceb04d5d6e26143f410cebd0036e3e"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_DIRECTION.json",
+      "sha256": "a82ad7de81b7ec22224e9a14f68036e6a7c76f6f9c8eff6807bc7c2a08e01d09"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_EFFICIENCY.json",
+      "sha256": "0843adf3d5d7602691380866e7373128c0d2ac05637fc74582d339136b3e7ff1"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_ENERGY_SPLITS.json",
+      "sha256": "9d0d981ce4b356c7ac314d16c052cc11e04b5d82b0ac7eca8c20535b0050871f"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_INVARIANTS.json",
+      "sha256": "6cc44a54daf3fb4fa3ebd11274407e4f46f9f3e2dab43de4c4d638e0164bde3f"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_MAIN.json",
+      "sha256": "b43b57327af9817b3b6c90d8b9dd7cc0a700ee4e09039c7612e63f023f691ce5"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_MATURITY.json",
+      "sha256": "9c49a7a48d3b66ed540d11af7f822f8d460a1a1dc3c63eab9fc99197e32ba674"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_NUMERICS.json",
+      "sha256": "b35c308cdf7b0723e09a3fd9d8e7053134a85efea0c4566402481d1d0f00eb65"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_POTENTIAL.json",
+      "sha256": "e654a064af4c4be0b231c548908caf4fef065a4226442f1d8daac610675de2fd"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_PROVENANCE.json",
+      "sha256": "fa9a87ef4907d6773cbdd32cd438a71671d9888156359e98f22cc24ca1e19ae7"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q571_QFA_IMPACT.json",
+      "sha256": "a6c88e579ae5da1df13c4129546fc70683148d648134e9e1ef9627df3da5d4ab"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/Q57_SOURCE_TERM_AUDIT.md",
+      "sha256": "221028c14e86c0a8a06ed7c510c3f3f7a3cadaaaef43beffed79bedede0ffc28"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/QFA_IMPACT_ASSESSMENT.md",
+      "sha256": "0d8e16399354dae3ce81577194da533097c152367f2bc386f790004a57a5a53b"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/RAPOR.md",
+      "sha256": "826dcdd8fb4aaaa4943189d67468f639b0f6782ca0eb52a1327267254173b97e"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/TRANSFER_DIRECTION_REASSESSMENT.md",
+      "sha256": "6fd52931eb9033d66499c3d069d7736310ba1a94559ad7e8c6b909427b258283"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/code/p1.py",
+      "sha256": "7f82a420002996279ad54ee3c8009dfd7963920f7905345b30b4aa7c5192c646"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/code/p2.py",
+      "sha256": "6952ad41312dab5ebdebddfa567d1ccf89cb073a998ef89aa368867fab97f3c5"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/code/p3.py",
+      "sha256": "a014f8fa0ae31a17961ae3b2b59a7532af71de9bc6cc66f6a4a812b07cdbb2f4"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/code/p4.py",
+      "sha256": "d3d89977252a5397a01db50630462a8a62787e31a9044738d142a0f1a65da90b"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/code/p5.py",
+      "sha256": "983894a5c954e224e20a88a3d8938a27b20654752f71bb20e940e8d32a967760"
+    },
+    {
+      "path": "validation/v2.7.26_q571_energy_transfer_conservation_audit/code/ptum_q571_conservation_audit.py",
+      "sha256": "a6fbd1dff4a2892e9d290ff4abe219f90b50ebfbdc40b79ca342e1d2080bca32"
+    },
+    {
+      "path": "tests/test_ptum_q571_energy_transfer_conservation_audit.py",
+      "sha256": "32e63b48e8da51783b573c94f868d1c5a492bf7bcbd4df11db478e694f03069c"
+    }
+  ],
+  "module": "S12 manifest",
+  "n_files": 30,
+  "note": "manifest kendisini ve Q571_MANIFEST.json'u listelemez",
+  "schema": "ptum.q571/v1.0",
+  "verify": {
+    "mismatches": [],
+    "ok": true
+  }
+}
