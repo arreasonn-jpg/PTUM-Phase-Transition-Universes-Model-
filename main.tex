@@ -3903,8 +3903,8 @@ current and future experiments. Top left: tensor ratio \(r\) vs
 \(\lambda\) with detector reach bands; top right: projected
 \(\Delta N_{\rm fluid}\) upper-limit improvement; bottom left:
 fluid--free-streaming phase-shift detectability; bottom right:
-summary detection matrix. \emph{(phenomenological forecast; Fisher code
-not public.)}}
+summary detection matrix. \emph{(phenomenological forecast; the authors' Fisher code
+is not public; an own simplified computation is noted in the text.)}}
 \label{fig:forecast}
 \end{figure*}
 
@@ -3918,7 +3918,7 @@ the reach of any currently planned experiment.
 CMB-S4 is projected to improve the \(\Delta N_{\rm fluid}\) bound
 by a factor of seven relative to the current result
 (\(\sigma(\Delta N)\simeq0.027\), 95\% CL \(<0.044\)), while
-CMB-HD offers a 14-fold improvement (\(<0.023\)). The fluid
+CMB-HD offers a 14-fold improvement (\(<0.023\)) \emph{(author-reported; compare the own Fisher computation noted below)}. The fluid
 versus free-streaming phase shift is detectable by CMB-S4 at
 \(>3\sigma\) for \(\Delta N_{\rm fluid}\gtrsim0.20\) and at
 \(>3\sigma\) by CMB-HD for \(\Delta N_{\rm fluid}\gtrsim0.10\).
@@ -3934,7 +3934,7 @@ at \(\sim5\sigma\).
 The forecasts presented here are conditional, phenomenological
 Fisher projections. Their numerical results are author-reported and
 are not independently reproduced from the present repository. The
-modified \texttt{CLASS} implementation, Fisher code, fiducial spectra,
+modified \texttt{CLASS} implementation, the authors' Fisher code, fiducial spectra,
 numerical derivatives, bandpower covariance outputs, foreground and
 delensing-residual model, nuisance-parameter priors, and full
 nuisance-parameter marginalization are not deposited here. The
@@ -3949,7 +3949,7 @@ cuts, covariance matrices, foreground/noise residual assumptions,
 delensing model, nuisance priors, and marginalized Fisher outputs.
 The forecasts follow the general methodology of
 \cite{Abazajian2016,Abazajian2019,Sehgal2019}
-\emph{(phenomenological forecast; Fisher implementation not public)}.
+\emph{(phenomenological forecast; the authors' Fisher implementation is not public; an own simplified computation is described below)}.
 We summarize the reported specifications and assumptions below.
 
 \textbf{CMB-S4:} We adopt the baseline CMB-S4 configuration from
@@ -4013,6 +4013,34 @@ derivatives are computed numerically using the PTUM-modified
       \(\Delta N_{\rm fluid} < 0.31\).
 \item CMB-HD: \(\sigma(\Delta N_{\rm fluid}) \simeq 0.012\) (95\% CL
       \(< 0.023\)), a factor of 14 improvement.
+      % fisher-limit-note-v1
+      The two quoted 95\% limits do not follow from the quoted
+      \(\sigma\) values with a single multiplier: allowing for
+      rounding of both numbers, \(<0.044\) and \(<0.023\) correspond
+      to factors of 1.58--1.68 (CMB-S4) and 1.80--2.04 (CMB-HD)
+      times \(\sigma\). The limit convention is not stated and was
+      not recomputed here.
+\item Own Fisher computation (this work; not a reproduction of the
+      numbers above).
+      % fisher-own-note-v1
+      A simplified forecast was computed with the patched
+      \texttt{CLASS}: TT, TE and EE only, no BB, no lens
+      reconstruction, no foregrounds, fiducial
+      \(\Delta N_{\rm fluid}=0\), \(\tau\) prior 0.007, CMB-S4 with
+      \(\ell\le5000\), CMB-HD with a single channel and
+      \(\ell\le12000\) (extending the fixed-\(Y_{\rm He}\) case to
+      \(\ell\le14000\) changes the result by less than 1\%).
+      The result depends strongly on how the primordial helium
+      fraction \(Y_{\rm He}\) is treated, which the paper does not
+      state. For CMB-S4, \(\sigma(\Delta N_{\rm fluid})\) is
+      0.021--0.022 with BBN-consistent \(Y_{\rm He}\), 0.025--0.026
+      with \(Y_{\rm He}\) fixed, and 0.043--0.12 with \(Y_{\rm He}\)
+      free (depending on the prior); for the single-channel CMB-HD
+      model the values are 0.011, 0.013--0.014 and 0.032--0.067.
+      These are optimistic lower bounds within the stated
+      assumptions, and Gaussian (Fisher) statements only. Scripts and
+      numbers: \texttt{VERIFIED\_CLAIMS.md} (X8--X12) and
+      \texttt{fisher\_forecast\_runs/}.
 \item Fluid vs. free-streaming: The phase-shift signal-to-noise
       for \(\Delta N_{\rm fluid} = 0.1\) is \((S/N)_{\rm CMB-S4}
       \approx 2.8\) and \((S/N)_{\rm CMB-HD} \approx 5.2\) (author-reported and not recomputed here, since no Fisher code is available and the underlying phase shifts were not reproduced; Table~\ref{tab:phaseshift} lists \(1.5\sigma\) and \(3.0\sigma\) at the same \(\Delta N_{\rm fluid}\), and the two are not reconciled here),

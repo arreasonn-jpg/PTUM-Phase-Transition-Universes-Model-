@@ -1,0 +1,7 @@
+S4 base, fiducial dN=0: sigma(dN)
+                             f.05     q.05
+Y_He fixed (check)         0.0254   0.0247
+Y_He free, no prior        0.1194   0.0931
+Y_He prior 0.01            0.0911   0.0774
+Y_He prior 0.003           0.0454   0.0429
+free Y_He: sigma(YHe) 0.0071, corr(YHe,dN) -0.964

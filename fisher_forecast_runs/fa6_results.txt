@@ -1,0 +1,8 @@
+sanity: bbn_fid vs fid rel L2 (all l) 5.03e-06
+sigma(dN), S4, dN=0              f.05     q.05
+Y fixed                        0.0254   0.0247
+BBN linear link                0.0215   0.0210
+BBN direct CLASS runs          0.0215   0.0210
+dN deriv f.05 linked vs direct: all l 0.00613, l>1000 0.00377
+dN deriv q.05 linked vs direct: all l 0.00202, l>1000 0.0061
+omega_b deriv linked vs direct: all l 0.00136, l>1000 0.00289

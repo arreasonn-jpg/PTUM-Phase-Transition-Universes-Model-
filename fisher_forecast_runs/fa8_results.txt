@@ -1,0 +1,8 @@
+ell range hd12 [2.0e+00 1.2e+04] hd14 [2.0e+00 1.4e+04]
+HD single channel, Y_He fixed, dN=0: sigma(dN)
+                                f.05    f.10    f.20    q.05    q.10
+hd12 set, lmax 12000          0.0135  0.0142  0.0141  0.0128  0.0142
+hd14 set, lmax 12000          0.0135  0.0141  0.0141  0.0128  0.0142
+hd14 set, lmax 14000          0.0135  0.0141  0.0141  0.0128  0.0141
+fid hd14 vs hd12, l<=12000: rel L2 1.96e-07
+dN q.05 hd14 vs hd12, l<=12000: rel L2 3.69e-05
