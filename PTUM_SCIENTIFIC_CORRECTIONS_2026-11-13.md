@@ -3905,3 +3905,8 @@ bosonic/gauge determinant, daisy resummation, finite counterterm matching,
 or real-time in-in force/stress is supplied. This is not a PTUM bias
 prediction and does not resolve the real-\(\psi\) domain-wall problem.
 Gate 5 remains NOT MET.
+
+
+## 2026-12-31 exact-head scan and convergence verification
+
+On branch head `277e798c40e8cc22673fde3835b0edc89cfb0b26`, workflow [52938855062](https://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-/actions/runs/52938855062) completed all 11 jobs. Python regression was 368 passed, 3 skipped; LaTeX built 52 pages, with Underfull hbox diagnostics still present. The exact-head 100-row homogeneous scan succeeded 100/100: 50 high-scale threshold-matched rows and 50 low-scale underdamped controls, all using \(\Phi_c/M_{\rm Pl}=0.9862280831209045\) and `quantum_vacuum_seeded=false`. Classification: high scale 48 non-quartic + 2 insufficient-data; low scale 41 non-quartic + 4 insufficient-data + 5 quartic. No high-scale benchmark row is quartic. The paired full-grid study completed 500/500 integrations and 400/400 comparisons; output-grid refinement passed 100/100 and the finest tolerance comparison passed 100/100 after earlier 98/100 and 99/100 pairs. The quadratic virial diagnostic was unavailable in all 100 rows. The classical lattice audit had 31 unique integrations, 33 profiles, zero failures, but five coarse spatial pairs remain above 2%; no continuum or quantum claim follows. JSON/ZIP hashes are recorded in `PTUM_10_OF_10_ACCEPTANCE.md`. Gates 5, 6, 7 and 9 remain NOT MET; Gates 2, 3, 8 and 10 remain PARTIAL. No physical quantum waterfall, relic abundance, wall removal, or observational reproduction is claimed.
