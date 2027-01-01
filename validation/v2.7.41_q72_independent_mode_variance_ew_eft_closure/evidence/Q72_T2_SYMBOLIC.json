@@ -1,0 +1,5 @@
+{
+ "d_dpsi_dNb_minus_form": "0",
+ "NF_algebra": "sqrt(exp(Ne))*exp(Ne) = exp(3Ne/2)",
+ "C2": "exp(Nb_end)/H_*"
+}

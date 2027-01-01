@@ -1,0 +1,156 @@
+{
+ "n": 30,
+ "n_pass": 30,
+ "checks": [
+  {
+   "id": "Q72_T0a",
+   "pass": true,
+   "detail": "Q71 parent=91b36fc1df7e... ancestry Q70 in HEAD ok"
+  },
+  {
+   "id": "Q72_T0b",
+   "pass": true,
+   "detail": "PR37 OPEN draft=True; PR36 OPEN merged=None"
+  },
+  {
+   "id": "Q72_T0c",
+   "pass": true,
+   "detail": "Q71 CI final (341e4bc): {'skipped': 4, 'success': 8} \u2014 skipped != success, recorded as-is"
+  },
+  {
+   "id": "Q72_T0d",
+   "pass": true,
+   "detail": "Q71 SHA256SUMS re-verified: 16 files, bad=0 (read-only audit)"
+  },
+  {
+   "id": "Q72_T1a",
+   "pass": true,
+   "detail": "independent background: Nb_end=55.0000 (target 55), h_end=0.18034 (Q71 0.18034)"
+  },
+  {
+   "id": "Q72_T1b",
+   "pass": true,
+   "detail": "exact-MS V0=2.6250e+64 vs Q71 audit value 2.6250e64 (5% audit band); SR/MS ratio=0.9717"
+  },
+  {
+   "id": "Q72_T1c",
+   "pass": true,
+   "detail": "endpoint x_end-XC=+8.12e-08 (threshold coincidence at lambda=0.02, carried context)"
+  },
+  {
+   "id": "Q72_T2a",
+   "pass": true,
+   "detail": "symbolic: d(dpsi)/dNb = (u'-u)/a verified; NF=exp(3 Nb_end/2) from C^2=exp(Nb_end)/H_* (dimensionally [GeV^-1])"
+  },
+  {
+   "id": "Q72_T2b",
+   "pass": true,
+   "detail": "BD depth scan q0=100..800: |dpsi_end| q0=800 vs 200 rel. change max=4.762e-10 (3 modes)"
+  },
+  {
+   "id": "Q72_T2c",
+   "pass": true,
+   "detail": "rtol scan kc=0.001: |dpsi_end| rtol=1e-12 vs 1e-8 rel. diff=3.436e-09"
+  },
+  {
+   "id": "Q72_T2d",
+   "pass": true,
+   "detail": "audit vs Q71 (labelled comparison): |dpsi_end| kc=0.001 Q72/Q71 = 1.000 (20-25% audit band; units GeV^-1/2 Fourier convention, Q71 labelled GeV)"
+  },
+  {
+   "id": "Q72_T3a",
+   "pass": true,
+   "detail": "double-precision post Wronskian drift tau40 max=1.25e-06 median=3.85e-08 (41 modes)"
+  },
+  {
+   "id": "Q72_T3b",
+   "pass": true,
+   "detail": "Nb-segment Wronskian drift max=7.37e-09"
+  },
+  {
+   "id": "Q72_T3c",
+   "pass": true,
+   "detail": "50-digit mpmath RK4 post Wronskian drift at tau=80: ['4.33e-10', '4.33e-10', '3.26e-08'] (kc=0.001,0.661,50.12; tol 1e-4 pre-committed)"
+  },
+  {
+   "id": "Q72_T3d",
+   "pass": true,
+   "detail": "mpmath step halving (kc=0.661): |drift80(h=0.01)-drift80(h=0.005)|=1.55e-11"
+  },
+  {
+   "id": "Q72_T4a",
+   "pass": true,
+   "detail": "grid convergence tau=80 kc<=2: sqrt(var) 81pt vs 41pt rel. diff=0.000 (tol 20%)"
+  },
+  {
+   "id": "Q72_T4b",
+   "pass": true,
+   "detail": "independent bare diagnostic tau=80 kc<=2: sqrt(var_bare)/psi_min=124892 (band diagnostic only, NOT renormalized crossing)"
+  },
+  {
+   "id": "Q72_T4c",
+   "pass": true,
+   "detail": "tau80 band decomposition (81pt): {'IR_kc_lt_0.1_frac': 0.0036599590631274316, 'mid_0.1_2_frac': 0.9936839728281788, 'UV_gt2_frac': 0.00012456037884114345} \u2014 fractions in [0,1], sum~1"
+  },
+  {
+   "id": "Q72_T5a",
+   "pass": true,
+   "detail": "finite-time n_k classification: 41 modes x tau{20,40,80} complete; defined at tau80: 8/41 (only where omega2>0); undefined != 0"
+  },
+  {
+   "id": "Q72_T5b",
+   "pass": true,
+   "detail": "asymptotic omega2_tau(320) kc=0.001: -0.07626 vs -(mpsi/H*)^2=-0.07626 -> ASYMPTOTIC_BETA NOT COMPUTABLE"
+  },
+  {
+   "id": "Q72_T6a",
+   "pass": true,
+   "detail": "explicit-spinor massless cross term max=2.22e-16 (independent of Q71 trace method)"
+  },
+  {
+   "id": "Q72_T6b",
+   "pass": true,
+   "detail": "explicit-spinor totals match analytic 2 p1.p2(|Cd|^2+|Cu|^2)+4 m1 m2 Re(CdCu) to <1e-9 (massless+massive)"
+  },
+  {
+   "id": "Q72_T6c",
+   "pass": true,
+   "detail": "Dalitz I_D: GL numeric=0.02083333 vs analytic 1/48 (transform derivation in report)"
+  },
+  {
+   "id": "Q72_T6d",
+   "pass": true,
+   "detail": "spinor-sum machinery sanity (non-negative)"
+  },
+  {
+   "id": "Q72_T7a",
+   "pass": true,
+   "detail": "EW 4-way classification complete for 36 benchmarks: {'UNBROKEN_ONLY': 15, 'AMBIGUOUS_BRANCH': 21}"
+  },
+  {
+   "id": "Q72_T7b",
+   "pass": true,
+   "detail": "identity@1e14 analytic sums: Sigma=21.0, W=84.0 (recomputed from traces)"
+  },
+  {
+   "id": "Q72_T7c",
+   "pass": true,
+   "detail": "universal C=1 @1e14 fails BOTH geometric ansatz (ratio 1.09e+05) and singular-value test (factor3 ansatz)"
+  },
+  {
+   "id": "Q72_T7d",
+   "pass": true,
+   "detail": "hierarchical@Mpl: passes geometric ansatz BY CONSTRUCTION (C~Lam) but Cmax=6.86e+04 huge -> EFT flagged separately (Lam_eff=3.55e+13 GeV vs mosc=1.41e+13)"
+  },
+  {
+   "id": "Q72_T8a",
+   "pass": true,
+   "detail": "collect-only=3288 (3288 = Q71 base 3287 passed + 1 skipped)"
+  },
+  {
+   "id": "Q72_T8b",
+   "pass": true,
+   "detail": "thermalization verdict NOT COMPUTABLE with reasons recorded"
+  }
+ ]
+}

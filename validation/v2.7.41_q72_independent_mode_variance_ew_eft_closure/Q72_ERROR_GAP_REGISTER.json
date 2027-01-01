@@ -1,0 +1,34 @@
+{
+ "schema": "ptum.q72_error_gap_register/v1.0",
+ "errors_found_in_Q71": [
+  {
+   "id": "ERR-Q72-01",
+   "title": "Q71 EW decision tree cannot represent the both-consistent case",
+   "evidence": "Q72_T7_EW_YUKAWA_EFT.json (36 benchmarks: 15 UNBROKEN_ONLY, 21 AMBIGUOUS_BRANCH, 0 BROKEN_ONLY, 0 NEITHER)",
+   "detail": "Q71 pattern_eval used 'broken if T2<160 else unbroken if T3>160 else MIXED'. Since Gamma3/Gamma2 ~ 3.5e21 (W/Sigma) makes T3 >> T2 always, every pattern with T2<160 also satisfies T3>160: it is both-consistent. Q71 labelled these 'broken(2-body)' (e.g. identity@1e16), pre-selecting a branch. Correct label: AMBIGUOUS_BRANCH pending v(T) crossover dynamics.",
+   "affected": "Q71 regime labels and T_rh values for all Lambda>=1e15 non-hierarchical patterns (21/36 benchmarks). Lambda=1e14 labels (UNBROKEN_ONLY) unaffected."
+  },
+  {
+   "id": "ERR-Q72-02",
+   "title": "Q71 labels dpsi_k amplitudes in GeV; Fourier-mode units are GeV^-1/2",
+   "evidence": "Q72_MODES_REPORT.md S1 (dimensional analysis of <dpsi^2>=int dlnk k^3|dpsi_k|^2/2pi^2)",
+   "detail": "The variance formula yields GeV^2 only if [dpsi_k]=GeV^-1/2. Q71 numerical values are correct in that convention; only the unit label in reports is wrong. No variance ratio is affected.",
+   "affected": "Unit labels on |dpsi_k|/amp_ref statements only."
+  },
+  {
+   "id": "ERR-Q72-03",
+   "title": "Q71 tau=80 Wronskian presented via kappa-eps envelope only",
+   "evidence": "Q72_T3_MPMATH.json (50-digit drift at tau=80: 4.3e-10, 4.3e-10, 3.3e-8)",
+   "detail": "Not an error — Q71 honestly reported the double-precision cancellation (kappa80~1e19). Q72 resolves it definitively: 50-digit integration conserves W at tau=80 to <4e-8, confirming the diagnosis and removing the need for the envelope argument.",
+   "affected": "Status upgraded: tau=80 Wronskian conservation VERIFIED (high precision); double-precision method NOT MET at tau=80 (representation limit)."
+  }
+ ],
+ "gaps_open": [
+  {"id": "GAP-Q72-01", "title": "Renormalized variance NOT COMPUTABLE", "detail": "Finite renormalization condition undefined since Q66/Q68 (unchanged). Bare band variance verified; renormalized crossing and nonlinear onset time NOT COMPUTABLE."},
+  {"id": "GAP-Q72-02", "title": "EW branch resolution needs v(T) dynamics (MODEL EXTENSION input)", "detail": "21/36 benchmarks are AMBIGUOUS_BRANCH under self-consistency criteria. Sequential-cooling argument suggests unbroken preemption when T3>T_EW, but sharp-crossover/thermal-mass assumptions are missing inputs; not asserted."},
+  {"id": "GAP-Q72-03", "title": "Thermalization NOT COMPUTABLE", "detail": "No canonical g_psiH; Gamma=H is a definition; Gamma3 is vacuum width (thermal masses, Bose/Pauli, finite-T cross sections missing); g_*s(T) separate from g_*(T)."},
+  {"id": "GAP-Q72-04", "title": "Canonical reheating NOT COMPUTABLE (carried)", "detail": "Lambda, C_f have no canonical values. Pattern-level T_rh conditional; universal pattern excluded under both Yukawa ansatze; hierarchical pattern passes by construction with thin EFT margin (Lambda_eff/mosc=2.5 at all Lambda)."},
+  {"id": "GAP-Q72-05", "title": "Flavor acceptance is ansatz-based", "detail": "Geometric-mean bound is a flavour ansatz, not a derived limit; singular-value factor-3 test is also ansatz. Full acceptance needs mass-basis rotations (CKM) and experimental FCNC bounds — not fabricated here."},
+  {"id": "GAP-Q72-06", "title": "No nonlinear/backreaction completion", "detail": "Bare diagnostic exceeds psi_min at tau~20-40; renormalized fluctuation crossing, nonlinear evolution and semiclassical backreaction all remain open and unmodelled."}
+ ]
+}

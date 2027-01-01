@@ -1,0 +1,31 @@
+{
+ "schema": "ptum.q72_test_results/v1.0",
+ "engine": {"file": "code/ptum_q72_engine.py", "checks_total": 30, "checks_pass": 30,
+            "checks_file": "evidence/Q72_CHECKS.json",
+            "note": "Independent implementation; Q71/Q70 code never imported. Q71 evidence read only for labelled audit comparisons (T0 provenance hash, T2d amplitude band)."},
+ "q72_pytest": {"file": "tests/test_ptum_q72_independent_closure.py", "passed": 31, "failed": 0},
+ "full_regression": {"passed": 3318, "skipped": 1, "failed": 0,
+                     "base_Q71": {"passed": 3287, "skipped": 1},
+                     "collected_before_Q72_tests": 3288, "collected_after_Q72_tests": 3319},
+ "key_audit_results": {
+  "V0_MS_independent": 2.6250e64,
+  "abs_dpsi_end_kc0.001_Q72_over_Q71": 1.000,
+  "q0_scan_max_rel_change_800vs200": 4.8e-10,
+  "rtol_scan_rel_diff": 3.4e-09,
+  "W_drift_double_tau40_max": 1.25e-06,
+  "W_drift_double_tau80_max": 4.4e03,
+  "W_drift_mpmath50_tau80": {"kc0.001": 4.33e-10, "kc0.661": 4.33e-10, "kc50.12": 3.26e-08},
+  "bare_sqrtvar_over_psimin_tau80": 124892.0,
+  "variance_grid41vs81_rel_diff": "<0.05%",
+  "band_decomp_tau80": {"IR": 0.0037, "mid_0.1_2": 0.9937, "UV_gt2": 0.0001},
+  "renormalized_variance": "NOT COMPUTABLE",
+  "n_modes_nk_defined_tau80": "8/41",
+  "channel_W_formula": "VERIFIED (explicit spinors, independent of Q71 traces)",
+  "EW_4way_counts_36": {"UNBROKEN_ONLY": 15, "AMBIGUOUS_BRANCH": 21, "BROKEN_ONLY": 0, "NEITHER_CONSISTENT": 0},
+  "universal_C1_yukawa": "fails geometric ansatz AND singular-value test",
+  "hierarchical_EFT_margin_Lambda_eff_over_mosc": 2.5,
+  "canonical_T_rh": "NOT COMPUTABLE",
+  "thermalization": "NOT COMPUTABLE"
+ },
+ "boundaries": {"PR36": "OPEN/unmerged", "PR37": "OPEN/DRAFT", "Gate5": "NOT MET", "Stage5": "CLOSED", "P01": "NOT STARTED", "main.tex": "unchanged (sha256 recorded in Q72_T0_PROVENANCE.json)"}
+}

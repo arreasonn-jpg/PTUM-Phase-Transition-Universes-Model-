@@ -1,0 +1,14 @@
+{
+ "Nb_end": 55.0,
+ "h_end": 0.1803392866763739,
+ "x_end": 0.9862280812312307,
+ "XC": 0.986228,
+ "x_end_minus_XC": 8.123123074188499e-08,
+ "Nb_cross_approx": 55.0,
+ "V0_MS": 2.6249813255535337e+64,
+ "V0_SR_epsH": 2.701554680260347e+64,
+ "V0_ratio_MS_over_SR": 0.9716558190488175,
+ "Hstar_GeV": 36211166092550.81,
+ "PR1_H1_Mpl1": 9.495814124688433,
+ "conventions": "Nb from pivot; a_phys=exp(Nb-Nb_end); h=H/H_*; MS via R_k (fresh implementation)"
+}

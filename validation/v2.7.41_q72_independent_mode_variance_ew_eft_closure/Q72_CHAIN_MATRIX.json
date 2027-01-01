@@ -1,0 +1,137 @@
+{
+ "schema": "ptum.q72_chain_matrix/v1.0",
+ "basis": "Q68 K1-K7 identities verbatim (unchanged); Q72 re-evaluates K3a/K3b/K6a sub-identities with independent evidence. K3/K6 remain FAILED (canonical Lambda/C_f/g_psiH absent). NR-1..NR-7 definitions verbatim from Q68.",
+ "chains": [
+  {
+   "id": "K1",
+   "name": "Eylem -> Alan denklemleri -> Arka plan -> Esik dinamigi",
+   "q68_status": "CONDITIONALLY VERIFIED",
+   "q72_status": "CONDITIONALLY VERIFIED",
+   "reason": "Independent HJ background reproduced (Nb_end=55.0000, h_end=0.18034, x_end-XC=+8.1e-8); threshold coincidence remains lambda=0.02-only. Closure requires scoping the manuscript claim to lambda=0.02.",
+   "evidence": "Q72_T1_BACKGROUND.json; Q70_T1 (carried)"
+  },
+  {
+   "id": "K2",
+   "name": "Arka plan -> Perturbasyonlar -> Guc spektrumu -> Gozlemsel ilk kosullar",
+   "q68_status": "PARTIAL",
+   "q72_status": "PARTIAL",
+   "reason": "Exact-MS normalization independently recomputed via R_k (V0=2.6250e64, audit-identical). No CLASS/Cobaya likelihood chain with data+covariance; full link still broken.",
+   "evidence": "Q72_T1_BACKGROUND.json"
+  },
+  {
+   "id": "K3",
+   "name": "Phi-psi etkilesimi -> Enerji aktarimi -> Parcacik uretimi -> Reheating -> Termalizasyon",
+   "q68_status": "FAILED",
+   "q72_status": "FAILED",
+   "reason": "Q72 verifies K3a/K3b audit sub-links independently (normalization, high-precision Wronskian, bare variance, channels) and finds Q71's EW decision tree structurally flawed (21/36 AMBIGUOUS_BRANCH). Lambda, C_f, g_psiH still have no canonical values: canonical T_rh and thermalization NOT COMPUTABLE. Chain stops at reheating link.",
+   "evidence": "Q72_T2_*.json, Q72_T3_*.json, Q72_T4_VARIANCE.json, Q72_T5_NK.json, Q72_T6_CHANNELS.json, Q72_T7_EW_YUKAWA_EFT.json"
+  },
+  {
+   "id": "K3a",
+   "name": "Kanonik alan degiskeni -> Mutlak normalizasyon -> Sonlu-zaman uretim siniflandirmasi (Q71 alt-kimligi)",
+   "q68_status": null,
+   "q72_status": "CONDITIONALLY VERIFIED",
+   "reason": "Independent physical-variable implementation reproduces Q71 normalization exactly (V0, |dpsi_end|, amp_ref); q0/rtol convergence at 1e-9 level; 50-digit mpmath verifies Wronskian conservation at tau=80 (drift 4e-10) where double precision fails by cancellation. Condition unchanged: renormalized variance NOT COMPUTABLE (finite renorm condition open), so linear validity beyond tau~40 not certified beyond bare diagnostic.",
+   "evidence": "Q72_T2_SYMBOLIC.json, Q72_T2_Q0SCAN.json, Q72_T3_MPMATH.json, Q72_T4_VARIANCE.json"
+  },
+  {
+   "id": "K3b",
+   "name": "Boyut-5 operatorden kanal-matrisine -> Ayni-Wilson Gamma2/Gamma3 -> Yukawa ortak kabul (Q71 alt-kimligi)",
+   "q68_status": null,
+   "q72_status": "CONDITIONALLY VERIFIED",
+   "reason": "Channel formula W=12Tr+12Tr+4Tr independently verified with explicit spinors (massless cross=0, massive cross=+4m1m2Re(CdCu), Dalitz 1/48 analytic). EW branch selection PARTIAL: Q71 decision tree cannot express both-consistent case; 21/36 benchmarks AMBIGUOUS_BRANCH pending v(T) dynamics (missing input).",
+   "evidence": "Q72_T6_CHANNELS.json, Q72_T7_EW_YUKAWA_EFT.json"
+  },
+  {
+   "id": "K4",
+   "name": "Kuantum durumu -> UV cikarimi -> Sonlu stres-enerji -> Kuantum korunum",
+   "q68_status": "PARTIAL",
+   "q72_status": "PARTIAL",
+   "reason": "No justified finite renormalization condition selected; finite <Tmunu>_ren not computed. Q72 bare variance is cutoff-labelled evidence only; renormalized variance NOT COMPUTABLE.",
+   "evidence": "Q68 S1/S5/S6 (carried); Q72_T4_VARIANCE.json"
+  },
+  {
+   "id": "K5",
+   "name": "Renormalize kuantum kaynaklari -> Yari-klasik geri tepme -> Tam alan evrimi",
+   "q68_status": "PARTIAL",
+   "q72_status": "PARTIAL",
+   "reason": "Full <Tmunu>_ren backreaction uncomputed. Q72 linear fixed-background evolution verified; post-tau~40 regime flagged only by bare diagnostic, no nonlinear completion claimed.",
+   "evidence": "Q72_VARIANCE_REPORT.md"
+  },
+  {
+   "id": "K6",
+   "name": "Erken evren -> Reheating -> BBN/CMB -> Gec evren",
+   "q68_status": "FAILED",
+   "q72_status": "FAILED",
+   "reason": "BBN algebra re-verified (Lambda<=4.885e19 sqrt(Sigma)); g_*(T) anchors with ranges; but canonical T_rh NOT COMPUTABLE and thermalization NOT COMPUTABLE, so early->reheating->BBN chain cannot close.",
+   "evidence": "Q72_T7_EW_YUKAWA_EFT.json, Q72_T8_THERMAL.json"
+  },
+  {
+   "id": "K6a",
+   "name": "g_*(T) evrim tablosu + faz oz-tutarliligi (Q71 alt-kimligi)",
+   "q68_status": null,
+   "q72_status": "PARTIAL",
+   "reason": "g_*(T) per-epoch anchors confirmed with uncertainty ranges; regime self-consistency now 4-way (AMBIGUOUS_BRANCH exposed). Thermal masses/Bose-Pauli/finite-T widths missing; thermalization NOT COMPUTABLE.",
+   "evidence": "Q72_T8_THERMAL.json, Q72_T7_EW_YUKAWA_EFT.json"
+  },
+  {
+   "id": "K7",
+   "name": "Model parametre uzayi -> Gozlemsel sinirlar -> Dislama/zorlama",
+   "q68_status": "PARTIAL",
+   "q72_status": "PARTIAL",
+   "reason": "Q72 adds matrix-level Yukawa/flavor acceptance (geometric ansatz AND singular-value test agree on universal-pattern exclusion) and EFT norm checks (hierarchical@Mpl thin margin 2.5x). No canonical parameter point to exclude/confirm; full data chain absent.",
+   "evidence": "Q72_T7_EW_YUKAWA_EFT.json"
+  }
+ ],
+ "early_results_NR": [
+  {
+   "id": "NR-1",
+   "q68_definition": "Esik-bitis cakismasi satir-kosulludur",
+   "q71_status": "VERIFIED (carried)",
+   "note": "x_end-XC=+8.29e-8 at lambda=0.02 only; Q71 carries Q70 dimensionless background unchanged.",
+   "q72_note": "Carried; Q72 scope does not reopen this identity (see Q72 chain reasons)."
+  },
+  {
+   "id": "NR-2",
+   "q68_definition": "MS hata butcesinin ayrissimi",
+   "q71_status": "VERIFIED (carried)",
+   "note": "Q71 engine recomputes exact-MS benchmark V0_MS=2.6250e64 (PR/As at epsH norm=1.0292), consistent with Q70 decomposition.",
+   "q72_note": "Carried; Q72 scope does not reopen this identity (see Q72 chain reasons)."
+  },
+  {
+   "id": "NR-3",
+   "q68_definition": "Aktarim isaretinin terslesme kriteri",
+   "q71_status": "CONDITIONALLY VERIFIED (carried)",
+   "note": "Algebra QB-QA=dU/dt re-verified Q69; direction in canonical slope psi->Phi requires psi != 0 seed (absent). Q71 adds: post-endpoint linear growth is real but bare-variance diagnostic exceeds psi_min at tau~20-40 (limited sense only).",
+   "q72_note": "Carried; Q72 scope does not reopen this identity (see Q72 chain reasons)."
+  },
+  {
+   "id": "NR-4",
+   "q68_definition": "DeltaN katsayisi ve Q67 ic tutarsizligi",
+   "q71_status": "VERIFIED (carried)",
+   "note": "0.32830/0.22711/0.13424 kept separate; ratios 2.446 vs 1.400 distinct (Q69). Unchanged by Q71.",
+   "q72_note": "Carried; Q72 scope does not reopen this identity (see Q72 chain reasons)."
+  },
+  {
+   "id": "NR-5",
+   "q68_definition": "CW esik kaymasinin buyuklugu",
+   "q71_status": "CONDITIONALLY VERIFIED (carried)",
+   "note": "Q68: dx_end rel -1.0e-9, dNcross 1.3e-7. Unchanged by Q71.",
+   "q72_note": "Carried; Q72 scope does not reopen this identity (see Q72 chain reasons)."
+  },
+  {
+   "id": "NR-6",
+   "q68_definition": "RG isaret bulgusu (Q65 b_mPhi2 plato)",
+   "q71_status": "VERIFIED (carried)",
+   "note": "Unchanged; Q65/Q68 S1 carried.",
+   "q72_note": "Carried; Q72 scope does not reopen this identity (see Q72 chain reasons)."
+  },
+  {
+   "id": "NR-7",
+   "q68_definition": "Uzanti: dim-5 BBN Lambda <= 2.8e19 GeV (C=1 tek flavour)",
+   "q71_status": "CONDITIONALLY VERIFIED (strengthened)",
+   "note": "Lambda_max(Sigma)=4.885e19 sqrt(Sigma) GeV independently recomputed in Q71 (test_q71_lambda_max_bbn); direction <= confirmed; single-flavour Sigma must include Nc=3 (Q70 benchmark Sigma=1 corrected).",
+   "q72_note": "Carried; Q72 scope does not reopen this identity (see Q72 chain reasons)."
+  }
+ ]
+}

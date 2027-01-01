@@ -1,0 +1,57 @@
+{
+ "spinor_tests": [
+  {
+   "case": "massless",
+   "tot": 4.270615789283518,
+   "cross": 2.220446049250313e-16,
+   "pred_tot": 4.270615789283518,
+   "tot_rel_err": 0.0
+  },
+  {
+   "case": "massless",
+   "tot": 7.041036430827507,
+   "cross": 0.0,
+   "pred_tot": 7.041036430827509,
+   "tot_rel_err": 2.220446049250313e-16
+  },
+  {
+   "case": "massless",
+   "tot": 6.707603832901228,
+   "cross": 0.0,
+   "pred_tot": 6.7076038329012295,
+   "tot_rel_err": 2.220446049250313e-16
+  },
+  {
+   "case": "massive",
+   "tot": 5.3686196665591535,
+   "cross": -0.021599999999999175,
+   "pred_tot": 5.368619666559154,
+   "tot_rel_err": 1.1102230246251565e-16
+  },
+  {
+   "case": "massive",
+   "tot": 10.234123831087915,
+   "cross": -0.02159999999999984,
+   "pred_tot": 10.234123831087917,
+   "tot_rel_err": 2.220446049250313e-16
+  },
+  {
+   "case": "massive",
+   "tot": 9.265720102247215,
+   "cross": -0.02159999999999851,
+   "pred_tot": 9.265720102247213,
+   "tot_rel_err": 2.220446049250313e-16
+  }
+ ],
+ "max_cross_massless": 2.220446049250313e-16,
+ "I_D_numeric_GL": 0.020833333333333287,
+ "I_D_analytic": 0.020833333333333332,
+ "channel_table": {
+  "neutral_down": "2 Nc Tr(Cd+Cd)",
+  "neutral_up": "2 Nc Tr(Cu+Cu)",
+  "charged": "2 Nc (Tr(Cd+Cd)+Tr(Cu+Cu)) [u dbar H-: Cd PR + (-Cu*) PL; d ubar H+: Cu PR + Cd* PL]",
+  "lepton": "4 Tr(Ce+Ce)",
+  "W": "12Tr(Cd+Cd)+12Tr(Cu+Cu)+4Tr(Ce+Ce)"
+ },
+ "analytic_cross": "massless: Tr[p1slash PR p2slash PR]=0 -> cross=0; massive vertex A=Cd PR-Cu* PL: cross=+4 m1 m2 Re(Cd Cu)"
+}
