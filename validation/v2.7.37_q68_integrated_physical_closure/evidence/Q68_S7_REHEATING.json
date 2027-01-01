@@ -1,0 +1,37 @@
+{
+ "probes": {
+  "explicit_no_reheating_in_L0": true,
+  "Lfull_LSM_Lrh_written": true,
+  "dim5_operator_written": true,
+  "portal_written": true,
+  "Lambda_numeric_value_given": false,
+  "gpsiH_numeric_given": false,
+  "Cf_numeric_given": false,
+  "Phi_direct_SM_coupling": false,
+  "Lambda_sc_quoted_1e14_1e15": true
+ },
+ "mPhi_GeV": 4269115570534.9595,
+ "mosc_GeV": 14142135623730.951,
+ "Vc_GeV4": 5.204525218254095e+61,
+ "psi_depth_GeV4": 2.5e+52,
+ "depth_over_Vc": 4.80351212677695e-10,
+ "KE_frac_at_eps1": 0.3333333333333333,
+ "PE_frac_at_eps1": 0.6666666666666666,
+ "Gamma_BBN_T4MeV_GeV": 2.248192925834581e-23,
+ "extA_dim5_written_operator": {
+  "Gamma_formula": "sum_f |C_f|^2 v^2 m_osc/(16 pi Lambda^2)",
+  "Lambda_max_for_BBN_C1_1flavour_GeV": 2.751952223596889e+19,
+  "Gamma_at_Lambda_1e14_C1_GeV": 1.7026106933926074e-12,
+  "Trh_at_Lambda_1e14_GeV": 1100.7808894387551,
+  "Gamma_at_Lambda_1e15_C1_GeV": 1.7026106933926072e-14,
+  "Trh_at_Lambda_1e15_GeV": 110.07808894387554
+ },
+ "extB_portal_written_operator": {
+  "Gamma_est": "g^2 psi0^2/(64 pi m_osc) (mertebe tahmini, koherent)",
+  "g_min_BBN": 7.995381863802648e-18
+ },
+ "extC_NEW_Phi_Yukawa_not_in_paper": {
+  "y_min_BBN": 1.1504500369120187e-17
+ },
+ "verdict": "Operatorler (dim-5 + portal) main.tex'te YAZILI ancak Lambda, g_psiH, C_f icin kanonik SAYISAL deger YOK ve sayisal evrim yok: T_rh kanonik girdiden HESAPLANAMAZ (sifir DEGIL, mekanizma-yazili/paramsiz). Phi->SM dogrudan baglasim YOK."
+}

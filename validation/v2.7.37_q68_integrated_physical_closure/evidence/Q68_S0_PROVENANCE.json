@@ -1,0 +1,132 @@
+{
+ "branch": "arena/2d8f2440-ptum-phase-transition-universe",
+ "head": "35ffd72fed943198f23e8d045a591e06ff93aa97",
+ "head_subject": "Q67: Tam makale bilimsel stres testi - exact background 8/8 yeniden uretim, MS tilt, olgunluk matrisi",
+ "status_clean": false,
+ "tracked_clean": true,
+ "main_tex_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+ "main_tex_lines": 6319,
+ "PR36": {
+  "headRefName": "arena/1663d800-ptum-phase-transition-universe",
+  "isDraft": false,
+  "mergedAt": null,
+  "number": 36,
+  "state": "OPEN"
+ },
+ "PR37": {
+  "headRefName": "arena/df1d29e2-ptum-phase-transition-universe",
+  "isDraft": true,
+  "mergedAt": null,
+  "number": 37,
+  "state": "OPEN"
+ },
+ "Q67_sha_ok": 36,
+ "Q67_sha_bad": [],
+ "earlier_packages_sha": {
+  "v2.7.10_o45_scientific_closure": "NO_SHA_FILE",
+  "v2.7.11_o46_psi_seed_admissibility": "NO_SHA_FILE",
+  "v2.7.12_o47_z2_source_reconciliation": "NO_SHA_FILE",
+  "v2.7.13_q47_cf_provenance": "NO_SHA_FILE",
+  "v2.7.14_q48_osm_renormalized_definition": "NO_SHA_FILE",
+  "v2.7.15_q49_one_loop_operator_renormalization": "NO_SHA_FILE",
+  "v2.7.16_q50_psi_dim5_bosonic_basis": "NO_SHA_FILE",
+  "v2.7.17_q501_gauge_invariant_basis_correction": "NO_SHA_FILE",
+  "v2.7.18_q51_combined_dim5_basis_prerequisites": "NO_SHA_FILE",
+  "v2.7.19_q52_cross_sector_mixing_feasibility": "NO_SHA_FILE",
+  "v2.7.1_inventory_audit": "NO_SHA_FILE",
+  "v2.7.20_q53_explicit_one_loop_amplitude": "NO_SHA_FILE",
+  "v2.7.21_q54_independent_one_loop_reproduction": "NO_SHA_FILE",
+  "v2.7.22_q55_renormalization_closure": "NO_SHA_FILE",
+  "v2.7.24_quartic_regime_feasibility_audit": "NO_SHA_FILE",
+  "v2.7.25_q57_phi_to_psi_energy_transfer": {
+   "ok": 38,
+   "bad": 0,
+   "missing": 0,
+   "bad_examples": []
+  },
+  "v2.7.26_q571_energy_transfer_conservation_audit": "NO_SHA_FILE",
+  "v2.7.27_q58_linear_psi_perturbation_stability": {
+   "ok": 28,
+   "bad": 0,
+   "missing": 0,
+   "bad_examples": []
+  },
+  "v2.7.28_q59_tachyonic_growth_nonlinear_onset": {
+   "ok": 35,
+   "bad": 0,
+   "missing": 0,
+   "bad_examples": []
+  },
+  "v2.7.29_q60_quantum_state_stress_energy_closure": {
+   "ok": 25,
+   "bad": 0,
+   "missing": 0,
+   "bad_examples": []
+  },
+  "v2.7.2_analytic_pump_bound": "NO_SHA_FILE",
+  "v2.7.30_q61_quantum_renormalization_backreaction_campaign": {
+   "ok": 22,
+   "bad": 1,
+   "missing": 0,
+   "bad_examples": [
+    "tests/README.md"
+   ]
+  },
+  "v2.7.31_q62_covariant_hadamard_uv_closure": {
+   "ok": 31,
+   "bad": 1,
+   "missing": 0,
+   "bad_examples": [
+    "tests/README.md"
+   ]
+  },
+  "v2.7.32_q63_renormalization_conditions_semiclassical_closure": {
+   "ok": 35,
+   "bad": 1,
+   "missing": 0,
+   "bad_examples": [
+    "tests/README.md"
+   ]
+  },
+  "v2.7.33_q64_psi_rg_scale_independence": {
+   "ok": 35,
+   "bad": 0,
+   "missing": 0,
+   "bad_examples": []
+  },
+  "v2.7.34_q65_mixed_rg_semiclassical_closure": {
+   "ok": 35,
+   "bad": 0,
+   "missing": 0,
+   "bad_examples": []
+  },
+  "v2.7.35_q66_hadamard_stress_energy_closure": {
+   "ok": 28,
+   "bad": 0,
+   "missing": 0,
+   "bad_examples": []
+  },
+  "v2.7.36_q67_full_manuscript_scientific_stress_test": {
+   "ok": 36,
+   "bad": 0,
+   "missing": 0,
+   "bad_examples": []
+  },
+  "v2.7.3_mathieu_floquet_audit": "NO_SHA_FILE",
+  "v2.7.4_energy_transfer_audit": "NO_SHA_FILE",
+  "v2.7.5_o43_independent_falsification": "NO_SHA_FILE",
+  "v2.7.6_o44_damped_nonautonomous_audit": "NO_SHA_FILE",
+  "v2.7.7_o441_background_consistency": "NO_SHA_FILE",
+  "v2.7.8_o442_quantitative_closure": "NO_SHA_FILE",
+  "v2.7.9_o443_canonical_seed_closure": "NO_SHA_FILE",
+  "v2.7_master_program_inventory": "NO_SHA_FILE"
+ },
+ "earlier_packages_bad": 3,
+ "earlier_packages_missing": 0,
+ "earlier_packages_no_sha_file": 25,
+ "bad_packages": [
+  "v2.7.30_q61_quantum_renormalization_backreaction_campaign",
+  "v2.7.31_q62_covariant_hadamard_uv_closure",
+  "v2.7.32_q63_renormalization_conditions_semiclassical_closure"
+ ]
+}

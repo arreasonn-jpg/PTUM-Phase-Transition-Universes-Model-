@@ -1,0 +1,29 @@
+{
+ "schema": "ptum.q68_error_register/v1.0",
+ "status_vocabulary": ["VERIFIED","CONDITIONALLY VERIFIED","PARTIAL","NOT MET","FAILED","NOT TESTED","NOT COMPUTABLE","MODEL EXTENSION REQUIRED"],
+ "q67_items_re_evaluated": [
+  {"id": "ERR-01", "source": "tab:units z boyutu", "prev": "minor hata", "new_status": "VERIFIED (correction defined)", "evidence": "z=a Phidot/H boyutu [GeV]; sayisal bagli sonuc yok => METINSEL", "priority": "low"},
+  {"id": "ERR-02", "source": "eq:tbl_dNfluid katsayisi", "prev": "moderate", "new_status": "VERIFIED (correct coeff 0.13424 vs rad; 0.22711 vs gamma)", "evidence": "S8: faktor 2.446 (rad) / 1.447 (gamma); DeltaN sinirlari degisir => SAYISAL", "priority": "medium"},
+  {"id": "ERR-03", "source": "f_NL band ust kenari", "prev": "minor", "new_status": "VERIFIED", "evidence": "S9: (5/12)(1-ns) ns=0.9559->0.0184 alt; ust kenar 0.0163 (ns=0.961); cogu metinsel", "priority": "low"},
+  {"id": "ERR-04", "source": "ns band alt kenari", "prev": "minor", "new_status": "VERIFIED", "evidence": "S9: SR alt 0.9559; MS pivotlar HF+4-6e-4; band 0.956-0.960 onerisi korunur", "priority": "low"},
+  {"id": "ERR-05", "source": "H_* bandi", "prev": "minor", "new_status": "VERIFIED", "evidence": "S9/S2: As-normalize H* 3.5e11..1.16e13 (satir bazli); Q67 uc degerleri benchmark V0 ile farkli olcekte - iki olcek ayirt edildi", "priority": "low"},
+  {"id": "ERR-06", "source": "CW esigi degistirir cumlesi (main.tex:347)", "prev": "minor", "new_status": "VERIFIED (unsupported at 1-loop size)", "evidence": "S6: rel dx_end=-1.0e-9, dNcross=1.3e-7 => cumle sinirlanmali (METINSEL oneri)", "priority": "medium"},
+  {"id": "ERR-07", "source": "MS pencere/pivot konvansiyonu", "prev": "moderate", "new_status": "VERIFIED", "evidence": "S3: pencere-fit - pivot = +5.9..+6.5e-4 (fiziksel degil, konvansiyon)", "priority": "medium"},
+  {"id": "ERR-08", "source": "MS 1. mertebe IC tilt kaymasi 1.6e-3", "prev": "minor", "new_status": "FAILED (magnitude not reproduced)", "evidence": "S3: ord0 -2.6e-5, ord1 +2.5e-8, ord3(dS-form) -7.5e-7 vs WKB2; q0 taramasi <=3.5e-7. Q67 buyuklugu implementasyon-ozgu gorunuyor; makale cumlesi bu buyuklukle YAZILMAMALI", "priority": "medium"},
+  {"id": "ERR-09", "source": "3H_c/(2mu)=4.29 satiri faktoru", "prev": "minor", "new_status": "PARTIAL", "evidence": "Q67 aciklamasi (rho_psi~0.5V(Phi_c)) Q68'de yeniden turetilmedi; metinsel aciklama onerisi korunur", "priority": "low"},
+  {"id": "ERR-10", "source": "3 hane yuvarlama araliklari", "prev": "minor", "new_status": "VERIFIED", "evidence": "yuvarlama kaynagi dogrulandi; oncelik dusuk", "priority": "low"},
+  {"id": "REP-01", "source": "PR#37 basligi", "prev": "repo", "new_status": "NOT MET (dis etken)", "evidence": "PR#37 hala DRAFT/OPEN; baslik guncelleme kullanici/islem karari", "priority": "low"},
+  {"id": "REP-02", "source": "main.pdf tazeligi", "prev": "repo", "new_status": "NOT TESTED", "evidence": "main.tex sha Q67 ile ayni (S0); PDF yeniden uretilmedi (bu kampanya tex'e dokunmaz)", "priority": "low"},
+  {"id": "REP-03", "source": "Stage-5/G5/G6/G9 kapilari", "prev": "gate", "new_status": "NOT MET (korundu)", "evidence": "kampanya siniri geregi kapilar degistirilmedi"}
+ ],
+ "new_q68_items": [
+  {"id": "Q68-ERR-A", "source": "S1 RG b_mPhi2 isareti", "description": "Q65 lambda_Phi^eff'i pozitif kullanmis; plato acilimi Lambda_Phi4<0 verir, b_mPhi2 %5.2 degisir", "status": "VERIFIED (finding)", "priority": "low", "evidence": "Q68_S1_SYMBOLIC.json RG_numeric"},
+  {"id": "Q68-ERR-B", "source": "S8 DeltaN Q67 ic tutarsizligi", "description": "Q67 TR-09 '0.188/faktor1.75' ifadesi kendi M09 hesabi (0.13428) ile uyumsuz; dogru 0.13424", "status": "VERIFIED (finding)", "priority": "medium", "evidence": "Q68_S8_OBS.json DeltaN"},
+  {"id": "Q68-ERR-C", "source": "S0 provenance", "description": "Q61/Q62/Q63 paketlerinde tests/README.md SHA uyumsuzlugu (her pakette 1 dosya); tracked agac Q67 HEAD'inde temiz => onceden var olan manifest bayatligi", "status": "FAILED (pre-existing)", "priority": "medium", "evidence": "Q68_S0_PROVENANCE.json bad_packages"},
+  {"id": "Q68-GAP-1", "source": "S7 reheating parametreleri", "description": "Lambda, g_psiH, C_f sayisal deger/evrim yok => T_rh NOT COMPUTABLE", "status": "NOT COMPUTABLE", "priority": "high"},
+  {"id": "Q68-GAP-2", "source": "S5/S6 sonlu renormalizasyon kosulu", "description": "rho_ren/p_ren sema-bagimli; kovaryant korunum sonlu duzeyde gosterilemiyor", "status": "NOT MET", "priority": "high"},
+  {"id": "Q68-GAP-3", "source": "S5 kuantum durum tekilligi", "description": "14/25 mod sonda tachyonik; n_k tanimsiz; durum sinifi kanonik secilmemis", "status": "PARTIAL", "priority": "high"},
+  {"id": "Q68-GAP-4", "source": "S2 EFT excursion", "description": "DeltaPhi*=0.99-9.48 M_Pl; yuksek boyutlu operator katkilari hesaplanamaz", "status": "NOT COMPUTABLE", "priority": "medium"},
+  {"id": "Q68-GAP-5", "source": "S8 CLASS olabilirligi", "description": "Veri+kovaryans kosusu repoda yok; Gaussian ozet olabilirlik degildir", "status": "NOT MET", "priority": "high"}
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "DE_scan": {
+  "default": [
+   89.7816555772201,
+   95.27369813949791
+  ],
+  "hi2.5": [
+   84.78836535479215,
+   90.08682966516574
+  ],
+  "hi4": [
+   96.05144006945126,
+   100.0
+  ],
+  "box1e-3..1e1": [
+   73.81908694032585,
+   80.78509852696614
+  ],
+  "c=1": [
+   88.02994384360373,
+   91.00920977367554
+  ],
+  "note": "Yeniden-kurma varsayimlari; cos terimi atildi, alan clipped maksimumda. Yazar scripti degil."
+ },
+ "DeltaN": {
+  "f_nu_per_gamma": 0.22710731766023898,
+  "rho_rad_over_gamma": 1.6917688895930878,
+  "per_dN_vs_rad": 0.1342425192100937,
+  "per_dN_vs_gamma": 0.22710731766023898,
+  "manuscript_1_over_Nstd": 0.3282994090610637,
+  "factor_vs_rad": 2.4455694886600345,
+  "factor_vs_gamma": 1.4455694886600345,
+  "Q67_M09": 0.13427857099738694,
+  "Q67_TR09_text_0.188": 0.188
+ },
+ "gaussian_summary_NOT_CLASS": {
+  "0.02": {
+   "ns_MS": 0.9584958212734188,
+   "sigma_Planck": -1.5248044587098017,
+   "r_MS": 0.021324043849653,
+   "r_ok": true
+  },
+  "0.1": {
+   "ns_MS": 0.9570335780776152,
+   "sigma_Planck": -1.8729576005677946,
+   "r_MS": 0.002670315185928979,
+   "r_ok": true
+  },
+  "0.5": {
+   "ns_MS": 0.9585365589127454,
+   "sigma_Planck": -1.515105020774909,
+   "r_MS": 0.0003228713647291411,
+   "r_ok": true
+  },
+  "2.0": {
+   "ns_MS": 0.959706428938515,
+   "sigma_Planck": -1.2365645384488075,
+   "r_MS": 5.8535435937027695e-05,
+   "r_ok": true
+  }
+ },
+ "CLASS_audit": {
+  "class_patch_exists": true,
+  "class_patch_files": [
+   "LICENSE",
+   "README.md",
+   "build_and_test_log.txt",
+   "clean_tree_apply_log.txt",
+   "patched_files.sha256",
+   "ptum_pfd_class_v3.2.0.patch"
+  ],
+  "root_class_cobaya_files": [
+   "class_patch",
+   "ptum_class_cobaya_archive_audit.py",
+   "ptum_v22_classify.py"
+  ]
+ }
+}

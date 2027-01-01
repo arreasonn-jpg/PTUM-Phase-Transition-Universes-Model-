@@ -1,0 +1,9 @@
+{
+ "schema": "ptum.q68_tests/v1.0",
+ "q68_engine_checks": {"file": "evidence/Q68_CHECKS.json", "n": 32, "n_pass": 31,
+   "failures": [{"id": "Q68_S0e", "reason": "Q61/Q62/Q63 paketlerinde tests/README.md onceden var olan SHA uyumsuzlugu (tracked agac Q67 HEAD'inde temiz); Q68 kaynakli degil"}]},
+ "q68_pytest": {"file": "tests/test_ptum_q68_integrated_closure.py", "result": "4 passed"},
+ "full_regression": {"command": "python -m pytest tests/ -q -p no:cacheprovider", "result": "3233 passed, 1 skipped, 5 warnings", "duration_s": 364, "note": "venv: numpy/scipy/sympy/pytest; onceki tum testler korundu"},
+ "integrity": {"Q67_sha": "36/36 OK", "main_tex_sha256": "S0 provenance icinde", "PR36": "OPEN unmerged", "PR37": "OPEN DRAFT"},
+ "solver": {"background": "DOP853 rtol1e-11 (HJ) + kozmik-zaman capraz kontrol", "modes": "DOP853 Nbar-entegrasyonu rtol1e-10, q0/rtol yakin samasi S3'te", "symbolic": "sympy ozdeslikleri S1"}
+}

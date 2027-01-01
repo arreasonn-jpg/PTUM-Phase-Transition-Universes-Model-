@@ -1,0 +1,28 @@
+{
+ "schema": "ptum.q68_maturity/v1.0",
+ "note": "Q67 F01-F21 korunur; skorlar Q68 bulgulariyla guncellendi. Tek genel yuzde KULLANILMADI; boyutlar ayri (D1 formal, D2 sayisal kapanis, D3 gozlemsel, D4 bagimsiz uretim).",
+ "fields": [
+  {"id": "F01", "alan": "Phi alani ve potansiyeli", "Q67": [3,3,2,3], "Q68": [3,3,2,3], "degisiklik": "yok"},
+  {"id": "F02", "alan": "esik kosulu ve Phi_c", "Q67": [3,3,1,3], "Q68": [3,2,1,3], "degisiklik": "ucnoktayla cakisma yalniz lambda=0.02 (ayar); D2 -1"},
+  {"id": "F03", "alan": "psi proxy ve tachyonic buyume", "Q67": [2,1,1,1], "Q68": [2,2,1,1], "degisiklik": "mod buyume olculdu (S5); D2 +1"},
+  {"id": "F04", "alan": "yari-klasik kapanis/geri tepme", "Q67": [3,2,1,2], "Q68": [3,2,1,2], "degisiklik": "CW kaymasi olculdu (1e-9); sonlu kosul hala yok"},
+  {"id": "F05", "alan": "inflasyon arka plani (exact)", "Q67": [3,3,3,3], "Q68": [3,3,3,3], "degisiklik": "yok (8/8 bagimsiz tekrar)"},
+  {"id": "F06", "alan": "perturbasyonlar (MS)", "Q67": [3,2,2,2], "Q68": [3,3,2,2], "degisiklik": "hata butcesi ayrildi; IC/q0 yakin samasi gosterildi; D2 +1"},
+  {"id": "F07", "alan": "CLASS/Cobaya", "Q67": [2,1,1,0], "Q68": [2,1,1,0], "degisiklik": "yama var, kosu yok (denetlendi)"},
+  {"id": "F08", "alan": "karanlik radyasyon DeltaN_fluid", "Q67": [1,0,1,1], "Q68": [2,1,1,1], "degisiklik": "katsayi duzeltildi (0.13424); turetim hala yok"},
+  {"id": "F09", "alan": "karanlik madde chi", "Q67": [1,0,1,0], "Q68": [1,0,1,0], "degisiklik": "yok"},
+  {"id": "F10", "alan": "karanlik enerji Phi_res", "Q67": [2,1,2,2], "Q68": [2,2,2,2], "degisiklik": "tarama bagimsiz tekrar + hassasiyet; yorange yok"},
+  {"id": "F11", "alan": "reheating/sicaklik gecmisi", "Q67": [1,0,0,0], "Q68": [2,0,0,0], "degisiklik": "operator/parametre envanteri netlesti (S7); hesap yok"},
+  {"id": "F12", "alan": "entropi/BBN", "Q67": [2,1,2,2], "Q68": [2,1,2,2], "degisiklik": "DeltaN katsayi duzeltmesi disinda yok"},
+  {"id": "F13", "alan": "domain wall/bias", "Q67": [3,2,2,3], "Q68": [3,2,2,3], "degisiklik": "yok (Q68 kapsami disi; Q67 dogrulamasi korundu)"},
+  {"id": "F14", "alan": "lattice/nonlineer", "Q67": [1,0,0,0], "Q68": [1,0,0,0], "degisiklik": "Stage-5 CLOSED; baslatilmadi"},
+  {"id": "F15", "alan": "RG/bir-ilmek", "Q67": [3,2,0,2], "Q68": [3,3,0,2], "degisiklik": "MV tensor betalar bagimsiz tam tekrar + isaret bulgusu; D2 +1"},
+  {"id": "F16", "alan": "UV tamamlama/EFT", "Q67": [1,0,0,0], "Q68": [1,0,0,0], "degisiklik": "DeltaPhi excursion nicellesti; UV yok"},
+  {"id": "F17", "alan": "kararlilik ghost/gradient", "Q67": [2,1,0,1], "Q68": [3,2,0,1], "degisiklik": "birimlilik/nedensellik nicel sinirlar (S6)"},
+  {"id": "F18", "alan": "provenance/tekrarlanabilirlik", "Q67": [3,2,0,2], "Q68": [3,2,0,2], "degisiklik": "Q61-Q63 SHA uyumsuzlugu bulundu (onceden var); Q68 paketi tam manifestli"},
+  {"id": "F19", "alan": "test altyapisi", "Q67": [2,2,0,1], "Q68": [3,3,0,2], "degisiklik": "3233 passed/1 skipped + Q68 4 test"},
+  {"id": "F20", "alan": "falsifikasyon agaci", "Q67": [3,2,2,2], "Q68": [3,3,2,2], "degisiklik": "ns sistematik dusuklugu = falsifikasyon kanali netlesti"},
+  {"id": "F21", "alan": "enerji paylasimi (uclu)", "Q67": [1,0,1,0], "Q68": [1,1,1,0], "degisiklik": "klasik iki-alan paylasimi olculdu (S4); uclu (SM dahil) yok"}
+ ],
+ "dimension_totals": {"D1": 50, "D2": 36, "D3": 27, "D4": 34, "note": "toplamlar boyut bazlidir; tek yuzdeye cevrilmez (kampanya kurali)"}
+}
