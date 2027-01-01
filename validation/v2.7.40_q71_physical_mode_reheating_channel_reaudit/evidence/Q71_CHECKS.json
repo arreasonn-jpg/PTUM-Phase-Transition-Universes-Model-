@@ -1,0 +1,126 @@
+{
+ "n": 24,
+ "n_pass": 24,
+ "checks": [
+  {
+   "id": "Q71_T0a",
+   "pass": true,
+   "detail": "ancestry Q70->HEAD=True"
+  },
+  {
+   "id": "Q71_T0b",
+   "pass": true,
+   "detail": "PR37={'headRefOid': '91b36fc1df7e2e60c081eb62aa3def456e58090e', 'isDraft': True, 'state': 'OPEN'}; PR36={'mergedAt': None, 'state': 'OPEN'}"
+  },
+  {
+   "id": "Q71_T0c",
+   "pass": true,
+   "detail": "CI 91b36fc: {'skipped': 4, 'success': 8} (skipped != success)"
+  },
+  {
+   "id": "Q71_T0d",
+   "pass": true,
+   "detail": "Q70 paketi SHA 19 OK bad=0 missing=[] (salt-okunur)"
+  },
+  {
+   "id": "Q71_T1a",
+   "pass": true,
+   "detail": "sembolik: u/at = dpsi_true/h (Q70 degiskeni aH ile bolunmus alan)"
+  },
+  {
+   "id": "Q71_T1b",
+   "pass": true,
+   "detail": "d dpsi_true/dNb = (-u(Nb) + Derivative(u(Nb), Nb))*exp(-Nb)  [(u'-u)/e^Nb formu]"
+  },
+  {
+   "id": "Q71_T1c",
+   "pass": true,
+   "detail": "endpoint: h=0.1803, eps=1.0000; deger orani true/Q70 = 5.55x"
+  },
+  {
+   "id": "Q71_T2a",
+   "pass": true,
+   "detail": "BD mutlak normalizasyon: median|W_post(0)/i - 1|=8.513e-08 (41 mod); |dpsi_end|(kc=0.001)=3.318e-07 GeV, amp_ref=1.335e-06 GeV (NF=exp(1.5 Nb_end) duzeltmeli)"
+  },
+  {
+   "id": "Q71_T2b",
+   "pass": true,
+   "detail": "true vs Q70-style dpsi end (kc=0.001): value ratio=0.1803 vs h_e=0.1803 (Q70 degeri = true/h_e); deriv ratio=0.23288700249595753"
+  },
+  {
+   "id": "Q71_T2c",
+   "pass": true,
+   "detail": "post Wronskian drift tau40 max=1.27e-06 median=4.08e-08 (41 mod, rtol=1e-12)"
+  },
+  {
+   "id": "Q71_T2c2",
+   "pass": true,
+   "detail": "tau80 drift max=4.44e+03 median=41.7; kappa80_max(analitik)=9.63e+18; kriter drift<=max(1e-8,1e6*kappa*eps_mach) iptal+adim birikim zarfi"
+  },
+  {
+   "id": "Q71_T2d",
+   "pass": true,
+   "detail": "kc=0.001 growth vs amp_ref (true dpsi): 2.72e+07"
+  },
+  {
+   "id": "Q71_T3a",
+   "pass": true,
+   "detail": "tau80 kc<=2: sqrt(var_bare)/psi_min=124892.36070005537 (kesme-bagimli bare tablo JSON'da); psi_min(tau80)=3.161e+13 GeV"
+  },
+  {
+   "id": "Q71_T4a",
+   "pass": true,
+   "detail": "sonlu-zaman n_k siniflandirma tam: 41 mod x tau{20,40,80} (n_k yalniz omega2>0 ise tanimli, yoksa acik None); tau80'de tanimli mod=8/41; degerler sonlu-zaman adyabatik isgal sayisi, asimptotik out-sayisi DEGIL"
+  },
+  {
+   "id": "Q71_T4b",
+   "pass": true,
+   "detail": "asimptotik omega2_tau -> -(mpsi/H*)^2=-0.07626 (her sabit comoving k icin a->sonsuz): en dusuk kc=0.001 icin omega2(320)=-0.07626; yuksek-kc tau=320'de hala omega2>0 olabilir (sonlu zaman, asimptotik out-basis YOK): {'0.001': -0.0762615518138628, '0.025703957827688646': -0.07626139076926883, '0.6606934480075964': -0.07615498966119333, '7.542233958475714': -0.062374694525108736, '50.11872336272722': 0.5369410372543224}"
+  },
+  {
+   "id": "Q71_T5a",
+   "pass": true,
+   "detail": "k\u00fctlesiz \u00e7apraz terim max=1.78e-15 (~0, trace ile)"
+  },
+  {
+   "id": "Q71_T5b",
+   "pass": true,
+   "detail": "k\u00fctleli \u00e7apraz terim: olculen=0.0912 vs +4m1m2 Re(Cd Cu) pred=0.0912 (m1m2 mertebesi)"
+  },
+  {
+   "id": "Q71_T5c",
+   "pass": true,
+   "detail": "I_D=0.02083 vs 1/48 (kappa1 dogrulama)"
+  },
+  {
+   "id": "Q71_T6a",
+   "pass": true,
+   "detail": "identity C=1 @1e14: W=84.0 (Q70 effectively 16/gen-scalar), Sigma=21.0"
+  },
+  {
+   "id": "Q71_T6b",
+   "pass": true,
+   "detail": "single down Cd=1: Sigma=3.0 (Q70's bench used Sigma=1: ERR), W=12.0"
+  },
+  {
+   "id": "Q71_T6c",
+   "pass": true,
+   "detail": "universal & single-d FAIL Yukawa (ratios 1.09e+05, 1.17e+04)"
+  },
+  {
+   "id": "Q71_T6d",
+   "pass": true,
+   "detail": "single-top PASS (ratio 0.319); hierarchical saturating PASS (ratio 0.900)"
+  },
+  {
+   "id": "Q71_T6e",
+   "pass": true,
+   "detail": "hierarchical @1e14: Sigma=23.83 W=95.33 T_broken=5.374e+03 T_unbroken=2.007e+13 regime=unbroken(3-body)"
+  },
+  {
+   "id": "Q71_T7a",
+   "pass": true,
+   "detail": "collect-only=3264 (3264 = Q70 tabani 3263+1skip)"
+  }
+ ]
+}

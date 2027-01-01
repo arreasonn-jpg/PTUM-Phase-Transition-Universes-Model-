@@ -1,0 +1,17 @@
+{
+ "collected_before_Q71_tests": 3264,
+ "gstar_anchors": {
+  "4MeV": 10.75,
+  "100MeV": 17.25,
+  "0.3GeV": "~30 (pion+muon)",
+  "1GeV": 61.75,
+  "5GeV": 86.25,
+  "50GeV": "~96.5",
+  ">=160GeV": 106.75
+ },
+ "thermalization": {
+  "Gamma_eq_H_is_definition": "T_rh from Gamma=H is reheating-temperature definition, NOT kinetic/chemical equilibrium proof",
+  "portal_scatter_estimate": "Gamma_scat ~ n_psi * g^2/(16 pi m_psi^2) * <s>... parametric only; Boltzmann-suppressed for T<<m_psi; without canonical g_psiH value NOT COMPUTABLE",
+  "verdict": "NOT COMPUTABLE (full thermalization); BBN Gamma>=Gamma_BBN algebra verified separately"
+ }
+}

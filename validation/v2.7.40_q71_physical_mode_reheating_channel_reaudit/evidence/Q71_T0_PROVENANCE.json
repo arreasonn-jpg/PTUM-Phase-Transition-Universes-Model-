@@ -1,0 +1,24 @@
+{
+ "head": "91b36fc1df7e2e60c081eb62aa3def456e58090e",
+ "ancestry_Q70_to_HEAD": true,
+ "PR37": {
+  "headRefOid": "91b36fc1df7e2e60c081eb62aa3def456e58090e",
+  "isDraft": true,
+  "state": "OPEN"
+ },
+ "PR36": {
+  "mergedAt": null,
+  "state": "OPEN"
+ },
+ "CI_91b36fc": {
+  "skipped": 4,
+  "success": 8
+ },
+ "CI_91b36fc_statuses": {
+  "completed": 12
+ },
+ "Q70_sha_ok": 19,
+ "Q70_sha_bad": 0,
+ "Q70_sha_missing": [],
+ "maintex_As_count": 5
+}
