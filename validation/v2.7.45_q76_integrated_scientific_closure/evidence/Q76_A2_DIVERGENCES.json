@@ -1,0 +1,60 @@
+{
+ "Box_phi_x0": "(-Omega(x0)*Derivative(phi(x0), (x0, 2)) - 2*Derivative(Omega(x0), x0)*Derivative(phi(x0), x0))/Omega(x0)**3",
+ "Q75_claim": "the one-loop divergence of <T_munu> contains (xi_psi - 1/6) R psi^2 / (8 pi^2 eps)",
+ "Q76_verdict": {
+  "dimensional_correct": "yes: [R psi^2] = 4, [8 pi^2 eps] = 0, so the expression has dimension 4 like T_munu",
+  "normalisation_correct": "no.  Two corrections: (i) the object whose divergence carries (xi-1/6)R is <psi^2> (a_1), not <T_munu>; (ii) the R psi^2 counterterm is generated with coefficient proportional to lambda_psi (xi - 1/6), because it comes from a_2 = (1/2)E^2 whose R psi^2 coefficient is 3 lambda (xi - 1/6).  The factor 1/(8 pi^2) is a convention (1/(16 pi^2) with a 1/2); the missing lambda_psi is not.",
+  "status": "PARTIALLY CORRECT - structure right, object and coefficient wrong",
+  "xi_minus_one_six_structure_correct": "yes, and confirmed here: the coefficient of R in a_1 = M^2 - R/6 is exactly (xi - 1/6), by the conformal point argument"
+ },
+ "R_from_metric_conformal": "6*Derivative(Omega(x0), (x0, 2))/Omega(x0)**3",
+ "Rpsi2_counterterm_generated_at_xi_0": true,
+ "a1": "R*xi - R/6 + 3*lambda_R*psi**2 + m**2",
+ "a1_R_coefficient_is_xi_minus_1_6": true,
+ "a1_coefficient_of_R": "xi - 1/6",
+ "a1_expanded": "R*xi - R/6 + 3*lambda_R*psi**2 + m**2",
+ "a2_R_psi2_at_xi_0": "-lambda_R/2",
+ "a2_R_psi2_coefficient_formula": "3*lambda*(xi - 1/6)",
+ "a2_R_psi2_is_proportional_to_lambda_times_xi_minus_1_6": true,
+ "a2_coefficient_of_R_psi2": "lambda_R*(6*xi - 1)/2",
+ "a2_coefficients": {
+  "R*psi^2": "lambda_R*(6*xi - 1)/2",
+  "R^2": "xi**2/2 - xi/6 + 1/72",
+  "psi^2": "lambda_R*(6*R*xi - R + 6*m**2)/2",
+  "psi^4": "9*lambda_R**2/2"
+ },
+ "a2_gaussian": "R**2*xi**2/2 - R**2*xi/6 + R**2/72 + 3*R*lambda_R*psi**2*xi - R*lambda_R*psi**2/2 + R*m**2*xi - R*m**2/6 + 9*lambda_R**2*psi**4/2 + 3*lambda_R*m**2*psi**2 + m**4/2",
+ "all_counterterms_dim4_or_below": true,
+ "conformal_covariance_residual_xi_eq_1_6": "0",
+ "counterterm_dimensions": {
+  "delta Z * (d psi)^2": 4,
+  "delta c1 * R^2": 4,
+  "delta c2 * Ric^2": 4,
+  "delta lambda * psi^4": 4,
+  "delta m^2 * psi^2": 2,
+  "delta xi * R psi^2": 4,
+  "delta(1/G) * R": 2,
+  "delta_Lambda * 1": 0
+ },
+ "det_g_conformal": "-Omega(x0)**8",
+ "dpsi2_divergence": "<psi^2>_div = (1/(16 pi^2 eps)) * a_1 = (1/(16 pi^2 eps)) * [m^2 + (xi - 1/6) R + 3 lambda psi^2]",
+ "general_xi_residual": "(6*xi - 1)*chi(x0)*Derivative(Omega(x0), (x0, 2))/Omega(x0)**4",
+ "general_xi_residual_factors_xi_minus_1_6": true,
+ "literature": {
+  "access": "these are textbook/standard results.  No literature database was reachable from the sandbox in this campaign, so they are cited from standard knowledge, NOT from a fetch.  The consequences used here are independently verified symbolically in this file (a_1 structure, conformal point, dimensional consistency).",
+  "references_not_fetched": [
+   "N. D. Birrell, P. C. W. Davies, Quantum Fields in Curved Space (1982)",
+   "I. L. Buchbinder, S. D. Odintsov, I. L. Shapiro, Effective Action in Quantum Gravity (1992)",
+   "B. S. DeWitt, Dynamical Theory of Groups and Fields (1965)",
+   "S. Hathrell, Ann. Phys. 139 (1982) 136 (xi renorm in curved space)"
+  ],
+  "standard_results_used": [
+   "a_1 = E - R/6 for the Laplace-type operator -Box + E (Seeley-DeWitt)",
+   "a_2 contains (1/2)(E - R/6)^2 + (1/120)W^2 - (1/360)E_4 + (1/180)Box R for a real scalar",
+   "<psi^2>_div \u221d a_1/(16 pi^2 eps), because <psi^2> = delta Gamma/delta m^2",
+   "xi = 1/6 is the conformal point of -Box + xi R in 4D"
+  ]
+ },
+ "sqrt_detg": "Omega(x0)**4",
+ "xi_1_6_is_the_conformal_point": true
+}

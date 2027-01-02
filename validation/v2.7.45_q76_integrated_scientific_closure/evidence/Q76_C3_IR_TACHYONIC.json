@@ -1,0 +1,45 @@
+{
+ "0.0": {
+  "a": 1.0,
+  "a_double_prime_over_a_Hstar2": 0.032522258428275365,
+  "k_c_P_positive_above": 0.6530294587239762,
+  "khat_c_squared": 0.0325222456061473,
+  "largest_grid_k_below": 0.6309573444801936,
+  "m_eff2_GeV2": 1.6812996839199457e+19,
+  "min_P_on_grid": -0.032522169342955244,
+  "n_negative_P_modes_on_grid": 29,
+  "note": "P <= 0 modes are tachyonic: the adiabatic (WKB) series is NOT DEFINED there and no subtraction claim is made; the mode ODE is still integrated exactly.",
+  "smallest_grid_k_above": 0.7943282347242822
+ },
+ "20.0": {
+  "a": 3.20233363278122,
+  "a_double_prime_over_a_Hstar2": -0.0009288256758663987,
+  "k_c_P_positive_above": 3.183503441211936,
+  "khat_c_squared": 0.7729041271126574,
+  "largest_grid_k_below": 3.1622776601683795,
+  "m_eff2_GeV2": -9.894619261648226e+25,
+  "min_P_on_grid": -0.7729040508494653,
+  "n_negative_P_modes_on_grid": 36,
+  "note": "P <= 0 modes are tachyonic: the adiabatic (WKB) series is NOT DEFINED there and no subtraction claim is made; the mode ODE is still integrated exactly.",
+  "smallest_grid_k_above": 3.981071705534973
+ },
+ "40.0": {
+  "a": 4.736244495224275,
+  "a_double_prime_over_a_Hstar2": -0.0019272129610770385,
+  "k_c_P_positive_above": 4.729154054056718,
+  "khat_c_squared": 1.7056185164727125,
+  "largest_grid_k_below": 3.981071705534973,
+  "m_eff2_GeV2": -9.981346613186464e+25,
+  "min_P_on_grid": -1.7056184402095207,
+  "n_negative_P_modes_on_grid": 37,
+  "note": "P <= 0 modes are tachyonic: the adiabatic (WKB) series is NOT DEFINED there and no subtraction claim is made; the mode ODE is still integrated exactly.",
+  "smallest_grid_k_above": 5.011872336272725
+ },
+ "Q74_reference": {
+  "0.0": 0.653,
+  "20.0": 3.1835,
+  "40.0": 4.7292
+ },
+ "derivation": "P = khat^2 + a^2 m_eff^2 + (6 xi - 1) a''/a is MONOTONE in khat^2, so the boundary is exact: khat_c^2 = -(a^2 m_eff^2 + (6 xi - 1) a''/a).  The earlier grid-snapped value moved by one grid step; the root is now solved exactly.",
+ "worst_deviation_vs_Q74": 4.5112900422962534e-05
+}

@@ -1,0 +1,172 @@
+{
+ "code_audit_flagged": 0,
+ "code_audit_note": "every hit is inspected by hand below; the pattern to look for is a dpsi/dN built from u' WITHOUT the -u term that psi = chi/a requires",
+ "code_audit_pattern_uprime_used_as_dpsi": [
+  {
+   "file": "ptum_q72_engine.py",
+   "hits": [
+    {
+     "line": 301,
+     "text": "ddpsi_e = ((ye[2] + 1j * ye[3]) - (ye[0] + 1j * ye[1])) * u_i"
+    }
+   ],
+   "package": "v2.7.41_q72_independent_mode_variance_ew_eft_closure"
+  },
+  {
+   "file": "ptum_q73_engine.py",
+   "hits": [
+    {
+     "line": 478,
+     "text": "ddpsi_e = ((ye[2] + 1j * ye[3]) - (ye[0] + 1j * ye[1])) * u_i"
+    }
+   ],
+   "package": "v2.7.42_q73_quantum_backreaction_thermal_history_originality"
+  },
+  {
+   "file": "ptum_q74_analytics.py",
+   "hits": [
+    {
+     "line": 579,
+     "text": "\"dpsi_e\": u_e, \"ddpsi_dNb_e\": up_e - u_e,"
+    }
+   ],
+   "package": "v2.7.43_q74_action_level_covariant_renormalization_tachyonic_ir_closure"
+  },
+  {
+   "file": "ptum_q75_analytics.py",
+   "hits": [
+    {
+     "line": 558,
+     "text": "\"dpsi_dNb_e\": up_e - u_e,"
+    },
+    {
+     "line": 581,
+     "text": "psidot0 = bg[\"h_end\"] * pm.get(\"dpsi_dNb_e\", pm[\"up_e\"] - pm[\"u_e\"])"
+    }
+   ],
+   "package": "v2.7.44_q75_frc1_manuscript_reconciliation"
+  }
+ ],
+ "code_audit_verdicts": [
+  {
+   "file": "ptum_q72_engine.py",
+   "has_the_minus_u_term": true,
+   "line": 301,
+   "package": "v2.7.41_q72_independent_mode_variance_ew_eft_closure",
+   "status": "CORRECT",
+   "text": "ddpsi_e = ((ye[2] + 1j * ye[3]) - (ye[0] + 1j * ye[1])) * u_i"
+  },
+  {
+   "file": "ptum_q73_engine.py",
+   "has_the_minus_u_term": true,
+   "line": 478,
+   "package": "v2.7.42_q73_quantum_backreaction_thermal_history_originality",
+   "status": "CORRECT",
+   "text": "ddpsi_e = ((ye[2] + 1j * ye[3]) - (ye[0] + 1j * ye[1])) * u_i"
+  },
+  {
+   "file": "ptum_q74_analytics.py",
+   "has_the_minus_u_term": true,
+   "line": 579,
+   "package": "v2.7.43_q74_action_level_covariant_renormalization_tachyonic_ir_closure",
+   "status": "CORRECT",
+   "text": "\"dpsi_e\": u_e, \"ddpsi_dNb_e\": up_e - u_e,"
+  },
+  {
+   "file": "ptum_q75_analytics.py",
+   "has_the_minus_u_term": true,
+   "line": 558,
+   "package": "v2.7.44_q75_frc1_manuscript_reconciliation",
+   "status": "CORRECT",
+   "text": "\"dpsi_dNb_e\": up_e - u_e,"
+  },
+  {
+   "file": "ptum_q75_analytics.py",
+   "has_the_minus_u_term": true,
+   "line": 581,
+   "package": "v2.7.44_q75_frc1_manuscript_reconciliation",
+   "status": "CORRECT",
+   "text": "psidot0 = bg[\"h_end\"] * pm.get(\"dpsi_dNb_e\", pm[\"up_e\"] - pm[\"u_e\"])"
+  }
+ ],
+ "endpoint_caveat": "dpsi/dN = (u' - u)/a in general; the correction dpsi/dN = u' - u is the ENDPOINT (a = 1) value only.  The general form must carry the 1/a.",
+ "numeric_equivalence": [
+  {
+   "10.0": {
+    "psi_route1_chi_over_a": 9.165987405316103e-07,
+    "psi_route2_direct_ode": 9.16598736474512e-07,
+    "rel_difference": 4.557112646017348e-09
+   },
+   "20.0": {
+    "psi_route1_chi_over_a": 8.198632564103555e-06,
+    "psi_route2_direct_ode": 8.198632601759632e-06,
+    "rel_difference": 4.675611976886842e-09
+   },
+   "40.0": {
+    "psi_route1_chi_over_a": 0.001108652423391477,
+    "psi_route2_direct_ode": 0.0011086524279555455,
+    "rel_difference": 4.209020699996487e-09
+   },
+   "kc": 0.001,
+   "success": true,
+   "tau_reached": 45.0
+  },
+  {
+   "10.0": {
+    "psi_route1_chi_over_a": 4.0726261818635395e-07,
+    "psi_route2_direct_ode": 4.07262580688931e-07,
+    "rel_difference": 9.39974922387001e-08
+   },
+   "20.0": {
+    "psi_route1_chi_over_a": 2.8577537731770992e-06,
+    "psi_route2_direct_ode": 2.8577537941628585e-06,
+    "rel_difference": 1.2320525798023357e-08
+   },
+   "40.0": {
+    "psi_route1_chi_over_a": 0.0003158041367242186,
+    "psi_route2_direct_ode": 0.00031580414020014136,
+    "rel_difference": 1.4791073918213368e-08
+   },
+   "kc": 1.0,
+   "success": true,
+   "tau_reached": 45.0
+  },
+  {
+   "10.0": {
+    "psi_route1_chi_over_a": 3.1194460112786333e-09,
+    "psi_route2_direct_ode": 3.119444478430641e-09,
+    "rel_difference": 1.9539489540418277e-06
+   },
+   "20.0": {
+    "psi_route1_chi_over_a": 2.208103204494804e-09,
+    "psi_route2_direct_ode": 2.2080995958675046e-09,
+    "rel_difference": 6.234625792763449e-06
+   },
+   "40.0": {
+    "psi_route1_chi_over_a": 1.4929768970866368e-09,
+    "psi_route2_direct_ode": 1.4929687651593241e-09,
+    "rel_difference": 1.968430876396392e-05
+   },
+   "kc": 1000.0,
+   "success": true,
+   "tau_reached": 45.0
+  }
+ ],
+ "symbolic": {
+  "at_endpoint_a_equals_1": "-u(N_end) + Derivative(u(N_end), N_end)",
+  "d2psi_dN2_times_a_equals_u2_minus_2u1_plus_u": true,
+  "dpsi_dN": "(a(N)*Derivative(u(N), N) - u(N)*Derivative(a(N), N))/a(N)**2",
+  "dpsi_dN_equals_uprime_minus_u_over_a": true,
+  "dpsi_dN_with_a_exp": "(-u(N) + Derivative(u(N), N))*exp(-N + N_end)",
+  "endpoint_value_equals_uprime_minus_u": true,
+  "mode_equation_chain_residual": "0",
+  "p_form": "p = kphys^3/(2 pi^2) [ |psidot|^2/2 - kphys^2|psi|^2/6 - m2|psi|^2/2 ]",
+  "psi_of_N": "u(N)/a(N)",
+  "psi_to_chi_chain_exact": true,
+  "psidot_equals_chip_over_a2_minus_chi_aprime_over_a3": true,
+  "psidot_in_conformal": "(a(eta)*Derivative(chi(eta), eta) - chi(eta)*Derivative(a(eta), eta))/a(eta)**3",
+  "rho_form": "rho = kphys^3/(2 pi^2) [ |psidot|^2/2 + (kphys^2+m2)|psi|^2/2 ]",
+  "second_derivative_times_a": "u(N) - 2*Derivative(u(N), N) + Derivative(u(N), (N, 2))"
+ },
+ "worst_rel_difference": 1.968430876396392e-05
+}

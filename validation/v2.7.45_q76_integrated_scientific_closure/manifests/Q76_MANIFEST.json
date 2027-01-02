@@ -1,0 +1,298 @@
+{
+  "campaign": "Q76 integrated scientific closure",
+  "file_count": 52,
+  "files": [
+    {
+      "bytes": 5392,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/EVIDENCE_LEDGER_TR.md",
+      "sha256": "c5cb794a4bd405a414c2a26b41a8686711aa9b894778b580c9b3f18b66dfa6be"
+    },
+    {
+      "bytes": 4201,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/LIMITATIONS_TR.md",
+      "sha256": "cb52ce7f6f3528c6b03fb1ace2128ba76a4d6dc3f2cd519a4a0d100277a0c2b2"
+    },
+    {
+      "bytes": 7096,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/README.md",
+      "sha256": "f0af70c7249633bcddae4a2ec2390c8961deb31ca071ed49ed157fd609871934"
+    },
+    {
+      "bytes": 22881,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/REPORT_TR.md",
+      "sha256": "570670627260701d5e6fe5f792c5e3e9a0cc52d5a3beb764970fa2fe762467d8"
+    },
+    {
+      "bytes": 4993,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/REPRODUCIBILITY_TR.md",
+      "sha256": "0b54043cac921b5be1bb41f50cc8464d3a85b9c47d4e9ac9d0ea149a41351522"
+    },
+    {
+      "bytes": 7788,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/SCIENTIFIC_DECISION_TR.md",
+      "sha256": "b0e1fc3c71b0c450743f978f99c9ef24c029ff921d8d567fb6cdfe93541a796c"
+    },
+    {
+      "bytes": 2354,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/backreaction/README.md",
+      "sha256": "c038edfce4739d07d584b6a011b4f0fafe1487ea49f4550fb2132bca89968faf"
+    },
+    {
+      "bytes": 774,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/decision_matrix/README.md",
+      "sha256": "0db8b8906968ea5401b64d4326b1fca456351e365f3d2db299fa5711a9634f35"
+    },
+    {
+      "bytes": 2270,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/energy_transfer/README.md",
+      "sha256": "e03856a5de820e2c6ce1425051e830c20922711f97ce8d32b9c0cd104c42c403"
+    },
+    {
+      "bytes": 20544,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/engines/ptum_q76_core.py",
+      "sha256": "1dd6a43a0ee301b7eca4bb4b29c5da2b6b20937c39fc9a5a07a3f1569a8d4943"
+    },
+    {
+      "bytes": 23806,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/engines/ptum_q76_decision.py",
+      "sha256": "aa32bc9f0fb583e91cac92f98d19ace9950336f4be0da817ca34208faad24886"
+    },
+    {
+      "bytes": 9594,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/engines/ptum_q76_preflight.py",
+      "sha256": "83eb296a8d5f5edb0ba3f0b071093dd8216db911056a09fa00d07fb9dd9a6d55"
+    },
+    {
+      "bytes": 25399,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/engines/ptum_q76_provenance.py",
+      "sha256": "a80ec69f3a790b854d4d993b9efd2de5a19a07afbd087007e30b5e9860d801e0"
+    },
+    {
+      "bytes": 36149,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/engines/ptum_q76_renormalization.py",
+      "sha256": "be3d3b3117aabed134883ec464bc47e9f5618dd347ecdd158a3d65fafd148b4a"
+    },
+    {
+      "bytes": 58145,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/engines/ptum_q76_workstreams.py",
+      "sha256": "30e6a0e91091a8f832d8ccf898c0d68a3b3b7f5e8771a8eab2a0c0c6b8c991e4"
+    },
+    {
+      "bytes": 5592,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_A1_OPERATORS.json",
+      "sha256": "22e9532c761facc3d10e570c259c0a95b719f74374e23a6da7b3df89e5751aaa"
+    },
+    {
+      "bytes": 3634,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_A2_DIVERGENCES.json",
+      "sha256": "e83631be56b7ed5f295f8ecf6ed3feb0e75bfaea4c65ca4e6a2d0c026396c75d"
+    },
+    {
+      "bytes": 5516,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_A3_FRC1_CONDITIONS.json",
+      "sha256": "aa0db3dd5fed2216a60eb2a5cc8075d8cb6bc0c3d9205825057a6b003570f46c"
+    },
+    {
+      "bytes": 1872,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_A4_CPSI_SCALE.json",
+      "sha256": "2af3a7efd014d15de361d29003c78554d429a8832af0985319f4753ccf9e6cc4"
+    },
+    {
+      "bytes": 3860,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_A5_RENORM_DECISION_MATRIX.json",
+      "sha256": "a169cdf82e14bd17bb949c9e77102dbd8bbc663152b947da62d0260a17c1e0a7"
+    },
+    {
+      "bytes": 2480,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_A_CHECKS.json",
+      "sha256": "972eb7e5a596ad41acce771867086913f6e759debac5e9c8a4043a5d5a697b5f"
+    },
+    {
+      "bytes": 2208,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_B1_BACKGROUND_TESTS.json",
+      "sha256": "7215e02eed22c9f35efb8756734b91c66c4730fdcb269bc72479028fd3198156"
+    },
+    {
+      "bytes": 5460,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_B2_TRANSFORMATION_AUDIT.json",
+      "sha256": "4b47b700cb955c75e3cae5f725de0acbee523833456e1cba3330e4081b708f10"
+    },
+    {
+      "bytes": 3951,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_B3_BACKREACTION.json",
+      "sha256": "86183826ccfa115780191b66a08348f85c395e1866837ff7176851f6a6197e8b"
+    },
+    {
+      "bytes": 4701,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_B4_PARAMETER_SCAN.json",
+      "sha256": "3f4c8b4dd2adc269271a8e5d8ae04a05173ba3d3dbfd740cdd738b734b64f6e7"
+    },
+    {
+      "bytes": 4371,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_BCD_CHECKS.json",
+      "sha256": "12dd2df741d91d9d94a4c5c223237252e8603271b5a17904b80aebbd3bbd413e"
+    },
+    {
+      "bytes": 993,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_C1_UV_ASYMPTOTE.json",
+      "sha256": "8a594b508db4e98de534618214018308bb4949596850f571207ab1450000b824"
+    },
+    {
+      "bytes": 2254,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_C2_CONVERGENCE.json",
+      "sha256": "90abc0dd939ea87c14f25e7ce76f9f0830d7998d3c8df1371ea9aead5becfd4e"
+    },
+    {
+      "bytes": 2029,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_C3_IR_TACHYONIC.json",
+      "sha256": "3990ac58b0dfb49fbb2e384daaa43252c4d64f92ee853224c4467f63a0484388"
+    },
+    {
+      "bytes": 1086,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_C4_STATE_DEPENDENCE.json",
+      "sha256": "d321314c55d828dbb63c62057239a5ebcbc3748178ab5ccb996a104831a74f32"
+    },
+    {
+      "bytes": 1596,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_C5_ERROR_BUDGET.json",
+      "sha256": "d2f7465f93b3c823874579003b16f4ab3a4010596f33fe1528b2dbd64788d242"
+    },
+    {
+      "bytes": 970,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_D1_STRESS_TENSOR.json",
+      "sha256": "43d6786c538cc76973f59d15b275ed1d3066fa0f497f797c1cd07cb0ba3d66aa"
+    },
+    {
+      "bytes": 479,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_D2_EXCHANGE.json",
+      "sha256": "343abef6c6ba80ce8de71cf66cea14d4b28dcd0f978860dc6ca4719a16e4c2fd"
+    },
+    {
+      "bytes": 905,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_D3_SIGN_CROSSINGS.json",
+      "sha256": "cf873f81fc50dc06ab6ce3a34e4358fc9038d9fd710205f36c78e406a2f15444"
+    },
+    {
+      "bytes": 1958,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_D4_CONSERVATION.json",
+      "sha256": "4605bb7dd7288802632de15e259ea2d243821bc1ab56b7d05dc913dec833acee"
+    },
+    {
+      "bytes": 87704,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_E1_CLAIM_INVENTORY.json",
+      "sha256": "692b464e508cdaf479db817cd02f1f919fde8fce10893cf0ea4cee188f8521ad"
+    },
+    {
+      "bytes": 3425,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_E2_INDEPENDENCE.json",
+      "sha256": "30b6a15abe41e068d9a87780ba8fce07406cc98ce0d43677e47a20194bc9e75f"
+    },
+    {
+      "bytes": 18700,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_E3_HISTORICAL_VS_RECOVERY.json",
+      "sha256": "ba017197981eeb979f44f255b21bd3273aa918c9b70d945aaeffd976117213a9"
+    },
+    {
+      "bytes": 10114,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_E4_CHAIN_GRAPH.json",
+      "sha256": "a2fd3be112c2043f59d36471606a01ae6bb12297db8d161998f32887e6e113d7"
+    },
+    {
+      "bytes": 4000,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_E5_REPRODUCIBILITY.json",
+      "sha256": "f52290a3817dfd8d8a4701db5678ef16d760cada16093fcc285d9284c0eae523"
+    },
+    {
+      "bytes": 1191,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_E_CHECKS.json",
+      "sha256": "c5b34b335d1ef9c5a8068edd51d457fa1dc2f9ea5f491d3f18852360706c0547"
+    },
+    {
+      "bytes": 3648,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_F1_LAYERS.json",
+      "sha256": "371393d201ebe576060347945f494e812917ae5981ea91dc3831abece80003f8"
+    },
+    {
+      "bytes": 1754,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_F2_PREDICTION_CHAIN.json",
+      "sha256": "31719c586b5726abca9fe504c27933145095ffe83e61a343d21c3fc3ea9c84e2"
+    },
+    {
+      "bytes": 6014,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_F3_DECISION_MATRIX.json",
+      "sha256": "cb87d322ebc447d352dba8d1fa29af3a52eab66edcf1fabbe5239fb9ec78feff"
+    },
+    {
+      "bytes": 4266,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_F4_BLOCKERS.json",
+      "sha256": "53be990c7fb69bf958542080cbc73a1d959b9d172089edff926e92e75fc9cea3"
+    },
+    {
+      "bytes": 1866,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_F5_Q77_PROPOSAL.json",
+      "sha256": "e4564fd7c0882673df90c730b9644df11171e9c7cb1f2a20a924d607e05f81fa"
+    },
+    {
+      "bytes": 972,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_F_CHECKS.json",
+      "sha256": "ccefc94f26fb1431af151d1ca3bcf8a19c1e47392070d8e6cfa3853a43e27937"
+    },
+    {
+      "bytes": 106102,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/evidence/Q76_P0_PREFLIGHT.json",
+      "sha256": "7dfc5949e4a9eec56093773de90bdadbe711cbff96cd8243dae952207ea3de0f"
+    },
+    {
+      "bytes": 1116,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/provenance/README.md",
+      "sha256": "b9f4295a380f8d2caf296f2cd33a99801df78391f8ce3b214357a9b148f946f2"
+    },
+    {
+      "bytes": 1911,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/renormalization/README.md",
+      "sha256": "5d9ab387e860501bc805d24464c4c1c4ef5f46df2c8973373f6ae661f7bd4a26"
+    },
+    {
+      "bytes": 20029,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/tests/test_q76_integrated_closure.py",
+      "sha256": "89681014a6c2b139740ede621028ac74a4af08c6dd1e15d1e9fc43afdb07e5a9"
+    },
+    {
+      "bytes": 1606,
+      "path": "validation/v2.7.45_q76_integrated_scientific_closure/uv_ir/README.md",
+      "sha256": "9b7d5083d9d7fcc13373cd7b30edf7dded2bdf03c63870a5f7cce4a9916a1a40"
+    }
+  ],
+  "frozen_packages": {
+    "v2.7.40_q71_physical_mode_reheating_channel_reaudit": {
+      "manifest_file": "Q71_SHA256SUMS"
+    },
+    "v2.7.41_q72_independent_mode_variance_ew_eft_closure": {
+      "manifest_file": "Q72_SHA256SUMS"
+    },
+    "v2.7.42_q73_quantum_backreaction_thermal_history_originality": {
+      "manifest_file": "SHA256SUMS"
+    },
+    "v2.7.43_q74_action_level_covariant_renormalization_tachyonic_ir_closure": {
+      "manifest_file": "SHA256SUMS"
+    },
+    "v2.7.44_q75_frc1_manuscript_reconciliation": {
+      "manifest_file": "Q75_SHA256SUMS"
+    }
+  },
+  "generated_utc": "2027-01-02T09:54:54Z",
+  "git_head": "0788dac30fdfad995ad0d1fc590771b75e8f537c",
+  "manuscript": {
+    "main.pdf": {
+      "expected_sha256": "dff3bfb0141518e782514b71f53c2675851762e546c1fc82bab0d2bb64dd5ff3",
+      "sha256": "dff3bfb0141518e782514b71f53c2675851762e546c1fc82bab0d2bb64dd5ff3"
+    },
+    "main.tex": {
+      "expected_sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa",
+      "lines": 6322,
+      "sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+    }
+  },
+  "note": "Every file in this package is listed with its SHA256. The manifest itself is excluded from SHA256SUMS.  No file outside validation/v2.7.45_q76_integrated_scientific_closure/ is modified by Q76.",
+  "package": "validation/v2.7.45_q76_integrated_scientific_closure"
+}

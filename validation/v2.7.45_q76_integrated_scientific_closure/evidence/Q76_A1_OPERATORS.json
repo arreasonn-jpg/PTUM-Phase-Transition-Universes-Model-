@@ -1,0 +1,161 @@
+{
+ "R_and_Ric2_functionally_independent": true,
+ "R_from_metric": "6*(a(t)*Derivative(a(t), (t, 2)) + Derivative(a(t), t)**2)/a(t)**2",
+ "R_frw": "12*H**2 + 6*Hdot",
+ "R_in_H_Hdot": "12*H(t)**2 + 6*Derivative(H(t), t)",
+ "Ric2_frw": "36*H**4 + 36*H**2*Hdot + 12*Hdot**2",
+ "Riem2_equals_2Ric2_minus_R2_over_3_in_flat_FRW": true,
+ "Riem2_frw": "24*H**4 + 24*H**2*Hdot + 12*Hdot**2",
+ "counts": {
+  "1_geometric_operators_dim_le_4_mod_total_derivatives": 4,
+  "2_independent_local_counterterms_offshell_all_psi_operators": 8,
+  "2b_same_in_the_gaussian_sector_of_the_psi_action": 6,
+  "3_conditions_to_renormalize_the_psi_two_point_function": 2,
+  "3b_conditions_to_renormalize_the_four_point_function": 3,
+  "4_conditions_to_renormalize_T_munu": 6,
+  "5_finite_parameters_of_one_observable": "depends on the observable"
+ },
+ "counts_explained": {
+  "count_1": "geometric operators, general 4D metric, dimension <= 4, modulo total derivatives: {1, R, R^2, Ric^2} = 4.  Riem^2 is not independent (Weyl^2 + 2Ric^2 - R^2/3), Weyl^2 is tied to E_4, Box R and Box(psi^2) are total derivatives.",
+  "count_2": "local counterterms with the field content {psi}: {1, R, R^2, Ric^2, psi^2, R psi^2, psi^4, (d psi)^2} = 8 off-shell.  One of these (Z_psi) is redundant under the field redefinition psi -> Z psi, so 7 independent physical parameters; in the Gaussian sector (no psi^4) the count is 6 = Q75's set.",
+  "count_3": "renormalizing <psi^2> (a quadratic object) needs the coefficients of psi^2 and R psi^2 only: 2 conditions.  The four-point function adds lambda_psi: 3.",
+  "count_4": "<T_munu> is the variation of the whole one-loop effective action with respect to the metric, so it involves all four geometric counterterms plus the two matter ones that carry a metric dependence (m^2 <psi^2>, xi R psi^2): 6 conditions.",
+  "count_5": "a single observable depends on fewer combinations; e.g. the flat-FRW Friedmann equation only sees Lambda - 3H^2/(G) plus the R^2, Ric^2 contributions at the (H, Hdot) level, and <psi^2>_ren sees only c_psi."
+ },
+ "five_numbers_are_not_equal": true,
+ "identity_residual": "0",
+ "jacobian_det_R_Ric2": "144*H*Hdot",
+ "operator_table": [
+  {
+   "counterterm": "delta_Lambda",
+   "dim": 0,
+   "frw": "1 (constant)",
+   "independent": true,
+   "op": "1",
+   "role": "cosmological constant",
+   "sector": "geometry",
+   "why": "the only dim-0 local scalar"
+  },
+  {
+   "counterterm": "delta(1/G)",
+   "dim": 2,
+   "frw": "12*H**2 + 6*Hdot",
+   "independent": true,
+   "op": "R",
+   "role": "Einstein-Hilbert",
+   "sector": "geometry",
+   "why": "the only dim-2 curvature scalar"
+  },
+  {
+   "counterterm": "delta c1",
+   "dim": 4,
+   "frw": "(12*H**2 + 6*Hdot)**2",
+   "independent": true,
+   "op": "R^2",
+   "role": "curvature squared",
+   "sector": "geometry",
+   "why": "distinct from Ric^2 as a function of (H,Hdot): det J != 0"
+  },
+  {
+   "counterterm": "delta c2",
+   "dim": 4,
+   "frw": "36*H**4 + 36*H**2*Hdot + 12*Hdot**2",
+   "independent": true,
+   "op": "R_{mn}R^{mn}",
+   "role": "curvature squared",
+   "sector": "geometry",
+   "why": "independent of R^2 (Jacobian non-degenerate)"
+  },
+  {
+   "counterterm": null,
+   "dim": 4,
+   "frw": "24*H**4 + 24*H**2*Hdot + 12*Hdot**2",
+   "independent": false,
+   "op": "Riem^2",
+   "role": "redundant",
+   "sector": "geometry",
+   "why": "Riem^2 = Weyl^2 + 2 Ric^2 - R^2/3 with Weyl^2 = 0 in FRW"
+  },
+  {
+   "counterterm": "(linear combination of c1,c2)",
+   "dim": 4,
+   "frw": "0",
+   "independent": false,
+   "op": "Weyl^2",
+   "role": "redundant on FRW",
+   "sector": "geometry",
+   "why": "vanishes identically in FRW; related to E_4 by Gauss-Bonnet"
+  },
+  {
+   "counterterm": null,
+   "dim": 4,
+   "frw": "total derivative",
+   "independent": false,
+   "op": "Gauss-Bonnet E_4",
+   "role": "topological (total derivative)",
+   "sector": "geometry",
+   "why": "4D Gauss-Bonnet is a total derivative; no effect on field equations"
+  },
+  {
+   "counterterm": null,
+   "dim": 4,
+   "frw": "d/dt-like total derivative",
+   "independent": false,
+   "op": "Box R",
+   "role": "total derivative",
+   "sector": "geometry",
+   "why": "total derivative; drops from the local action modulo boundary terms"
+  },
+  {
+   "counterterm": "delta m_psi^2",
+   "dim": 2,
+   "frw": "0 (no psi background)",
+   "independent": true,
+   "op": "psi^2",
+   "role": "psi mass",
+   "sector": "matter",
+   "why": "the only dim-2 local scalar built from psi alone"
+  },
+  {
+   "counterterm": "delta xi_psi",
+   "dim": 4,
+   "frw": "R psi^2",
+   "independent": true,
+   "op": "R psi^2",
+   "role": "non-minimal coupling",
+   "sector": "matter",
+   "why": "only dim-4 mixing of curvature and psi at quadratic order"
+  },
+  {
+   "counterterm": "delta lambda_psi",
+   "dim": 4,
+   "frw": "0",
+   "independent": true,
+   "op": "psi^4",
+   "role": "quartic coupling",
+   "sector": "matter",
+   "why": "present in PTUM's own action"
+  },
+  {
+   "counterterm": "delta Z_psi",
+   "dim": 4,
+   "frw": "0",
+   "independent": true,
+   "op": "(d psi)^2",
+   "role": "wavefunction",
+   "sector": "matter",
+   "why": "redundant only if a field redefinition is allowed; see count 2"
+  },
+  {
+   "counterterm": null,
+   "dim": 4,
+   "frw": "0",
+   "independent": false,
+   "op": "Box(psi^2)",
+   "role": "total derivative",
+   "sector": "matter",
+   "why": "total derivative"
+  }
+ ],
+ "weyl_zero_argument": "flat FRW is g_{munu} = a(eta)^2 eta_{munu}; a conformal rescaling of Minkowski space.  The Weyl tensor is conformally invariant, C[eta]=0, so C[a^2 eta] = 0 identically.  Hence Weyl^2 is not an independent operator on this background."
+}

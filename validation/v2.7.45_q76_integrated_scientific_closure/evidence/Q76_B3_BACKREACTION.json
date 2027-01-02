@@ -1,0 +1,123 @@
+{
+ "comparison": {
+  "Q74_T6_recorded": {
+   "lambda_var_over_abs_m2": 64.8416646653557,
+   "sqrt_var_over_psi_min": 8.044918485973506,
+   "var_bare": 6.47207e+28
+  },
+  "Q76": {
+   "lambda_var_over_abs_m2": 64.8395638238537,
+   "sqrt_var_over_psi_min": 8.044788131291648,
+   "var_bare_GeV2": 6.4718616077370956e+28
+  },
+  "rel_diff_vs_Q71_var_at_kc51": 1.311944691277493e+24,
+  "rel_diff_vs_Q74_lambda": 3.239956149863692e-05,
+  "rel_diff_vs_Q74_sqrt": 1.6203356452262554e-05,
+  "rel_diff_vs_Q75_lambda": 5.57932903807017e-07
+ },
+ "definitions": {
+  "cutoff": "k_c <= 10^3 in units of m_psi",
+  "integration": "trapezoid in ln k_c",
+  "lambda_var_over_abs_m2": "lambda_psi * <psi^2>_bare / |m_eff^2(tau)|",
+  "psi_min": "sqrt(|m_eff^2_asymptotic|/lambda_psi), m_eff^2 -> -m_psi^2",
+  "sqrt_var_over_psi_min": "sqrt(<psi^2>_bare) / psi_min",
+  "time": "tau = H_* t",
+  "units": "GeV"
+ },
+ "levels": {
+  "level_1_fixed_background_modes": "NUMERICALLY_REPRODUCED",
+  "level_2_perturbative_backreaction": "NOT_MET",
+  "level_3_self_consistent_semiclassical": "OPEN"
+ },
+ "per_tau": {
+  "0.0": {
+   "a": 1.0,
+   "by_cutoff": {
+    "10.0": {
+     "lambda_var_over_abs_m2": 771121.7549369753,
+     "sqrt_var_over_psi_min": 0.36006759960309265,
+     "var_bare_GeV2": 1.2964867628393304e+26
+    },
+    "100.0": {
+     "lambda_var_over_abs_m2": 76668061.89183372,
+     "sqrt_var_over_psi_min": 3.5902923032184284,
+     "var_bare_GeV2": 1.2890198822549487e+28
+    },
+    "1000.0": {
+     "lambda_var_over_abs_m2": 7665631823.501505,
+     "sqrt_var_over_psi_min": 35.90017320557069,
+     "var_bare_GeV2": 1.2888224361899756e+30
+    },
+    "500.0": {
+     "lambda_var_over_abs_m2": 1214934080.1093524,
+     "sqrt_var_over_psi_min": 14.29219467006878,
+     "var_bare_GeV2": 2.042668284871424e+29
+    }
+   },
+   "m_eff2_GeV2": 1.6812996839199457e+19
+  },
+  "20.0": {
+   "a": 3.20233363278122,
+   "by_cutoff": {
+    "10.0": {
+     "lambda_var_over_abs_m2": 0.016357832214682375,
+     "sqrt_var_over_psi_min": 0.12722205850803,
+     "var_bare_GeV2": 1.618545217102061e+25
+    },
+    "100.0": {
+     "lambda_var_over_abs_m2": 0.05473892113806461,
+     "sqrt_var_over_psi_min": 0.23272747655885784,
+     "var_bare_GeV2": 5.416207834545373e+25
+    },
+    "1000.0": {
+     "lambda_var_over_abs_m2": 3.883912238578081,
+     "sqrt_var_over_psi_min": 1.96035284697388,
+     "var_bare_GeV2": 3.842983284638596e+27
+    },
+    "500.0": {
+     "lambda_var_over_abs_m2": 0.6291136441013105,
+     "sqrt_var_over_psi_min": 0.7889765510261083,
+     "var_bare_GeV2": 6.224839980690534e+26
+    }
+   },
+   "m_eff2_GeV2": -9.894619261648226e+25
+  },
+  "40.0": {
+   "a": 4.736244495224275,
+   "by_cutoff": {
+    "10.0": {
+     "lambda_var_over_abs_m2": 64.29777088832611,
+     "sqrt_var_over_psi_min": 8.011106900370466,
+     "var_bare_GeV2": 6.41778337691633e+28
+    },
+    "100.0": {
+     "lambda_var_over_abs_m2": 64.30316316592466,
+     "sqrt_var_over_psi_min": 8.01144281564425,
+     "var_bare_GeV2": 6.418321598833786e+28
+    },
+    "1000.0": {
+     "lambda_var_over_abs_m2": 64.8395638238537,
+     "sqrt_var_over_psi_min": 8.044788131291648,
+     "var_bare_GeV2": 6.4718616077370956e+28
+    },
+    "500.0": {
+     "lambda_var_over_abs_m2": 64.38362984702509,
+     "sqrt_var_over_psi_min": 8.016453865134228,
+     "var_bare_GeV2": 6.4263532571825486e+28
+    }
+   },
+   "m_eff2_GeV2": -9.981346613186464e+25
+  }
+ },
+ "psi_min_GeV": 31622776601683.793,
+ "what_they_do_not_show": [
+  "a self-consistent backreaction solution (does not exist)",
+  "the existence or stability of a new background",
+  "any renormalised quantity (the variance is UV divergent and its renormalised value depends on the free finite part)"
+ ],
+ "what_they_show": [
+  "the perturbative expansion in lambda_psi is NOT controlled at tau=40, k_c <= 1e3 (ratio 64.8 >> 1)",
+  "the quantum spread exceeds the classical waterfall amplitude by a factor 8",
+  "both are cutoff dependent (they move with k_c,max)"
+ ]
+}

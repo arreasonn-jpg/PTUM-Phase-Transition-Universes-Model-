@@ -1,0 +1,42 @@
+{
+ "checks": 7,
+ "fail": 0,
+ "pass": 7,
+ "rows": [
+  {
+   "id": "E1_inventory_built",
+   "message": "claim inventory: 14 curated core claims + 320 extracted report lines across 10 packages",
+   "pass": true
+  },
+  {
+   "id": "E2_no_engine_imports_another",
+   "message": "no Q75 or Q76 engine imports another package's code (cross-package imports: {})",
+   "pass": true
+  },
+  {
+   "id": "E2_levels_assigned",
+   "message": "every engine pair carries an explicit I0..I4 level with the reason",
+   "pass": true
+  },
+  {
+   "id": "E3_Q74_provenance_honest",
+   "message": "Q74 manifest: {'ORIGINAL_BYTE_IDENTICAL': 12, 'MISSING': 15} (MISSING files are the snapshot-lost JSON evidence; nothing was overwritten)",
+   "pass": true
+  },
+  {
+   "id": "E3_no_silent_original_claim",
+   "message": "every rebuilt register is RECONSTRUCTED/REGENERATED, never ORIGINAL_BYTE_IDENTICAL",
+   "pass": true
+  },
+  {
+   "id": "E4_graph_built",
+   "message": "evidence chain graph: 56 nodes, 56 edges; every Q76 claim points at a Q76 evidence file",
+   "pass": true
+  },
+  {
+   "id": "E5_hashes_recorded",
+   "message": "33 evidence files hashed; no RNG is used so there is no seed",
+   "pass": true
+  }
+ ]
+}

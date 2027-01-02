@@ -1,0 +1,2443 @@
+{
+ "claims": [
+  {
+   "line": 13,
+   "package": "Q67",
+   "report": "TR-00_OZET.md",
+   "text": "Olgunluk: 125/252 (49.6%) ; bagimlilik zincirleri: OK=2 PARTIAL=4 FAIL=1",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 31,
+   "package": "Q67",
+   "report": "TR-01_PROVENANCE.md",
+   "text": "- Kapi 2 (Inflation-to-waterfall connection): PARTIAL",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 32,
+   "package": "Q67",
+   "report": "TR-01_PROVENANCE.md",
+   "text": "- Kapi 3 (Hilbert tensors and conservation): PARTIAL",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 34,
+   "package": "Q67",
+   "report": "TR-01_PROVENANCE.md",
+   "text": "- Kapi 5 (Waterfall/tachyonic dynamics): NOT MET",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 35,
+   "package": "Q67",
+   "report": "TR-01_PROVENANCE.md",
+   "text": "- Kapi 6 (Resonance and relic abundance): NOT MET",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 36,
+   "package": "Q67",
+   "report": "TR-01_PROVENANCE.md",
+   "text": "- Kapi 7 (Proxy-fluid realization): NOT MET",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 37,
+   "package": "Q67",
+   "report": "TR-01_PROVENANCE.md",
+   "text": "- Kapi 8 (Reheating and entropy): PARTIAL",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 38,
+   "package": "Q67",
+   "report": "TR-01_PROVENANCE.md",
+   "text": "- Kapi 9 (Observational reproducibility): NOT MET",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 39,
+   "package": "Q67",
+   "report": "TR-01_PROVENANCE.md",
+   "text": "- Kapi 10 (Software and manuscript reproducibility): PARTIAL",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 17,
+   "package": "Q67",
+   "report": "TR-09_HATA_DEFTERI.md",
+   "text": "| REP-03 | Stage-5 KAPALI, G5/G6/G9 NOT MET, G8 PARTIAL: kapanis iddiasi bu kapilara bagli | gate | S0 |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 29,
+   "package": "Q67",
+   "report": "TR-13_YOL_HARITASI.md",
+   "text": "| S17 | Lattice/nonlineer kapanis var mi? | HAYIR (G5/G6/G9 NOT MET) |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 77,
+   "package": "Q67",
+   "report": "TR-15_KONTROL_TABLOSU.md",
+   "text": "| Q67_S10a | Yedi bagimlilik zinciri degerlendirildi: 2 OK, 4 PARTIAL, 1 FAIL | GECTI | FAIL: K3 (reheating/termalizasyon) |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 38,
+   "package": "Q68",
+   "report": "Q68_BACKGROUND_DYNAMICS.md",
+   "text": "**Sonu\u00e7:** Arka plan blo\u011fu \u03c8=0 kesitinde KAPALI (VERIFIED); e\u015fik-\u00e7i\u0307ni\u015f \u00f6zde\u015fli\u011fi iddias\u0131",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 9,
+   "package": "Q68",
+   "report": "Q68_DEVELOPMENT_ROADMAP.md",
+   "text": "| A4 | Kuantum durum s\u0131n\u0131f\u0131n\u0131 kanonikle\u015ftir (Hadamard+adyabatik mertebe) | A1 | n_k tan\u0131ml\u0131l\u0131\u011f\u0131 | tachyonik bantta tan\u0131m verilemezse a\u00e7\u0131k\u00e7a NOT COMPUTABLE kal\u0131r |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 46,
+   "package": "Q68",
+   "report": "Q68_EXECUTIVE_REPORT.md",
+   "text": "K1 OK\u2192(k\u0131smi: e\u015fik yorumu d\u00fczeltildi) \u00b7 K2 PARTIAL (CLASS yok) \u00b7 K3 FAIL (ilk halka: \u03c8\u2192SM",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 38,
+   "package": "Q68",
+   "report": "Q68_INTEGRATED_MODEL.md",
+   "text": "| Reheating | \u2112_rh operat\u00f6rleri | parametreler tan\u0131ms\u0131z | S7 (NOT COMPUTABLE + uzant\u0131 s\u0131n\u0131rlar\u0131) |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 31,
+   "package": "Q68",
+   "report": "Q68_PERTURBATION_AND_SPECTRA.md",
+   "text": "Sonu\u00e7: MS blo\u011fu VERIFIED (pivot konvansiyonu a\u00e7\u0131k\u00e7a yaz\u0131lmak ko\u015fuluyla).",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 38,
+   "package": "Q68",
+   "report": "Q68_REHEATING_THERMALIZATION.md",
+   "text": "tan\u0131mlanamaz: NOT COMPUTABLE. BBN uyumu ancak Uzant\u0131 A/B parametre se\u00e7imiyle",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 38,
+   "package": "Q68",
+   "report": "Q68_RENORMALIZATION_BACKREACTION.md",
+   "text": "**H\u00fck\u00fcm:** RG sekt\u00f6r\u00fc VERIFIED; sonlu yar\u0131-klasik kapan\u0131\u015f NOT MET (ko\u015ful se\u00e7imi",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 12,
+   "package": "Q69",
+   "report": "Q69_EXECUTIVE_REPORT.md",
+   "text": "S\u0131n\u0131rlar korundu: PR #36 OPEN/unmerged; PR #37 OPEN/DRAFT; Gate 5 NOT MET; Stage-5 CLOSED;",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 49,
+   "package": "Q69",
+   "report": "Q69_EXECUTIVE_REPORT.md",
+   "text": "| K1 model tan\u0131m\u0131 | CONDITIONALLY VERIFIED | CONDITIONALLY VERIFIED | A_s kanonikli\u011fi 5 sitede do\u011fruland\u0131; makale dili d\u00fczeltmeleri \u00f6neri a\u015famas\u0131nda |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 50,
+   "package": "Q69",
+   "report": "Q69_EXECUTIVE_REPORT.md",
+   "text": "| K2 arka plan | PARTIAL | PARTIAL | Boyutsuz dinamik sa\u011flam; \u03bb=0.02 \u00e7ak\u0131\u015fmas\u0131 \u03b1-ayar artefakt\u0131 |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 51,
+   "package": "Q69",
+   "report": "Q69_EXECUTIVE_REPORT.md",
+   "text": "| K3 pert\u00fcrbasyon/MS | FAILED | **PARTIAL** | MS u\u00e7tan uca ba\u011f\u0131ms\u0131z hesapland\u0131; IC sistemati\u011fi s\u0131n\u0131rland\u0131 (\u22642.8\u00d710\u207b\u2074 sad\u0131k, \u22645\u00d710\u207b\u00b3 en k\u00f6t\u00fc konvansiyon); n_s gerilimi (~1.9\u03c3) a\u00e7\u0131k |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 52,
+   "package": "Q69",
+   "report": "Q69_EXECUTIVE_REPORT.md",
+   "text": "| K4 aktar\u0131m | PARTIAL | PARTIAL | Cebir yeniden t\u00fcretildi; \u03c8 tohumu/SM kanal\u0131 h\u00e2l\u00e2 yok |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 53,
+   "package": "Q69",
+   "report": "Q69_EXECUTIVE_REPORT.md",
+   "text": "| K5 kuantum modlar | PARTIAL | PARTIAL | 17/25 tachyonik-at-end; tan\u0131ms\u0131z n_k s\u0131f\u0131r yaz\u0131lmad\u0131; renormalize \u27e8\u03c8\u00b2\u27e9 iddias\u0131 yok |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 55,
+   "package": "Q69",
+   "report": "Q69_EXECUTIVE_REPORT.md",
+   "text": "| K7 reheating/g\u00f6zlem | PARTIAL | PARTIAL | \u0393_BBN d\u00fczeltildi; \u039b s\u0131n\u0131r\u0131 M_Pl \u00fcst\u00fcnde (\u03a3=1); T_rh kanonik girdiden NOT COMPUTABLE |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 57,
+   "package": "Q69",
+   "report": "Q69_EXECUTIVE_REPORT.md",
+   "text": "NR-1\u2026NR-7: NR-1 \u00e7er\u00e7eve korundu; NR-2 VERIFIED; NR-3 cebir VERIFIED/fizik KO\u015eULLU;",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 64,
+   "package": "Q69",
+   "report": "Q69_EXECUTIVE_REPORT.md",
+   "text": "- T_rh: uzant\u0131 ko\u015fullar\u0131 alt\u0131nda hesaplanabilir; kanonikte **NOT COMPUTABLE**.",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 74,
+   "package": "Q69",
+   "report": "Q69_EXECUTIVE_REPORT.md",
+   "text": "PR #37 OPEN/DRAFT; PR #36 OPEN/unmerged. CI (ee92fa8): **completed/success**.",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 19,
+   "package": "Q69",
+   "report": "README.md",
+   "text": "S\u0131n\u0131rlar: PR #36 OPEN/unmerged; PR #37 OPEN/DRAFT (head ee92fa8, CI success);",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 3,
+   "package": "Q70",
+   "report": "Q70_EXECUTIVE_REPORT.md",
+   "text": "**H\u00fck\u00fcm: Q69'un fiziksel-\u00f6l\u00e7ekli sonu\u00e7lar\u0131 Friedmann d\u00fczeltmesiyle darald\u0131; mod s\u0131n\u0131fland\u0131rmas\u0131 k\u00f6kten de\u011fi\u015fti (\"17/25 tachyonic\" \u2192 0 k\u00fctle-takyonik, tamam\u0131 pump). Reheating kanonikte h\u00e2l\u00e2 NOT COMPUTABLE. Zincirler Q68 kimliklerine geri al\u0131nd\u0131 (K3/K6 FAILED).*",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 6,
+   "package": "Q70",
+   "report": "Q70_EXECUTIVE_REPORT.md",
+   "text": "S\u0131n\u0131rlar korundu: PR #37 OPEN/DRAFT, PR #36 OPEN/unmerged, Gate 5 NOT MET, Stage-5 CLOSED,",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 81,
+   "package": "Q70",
+   "report": "Q70_EXECUTIVE_REPORT.md",
+   "text": "etiketleri. FAILED (Q68 kimlikleriyle): **K3, K6** (reheating halkas\u0131), K4/K5 PARTIAL",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 85,
+   "package": "Q70",
+   "report": "Q70_EXECUTIVE_REPORT.md",
+   "text": "**10. K1\u2013K7 g\u00fcncel stat\u00fcler:** K1 CONDITIONALLY VERIFIED \u00b7 K2 PARTIAL \u00b7 K3 FAILED \u00b7",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 20,
+   "package": "Q70",
+   "report": "README.md",
+   "text": "S\u0131n\u0131rlar: PR #37 OPEN/DRAFT; PR #36 OPEN/unmerged; Gate 5 NOT MET; Stage-5 CLOSED;",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 104,
+   "package": "Q71",
+   "report": "Q71_CHANNELS_REHEATING_REPORT.md",
+   "text": "**Termalizasyon: NOT COMPUTABLE.** \u0393=H(T_rh) reheating s\u0131cakl\u0131\u011f\u0131n\u0131n",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 7,
+   "package": "Q71",
+   "report": "Q71_EXECUTIVE_REPORT.md",
+   "text": "**S\u0131n\u0131rlar:** PR #36 OPEN/unmerged; PR #37 OPEN/DRAFT; merge yok. Gate 5 NOT MET,",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 86,
+   "package": "Q71",
+   "report": "Q71_EXECUTIVE_REPORT.md",
+   "text": "(4 MeV: 10.75; \u2265160 GeV: 106.75). **Termalizasyon NOT COMPUTABLE**:",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 92,
+   "package": "Q71",
+   "report": "Q71_EXECUTIVE_REPORT.md",
+   "text": "K1 CONDITIONALLY VERIFIED; K2 PARTIAL; **K3 FAILED** (yeni alt-kimlikler:",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 19,
+   "package": "Q71",
+   "report": "README.md",
+   "text": "| `evidence/Q71_T7_THERMAL.json` | g_*(T) \u00e7apalar\u0131, termalizasyon NOT COMPUTABLE, collect-only=3264 |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 52,
+   "package": "Q71",
+   "report": "README.md",
+   "text": "S\u0131n\u0131rlar: PR #36 OPEN/unmerged; PR #37 OPEN/DRAFT; Gate 5 NOT MET;",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 35,
+   "package": "Q72",
+   "report": "Q72_CHANNELS_EW_EFT_THERMAL_REPORT.md",
+   "text": "H\u00fck\u00fcm: W form\u00fcl\u00fc **VERIFIED** (iki ba\u011f\u0131ms\u0131z y\u00f6ntem). SM fermion",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 87,
+   "package": "Q72",
+   "report": "Q72_CHANNELS_EW_EFT_THERMAL_REPORT.md",
+   "text": "g\u00f6sterildi (ko\u015fullu sonu\u00e7: **CONDITIONALLY VERIFIED**). Hiyerar\u015fik",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 102,
+   "package": "Q72",
+   "report": "Q72_CHANNELS_EW_EFT_THERMAL_REPORT.md",
+   "text": "g\u00fcvenilir marjla de\u011fil: **CONDITIONALLY VERIFIED (ince marj)**.",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 113,
+   "package": "Q72",
+   "report": "Q72_CHANNELS_EW_EFT_THERMAL_REPORT.md",
+   "text": "**Termalizasyon: NOT COMPUTABLE.** Nedenler: (i) \u0393=H yaln\u0131zca T_rh",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 10,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "**S\u0131n\u0131rlar:** PR #36 OPEN/unmerged; PR #37 OPEN/DRAFT; merge yok. Gate 5",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 17,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 1 | Fiziksel mod de\u011fi\u015fkeni \u03b4\u03c8=u/a_phys, NF=exp(3Nb_end/2), mutlak BD normalizasyonu | **VERIFIED** | Taze R_k MS \u00e7\u00f6z\u00fcm\u00fc V0=2.6250\u00d710\u2076\u2074 \u00fcretir; \\|\u03b4\u03c8_end\\|(kc=0.001) oran\u0131 Q72/Q71=1.000; amp_ref uyumu <%0.1 |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 18,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 2 | BD ba\u015flang\u0131\u00e7 yak\u0131nsamas\u0131 (q0=200 yeterli) | **VERIFIED** | q0=800 vs 200: rel. de\u011fi\u015fim max 4.8\u00d710\u207b\u00b9\u2070; rtol 1e-12 vs 1e-8: 3.4\u00d710\u207b\u2079 |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 19,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 3 | Post-endpoint Wronskian korunumu \u03c4\u226440 | **VERIFIED** | \u00c7ift hassasiyet drift max 1.25\u00d710\u207b\u2076 (41 mod) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 20,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 4 | Post-endpoint Wronskian korunumu \u03c4=80 | **VERIFIED (y\u00fcksek hassasiyetle)** / \u00e7ift hassasiyet y\u00f6ntemi **NOT MET** | 50 haneli mpmath RK4 drift \u03c480: 4.3\u00d710\u207b\u00b9\u2070, 4.3\u00d710\u207b\u00b9\u2070, 3.3\u00d710\u207b\u2078. \u00c7ift hassasiyette drift ~2.3\u00d710\u00b3 (iptal) \u2014 Q71'in \u03ba zarf\u0131 a\u00e7\u0131klamas\u0131 do\u011frul",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 21,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 5 | Bare bant varyans\u0131 de\u011ferleri (\u03c4=40: oran 8.0; \u03c480: 1.25\u00d710\u2075) | **VERIFIED** | Ba\u011f\u0131ms\u0131z hesap 124892'yi 5 haneye kadar \u00fcretiyor; 41\u219481 grid fark\u0131 <%0.05; \u03c480'de varyans\u0131n %99.4'\u00fc kc\u2208[0.1,2] band\u0131nda |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 22,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 6 | Renormalize varyans | **NOT COMPUTABLE** | Sonlu renorm ko\u015fulu Q66/Q68'den beri tan\u0131ms\u0131z; keyf\u00ee ko\u015ful se\u00e7ilmedi, subtraction uygulanmad\u0131 |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 23,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 7 | \"Lineer teori kendini t\u00fcketti\" | **CONDITIONALLY VERIFIED** (yaln\u0131z bant-i\u00e7i bare te\u015fhis anlam\u0131nda) | Bare oran \u03c420: 0.125 \u2192 \u03c440: 8.0; renormalize crossing ve nonlinear ba\u015flang\u0131\u00e7 zaman\u0131 **NOT COMPUTABLE** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 24,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 8 | Sonlu-zaman n_k s\u0131n\u0131fland\u0131rmas\u0131 (8/41 mod \u03c480'de) | **VERIFIED** | \u03c9\u00b2>0 ko\u015fulu ba\u011f\u0131ms\u0131z yeniden hesapland\u0131; tan\u0131ms\u0131z modlar a\u00e7\u0131k None (s\u0131f\u0131r de\u011fil) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 25,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 9 | Asimptotik out-basis / \u03b2 | **NOT COMPUTABLE** | \u03c9\u00b2_\u03c4\u2192\u2212(m\u03c8/H_*)\u00b2=\u22120.07626 do\u011fruland\u0131 (kc=0.001, \u03c4320, %0.1) |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 26,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 10 | Kanal toplam\u0131 W=12Tr(C_d\u2020C_d)+12Tr(C_u\u2020C_u)+4Tr(C_e\u2020C_e) | **VERIFIED** | Q71 trace y\u00f6nteminden ba\u011f\u0131ms\u0131z **a\u00e7\u0131k spinor toplam\u0131** ile do\u011fruland\u0131 (farkl\u0131 C de\u011ferleri/kinematik); k\u00fctlesiz \u00e7apraz 2.2\u00d710\u207b\u00b9\u2076, k\u00fctleli toplam analitik form\u00fcle <%10\u207b\u2079 |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 27,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 11 | Ayn\u0131-Wilson \u0393\u2082/\u0393\u2083 (\u03a3=21/W=84 universal; \u03a3=3 tek-down) | **VERIFIED** | Trace'lerden yeniden hesap; \u0393\u2082/\u0393\u2083 form\u00fclleri testte ba\u011f\u0131ms\u0131z yeniden t\u00fcretildi |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 28,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 12 | EW rejim se\u00e7imi (Q71 karar a\u011fac\u0131) | **FAILED** (Q71 mant\u0131\u011f\u0131) \u2192 d\u00fczeltilmi\u015f s\u0131n\u0131fland\u0131rma **PARTIAL** | Q71 a\u011fac\u0131 \"her iki aday tutarl\u0131\" durumunu \u00fcretemez. Do\u011fru 4'l\u00fc s\u0131n\u0131fland\u0131rma (36 benchmark): 15 UNBROKEN_ONLY, **21 AMBIGUOUS_BRANCH**, 0 BROKEN_ONLY,",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 29,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 13 | Universal C=1 fiziksel benchmark de\u011fildir (Yukawa) | **CONDITIONALLY VERIFIED** | Hem geometrik ansatz (1.09\u00d710\u2075 ihlal) hem matris singular-value testi (fakt\u00f6r-3 ansatz\u0131) alt\u0131nda reddediliyor; sonu\u00e7 iki ba\u011f\u0131ms\u0131z kabul kriterinde de ayn\u0131 |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 31,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 15 | EFT ge\u00e7erlili\u011fi | **CONDITIONALLY VERIFIED** | Belirtilen kriterler (\u039b_eff=\u039b/\u2016C\u2016\u2082 > m_osc; E_uni\u22488\u03c0\u039b/\u2016C\u2016 > T_rh) t\u00fcm benchmarklarda ge\u00e7iyor; ancak hiyerar\u015fik@M_Pl'de \u039b_eff/m_osc = 2.5 (ince marj), \u2016C\u2016=6.9\u00d710\u2074 |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 32,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 16 | Termalizasyon | **NOT COMPUTABLE** | \u0393=H tan\u0131md\u0131r; kanonik g_\u03c8H yok; \u0393\u2083 vakum geni\u015fli\u011fidir (termal k\u00fctle/Bose-Pauli/finite-T eksik) |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 33,
+   "package": "Q72",
+   "report": "Q72_EXECUTIVE_REPORT.md",
+   "text": "| 17 | Kanonik reheating s\u0131cakl\u0131\u011f\u0131 | **NOT COMPUTABLE** | \u039b, C_f kanonik de\u011ferler yok (K3 FAILED korunuyor) |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 32,
+   "package": "Q72",
+   "report": "Q72_VARIANCE_REPORT.md",
+   "text": "## Renormalizasyon: neden NOT COMPUTABLE",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 44,
+   "package": "Q72",
+   "report": "Q72_VARIANCE_REPORT.md",
+   "text": "Bu y\u00fczden: `RENORMALIZED_VARIANCE = NOT COMPUTABLE` (JSON'da a\u00e7\u0131k).",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 53,
+   "package": "Q72",
+   "report": "Q72_VARIANCE_REPORT.md",
+   "text": "2. **Renormalized fluctuation crossing:** NOT COMPUTABLE (yukar\u0131da).",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 37,
+   "package": "Q72",
+   "report": "Q72_WRONSKIAN_REPORT.md",
+   "text": "- \u03c4\u226440 Wronskian korunumu: **VERIFIED** (iki y\u00f6ntem de).",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 38,
+   "package": "Q72",
+   "report": "Q72_WRONSKIAN_REPORT.md",
+   "text": "- \u03c4=80 Wronskian korunumu: **VERIFIED** (y\u00fcksek hassasiyet);",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 16,
+   "package": "Q72",
+   "report": "README.md",
+   "text": "| `evidence/Q72_T4_VARIANCE.json` | Bare varyans tablosu (41 mod), 81-mod yak\u0131nsama, \u03c480 bant ayr\u0131\u015f\u0131m\u0131, RENORMALIZED_VARIANCE=NOT COMPUTABLE |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 20,
+   "package": "Q72",
+   "report": "README.md",
+   "text": "| `evidence/Q72_T8_THERMAL.json` | g_*(T) aral\u0131klar\u0131, termalizasyon NOT COMPUTABLE, collect-only=3288 |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 39,
+   "package": "Q72",
+   "report": "README.md",
+   "text": "- Normalizasyon (NF, mutlak BD genli\u011fi): **VERIFIED** \u2014 ba\u011f\u0131ms\u0131z R_k MS +",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 41,
+   "package": "Q72",
+   "report": "README.md",
+   "text": "- Wronskian \u03c4=80: **VERIFIED** (50 haneli mpmath, drift <4\u00d710\u207b\u2078);",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 58,
+   "package": "Q72",
+   "report": "README.md",
+   "text": "S\u0131n\u0131rlar: PR #36 OPEN/unmerged; PR #37 OPEN/DRAFT; Gate 5 NOT MET;",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 16,
+   "package": "Q73",
+   "report": "Q73_BACKREACTION_REPORT.md",
+   "text": "| **perturbation-theory self-breakdown** | **OCCURS**: the \u03c8 mass term is fluctuation-dominated, `\u03bb_\u03c8\u27e8\u03c8\u00b2\u27e9_bare/|m_eff\u00b2| = 64.2 >> 1`; and `\u221avar_bare/\u03c8_min = 8.02` at `\u03c4=40`, `1.25e5` at `\u03c4=80` (Q72 T4, labelled). Linearised evolution is invalid; the **onset ti",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 62,
+   "package": "Q73",
+   "report": "Q73_ELECTROWEAK_REPORT.md",
+   "text": "branch selection: NOT COMPUTABLE",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 73,
+   "package": "Q73",
+   "report": "Q73_ELECTROWEAK_REPORT.md",
+   "text": "| smooth finite-T Higgs background `v(T)` | VERIFIED (analytic, one-loop high-T; consistent with the lattice crossover in character) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 74,
+   "package": "Q73",
+   "report": "Q73_ELECTROWEAK_REPORT.md",
+   "text": "| vacuum `\u0393\u2082`, `\u0393\u2083` channel formulas | VERIFIED / CONDITIONALLY VERIFIED (unchanged from Q72: `K3b`) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 75,
+   "package": "Q73",
+   "report": "Q73_ELECTROWEAK_REPORT.md",
+   "text": "| `\u0393\u2082(T)` structure factor | VERIFIED analytically; exact finite-T value NOT COMPUTED |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 76,
+   "package": "Q73",
+   "report": "Q73_ELECTROWEAK_REPORT.md",
+   "text": "| `\u0393\u2083(T)` finite-T | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 77,
+   "package": "Q73",
+   "report": "Q73_ELECTROWEAK_REPORT.md",
+   "text": "| EW branch selection | **NOT COMPUTABLE** (`MODEL EXTENSION REQUIRED`) |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 50,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "**Verdict:** method `VERIFIED`; PTUM's quantum sources renormalizable *as physical quantities*: **NOT MET**.",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 59,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| free-field adiabatic renormalized variance | **PARTIAL** \u2014 defined and UV-convergent *only inside* the adiabatic window (`|ren|/|bare_uv| = 3.6e-7` at `\u03c4=40`, stable from `kc=100`); globally undefined in the tachyonic band |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 61,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| PTUM physical `\u27e8\u03c8\u00b2\u27e9_ren`, `\u27e8T_\u03bc\u03bd\u27e9_ren` | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 172,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| K1 background / threshold | CONDITIONALLY VERIFIED | **CONDITIONALLY VERIFIED** | none \u2014 independently re-derived (`7.7e-8` threshold coincidence at `\u03bb=0.02` only) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 173,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| K2 spectrum \u2192 observational IC | PARTIAL | **PARTIAL** | none; Q73 states explicitly there is no likelihood/covariance/posterior |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 174,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| K3 \u2192 reheating \u2192 thermalization | FAILED | **FAILED** | none; Q73 adds that the quantum source for the transfer is itself NOT COMPUTABLE |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 175,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| K3a normalization | CONDITIONALLY VERIFIED | **CONDITIONALLY VERIFIED** | condition strengthened by the adiabatic window |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 176,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| K3b channels | CONDITIONALLY VERIFIED | **CONDITIONALLY VERIFIED** | none; vacuum widths may not be held constant across the crossover |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 177,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| K4 quantum state \u2192 `\u27e8T_\u03bc\u03bd\u27e9` \u2192 conservation | PARTIAL | **PARTIAL** | Q73 derives the WKB orders 2/4, divergence orders, adiabatic window, per-mode identity; finite condition still missing |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 178,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| K5 renormalized sources \u2192 backreaction | PARTIAL | **PARTIAL** | Q73 gives a quantified scale analysis + explicit list of six missing inputs |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 180,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| K6a `g_*(T)` + phase self-consistency | PARTIAL | **PARTIAL** | none; smooth `v(T)` crossover replaces the sharp-threshold rule |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 181,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| K7 parameter space \u2192 constraints | PARTIAL | **PARTIAL** | none; originality audit added |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 186,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "New Q73 verdicts (`Q73_CHAIN_MATRIX.json`): `Q73-R1 VERIFIED` (WKB order-4), `Q73-R2 VERIFIED`",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 201,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| PR #37 | OPEN / DRAFT (unchanged) \u00b7 PR #36 | OPEN / unmerged (unchanged) \u00b7 **no merge, no force push, no rebase, no history rewrite** |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 202,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| boundaries | `Gate 5 = NOT MET`, `Stage-5 = CLOSED`, `P01 = NOT STARTED` \u2014 all preserved; Stage-5/lattice/domain-wall work not reopened |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 301,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| covariant renormalization of PTUM quantum sources | method **VERIFIED**; as physical quantities **NOT MET** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 302,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| renormalized variance / stress-energy | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 303,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| semiclassical backreaction closure | **MODEL EXTENSION REQUIRED** |",
+   "verdict_word": "MODEL EXTENSION REQUIRED"
+  },
+  {
+   "line": 304,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| finite-T electroweak branch | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 305,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| reheating temperature | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 306,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| thermalization | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 307,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| originality | **Q1 = NO, Q2 = UNKNOWN, Q3 = NO** |",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 308,
+   "package": "Q73",
+   "report": "Q73_EXECUTIVE_REPORT.md",
+   "text": "| observational distinguishability | **NOT MET** (indistinguishable from a standard plateau model) |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 57,
+   "package": "Q73",
+   "report": "Q73_LITERATURE_REVIEW.md",
+   "text": "| **Q2** | Does it produce a result *unobtainable* by parameter choice in existing theories? | **UNKNOWN** | This can only be answered if a closed, renormalized prediction exists. The chain is open at `K3/K4/K5/K6`: `\u27e8\u03c8\u00b2\u27e9_ren`, `\u27e8T_\u03bc\u03bd\u27e9_ren`, canonical `\u039b/C_f/g",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 83,
+   "package": "Q73",
+   "report": "Q73_LITERATURE_REVIEW.md",
+   "text": "**PARTIAL** \u2014 a complete literature comparison is delivered, but \"originality\" cannot be *positively* established or *definitively* refuted without a closed prediction. As written: Q1 = NO, Q2 = UNKNOWN, Q3 = NO.",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 17,
+   "package": "Q73",
+   "report": "Q73_OBSERVABLES_REPORT.md",
+   "text": "| reheating expansion history (`T_rh`, `\u0394N_reh`, `w(T)`) | **NOT COMPUTABLE** | `K3 = FAILED`, `K6 = FAILED`; four temperature notions separated (Q73 thermal report). |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 33,
+   "package": "Q73",
+   "report": "Q73_OBSERVABLES_REPORT.md",
+   "text": "This is stated as a *result*, not as a limitation of effort: the obstruction is structural (the quantum predictions that could distinguish PTUM are NOT COMPUTABLE).",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 139,
+   "package": "Q73",
+   "report": "Q73_PROPOSED_MAIN_TEX_PATCH.md",
+   "text": "**Evidence:** `Q73_OBSERVABLES_REPORT.md` (`likelihood_claim_allowed = false`), `Q73_CHAIN_MATRIX.json` (`K2 = PARTIAL`).",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 159,
+   "package": "Q73",
+   "report": "Q73_PROPOSED_MAIN_TEX_PATCH.md",
+   "text": "**Evidence:** `Q73_LITERATURE_REVIEW.md`, `Q73_ORIGINALITY_MATRIX.json` (`Q1 = NO`, `Q2 = UNKNOWN`, `Q3 = NO`).",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 175,
+   "package": "Q73",
+   "report": "Q73_PROPOSED_MAIN_TEX_PATCH.md",
+   "text": "| P1 | after \u00a7Coleman\u2013Weinberg (~line 341) | new paragraph | makes `\u27e8\u03c8\u00b2\u27e9_ren`, `\u27e8T_\u03bc\u03bd\u27e9_ren` status explicit \u2192 `NOT COMPUTABLE` |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 181,
+   "package": "Q73",
+   "report": "Q73_PROPOSED_MAIN_TEX_PATCH.md",
+   "text": "| P7 | conclusions status list | inserted paragraph | states the literature relation honestly (Q1=NO, Q2=UNKNOWN, Q3=NO) |",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 138,
+   "package": "Q73",
+   "report": "Q73_RENORMALIZATION_REPORT.md",
+   "text": "Verdicts: `Q73-R1 VERIFIED`, `Q73-R2 VERIFIED`, `Q73-R3/R4 NOT COMPUTABLE`, `Q73-R5 MODEL EXTENSION REQUIRED`.",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 86,
+   "package": "Q73",
+   "report": "Q73_RENORM_VARIANCE_REPORT.md",
+   "text": "| free-field adiabatic renormalized variance | **PARTIAL** | defined and UV-convergent **only inside** the adiabatic window; globally undefined because `P \u2264 0` in the tachyonic band |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 87,
+   "package": "Q73",
+   "report": "Q73_RENORM_VARIANCE_REPORT.md",
+   "text": "| **PTUM physical `\u27e8\u03c8\u00b2\u27e9_ren`** | **NOT COMPUTABLE** | (i) no finite renormalization condition, (ii) `\u03be_\u03c8` unspecified, (iii) `\u03bb_\u03c8 = 0.1` makes naive adiabatic subtraction non-action-consistent, (iv) subtraction undefined in the dominant IR band |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 89,
+   "package": "Q73",
+   "report": "Q73_RENORM_VARIANCE_REPORT.md",
+   "text": "Q72's verdict is unchanged and now better understood: `renormalized_variance = NOT COMPUTABLE`.",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 111,
+   "package": "Q73",
+   "report": "Q73_RENORM_VARIANCE_REPORT.md",
+   "text": "**NOT MET.** The renormalized variance of the PTUM \u03c8 field is not a defined quantity of the model as written. What Q73 adds is a precise diagnosis of *why*, and a demonstration that the obstruction is not merely the missing finite counterterm: even a fixed sch",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 79,
+   "package": "Q73",
+   "report": "Q73_STRESS_ENERGY_REPORT.md",
+   "text": "| free-field adiabatic `\u27e8T_\u03bc\u03bd\u27e9_ren` | **PARTIAL** \u2014 defined and UV-convergent only inside the adiabatic window; globally undefined in the tachyonic band |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 80,
+   "package": "Q73",
+   "report": "Q73_STRESS_ENERGY_REPORT.md",
+   "text": "| **PTUM physical `\u27e8T_\u03bc\u03bd\u27e9_ren`** | **NOT COMPUTABLE** \u2014 no finite renormalization conditions; `\u03be_\u03c8` unspecified; interacting `\u03bb_\u03c8=0.1` invalidates naive adiabatic subtraction; counterterm basis `\u039b, 1/G, \u03beR\u03c8\u00b2, \u03a6\u00b2R, R\u00b2,` derivative operators |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 26,
+   "package": "Q73",
+   "report": "Q73_THERMAL_HISTORY_REPORT.md",
+   "text": "valid **iff**: (i) a single dominant decay width `\u0393` into relativistic SM degrees of freedom; (ii) the decaying sector dominates `\u03c1` before decay (`\u03c1_R \u226a \u03c1_\u03c8`); (iii) decay completes in `\u2248 H\u207b\u00b9` (instantaneous); (iv) a thermal distribution is actually establish",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 28,
+   "package": "Q73",
+   "report": "Q73_THERMAL_HISTORY_REPORT.md",
+   "text": "**Verdict: canonical `T_rh = NOT COMPUTABLE`** (unchanged from Q72; `K6 = FAILED` retained).",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 60,
+   "package": "Q73",
+   "report": "Q73_THERMAL_HISTORY_REPORT.md",
+   "text": "| canonical `T_rh` | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 61,
+   "package": "Q73",
+   "report": "Q73_THERMAL_HISTORY_REPORT.md",
+   "text": "| thermalization mechanism | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 64,
+   "package": "Q73",
+   "report": "Q73_THERMAL_HISTORY_REPORT.md",
+   "text": "| `K6a` | **PARTIAL** (retained) |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 85,
+   "package": "Q73",
+   "report": "Q73_THERMAL_HISTORY_REPORT.md",
+   "text": "**NOT MET.** PTUM has no computable reheating temperature and no computable thermalization history. This is not a precision limitation: the model as written lacks the couplings (`\u039b`, `C_f`, `g_\u03c8H`) and the finite-T dynamics (`\u0393\u2083(T)`) that would define them. `K",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 15,
+   "package": "Q73",
+   "report": "README.md",
+   "text": "Boundaries preserved: PR #37 OPEN/DRAFT, PR #36 OPEN/unmerged, no merge/force-push/rebase,",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 10,
+   "package": "Q74",
+   "report": "Q74_BACKREACTION_ANALYSIS.md",
+   "text": "| **2** | **perturbative** quantum backreaction (first-order insertion of the source into the classical equations) | **NOT MET** \u2014 the expansion parameter exceeds 1 |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 11,
+   "package": "Q74",
+   "report": "Q74_BACKREACTION_ANALYSIS.md",
+   "text": "| **3** | **self-consistent** solution of the semiclassical Einstein equations | **MODEL EXTENSION REQUIRED** \u2014 needs `\u27e8T_\u03bc\u03bd\u27e9_ren`, i.e. `FRC-1\u2026FRC-4` |",
+   "verdict_word": "MODEL EXTENSION REQUIRED"
+  },
+  {
+   "line": 70,
+   "package": "Q74",
+   "report": "Q74_BACKREACTION_ANALYSIS.md",
+   "text": "| level 1: exact quantum modes on the fixed background | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 71,
+   "package": "Q74",
+   "report": "Q74_BACKREACTION_ANALYSIS.md",
+   "text": "| level 2: perturbative backreaction valid | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 72,
+   "package": "Q74",
+   "report": "Q74_BACKREACTION_ANALYSIS.md",
+   "text": "| level 3: self-consistent semiclassical cosmology | **MODEL EXTENSION REQUIRED** |",
+   "verdict_word": "MODEL EXTENSION REQUIRED"
+  },
+  {
+   "line": 73,
+   "package": "Q74",
+   "report": "Q74_BACKREACTION_ANALYSIS.md",
+   "text": "| the two breakdown diagnostics | **VERIFIED** (reproduced: 64.84, 8.04) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 86,
+   "package": "Q74",
+   "report": "Q74_COVARIANT_RENORMALIZATION.md",
+   "text": "| `\u03a9\u2082`, `\u03a9\u2084` are exact solutions of the WKB equation | **VERIFIED** (symbolic) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 87,
+   "package": "Q74",
+   "report": "Q74_COVARIANT_RENORMALIZATION.md",
+   "text": "| divergence orders `\u039b\u2074, m\u00b2\u039b\u00b2, ln\u039b` and the log coefficient | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 88,
+   "package": "Q74",
+   "report": "Q74_COVARIANT_RENORMALIZATION.md",
+   "text": "| counterterm basis and the FRW Weyl identity | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 89,
+   "package": "Q74",
+   "report": "Q74_COVARIANT_RENORMALIZATION.md",
+   "text": "| the UV asymptote is the true large-k limit of the exact mode solution | **VERIFIED** (`I_exact/I_UV = 1.000000` at `k_c = 10\u00b3`) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 90,
+   "package": "Q74",
+   "report": "Q74_COVARIANT_RENORMALIZATION.md",
+   "text": "| a finite renormalization condition exists in the present action | **NOT MET** (absent) |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 91,
+   "package": "Q74",
+   "report": "Q74_COVARIANT_RENORMALIZATION.md",
+   "text": "| `\u27e8\u03c8\u00b2\u27e9_ren`, `\u27e8T_\u03bc\u03bd\u27e9_ren` | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 149,
+   "package": "Q74",
+   "report": "Q74_EXECUTIVE_REPORT.md",
+   "text": "| 2. perturbative quantum backreaction | **NOT MET** \u2014 the expansion is not under control |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 150,
+   "package": "Q74",
+   "report": "Q74_EXECUTIVE_REPORT.md",
+   "text": "| 3. self-consistent semiclassical Einstein equations | **MODEL EXTENSION REQUIRED** |",
+   "verdict_word": "MODEL EXTENSION REQUIRED"
+  },
+  {
+   "line": 211,
+   "package": "Q74",
+   "report": "Q74_EXECUTIVE_REPORT.md",
+   "text": "| PR #37 | OPEN, draft = true \u2014 unchanged |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 212,
+   "package": "Q74",
+   "report": "Q74_EXECUTIVE_REPORT.md",
+   "text": "| PR #36 | OPEN, unmerged \u2014 unchanged |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 221,
+   "package": "Q74",
+   "report": "Q74_EXECUTIVE_REPORT.md",
+   "text": "| boundaries | Gate 5 = NOT MET, Stage-5 = CLOSED, P01 = NOT STARTED, `main.tex` untouched, no merge/rebase/force-push |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 72,
+   "package": "Q74",
+   "report": "Q74_STRESS_ENERGY_CONSERVATION.md",
+   "text": "| \u03c8-sector conservation identity | **VERIFIED** (symbolic, residual 0) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 73,
+   "package": "Q74",
+   "report": "Q74_STRESS_ENERGY_CONSERVATION.md",
+   "text": "| \u03a6-side source equals `\u00bd(dm_eff\u00b2/d\u03a6)\u03c8\u00b2` | **VERIFIED** (exact) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 74,
+   "package": "Q74",
+   "report": "Q74_STRESS_ENERGY_CONSERVATION.md",
+   "text": "| total conservation from one action | **VERIFIED** (symbolic, residual 0) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 75,
+   "package": "Q74",
+   "report": "Q74_STRESS_ENERGY_CONSERVATION.md",
+   "text": "| sector-by-sector conservation | **NOT MET** (false in this model) |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 76,
+   "package": "Q74",
+   "report": "Q74_STRESS_ENERGY_CONSERVATION.md",
+   "text": "| the covariant quantum divergence | **VERIFIED** as an identity; value **NOT COMPUTABLE** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 77,
+   "package": "Q74",
+   "report": "Q74_STRESS_ENERGY_CONSERVATION.md",
+   "text": "| the numerical value of the exchange | **NOT COMPUTABLE** (`\u27e8\u03c8\u00b2\u27e9_ren` missing) |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 105,
+   "package": "Q74",
+   "report": "Q74_UV_IR_SEPARATION.md",
+   "text": "| the tachyonic band exists and is located exactly | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 106,
+   "package": "Q74",
+   "report": "Q74_UV_IR_SEPARATION.md",
+   "text": "| the adiabatic series is undefined there and is never used there | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 107,
+   "package": "Q74",
+   "report": "Q74_UV_IR_SEPARATION.md",
+   "text": "| the analytic counterterm is the true large-k limit of the exact solution | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 108,
+   "package": "Q74",
+   "report": "Q74_UV_IR_SEPARATION.md",
+   "text": "| the UV-subtracted remainder is integrable | **VERIFIED** (envelope decay 10.8\u201337.6\u00d7, `\u22642.7\u00d710\u207b\u2076`) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 109,
+   "package": "Q74",
+   "report": "Q74_UV_IR_SEPARATION.md",
+   "text": "| the separation is tolerance-independent | **VERIFIED** (class C) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 110,
+   "package": "Q74",
+   "report": "Q74_UV_IR_SEPARATION.md",
+   "text": "| a numerical value for `\u27e8\u03c8\u00b2\u27e9_ren` | **NOT COMPUTABLE** \u2014 `FRC-1` is not fixed |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 14,
+   "package": "Q74",
+   "report": "README.md",
+   "text": "Boundaries preserved: PR #37 OPEN/DRAFT, PR #36 OPEN/unmerged, no merge/force-push/rebase,",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 92,
+   "package": "Q75",
+   "report": "Q75_BACKREACTION_LEVELS.md",
+   "text": "| **1** \u2014 modes on a fixed background | the mode ODE solved on the classical background | **VERIFIED** (methodology) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 93,
+   "package": "Q75",
+   "report": "Q75_BACKREACTION_LEVELS.md",
+   "text": "| **2** \u2014 perturbative backreaction | the linearized equation with the quantum source; meaningful only if the source is small and `\u27e8\u03c8\u00b2\u27e9_ren` exists \u2014 **neither holds** | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 94,
+   "package": "Q75",
+   "report": "Q75_BACKREACTION_LEVELS.md",
+   "text": "| **3** \u2014 self-consistent semiclassical | would need `\u27e8T_\u03bc\u03bd\u27e9_ren` as input; `\u27e8T_\u03bc\u03bd\u27e9_ren` is **NOT COMPUTABLE** | **MODEL EXTENSION REQUIRED** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 104,
+   "package": "Q75",
+   "report": "Q75_BACKREACTION_LEVELS.md",
+   "text": "| Q74's `64.84` and `8.04` are reproduced by an independent implementation | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 105,
+   "package": "Q75",
+   "report": "Q75_BACKREACTION_LEVELS.md",
+   "text": "| the classical background is reproduced independently to the quoted digits | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 106,
+   "package": "Q75",
+   "report": "Q75_BACKREACTION_LEVELS.md",
+   "text": "| perturbative backreaction is under control at `\u03c4 = 40` | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 107,
+   "package": "Q75",
+   "report": "Q75_BACKREACTION_LEVELS.md",
+   "text": "| the diagnostics are cutoff-independent | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 108,
+   "package": "Q75",
+   "report": "Q75_BACKREACTION_LEVELS.md",
+   "text": "| a self-consistent semiclassical solution exists | **MODEL EXTENSION REQUIRED** |",
+   "verdict_word": "MODEL EXTENSION REQUIRED"
+  },
+  {
+   "line": 109,
+   "package": "Q75",
+   "report": "Q75_BACKREACTION_LEVELS.md",
+   "text": "| levels 1/2/3 are kept separate throughout Q73/Q74/Q75 | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 34,
+   "package": "Q75",
+   "report": "Q75_DELTA_MASS_SENSITIVITY.md",
+   "text": "| physically justified range | **UNKNOWN** |",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 131,
+   "package": "Q75",
+   "report": "Q75_DELTA_MASS_SENSITIVITY.md",
+   "text": "| a one-parameter family in `c_\u03c8` describes the entire freedom of FRC-1 | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 132,
+   "package": "Q75",
+   "report": "Q75_DELTA_MASS_SENSITIVITY.md",
+   "text": "| `c_\u03c8 < 1` is required for the waterfall to exist | **VERIFIED** (derived) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 133,
+   "package": "Q75",
+   "report": "Q75_DELTA_MASS_SENSITIVITY.md",
+   "text": "| the mathematically allowed range is unbounded | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 134,
+   "package": "Q75",
+   "report": "Q75_DELTA_MASS_SENSITIVITY.md",
+   "text": "| a physically justified range exists | **UNKNOWN** |",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 135,
+   "package": "Q75",
+   "report": "Q75_DELTA_MASS_SENSITIVITY.md",
+   "text": "| the shift of `\u27e8T_\u03bc\u03bd\u27e9_ren` is separable from `(\u039b, 1/G, m_\u03c8\u00b2)` | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 136,
+   "package": "Q75",
+   "report": "Q75_DELTA_MASS_SENSITIVITY.md",
+   "text": "| any physical observable calibrates `c_\u03c8` | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 137,
+   "package": "Q75",
+   "report": "Q75_DELTA_MASS_SENSITIVITY.md",
+   "text": "| `\u27e8\u03c8\u00b2\u27e9_ren` is computable with PTUM as written | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 138,
+   "package": "Q75",
+   "report": "Q75_DELTA_MASS_SENSITIVITY.md",
+   "text": "| the value of `c_\u03c8` | **MODEL EXTENSION REQUIRED** (free parameter, deliberately not fixed) |",
+   "verdict_word": "MODEL EXTENSION REQUIRED"
+  },
+  {
+   "line": 117,
+   "package": "Q75",
+   "report": "Q75_ENERGY_TRANSFER_SIGN_ANALYSIS.md",
+   "text": "| `d\u03c1_\u03c8/dt + 3H(\u03c1_\u03c8+p_\u03c8) = \u00bd(dm_eff\u00b2/dt)\u27e8\u03c8\u00b2\u27e9` | **VERIFIED** (symbolic residual 0) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 118,
+   "package": "Q75",
+   "report": "Q75_ENERGY_TRANSFER_SIGN_ANALYSIS.md",
+   "text": "| `Q_\u03c8 + Q_\u03a6 = 0` with one shared action | **VERIFIED** (symbolic residual 0) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 119,
+   "package": "Q75",
+   "report": "Q75_ENERGY_TRANSFER_SIGN_ANALYSIS.md",
+   "text": "| sign of the exchange is `sign(\u03a6 \u03a6\u0307)` and is independent of FRC-1 while `\u27e8\u03c8\u00b2\u27e9_ren > 0` | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 120,
+   "package": "Q75",
+   "report": "Q75_ENERGY_TRANSFER_SIGN_ANALYSIS.md",
+   "text": "| a sign-change threshold exists in the background (`\u03a6 \u03a6\u0307 = 0`) | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 121,
+   "package": "Q75",
+   "report": "Q75_ENERGY_TRANSFER_SIGN_ANALYSIS.md",
+   "text": "| the sign change can be inferred from total conservation alone | **NOT MET** (invalid inference; not made) |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 122,
+   "package": "Q75",
+   "report": "Q75_ENERGY_TRANSFER_SIGN_ANALYSIS.md",
+   "text": "| the sign at a fixed `\u03c4` is computable numerically | **VERIFIED** (5 zero crossings in `0 \u2264 \u03c4 \u2264 40`) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 123,
+   "package": "Q75",
+   "report": "Q75_ENERGY_TRANSFER_SIGN_ANALYSIS.md",
+   "text": "| the magnitude `|Q_\u03a6|` is computable | **NOT COMPUTABLE** (needs `\u27e8\u03c8\u00b2\u27e9_ren`) |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 124,
+   "package": "Q75",
+   "report": "Q75_ENERGY_TRANSFER_SIGN_ANALYSIS.md",
+   "text": "| the threshold `c_\u03c8 = 8\u03c0\u00b2\u27e8\u03c8\u00b2\u27e9_ren(0)/m_\u03c8\u00b2` is computable | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 61,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| FRC-1 finite part `\u03b4m_\u03c8\u00b2` | `MODEL EXTENSION REQUIRED` | `Q75_A3_FRC1_ANCHORING.json` |",
+   "verdict_word": "MODEL EXTENSION REQUIRED"
+  },
+  {
+   "line": 62,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| number of independent finite conditions is **6** (general) / **3** (homogeneous), **not 4** | `VERIFIED` | `Q75_A2_FINITE_RENORMALIZATION.json` |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 63,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| a physically justified range for `c_\u03c8` | `UNKNOWN` | `Q75_A4_SENSITIVITY.json` |",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 64,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| remainder envelope flattens in the last decade at `\u03c4 = 20, 40` | `CONDITIONALLY VERIFIED` | `Q75_A7_UV_IR_AUDIT.json` |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 65,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| adiabatic subtraction undefined where `P \u2264 0` | `NOT MET` | `Q75_A7_UV_IR_AUDIT.json` |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 66,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| level-2 / level-3 backreaction | `NOT MET` / `MODEL EXTENSION REQUIRED` | `Q75_A6_BACKREACTION.json` |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 67,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| which manuscript lineage is canonical | `UNKNOWN` | `Q75_B1_PROVENANCE.json` |",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 68,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| `main.pdf` not synchronized with `main.tex` | `NOT MET` | `Q75_B1_PROVENANCE.json` |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 69,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| default-branch `main.pdf` never rebuilt from the CI artifact | `NOT MET` | `Q75_B1_PROVENANCE.json` |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 70,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| CI artifact bytes could not be downloaded/hashed from the sandbox | `NOT MET` | `Q75_B1_PROVENANCE.json` |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 76,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| Gate 5 | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 79,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| PR #36 | **OPEN**, unmerged, not draft |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 80,
+   "package": "Q75",
+   "report": "Q75_ERROR_GAP_REGISTER.md",
+   "text": "| PR #37 | **OPEN**, draft |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 7,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "**Durum s\u00f6zl\u00fc\u011f\u00fc:** `VERIFIED`, `CONDITIONALLY VERIFIED`, `PARTIAL`, `NOT MET`,",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 118,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "| fiziksel k\u00fctle / kutup ko\u015fulu | **UNKNOWN** (tahyonik rejimde par\u00e7ac\u0131k yok, \u00f6l\u00e7\u00fcm yok) |",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 124,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "**1 YES / 5 NO / 1 UNKNOWN.** Kurala uyuldu: **hi\u00e7bir say\u0131sal de\u011fer se\u00e7ilmedi**;",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 140,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "| fiziksel olarak gerek\u00e7elendirilmi\u015f aral\u0131k | **UNKNOWN** |",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 212,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "| 1 \u2014 sabit arka planda modlar | **VERIFIED** (metodoloji) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 213,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "| 2 \u2014 tedirginlik geri tepkimesi | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 214,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "| 3 \u2014 \u00f6z-tutarl\u0131 semiklasik | **MODEL EXTENSION REQUIRED** |",
+   "verdict_word": "MODEL EXTENSION REQUIRED"
+  },
+  {
+   "line": 243,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "\u03c4=40: 9.98\u00d710\u207b\u2077 \u2192 8.73\u00d710\u207b\u2078 \u2192 9.03\u00d710\u207b\u2078). Bu y\u00fczden h\u00fck\u00fcm `VERIFIED` de\u011fil",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 247,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "**Izgara ba\u011f\u0131ms\u0131zl\u0131\u011f\u0131 VERIFIED:** d\u00f6rt \u0131zgara yo\u011funlu\u011fu (61/31/121 log, 200",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 251,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "**Tolerans ba\u011f\u0131ms\u0131zl\u0131\u011f\u0131 VERIFIED:** `rtol` 10\u207b\u00b9\u00b9 vs 10\u207b\u00b9\u00b3 \u2192 en b\u00fcy\u00fck ba\u011f\u0131l",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 377,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "fiziksel gerek\u00e7eli aral\u0131ktan **a\u00e7\u0131k\u00e7a ayr\u0131ld\u0131** (fiziksel aral\u0131k: UNKNOWN);",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 407,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "* **A7 iddia (ii)** yaln\u0131zca `CONDITIONALLY VERIFIED`: zarf son on y\u0131lda d\u00fczle\u015fiyor.",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 410,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "* **`\u27e8\u03c8\u00b2\u27e9_ren`, `\u27e8T_\u03bc\u03bd\u27e9_ren`, al\u0131\u015fveri\u015fin b\u00fcy\u00fckl\u00fc\u011f\u00fc**: **NOT COMPUTABLE**.",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 414,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "* **Kanoniklik**: hangi dal\u0131n kanonik oldu\u011fu **UNKNOWN** \u2014 karar yazara ait.",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 419,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "* **S\u0131n\u0131rlar korundu**: Gate 5 **NOT MET**, Stage-5 **CLOSED**, P01 **NOT",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 448,
+   "package": "Q75",
+   "report": "Q75_EXECUTIVE_REPORT.md",
+   "text": "do\u011fruland\u0131: UV asimptotu **VERIFIED**, kalan\u0131n yak\u0131nsamas\u0131 **CONDITIONALLY",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 125,
+   "package": "Q75",
+   "report": "Q75_FINITE_RENORMALIZATION_CONDITIONS.md",
+   "text": "| the divergent form of `\u27e8\u03c8\u00b2\u27e9` and `\u27e8T_\u03bc\u03bd\u27e9` is fixed by the action | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 126,
+   "package": "Q75",
+   "report": "Q75_FINITE_RENORMALIZATION_CONDITIONS.md",
+   "text": "| the independent operator basis is `{1, R, R\u00b2, R_\u03bc\u03bd\u00b2, \u03c8\u00b2, R\u03c8\u00b2}` (6 operators) | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 127,
+   "package": "Q75",
+   "report": "Q75_FINITE_RENORMALIZATION_CONDITIONS.md",
+   "text": "| the number of independent finite conditions is 6 (general) / 3 (homogeneous) | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 128,
+   "package": "Q75",
+   "report": "Q75_FINITE_RENORMALIZATION_CONDITIONS.md",
+   "text": "| Q74's \"four conditions\" is a *grouping* of six, not the number of conditions | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 129,
+   "package": "Q75",
+   "report": "Q75_FINITE_RENORMALIZATION_CONDITIONS.md",
+   "text": "| no symmetry / covariance / field redefinition / on-shell argument reduces the count | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 130,
+   "package": "Q75",
+   "report": "Q75_FINITE_RENORMALIZATION_CONDITIONS.md",
+   "text": "| `\u03be_\u03c8` is generated even with `\u03be_\u03c8 = 0` at tree level | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 131,
+   "package": "Q75",
+   "report": "Q75_FINITE_RENORMALIZATION_CONDITIONS.md",
+   "text": "| the finite part of any of the six is fixed by PTUM as written | **MODEL EXTENSION REQUIRED** |",
+   "verdict_word": "MODEL EXTENSION REQUIRED"
+  },
+  {
+   "line": 132,
+   "package": "Q75",
+   "report": "Q75_FINITE_RENORMALIZATION_CONDITIONS.md",
+   "text": "| the initial condition of `\u03be_\u03c8(\u03bc)` is derivable from the tree action | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 19,
+   "package": "Q75",
+   "report": "Q75_FRC1_PHYSICAL_ANCHORING.md",
+   "text": "| 3 | physical mass / pole condition | **UNKNOWN** | a pole condition would fix the renormalized `m_\u03c8\u00b2`, but PTUM has no physical particle in the tachyonic (discharge) regime `m_eff\u00b2 < 0` and no mass measurement. It *is* the natural anchor if a UV completion o",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 25,
+   "package": "Q75",
+   "report": "Q75_FRC1_PHYSICAL_ANCHORING.md",
+   "text": "**Count: 1 YES, 5 NO, 1 UNKNOWN.**",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 74,
+   "package": "Q75",
+   "report": "Q75_FRC1_PHYSICAL_ANCHORING.md",
+   "text": "| no symmetry / Ward identity fixes the finite `\u03b4m_\u03c8\u00b2` | **VERIFIED** (derived, \u00a72.2) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 75,
+   "package": "Q75",
+   "report": "Q75_FRC1_PHYSICAL_ANCHORING.md",
+   "text": "| the tree action does not fix the finite `\u03b4m_\u03c8\u00b2` | **VERIFIED** (derived, \u00a72.1) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 76,
+   "package": "Q75",
+   "report": "Q75_FRC1_PHYSICAL_ANCHORING.md",
+   "text": "| the finite `\u03b4m_\u03c8\u00b2` is degenerate with `(\u039b, G, m_\u03c8\u00b2)` in all current observables | **VERIFIED** (Q74 T4; re-derived in Q75 A5) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 77,
+   "package": "Q75",
+   "report": "Q75_FRC1_PHYSICAL_ANCHORING.md",
+   "text": "| the finite `\u03b4m_\u03c8\u00b2` is a free parameter of the extended model | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 78,
+   "package": "Q75",
+   "report": "Q75_FRC1_PHYSICAL_ANCHORING.md",
+   "text": "| `\u27e8\u03c8\u00b2\u27e9_ren` is computable with PTUM as written | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 79,
+   "package": "Q75",
+   "report": "Q75_FRC1_PHYSICAL_ANCHORING.md",
+   "text": "| the initial condition of `\u03be_\u03c8(\u03bc)` is definite | **MODEL EXTENSION REQUIRED** |",
+   "verdict_word": "MODEL EXTENSION REQUIRED"
+  },
+  {
+   "line": 63,
+   "package": "Q75",
+   "report": "Q75_INDEPENDENCE_MATRIX.md",
+   "text": "| no branch is canonical | D | diverged lineages, both OPEN |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 21,
+   "package": "Q75",
+   "report": "Q75_MANUSCRIPT_RECONCILIATION_MATRIX.md",
+   "text": "| Yeniden normalize `\u27e8\u03c8\u00b2\u27e9` / `\u27e8T_\u03bc\u03bd\u27e9` **HESAPLANAMAZ** | yok | yok | Q73 R3/R4/R6/R7/R8 `NOT COMPUTABLE`; Q74 T4; Q75 A2/A3 | **P8** \"bu eylemle hesaplanamaz\" c\u00fcmlesini ekle (eksik \u2014 her iki yerde de) |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 58,
+   "package": "Q75",
+   "report": "Q75_MANUSCRIPT_RECONCILIATION_MATRIX.md",
+   "text": "| 8 | renormalized `\u27e8\u03c8\u00b2\u27e9`/`\u27e8T_\u03bc\u03bd\u27e9` NOT COMPUTABLE | `MANUSCRIPT_REQUIRED` | 682, 3047, 3049 | `\u27e8\u03c8\u00b2\u27e9` occurs but there is no renormalization statement; the \"not computable\" sentence is missing |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 137,
+   "package": "Q75",
+   "report": "Q75_PDF_SOURCE_PROVENANCE_AUDIT.md",
+   "text": "| the reported SHA256 is PR #36's `main.pdf`, identified bit-for-bit | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 138,
+   "package": "Q75",
+   "report": "Q75_PDF_SOURCE_PROVENANCE_AUDIT.md",
+   "text": "| that file is 53 pages and the default-branch `main.pdf` is 43 pages | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 139,
+   "package": "Q75",
+   "report": "Q75_PDF_SOURCE_PROVENANCE_AUDIT.md",
+   "text": "| the default-branch `main.pdf` was built from an older `main.tex` | **VERIFIED** (one commit ever, \"ilk commit\" 2026-11-12, vs source of 2026-12-10; `ModDate` consistent) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 140,
+   "package": "Q75",
+   "report": "Q75_PDF_SOURCE_PROVENANCE_AUDIT.md",
+   "text": "| PR #36's `main.pdf` is synchronized with PR #36's `main.tex` | **VERIFIED** (`ModDate` between the two commits) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 141,
+   "package": "Q75",
+   "report": "Q75_PDF_SOURCE_PROVENANCE_AUDIT.md",
+   "text": "| PR #36 and PR #37 are OPEN (and PR #37 is a draft), both unmerged | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 142,
+   "package": "Q75",
+   "report": "Q75_PDF_SOURCE_PROVENANCE_AUDIT.md",
+   "text": "| either branch is canonical | **UNKNOWN** \u2014 deliberately not declared |",
+   "verdict_word": "UNKNOWN"
+  },
+  {
+   "line": 143,
+   "package": "Q75",
+   "report": "Q75_PDF_SOURCE_PROVENANCE_AUDIT.md",
+   "text": "| the CI artifact is byte-identical to the committed 53-page PDF | **NOT MET** (3 211 711 B vs 3 302 539 B) |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 144,
+   "package": "Q75",
+   "report": "Q75_PDF_SOURCE_PROVENANCE_AUDIT.md",
+   "text": "| the CI artifact bytes could be hashed from this sandbox | **NOT MET** (host not reachable) |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 34,
+   "package": "Q75",
+   "report": "Q75_Q67_Q74_EVIDENCE_LEDGER.md",
+   "text": "| `RESEARCH_OPEN` | an open problem, not a defect | 1 |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 35,
+   "package": "Q75",
+   "report": "Q75_Q67_Q74_EVIDENCE_LEDGER.md",
+   "text": "| `REJECTED_OR_RETRACTED` | a claim withdrawn or refuted | 1 |",
+   "verdict_word": "REJECTED"
+  },
+  {
+   "line": 75,
+   "package": "Q75",
+   "report": "Q75_Q67_Q74_EVIDENCE_LEDGER.md",
+   "text": "| IR tachyonic modes are not covered by the WKB argument | `RESEARCH_OPEN` | none |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 76,
+   "package": "Q75",
+   "report": "Q75_Q67_Q74_EVIDENCE_LEDGER.md",
+   "text": "| missing finite renormalization conditions: `\u27e8\u03c8\u00b2\u27e9_ren`, `\u27e8T_\u03bc\u03bd\u27e9_ren` **NOT COMPUTABLE** as written | `MANUSCRIPT_REQUIRED` | quantum-sector section |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 88,
+   "package": "Q75",
+   "report": "Q75_Q67_Q74_EVIDENCE_LEDGER.md",
+   "text": "| backreaction: level 1 VERIFIED, level 2 NOT MET, level 3 MODEL EXTENSION REQUIRED | `MANUSCRIPT_REQUIRED` | backreaction section |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 33,
+   "package": "Q75",
+   "report": "Q75_UV_IR_INDEPENDENT_AUDIT.md",
+   "text": "## 3. Claim (i) \u2014 the UV asymptote matches the exact solution: **VERIFIED**",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 53,
+   "package": "Q75",
+   "report": "Q75_UV_IR_INDEPENDENT_AUDIT.md",
+   "text": "## 4. Claim (ii) \u2014 the remainder converges: **CONDITIONALLY VERIFIED**",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 120,
+   "package": "Q75",
+   "report": "Q75_UV_IR_INDEPENDENT_AUDIT.md",
+   "text": "| UV asymptote matches the exact mode solution at large `k` | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 121,
+   "package": "Q75",
+   "report": "Q75_UV_IR_INDEPENDENT_AUDIT.md",
+   "text": "| the remainder integral converges after subtracting the asymptote | **CONDITIONALLY VERIFIED** (the envelope flattens in the last decade at `\u03c4 = 20, 40`) |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 122,
+   "package": "Q75",
+   "report": "Q75_UV_IR_INDEPENDENT_AUDIT.md",
+   "text": "| the result is independent of the grid density | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 123,
+   "package": "Q75",
+   "report": "Q75_UV_IR_INDEPENDENT_AUDIT.md",
+   "text": "| the result is independent of the ODE tolerance | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 124,
+   "package": "Q75",
+   "report": "Q75_UV_IR_INDEPENDENT_AUDIT.md",
+   "text": "| the separation is valid in the tachyonic band `P \u2264 0` | **NOT MET** (adiabatic series undefined) |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 125,
+   "package": "Q75",
+   "report": "Q75_UV_IR_INDEPENDENT_AUDIT.md",
+   "text": "| the UV/IR separation is a valid *method* | **VERIFIED** |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 126,
+   "package": "Q75",
+   "report": "Q75_UV_IR_INDEPENDENT_AUDIT.md",
+   "text": "| the UV/IR separation makes `\u27e8\u03c8\u00b2\u27e9_ren` computable | **NOT COMPUTABLE** |",
+   "verdict_word": "NOT COMPUTABLE"
+  },
+  {
+   "line": 127,
+   "package": "Q75",
+   "report": "Q75_UV_IR_INDEPENDENT_AUDIT.md",
+   "text": "| level-1 methodology is promoted to a level-2/3 result | **NOT MET** (never promoted) |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 14,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-01 | `H\u00b2=V/[3M_Pl\u00b2(1\u2212X\u00b2)]` | Q67 \u2192 Q76 | `Q76_B1_BACKGROUND_TESTS.json` | `core::flow_F1/F2` | `B1_friedmann_constraint`, `B1_F2_constraint_holds` | I3 (k\u0131s\u0131t dayat\u0131lmadan ikinci form\u00fclasyon) | VALIDATED |",
+   "verdict_word": "VALIDATED"
+  },
+  {
+   "line": 15,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-02 | `\u03b5_H = 3X\u00b2` | Q67 \u2192 Q76 | `Q76_B1_BACKGROUND_TESTS.json` | `core` | `B1_eps_identity` | I3 | ANALYTICALLY_DERIVED |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 16,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-03 | `\u03c8=\u03c7/a`, `d\u03c8/dN=(u\u2032\u2212u)/a` | Q70 \u2192 Q76 | `Q76_B2_TRANSFORMATION_AUDIT.json` | `workstreams::sym_transformation` | `B2_chain_exact`, `B2_numeric_equivalence`, kod denetimi | I4 | ANALYTICALLY_DERIVED |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 17,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-04 | `(\u03be\u22121/6)R\u03c8\u00b2` kar\u015f\u0131t-terimi | Q55 \u2192 Q76 | `Q76_A2_DIVERGENCES.json` | `renormalization::a2_divergences` | `A2_a1_gives_xi_minus_1_6`, `A2_conformal_point_verified`, `A2_Rpsi2_from_lambda\u2026` | I4 | PARTIAL |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 18,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-05 | 6 sonlu par\u00e7a (genel) / 3 (homojen) | Q75 \u2192 Q76 | `Q76_A1_OPERATORS.json` | `renormalization::a1_operators` | `A1_five_counts_distinct`, `A1_R_Ric2_independent` | I4 | ANALYTICALLY_DERIVED |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 19,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-06 | `c_\u03c8` ailesi, \u00f6l\u00e7ek `1.266515\u00d710\u00b2\u2074 GeV\u00b2` | Q75 \u2192 Q76 | `Q76_A4_CPSI_SCALE.json` | `renormalization::a4_cpsi` | `A4_scale_resolved` | I4 | NUMERICALLY_REPRODUCED |",
+   "verdict_word": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "line": 20,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-07 | FRC-1'in fiziksel \u00e7\u0131pas\u0131 yok | Q75 \u2192 Q76 | `Q76_A3_FRC1_CONDITIONS.json` | `renormalization::a3_frc1` | `A3_no_physical_anchor` | I4 | OPEN |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 21,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-08 | `64.84` / `8.04` tan\u0131lar\u0131 | Q73 \u2192 Q76 | `Q76_B3_BACKREACTION.json` | `core` + `workstreams::b3` | `B3_reproduces_*` | I3 | NUMERICALLY_REPRODUCED |",
+   "verdict_word": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "line": 22,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-09 | UV asimptotu `k_c\u00b2m_\u03c8\u00b2/(4\u03c0\u00b2a\u2075)` | Q74 \u2192 Q76 | `Q76_C1_UV_ASYMPTOTE.json` | `workstreams::c1_uv_asymptote` | `C1_uv_asymptote_matches_analytic` | I3 | VALIDATED |",
+   "verdict_word": "VALIDATED"
+  },
+  {
+   "line": 23,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-10 | ta\u015fyonik s\u0131n\u0131r `k_c(P>0)` | Q74 \u2192 Q76 | `Q76_C3_IR_TACHYONIC.json` | `workstreams::c3_ir` | `C3_tachyonic_band_reproduced` | I3 | NUMERICALLY_REPRODUCED |",
+   "verdict_word": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "line": 24,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-11 | s\u00fcreklilik (ko\u015fan k\u00fctleli) | Q57/Q74 \u2192 Q76 | `Q76_D4_CONSERVATION.json` | `workstreams::d_energy_transfer` | `D4_conservation_numeric`, `D4b_conservation_symbolic` | I4 | VALIDATED |",
+   "verdict_word": "VALIDATED"
+  },
+  {
+   "line": 25,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-12 | `sign(Q_\u03a6)=sign(\u03a6\u03a6\u0307)` | Q74 \u2192 Q76 | `Q76_D3_SIGN_CROSSINGS.json` | `workstreams` | `D2_exchange_antisymmetric`, `D3_zero_crossings` | I4 | ANALYTICALLY_DERIVED |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 26,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-13 | `\u27e8\u03c8\u00b2\u27e9_ren`, `\u27e8T_\u03bc\u03bd\u27e9_ren` hesaplanamaz | Q73 \u2192 Q76 | `Q76_A3_FRC1_CONDITIONS.json` | `renormalization` | `A3_no_physical_anchor`, `A5_none_physically_fixed` | I4 | OPEN |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 27,
+   "package": "Q76",
+   "report": "EVIDENCE_LEDGER_TR.md",
+   "text": "| C-14 | seviye-2 / seviye-3 geri tepkime | Q73 \u2192 Q76 | `Q76_B3_BACKREACTION.json` | `workstreams::b3` | (test yap\u0131lamaz) | \u2014 | REJECTED |",
+   "verdict_word": "REJECTED"
+  },
+  {
+   "line": 28,
+   "package": "Q76",
+   "report": "LIMITATIONS_TR.md",
+   "text": "| M5 | Stat\u00fc dili iki farkl\u0131 s\u00f6zl\u00fck i\u00e7erir: Workstream A\u2013F i\u00e7in `VERIFIED / VALIDATED / \u2026`, ve el yazmas\u0131 mutabakat\u0131 i\u00e7in Q75'in alt\u0131-de\u011ferli s\u00f6zl\u00fc\u011f\u00fc. \u0130kisi kar\u0131\u015ft\u0131r\u0131lmad\u0131. |",
+   "verdict_word": "VERIFIED"
+  },
+  {
+   "line": 115,
+   "package": "Q76",
+   "report": "README.md",
+   "text": "**Closure status: `PARTIAL`.** Every closure criterion is reported and backed by",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 321,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-01 | `H\u00b2=V/[3M_Pl\u00b2(1\u2212X\u00b2)]` | **VALIDATED** |",
+   "verdict_word": "VALIDATED"
+  },
+  {
+   "line": 322,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-02 | `\u03b5_H = 3X\u00b2` | **ANALYTICALLY_DERIVED** |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 323,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-03 | `\u03c8=\u03c7/a`, `d\u03c8/dN=(u\u2032\u2212u)/a` | **ANALYTICALLY_DERIVED** |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 324,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-04 | `(\u03be\u22121/6)R\u03c8\u00b2` kar\u015f\u0131t-terimi | **PARTIAL** |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 325,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-05 | 6 sonlu par\u00e7a / 3 homojen | **ANALYTICALLY_DERIVED** |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 326,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-06 | `c_\u03c8` ailesi, \u00f6l\u00e7ek `1.266515\u00d710\u00b2\u2074` | **NUMERICALLY_REPRODUCED** |",
+   "verdict_word": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "line": 327,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-07 | FRC-1 \u00e7\u0131pas\u0131 yok | **OPEN** |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 328,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-08 | `64.84` / `8.04` | **NUMERICALLY_REPRODUCED** |",
+   "verdict_word": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "line": 329,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-09 | UV asimptotu | **VALIDATED** |",
+   "verdict_word": "VALIDATED"
+  },
+  {
+   "line": 330,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-10 | ta\u015fyonik s\u0131n\u0131r | **NUMERICALLY_REPRODUCED** |",
+   "verdict_word": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "line": 331,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-11 | s\u00fcreklilik (ko\u015fan k\u00fctleli) | **VALIDATED** |",
+   "verdict_word": "VALIDATED"
+  },
+  {
+   "line": 332,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-12 | `sign(Q_\u03a6)=sign(\u03a6\u03a6\u0307)` | **ANALYTICALLY_DERIVED** |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 333,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-13 | `\u27e8\u03c8\u00b2\u27e9_ren`, `\u27e8T_\u03bc\u03bd\u27e9_ren` hesaplanamaz | **OPEN** |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 334,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| C-14 | seviye-2 / seviye-3 geri tepkime | **REJECTED** |",
+   "verdict_word": "REJECTED"
+  },
+  {
+   "line": 343,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "kuantum durumu (PARTIAL: durum bir se\u00e7im); kozmolojik evrim \u2192 g\u00f6zlenebilir",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 350,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "**On katman:** 3 MET, 2 PARTIAL, 4 NOT MET, 1 OPEN.",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 439,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| PR #36 | **OPEN**, birle\u015ftirilmemi\u015f |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 440,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| PR #37 | **OPEN / DRAFT**, birle\u015ftirilmemi\u015f |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 441,
+   "package": "Q76",
+   "report": "REPORT_TR.md",
+   "text": "| Gate 5 | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 11,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| `VALIDATED` | ba\u011f\u0131ms\u0131z y\u00f6ntem ve yeterli kan\u0131tla do\u011fruland\u0131 |",
+   "verdict_word": "VALIDATED"
+  },
+  {
+   "line": 12,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| `CONDITIONALLY_VALIDATED` | a\u00e7\u0131k\u00e7a belirtilmi\u015f varsay\u0131mlar alt\u0131nda do\u011fruland\u0131 |",
+   "verdict_word": "VALIDATED"
+  },
+  {
+   "line": 13,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| `NUMERICALLY_REPRODUCED` | say\u0131sal olarak yeniden \u00fcretildi; fiziksel yorum s\u0131n\u0131rl\u0131 |",
+   "verdict_word": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "line": 14,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| `ANALYTICALLY_DERIVED` | matematiksel t\u00fcretim tamamland\u0131 |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 15,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| `PROVISIONAL` | makul, fakat kapan\u0131\u015f kan\u0131t\u0131 eksik |",
+   "verdict_word": "PROVISIONAL"
+  },
+  {
+   "line": 17,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| `OPEN` | ara\u015ft\u0131rma gerektiriyor |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 18,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| `REJECTED` | \u00f6nceki iddia ge\u00e7ersiz bulundu |",
+   "verdict_word": "REJECTED"
+  },
+  {
+   "line": 19,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| `NOT_APPLICABLE` | mekanizma mevcut model kapsam\u0131na girmiyor |",
+   "verdict_word": "NOT_APPLICABLE"
+  },
+  {
+   "line": 29,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-01 | `H\u00b2 = V/[3M_Pl\u00b2(1\u2212X\u00b2)]` | **VALIDATED** |",
+   "verdict_word": "VALIDATED"
+  },
+  {
+   "line": 30,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-02 | `\u03b5_H = 3X\u00b2` | **ANALYTICALLY_DERIVED** |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 31,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-03 | `\u03c8 = \u03c7/a`, `d\u03c8/dN = (u\u2032\u2212u)/a` | **ANALYTICALLY_DERIVED** |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 32,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-04 | `(\u03be_\u03c8\u22121/6)R\u03c8\u00b2` kar\u015f\u0131t-terimi | **PARTIAL** |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 33,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-05 | 6 ba\u011f\u0131ms\u0131z sonlu par\u00e7a (genel) / 3 (homojen) | **ANALYTICALLY_DERIVED** |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 34,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-06 | `c_\u03c8` ailesi, \u00f6l\u00e7ek `1.266515\u00d710\u00b2\u2074 GeV\u00b2` | **NUMERICALLY_REPRODUCED** |",
+   "verdict_word": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "line": 35,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-07 | FRC-1'in fiziksel \u00e7\u0131pas\u0131 yok | **OPEN** |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 36,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-08 | `64.84` ve `8.04` tan\u0131lar\u0131 | **NUMERICALLY_REPRODUCED** |",
+   "verdict_word": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "line": 37,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-09 | UV asimptotu `k_c\u00b2m_\u03c8\u00b2/(4\u03c0\u00b2a\u2075)` | **VALIDATED** |",
+   "verdict_word": "VALIDATED"
+  },
+  {
+   "line": 38,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-10 | ta\u015fyonik s\u0131n\u0131r `k_c(P>0)` | **NUMERICALLY_REPRODUCED** |",
+   "verdict_word": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "line": 39,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-11 | s\u00fcreklilik denklemi (ko\u015fan k\u00fctleli) | **VALIDATED** |",
+   "verdict_word": "VALIDATED"
+  },
+  {
+   "line": 40,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-12 | `sign(Q_\u03a6) = sign(\u03a6\u03a6\u0307)` | **ANALYTICALLY_DERIVED** |",
+   "verdict_word": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "line": 41,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-13 | `\u27e8\u03c8\u00b2\u27e9_ren`, `\u27e8T_\u03bc\u03bd\u27e9_ren` HESAPLANAMAZ | **OPEN** |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 42,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| C-14 | seviye-2 / seviye-3 geri tepkime | **REJECTED** |",
+   "verdict_word": "REJECTED"
+  },
+  {
+   "line": 44,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "**Karar da\u011f\u0131l\u0131m\u0131:** VALIDATED 3 \u00b7 ANALYTICALLY_DERIVED 4 \u00b7 NUMERICALLY_REPRODUCED 3 \u00b7 PARTIAL 1 \u00b7 OPEN 2 \u00b7 REJECTED 1.",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 67,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| 3 | n\u00fcmerik \u00e7\u00f6z\u00fcm\u00fcn yak\u0131nsamas\u0131 | **PARTIAL** |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 69,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| 5 | renormalize niceliklerin tan\u0131mlanabilirli\u011fi | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 70,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| 6 | geri tepmenin fiziksel hesaplanabilirli\u011fi | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 71,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| 7 | geri tepmenin arka plana tutarl\u0131 geri beslenmesi | **OPEN** |",
+   "verdict_word": "OPEN"
+  },
+  {
+   "line": 72,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| 8 | kozmolojik g\u00f6zlenebilirlerin hesaplanabilirli\u011fi | **PARTIAL** |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 73,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| 9 | g\u00f6zlemsel veriyle kar\u015f\u0131la\u015ft\u0131rma | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 74,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| 10 | modelin ba\u011f\u0131ms\u0131z fiziksel \u00f6ng\u00f6r\u00fc \u00fcretmesi | **NOT MET** |",
+   "verdict_word": "NOT MET"
+  },
+  {
+   "line": 78,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "Katman 3'\u00fcn `PARTIAL` olmas\u0131n\u0131n nedeni n\u00fcmerik de\u011fildir: arka plan ve mod",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 95,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| 2 alan denklemleri \u2192 kuantum durumu | **PARTIAL** (durum bir *se\u00e7im*; `Q76_C4`) |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 99,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| 6 evrim \u2192 g\u00f6zlenebilir | **PARTIAL** |",
+   "verdict_word": "PARTIAL"
+  },
+  {
+   "line": 100,
+   "package": "Q76",
+   "report": "SCIENTIFIC_DECISION_TR.md",
+   "text": "| 7 g\u00f6zlenebilir \u2192 veri | **OPEN** |",
+   "verdict_word": "OPEN"
+  }
+ ],
+ "core_claims": [
+  {
+   "claim_id": "C-01",
+   "engine": "ptum_q76_core.py::flow_F1 / flow_F2",
+   "equation": "H^2 = V/[3 M_Pl^2 (1-X^2)]",
+   "evidence": "Q76_B1_BACKGROUND_TESTS.json",
+   "first": "Q67",
+   "independence": "I3 (separate implementation, different solver, and the constraint is NOT imposed in F2)",
+   "last": "Q76",
+   "limitation": "verified on the classical background only",
+   "mechanism": "Hamiltonian constraint in the X-variable form",
+   "test": "B1_friedmann_constraint, B1_F2_constraint_holds",
+   "verdict": "VALIDATED"
+  },
+  {
+   "claim_id": "C-02",
+   "engine": "ptum_q76_core.py",
+   "equation": "eps_H = 3 X^2",
+   "evidence": "Q76_B1_BACKGROUND_TESTS.json",
+   "first": "Q67",
+   "independence": "I3",
+   "last": "Q76",
+   "limitation": "exact identity",
+   "mechanism": "definition of the slow-roll variable",
+   "test": "B1_eps_identity",
+   "verdict": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "claim_id": "C-03",
+   "engine": "ptum_q76_workstreams.py::sym_transformation",
+   "equation": "psi = chi/a, dpsi/dN = (u'-u)/a",
+   "evidence": "Q76_B2_TRANSFORMATION_AUDIT.json",
+   "first": "Q70",
+   "independence": "I4 (symbolic derivation + an independent direct psi ODE)",
+   "last": "Q76",
+   "limitation": "the correction is the ENDPOINT value only (a = 1)",
+   "mechanism": "field redefinition between the e-fold and conformal descriptions",
+   "test": "B2_chain_exact, B2_numeric_equivalence, B2_code_audit_no_uncorrected_uprime",
+   "verdict": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "claim_id": "C-04",
+   "engine": "ptum_q76_renormalization.py::a2_divergences",
+   "equation": "(xi-1/6) R psi^2 counterterm; a_1 = M^2 - R/6",
+   "evidence": "Q76_A2_DIVERGENCES.json",
+   "first": "Q55",
+   "independence": "I4",
+   "last": "Q76",
+   "limitation": "Q75's stated form (xi-1/6)R psi^2/(8 pi^2 eps) has the right structure but the wrong object and misses the lambda_psi factor",
+   "mechanism": "one-loop divergence of <psi^2> and of the R psi^2 counterterm",
+   "test": "A2_a1_gives_xi_minus_1_6, A2_conformal_point_verified, A2_Rpsi2_from_lambda_times_xi_minus_1_6",
+   "verdict": "PARTIAL"
+  },
+  {
+   "claim_id": "C-05",
+   "engine": "ptum_q76_renormalization.py::a1_operators",
+   "equation": "6 independent finite parts (general metric) / 3 (homogeneous); NOT 4",
+   "evidence": "Q76_A1_OPERATORS.json",
+   "first": "Q75",
+   "independence": "I4",
+   "last": "Q76",
+   "limitation": "the five counts (operators / counterterms / Green function / T_munu / observable) are different numbers and are kept apart",
+   "mechanism": "operator basis and counterterm count",
+   "test": "A1_five_counts_distinct, A1_R_Ric2_independent",
+   "verdict": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "claim_id": "C-06",
+   "engine": "ptum_q76_renormalization.py::a4_cpsi",
+   "equation": "c_psi = (8 pi^2/m_psi^2) * finite delta m_psi^2",
+   "evidence": "Q76_A4_CPSI_SCALE.json",
+   "first": "Q75",
+   "independence": "I4",
+   "last": "Q76",
+   "limitation": "Q75's quoted natural scale 1.2666e25 GeV^2 was wrong by exactly 1/lambda_psi = 10; the correct value is 1.266515e24 GeV^2",
+   "mechanism": "dimensionless parametrisation of the free finite part",
+   "test": "A4_scale_resolved",
+   "verdict": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "claim_id": "C-07",
+   "engine": "ptum_q76_renormalization.py::a3_frc1",
+   "equation": "FRC-1 has no physical anchor",
+   "evidence": "Q76_A3_FRC1_CONDITIONS.json",
+   "first": "Q75",
+   "independence": "I4",
+   "last": "Q76",
+   "limitation": "7 candidates, 0 physically selected",
+   "mechanism": "free finite part of delta m_psi^2",
+   "test": "A3_no_physical_anchor",
+   "verdict": "OPEN"
+  },
+  {
+   "claim_id": "C-08",
+   "engine": "ptum_q76_core.py + ptum_q76_workstreams.py::b3",
+   "equation": "lambda_psi <psi^2>_bare/|m_eff^2| = 64.84, sqrt(var)/psi_min = 8.04 (tau=40, kc<=1e3)",
+   "evidence": "Q76_B3_BACKREACTION.json",
+   "first": "Q73",
+   "independence": "I3 (separate implementation, different background and mode solvers, same physical definitions)",
+   "last": "Q76",
+   "limitation": "cutoff dependent; NOT a renormalised quantity",
+   "mechanism": "level-1 backreaction diagnostics on a fixed background",
+   "test": "B3_reproduces_Q74_lambda_64p84, B3_reproduces_Q74_sqrt_8p04",
+   "verdict": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "claim_id": "C-09",
+   "engine": "ptum_q76_workstreams.py::c1_uv_asymptote",
+   "equation": "UV asymptote of d<psi^2>/dln k is m_psi^2/(4 pi^2 a^5) * k_c^2",
+   "evidence": "Q76_C1_UV_ASYMPTOTE.json",
+   "first": "Q74",
+   "independence": "I3",
+   "last": "Q76",
+   "limitation": "valid only where the mode is adiabatic (P > 0)",
+   "mechanism": "the quadratic UV divergence of <psi^2>",
+   "test": "C1_uv_asymptote_matches_analytic",
+   "verdict": "VALIDATED"
+  },
+  {
+   "claim_id": "C-10",
+   "engine": "ptum_q76_workstreams.py::c3_ir",
+   "equation": "P(k) > 0 boundary: k_c = 0.653 / 3.1835 / 4.7292 at tau = 0 / 20 / 40",
+   "evidence": "Q76_C3_IR_TACHYONIC.json",
+   "first": "Q74",
+   "independence": "I3",
+   "last": "Q76",
+   "limitation": "P <= 0 modes are tachyonic: no WKB, no adiabatic subtraction claimed there",
+   "mechanism": "tachyonic band in the waterfall",
+   "test": "C3_tachyonic_band_reproduced",
+   "verdict": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "claim_id": "C-11",
+   "engine": "ptum_q76_workstreams.py::d_energy_transfer",
+   "equation": "d rho/dtau + 3 a h (rho+p) = (1/2)(d m_eff^2/dtau)|psi|^2",
+   "evidence": "Q76_D4_CONSERVATION.json",
+   "first": "Q57/Q74",
+   "independence": "I4",
+   "last": "Q76",
+   "limitation": "verified per mode on the classical background",
+   "mechanism": "covariant conservation with a running mass",
+   "test": "D4_conservation_numeric, D4b_conservation_symbolic",
+   "verdict": "VALIDATED"
+  },
+  {
+   "claim_id": "C-12",
+   "engine": "ptum_q76_workstreams.py",
+   "equation": "sign(Q_Phi) = sign(Phi*dPhi/dt)",
+   "evidence": "Q76_D3_SIGN_CROSSINGS.json",
+   "first": "Q74",
+   "independence": "I4",
+   "last": "Q76",
+   "limitation": "magnitude NOT COMPUTABLE (needs <psi^2>_ren)",
+   "mechanism": "intersector energy exchange direction",
+   "test": "D2_exchange_antisymmetric, D3_zero_crossings_reproduced",
+   "verdict": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "claim_id": "C-13",
+   "engine": "ptum_q76_renormalization.py",
+   "equation": "<psi^2>_ren and <T_munu>_ren are NOT COMPUTABLE",
+   "evidence": "Q76_A3_FRC1_CONDITIONS.json",
+   "first": "Q73",
+   "independence": "I4",
+   "last": "Q76",
+   "limitation": "structural, not a computational failure",
+   "mechanism": "free finite parts (FRC-1..FRC-4)",
+   "test": "A3_no_physical_anchor, A5_none_physically_fixed",
+   "verdict": "NOT_APPLICABLE"
+  },
+  {
+   "claim_id": "C-14",
+   "engine": "ptum_q76_workstreams.py::b3",
+   "equation": "level-2 and level-3 backreaction",
+   "evidence": "Q76_B3_BACKREACTION.json",
+   "first": "Q73",
+   "independence": "-",
+   "last": "Q76",
+   "limitation": "requires <T_munu>_ren, which is NOT COMPUTABLE",
+   "mechanism": "self-consistent semiclassical feedback",
+   "test": "-(no test possible)",
+   "verdict": "REJECTED"
+  }
+ ],
+ "n_by_package": {
+  "Q67": 12,
+  "Q68": 7,
+  "Q69": 11,
+  "Q70": 5,
+  "Q71": 6,
+  "Q72": 31,
+  "Q73": 52,
+  "Q74": 30,
+  "Q75": 97,
+  "Q76": 69
+ },
+ "n_claim_lines": 320,
+ "n_core": 14,
+ "note": "mechanical extraction of every line that pairs a verdict word with a table or a ':' (report-level claims).  The machine-readable evidence links below are the primary record; this list is the human-facing index."
+}

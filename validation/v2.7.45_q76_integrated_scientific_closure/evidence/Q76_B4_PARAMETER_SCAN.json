@@ -1,0 +1,184 @@
+{
+ "nominal": {
+  "ETH": 1e+16,
+  "LAM": 0.02,
+  "LPSI": 0.1,
+  "MPSI": 10000000000000.0,
+  "N_end": 79.99999999999925,
+  "XC": 0.986228,
+  "h_end": 0.1803392869795035,
+  "x_0": 11.52575228616023,
+  "x_end": 0.9862280829072377
+ },
+ "regions": {
+  "numerically_unstable": "rtol >= 1e-9: the post-endpoint a(40) drifts by 7.42e-11",
+  "physically_invalid": "m_eff^2 > 0 at tau = 0 (the mode is a particle there, not a tachyon); the adiabatic series and all P <= 0 statements are NOT defined in the tachyonic band",
+  "sensitive": "a one-per-cent change of x_0 moves N_end by 3.329 e-folds; the diagnostic at fixed N_b is unaffected because it is anchored on the endpoint",
+  "stable": "|N_end - 80| is fixed by x_0; the background exists for any x_0 in [8,16] and the endpoint x_end, F_* are properties of the potential (independent of the pivot bookkeeping)"
+ },
+ "scan": {
+  "N_end_target": [
+   {
+    "F_star": 0.8881356844084084,
+    "N_end_target": 70.0,
+    "h_end": 0.18033928697947088,
+    "x_0": 11.152773226130705,
+    "x_end": 0.9862280829070611,
+    "x_star": 10.465344261035437
+   },
+   {
+    "F_star": 0.8881356844083987,
+    "N_end_target": 75.0,
+    "h_end": 0.18033928697948634,
+    "x_0": 11.346236858764698,
+    "x_end": 0.9862280829071455,
+    "x_star": 10.465344261035229
+   },
+   {
+    "F_star": 0.8881356844083992,
+    "N_end_target": 80.0,
+    "h_end": 0.1803392869795035,
+    "x_0": 11.52575228616023,
+    "x_end": 0.9862280829072377,
+    "x_star": 10.46534426103524
+   },
+   {
+    "F_star": 0.8881356844084063,
+    "N_end_target": 85.0,
+    "h_end": 0.18033928697950663,
+    "x_0": 11.69302806740162,
+    "x_end": 0.9862280829072598,
+    "x_star": 10.465344261035392
+   }
+  ],
+  "dN_end_dx0": 28.87898816556742,
+  "k_sampling_density": [
+   {
+    "rel_diff_vs_61": 0.008006690345967451,
+    "sample_points": 21,
+    "var_bare": 6.5236797995922015e+28
+   },
+   {
+    "rel_diff_vs_61": 0.004410183589105725,
+    "sample_points": 41,
+    "var_bare": 6.500403705590501e+28
+   },
+   {
+    "rel_diff_vs_61": 0.0,
+    "sample_points": 61,
+    "var_bare": 6.4718616077370956e+28
+   }
+  ],
+  "lambda_psi": [
+   {
+    "lambda_psi": 0.010000000000000002,
+    "note": "psi_min ~ lambda_psi^-1/2",
+    "psi_min_GeV": 100000000000000.0
+   },
+   {
+    "lambda_psi": 0.1,
+    "note": "psi_min ~ lambda_psi^-1/2",
+    "psi_min_GeV": 31622776601683.793
+   },
+   {
+    "lambda_psi": 1.0,
+    "note": "psi_min ~ lambda_psi^-1/2",
+    "psi_min_GeV": 10000000000000.0
+   }
+  ],
+  "m_psi": [
+   {
+    "m_psi_GeV": 1000000000000.0,
+    "m_psi_factor": 0.1,
+    "note": "psi_min scales linearly with m_psi",
+    "psi_min_GeV": 3162277660168.379
+   },
+   {
+    "m_psi_GeV": 10000000000000.0,
+    "m_psi_factor": 1.0,
+    "note": "psi_min scales linearly with m_psi",
+    "psi_min_GeV": 31622776601683.793
+   },
+   {
+    "m_psi_GeV": 100000000000000.0,
+    "m_psi_factor": 10.0,
+    "note": "psi_min scales linearly with m_psi",
+    "psi_min_GeV": 316227766016837.94
+   }
+  ],
+  "ode_tolerance": [
+   {
+    "a40": 4.736244494872239,
+    "eta40": 14.88912995487307,
+    "h_end": 0.1803392869474286,
+    "rtol": 1e-09,
+    "x_end": 0.9862280827411568
+   },
+   {
+    "a40": 4.736244495223526,
+    "eta40": 14.889129953502744,
+    "h_end": 0.1803392869794678,
+    "rtol": 1e-11,
+    "x_end": 0.986228082907164
+   },
+   {
+    "a40": 4.736244495214311,
+    "eta40": 14.889129953507585,
+    "h_end": 0.18033928697950974,
+    "rtol": 1e-13,
+    "x_end": 0.9862280829072734
+   }
+  ],
+  "ode_tolerance_spread_a40": 7.416994622418692e-11,
+  "x0_N_end_sensitivity": 3.3285206387128294,
+  "x_0_perturbation": [
+   {
+    "N_end": 79.71179856344172,
+    "dN_end": -0.2882014365575287,
+    "x_0": 11.51575228616023,
+    "x_end": 0.9862280829074844
+   },
+   {
+    "N_end": 79.97112699143858,
+    "dN_end": -0.02887300856066588,
+    "x_0": 11.524752286160231,
+    "x_end": 0.9862280829074156
+   },
+   {
+    "N_end": 79.99999999999925,
+    "dN_end": 0.0,
+    "x_0": 11.52575228616023,
+    "x_end": 0.9862280829072377
+   },
+   {
+    "N_end": 80.0288847774355,
+    "dN_end": 0.028884777436246623,
+    "x_0": 11.52675228616023,
+    "x_end": 0.9862280829072712
+   },
+   {
+    "N_end": 80.28937832675307,
+    "dN_end": 0.2893783267538197,
+    "x_0": 11.53575228616023,
+    "x_end": 0.9862280829072423
+   }
+  ],
+  "x_c": [
+   {
+    "m_eff2_over_mpsi2_at_x_end": 0.077723913035884,
+    "note": "x_c enters only through x^2/x_c^2",
+    "x_c": 0.95
+   },
+   {
+    "m_eff2_over_mpsi2_at_x_end": 1.6812996839199457e-07,
+    "note": "x_c enters only through x^2/x_c^2",
+    "x_c": 0.986228
+   },
+   {
+    "m_eff2_over_mpsi2_at_x_end": -0.06512319154663071,
+    "note": "x_c enters only through x^2/x_c^2",
+    "x_c": 1.02
+   }
+  ]
+ }
+}

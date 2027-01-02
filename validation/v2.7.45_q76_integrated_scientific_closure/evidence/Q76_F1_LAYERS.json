@@ -1,0 +1,81 @@
+{
+ "counts": {
+  "MET": 3,
+  "NOT MET": 4,
+  "OPEN": 1,
+  "PARTIAL": 2
+ },
+ "layers": [
+  {
+   "evidence": "two independent formulations agree to 1.3e-12 in N_end and 2.4e-12 in x_end; the Hamiltonian constraint holds to 7.6e-13 WITHOUT being imposed in F2",
+   "layer": "classical background dynamics",
+   "n": 1,
+   "residual_gap": "none for the classical flow",
+   "status": "MET"
+  },
+  {
+   "evidence": "KG equation, Friedmann constraint and the continuity equation verified as symbolic residuals = 0 and as numerical residuals <= 1e-10",
+   "layer": "mathematical consistency of the field equations",
+   "n": 2,
+   "residual_gap": "none",
+   "status": "MET"
+  },
+  {
+   "evidence": "background and mode ODEs converge (grid and tolerance spreads reported in Q76_C2_CONVERGENCE.json); the remaining non-convergence is the UV tail of the bare variance, which is a PHYSICAL divergence, not a numerical one",
+   "layer": "convergence of the numerical solution",
+   "n": 3,
+   "residual_gap": "the bare <psi^2> does not converge as k_c -> inf; the UV-subtracted remainder does, but it needs the free finite part",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "exact mode ODE solved for 61+ momenta with Wronskian conservation 1.000000; the UV asymptote is reproduced by Richardson extrapolation to 1.1e-6",
+   "layer": "computability of the quantum modes",
+   "n": 4,
+   "residual_gap": "where P <= 0 the mode is tachyonic; the mode is still computable, but the adiabatic expansion that organises the subtraction is NOT defined there",
+   "status": "MET"
+  },
+  {
+   "evidence": "6 independent finite parts in the Gaussian sector (4 geometric + 2 matter); 0 of 7 candidate physical conditions is available in PTUM (Q76_A3_FRC1_CONDITIONS.json)",
+   "layer": "definability of renormalised quantities",
+   "n": 5,
+   "residual_gap": "a physical renormalization condition, or a UV completion, or an independent measurement",
+   "status": "NOT MET"
+  },
+  {
+   "evidence": "the level-1 diagnostics reproduce (64.8396, 8.0448) but they are bare, cutoff-dependent and not a renormalised quantity (Q76_B3_BACKREACTION.json)",
+   "layer": "physical computability of backreaction",
+   "n": 6,
+   "residual_gap": "needs layer 5",
+   "status": "NOT MET"
+  },
+  {
+   "evidence": "no self-consistent semiclassical solution exists in the model; it requires <T_munu>_ren",
+   "layer": "consistent feedback of backreaction into the background",
+   "n": 7,
+   "residual_gap": "needs layers 5 and 6",
+   "status": "OPEN"
+  },
+  {
+   "evidence": "A_s, n_s, T_rh, T_c, the waterfall amplitude psi_min and the level-1 diagnostics are computable; anything involving <psi^2>_ren or <T_munu>_ren is not",
+   "layer": "computability of cosmological observables",
+   "n": 8,
+   "residual_gap": "the quantum-corrected observables",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "no Q76 computation compares a PTUM prediction with a dataset; the only data-facing inputs are the tree-level A_s normalisation and the EFT norm bound",
+   "layer": "comparison with observational data",
+   "n": 9,
+   "residual_gap": "a genuine data comparison with an uncertainty budget",
+   "status": "NOT MET"
+  },
+  {
+   "evidence": "every quantity that would constitute a quantum-corrected prediction depends on a free finite part; the model therefore does not make a renormalised prediction today",
+   "layer": "independent physical prediction of the model",
+   "n": 10,
+   "residual_gap": "layers 5, 6, 7 and 9",
+   "status": "NOT MET"
+  }
+ ],
+ "summary": "2 of 10 layers MET (classical dynamics, field-equation consistency), 2 PARTIAL, 4 NOT MET, 1 OPEN, plus 1 PARTIAL on observables"
+}

@@ -1,0 +1,2087 @@
+{
+ "boundaries": {
+  "GATE5_NOT_MET": "NOT MET",
+  "P01_NOT_STARTED": "NOT STARTED",
+  "PR36_OPEN_UNMERGED": true,
+  "PR37_OPEN_DRAFT": true,
+  "Q71_Q75_unmodified": true,
+  "STAGE5_CLOSED": "CLOSED",
+  "append_only_no_overwrite_of_old_evidence": true,
+  "main_pdf_unmodified": true,
+  "main_tex_unmodified": true,
+  "no_automatic_addition_to_main_tex": true,
+  "no_merge_rebase_forcepush_rewrite": true,
+  "reconstructed_evidence_never_labelled_original": true
+ },
+ "campaign": "Q76",
+ "git": {
+  "branch": {
+   "cmd": "git rev-parse --abbrev-ref HEAD",
+   "err": "",
+   "out": "arena/3ed8796a-ptum-phase-transition-universe",
+   "rc": 0
+  },
+  "local_head": {
+   "cmd": "git rev-parse HEAD",
+   "err": "",
+   "out": "0788dac30fdfad995ad0d1fc590771b75e8f537c",
+   "rc": 0
+  },
+  "log": {
+   "cmd": "git log --oneline -5",
+   "err": "",
+   "out": "0788dac Q75: FRC-1 physical anchoring, renormalized quantum-sector sensitivity and integrated Q67-Q74 manuscript reconciliation audit\na88fe98 Q72: independent mode/variance/EW/EFT closure audit (50-digit Wronskian, spinor channels, 4-way EW regime)",
+   "rc": 0
+  },
+  "remote_branch_head": {
+   "cmd": "git ls-remote origin refs/heads/arena/3ed8796a-ptum-phase-transition-universe",
+   "err": "",
+   "out": "0788dac30fdfad995ad0d1fc590771b75e8f537c\trefs/heads/arena/3ed8796a-ptum-phase-transition-universe",
+   "rc": 0
+  },
+  "remotes": {
+   "cmd": "git remote -v",
+   "err": "",
+   "out": "origin\thttps://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-.git (fetch)\norigin\thttps://github.com/arreasonn-jpg/PTUM-Phase-Transition-Universes-Model-.git (push)",
+   "rc": 0
+  },
+  "status_short": {
+   "cmd": "git status --short",
+   "err": "",
+   "out": "?? .venv_q73/\n?? validation/v2.7.42_q73_quantum_backreaction_thermal_history_originality/\n?? validation/v2.7.43_q74_action_level_covariant_renormalization_tachyonic_ir_closure/\n?? validation/v2.7.45_q76_integrated_scientific_closure/",
+   "rc": 0
+  },
+  "untracked": {
+   "cmd": "git status --porcelain --untracked-files=all | grep '^??' | head -200",
+   "err": "",
+   "out": "?? .venv_q73/bin/Activate.ps1\n?? .venv_q73/bin/activate\n?? .venv_q73/bin/activate.csh\n?? .venv_q73/bin/activate.fish\n?? .venv_q73/bin/f2py\n?? .venv_q73/bin/isympy\n?? .venv_q73/bin/numpy-config\n?? .venv_q73/bin/pip\n?? .venv_q73/bin/pip3\n?? .venv_q73/bin/pip3.11\n?? .venv_q73/bin/py.test\n?? .venv_q73/bin/pygmentize\n?? .venv_q73/bin/pytest\n?? .venv_q73/bin/python\n?? .venv_q73/bin/python3\n?? .venv_q73/bin/python3.11\n?? .venv_q73/lib/python3.11/site-packages/_distutils_hack/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/_distutils_hack/override.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_argcomplete.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_code/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_code/code.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_code/source.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_io/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_io/pprint.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_io/saferepr.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_io/terminalwriter.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_io/wcwidth.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_py/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_py/error.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_py/path.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/_version.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/approx.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/assertion/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/assertion/_compare_any.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/assertion/_compare_mapping.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/assertion/_compare_sequence.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/assertion/_compare_set.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/assertion/_guards.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/assertion/_typing.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/assertion/compare_text.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/assertion/highlight.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/assertion/rewrite.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/assertion/truncate.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/assertion/util.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/cacheprovider.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/capture.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/compat.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/config/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/config/argparsing.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/config/exceptions.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/config/findpaths.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/debugging.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/deprecated.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/doctest.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/faulthandler.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/fixtures.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/freeze_support.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/helpconfig.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/hookspec.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/junitxml.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/legacypath.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/logging.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/main.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/mark/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/mark/expression.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/mark/structures.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/monkeypatch.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/nodeid.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/nodes.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/outcomes.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/pastebin.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/pathlib.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/py.typed\n?? .venv_q73/lib/python3.11/site-packages/_pytest/pytester.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/pytester_assertions.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/python.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/raises.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/recwarn.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/reports.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/runner.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/scope.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/setuponly.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/setupplan.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/skipping.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/stash.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/stepwise.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/subtests.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/terminal.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/terminalprogress.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/threadexception.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/timing.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/tmpdir.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/tracemalloc.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/unittest.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/unraisableexception.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/warning_types.py\n?? .venv_q73/lib/python3.11/site-packages/_pytest/warnings.py\n?? .venv_q73/lib/python3.11/site-packages/distutils-precedence.pth\n?? .venv_q73/lib/python3.11/site-packages/iniconfig-2.3.1.dist-info/INSTALLER\n?? .venv_q73/lib/python3.11/site-packages/iniconfig-2.3.1.dist-info/METADATA\n?? .venv_q73/lib/python3.11/site-packages/iniconfig-2.3.1.dist-info/RECORD\n?? .venv_q73/lib/python3.11/site-packages/iniconfig-2.3.1.dist-info/REQUESTED\n?? .venv_q73/lib/python3.11/site-packages/iniconfig-2.3.1.dist-info/WHEEL\n?? .venv_q73/lib/python3.11/site-packages/iniconfig-2.3.1.dist-info/licenses/LICENSE\n?? .venv_q73/lib/python3.11/site-packages/iniconfig-2.3.1.dist-info/top_level.txt\n?? .venv_q73/lib/python3.11/site-packages/iniconfig/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/iniconfig/_parse.py\n?? .venv_q73/lib/python3.11/site-packages/iniconfig/_version.py\n?? .venv_q73/lib/python3.11/site-packages/iniconfig/exceptions.py\n?? .venv_q73/lib/python3.11/site-packages/iniconfig/py.typed\n?? .venv_q73/lib/python3.11/site-packages/isympy.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath-1.3.0.dist-info/INSTALLER\n?? .venv_q73/lib/python3.11/site-packages/mpmath-1.3.0.dist-info/LICENSE\n?? .venv_q73/lib/python3.11/site-packages/mpmath-1.3.0.dist-info/METADATA\n?? .venv_q73/lib/python3.11/site-packages/mpmath-1.3.0.dist-info/RECORD\n?? .venv_q73/lib/python3.11/site-packages/mpmath-1.3.0.dist-info/REQUESTED\n?? .venv_q73/lib/python3.11/site-packages/mpmath-1.3.0.dist-info/WHEEL\n?? .venv_q73/lib/python3.11/site-packages/mpmath-1.3.0.dist-info/top_level.txt\n?? .venv_q73/lib/python3.11/site-packages/mpmath/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/calculus/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/calculus/approximation.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/calculus/calculus.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/calculus/differentiation.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/calculus/extrapolation.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/calculus/inverselaplace.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/calculus/odes.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/calculus/optimization.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/calculus/polynomials.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/calculus/quadrature.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/ctx_base.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/ctx_fp.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/ctx_iv.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/ctx_mp.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/ctx_mp_python.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/function_docs.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/bessel.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/elliptic.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/expintegrals.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/factorials.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/functions.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/hypergeometric.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/orthogonal.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/qfunctions.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/rszeta.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/signals.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/theta.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/zeta.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/functions/zetazeros.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/identification.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/libmp/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/libmp/backend.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/libmp/gammazeta.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/libmp/libelefun.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/libmp/libhyper.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/libmp/libintmath.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/libmp/libmpc.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/libmp/libmpf.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/libmp/libmpi.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/math2.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/matrices/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/matrices/calculus.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/matrices/eigen.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/matrices/eigen_symmetric.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/matrices/linalg.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/matrices/matrices.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/rational.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/__init__.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/extratest_gamma.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/extratest_zeta.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/runtests.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_basic_ops.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_bitwise.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_calculus.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_compatibility.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_convert.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_diff.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_division.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_eigen.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_eigen_symmetric.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_elliptic.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_fp.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_functions.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_functions2.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_gammazeta.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_hp.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_identify.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_interval.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_levin.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_linalg.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_matrices.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_mpmath.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_ode.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_pickle.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_power.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_quad.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_rootfinding.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_special.py\n?? .venv_q73/lib/python3.11/site-packages/mpmath/tests/test_str.py",
+   "rc": 0
+  }
+ },
+ "github": {
+  "pr36": {
+   "cmd": "gh pr view 36 --json number,state,isDraft,mergedAt,headRefOid,title",
+   "err": "",
+   "out": "{\"headRefOid\":\"2ee8bcc10726df1ca7d98490ab3c70c626f434b1\",\"isDraft\":false,\"mergedAt\":null,\"number\":36,\"state\":\"OPEN\",\"title\":\"Gate-5 Stage-3 executed (45/45) + Stage-2 regeneration verified equivalent\"}",
+   "rc": 0
+  },
+  "pr37": {
+   "cmd": "gh pr view 37 --json number,state,isDraft,mergedAt,headRefOid,title",
+   "err": "",
+   "out": "{\"headRefOid\":\"a88fe98610a54fc5f697faf65a307909d8902ebf\",\"isDraft\":true,\"mergedAt\":null,\"number\":37,\"state\":\"OPEN\",\"title\":\"Q57\u2013Q67 audit chain + Q67 stress test + Q68 integrated closure + Q69 forensic normalization reaudit + Q70 Friedmann/mode/reheating consistency + Q71 physical-mode & channel reaudit + Q72 independent closure audit (DRAFT, no merge)\"}",
+   "rc": 0
+  }
+ },
+ "manuscript": {
+  "main.pdf": {
+   "bytes": 3701418,
+   "exists": true,
+   "path": "/home/user/PTUM-Phase-Transition-Universes-Model-/main.pdf",
+   "sha256": "dff3bfb0141518e782514b71f53c2675851762e546c1fc82bab0d2bb64dd5ff3"
+  },
+  "main.tex": {
+   "bytes": 288597,
+   "exists": true,
+   "path": "/home/user/PTUM-Phase-Transition-Universes-Model-/main.tex",
+   "sha256": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+  }
+ },
+ "manuscript_expected": {
+  "main.pdf": "dff3bfb0141518e782514b71f53c2675851762e546c1fc82bab0d2bb64dd5ff3",
+  "main.tex": "0d326d5ed388a3bd536a5f8d9d88607eea71ce4f55a1a5f6f836397d0b887daa"
+ },
+ "manuscript_unmodified": {
+  "main.pdf": true,
+  "main.tex": true
+ },
+ "packages": {
+  "Q67": {
+   "counts": {
+    "EXTRA_NOT_IN_MANIFEST": 1,
+    "ORIGINAL_BYTE_IDENTICAL": 36
+   },
+   "exists": true,
+   "files": {
+    "Q67_MANIFEST.json": {
+     "disk_sha": "bef6a99013ab1b32c05d3d5b15c867ba02e8f98d690a8d04f97678551c723e90",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "README.md": {
+     "disk_sha": "239ed263db320efc2eb92efa4ec15a9b75e63e1a0a79c3d894eed4d9d47ec51e",
+     "manifest_sha": "239ed263db320efc2eb92efa4ec15a9b75e63e1a0a79c3d894eed4d9d47ec51e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-00_OZET.md": {
+     "disk_sha": "0685faf37f9783c5b72ad1cc8aa04b0353aaa3613cb72be5fd5785941f51d514",
+     "manifest_sha": "0685faf37f9783c5b72ad1cc8aa04b0353aaa3613cb72be5fd5785941f51d514",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-01_PROVENANCE.md": {
+     "disk_sha": "263a5eb945aa29afeba4354975c13a0f306314fa94ff8fa4a3b8974ccd40843d",
+     "manifest_sha": "263a5eb945aa29afeba4354975c13a0f306314fa94ff8fa4a3b8974ccd40843d",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-02_ENVANTER.md": {
+     "disk_sha": "e15d0c56f5b94b68551542cc8980be012bfb09fc6a5f0532d5e0011a9b942ef4",
+     "manifest_sha": "e15d0c56f5b94b68551542cc8980be012bfb09fc6a5f0532d5e0011a9b942ef4",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-03_MATEMATIK.md": {
+     "disk_sha": "a42d0f635cf106e994a63fb87ed940070df93be8be58f1eab150cccc812a4504",
+     "manifest_sha": "a42d0f635cf106e994a63fb87ed940070df93be8be58f1eab150cccc812a4504",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-04_ARKA_PLAN.md": {
+     "disk_sha": "e958daf179e2e3f9f69105bdd7f6b29fe38c6ea5a89ca1f2d5e13554d268a777",
+     "manifest_sha": "e958daf179e2e3f9f69105bdd7f6b29fe38c6ea5a89ca1f2d5e13554d268a777",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-05_YARI_KLASIK.md": {
+     "disk_sha": "ad23f77d81a01c75f51501aae3881ff603c85fee45c936e72b4c8c6b9046725a",
+     "manifest_sha": "ad23f77d81a01c75f51501aae3881ff603c85fee45c936e72b4c8c6b9046725a",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-06_PERTURBASYON.md": {
+     "disk_sha": "90de583529c2e35373584db5a442bada1ff0e909d0e3a3cae5cb49de4b85a300",
+     "manifest_sha": "90de583529c2e35373584db5a442bada1ff0e909d0e3a3cae5cb49de4b85a300",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-07_GOZLEM.md": {
+     "disk_sha": "49b3332bdb0552e7956c9a8bc2041c457846c50dd574d1a259dda913451fb16b",
+     "manifest_sha": "49b3332bdb0552e7956c9a8bc2041c457846c50dd574d1a259dda913451fb16b",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-08_FALSIFIKASYON.md": {
+     "disk_sha": "5a16ab2edc0f2eb6511bacec62643413cbd2772bc0baeb79ae9b7e11c4bf3565",
+     "manifest_sha": "5a16ab2edc0f2eb6511bacec62643413cbd2772bc0baeb79ae9b7e11c4bf3565",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-09_HATA_DEFTERI.md": {
+     "disk_sha": "3c9e92e851dfaa3ffe80398c21fa9345aadc3a9255242e39d870e02d8686fa0d",
+     "manifest_sha": "3c9e92e851dfaa3ffe80398c21fa9345aadc3a9255242e39d870e02d8686fa0d",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-10_OLGUNLUK.md": {
+     "disk_sha": "cf3c56c81ecc8ec9077ef51f8c4ba3b631d7609f2d79fda53162a5fe378a98b8",
+     "manifest_sha": "cf3c56c81ecc8ec9077ef51f8c4ba3b631d7609f2d79fda53162a5fe378a98b8",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-11_BAGIMLILIK.md": {
+     "disk_sha": "8858295f7f01d314c31517553f483a8310ac67f3bcf5c1f8c7ec4921ab2ee1c4",
+     "manifest_sha": "8858295f7f01d314c31517553f483a8310ac67f3bcf5c1f8c7ec4921ab2ee1c4",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-12_YENI_PROBLEMLER.md": {
+     "disk_sha": "8a7c7cc617113ce5c6c9f32d9481e729e9128a57deaaca5e36ffc99eefab4701",
+     "manifest_sha": "8a7c7cc617113ce5c6c9f32d9481e729e9128a57deaaca5e36ffc99eefab4701",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-13_YOL_HARITASI.md": {
+     "disk_sha": "94d5a5402fc57bf877b4bc61bb359b57347510c06486dca5d643299aa897724c",
+     "manifest_sha": "94d5a5402fc57bf877b4bc61bb359b57347510c06486dca5d643299aa897724c",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-14_ONERI_DIFF.md": {
+     "disk_sha": "34edd54eb95ab0f8cf72597319326b4acd04146c525fcf8257c769e3cbec3736",
+     "manifest_sha": "34edd54eb95ab0f8cf72597319326b4acd04146c525fcf8257c769e3cbec3736",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "TR-15_KONTROL_TABLOSU.md": {
+     "disk_sha": "a514580ce511110ccbbc7cdc1a34c5e2f63118279535de6cafa609824641a641",
+     "manifest_sha": "a514580ce511110ccbbc7cdc1a34c5e2f63118279535de6cafa609824641a641",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "code/make_reports.py": {
+     "disk_sha": "77bd574e3c4e8b4d1a55da01ce3a7c43e04f0171451b5efe481c1a4f87cc86fc",
+     "manifest_sha": "77bd574e3c4e8b4d1a55da01ce3a7c43e04f0171451b5efe481c1a4f87cc86fc",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "code/ptum_q67_manuscript_audit.py": {
+     "disk_sha": "c37328c69604ec54d71c32aad63db36435297893f055d1e995c1ff24edc8406b",
+     "manifest_sha": "c37328c69604ec54d71c32aad63db36435297893f055d1e995c1ff24edc8406b",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_CHECKS.json": {
+     "disk_sha": "3440678417508d6d0a04cd52b75a0a9189f5e95edcea86e48ba6ecc532ae1794",
+     "manifest_sha": "3440678417508d6d0a04cd52b75a0a9189f5e95edcea86e48ba6ecc532ae1794",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_DEPENDENCY_GRAPH.json": {
+     "disk_sha": "2a5708344c691186f1848ba97e9433ab1b7181533fbbc8c236492d04fec0b83f",
+     "manifest_sha": "2a5708344c691186f1848ba97e9433ab1b7181533fbbc8c236492d04fec0b83f",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_ERROR_REGISTER.json": {
+     "disk_sha": "e40f70a5cb6f467afacc57cc601e6eb08b4c48e144e28f8d889f97b8784fd8e9",
+     "manifest_sha": "e40f70a5cb6f467afacc57cc601e6eb08b4c48e144e28f8d889f97b8784fd8e9",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_FALSIFICATION.json": {
+     "disk_sha": "2f97010ad778a9491e7e0c0fe878d6d2a307c2af24a0a44ad97243be330606c2",
+     "manifest_sha": "2f97010ad778a9491e7e0c0fe878d6d2a307c2af24a0a44ad97243be330606c2",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_MANUSCRIPT_INVENTORY.json": {
+     "disk_sha": "2ae8dca21b44061ddeb04230fe60611a5aedf5b060902e0c34422644cd88e148",
+     "manifest_sha": "2ae8dca21b44061ddeb04230fe60611a5aedf5b060902e0c34422644cd88e148",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_MATHEMATICAL_AUDIT.json": {
+     "disk_sha": "f91019de87c3b10bf4ecc525bc2ee8de0d5f56a02f552113330122d1ab627663",
+     "manifest_sha": "f91019de87c3b10bf4ecc525bc2ee8de0d5f56a02f552113330122d1ab627663",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_MATURITY_MATRIX.json": {
+     "disk_sha": "72c328a04c9a9e75dd27397846a6a63a074a14fbd85992df6a6c4b8202803dfa",
+     "manifest_sha": "72c328a04c9a9e75dd27397846a6a63a074a14fbd85992df6a6c4b8202803dfa",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_MUKHANOV_SAKSI.json": {
+     "disk_sha": "d28c8c67925ad950410caf5e82aebd25aa9aba495b5bf1384f1683302b6d60d8",
+     "manifest_sha": "d28c8c67925ad950410caf5e82aebd25aa9aba495b5bf1384f1683302b6d60d8",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_NEW_PROBLEMS.json": {
+     "disk_sha": "4498521cccab52fec24bdddb0da4052c41e2a0b52200d0fefdd7a1d2d60d593a",
+     "manifest_sha": "4498521cccab52fec24bdddb0da4052c41e2a0b52200d0fefdd7a1d2d60d593a",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_OBSERVATIONAL.json": {
+     "disk_sha": "c0db98cf0f02a45248ca47cea18271afaf802d97a32a25955b23857f5f9bb620",
+     "manifest_sha": "c0db98cf0f02a45248ca47cea18271afaf802d97a32a25955b23857f5f9bb620",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_PROPOSED_DIFF.json": {
+     "disk_sha": "afda3f7c346b22da618be9cc27c7c67753f77a0e729aefd1205701afc97479a1",
+     "manifest_sha": "afda3f7c346b22da618be9cc27c7c67753f77a0e729aefd1205701afc97479a1",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_PROPOSED_main.tex.diff": {
+     "disk_sha": "c13498f794f3f4cb9990df6a97c8ac3d878ecdc218864b3847adbede1949fead",
+     "manifest_sha": "c13498f794f3f4cb9990df6a97c8ac3d878ecdc218864b3847adbede1949fead",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_PROVENANCE.json": {
+     "disk_sha": "59d1d2f2b75936eec743feeedb24d08627a9b648b1767d9c620c2fe039ef82d0",
+     "manifest_sha": "59d1d2f2b75936eec743feeedb24d08627a9b648b1767d9c620c2fe039ef82d0",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_ROADMAP.json": {
+     "disk_sha": "7a4dd29df8bc6a6ae29309f5d451e00c3ca7a0c8dcb6d8d677db5d253fb965f5",
+     "manifest_sha": "7a4dd29df8bc6a6ae29309f5d451e00c3ca7a0c8dcb6d8d677db5d253fb965f5",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_SEMICLASSICAL_BACKREACTION.json": {
+     "disk_sha": "9d74e686b1e0a1e3e3266303b2d7b39ce51b1b68c6e3d24156f5f86392742e32",
+     "manifest_sha": "9d74e686b1e0a1e3e3266303b2d7b39ce51b1b68c6e3d24156f5f86392742e32",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_SEMICLASSICAL_CLOSURE.json": {
+     "disk_sha": "fa280a1b54df54a6e0b9e81e4f4ee430109c3b6b0a8416faa4661b1bdb856fe9",
+     "manifest_sha": "fa280a1b54df54a6e0b9e81e4f4ee430109c3b6b0a8416faa4661b1bdb856fe9",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q67_SUMMARY.json": {
+     "disk_sha": "5c6b1e3f7196bffcd9efa0afb5142d75e7f5f74614dcbb6865743d6bf46b5457",
+     "manifest_sha": "5c6b1e3f7196bffcd9efa0afb5142d75e7f5f74614dcbb6865743d6bf46b5457",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    }
+   },
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.7.36_q67_full_manuscript_scientific_stress_test/SHA256SUMS",
+   "manifest_sha256": "839742b0fb93c34ed1a0bb083517baadf7e45fa678a18ab2ea27000819b55e8d",
+   "n_declared": 36
+  },
+  "Q68": {
+   "counts": {
+    "ORIGINAL_BYTE_IDENTICAL": 33
+   },
+   "exists": true,
+   "files": {
+    "Q68_BACKGROUND_DYNAMICS.md": {
+     "disk_sha": "db9a6e9fa928d70592cca448b88d72e0574bc58a0568d70e9f204cbd25d35c1e",
+     "manifest_sha": "db9a6e9fa928d70592cca448b88d72e0574bc58a0568d70e9f204cbd25d35c1e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_CHAIN_CLOSURE_MATRIX.json": {
+     "disk_sha": "348a825489d15f4c311b9aa04f260c627d86a958bb5a4f1dfa97513791d6d876",
+     "manifest_sha": "348a825489d15f4c311b9aa04f260c627d86a958bb5a4f1dfa97513791d6d876",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_COSMOLOGICAL_OBSERVATIONAL_CLOSURE.md": {
+     "disk_sha": "2688430c28d089ba4943401db1ec1ee25e93ca26b778861b027dd16cfa6a7966",
+     "manifest_sha": "2688430c28d089ba4943401db1ec1ee25e93ca26b778861b027dd16cfa6a7966",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_DEVELOPMENT_ROADMAP.md": {
+     "disk_sha": "2fb7ee5c2c5a9337e14f7b22ad397effff80a01906517850b3902af0c0481adf",
+     "manifest_sha": "2fb7ee5c2c5a9337e14f7b22ad397effff80a01906517850b3902af0c0481adf",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_ERROR_GAP_REGISTER.json": {
+     "disk_sha": "dfffb278a1889d5269c6d626866d9b9dee58d179d886e82e2714a034445c13de",
+     "manifest_sha": "dfffb278a1889d5269c6d626866d9b9dee58d179d886e82e2714a034445c13de",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_EXECUTIVE_REPORT.md": {
+     "disk_sha": "e4b76fbb9d75e794da29d9e32b8e6abdb86b573812f9a6cefe2b37a9e4e8e102",
+     "manifest_sha": "e4b76fbb9d75e794da29d9e32b8e6abdb86b573812f9a6cefe2b37a9e4e8e102",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_INTEGRATED_MODEL.md": {
+     "disk_sha": "9c5e65d78bc1f8e0b74c6c26c5172980ddecab78bea0970b15d2ba6f29c80c1b",
+     "manifest_sha": "9c5e65d78bc1f8e0b74c6c26c5172980ddecab78bea0970b15d2ba6f29c80c1b",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_MANIFEST.json": {
+     "disk_sha": "2100e4a05b6d14bc3b41227dd330bfd438f881e63e1de87fbc686a679f518b24",
+     "manifest_sha": "2100e4a05b6d14bc3b41227dd330bfd438f881e63e1de87fbc686a679f518b24",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_MODEL_EXTENSION_PROPOSALS.md": {
+     "disk_sha": "b3ffe4a674503802c82eb627bef050e292befab789ee4bbbfee0a1642cdd60fa",
+     "manifest_sha": "b3ffe4a674503802c82eb627bef050e292befab789ee4bbbfee0a1642cdd60fa",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_NEW_PHYSICAL_RESULTS.md": {
+     "disk_sha": "f8eca1a85eadfb6f17e2751564ce5e7cb4c1a3e15093c0bbd99534cba4d46e19",
+     "manifest_sha": "f8eca1a85eadfb6f17e2751564ce5e7cb4c1a3e15093c0bbd99534cba4d46e19",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_PERTURBATION_AND_SPECTRA.md": {
+     "disk_sha": "5b2de7ad75fcdcd46319dca793316111babb3a7dfd9dd357795f11a9c29fb1b1",
+     "manifest_sha": "5b2de7ad75fcdcd46319dca793316111babb3a7dfd9dd357795f11a9c29fb1b1",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_PHI_PSI_ENERGY_TRANSFER.md": {
+     "disk_sha": "0bb1dca5254ab4242b6a00b0ca734b8038a32869e30172e8a4f8e5d9c675a693",
+     "manifest_sha": "0bb1dca5254ab4242b6a00b0ca734b8038a32869e30172e8a4f8e5d9c675a693",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_PROPOSED_MAIN_TEX.diff": {
+     "disk_sha": "285057b3158bd0e229f155d142f9b9768e9ad3eb20f507e96efd79260fbbb43f",
+     "manifest_sha": "285057b3158bd0e229f155d142f9b9768e9ad3eb20f507e96efd79260fbbb43f",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_QUANTUM_PRODUCTION.md": {
+     "disk_sha": "6a8678ca353730335679861a177282d6c54fabe5e2943268d72bc00ff4b640c1",
+     "manifest_sha": "6a8678ca353730335679861a177282d6c54fabe5e2943268d72bc00ff4b640c1",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_REHEATING_THERMALIZATION.md": {
+     "disk_sha": "c01513a87a068fb8a1f63681da38438636ee5fd8f3a7acf37e4e7eb94c43efba",
+     "manifest_sha": "c01513a87a068fb8a1f63681da38438636ee5fd8f3a7acf37e4e7eb94c43efba",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_RENORMALIZATION_BACKREACTION.md": {
+     "disk_sha": "3b8c50121c026893b3299c3ac25955360613c0a765f9b366181d75821a74e92e",
+     "manifest_sha": "3b8c50121c026893b3299c3ac25955360613c0a765f9b366181d75821a74e92e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_REPRODUCIBILITY_GUIDE.md": {
+     "disk_sha": "ce7e6b15be6b75228d823104d6832bafad57a6f65a6b6d394a12b31e74223462",
+     "manifest_sha": "ce7e6b15be6b75228d823104d6832bafad57a6f65a6b6d394a12b31e74223462",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_TEST_RESULTS.json": {
+     "disk_sha": "aa812ed8edf8b3e754b5669f550ae93878eecced074c6e6536daceae6f205726",
+     "manifest_sha": "aa812ed8edf8b3e754b5669f550ae93878eecced074c6e6536daceae6f205726",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_THEORETICAL_CONSISTENCY.md": {
+     "disk_sha": "db3dddaaf68e4c9d9883b63e565ddbee479ec3210a8e93f7830733e92d9c662c",
+     "manifest_sha": "db3dddaaf68e4c9d9883b63e565ddbee479ec3210a8e93f7830733e92d9c662c",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q68_UPDATED_MATURITY_MATRIX.json": {
+     "disk_sha": "82c045ca40154f0928c85e4f5c838a1d37f6cd8993a5c814abd6d8df72814cfd",
+     "manifest_sha": "82c045ca40154f0928c85e4f5c838a1d37f6cd8993a5c814abd6d8df72814cfd",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "README.md": {
+     "disk_sha": "32bb2302a7b5f2b0ceaf9df4f825f5a9cf401af782faa15ab6319c3c89af0e85",
+     "manifest_sha": "32bb2302a7b5f2b0ceaf9df4f825f5a9cf401af782faa15ab6319c3c89af0e85",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "code/ptum_q68_engine.py": {
+     "disk_sha": "cb34e01b337ba74e96da10f8a2636ddaa5e7ac405d21f84bd1a17bb962b8423b",
+     "manifest_sha": "cb34e01b337ba74e96da10f8a2636ddaa5e7ac405d21f84bd1a17bb962b8423b",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q68_CHECKS.json": {
+     "disk_sha": "30a60f6748c5ec2d442aa679bd6b7fa0c0d89299421b25ec017fcad51a9678b0",
+     "manifest_sha": "30a60f6748c5ec2d442aa679bd6b7fa0c0d89299421b25ec017fcad51a9678b0",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q68_S0_PROVENANCE.json": {
+     "disk_sha": "04c20393e73bc5c965978c5231a46af37e14dc9c2e64be904b58f22a6972489a",
+     "manifest_sha": "04c20393e73bc5c965978c5231a46af37e14dc9c2e64be904b58f22a6972489a",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q68_S1_SYMBOLIC.json": {
+     "disk_sha": "443fd88293afd8bd9ed9dc00f4ff60de6fbcecf85d4ded17c05554076772a36e",
+     "manifest_sha": "443fd88293afd8bd9ed9dc00f4ff60de6fbcecf85d4ded17c05554076772a36e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q68_S2_BACKGROUND.json": {
+     "disk_sha": "bff3acd8d7e2a6d89f168bac3648ad3e2cae421649cff65e96e5ec603b4b8c26",
+     "manifest_sha": "bff3acd8d7e2a6d89f168bac3648ad3e2cae421649cff65e96e5ec603b4b8c26",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q68_S3_MS.json": {
+     "disk_sha": "d4f9d1ed7b4ccfc4783e200c2e37656907e6a4bbd988cf0322e9386b3480048a",
+     "manifest_sha": "d4f9d1ed7b4ccfc4783e200c2e37656907e6a4bbd988cf0322e9386b3480048a",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q68_S4_TRANSFER.json": {
+     "disk_sha": "fcbc30b78bc8b38fd4d86be8e593f841c79282e1bf8540fb6b28cc828712f80c",
+     "manifest_sha": "fcbc30b78bc8b38fd4d86be8e593f841c79282e1bf8540fb6b28cc828712f80c",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q68_S5_QUANTUM.json": {
+     "disk_sha": "d14ee12e534f393f5874b23240a9b72c714187a57817578c05f0c7894e878109",
+     "manifest_sha": "d14ee12e534f393f5874b23240a9b72c714187a57817578c05f0c7894e878109",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q68_S6_CW.json": {
+     "disk_sha": "35a3d4d3986155aa5a8a96d9444466f41a9989ca864bc81b86af03052e1e4f4f",
+     "manifest_sha": "35a3d4d3986155aa5a8a96d9444466f41a9989ca864bc81b86af03052e1e4f4f",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q68_S7_REHEATING.json": {
+     "disk_sha": "61ea233e76668655945acb705afa6c26e67e580803e70e8d848115cb1616337e",
+     "manifest_sha": "61ea233e76668655945acb705afa6c26e67e580803e70e8d848115cb1616337e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q68_S8_OBS.json": {
+     "disk_sha": "4e9c2b7a1ef2e1150d689919f89de3e4157df36d4608c280c3b7e229875c3b81",
+     "manifest_sha": "4e9c2b7a1ef2e1150d689919f89de3e4157df36d4608c280c3b7e229875c3b81",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "evidence/Q68_S9_TEXFIX.json": {
+     "disk_sha": "e31df273f31df7fa2dbfa61252343e47093305a71bf0269ae3a58722e3a009d8",
+     "manifest_sha": "e31df273f31df7fa2dbfa61252343e47093305a71bf0269ae3a58722e3a009d8",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    }
+   },
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.7.37_q68_integrated_physical_closure/Q68_SHA256SUMS",
+   "manifest_sha256": "d5321a0884b56bf9d001acc50527be46abfef2e981f47a96fdd06390db098251",
+   "n_declared": 33
+  },
+  "Q69": {
+   "counts": {
+    "EXTRA_NOT_IN_MANIFEST": 20,
+    "MISSING": 1,
+    "ORIGINAL_BYTE_IDENTICAL": 20
+   },
+   "exists": true,
+   "files": {
+    "./Q69_EXECUTIVE_REPORT.md": {
+     "disk_sha": "07703a59d9a69aebd6dd3739e3b68e92dba67ad0bb411ddcb2d079a83def650a",
+     "manifest_sha": "07703a59d9a69aebd6dd3739e3b68e92dba67ad0bb411ddcb2d079a83def650a",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q69_MS_IC_REPORT.md": {
+     "disk_sha": "083a38a27210d4981af93e4812c5845f4d0cc2d6d66aa79538f49f789a56379c",
+     "manifest_sha": "083a38a27210d4981af93e4812c5845f4d0cc2d6d66aa79538f49f789a56379c",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q69_NORMALIZATION_REPORT.md": {
+     "disk_sha": "f277f2c6df4cffe0444b12aa3c8b7ba3773e096e247645fea719762fdf744e6e",
+     "manifest_sha": "f277f2c6df4cffe0444b12aa3c8b7ba3773e096e247645fea719762fdf744e6e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q69_PHASESPACE_REPORT.md": {
+     "disk_sha": "c440c33258a82841d00883d7f9078dc5b1fd8cfadf42f3f187990b382722815e",
+     "manifest_sha": "c440c33258a82841d00883d7f9078dc5b1fd8cfadf42f3f187990b382722815e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q69_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "21ba62041ab57beabd5a2ebe4aaef601f90d5098ecd84535fc32d3778a0a47f0",
+     "manifest_sha": "21ba62041ab57beabd5a2ebe4aaef601f90d5098ecd84535fc32d3778a0a47f0",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q69_QUANTUM_CW_REPORT.md": {
+     "disk_sha": "c214d06c381d945f30e892783fc7acaa20a50e066abb4b3a7ec502e14a866802",
+     "manifest_sha": "c214d06c381d945f30e892783fc7acaa20a50e066abb4b3a7ec502e14a866802",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q69_REHEATING_BBN_DELTAN_REPORT.md": {
+     "disk_sha": "d9c1d2319eb359d29c7666b1bcd70b97bc5e8dd435a1b494d52affadce656f9c",
+     "manifest_sha": "d9c1d2319eb359d29c7666b1bcd70b97bc5e8dd435a1b494d52affadce656f9c",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q69_TEST_RESULTS.json": {
+     "disk_sha": "db411b61700518214ca08bdad09e28727a839d71a551d78ab6fb314b6bfdb823",
+     "manifest_sha": "db411b61700518214ca08bdad09e28727a839d71a551d78ab6fb314b6bfdb823",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./README.md": {
+     "disk_sha": "496cc461e6d18d0210057b11e65f04a7fdf37f95c91b4a6c7d42502ad2398b81",
+     "manifest_sha": "496cc461e6d18d0210057b11e65f04a7fdf37f95c91b4a6c7d42502ad2398b81",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/__pycache__/ptum_q69_engine.cpython-311.pyc": {
+     "disk_sha": null,
+     "manifest_sha": "d062b70f0e831144c15124074dd68b1e0f6379d1f6c9938010a4ccc1a185f4f1",
+     "state": "MISSING"
+    },
+    "./code/ptum_q69_engine.py": {
+     "disk_sha": "8e88c0c4fe0445c96fd20119b995092042291888c9b8f82edefa5d17346c5ba7",
+     "manifest_sha": "8e88c0c4fe0445c96fd20119b995092042291888c9b8f82edefa5d17346c5ba7",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q69_CHECKS.json": {
+     "disk_sha": "d8717f0b661291df4de5359a17e7446d6a9e134c1404acaad96ed7acfa2d08de",
+     "manifest_sha": "d8717f0b661291df4de5359a17e7446d6a9e134c1404acaad96ed7acfa2d08de",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q69_T0_PROVENANCE.json": {
+     "disk_sha": "a7da21747d71d9ce58eae51a152ab2d93760c0e5445e4ddbf4d9900f168cf089",
+     "manifest_sha": "a7da21747d71d9ce58eae51a152ab2d93760c0e5445e4ddbf4d9900f168cf089",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q69_T1_T2_NORMALIZATION_PHASESPACE.json": {
+     "disk_sha": "5b17869753e6d8793a031307e0c4d20e2e1c62c7c0b0dcf40c3835a19bd496bd",
+     "manifest_sha": "5b17869753e6d8793a031307e0c4d20e2e1c62c7c0b0dcf40c3835a19bd496bd",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q69_T3_MS_IC.json": {
+     "disk_sha": "d9680d2892dde555b0f750b6671d12bcd3b00f488f2e59196f2c9ccb66f5cfe7",
+     "manifest_sha": "d9680d2892dde555b0f750b6671d12bcd3b00f488f2e59196f2c9ccb66f5cfe7",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q69_T4_TRANSFER.json": {
+     "disk_sha": "ce8b9bd0dc31b2f31286d14c42f6f4eccfbc9eccbba6faf1c7399b2007e174c2",
+     "manifest_sha": "ce8b9bd0dc31b2f31286d14c42f6f4eccfbc9eccbba6faf1c7399b2007e174c2",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q69_T5_QUANTUM.json": {
+     "disk_sha": "7aabdf6da19b77b54ab4af6dba889beb5b04dcc5f39aef202dcac1778fe298a2",
+     "manifest_sha": "7aabdf6da19b77b54ab4af6dba889beb5b04dcc5f39aef202dcac1778fe298a2",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q69_T6_CW.json": {
+     "disk_sha": "a1646cc8750a27a1640b2424e0149b83156039ea8dd39ead15720cc4bd21aed6",
+     "manifest_sha": "a1646cc8750a27a1640b2424e0149b83156039ea8dd39ead15720cc4bd21aed6",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q69_T7_BBN.json": {
+     "disk_sha": "e7617a750bea541128a84160de571ae7ad35ae3679de9ded7616943a985df3f4",
+     "manifest_sha": "e7617a750bea541128a84160de571ae7ad35ae3679de9ded7616943a985df3f4",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q69_T8_DELTAN.json": {
+     "disk_sha": "1210b7bc1138d8d96d29bd04f70747c5fbb0b001a060eb2adcd250d95d1265c8",
+     "manifest_sha": "1210b7bc1138d8d96d29bd04f70747c5fbb0b001a060eb2adcd250d95d1265c8",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q69_T9_TEST_INVENTORY.json": {
+     "disk_sha": "fc583620cc7f957dac804f059e55a00344e73e0ebf945469b6164a34d15f760f",
+     "manifest_sha": "fc583620cc7f957dac804f059e55a00344e73e0ebf945469b6164a34d15f760f",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q69_EXECUTIVE_REPORT.md": {
+     "disk_sha": "07703a59d9a69aebd6dd3739e3b68e92dba67ad0bb411ddcb2d079a83def650a",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q69_MS_IC_REPORT.md": {
+     "disk_sha": "083a38a27210d4981af93e4812c5845f4d0cc2d6d66aa79538f49f789a56379c",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q69_NORMALIZATION_REPORT.md": {
+     "disk_sha": "f277f2c6df4cffe0444b12aa3c8b7ba3773e096e247645fea719762fdf744e6e",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q69_PHASESPACE_REPORT.md": {
+     "disk_sha": "c440c33258a82841d00883d7f9078dc5b1fd8cfadf42f3f187990b382722815e",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q69_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "21ba62041ab57beabd5a2ebe4aaef601f90d5098ecd84535fc32d3778a0a47f0",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q69_QUANTUM_CW_REPORT.md": {
+     "disk_sha": "c214d06c381d945f30e892783fc7acaa20a50e066abb4b3a7ec502e14a866802",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q69_REHEATING_BBN_DELTAN_REPORT.md": {
+     "disk_sha": "d9c1d2319eb359d29c7666b1bcd70b97bc5e8dd435a1b494d52affadce656f9c",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q69_TEST_RESULTS.json": {
+     "disk_sha": "db411b61700518214ca08bdad09e28727a839d71a551d78ab6fb314b6bfdb823",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "README.md": {
+     "disk_sha": "496cc461e6d18d0210057b11e65f04a7fdf37f95c91b4a6c7d42502ad2398b81",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/ptum_q69_engine.py": {
+     "disk_sha": "8e88c0c4fe0445c96fd20119b995092042291888c9b8f82edefa5d17346c5ba7",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q69_CHECKS.json": {
+     "disk_sha": "d8717f0b661291df4de5359a17e7446d6a9e134c1404acaad96ed7acfa2d08de",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q69_T0_PROVENANCE.json": {
+     "disk_sha": "a7da21747d71d9ce58eae51a152ab2d93760c0e5445e4ddbf4d9900f168cf089",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q69_T1_T2_NORMALIZATION_PHASESPACE.json": {
+     "disk_sha": "5b17869753e6d8793a031307e0c4d20e2e1c62c7c0b0dcf40c3835a19bd496bd",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q69_T3_MS_IC.json": {
+     "disk_sha": "d9680d2892dde555b0f750b6671d12bcd3b00f488f2e59196f2c9ccb66f5cfe7",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q69_T4_TRANSFER.json": {
+     "disk_sha": "ce8b9bd0dc31b2f31286d14c42f6f4eccfbc9eccbba6faf1c7399b2007e174c2",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q69_T5_QUANTUM.json": {
+     "disk_sha": "7aabdf6da19b77b54ab4af6dba889beb5b04dcc5f39aef202dcac1778fe298a2",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q69_T6_CW.json": {
+     "disk_sha": "a1646cc8750a27a1640b2424e0149b83156039ea8dd39ead15720cc4bd21aed6",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q69_T7_BBN.json": {
+     "disk_sha": "e7617a750bea541128a84160de571ae7ad35ae3679de9ded7616943a985df3f4",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q69_T8_DELTAN.json": {
+     "disk_sha": "1210b7bc1138d8d96d29bd04f70747c5fbb0b001a060eb2adcd250d95d1265c8",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q69_T9_TEST_INVENTORY.json": {
+     "disk_sha": "fc583620cc7f957dac804f059e55a00344e73e0ebf945469b6164a34d15f760f",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    }
+   },
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.7.38_q69_q68_forensic_normalization_reaudit/Q69_SHA256SUMS",
+   "manifest_sha256": "9db6e8924b07c3706562cceeae32d283be4c7e5b235b34fd03c191338ff78484",
+   "n_declared": 21
+  },
+  "Q70": {
+   "counts": {
+    "EXTRA_NOT_IN_MANIFEST": 19,
+    "ORIGINAL_BYTE_IDENTICAL": 19
+   },
+   "exists": true,
+   "files": {
+    "./Q70_CHAIN_MATRIX.json": {
+     "disk_sha": "48e70e3bc68219953bb630d5509e2f0e45e0e1a2dcdbe3dfc363b0c2346ed482",
+     "manifest_sha": "48e70e3bc68219953bb630d5509e2f0e45e0e1a2dcdbe3dfc363b0c2346ed482",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q70_ERROR_GAP_REGISTER.json": {
+     "disk_sha": "34a8e25c1210802663951d919cf8ec18757b8b631f005738bb190d94b065aec6",
+     "manifest_sha": "34a8e25c1210802663951d919cf8ec18757b8b631f005738bb190d94b065aec6",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q70_EXECUTIVE_REPORT.md": {
+     "disk_sha": "58f9bb02874369123a8499d9e374424c06838469c3c4e55cdca19ca3eddfe9b1",
+     "manifest_sha": "58f9bb02874369123a8499d9e374424c06838469c3c4e55cdca19ca3eddfe9b1",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q70_FRIEDMANN_PHASESPACE_REPORT.md": {
+     "disk_sha": "e91d9bff72f616212a267f192a665792807cecd721ac20bf0a87b83b012793e8",
+     "manifest_sha": "e91d9bff72f616212a267f192a665792807cecd721ac20bf0a87b83b012793e8",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q70_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "218e6344951c83047bcffdd76a5717886b583a35cd3ba8e3a3f753261fa92452",
+     "manifest_sha": "218e6344951c83047bcffdd76a5717886b583a35cd3ba8e3a3f753261fa92452",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q70_QUANTUM_MODES_REPORT.md": {
+     "disk_sha": "19f6a3c85ae20b249daed216032eced7ffdeda942c16d85bbb464d18eb50d24e",
+     "manifest_sha": "19f6a3c85ae20b249daed216032eced7ffdeda942c16d85bbb464d18eb50d24e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q70_REHEATING_BBN_REPORT.md": {
+     "disk_sha": "8b8cce5f0f6d76ac905e9c261c0608be30c6c392944a15a79bfa9ff11db7eb08",
+     "manifest_sha": "8b8cce5f0f6d76ac905e9c261c0608be30c6c392944a15a79bfa9ff11db7eb08",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q70_TEST_RESULTS.json": {
+     "disk_sha": "4fa4e934052e55c2304a85aa2ebc1b9cef3bd1ea3d5cecc5167a331e22c99f35",
+     "manifest_sha": "4fa4e934052e55c2304a85aa2ebc1b9cef3bd1ea3d5cecc5167a331e22c99f35",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./README.md": {
+     "disk_sha": "fac7b37fbed7247f2ba708c79b9e36999cc13f76a150891dae601da790072d01",
+     "manifest_sha": "fac7b37fbed7247f2ba708c79b9e36999cc13f76a150891dae601da790072d01",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q70_engine.py": {
+     "disk_sha": "0ae0025d9a57e7dd558134200e783eb99dd05f9964dd196f8d2452c998119cfb",
+     "manifest_sha": "0ae0025d9a57e7dd558134200e783eb99dd05f9964dd196f8d2452c998119cfb",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q70_CHECKS.json": {
+     "disk_sha": "199226e4aefb0b16364902ad66fe44f2dbc24cb12fd54b87665a5ecc7dbeab7f",
+     "manifest_sha": "199226e4aefb0b16364902ad66fe44f2dbc24cb12fd54b87665a5ecc7dbeab7f",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q70_T0_PROVENANCE.json": {
+     "disk_sha": "1ba24bc9102d3f6165b3f34caf50d9ba06aa21d99e5bc35d4c504d1ee80d7521",
+     "manifest_sha": "1ba24bc9102d3f6165b3f34caf50d9ba06aa21d99e5bc35d4c504d1ee80d7521",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q70_T1_FRIEDMANN.json": {
+     "disk_sha": "11062b759ed8cacb002eec1986de758e1a86a8f93bf031c39e5ea14fd49dd1d5",
+     "manifest_sha": "11062b759ed8cacb002eec1986de758e1a86a8f93bf031c39e5ea14fd49dd1d5",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q70_T2_NORMALIZATION.json": {
+     "disk_sha": "4f18e3cf887dac70fbdac71b61dde38f8df1e9b2f753a31c20934b19af151512",
+     "manifest_sha": "4f18e3cf887dac70fbdac71b61dde38f8df1e9b2f753a31c20934b19af151512",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q70_T3_MODES.json": {
+     "disk_sha": "ee1f7b3515d4e06043c5c9e5dac6167300e9f516dccdc50ee2f7bde92b02c0e4",
+     "manifest_sha": "ee1f7b3515d4e06043c5c9e5dac6167300e9f516dccdc50ee2f7bde92b02c0e4",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q70_T4_PHASESPACE.json": {
+     "disk_sha": "40587a89cd581d9fe9337a725a42dab54b205e5bffc82d85eb301cf3837d77bf",
+     "manifest_sha": "40587a89cd581d9fe9337a725a42dab54b205e5bffc82d85eb301cf3837d77bf",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q70_T5_REHEATING.json": {
+     "disk_sha": "97b04f294065873849035d08c9894e806d3be68cf7c0c5ac17fbe119647f3372",
+     "manifest_sha": "97b04f294065873849035d08c9894e806d3be68cf7c0c5ac17fbe119647f3372",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q70_T6_BBN.json": {
+     "disk_sha": "fbdce1a3c1e317b50313cf4aec03ead09fb1d9b400dcd5299a899252dc80a5b1",
+     "manifest_sha": "fbdce1a3c1e317b50313cf4aec03ead09fb1d9b400dcd5299a899252dc80a5b1",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q70_T7_INVENTORY.json": {
+     "disk_sha": "62c116baa9c0638a13ce308201ee264ceadf9533b5fbe9d2feb0be7fda04f0d7",
+     "manifest_sha": "62c116baa9c0638a13ce308201ee264ceadf9533b5fbe9d2feb0be7fda04f0d7",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q70_CHAIN_MATRIX.json": {
+     "disk_sha": "48e70e3bc68219953bb630d5509e2f0e45e0e1a2dcdbe3dfc363b0c2346ed482",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q70_ERROR_GAP_REGISTER.json": {
+     "disk_sha": "34a8e25c1210802663951d919cf8ec18757b8b631f005738bb190d94b065aec6",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q70_EXECUTIVE_REPORT.md": {
+     "disk_sha": "58f9bb02874369123a8499d9e374424c06838469c3c4e55cdca19ca3eddfe9b1",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q70_FRIEDMANN_PHASESPACE_REPORT.md": {
+     "disk_sha": "e91d9bff72f616212a267f192a665792807cecd721ac20bf0a87b83b012793e8",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q70_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "218e6344951c83047bcffdd76a5717886b583a35cd3ba8e3a3f753261fa92452",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q70_QUANTUM_MODES_REPORT.md": {
+     "disk_sha": "19f6a3c85ae20b249daed216032eced7ffdeda942c16d85bbb464d18eb50d24e",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q70_REHEATING_BBN_REPORT.md": {
+     "disk_sha": "8b8cce5f0f6d76ac905e9c261c0608be30c6c392944a15a79bfa9ff11db7eb08",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q70_TEST_RESULTS.json": {
+     "disk_sha": "4fa4e934052e55c2304a85aa2ebc1b9cef3bd1ea3d5cecc5167a331e22c99f35",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "README.md": {
+     "disk_sha": "fac7b37fbed7247f2ba708c79b9e36999cc13f76a150891dae601da790072d01",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/ptum_q70_engine.py": {
+     "disk_sha": "0ae0025d9a57e7dd558134200e783eb99dd05f9964dd196f8d2452c998119cfb",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q70_CHECKS.json": {
+     "disk_sha": "199226e4aefb0b16364902ad66fe44f2dbc24cb12fd54b87665a5ecc7dbeab7f",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q70_T0_PROVENANCE.json": {
+     "disk_sha": "1ba24bc9102d3f6165b3f34caf50d9ba06aa21d99e5bc35d4c504d1ee80d7521",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q70_T1_FRIEDMANN.json": {
+     "disk_sha": "11062b759ed8cacb002eec1986de758e1a86a8f93bf031c39e5ea14fd49dd1d5",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q70_T2_NORMALIZATION.json": {
+     "disk_sha": "4f18e3cf887dac70fbdac71b61dde38f8df1e9b2f753a31c20934b19af151512",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q70_T3_MODES.json": {
+     "disk_sha": "ee1f7b3515d4e06043c5c9e5dac6167300e9f516dccdc50ee2f7bde92b02c0e4",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q70_T4_PHASESPACE.json": {
+     "disk_sha": "40587a89cd581d9fe9337a725a42dab54b205e5bffc82d85eb301cf3837d77bf",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q70_T5_REHEATING.json": {
+     "disk_sha": "97b04f294065873849035d08c9894e806d3be68cf7c0c5ac17fbe119647f3372",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q70_T6_BBN.json": {
+     "disk_sha": "fbdce1a3c1e317b50313cf4aec03ead09fb1d9b400dcd5299a899252dc80a5b1",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q70_T7_INVENTORY.json": {
+     "disk_sha": "62c116baa9c0638a13ce308201ee264ceadf9533b5fbe9d2feb0be7fda04f0d7",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    }
+   },
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.7.39_q70_friedmann_mode_reheating_consistency/Q70_SHA256SUMS",
+   "manifest_sha256": "0e313e2470e57537decad4ee068876b3d3138787310d4f81966eb7b9afbc3db5",
+   "n_declared": 19
+  },
+  "Q71": {
+   "counts": {
+    "EXTRA_NOT_IN_MANIFEST": 16,
+    "ORIGINAL_BYTE_IDENTICAL": 16
+   },
+   "exists": true,
+   "files": {
+    "./Q71_CHAIN_MATRIX.json": {
+     "disk_sha": "e87a71700a7a23817a4e11883fd51bf627ac9b0b163dfb6b2503f266d92e3036",
+     "manifest_sha": "e87a71700a7a23817a4e11883fd51bf627ac9b0b163dfb6b2503f266d92e3036",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q71_CHANNELS_REHEATING_REPORT.md": {
+     "disk_sha": "8cafdb0c27c069bce2c68183e44125ce6039611c02af4c88e45c4766223b68fa",
+     "manifest_sha": "8cafdb0c27c069bce2c68183e44125ce6039611c02af4c88e45c4766223b68fa",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q71_ERROR_GAP_REGISTER.json": {
+     "disk_sha": "48918362d55b1778327a22b7195efcaad45ff9856a48d95d5d6b677ea5c8eef5",
+     "manifest_sha": "48918362d55b1778327a22b7195efcaad45ff9856a48d95d5d6b677ea5c8eef5",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q71_EXECUTIVE_REPORT.md": {
+     "disk_sha": "877c80196a6cb4aab3b78a44b90c647c7dd001a9fb52ce97a88035c962e74d63",
+     "manifest_sha": "877c80196a6cb4aab3b78a44b90c647c7dd001a9fb52ce97a88035c962e74d63",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q71_MODES_REPORT.md": {
+     "disk_sha": "d78754347194f056870a899c91ea172f3c62f05b7cc32a89fd254f4144c7afa7",
+     "manifest_sha": "d78754347194f056870a899c91ea172f3c62f05b7cc32a89fd254f4144c7afa7",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q71_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "1e23bad665fca4b5894ec849c00e24058ef60127e690805800c82211ae898547",
+     "manifest_sha": "1e23bad665fca4b5894ec849c00e24058ef60127e690805800c82211ae898547",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q71_TEST_RESULTS.json": {
+     "disk_sha": "d2a59033ad5f151b011312a05a93735cde1153a08ef847d84a51d9f7da5d9b02",
+     "manifest_sha": "d2a59033ad5f151b011312a05a93735cde1153a08ef847d84a51d9f7da5d9b02",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./README.md": {
+     "disk_sha": "6631c3fb044c8153ccb20e36c076c98338c85aed0227b301f21e9fedd353d55a",
+     "manifest_sha": "6631c3fb044c8153ccb20e36c076c98338c85aed0227b301f21e9fedd353d55a",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q71_engine.py": {
+     "disk_sha": "3261d80444320cfa62f4f10f324dc880efcbd4654a1581ffa1756a6ed6475ee8",
+     "manifest_sha": "3261d80444320cfa62f4f10f324dc880efcbd4654a1581ffa1756a6ed6475ee8",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q71_CHECKS.json": {
+     "disk_sha": "f1d4f4e5735447968dff73d7d36f79b8ae59a48e9bca3229a9c2b15f83082cfa",
+     "manifest_sha": "f1d4f4e5735447968dff73d7d36f79b8ae59a48e9bca3229a9c2b15f83082cfa",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q71_T0_PROVENANCE.json": {
+     "disk_sha": "a3254380e8d79c0383b921ccb9b803ac3f76f526fab3a56ab4562c5de8de379b",
+     "manifest_sha": "a3254380e8d79c0383b921ccb9b803ac3f76f526fab3a56ab4562c5de8de379b",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q71_T1_VARIABLE.json": {
+     "disk_sha": "34d07a2c15a8d9eebe9709f0f9f9c75ee609bfecdfe0c287bbf5ba4d65857f91",
+     "manifest_sha": "34d07a2c15a8d9eebe9709f0f9f9c75ee609bfecdfe0c287bbf5ba4d65857f91",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q71_T2_MODES.json": {
+     "disk_sha": "1a5660576fc8467993fca74a5614efcf39950f9a2e8d1f81117d757d3e0c304d",
+     "manifest_sha": "1a5660576fc8467993fca74a5614efcf39950f9a2e8d1f81117d757d3e0c304d",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q71_T5_CHANNELS.json": {
+     "disk_sha": "b5f9b629541a4293148fe8200ce89965d20b85f2709a91190d479c7931e182f6",
+     "manifest_sha": "b5f9b629541a4293148fe8200ce89965d20b85f2709a91190d479c7931e182f6",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q71_T6_BENCHMARKS.json": {
+     "disk_sha": "1ca0f8d4cf75828d20941480d8bd6323bf4f8f738bf68c4277332ed4d274c216",
+     "manifest_sha": "1ca0f8d4cf75828d20941480d8bd6323bf4f8f738bf68c4277332ed4d274c216",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q71_T7_THERMAL.json": {
+     "disk_sha": "3186cd355fab9be7c2fbda41a61d2d0ea216b00201636b8208751500df81162b",
+     "manifest_sha": "3186cd355fab9be7c2fbda41a61d2d0ea216b00201636b8208751500df81162b",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q71_CHAIN_MATRIX.json": {
+     "disk_sha": "e87a71700a7a23817a4e11883fd51bf627ac9b0b163dfb6b2503f266d92e3036",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q71_CHANNELS_REHEATING_REPORT.md": {
+     "disk_sha": "8cafdb0c27c069bce2c68183e44125ce6039611c02af4c88e45c4766223b68fa",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q71_ERROR_GAP_REGISTER.json": {
+     "disk_sha": "48918362d55b1778327a22b7195efcaad45ff9856a48d95d5d6b677ea5c8eef5",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q71_EXECUTIVE_REPORT.md": {
+     "disk_sha": "877c80196a6cb4aab3b78a44b90c647c7dd001a9fb52ce97a88035c962e74d63",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q71_MODES_REPORT.md": {
+     "disk_sha": "d78754347194f056870a899c91ea172f3c62f05b7cc32a89fd254f4144c7afa7",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q71_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "1e23bad665fca4b5894ec849c00e24058ef60127e690805800c82211ae898547",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q71_TEST_RESULTS.json": {
+     "disk_sha": "d2a59033ad5f151b011312a05a93735cde1153a08ef847d84a51d9f7da5d9b02",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "README.md": {
+     "disk_sha": "6631c3fb044c8153ccb20e36c076c98338c85aed0227b301f21e9fedd353d55a",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/ptum_q71_engine.py": {
+     "disk_sha": "3261d80444320cfa62f4f10f324dc880efcbd4654a1581ffa1756a6ed6475ee8",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q71_CHECKS.json": {
+     "disk_sha": "f1d4f4e5735447968dff73d7d36f79b8ae59a48e9bca3229a9c2b15f83082cfa",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q71_T0_PROVENANCE.json": {
+     "disk_sha": "a3254380e8d79c0383b921ccb9b803ac3f76f526fab3a56ab4562c5de8de379b",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q71_T1_VARIABLE.json": {
+     "disk_sha": "34d07a2c15a8d9eebe9709f0f9f9c75ee609bfecdfe0c287bbf5ba4d65857f91",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q71_T2_MODES.json": {
+     "disk_sha": "1a5660576fc8467993fca74a5614efcf39950f9a2e8d1f81117d757d3e0c304d",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q71_T5_CHANNELS.json": {
+     "disk_sha": "b5f9b629541a4293148fe8200ce89965d20b85f2709a91190d479c7931e182f6",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q71_T6_BENCHMARKS.json": {
+     "disk_sha": "1ca0f8d4cf75828d20941480d8bd6323bf4f8f738bf68c4277332ed4d274c216",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q71_T7_THERMAL.json": {
+     "disk_sha": "3186cd355fab9be7c2fbda41a61d2d0ea216b00201636b8208751500df81162b",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    }
+   },
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.7.40_q71_physical_mode_reheating_channel_reaudit/Q71_SHA256SUMS",
+   "manifest_sha256": "d9aeb8686d37baa7e7ac10551b6c4fb208e667f374f4a417f7d82309b88b29c7",
+   "n_declared": 16
+  },
+  "Q72": {
+   "counts": {
+    "EXTRA_NOT_IN_MANIFEST": 24,
+    "ORIGINAL_BYTE_IDENTICAL": 24
+   },
+   "exists": true,
+   "files": {
+    "./Q72_CHAIN_MATRIX.json": {
+     "disk_sha": "9250ba67c267e28e8594239098843c7ce09f3df913cf1704140c7dc851a83d69",
+     "manifest_sha": "9250ba67c267e28e8594239098843c7ce09f3df913cf1704140c7dc851a83d69",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q72_CHANNELS_EW_EFT_THERMAL_REPORT.md": {
+     "disk_sha": "f64ce94f8e0360555705a648b337ded0d633330f54e9e9c384cdde0b64920d48",
+     "manifest_sha": "f64ce94f8e0360555705a648b337ded0d633330f54e9e9c384cdde0b64920d48",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q72_ERROR_GAP_REGISTER.json": {
+     "disk_sha": "485e26199f1b63844d86827295e5734f6c7573b2b1d41c3a167c7cffe085fb6f",
+     "manifest_sha": "485e26199f1b63844d86827295e5734f6c7573b2b1d41c3a167c7cffe085fb6f",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q72_EXECUTIVE_REPORT.md": {
+     "disk_sha": "0bd51c3f2dfeffde7cb3e32bd147ccf3d56ffe2f8f43bee9e2a47fe7ba54c9f3",
+     "manifest_sha": "0bd51c3f2dfeffde7cb3e32bd147ccf3d56ffe2f8f43bee9e2a47fe7ba54c9f3",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q72_MODES_REPORT.md": {
+     "disk_sha": "53bb79aab13631be77595fc0e74d4dd73c6b456419a059382d5ee776378cc9f6",
+     "manifest_sha": "53bb79aab13631be77595fc0e74d4dd73c6b456419a059382d5ee776378cc9f6",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q72_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "a03c65f8ccc611a432169e04f637c23e436bb28cc62f489958b2bd2c9eb95a19",
+     "manifest_sha": "a03c65f8ccc611a432169e04f637c23e436bb28cc62f489958b2bd2c9eb95a19",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q72_TEST_RESULTS.json": {
+     "disk_sha": "7c09a2028c76477f4a147c418e0b02f0510b90500f4b139481a2f71b58cacffa",
+     "manifest_sha": "7c09a2028c76477f4a147c418e0b02f0510b90500f4b139481a2f71b58cacffa",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q72_VARIANCE_REPORT.md": {
+     "disk_sha": "1980cdece8e8a51e9cdff07dd8890eb133c8f75bf41e1506465f3b7daa88ccaf",
+     "manifest_sha": "1980cdece8e8a51e9cdff07dd8890eb133c8f75bf41e1506465f3b7daa88ccaf",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q72_WRONSKIAN_REPORT.md": {
+     "disk_sha": "dac1875449799a49dee46030d88c05896116faf42c036ca644144b9e26466b7c",
+     "manifest_sha": "dac1875449799a49dee46030d88c05896116faf42c036ca644144b9e26466b7c",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./README.md": {
+     "disk_sha": "4c599f01b82fcfa15d9991bd17e5d9854da546bb14723370f43e3886a2faf226",
+     "manifest_sha": "4c599f01b82fcfa15d9991bd17e5d9854da546bb14723370f43e3886a2faf226",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q72_engine.py": {
+     "disk_sha": "e445c64bd83a1ae46265a6bc9c48eaa1535e35b5f904416f3d7880f3b7e339a8",
+     "manifest_sha": "e445c64bd83a1ae46265a6bc9c48eaa1535e35b5f904416f3d7880f3b7e339a8",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_CHECKS.json": {
+     "disk_sha": "5e58a9a4fc4deeeb4383ac489ca0b442794813f46d07348ce11d22296c4068e2",
+     "manifest_sha": "5e58a9a4fc4deeeb4383ac489ca0b442794813f46d07348ce11d22296c4068e2",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_T0_PROVENANCE.json": {
+     "disk_sha": "b818a054f5ed7862c54e385768aa61d8ecf0673fbfe602a4b020ee018cc37c4f",
+     "manifest_sha": "b818a054f5ed7862c54e385768aa61d8ecf0673fbfe602a4b020ee018cc37c4f",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_T1_BACKGROUND.json": {
+     "disk_sha": "4f8b56019cded97fdab7f03bb48173e29d813f14d6279c599fbca3dc1a7d3756",
+     "manifest_sha": "4f8b56019cded97fdab7f03bb48173e29d813f14d6279c599fbca3dc1a7d3756",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_T2_AUDIT.json": {
+     "disk_sha": "ad28ea5644a9bdfa4f14a58221163062ed5bb33c0303b773ff03f99377cb8b0e",
+     "manifest_sha": "ad28ea5644a9bdfa4f14a58221163062ed5bb33c0303b773ff03f99377cb8b0e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_T2_Q0SCAN.json": {
+     "disk_sha": "0508a611c5667f3c7f5cdfa0f15d8735818ee59be4a0e0911a416f8279754f3d",
+     "manifest_sha": "0508a611c5667f3c7f5cdfa0f15d8735818ee59be4a0e0911a416f8279754f3d",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_T2_SYMBOLIC.json": {
+     "disk_sha": "a17605765127170a55a2214a588eec2a2a366557473537366660567e0f98cc7e",
+     "manifest_sha": "a17605765127170a55a2214a588eec2a2a366557473537366660567e0f98cc7e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_T3_DOUBLE.json": {
+     "disk_sha": "972b719dcaf994dc4f178b341b26bbac32c03b7ce253052f23b398ca89543c6d",
+     "manifest_sha": "972b719dcaf994dc4f178b341b26bbac32c03b7ce253052f23b398ca89543c6d",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_T3_MPMATH.json": {
+     "disk_sha": "ce7c2f74d59ebe93dce77113d046224709c477983d497f9386223f3b55c94bc6",
+     "manifest_sha": "ce7c2f74d59ebe93dce77113d046224709c477983d497f9386223f3b55c94bc6",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_T4_VARIANCE.json": {
+     "disk_sha": "5da27150f06f1ec65ff9df8122924a3c02ca2b17ec88dbc60001c589b977a1bf",
+     "manifest_sha": "5da27150f06f1ec65ff9df8122924a3c02ca2b17ec88dbc60001c589b977a1bf",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_T5_NK.json": {
+     "disk_sha": "8b6d9b879f442740fa6d65d3d06c96c926600c20ac5fded2e540b16d4911788c",
+     "manifest_sha": "8b6d9b879f442740fa6d65d3d06c96c926600c20ac5fded2e540b16d4911788c",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_T6_CHANNELS.json": {
+     "disk_sha": "c450cfb52766aa03d4fd897d5f7a8b634665d827368298c7bc9734f76f3e0635",
+     "manifest_sha": "c450cfb52766aa03d4fd897d5f7a8b634665d827368298c7bc9734f76f3e0635",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_T7_EW_YUKAWA_EFT.json": {
+     "disk_sha": "7e62d09679e37f1e3c8b6e5b77f0ca652c5cc6e92d97e990e66843b0418acc43",
+     "manifest_sha": "7e62d09679e37f1e3c8b6e5b77f0ca652c5cc6e92d97e990e66843b0418acc43",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q72_T8_THERMAL.json": {
+     "disk_sha": "1af1572ba4c0b55ecae221cfa0f95fb2cb013de8876874c1afd107e208d1768f",
+     "manifest_sha": "1af1572ba4c0b55ecae221cfa0f95fb2cb013de8876874c1afd107e208d1768f",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q72_CHAIN_MATRIX.json": {
+     "disk_sha": "9250ba67c267e28e8594239098843c7ce09f3df913cf1704140c7dc851a83d69",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q72_CHANNELS_EW_EFT_THERMAL_REPORT.md": {
+     "disk_sha": "f64ce94f8e0360555705a648b337ded0d633330f54e9e9c384cdde0b64920d48",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q72_ERROR_GAP_REGISTER.json": {
+     "disk_sha": "485e26199f1b63844d86827295e5734f6c7573b2b1d41c3a167c7cffe085fb6f",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q72_EXECUTIVE_REPORT.md": {
+     "disk_sha": "0bd51c3f2dfeffde7cb3e32bd147ccf3d56ffe2f8f43bee9e2a47fe7ba54c9f3",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q72_MODES_REPORT.md": {
+     "disk_sha": "53bb79aab13631be77595fc0e74d4dd73c6b456419a059382d5ee776378cc9f6",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q72_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "a03c65f8ccc611a432169e04f637c23e436bb28cc62f489958b2bd2c9eb95a19",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q72_TEST_RESULTS.json": {
+     "disk_sha": "7c09a2028c76477f4a147c418e0b02f0510b90500f4b139481a2f71b58cacffa",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q72_VARIANCE_REPORT.md": {
+     "disk_sha": "1980cdece8e8a51e9cdff07dd8890eb133c8f75bf41e1506465f3b7daa88ccaf",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q72_WRONSKIAN_REPORT.md": {
+     "disk_sha": "dac1875449799a49dee46030d88c05896116faf42c036ca644144b9e26466b7c",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "README.md": {
+     "disk_sha": "4c599f01b82fcfa15d9991bd17e5d9854da546bb14723370f43e3886a2faf226",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/ptum_q72_engine.py": {
+     "disk_sha": "e445c64bd83a1ae46265a6bc9c48eaa1535e35b5f904416f3d7880f3b7e339a8",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_CHECKS.json": {
+     "disk_sha": "5e58a9a4fc4deeeb4383ac489ca0b442794813f46d07348ce11d22296c4068e2",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_T0_PROVENANCE.json": {
+     "disk_sha": "b818a054f5ed7862c54e385768aa61d8ecf0673fbfe602a4b020ee018cc37c4f",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_T1_BACKGROUND.json": {
+     "disk_sha": "4f8b56019cded97fdab7f03bb48173e29d813f14d6279c599fbca3dc1a7d3756",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_T2_AUDIT.json": {
+     "disk_sha": "ad28ea5644a9bdfa4f14a58221163062ed5bb33c0303b773ff03f99377cb8b0e",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_T2_Q0SCAN.json": {
+     "disk_sha": "0508a611c5667f3c7f5cdfa0f15d8735818ee59be4a0e0911a416f8279754f3d",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_T2_SYMBOLIC.json": {
+     "disk_sha": "a17605765127170a55a2214a588eec2a2a366557473537366660567e0f98cc7e",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_T3_DOUBLE.json": {
+     "disk_sha": "972b719dcaf994dc4f178b341b26bbac32c03b7ce253052f23b398ca89543c6d",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_T3_MPMATH.json": {
+     "disk_sha": "ce7c2f74d59ebe93dce77113d046224709c477983d497f9386223f3b55c94bc6",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_T4_VARIANCE.json": {
+     "disk_sha": "5da27150f06f1ec65ff9df8122924a3c02ca2b17ec88dbc60001c589b977a1bf",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_T5_NK.json": {
+     "disk_sha": "8b6d9b879f442740fa6d65d3d06c96c926600c20ac5fded2e540b16d4911788c",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_T6_CHANNELS.json": {
+     "disk_sha": "c450cfb52766aa03d4fd897d5f7a8b634665d827368298c7bc9734f76f3e0635",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_T7_EW_YUKAWA_EFT.json": {
+     "disk_sha": "7e62d09679e37f1e3c8b6e5b77f0ca652c5cc6e92d97e990e66843b0418acc43",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "evidence/Q72_T8_THERMAL.json": {
+     "disk_sha": "1af1572ba4c0b55ecae221cfa0f95fb2cb013de8876874c1afd107e208d1768f",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    }
+   },
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.7.41_q72_independent_mode_variance_ew_eft_closure/Q72_SHA256SUMS",
+   "manifest_sha256": "2cff8cb63b8aa4862bca74d81a9f4fd69ee1daa6c546a12726d418543f0374eb",
+   "n_declared": 24
+  },
+  "Q73": {
+   "counts": {
+    "EXTRA_NOT_IN_MANIFEST": 15,
+    "MISSING": 16,
+    "ORIGINAL_BYTE_IDENTICAL": 15
+   },
+   "exists": true,
+   "files": {
+    "./Q73_BACKREACTION_REPORT.md": {
+     "disk_sha": "697e73ce320368b772fbb1518d13f3c70e9f0bd8f56554594cc5eedf0867dd45",
+     "manifest_sha": "697e73ce320368b772fbb1518d13f3c70e9f0bd8f56554594cc5eedf0867dd45",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_CHAIN_MATRIX.json": {
+     "disk_sha": null,
+     "manifest_sha": "7c3a0f54fda30d1654b9e145f0861b7cce32b5502c21ae47b225d7b52f5e36a6",
+     "state": "MISSING"
+    },
+    "./Q73_ELECTROWEAK_REPORT.md": {
+     "disk_sha": "ebb2547894b25c3ce12c26ca0b589f64133bb5ae3f73172a69302278e4d932c3",
+     "manifest_sha": "ebb2547894b25c3ce12c26ca0b589f64133bb5ae3f73172a69302278e4d932c3",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_ERROR_GAP_REGISTER.json": {
+     "disk_sha": null,
+     "manifest_sha": "fb0c5968b4c954624d7e9ebe1acec4936c73350b49d3fb9a19ffea977db8ff1c",
+     "state": "MISSING"
+    },
+    "./Q73_EXECUTIVE_REPORT.md": {
+     "disk_sha": "08e755f974ffbecc917c210d102e0998c596b59fe70ef41923fe6d6e62f8265b",
+     "manifest_sha": "08e755f974ffbecc917c210d102e0998c596b59fe70ef41923fe6d6e62f8265b",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_LITERATURE_REVIEW.md": {
+     "disk_sha": "32eee56d368c724037aa17f3bbd34156165d439439fca510911f9716b0e7fa9e",
+     "manifest_sha": "32eee56d368c724037aa17f3bbd34156165d439439fca510911f9716b0e7fa9e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_OBSERVABLES_REPORT.md": {
+     "disk_sha": "d013ec8fd8c9aa92899915624e0aa4221b46059f5a01ea7584f233a7d8f91a23",
+     "manifest_sha": "d013ec8fd8c9aa92899915624e0aa4221b46059f5a01ea7584f233a7d8f91a23",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_ORIGINALITY_MATRIX.json": {
+     "disk_sha": null,
+     "manifest_sha": "60fdf283c80c0ef9af9a4c05c291d50b79996f9cb805909380a772087f3ac13d",
+     "state": "MISSING"
+    },
+    "./Q73_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "5bc070ecf7db06c9a52727309c241d57d713d9da3e0fa6a9325e5f141be4eb0a",
+     "manifest_sha": "5bc070ecf7db06c9a52727309c241d57d713d9da3e0fa6a9325e5f141be4eb0a",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_RENORMALIZATION_REPORT.md": {
+     "disk_sha": "d9bde713a9ca5a69c0e4507e99b08c69033de8cffd0ba521d254585cfe5dab7a",
+     "manifest_sha": "d9bde713a9ca5a69c0e4507e99b08c69033de8cffd0ba521d254585cfe5dab7a",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_RENORM_VARIANCE_REPORT.md": {
+     "disk_sha": "93f7ba5cd4268adadb790de26f2d19e933d4d29222ed843e2bd4f26299125ffc",
+     "manifest_sha": "93f7ba5cd4268adadb790de26f2d19e933d4d29222ed843e2bd4f26299125ffc",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_STRESS_ENERGY_REPORT.md": {
+     "disk_sha": "7418bd95dc57e47d3be7ec5a2c06295149ec386601b34a8896546e271b3d9011",
+     "manifest_sha": "7418bd95dc57e47d3be7ec5a2c06295149ec386601b34a8896546e271b3d9011",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_TEST_RESULTS.json": {
+     "disk_sha": null,
+     "manifest_sha": "dd503f5de8a8f01400b259a555a701f8b0a13287d1de6e6280cd3f137fbecd7b",
+     "state": "MISSING"
+    },
+    "./Q73_THERMAL_HISTORY_REPORT.md": {
+     "disk_sha": "49e9db5520308debfa2aa89ddd92581c13ef7a0d3c0f352f529b90d2d4a3a3d1",
+     "manifest_sha": "49e9db5520308debfa2aa89ddd92581c13ef7a0d3c0f352f529b90d2d4a3a3d1",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./README.md": {
+     "disk_sha": "a3f7d6840ea7e4e4439630c9a633b28fc12b553ba76cffa65ee68838d362bca0",
+     "manifest_sha": "a3f7d6840ea7e4e4439630c9a633b28fc12b553ba76cffa65ee68838d362bca0",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q73_analytics.py": {
+     "disk_sha": "af3cf18ffd6d85bae63e49bddc463029a16d5803b85be474fa47a3fe8a4f4e1e",
+     "manifest_sha": "af3cf18ffd6d85bae63e49bddc463029a16d5803b85be474fa47a3fe8a4f4e1e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q73_engine.py": {
+     "disk_sha": "053d8688a58fb93c1874c2bbe1f97ebc2973681a572d6cff3b57a8dadb5115f6",
+     "manifest_sha": "053d8688a58fb93c1874c2bbe1f97ebc2973681a572d6cff3b57a8dadb5115f6",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/rebuild_lost_registers.py": {
+     "disk_sha": "85ff8cbd8f11709acd72580b50c459005c4ae8d0f45ca3209942acd83e4d5c2e",
+     "manifest_sha": "85ff8cbd8f11709acd72580b50c459005c4ae8d0f45ca3209942acd83e4d5c2e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q73_CHECKS.json": {
+     "disk_sha": null,
+     "manifest_sha": "fb1036ee62f5e8d1196be187fc8296be62b5a268d7ba665ff58afc8da19bda27",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T0_PROVENANCE.json": {
+     "disk_sha": null,
+     "manifest_sha": "e83e8902a4a00bc44e016a71d186f35edfbf1aab1372fbf7963c8aa885018329",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T1_BACKGROUND.json": {
+     "disk_sha": null,
+     "manifest_sha": "1b93089b403a7a959ba856958c434fb4088dc995232e17d8116d641b92a41002",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T2_RENORMALIZATION_SCHEME.json": {
+     "disk_sha": null,
+     "manifest_sha": "6f12c60f2b465b73835bc8ac8ec2f785afb7a890bd7fa3db4b902a6c5ce98986",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T3_BACKGROUND.json": {
+     "disk_sha": null,
+     "manifest_sha": "9b8e5e514fc2158f2f887588f92d7e6981d9152cf0f9cead4ced89f2adbfa17c",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T4A_MODE_GRID_META.json": {
+     "disk_sha": null,
+     "manifest_sha": "556d0a94c8042126137f48a44833baa458ad2a97627f5a95b67b397a4f81337e",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T4_RENORM_VARIANCE.json": {
+     "disk_sha": null,
+     "manifest_sha": "6c3f63c918124f049bc5844f7125ea454b3c9df72b540c98869aea21a860013d",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T5_STRESS_ENERGY.json": {
+     "disk_sha": null,
+     "manifest_sha": "106a3d84a697b7c3428a110253bc25f2eda7644c703d099c2b3d9cd5346d1e59",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T6_BACKREACTION.json": {
+     "disk_sha": null,
+     "manifest_sha": "1b6bc37be39bcc964feb32f1baa67b68b59702702d6fbfefb62088c09567af0f",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T7_ELECTROWEAK.json": {
+     "disk_sha": null,
+     "manifest_sha": "194f6816eb84f5dbb555153ba92930b361bc21fb1e2edab6b5d301377bde8d8d",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T8_THERMAL_HISTORY.json": {
+     "disk_sha": null,
+     "manifest_sha": "3dc0dba5f935d842db910d2bdd8b57d564a83a5ac40e626621ee8e2fe12f2369",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T9_ORIGINALITY.json": {
+     "disk_sha": null,
+     "manifest_sha": "37a10d19f0c7277fa6f4b3ab313403bfb8438fae758cf87abfcf10a09040759a",
+     "state": "MISSING"
+    },
+    "./tests/test_ptum_q73_independent_closure.py": {
+     "disk_sha": "6a6d59a9c7bf28e53d8ccb9e59c2b6650d06a9f5c996642a3f5aaa17cd75d3e4",
+     "manifest_sha": "6a6d59a9c7bf28e53d8ccb9e59c2b6650d06a9f5c996642a3f5aaa17cd75d3e4",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q73_BACKREACTION_REPORT.md": {
+     "disk_sha": "697e73ce320368b772fbb1518d13f3c70e9f0bd8f56554594cc5eedf0867dd45",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q73_ELECTROWEAK_REPORT.md": {
+     "disk_sha": "ebb2547894b25c3ce12c26ca0b589f64133bb5ae3f73172a69302278e4d932c3",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q73_EXECUTIVE_REPORT.md": {
+     "disk_sha": "08e755f974ffbecc917c210d102e0998c596b59fe70ef41923fe6d6e62f8265b",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q73_LITERATURE_REVIEW.md": {
+     "disk_sha": "32eee56d368c724037aa17f3bbd34156165d439439fca510911f9716b0e7fa9e",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q73_OBSERVABLES_REPORT.md": {
+     "disk_sha": "d013ec8fd8c9aa92899915624e0aa4221b46059f5a01ea7584f233a7d8f91a23",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q73_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "5bc070ecf7db06c9a52727309c241d57d713d9da3e0fa6a9325e5f141be4eb0a",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q73_RENORMALIZATION_REPORT.md": {
+     "disk_sha": "d9bde713a9ca5a69c0e4507e99b08c69033de8cffd0ba521d254585cfe5dab7a",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q73_RENORM_VARIANCE_REPORT.md": {
+     "disk_sha": "93f7ba5cd4268adadb790de26f2d19e933d4d29222ed843e2bd4f26299125ffc",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q73_STRESS_ENERGY_REPORT.md": {
+     "disk_sha": "7418bd95dc57e47d3be7ec5a2c06295149ec386601b34a8896546e271b3d9011",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q73_THERMAL_HISTORY_REPORT.md": {
+     "disk_sha": "49e9db5520308debfa2aa89ddd92581c13ef7a0d3c0f352f529b90d2d4a3a3d1",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "README.md": {
+     "disk_sha": "a3f7d6840ea7e4e4439630c9a633b28fc12b553ba76cffa65ee68838d362bca0",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/ptum_q73_analytics.py": {
+     "disk_sha": "af3cf18ffd6d85bae63e49bddc463029a16d5803b85be474fa47a3fe8a4f4e1e",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/ptum_q73_engine.py": {
+     "disk_sha": "053d8688a58fb93c1874c2bbe1f97ebc2973681a572d6cff3b57a8dadb5115f6",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/rebuild_lost_registers.py": {
+     "disk_sha": "85ff8cbd8f11709acd72580b50c459005c4ae8d0f45ca3209942acd83e4d5c2e",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "tests/test_ptum_q73_independent_closure.py": {
+     "disk_sha": "6a6d59a9c7bf28e53d8ccb9e59c2b6650d06a9f5c996642a3f5aaa17cd75d3e4",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    }
+   },
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.7.42_q73_quantum_backreaction_thermal_history_originality/SHA256SUMS",
+   "manifest_sha256": "9fe725942b1c062bc5a004c0b7668c08ad854ff0623e109807cdc71820f3548e",
+   "n_declared": 31
+  },
+  "Q74": {
+   "counts": {
+    "EXTRA_NOT_IN_MANIFEST": 12,
+    "MISSING": 15,
+    "ORIGINAL_BYTE_IDENTICAL": 12
+   },
+   "exists": true,
+   "files": {
+    "./Q74_ACTION_AUDIT.md": {
+     "disk_sha": "c1cd99187334d23d75782ec8b49382f86f73996e90d3184373d1d47590ed9923",
+     "manifest_sha": "c1cd99187334d23d75782ec8b49382f86f73996e90d3184373d1d47590ed9923",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_BACKREACTION_ANALYSIS.md": {
+     "disk_sha": "bc7d4a881ba35e49ec392c86a0dc770ffa181071d2cc776a6536e19096e86f15",
+     "manifest_sha": "bc7d4a881ba35e49ec392c86a0dc770ffa181071d2cc776a6536e19096e86f15",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_CHAIN_MATRIX.json": {
+     "disk_sha": null,
+     "manifest_sha": "5774d0919b5a26de1851589b9b7ab0cf8f200d698b89626de5bb962bcc07dafa",
+     "state": "MISSING"
+    },
+    "./Q74_COVARIANT_RENORMALIZATION.md": {
+     "disk_sha": "620be14785ed251ce7bece5e8726724d0905f96d8e6a0fa34d904d0cab7b2554",
+     "manifest_sha": "620be14785ed251ce7bece5e8726724d0905f96d8e6a0fa34d904d0cab7b2554",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_ERROR_GAP_REGISTER.json": {
+     "disk_sha": null,
+     "manifest_sha": "8d2de986564f128d26a78e65e6d4ff3329f7c4e0b40884fc7b277ef474295734",
+     "state": "MISSING"
+    },
+    "./Q74_EXECUTIVE_REPORT.md": {
+     "disk_sha": "0107480d3fc34cf5e7db8de2d207ad63f12b5627a693506ad567e1274c7d8df2",
+     "manifest_sha": "0107480d3fc34cf5e7db8de2d207ad63f12b5627a693506ad567e1274c7d8df2",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_FINITE_RENORMALIZATION.md": {
+     "disk_sha": "b21d4e574426539b7ee1fe49a8fddb30f3b52fd19ed263cb27fe317851a5cac6",
+     "manifest_sha": "b21d4e574426539b7ee1fe49a8fddb30f3b52fd19ed263cb27fe317851a5cac6",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_INDEPENDENCE_MATRIX.json": {
+     "disk_sha": null,
+     "manifest_sha": "2c849c020458352495a953c7b1c79c74c35e0f0f379240851ba043b031de3469",
+     "state": "MISSING"
+    },
+    "./Q74_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "4ac4fe433f4c4d86d2a6d8c5695ebaa0f8c5392ead0fbeef082ef4eafb701cc4",
+     "manifest_sha": "4ac4fe433f4c4d86d2a6d8c5695ebaa0f8c5392ead0fbeef082ef4eafb701cc4",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_CHECKS.json": {
+     "disk_sha": null,
+     "manifest_sha": "7a66fb2e791aba8cc183f91750b97ef678deadf294529af962cd1ff95751ca45",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T0_PROVENANCE.json": {
+     "disk_sha": null,
+     "manifest_sha": "30b51a35a1a4b7b7cdf4d7d44520f0d43ca76b3218d639cd33b8606e2f5af217",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T0_Q42_DRIFT_AUDIT.json": {
+     "disk_sha": null,
+     "manifest_sha": "1fdf988d17bce846b4fc19b2ddf9d3ed3fd620fd273c7c5583348147e2c30bdc",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T1_ACTION_AUDIT.json": {
+     "disk_sha": null,
+     "manifest_sha": "527a7b350de2231ef2e2ba7867321d80fee507c910e469cd27fa065ab858729a",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T1_BACKGROUND.json": {
+     "disk_sha": null,
+     "manifest_sha": "10b69674179922fa58e3c2675beadd28f119522b13d4c3a91a986b70e1251622",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T2_COVARIANT_UV.json": {
+     "disk_sha": null,
+     "manifest_sha": "fc1c6f933e7eed170f572baac9b3abb3e890715ebf18567474aea5e81f6245af",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T3_BACKGROUND.json": {
+     "disk_sha": null,
+     "manifest_sha": "49475f057b073927cd4344c93dca8938b69ee36706f03fda1c3d7befa4a99243",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T3_UV_IR_SEPARATION.json": {
+     "disk_sha": null,
+     "manifest_sha": "35bd74657be98cc144f5be2fdf4e2e9618a8768992a32f553e96534e45f4aa6f",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T4_FINITE_RENORMALIZATION.json": {
+     "disk_sha": null,
+     "manifest_sha": "22c2f2a82a70d30a683db4a508c9d09eb02e4a5195a02526a00f5d29cc70a29f",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T5_CONSERVATION.json": {
+     "disk_sha": null,
+     "manifest_sha": "412e16d399a0a8ccc2695ff1841ba483ca81e8c55f8763ee62ca42f830def747",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T6_BACKREACTION.json": {
+     "disk_sha": null,
+     "manifest_sha": "170d1b86c68a93c78fd0ac3c67bdca85fce1514d0d4b5f15357d1b7414ea78ab",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T7_INDEPENDENCE_MATRIX.json": {
+     "disk_sha": null,
+     "manifest_sha": "3ce8cdbd27ee958a5e114452dbde0d34a09be995e3ac6d41e5e4f28c9059d05e",
+     "state": "MISSING"
+    },
+    "./Q74_STRESS_ENERGY_CONSERVATION.md": {
+     "disk_sha": "10789e83ff3bc8844702ec0537fcab419081a1b7abd8d2ef9d0b772053b9469d",
+     "manifest_sha": "10789e83ff3bc8844702ec0537fcab419081a1b7abd8d2ef9d0b772053b9469d",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_UV_IR_SEPARATION.md": {
+     "disk_sha": "ed6601085500546582021dfd374b84dbabdc3a5663e8757d1d99e8ef22af4d02",
+     "manifest_sha": "ed6601085500546582021dfd374b84dbabdc3a5663e8757d1d99e8ef22af4d02",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./README.md": {
+     "disk_sha": "a1f767d215ed6de0a6ff5aa5f379403bf10109ccc414821a2d6ac41535bc1f3c",
+     "manifest_sha": "a1f767d215ed6de0a6ff5aa5f379403bf10109ccc414821a2d6ac41535bc1f3c",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q74_analytics.py": {
+     "disk_sha": "623744e29d548160b277a425081cf308decd35a6fe6edc584c797cd617356a0e",
+     "manifest_sha": "623744e29d548160b277a425081cf308decd35a6fe6edc584c797cd617356a0e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q74_engine.py": {
+     "disk_sha": "77b8f3bbc2bf1ebaa708bf657e5540a9dc5bccb8e30dfd35c6791b50ee92e8ca",
+     "manifest_sha": "77b8f3bbc2bf1ebaa708bf657e5540a9dc5bccb8e30dfd35c6791b50ee92e8ca",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./tests/test_q74_independent_closure.py": {
+     "disk_sha": "94587fd7e7e2c32d0f3da48a540a8345d25d082aea1cc7779ad0c3af05d9d697",
+     "manifest_sha": "94587fd7e7e2c32d0f3da48a540a8345d25d082aea1cc7779ad0c3af05d9d697",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q74_ACTION_AUDIT.md": {
+     "disk_sha": "c1cd99187334d23d75782ec8b49382f86f73996e90d3184373d1d47590ed9923",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q74_BACKREACTION_ANALYSIS.md": {
+     "disk_sha": "bc7d4a881ba35e49ec392c86a0dc770ffa181071d2cc776a6536e19096e86f15",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q74_COVARIANT_RENORMALIZATION.md": {
+     "disk_sha": "620be14785ed251ce7bece5e8726724d0905f96d8e6a0fa34d904d0cab7b2554",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q74_EXECUTIVE_REPORT.md": {
+     "disk_sha": "0107480d3fc34cf5e7db8de2d207ad63f12b5627a693506ad567e1274c7d8df2",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q74_FINITE_RENORMALIZATION.md": {
+     "disk_sha": "b21d4e574426539b7ee1fe49a8fddb30f3b52fd19ed263cb27fe317851a5cac6",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q74_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "4ac4fe433f4c4d86d2a6d8c5695ebaa0f8c5392ead0fbeef082ef4eafb701cc4",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q74_STRESS_ENERGY_CONSERVATION.md": {
+     "disk_sha": "10789e83ff3bc8844702ec0537fcab419081a1b7abd8d2ef9d0b772053b9469d",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q74_UV_IR_SEPARATION.md": {
+     "disk_sha": "ed6601085500546582021dfd374b84dbabdc3a5663e8757d1d99e8ef22af4d02",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "README.md": {
+     "disk_sha": "a1f767d215ed6de0a6ff5aa5f379403bf10109ccc414821a2d6ac41535bc1f3c",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/ptum_q74_analytics.py": {
+     "disk_sha": "623744e29d548160b277a425081cf308decd35a6fe6edc584c797cd617356a0e",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/ptum_q74_engine.py": {
+     "disk_sha": "77b8f3bbc2bf1ebaa708bf657e5540a9dc5bccb8e30dfd35c6791b50ee92e8ca",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "tests/test_q74_independent_closure.py": {
+     "disk_sha": "94587fd7e7e2c32d0f3da48a540a8345d25d082aea1cc7779ad0c3af05d9d697",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    }
+   },
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.7.43_q74_action_level_covariant_renormalization_tachyonic_ir_closure/SHA256SUMS",
+   "manifest_sha256": "0026fa24b17a236b24d4f99bc0930c1fabcb74350240b42aa3b8bd2990ceb9c9",
+   "n_declared": 27
+  },
+  "Q75": {
+   "counts": {
+    "EXTRA_NOT_IN_MANIFEST": 21,
+    "MISSING": 18,
+    "ORIGINAL_BYTE_IDENTICAL": 21
+   },
+   "exists": true,
+   "files": {
+    "./Q75_BACKREACTION_LEVELS.md": {
+     "disk_sha": "3ae94ba15314c14844d006488753dee6c1239d606cabcb8b21fc025ac4007a99",
+     "manifest_sha": "3ae94ba15314c14844d006488753dee6c1239d606cabcb8b21fc025ac4007a99",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_CHAIN_STATUS_MATRIX.json": {
+     "disk_sha": null,
+     "manifest_sha": "a85373de435c9fa3ff7534675f7b91bd2acec21b3fb4710b9799cebd48c67cb8",
+     "state": "MISSING"
+    },
+    "./Q75_DELTA_MASS_SENSITIVITY.md": {
+     "disk_sha": "5f0c69c8d921f077a01775944c9a6d1f6fef282cc2d2ec7de5d5a5cb3d622271",
+     "manifest_sha": "5f0c69c8d921f077a01775944c9a6d1f6fef282cc2d2ec7de5d5a5cb3d622271",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_ENERGY_TRANSFER_SIGN_ANALYSIS.md": {
+     "disk_sha": "4a8a9b24450fd7c10684bab701c6c44ba7ac35a61acc8fa282c7848ed7b43a0b",
+     "manifest_sha": "4a8a9b24450fd7c10684bab701c6c44ba7ac35a61acc8fa282c7848ed7b43a0b",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_ERROR_GAP_REGISTER.json": {
+     "disk_sha": null,
+     "manifest_sha": "79d3976b03dbe626843fbc7b7188c7f33d72d35783788d4cf7e7c32ee760597d",
+     "state": "MISSING"
+    },
+    "./Q75_ERROR_GAP_REGISTER.md": {
+     "disk_sha": "c7d3c8ec6ea73ce1e43ac906fca1f65114246bc5a22fb70d17ce6232de6eef17",
+     "manifest_sha": "c7d3c8ec6ea73ce1e43ac906fca1f65114246bc5a22fb70d17ce6232de6eef17",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_EXECUTIVE_REPORT.md": {
+     "disk_sha": "b3bae8fce094e40bcedbea81b09f7ceda684524980e81684af781daf1fd2c6cb",
+     "manifest_sha": "b3bae8fce094e40bcedbea81b09f7ceda684524980e81684af781daf1fd2c6cb",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_FINITE_RENORMALIZATION_CONDITIONS.md": {
+     "disk_sha": "01a9777907699bcfdca56b0540e14333eac0cd9dba21d519836c6c923dd8c6a7",
+     "manifest_sha": "01a9777907699bcfdca56b0540e14333eac0cd9dba21d519836c6c923dd8c6a7",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_FRC1_PHYSICAL_ANCHORING.md": {
+     "disk_sha": "5fe4ebbc0b58c647679de1c5c7f5baeebb50cc306e86b531dc3d4b3202a68e09",
+     "manifest_sha": "5fe4ebbc0b58c647679de1c5c7f5baeebb50cc306e86b531dc3d4b3202a68e09",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_INDEPENDENCE_MATRIX.json": {
+     "disk_sha": null,
+     "manifest_sha": "9ee6bcbfdeffb032ca4c1be74ccd5525e24e32030488f50369b6477719efa05b",
+     "state": "MISSING"
+    },
+    "./Q75_INDEPENDENCE_MATRIX.md": {
+     "disk_sha": "e423d2e71a8c64777d92c76a1e5c9f6aaddd74b43a7d5db929e9ea6e11412b52",
+     "manifest_sha": "e423d2e71a8c64777d92c76a1e5c9f6aaddd74b43a7d5db929e9ea6e11412b52",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_MANUSCRIPT_RECONCILIATION_MATRIX.md": {
+     "disk_sha": "6f733db12fca418f3da015914a24374337e490aefce21bc4dde5e344bf792157",
+     "manifest_sha": "6f733db12fca418f3da015914a24374337e490aefce21bc4dde5e344bf792157",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_PDF_SOURCE_PROVENANCE_AUDIT.md": {
+     "disk_sha": "15bc2e55e9fce70bb8a167a77443e7272f8edf6c4d96c2a9155043f8ac1ba574",
+     "manifest_sha": "15bc2e55e9fce70bb8a167a77443e7272f8edf6c4d96c2a9155043f8ac1ba574",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "1ce5c4eabbde25ecf6c150f806027aaa8ae8320bd3e05fc7784a59418d7b0ab5",
+     "manifest_sha": "1ce5c4eabbde25ecf6c150f806027aaa8ae8320bd3e05fc7784a59418d7b0ab5",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_Q67_Q74_EVIDENCE_LEDGER.md": {
+     "disk_sha": "ffa36ff52652778558529b2bad677eb479bbb4c75b034d5e0eb0788724a6550f",
+     "manifest_sha": "ffa36ff52652778558529b2bad677eb479bbb4c75b034d5e0eb0788724a6550f",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A0_BACKGROUND.json": {
+     "disk_sha": null,
+     "manifest_sha": "7f44f21aece33411d0a1f33f5f285b22c7039912b5b374ae7fc872fbc1b994b1",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A1I_IMMUTABILITY_END.json": {
+     "disk_sha": null,
+     "manifest_sha": "d07aee207bd7600e9fd5ba7e88eaf0c94f6c592b82dd32d7060bbadb98a07781",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A1_PREFLIGHT.json": {
+     "disk_sha": null,
+     "manifest_sha": "416b5d1b743eb2e341c6b550094c6e01399fb47b4c169cbe91686a8e01e13549",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A2_FINITE_RENORMALIZATION.json": {
+     "disk_sha": null,
+     "manifest_sha": "5c0ea0bd0bf3ce95fa916996436925716dc4c9f081b81b4117e35715a415972e",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A3_FRC1_ANCHORING.json": {
+     "disk_sha": null,
+     "manifest_sha": "e932c4b1a3e37ce50618a6c68dc774ab3274732b8d34164210e6a7979d781b22",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A4_SENSITIVITY.json": {
+     "disk_sha": null,
+     "manifest_sha": "3ba236b2930b4563537378a23fcc955d685e4ecb97079b8202f624483cec5fe3",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A5_ENERGY_EXCHANGE.json": {
+     "disk_sha": null,
+     "manifest_sha": "1bdb5954f8aa9ec9c4d1059c0a40df378319c2342851c18aef67e15aa4b9c1a5",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A6_BACKREACTION.json": {
+     "disk_sha": null,
+     "manifest_sha": "a3081e2e08b3bb01ee1849427fc0eccdc035a990f2ecd5f195aa76cab9e0c998",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A7_UV_IR_AUDIT.json": {
+     "disk_sha": null,
+     "manifest_sha": "dc8eb519e310d9896d505a7854814fd29f82da2252e0fd00aca4fc5aa5d3a081",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_B1_PROVENANCE.json": {
+     "disk_sha": null,
+     "manifest_sha": "94d524c0d9f0133256bc98667541d402c9cf06c43186ea31b645e0af5bf0fc24",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_B2_EVIDENCE_LEDGER.json": {
+     "disk_sha": null,
+     "manifest_sha": "9f798eb4ab75dd0eda637c2fec431f824317a21df448f22eb0823496c6b5e9a2",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_B3_TWELVE_CLAIMS.json": {
+     "disk_sha": null,
+     "manifest_sha": "f8098872d8291c07c9d7c54961e285a11a29ebf839f5d53ac3cf6eef8fae8384",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_B4_SYNC_MATRIX.json": {
+     "disk_sha": null,
+     "manifest_sha": "f6fc8124386b05f3b882a49d4e328a0fd3553d990b4a18f5432328bc985f89a0",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_CHECKS.json": {
+     "disk_sha": null,
+     "manifest_sha": "65adbd92071aa3daa43c1c87d626edd039fa0235e544f2f84923789bd15312ca",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_TEST_RESULTS.json": {
+     "disk_sha": null,
+     "manifest_sha": "b21ba10fa6fa5a518bb3dabb0f8f15ed0e66eeda65ee12c49eb3fa54e699d7c9",
+     "state": "MISSING"
+    },
+    "./Q75_SNAPSHOT_Q73_SHA256SUMS.txt": {
+     "disk_sha": "aa782f852694db409c98f994a91cd0c2cd94a0d8ebc78846275e7b76bb8e32f3",
+     "manifest_sha": "aa782f852694db409c98f994a91cd0c2cd94a0d8ebc78846275e7b76bb8e32f3",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_SNAPSHOT_Q74_SHA256SUMS.txt": {
+     "disk_sha": "69e5934579b1b4053293552fc08394c3e7d78048bbdaa6ddd44642a53bc28cdb",
+     "manifest_sha": "69e5934579b1b4053293552fc08394c3e7d78048bbdaa6ddd44642a53bc28cdb",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_UV_IR_INDEPENDENT_AUDIT.md": {
+     "disk_sha": "d20a73fcce3432cfa6beece618e482c258b52a2d84cc9aeef9b60a190539ec12",
+     "manifest_sha": "d20a73fcce3432cfa6beece618e482c258b52a2d84cc9aeef9b60a190539ec12",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./README.md": {
+     "disk_sha": "0826495a8ca2e5343044be3ab75e1cecf6a206e1eeb22603c9ccf48392d61e13",
+     "manifest_sha": "0826495a8ca2e5343044be3ab75e1cecf6a206e1eeb22603c9ccf48392d61e13",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q75_analytics.py": {
+     "disk_sha": "33fbc1a3c88f00b3cbb6f3105e6e61ba32ced0e53c614632acd25e2c0a09caad",
+     "manifest_sha": "33fbc1a3c88f00b3cbb6f3105e6e61ba32ced0e53c614632acd25e2c0a09caad",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q75_b_audit.py": {
+     "disk_sha": "64c0bc548b5283afe7b6f5ebe896e48f0f64b4357d3a122360120368df02b4fd",
+     "manifest_sha": "64c0bc548b5283afe7b6f5ebe896e48f0f64b4357d3a122360120368df02b4fd",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q75_engine.py": {
+     "disk_sha": "ec947d5d75f555d4d6c3c820f5fa5e95cae3d304299cefce7c5cedef9bf673a8",
+     "manifest_sha": "ec947d5d75f555d4d6c3c820f5fa5e95cae3d304299cefce7c5cedef9bf673a8",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q75_regen_registers.py": {
+     "disk_sha": "880ea54a2e9a216d6ecd21668d70b24f0bb6d136ebb2b6952cdf2c37690d2e12",
+     "manifest_sha": "880ea54a2e9a216d6ecd21668d70b24f0bb6d136ebb2b6952cdf2c37690d2e12",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./tests/test_q75_independent_reconciliation.py": {
+     "disk_sha": "e2ef66b2159f3b781443b9c4feec81365c5f5c9d797fbb23d83c00fef7e6f90f",
+     "manifest_sha": "e2ef66b2159f3b781443b9c4feec81365c5f5c9d797fbb23d83c00fef7e6f90f",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "Q75_BACKREACTION_LEVELS.md": {
+     "disk_sha": "3ae94ba15314c14844d006488753dee6c1239d606cabcb8b21fc025ac4007a99",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_DELTA_MASS_SENSITIVITY.md": {
+     "disk_sha": "5f0c69c8d921f077a01775944c9a6d1f6fef282cc2d2ec7de5d5a5cb3d622271",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_ENERGY_TRANSFER_SIGN_ANALYSIS.md": {
+     "disk_sha": "4a8a9b24450fd7c10684bab701c6c44ba7ac35a61acc8fa282c7848ed7b43a0b",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_ERROR_GAP_REGISTER.md": {
+     "disk_sha": "c7d3c8ec6ea73ce1e43ac906fca1f65114246bc5a22fb70d17ce6232de6eef17",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_EXECUTIVE_REPORT.md": {
+     "disk_sha": "b3bae8fce094e40bcedbea81b09f7ceda684524980e81684af781daf1fd2c6cb",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_FINITE_RENORMALIZATION_CONDITIONS.md": {
+     "disk_sha": "01a9777907699bcfdca56b0540e14333eac0cd9dba21d519836c6c923dd8c6a7",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_FRC1_PHYSICAL_ANCHORING.md": {
+     "disk_sha": "5fe4ebbc0b58c647679de1c5c7f5baeebb50cc306e86b531dc3d4b3202a68e09",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_INDEPENDENCE_MATRIX.md": {
+     "disk_sha": "e423d2e71a8c64777d92c76a1e5c9f6aaddd74b43a7d5db929e9ea6e11412b52",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_MANUSCRIPT_RECONCILIATION_MATRIX.md": {
+     "disk_sha": "6f733db12fca418f3da015914a24374337e490aefce21bc4dde5e344bf792157",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_PDF_SOURCE_PROVENANCE_AUDIT.md": {
+     "disk_sha": "15bc2e55e9fce70bb8a167a77443e7272f8edf6c4d96c2a9155043f8ac1ba574",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_PROPOSED_MAIN_TEX_PATCH.md": {
+     "disk_sha": "1ce5c4eabbde25ecf6c150f806027aaa8ae8320bd3e05fc7784a59418d7b0ab5",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_Q67_Q74_EVIDENCE_LEDGER.md": {
+     "disk_sha": "ffa36ff52652778558529b2bad677eb479bbb4c75b034d5e0eb0788724a6550f",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_SNAPSHOT_Q73_SHA256SUMS.txt": {
+     "disk_sha": "aa782f852694db409c98f994a91cd0c2cd94a0d8ebc78846275e7b76bb8e32f3",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_SNAPSHOT_Q74_SHA256SUMS.txt": {
+     "disk_sha": "69e5934579b1b4053293552fc08394c3e7d78048bbdaa6ddd44642a53bc28cdb",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "Q75_UV_IR_INDEPENDENT_AUDIT.md": {
+     "disk_sha": "d20a73fcce3432cfa6beece618e482c258b52a2d84cc9aeef9b60a190539ec12",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "README.md": {
+     "disk_sha": "0826495a8ca2e5343044be3ab75e1cecf6a206e1eeb22603c9ccf48392d61e13",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/ptum_q75_analytics.py": {
+     "disk_sha": "33fbc1a3c88f00b3cbb6f3105e6e61ba32ced0e53c614632acd25e2c0a09caad",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/ptum_q75_b_audit.py": {
+     "disk_sha": "64c0bc548b5283afe7b6f5ebe896e48f0f64b4357d3a122360120368df02b4fd",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/ptum_q75_engine.py": {
+     "disk_sha": "ec947d5d75f555d4d6c3c820f5fa5e95cae3d304299cefce7c5cedef9bf673a8",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "code/ptum_q75_regen_registers.py": {
+     "disk_sha": "880ea54a2e9a216d6ecd21668d70b24f0bb6d136ebb2b6952cdf2c37690d2e12",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    },
+    "tests/test_q75_independent_reconciliation.py": {
+     "disk_sha": "e2ef66b2159f3b781443b9c4feec81365c5f5c9d797fbb23d83c00fef7e6f90f",
+     "manifest_sha": null,
+     "state": "EXTRA_NOT_IN_MANIFEST"
+    }
+   },
+   "manifest": "/home/user/PTUM-Phase-Transition-Universes-Model-/validation/v2.7.44_q75_frc1_manuscript_reconciliation/Q75_SHA256SUMS",
+   "manifest_sha256": "d6228cdb845f3adaff04ca56d2090522af55b3f5b00f0d44f0c1a47504f8be99",
+   "n_declared": 39
+  }
+ },
+ "phase": "P0 pre-flight",
+ "snapshot_loss": {
+  "consequence": "Q73 manifests name 31 files of which the JSON evidence bodies are MISSING on disk; Q74 similarly",
+  "fact": "the git-ignored .json evidence of Q73 and Q74 was destroyed by a workspace snapshot truncation before Q76 began; .gitignore line 40 is `*.json`, so JSON evidence is not tracked",
+  "gitignore_json_rule_present": true,
+  "policy": "Q76 regenerates what it needs into ITS OWN package and never writes into Q71..Q75; anything regenerated is REGENERATED, never ORIGINAL_BYTE_IDENTICAL"
+ }
+}

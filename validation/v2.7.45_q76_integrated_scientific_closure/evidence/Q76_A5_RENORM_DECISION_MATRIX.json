@@ -1,0 +1,103 @@
+{
+ "c_psi": "<psi^2>_ren(c_psi) = <psi^2>_ren(c_psi=0) - c_psi * m_psi^2/(8 pi^2), with m_psi^2/(8 pi^2) = 1.266515e+24 GeV^2",
+ "counts_from_A1": {
+  "1_geometric_operators_dim_le_4_mod_total_derivatives": 4,
+  "2_independent_local_counterterms_offshell_all_psi_operators": 8,
+  "2b_same_in_the_gaussian_sector_of_the_psi_action": 6,
+  "3_conditions_to_renormalize_the_psi_two_point_function": 2,
+  "3b_conditions_to_renormalize_the_four_point_function": 3,
+  "4_conditions_to_renormalize_T_munu": 6,
+  "5_finite_parameters_of_one_observable": "depends on the observable"
+ },
+ "divergence_structure": "PARTIALLY CORRECT - structure right, object and coefficient wrong",
+ "frc1": "FRC-1 has NO physical anchor in PTUM.  Three of the seven conditions would fix the finite part in principle (C2 momentum-space subtraction, C3 reference-curvature normalisation, C6 calibration on an observable) but none is available in the model as it stands.  No numerical value is chosen; the parameter is kept free and reported as a one-parameter family.",
+ "free_parameters_after_all_available_conditions": {
+  "geometric": 4,
+  "matter": 2,
+  "physically_fixed": 0,
+  "total_gaussian": 6
+ },
+ "matrix": [
+  {
+   "dim": 0,
+   "effect_on_predictions": "background only",
+   "independent": true,
+   "numerically_usable": "as a bare combination only",
+   "parameter": "Lambda",
+   "physically_fixed": "NO (degenerate with 1/G and m^4)",
+   "source": "delta_Lambda (a0)",
+   "uncertainty": "UNKNOWN"
+  },
+  {
+   "dim": 2,
+   "effect_on_predictions": "background only",
+   "independent": true,
+   "numerically_usable": "as a bare combination only",
+   "parameter": "1/G",
+   "physically_fixed": "NO (Newton's constant at the present era; degenerate here)",
+   "source": "delta(1/G) (a1 geometry)",
+   "uncertainty": "UNKNOWN"
+  },
+  {
+   "dim": -4,
+   "effect_on_predictions": "none in the 2-derivative truncation",
+   "independent": true,
+   "numerically_usable": "dropped (4-derivative)",
+   "parameter": "c1 (R^2)",
+   "physically_fixed": "NO",
+   "source": "delta c1 (a2)",
+   "uncertainty": "UNKNOWN"
+  },
+  {
+   "dim": -4,
+   "effect_on_predictions": "none in the 2-derivative truncation",
+   "independent": true,
+   "numerically_usable": "dropped (4-derivative)",
+   "parameter": "c2 (Ric^2)",
+   "physically_fixed": "NO",
+   "source": "delta c2 (a2)",
+   "uncertainty": "UNKNOWN"
+  },
+  {
+   "dim": 2,
+   "effect_on_predictions": "<psi^2>_ren, m_eff^2_ren, and through m_eff^2 the tachyonic onset Phi_c",
+   "independent": true,
+   "numerically_usable": "only as the free family c_psi < 1",
+   "parameter": "delta m_psi^2 = FRC-1",
+   "physically_fixed": "NO - 7 candidates, 0 physically selected",
+   "source": "psi^2 counterterm (a1 of the psi sector)",
+   "uncertainty": "UNKNOWN (no upper bound)"
+  },
+  {
+   "dim": 0,
+   "effect_on_predictions": "mode frequency P(eta) via (6xi-1)a''/a",
+   "independent": true,
+   "numerically_usable": "set to 0 = a choice, flagged",
+   "parameter": "delta xi_psi = FRC-3",
+   "physically_fixed": "NO (tree xi=0 does not protect it)",
+   "source": "R psi^2 counterterm (a2)",
+   "uncertainty": "UNKNOWN"
+  },
+  {
+   "dim": 0,
+   "effect_on_predictions": "waterfall amplitude",
+   "independent": true,
+   "numerically_usable": "fixed at 0.1 as a model input",
+   "parameter": "delta lambda_psi",
+   "physically_fixed": "NO",
+   "source": "psi^4 counterterm (a2)",
+   "uncertainty": "model input"
+  },
+  {
+   "dim": 0,
+   "effect_on_predictions": "none (redundant)",
+   "independent": false,
+   "numerically_usable": "absorbed by normalisation",
+   "parameter": "Z_psi (wavefunction)",
+   "physically_fixed": "redundant under psi -> Z psi",
+   "source": "(d psi)^2 counterterm",
+   "uncertainty": "-"
+  }
+ ],
+ "statement": "six finite parts enter the Gaussian sector; none is physically fixed by PTUM; c_psi is reported as a family"
+}

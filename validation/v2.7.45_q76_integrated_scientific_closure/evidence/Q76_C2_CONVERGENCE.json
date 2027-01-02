@@ -1,0 +1,93 @@
+{
+ "cutoff_convergence": {
+  "10.0": {
+   "quad_estimate_error": 5.777610676124504e+18,
+   "rel_diff_trap_vs_quad": 1.426191019610616e-07,
+   "var_quad": 6.4177824616179585e+28,
+   "var_simpson": 6.418294254064875e+28,
+   "var_trapezoid": 6.41778337691633e+28
+  },
+  "100.0": {
+   "quad_estimate_error": 5.908782000055883e+18,
+   "rel_diff_trap_vs_quad": 1.4465994260725116e-06,
+   "var_quad": 6.418312314106876e+28,
+   "var_simpson": 6.418823336421889e+28,
+   "var_trapezoid": 6.418321598833786e+28
+  },
+  "1000.0": {
+   "quad_estimate_error": 6.091092182139128e+18,
+   "rel_diff_trap_vs_quad": 0.00014349710149231208,
+   "var_quad": 6.470933047600814e+28,
+   "var_simpson": 6.4714496470252515e+28,
+   "var_trapezoid": 6.4718616077370956e+28
+  },
+  "500.0": {
+   "quad_estimate_error": 6.136756597496379e+18,
+   "rel_diff_trap_vs_quad": 2.2900944746008168e-05,
+   "var_quad": 6.426206090991932e+28,
+   "var_simpson": 6.426717949813653e+28,
+   "var_trapezoid": 6.4263532571825486e+28
+  }
+ },
+ "grid_convergence": {
+  "121": {
+   "n_k": 121,
+   "n_modes_solved": 121,
+   "var_bare": 6.471160076600056e+28
+  },
+  "200_linear": {
+   "n_k": 200,
+   "n_modes_solved": 200,
+   "var_bare": 5.318208044047071e+26
+  },
+  "31": {
+   "n_k": 31,
+   "n_modes_solved": 31,
+   "var_bare": 6.473097489872625e+28
+  },
+  "61": {
+   "n_k": 61,
+   "n_modes_solved": 61,
+   "var_bare": 6.4718616077370956e+28
+  }
+ },
+ "grid_sequence": {
+  "121": 6.471160076600056e+28,
+  "31": 6.473097489872625e+28,
+  "61": 6.4718616077370956e+28
+ },
+ "grid_spread_rel": 0.00029935950272070184,
+ "remainder": {
+  "max_abs": 5.454082969667714e+28,
+  "max_rel_to_I": 0.9999999927129797
+ },
+ "remainder_by_cutoff": {
+  "10.0": {
+   "int_remainder": 6.41777796910638e+28
+  },
+  "100.0": {
+   "int_remainder": 6.417780817833438e+28
+  },
+  "1000.0": {
+   "int_remainder": 6.417783507696907e+28
+  },
+  "500.0": {
+   "int_remainder": 6.417782455921101e+28
+  }
+ },
+ "residual_by_grid_61": {
+  "max_abs": 5.454083036728662e+28,
+  "median_abs": 1.0640345202822046e+25
+ },
+ "tolerance_convergence": {
+  "1e-11": {
+   "n_modes": 61,
+   "var_bare": 6.471859985778393e+28
+  },
+  "1e-13": {
+   "n_modes": 61,
+   "var_bare": 6.4718617545211045e+28
+  }
+ },
+ "tolerance_rel_difference": 2.732973568455539e-07
+}

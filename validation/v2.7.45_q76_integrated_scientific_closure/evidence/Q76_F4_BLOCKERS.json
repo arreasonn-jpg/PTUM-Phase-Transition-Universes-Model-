@@ -1,0 +1,139 @@
+{
+ "blockers": [
+  {
+   "affects": [
+    "C-06",
+    "C-07",
+    "C-08",
+    "C-13",
+    "C-14"
+   ],
+   "blocker": "no physical renormalization condition for the finite part of delta m_psi^2 (FRC-1)",
+   "cost": "high (a model extension, not a computation)",
+   "data_needed": "a candidate completion or a data-facing observable",
+   "depends_on": [],
+   "id": "P0-1",
+   "priority": "P0",
+   "requires": "a UV completion, or a non-tachyonic phase in which a pole condition exists, or a measurement that is not degenerate with (Lambda, 1/G, m_psi^2)",
+   "why": "without it <psi^2>_ren, <T_munu>_ren, the quantum-corrected background and every renormalised observable are undefined"
+  },
+  {
+   "affects": [
+    "C-04",
+    "C-05",
+    "C-13"
+   ],
+   "blocker": "the operator basis has 6 independent finite parts, not 4",
+   "cost": "low",
+   "data_needed": "none (a derivation already exists)",
+   "depends_on": [],
+   "id": "P0-2",
+   "priority": "P0",
+   "requires": "a corrected statement in the manuscript plus a decision on which two extra finite parts are set to zero and why",
+   "why": "the manuscript and Q74 present four conditions as sufficient; the derived count is six (general metric) or three (homogeneous background)"
+  },
+  {
+   "affects": [
+    "C-13",
+    "C-14"
+   ],
+   "blocker": "the renormalized stress tensor is not computable, so no self-consistent semiclassical background exists",
+   "cost": "high",
+   "data_needed": "as P0-1",
+   "depends_on": [
+    "P0-1"
+   ],
+   "id": "P0-3",
+   "priority": "P0",
+   "requires": "P0-1",
+   "why": "level 3 backreaction and the quantum-corrected observables"
+  },
+  {
+   "affects": [
+    "C-03",
+    "C-08"
+   ],
+   "blocker": "the initial quantum state is a choice and every result depends on it",
+   "cost": "medium",
+   "data_needed": "none",
+   "depends_on": [],
+   "id": "P1-1",
+   "priority": "P1",
+   "requires": "a state-selection principle or a demonstration that the renormalised answer is state independent",
+   "why": "a renormalised quantity without a named state is not a single prediction"
+  },
+  {
+   "affects": [
+    "C-09",
+    "C-10"
+   ],
+   "blocker": "the adiabatic subtraction is undefined where P(k) <= 0",
+   "cost": "medium",
+   "data_needed": "none",
+   "depends_on": [],
+   "id": "P1-2",
+   "priority": "P1",
+   "requires": "a Hadamard state / covariant subtraction that does not require a positive frequency",
+   "why": "the tachyonic band is exactly where the waterfall dynamics lives; no subtraction claim is possible there"
+  },
+  {
+   "affects": [
+    "C-08"
+   ],
+   "blocker": "the level-1 diagnostic is cutoff dependent",
+   "cost": "low once P0-1 exists",
+   "data_needed": "none",
+   "depends_on": [
+    "P0-1"
+   ],
+   "id": "P1-3",
+   "priority": "P1",
+   "requires": "P0-1",
+   "why": "64.84 and 8.04 are bare numbers; using them as evidence for 'backreaction breaks the expansion' needs the renormalised quantity, not the bare one"
+  },
+  {
+   "affects": [
+    "the provenance of every Q73/Q74 number"
+   ],
+   "blocker": "Q73/Q74 JSON evidence lost by the snapshot truncation",
+   "cost": "low",
+   "data_needed": "none",
+   "depends_on": [],
+   "id": "P2-1",
+   "priority": "P2",
+   "requires": "re-running the engines (done for Q76's own numbers) or tracking the JSON evidence in git",
+   "why": "the manifests list 15 (Q74) and 16 (Q73) files that no longer exist; Q74_T0e is false by design"
+  },
+  {
+   "affects": [
+    "every package's evidence"
+   ],
+   "blocker": ".gitignore swallows every *.json evidence file",
+   "cost": "very low",
+   "data_needed": "none",
+   "depends_on": [],
+   "id": "P2-2",
+   "priority": "P2",
+   "requires": "an un-ignore rule for validation/*/evidence/*.json (a repository policy change, outside Q76's remit)",
+   "why": "line 40 of .gitignore is '*.json'; that is how the snapshot loss became a provenance loss"
+  },
+  {
+   "affects": [
+    "every manuscript statement"
+   ],
+   "blocker": "two diverged manuscript lineages, no canonical one",
+   "cost": "low",
+   "data_needed": "none",
+   "depends_on": [],
+   "id": "P2-3",
+   "priority": "P2",
+   "requires": "an author decision",
+   "why": "the committed main.pdf is built from an older main.tex"
+  }
+ ],
+ "n_by_priority": {
+  "P0": 3,
+  "P1": 3,
+  "P2": 3
+ }
+}

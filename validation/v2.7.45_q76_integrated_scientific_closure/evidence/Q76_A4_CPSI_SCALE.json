@@ -1,0 +1,34 @@
+{
+ "consequences_for_Q75_statements": {
+  "NOT_confused_with": "c_psi < 1 is a theoretical self-consistency bound; it is not a measured value of c_psi",
+  "Q75_reported": 0.000196,
+  "Q75_used": -1.2665147955292222e+25,
+  "delta_psi2_per_unit_c_psi_GeV2": -1.2665147955292224e+24,
+  "qualitative_conclusion_unchanged": "the shift of <psi^2>_bare for |c_psi| ~ 1 is 2.0e-5 of the bare value (not 2.0e-4).  The conclusion that FRC-1 is subdominant in <psi^2>_bare is unchanged; the numerical coefficient was wrong.",
+  "relative_shift_of_<psi^2>_for_c=1_corrected": 1.95688384840967e-05
+ },
+ "definition": "c_psi = (8 pi^2 / m_psi^2) * finite part of delta m_psi^2",
+ "diagnosis": "Q75 reported the natural scale as m_psi^2/(8 pi^2) = 1.2666e25 GeV^2 with m_psi = 1e13 GeV.  The correct value is m_psi^2/(8 pi^2) = 1.266515e+24 GeV^2.  Q75's number equals psi_min^2/(8 pi^2) = |m_eff^2|/(lambda_psi * 8 pi^2) = 1.266515e+25 GeV^2, i.e. it is larger by exactly 1/lambda_psi = 10.  The factor-10 discrepancy is therefore fully accounted for: Q75 used psi_min^2 (the tachyonic waterfall amplitude squared) in place of m_psi^2, which differs by 1/lambda_psi = 10.",
+ "dimension_check": {
+  "=> [c_psi]": "0 (dimensionless)",
+  "[8 pi^2]": "0",
+  "[delta m_psi^2]": "GeV^2",
+  "[m_psi^2]": "GeV^2"
+ },
+ "inputs": {
+  "E_th_GeV": 1e+16,
+  "lambda_psi": 0.1,
+  "m_psi_GeV": 10000000000000.0,
+  "m_psi_sq_GeV2": 1e+26
+ },
+ "numbers": {
+  "Q75_reported_natural_scale_GeV2": 1.2666e+25,
+  "Q75_reported_over_true_ratio": 10.000672747535823,
+  "m_psi_sq_over_8pi2_GeV2": 1.2665147955292224e+24,
+  "psi_min_GeV": 31622776601683.793,
+  "psi_min_sq_over_8pi2_GeV2": 1.2665147955292222e+25,
+  "ratio": 9.999999999999998
+ },
+ "resolved": true,
+ "restated_parameterisation": "<psi^2>_ren(c_psi) = <psi^2>_ren(c_psi=0) - c_psi * m_psi^2/(8 pi^2), with m_psi^2/(8 pi^2) = 1.266515e+24 GeV^2"
+}

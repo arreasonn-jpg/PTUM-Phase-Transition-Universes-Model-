@@ -1,0 +1,56 @@
+{
+ "combined_error_bar_produced": false,
+ "numerical": {
+  "asymptotic_subtraction": {
+   "source": "Richardson/analytic A agreement",
+   "type": "NUMERICAL",
+   "value": 1.0729223299810187e-06
+  },
+  "cutoff": {
+   "source": "trapezoid convergence in ln k",
+   "type": "NUMERICAL",
+   "value": 0.00014349710149231208
+  },
+  "grid": {
+   "source": "31/61/121 log + 200 linear",
+   "type": "NUMERICAL",
+   "value": 0.00029935950272070184
+  },
+  "ode": {
+   "source": "rtol 1e-11 vs 1e-13",
+   "type": "NUMERICAL",
+   "value": 2.732973568455539e-07
+  },
+  "quadrature": {
+   "source": "trapezoid vs adaptive quad",
+   "type": "NUMERICAL",
+   "value": 0.00014349710149231208
+  },
+  "rounding": {
+   "source": "double precision, |ln k| <= ~7, exponents <= 1e30 -> ~1e-16 relative per operation",
+   "type": "NUMERICAL",
+   "value": 1e-14
+  }
+ },
+ "physical": {
+  "cutoff_interpretation": {
+   "note": "the cutoff dependence measures the divergence, not a physical effect: it must NOT be folded into a physical error bar",
+   "source": "the bare variance is UV divergent",
+   "type": "PHYSICAL",
+   "value": "NOT A PHYSICAL UNCERTAINTY"
+  },
+  "initial_state": {
+   "note": "depends on the state by construction",
+   "source": "C4",
+   "type": "PHYSICAL",
+   "value": "UNQUANTIFIED"
+  },
+  "renormalization_finite_part": {
+   "note": "c_psi < 1 only; no upper bound",
+   "source": "c_psi (FRC-1) is free",
+   "type": "PHYSICAL",
+   "value": "UNQUANTIFIED (family)"
+  }
+ },
+ "rule": "numerical and physical uncertainties are NOT combined into a single error bar; they are reported in separate blocks"
+}

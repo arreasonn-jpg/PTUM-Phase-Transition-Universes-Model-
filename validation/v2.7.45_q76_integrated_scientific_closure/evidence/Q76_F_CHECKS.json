@@ -1,0 +1,32 @@
+{
+ "checks": 5,
+ "fail": 0,
+ "pass": 5,
+ "rows": [
+  {
+   "id": "F1_layers_classified",
+   "message": "10 closure layers classified: {'MET': 3, 'PARTIAL': 2, 'NOT MET': 4, 'OPEN': 1}",
+   "pass": true
+  },
+  {
+   "id": "F2_chain_broken_link_identified",
+   "message": "the prediction chain breaks at link 3 (quantum state -> renormalization); the later links are all consequences of it",
+   "pass": true
+  },
+  {
+   "id": "F3_matrix_complete",
+   "message": "decision matrix: 14 claims x 9 questions; verdict counts {'VALIDATED': 3, 'ANALYTICALLY_DERIVED': 4, 'PARTIAL': 1, 'NUMERICALLY_REPRODUCED': 3, 'OPEN': 2, 'REJECTED': 1}",
+   "pass": true
+  },
+  {
+   "id": "F4_blockers_prioritised",
+   "message": "blockers prioritised: {'P0': 3, 'P1': 3, 'P2': 3}",
+   "pass": true
+  },
+  {
+   "id": "F5_Q77_targets_the_critical_blocker",
+   "message": "Q77 recommended to target P0-1 (the missing physical renormalization condition), not documentation",
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "Q73_Q74_used": "Bunch-Davies |chi|^2 -> 1/(2 k) deep inside the horizon (Wronskian Im(chi*' chi) = 1/(2 H_*)).  The Wronskian invariant is computed and reported for every mode in Q76 (see Q76_D4 / Q76_B1).",
+ "initial_state_rows": [
+  {
+   "abs_psi2_alt": 7.397393320102443e-07,
+   "abs_psi2_bd": 1.2291101958917949e-06,
+   "kc": 0.001,
+   "ratio_alt_over_bd": 0.6018494797966573
+  },
+  {
+   "abs_psi2_alt": 7.975042073122149e-08,
+   "abs_psi2_bd": 9.973225277212895e-08,
+   "kc": 1.0,
+   "ratio_alt_over_bd": 0.799645235262433
+  },
+  {
+   "abs_psi2_alt": 4.292575415632502e-18,
+   "abs_psi2_bd": 2.2289800152344417e-18,
+   "kc": 1000.0,
+   "ratio_alt_over_bd": 1.9258025582526426
+  }
+ ],
+ "statement": "the quadratic mode equation propagates ANY initial state linearly, so every renormalised quantity depends on the state through <psi^2> = <in|psi^2|in>.  Bunch-Davies is the adiabatic (no-particle) state deep inside the horizon; it is a CHOICE.  A renormalised quantity without a named state is therefore NOT a single physical prediction, and this campaign does not quote one."
+}

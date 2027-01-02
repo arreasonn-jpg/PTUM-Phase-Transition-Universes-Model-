@@ -1,0 +1,35 @@
+{
+ "by_grid": {
+  "20001": 9,
+  "2001": 9,
+  "8001": 9
+ },
+ "crossings": [
+  4.429551524710948,
+  8.196288315021105,
+  13.073480492777357,
+  17.03089915780713,
+  21.656864532839048,
+  25.699881068086704,
+  30.223498436977764,
+  34.315513967613114,
+  38.78314613679172
+ ],
+ "n": 9,
+ "n_phi_zero": 5,
+ "n_turning_points": 4,
+ "note": "the exchange Q_Phi = (1/2)(dm_eff^2/dt)<psi^2> changes sign where Phi*dPhi/dt = 0, i.e. at Phi = 0 (crossings) and at turning points dPhi/dt = 0.  The count depends on how densely the (rapidly oscillating) Phi is sampled: the reported number is the count on an 8001-point grid and the grid dependence is reported alongside.",
+ "phi_zero_crossings": [
+  4.429550676566386,
+  13.073479332562004,
+  21.656863659703692,
+  30.223497843200775,
+  38.78314560588832
+ ],
+ "turning_points": [
+  8.196288314240267,
+  17.030899157010605,
+  25.699881068273317,
+  34.31551396699488
+ ]
+}

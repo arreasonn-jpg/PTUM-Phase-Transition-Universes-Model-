@@ -1,0 +1,97 @@
+{
+ "c_psi_parameter_family": {
+  "definition": "c_psi = (8 pi^2 / m_psi^2) * (finite part of delta m_psi^2)",
+  "dimension": 0,
+  "physically_measured_range": "UNKNOWN",
+  "status": "free",
+  "theoretical_constraint": "c_psi < 1 keeps m_eff^2_ren = m_psi^2 (alpha Phi^2/E_th^2 - 1 + c_psi) negative at Phi = 0 and therefore keeps the waterfall. This is a self-consistency bound, NOT a value."
+ },
+ "candidates": [
+  {
+   "available_in_ptum": false,
+   "available_why": "in the waterfall/activation phase m_eff^2 < 0 by construction (tachyonic).  There is no particle pole to impose",
+   "definition": "fix the finite delta m^2 so that the pole of the psi propagator equals a prescribed m_phys^2",
+   "fixes_the_free_parameter": false,
+   "id": "C1",
+   "independent_of_other_conditions": true,
+   "name": "physical (pole) mass condition",
+   "prediction_that_would_change": "<psi^2>_ren, m_eff^2_ren, psi_min",
+   "requires": "an asymptotic one-particle state, i.e. a regime where m_eff^2 > 0 so that a propagating particle exists"
+  },
+  {
+   "available_in_ptum": false,
+   "available_why": "the background is curved and time dependent; the tachyonic band removes the flat-space particle interpretation.  It could be imposed in a hypothetical high-curvature-free limit, but PTUM has no such phase",
+   "definition": "Gamma^(2)(p; mu) = p^2 + m^2 at a subtraction point p in a flat-space limit",
+   "fixes_the_free_parameter": true,
+   "id": "C2",
+   "independent_of_other_conditions": true,
+   "name": "momentum-space two-point condition",
+   "prediction_that_would_change": "c_psi (a number), hence <psi^2>_ren and m_eff^2_ren",
+   "requires": "a flat-space limit of the theory and the two-point function at that point"
+  },
+  {
+   "available_in_ptum": "mathematically_yes_physically_no",
+   "available_why": "it can always be imposed; nothing selects R_0",
+   "definition": "impose <psi^2>_ren = 0 in a chosen reference background (e.g. one de Sitter slice with R = R_0)",
+   "fixes_the_free_parameter": true,
+   "id": "C3",
+   "independent_of_other_conditions": true,
+   "name": "reference-curvature normalisation",
+   "prediction_that_would_change": "c_psi; the resulting value is a convention, not a prediction",
+   "requires": "a choice of reference background, which is a convention, not a measurement"
+  },
+  {
+   "available_in_ptum": true,
+   "available_why": "the Z2 symmetry psi -> -psi already enforces it",
+   "definition": "impose <psi>_ren = 0",
+   "fixes_the_free_parameter": false,
+   "id": "C4",
+   "independent_of_other_conditions": false,
+   "name": "vacuum expectation value condition",
+   "prediction_that_would_change": "none: it is automatically satisfied",
+   "requires": "nothing (it is a tadpole condition)"
+  },
+  {
+   "available_in_ptum": "mathematically_yes_physically_no",
+   "available_why": "the trace of <T_munu> is a sum of the counterterms; fixing it fixes combinations of Lambda, 1/G, c1, c2, xi, NOT c_psi alone",
+   "definition": "impose a renormalization condition on <T_munu>, e.g. <T^mu_mu>_ren = 0 in a reference state",
+   "fixes_the_free_parameter": false,
+   "id": "C5",
+   "independent_of_other_conditions": false,
+   "name": "stress-tensor renormalization condition",
+   "prediction_that_would_change": "the geometric counterterms; the psi mass condition is left free",
+   "requires": "a reference state and a reference geometry"
+  },
+  {
+   "available_in_ptum": false,
+   "available_why": "every PTUM observable in this sector is degenerate with (Lambda, 1/G, m_psi^2) or is a bare UV-divergent ratio; none is a clean c_psi meter",
+   "definition": "choose the finite part so that one observable equals its measured value",
+   "fixes_the_free_parameter": true,
+   "id": "C6",
+   "independent_of_other_conditions": true,
+   "name": "calibration from an independent observable",
+   "prediction_that_would_change": "all c_psi-dependent quantities",
+   "requires": "an observable that depends on c_psi and is measurable"
+  },
+  {
+   "available_in_ptum": "partially",
+   "available_why": "RG invariance fixes the RUNNING (the mu-dependence) given a boundary value; it does not fix the boundary value at one mu",
+   "definition": "require d/dln(mu) of an observable = 0",
+   "fixes_the_free_parameter": false,
+   "id": "C7",
+   "independent_of_other_conditions": true,
+   "name": "renormalization-group invariance of a prediction",
+   "prediction_that_would_change": "the shape of the mu-dependence",
+   "requires": "the anomalous dimension of the operator and a prediction"
+  }
+ ],
+ "conclusion": "FRC-1 has NO physical anchor in PTUM.  Three of the seven conditions would fix the finite part in principle (C2 momentum-space subtraction, C3 reference-curvature normalisation, C6 calibration on an observable) but none is available in the model as it stands.  No numerical value is chosen; the parameter is kept free and reported as a one-parameter family.",
+ "counts": {
+  "fixes_it_and_is_physically_available": 0,
+  "fixes_the_parameter_in_principle": 3,
+  "mathematically_available": 7,
+  "n_candidates": 7,
+  "physically_selected": 0
+ },
+ "what_a_physical_condition_must_do": "The finite part of delta m_psi^2 shifts m_eff^2 -> m_eff^2 + delta and <psi^2> -> <psi^2> - delta/(8 pi^2) at one loop.  A physical condition must therefore name an OPERATIONAL prescription that is reproducible without knowing the answer: a mass at a named scale, or a value of an observable at a named background, or a matching to a measurement.  'It must be finite' is not a condition."
+}

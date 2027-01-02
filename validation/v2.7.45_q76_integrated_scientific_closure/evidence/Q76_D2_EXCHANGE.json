@@ -1,0 +1,10 @@
+{
+ "Q_Phi": "alpha*m_psi**2*psi2*Phi(t)*Derivative(Phi(t), t)/E_th**2",
+ "Q_psi": "-alpha*m_psi**2*psi2*Phi(t)*Derivative(Phi(t), t)/E_th**2",
+ "dmeff2_dt": "2*alpha*m_psi**2*Phi(t)*Derivative(Phi(t), t)/E_th**2",
+ "dmeff2_dt_explicit": "2*Phidot*alpha*m_psi**2*Phi(t)/E_th**2",
+ "m_eff2": "m_psi**2*(-1 + alpha*Phi(t)**2/E_th**2)",
+ "sign_Q_Phi_is_sign_Phi_Phidot": true,
+ "sum": "0",
+ "total": "d/dt(rho_Phi + rho_psi) + 3H(rho_Phi + p_Phi + rho_psi + p_psi) = 0 identically"
+}

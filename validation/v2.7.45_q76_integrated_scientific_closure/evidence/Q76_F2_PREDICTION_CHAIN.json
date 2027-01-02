@@ -1,0 +1,49 @@
+{
+ "first_broken_link": 3,
+ "links": [
+  {
+   "evidence": "Q76_B1 (symbolic + numeric residuals = 0)",
+   "link": 1,
+   "name": "Lagrangian -> field equations",
+   "status": "CLOSED"
+  },
+  {
+   "evidence": "the mode equation is solved and the state is specified (Bunch-Davies, Wronskian = 1); but the state is a CHOICE and Q76_C4_STATE_DEPENDENCE.json shows the answer moves with it",
+   "link": 2,
+   "name": "field equations -> quantum state",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "6 free finite parts, 0 physical conditions (Q76_A3, Q76_A5).  THIS IS THE BROKEN LINK.",
+   "link": 3,
+   "name": "quantum state -> renormalization",
+   "status": "BROKEN"
+  },
+  {
+   "evidence": "<T_munu>_ren needs link 3; only a bare, cutoff-dependent diagnostic exists (Q76_B3)",
+   "link": 4,
+   "name": "renormalization -> backreaction",
+   "status": "BROKEN"
+  },
+  {
+   "evidence": "no self-consistent semiclassical background",
+   "link": 5,
+   "name": "backreaction -> cosmological evolution",
+   "status": "BROKEN"
+  },
+  {
+   "evidence": "classical observables exist (A_s, n_s, T_rh); the quantum-corrected ones do not",
+   "link": 6,
+   "name": "cosmological evolution -> observable",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "no Q76 data comparison was performed",
+   "link": 7,
+   "name": "observable -> data comparison",
+   "status": "OPEN"
+  }
+ ],
+ "principle": "a quantity that can be computed in code is not thereby a physical prediction",
+ "statement": "the chain breaks at 'quantum state -> renormalization'. Everything downstream of it (backreaction, feedback, quantum-corrected observables, data comparison) is unavailable for the same single reason: no physical renormalization condition fixes the finite part of delta m_psi^2."
+}

@@ -1,0 +1,32 @@
+{
+ "acceptance_for_Q77": [
+  "a named physical condition with an operational definition",
+  "the resulting c_psi stated with its derivation",
+  "an independent numerical check of the induced change in <psi^2>_ren and m_eff^2_ren",
+  "an explicit statement of what remains a convention"
+ ],
+ "concrete_options": [
+  {
+   "deliverable": "a number for c_psi and a statement of the assumption that produced it",
+   "option": "A",
+   "path": "construct a non-tachyonic phase (e.g. a post-waterfall oscillation phase where m_eff^2 > 0) and impose a physical pole condition there, then run it back into the tachyonic phase",
+   "risk": "the tachyonic phase may not be continuously connected; then the condition is formal and must be declared so"
+  },
+  {
+   "deliverable": "a proof or a disproof that a Hadamard condition fixes (Lambda, 1/G, m_psi^2, xi) uniquely",
+   "option": "B",
+   "path": "impose a covariant Hadamard condition on <T_munu> (the Q62/Q66 line of work) and check whether it closes the 2-derivative sector without extra freedom",
+   "risk": "Hadamard conditions fix the state, not the finite part"
+  },
+  {
+   "deliverable": "matching conditions and a predicted c_psi",
+   "option": "C",
+   "path": "construct a UV completion (a parent theory that generates the PTUM EFT) and match the finite parts at the matching scale",
+   "risk": "this is a model-building campaign, not an audit"
+  }
+ ],
+ "not_recommended": "do not spend Q77 on re-running the same numerics or on documentation",
+ "recommended": "A",
+ "recommended_Q77": "P0-1: build and test a renormalization condition for the psi sector that is physically selectable inside PTUM.",
+ "why": "every other open problem in Q76 is downstream of the single missing link: the finite part of delta m_psi^2.  A Q77 campaign that only fixes documentation or re-runs numerics would not change any verdict."
+}

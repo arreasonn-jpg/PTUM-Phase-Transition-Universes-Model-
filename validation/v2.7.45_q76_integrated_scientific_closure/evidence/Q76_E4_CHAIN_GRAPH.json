@@ -1,0 +1,612 @@
+{
+ "claims_hit_by_a_previous_loss": [],
+ "claims_re_evidenced_in_Q76": [
+  "C-01",
+  "C-02",
+  "C-03",
+  "C-04",
+  "C-05",
+  "C-06",
+  "C-07",
+  "C-08",
+  "C-09",
+  "C-10",
+  "C-11",
+  "C-12",
+  "C-13",
+  "C-14"
+ ],
+ "critical_data_nodes": [
+  "Q76_A1_OPERATORS.json",
+  "Q76_A2_DIVERGENCES.json",
+  "Q76_A3_FRC1_CONDITIONS.json",
+  "Q76_A4_CPSI_SCALE.json",
+  "Q76_B1_BACKGROUND_TESTS.json",
+  "Q76_B2_TRANSFORMATION_AUDIT.json",
+  "Q76_B3_BACKREACTION.json",
+  "Q76_C1_UV_ASYMPTOTE.json",
+  "Q76_C3_IR_TACHYONIC.json",
+  "Q76_D3_SIGN_CROSSINGS.json",
+  "Q76_D4_CONSERVATION.json"
+ ],
+ "edges": [
+  [
+   "C-01",
+   "C-01:code",
+   "derived_from"
+  ],
+  [
+   "C-01:code",
+   "C-01:data",
+   "produces"
+  ],
+  [
+   "C-01:test",
+   "C-01",
+   "supports"
+  ],
+  [
+   "C-01:data",
+   "C-01:test",
+   "read_by"
+  ],
+  [
+   "C-02",
+   "C-02:code",
+   "derived_from"
+  ],
+  [
+   "C-02:code",
+   "C-02:data",
+   "produces"
+  ],
+  [
+   "C-02:test",
+   "C-02",
+   "supports"
+  ],
+  [
+   "C-02:data",
+   "C-02:test",
+   "read_by"
+  ],
+  [
+   "C-03",
+   "C-03:code",
+   "derived_from"
+  ],
+  [
+   "C-03:code",
+   "C-03:data",
+   "produces"
+  ],
+  [
+   "C-03:test",
+   "C-03",
+   "supports"
+  ],
+  [
+   "C-03:data",
+   "C-03:test",
+   "read_by"
+  ],
+  [
+   "C-04",
+   "C-04:code",
+   "derived_from"
+  ],
+  [
+   "C-04:code",
+   "C-04:data",
+   "produces"
+  ],
+  [
+   "C-04:test",
+   "C-04",
+   "supports"
+  ],
+  [
+   "C-04:data",
+   "C-04:test",
+   "read_by"
+  ],
+  [
+   "C-05",
+   "C-05:code",
+   "derived_from"
+  ],
+  [
+   "C-05:code",
+   "C-05:data",
+   "produces"
+  ],
+  [
+   "C-05:test",
+   "C-05",
+   "supports"
+  ],
+  [
+   "C-05:data",
+   "C-05:test",
+   "read_by"
+  ],
+  [
+   "C-06",
+   "C-06:code",
+   "derived_from"
+  ],
+  [
+   "C-06:code",
+   "C-06:data",
+   "produces"
+  ],
+  [
+   "C-06:test",
+   "C-06",
+   "supports"
+  ],
+  [
+   "C-06:data",
+   "C-06:test",
+   "read_by"
+  ],
+  [
+   "C-07",
+   "C-07:code",
+   "derived_from"
+  ],
+  [
+   "C-07:code",
+   "C-07:data",
+   "produces"
+  ],
+  [
+   "C-07:test",
+   "C-07",
+   "supports"
+  ],
+  [
+   "C-07:data",
+   "C-07:test",
+   "read_by"
+  ],
+  [
+   "C-08",
+   "C-08:code",
+   "derived_from"
+  ],
+  [
+   "C-08:code",
+   "C-08:data",
+   "produces"
+  ],
+  [
+   "C-08:test",
+   "C-08",
+   "supports"
+  ],
+  [
+   "C-08:data",
+   "C-08:test",
+   "read_by"
+  ],
+  [
+   "C-09",
+   "C-09:code",
+   "derived_from"
+  ],
+  [
+   "C-09:code",
+   "C-09:data",
+   "produces"
+  ],
+  [
+   "C-09:test",
+   "C-09",
+   "supports"
+  ],
+  [
+   "C-09:data",
+   "C-09:test",
+   "read_by"
+  ],
+  [
+   "C-10",
+   "C-10:code",
+   "derived_from"
+  ],
+  [
+   "C-10:code",
+   "C-10:data",
+   "produces"
+  ],
+  [
+   "C-10:test",
+   "C-10",
+   "supports"
+  ],
+  [
+   "C-10:data",
+   "C-10:test",
+   "read_by"
+  ],
+  [
+   "C-11",
+   "C-11:code",
+   "derived_from"
+  ],
+  [
+   "C-11:code",
+   "C-11:data",
+   "produces"
+  ],
+  [
+   "C-11:test",
+   "C-11",
+   "supports"
+  ],
+  [
+   "C-11:data",
+   "C-11:test",
+   "read_by"
+  ],
+  [
+   "C-12",
+   "C-12:code",
+   "derived_from"
+  ],
+  [
+   "C-12:code",
+   "C-12:data",
+   "produces"
+  ],
+  [
+   "C-12:test",
+   "C-12",
+   "supports"
+  ],
+  [
+   "C-12:data",
+   "C-12:test",
+   "read_by"
+  ],
+  [
+   "C-13",
+   "C-13:code",
+   "derived_from"
+  ],
+  [
+   "C-13:code",
+   "C-13:data",
+   "produces"
+  ],
+  [
+   "C-13:test",
+   "C-13",
+   "supports"
+  ],
+  [
+   "C-13:data",
+   "C-13:test",
+   "read_by"
+  ],
+  [
+   "C-14",
+   "C-14:code",
+   "derived_from"
+  ],
+  [
+   "C-14:code",
+   "C-14:data",
+   "produces"
+  ],
+  [
+   "C-14:test",
+   "C-14",
+   "supports"
+  ],
+  [
+   "C-14:data",
+   "C-14:test",
+   "read_by"
+  ]
+ ],
+ "impact_rule": "if a data node is lost, every claim that has a path through it becomes UNVERIFIABLE",
+ "mitigation": "Q76 regenerates its own evidence and never writes into Q71..Q75; every Q76 claim points at a Q76 evidence file, so a Q73/Q74 evidence loss no longer breaks a Q76 verdict",
+ "nodes": [
+  {
+   "equation": "H^2 = V/[3 M_Pl^2 (1-X^2)]",
+   "id": "C-01",
+   "kind": "claim",
+   "verdict": "VALIDATED"
+  },
+  {
+   "engine": "ptum_q76_core.py::flow_F1 / flow_F2",
+   "id": "C-01:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_B1_BACKGROUND_TESTS.json",
+   "id": "C-01:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-01:test",
+   "kind": "test",
+   "names": "B1_friedmann_constraint, B1_F2_constraint_holds"
+  },
+  {
+   "equation": "eps_H = 3 X^2",
+   "id": "C-02",
+   "kind": "claim",
+   "verdict": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "engine": "ptum_q76_core.py",
+   "id": "C-02:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_B1_BACKGROUND_TESTS.json",
+   "id": "C-02:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-02:test",
+   "kind": "test",
+   "names": "B1_eps_identity"
+  },
+  {
+   "equation": "psi = chi/a, dpsi/dN = (u'-u)/a",
+   "id": "C-03",
+   "kind": "claim",
+   "verdict": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "engine": "ptum_q76_workstreams.py::sym_transformation",
+   "id": "C-03:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_B2_TRANSFORMATION_AUDIT.json",
+   "id": "C-03:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-03:test",
+   "kind": "test",
+   "names": "B2_chain_exact, B2_numeric_equivalence, B2_code_audit_no_uncorrected_uprime"
+  },
+  {
+   "equation": "(xi-1/6) R psi^2 counterterm; a_1 = M^2 - R/6",
+   "id": "C-04",
+   "kind": "claim",
+   "verdict": "PARTIAL"
+  },
+  {
+   "engine": "ptum_q76_renormalization.py::a2_divergences",
+   "id": "C-04:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_A2_DIVERGENCES.json",
+   "id": "C-04:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-04:test",
+   "kind": "test",
+   "names": "A2_a1_gives_xi_minus_1_6, A2_conformal_point_verified, A2_Rpsi2_from_lambda_times_xi_minus_1_6"
+  },
+  {
+   "equation": "6 independent finite parts (general metric) / 3 (homogeneous); NOT 4",
+   "id": "C-05",
+   "kind": "claim",
+   "verdict": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "engine": "ptum_q76_renormalization.py::a1_operators",
+   "id": "C-05:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_A1_OPERATORS.json",
+   "id": "C-05:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-05:test",
+   "kind": "test",
+   "names": "A1_five_counts_distinct, A1_R_Ric2_independent"
+  },
+  {
+   "equation": "c_psi = (8 pi^2/m_psi^2) * finite delta m_psi^2",
+   "id": "C-06",
+   "kind": "claim",
+   "verdict": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "engine": "ptum_q76_renormalization.py::a4_cpsi",
+   "id": "C-06:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_A4_CPSI_SCALE.json",
+   "id": "C-06:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-06:test",
+   "kind": "test",
+   "names": "A4_scale_resolved"
+  },
+  {
+   "equation": "FRC-1 has no physical anchor",
+   "id": "C-07",
+   "kind": "claim",
+   "verdict": "OPEN"
+  },
+  {
+   "engine": "ptum_q76_renormalization.py::a3_frc1",
+   "id": "C-07:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_A3_FRC1_CONDITIONS.json",
+   "id": "C-07:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-07:test",
+   "kind": "test",
+   "names": "A3_no_physical_anchor"
+  },
+  {
+   "equation": "lambda_psi <psi^2>_bare/|m_eff^2| = 64.84, sqrt(var)/psi_min = 8.04 (tau=40, kc<=1e3)",
+   "id": "C-08",
+   "kind": "claim",
+   "verdict": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "engine": "ptum_q76_core.py + ptum_q76_workstreams.py::b3",
+   "id": "C-08:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_B3_BACKREACTION.json",
+   "id": "C-08:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-08:test",
+   "kind": "test",
+   "names": "B3_reproduces_Q74_lambda_64p84, B3_reproduces_Q74_sqrt_8p04"
+  },
+  {
+   "equation": "UV asymptote of d<psi^2>/dln k is m_psi^2/(4 pi^2 a^5) * k_c^2",
+   "id": "C-09",
+   "kind": "claim",
+   "verdict": "VALIDATED"
+  },
+  {
+   "engine": "ptum_q76_workstreams.py::c1_uv_asymptote",
+   "id": "C-09:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_C1_UV_ASYMPTOTE.json",
+   "id": "C-09:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-09:test",
+   "kind": "test",
+   "names": "C1_uv_asymptote_matches_analytic"
+  },
+  {
+   "equation": "P(k) > 0 boundary: k_c = 0.653 / 3.1835 / 4.7292 at tau = 0 / 20 / 40",
+   "id": "C-10",
+   "kind": "claim",
+   "verdict": "NUMERICALLY_REPRODUCED"
+  },
+  {
+   "engine": "ptum_q76_workstreams.py::c3_ir",
+   "id": "C-10:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_C3_IR_TACHYONIC.json",
+   "id": "C-10:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-10:test",
+   "kind": "test",
+   "names": "C3_tachyonic_band_reproduced"
+  },
+  {
+   "equation": "d rho/dtau + 3 a h (rho+p) = (1/2)(d m_eff^2/dtau)|psi|^2",
+   "id": "C-11",
+   "kind": "claim",
+   "verdict": "VALIDATED"
+  },
+  {
+   "engine": "ptum_q76_workstreams.py::d_energy_transfer",
+   "id": "C-11:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_D4_CONSERVATION.json",
+   "id": "C-11:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-11:test",
+   "kind": "test",
+   "names": "D4_conservation_numeric, D4b_conservation_symbolic"
+  },
+  {
+   "equation": "sign(Q_Phi) = sign(Phi*dPhi/dt)",
+   "id": "C-12",
+   "kind": "claim",
+   "verdict": "ANALYTICALLY_DERIVED"
+  },
+  {
+   "engine": "ptum_q76_workstreams.py",
+   "id": "C-12:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_D3_SIGN_CROSSINGS.json",
+   "id": "C-12:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-12:test",
+   "kind": "test",
+   "names": "D2_exchange_antisymmetric, D3_zero_crossings_reproduced"
+  },
+  {
+   "equation": "<psi^2>_ren and <T_munu>_ren are NOT COMPUTABLE",
+   "id": "C-13",
+   "kind": "claim",
+   "verdict": "NOT_APPLICABLE"
+  },
+  {
+   "engine": "ptum_q76_renormalization.py",
+   "id": "C-13:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_A3_FRC1_CONDITIONS.json",
+   "id": "C-13:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-13:test",
+   "kind": "test",
+   "names": "A3_no_physical_anchor, A5_none_physically_fixed"
+  },
+  {
+   "equation": "level-2 and level-3 backreaction",
+   "id": "C-14",
+   "kind": "claim",
+   "verdict": "REJECTED"
+  },
+  {
+   "engine": "ptum_q76_workstreams.py::b3",
+   "id": "C-14:code",
+   "kind": "code"
+  },
+  {
+   "evidence": "Q76_B3_BACKREACTION.json",
+   "id": "C-14:data",
+   "kind": "data"
+  },
+  {
+   "id": "C-14:test",
+   "kind": "test",
+   "names": "-(no test possible)"
+  }
+ ]
+}

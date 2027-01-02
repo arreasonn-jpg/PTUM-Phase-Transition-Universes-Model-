@@ -1,0 +1,122 @@
+{
+ "checks": 23,
+ "fail": 0,
+ "pass": 23,
+ "rows": [
+  {
+   "id": "B1_F2_agrees_with_F1_DOP853",
+   "message": "independent second-order formulation (constraint not imposed) agrees with the constraint-imposed first-order flow: dN=1.26e-12 dx=2.39e-12",
+   "pass": true
+  },
+  {
+   "id": "B1_F2_constraint_holds",
+   "message": "h^2 (1-X^2) - V(x) is NOT imposed after N=0 in the independent formulation (h is integrated with h' = -eps_H h) and stays zero: max residual 7.62e-13",
+   "pass": true
+  },
+  {
+   "id": "B1_friedmann_constraint",
+   "message": "H^2 = V/[3 M_Pl^2 (1-X^2)] residual 2.19e-16 along the flow",
+   "pass": true
+  },
+  {
+   "id": "B1_eps_identity",
+   "message": "eps_H = 3 X^2 identity; endpoint X = -1/sqrt(3) exactly (eps_H = 1.000000000000)",
+   "pass": true
+  },
+  {
+   "id": "B2_chain_exact",
+   "message": "psi = chi/a chain derived symbolically: dpsi/dN = (u'-u)/a, d2psi/dN2 = (u''-2u'+u)/a, and the mode equation maps exactly (residual 0)",
+   "pass": true
+  },
+  {
+   "id": "B2_numeric_equivalence",
+   "message": "the psi-as-chi/a route and an independent direct psi ODE agree to 1.97e-05 relative (3 momenta x 3 times)",
+   "pass": true
+  },
+  {
+   "id": "B2_code_audit_no_uncorrected_uprime",
+   "message": "code audit of every Q67..Q76 engine for 'dpsi/dN = u'' without the -u term: 0 flagged of 5 hits",
+   "pass": true
+  },
+  {
+   "id": "B3_reproduces_Q74_lambda_64p84",
+   "message": "lambda<psi^2>/|m_eff^2| = 64.839564 vs Q74 64.8416647 (rel diff 3.24e-05)",
+   "pass": true
+  },
+  {
+   "id": "B3_reproduces_Q74_sqrt_8p04",
+   "message": "sqrt(var)/psi_min = 8.044788 vs Q74 8.0449185 (rel diff 1.62e-05)",
+   "pass": true
+  },
+  {
+   "id": "B4_scan_executed",
+   "message": "parameter/resolution scan over 10 axes (N_end target, x_0, m_psi, lambda_psi, x_c, ODE tolerance, k sampling)",
+   "pass": true
+  },
+  {
+   "id": "B4_background_robust_to_x0",
+   "message": "the eps_H = 1 endpoint x_end is a property of the potential, independent of the initial field value",
+   "pass": true
+  },
+  {
+   "id": "C1_uv_asymptote_matches_analytic",
+   "message": "the exact integrand's k^2 coefficient recovered by Richardson extrapolation matches the analytic UV asymptote m_psi^2/(4 pi^2 a^5) to 1.07e-06 (tau = 0, 20, 40)",
+   "pass": true
+  },
+  {
+   "id": "C2_grid_convergence",
+   "message": "4 momentum resolutions: relative spread of the bare variance 2.99e-04 (31/61/121 log + 200 linear points)",
+   "pass": true
+  },
+  {
+   "id": "C2_quadrature_agreement",
+   "message": "trapezoid vs adaptive quadrature agree to 1.43e-04 over 4 cutoffs",
+   "pass": true
+  },
+  {
+   "id": "C2_tolerance_independence",
+   "message": "ODE tolerance 1e-11 vs 1e-13 changes the variance by 2.73e-07",
+   "pass": true
+  },
+  {
+   "id": "C3_tachyonic_band_reproduced",
+   "message": "P(k) > 0 boundary solved exactly: [0.65303, 3.1835, 4.72915] (Q74: 0.653 / 3.1835 / 4.7292), worst deviation 4.51e-05",
+   "pass": true
+  },
+  {
+   "id": "C3_Tachyonic_no_WKB_claim",
+   "message": "where P <= 0 the adiabatic subtraction is UNDEFINED and no claim is made; the exact mode ODE is integrated there without approximation",
+   "pass": true
+  },
+  {
+   "id": "C5_errors_separated",
+   "message": "numerical and physical error sources are reported in separate blocks; no combined error bar is produced",
+   "pass": true
+  },
+  {
+   "id": "D1_stress_tensor_canonical",
+   "message": "T_munu = d_mu psi d_nu psi + g_munu L reproduces rho = psidot^2/2 + (grad psi)^2/(2a^2) + V and p = psidot^2/2 - (grad psi)^2/(6a^2) - V",
+   "pass": true
+  },
+  {
+   "id": "D2_exchange_antisymmetric",
+   "message": "Q_psi + Q_Phi = 0 exact; sign(Q_Phi) = sign(Phi*dPhi/dt)",
+   "pass": true
+  },
+  {
+   "id": "D3_zero_crossings_reproduced",
+   "message": "9 zero crossings of Phi*dPhi/dt = 5 (Phi = 0, matching Q75's five) + 4 turning points (dPhi/dt = 0); grid independent: {'2001': 9, '8001': 9, '20001': 9}",
+   "pass": true
+  },
+  {
+   "id": "D4_conservation_numeric",
+   "message": "d rho/dtau + 3 a h (rho+p) = (1/2)(d m_eff^2/dtau)|psi|^2 verified numerically on 9 (kc, tau) points: worst relative residual 2.39e-08",
+   "pass": true
+  },
+  {
+   "id": "D4b_conservation_symbolic",
+   "message": "continuity equation follows exactly from the KG equation for constant m; with a running m_eff^2 the excess is exactly (1/2)(dm_eff^2/dt) psi^2",
+   "pass": true
+  }
+ ]
+}

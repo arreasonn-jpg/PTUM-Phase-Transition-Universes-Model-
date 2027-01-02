@@ -1,0 +1,10 @@
+{
+ "T_00": "((2*V(psi(t, x, y, z)) + Derivative(psi(t, x, y, z), t)**2)*a(t)**2 + Derivative(psi(t, x, y, z), x)**2 + Derivative(psi(t, x, y, z), y)**2 + Derivative(psi(t, x, y, z), z)**2)/(2*a(t)**2)",
+ "Ti_i_trace": "(3*(-2*V(psi(t, x, y, z)) + Derivative(psi(t, x, y, z), t)**2)*a(t)**2 - Derivative(psi(t, x, y, z), x)**2 - Derivative(psi(t, x, y, z), y)**2 - Derivative(psi(t, x, y, z), z)**2)/(2*a(t)**2)",
+ "p": "(3*(-2*V(psi(t, x, y, z)) + Derivative(psi(t, x, y, z), t)**2)*a(t)**2 - Derivative(psi(t, x, y, z), x)**2 - Derivative(psi(t, x, y, z), y)**2 - Derivative(psi(t, x, y, z), z)**2)/(6*a(t)**2)",
+ "p_gradient_coefficient": "-1/(6*a(t)**2)",
+ "p_gradient_coefficient_minus_one_sixth": true,
+ "p_matches_canonical": true,
+ "rho": "((2*V(psi(t, x, y, z)) + Derivative(psi(t, x, y, z), t)**2)*a(t)**2 + Derivative(psi(t, x, y, z), x)**2 + Derivative(psi(t, x, y, z), y)**2 + Derivative(psi(t, x, y, z), z)**2)/(2*a(t)**2)",
+ "rho_matches_canonical": true
+}

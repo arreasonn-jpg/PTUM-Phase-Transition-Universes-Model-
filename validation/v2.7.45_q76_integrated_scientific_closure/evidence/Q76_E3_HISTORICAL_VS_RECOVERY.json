@@ -1,0 +1,455 @@
+{
+ "T0e_explanation": "Q74_T0e asserted byte-identity of the Q73 evidence to the originals.  After the snapshot loss that assertion cannot hold; the check now reports false and records evidence_bytes_identical_to_original=False.  Reporting true would be a provenance error.",
+ "historical_results": {
+  "Q73_historical": {
+   "engine": "29/29",
+   "tests": "50 passed"
+  },
+  "Q73_recovery": {
+   "engine": "29/29 (re-run in Q75)",
+   "tests": "50 passed (re-run in Q75)"
+  },
+  "Q74_historical": {
+   "engine": "31/31",
+   "tests": "24 passed"
+  },
+  "Q74_recovery": {
+   "engine": "30/31 (Q74_T0e provenance check now false by design)",
+   "tests": "23 passed, 1 failed (test_engine_checks_all_pass)"
+  },
+  "interpretation": "the Q74 recovery result differs from the historical result ONLY in the provenance check, because the 12 Q73 evidence files are no longer byte-identical to the destroyed originals.  No scientific verdict changed."
+ },
+ "packages": {
+  "Q73": {
+   "counts": {
+    "MISSING": 16,
+    "ORIGINAL_BYTE_IDENTICAL": 15
+   },
+   "files": {
+    "./Q73_BACKREACTION_REPORT.md": {
+     "manifest_sha": "697e73ce320368b772fbb1518d13f3c70e9f0bd8f56554594cc5eedf0867dd45",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_CHAIN_MATRIX.json": {
+     "manifest_sha": "7c3a0f54fda30d1654b9e145f0861b7cce32b5502c21ae47b225d7b52f5e36a6",
+     "state": "MISSING"
+    },
+    "./Q73_ELECTROWEAK_REPORT.md": {
+     "manifest_sha": "ebb2547894b25c3ce12c26ca0b589f64133bb5ae3f73172a69302278e4d932c3",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_ERROR_GAP_REGISTER.json": {
+     "manifest_sha": "fb0c5968b4c954624d7e9ebe1acec4936c73350b49d3fb9a19ffea977db8ff1c",
+     "state": "MISSING"
+    },
+    "./Q73_EXECUTIVE_REPORT.md": {
+     "manifest_sha": "08e755f974ffbecc917c210d102e0998c596b59fe70ef41923fe6d6e62f8265b",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_LITERATURE_REVIEW.md": {
+     "manifest_sha": "32eee56d368c724037aa17f3bbd34156165d439439fca510911f9716b0e7fa9e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_OBSERVABLES_REPORT.md": {
+     "manifest_sha": "d013ec8fd8c9aa92899915624e0aa4221b46059f5a01ea7584f233a7d8f91a23",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_ORIGINALITY_MATRIX.json": {
+     "manifest_sha": "60fdf283c80c0ef9af9a4c05c291d50b79996f9cb805909380a772087f3ac13d",
+     "state": "MISSING"
+    },
+    "./Q73_PROPOSED_MAIN_TEX_PATCH.md": {
+     "manifest_sha": "5bc070ecf7db06c9a52727309c241d57d713d9da3e0fa6a9325e5f141be4eb0a",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_RENORMALIZATION_REPORT.md": {
+     "manifest_sha": "d9bde713a9ca5a69c0e4507e99b08c69033de8cffd0ba521d254585cfe5dab7a",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_RENORM_VARIANCE_REPORT.md": {
+     "manifest_sha": "93f7ba5cd4268adadb790de26f2d19e933d4d29222ed843e2bd4f26299125ffc",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_STRESS_ENERGY_REPORT.md": {
+     "manifest_sha": "7418bd95dc57e47d3be7ec5a2c06295149ec386601b34a8896546e271b3d9011",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q73_TEST_RESULTS.json": {
+     "manifest_sha": "dd503f5de8a8f01400b259a555a701f8b0a13287d1de6e6280cd3f137fbecd7b",
+     "state": "MISSING"
+    },
+    "./Q73_THERMAL_HISTORY_REPORT.md": {
+     "manifest_sha": "49e9db5520308debfa2aa89ddd92581c13ef7a0d3c0f352f529b90d2d4a3a3d1",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./README.md": {
+     "manifest_sha": "a3f7d6840ea7e4e4439630c9a633b28fc12b553ba76cffa65ee68838d362bca0",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q73_analytics.py": {
+     "manifest_sha": "af3cf18ffd6d85bae63e49bddc463029a16d5803b85be474fa47a3fe8a4f4e1e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q73_engine.py": {
+     "manifest_sha": "053d8688a58fb93c1874c2bbe1f97ebc2973681a572d6cff3b57a8dadb5115f6",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/rebuild_lost_registers.py": {
+     "manifest_sha": "85ff8cbd8f11709acd72580b50c459005c4ae8d0f45ca3209942acd83e4d5c2e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./evidence/Q73_CHECKS.json": {
+     "manifest_sha": "fb1036ee62f5e8d1196be187fc8296be62b5a268d7ba665ff58afc8da19bda27",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T0_PROVENANCE.json": {
+     "manifest_sha": "e83e8902a4a00bc44e016a71d186f35edfbf1aab1372fbf7963c8aa885018329",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T1_BACKGROUND.json": {
+     "manifest_sha": "1b93089b403a7a959ba856958c434fb4088dc995232e17d8116d641b92a41002",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T2_RENORMALIZATION_SCHEME.json": {
+     "manifest_sha": "6f12c60f2b465b73835bc8ac8ec2f785afb7a890bd7fa3db4b902a6c5ce98986",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T3_BACKGROUND.json": {
+     "manifest_sha": "9b8e5e514fc2158f2f887588f92d7e6981d9152cf0f9cead4ced89f2adbfa17c",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T4A_MODE_GRID_META.json": {
+     "manifest_sha": "556d0a94c8042126137f48a44833baa458ad2a97627f5a95b67b397a4f81337e",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T4_RENORM_VARIANCE.json": {
+     "manifest_sha": "6c3f63c918124f049bc5844f7125ea454b3c9df72b540c98869aea21a860013d",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T5_STRESS_ENERGY.json": {
+     "manifest_sha": "106a3d84a697b7c3428a110253bc25f2eda7644c703d099c2b3d9cd5346d1e59",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T6_BACKREACTION.json": {
+     "manifest_sha": "1b6bc37be39bcc964feb32f1baa67b68b59702702d6fbfefb62088c09567af0f",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T7_ELECTROWEAK.json": {
+     "manifest_sha": "194f6816eb84f5dbb555153ba92930b361bc21fb1e2edab6b5d301377bde8d8d",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T8_THERMAL_HISTORY.json": {
+     "manifest_sha": "3dc0dba5f935d842db910d2bdd8b57d564a83a5ac40e626621ee8e2fe12f2369",
+     "state": "MISSING"
+    },
+    "./evidence/Q73_T9_ORIGINALITY.json": {
+     "manifest_sha": "37a10d19f0c7277fa6f4b3ab313403bfb8438fae758cf87abfcf10a09040759a",
+     "state": "MISSING"
+    },
+    "./tests/test_ptum_q73_independent_closure.py": {
+     "manifest_sha": "6a6d59a9c7bf28e53d8ccb9e59c2b6650d06a9f5c996642a3f5aaa17cd75d3e4",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    }
+   },
+   "manifest_file": "SHA256SUMS",
+   "n_declared": 31
+  },
+  "Q74": {
+   "counts": {
+    "MISSING": 15,
+    "ORIGINAL_BYTE_IDENTICAL": 12
+   },
+   "files": {
+    "./Q74_ACTION_AUDIT.md": {
+     "manifest_sha": "c1cd99187334d23d75782ec8b49382f86f73996e90d3184373d1d47590ed9923",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_BACKREACTION_ANALYSIS.md": {
+     "manifest_sha": "bc7d4a881ba35e49ec392c86a0dc770ffa181071d2cc776a6536e19096e86f15",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_CHAIN_MATRIX.json": {
+     "manifest_sha": "5774d0919b5a26de1851589b9b7ab0cf8f200d698b89626de5bb962bcc07dafa",
+     "state": "MISSING"
+    },
+    "./Q74_COVARIANT_RENORMALIZATION.md": {
+     "manifest_sha": "620be14785ed251ce7bece5e8726724d0905f96d8e6a0fa34d904d0cab7b2554",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_ERROR_GAP_REGISTER.json": {
+     "manifest_sha": "8d2de986564f128d26a78e65e6d4ff3329f7c4e0b40884fc7b277ef474295734",
+     "state": "MISSING"
+    },
+    "./Q74_EXECUTIVE_REPORT.md": {
+     "manifest_sha": "0107480d3fc34cf5e7db8de2d207ad63f12b5627a693506ad567e1274c7d8df2",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_FINITE_RENORMALIZATION.md": {
+     "manifest_sha": "b21d4e574426539b7ee1fe49a8fddb30f3b52fd19ed263cb27fe317851a5cac6",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_INDEPENDENCE_MATRIX.json": {
+     "manifest_sha": "2c849c020458352495a953c7b1c79c74c35e0f0f379240851ba043b031de3469",
+     "state": "MISSING"
+    },
+    "./Q74_PROPOSED_MAIN_TEX_PATCH.md": {
+     "manifest_sha": "4ac4fe433f4c4d86d2a6d8c5695ebaa0f8c5392ead0fbeef082ef4eafb701cc4",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_CHECKS.json": {
+     "manifest_sha": "7a66fb2e791aba8cc183f91750b97ef678deadf294529af962cd1ff95751ca45",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T0_PROVENANCE.json": {
+     "manifest_sha": "30b51a35a1a4b7b7cdf4d7d44520f0d43ca76b3218d639cd33b8606e2f5af217",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T0_Q42_DRIFT_AUDIT.json": {
+     "manifest_sha": "1fdf988d17bce846b4fc19b2ddf9d3ed3fd620fd273c7c5583348147e2c30bdc",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T1_ACTION_AUDIT.json": {
+     "manifest_sha": "527a7b350de2231ef2e2ba7867321d80fee507c910e469cd27fa065ab858729a",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T1_BACKGROUND.json": {
+     "manifest_sha": "10b69674179922fa58e3c2675beadd28f119522b13d4c3a91a986b70e1251622",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T2_COVARIANT_UV.json": {
+     "manifest_sha": "fc1c6f933e7eed170f572baac9b3abb3e890715ebf18567474aea5e81f6245af",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T3_BACKGROUND.json": {
+     "manifest_sha": "49475f057b073927cd4344c93dca8938b69ee36706f03fda1c3d7befa4a99243",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T3_UV_IR_SEPARATION.json": {
+     "manifest_sha": "35bd74657be98cc144f5be2fdf4e2e9618a8768992a32f553e96534e45f4aa6f",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T4_FINITE_RENORMALIZATION.json": {
+     "manifest_sha": "22c2f2a82a70d30a683db4a508c9d09eb02e4a5195a02526a00f5d29cc70a29f",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T5_CONSERVATION.json": {
+     "manifest_sha": "412e16d399a0a8ccc2695ff1841ba483ca81e8c55f8763ee62ca42f830def747",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T6_BACKREACTION.json": {
+     "manifest_sha": "170d1b86c68a93c78fd0ac3c67bdca85fce1514d0d4b5f15357d1b7414ea78ab",
+     "state": "MISSING"
+    },
+    "./Q74_RAW_EVIDENCE/Q74_T7_INDEPENDENCE_MATRIX.json": {
+     "manifest_sha": "3ce8cdbd27ee958a5e114452dbde0d34a09be995e3ac6d41e5e4f28c9059d05e",
+     "state": "MISSING"
+    },
+    "./Q74_STRESS_ENERGY_CONSERVATION.md": {
+     "manifest_sha": "10789e83ff3bc8844702ec0537fcab419081a1b7abd8d2ef9d0b772053b9469d",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q74_UV_IR_SEPARATION.md": {
+     "manifest_sha": "ed6601085500546582021dfd374b84dbabdc3a5663e8757d1d99e8ef22af4d02",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./README.md": {
+     "manifest_sha": "a1f767d215ed6de0a6ff5aa5f379403bf10109ccc414821a2d6ac41535bc1f3c",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q74_analytics.py": {
+     "manifest_sha": "623744e29d548160b277a425081cf308decd35a6fe6edc584c797cd617356a0e",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q74_engine.py": {
+     "manifest_sha": "77b8f3bbc2bf1ebaa708bf657e5540a9dc5bccb8e30dfd35c6791b50ee92e8ca",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./tests/test_q74_independent_closure.py": {
+     "manifest_sha": "94587fd7e7e2c32d0f3da48a540a8345d25d082aea1cc7779ad0c3af05d9d697",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    }
+   },
+   "manifest_file": "SHA256SUMS",
+   "n_declared": 27
+  },
+  "Q75": {
+   "counts": {
+    "MISSING": 18,
+    "ORIGINAL_BYTE_IDENTICAL": 21
+   },
+   "files": {
+    "./Q75_BACKREACTION_LEVELS.md": {
+     "manifest_sha": "3ae94ba15314c14844d006488753dee6c1239d606cabcb8b21fc025ac4007a99",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_CHAIN_STATUS_MATRIX.json": {
+     "manifest_sha": "a85373de435c9fa3ff7534675f7b91bd2acec21b3fb4710b9799cebd48c67cb8",
+     "state": "MISSING"
+    },
+    "./Q75_DELTA_MASS_SENSITIVITY.md": {
+     "manifest_sha": "5f0c69c8d921f077a01775944c9a6d1f6fef282cc2d2ec7de5d5a5cb3d622271",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_ENERGY_TRANSFER_SIGN_ANALYSIS.md": {
+     "manifest_sha": "4a8a9b24450fd7c10684bab701c6c44ba7ac35a61acc8fa282c7848ed7b43a0b",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_ERROR_GAP_REGISTER.json": {
+     "manifest_sha": "79d3976b03dbe626843fbc7b7188c7f33d72d35783788d4cf7e7c32ee760597d",
+     "state": "MISSING"
+    },
+    "./Q75_ERROR_GAP_REGISTER.md": {
+     "manifest_sha": "c7d3c8ec6ea73ce1e43ac906fca1f65114246bc5a22fb70d17ce6232de6eef17",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_EXECUTIVE_REPORT.md": {
+     "manifest_sha": "b3bae8fce094e40bcedbea81b09f7ceda684524980e81684af781daf1fd2c6cb",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_FINITE_RENORMALIZATION_CONDITIONS.md": {
+     "manifest_sha": "01a9777907699bcfdca56b0540e14333eac0cd9dba21d519836c6c923dd8c6a7",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_FRC1_PHYSICAL_ANCHORING.md": {
+     "manifest_sha": "5fe4ebbc0b58c647679de1c5c7f5baeebb50cc306e86b531dc3d4b3202a68e09",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_INDEPENDENCE_MATRIX.json": {
+     "manifest_sha": "9ee6bcbfdeffb032ca4c1be74ccd5525e24e32030488f50369b6477719efa05b",
+     "state": "MISSING"
+    },
+    "./Q75_INDEPENDENCE_MATRIX.md": {
+     "manifest_sha": "e423d2e71a8c64777d92c76a1e5c9f6aaddd74b43a7d5db929e9ea6e11412b52",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_MANUSCRIPT_RECONCILIATION_MATRIX.md": {
+     "manifest_sha": "6f733db12fca418f3da015914a24374337e490aefce21bc4dde5e344bf792157",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_PDF_SOURCE_PROVENANCE_AUDIT.md": {
+     "manifest_sha": "15bc2e55e9fce70bb8a167a77443e7272f8edf6c4d96c2a9155043f8ac1ba574",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_PROPOSED_MAIN_TEX_PATCH.md": {
+     "manifest_sha": "1ce5c4eabbde25ecf6c150f806027aaa8ae8320bd3e05fc7784a59418d7b0ab5",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_Q67_Q74_EVIDENCE_LEDGER.md": {
+     "manifest_sha": "ffa36ff52652778558529b2bad677eb479bbb4c75b034d5e0eb0788724a6550f",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A0_BACKGROUND.json": {
+     "manifest_sha": "7f44f21aece33411d0a1f33f5f285b22c7039912b5b374ae7fc872fbc1b994b1",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A1I_IMMUTABILITY_END.json": {
+     "manifest_sha": "d07aee207bd7600e9fd5ba7e88eaf0c94f6c592b82dd32d7060bbadb98a07781",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A1_PREFLIGHT.json": {
+     "manifest_sha": "416b5d1b743eb2e341c6b550094c6e01399fb47b4c169cbe91686a8e01e13549",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A2_FINITE_RENORMALIZATION.json": {
+     "manifest_sha": "5c0ea0bd0bf3ce95fa916996436925716dc4c9f081b81b4117e35715a415972e",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A3_FRC1_ANCHORING.json": {
+     "manifest_sha": "e932c4b1a3e37ce50618a6c68dc774ab3274732b8d34164210e6a7979d781b22",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A4_SENSITIVITY.json": {
+     "manifest_sha": "3ba236b2930b4563537378a23fcc955d685e4ecb97079b8202f624483cec5fe3",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A5_ENERGY_EXCHANGE.json": {
+     "manifest_sha": "1bdb5954f8aa9ec9c4d1059c0a40df378319c2342851c18aef67e15aa4b9c1a5",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A6_BACKREACTION.json": {
+     "manifest_sha": "a3081e2e08b3bb01ee1849427fc0eccdc035a990f2ecd5f195aa76cab9e0c998",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_A7_UV_IR_AUDIT.json": {
+     "manifest_sha": "dc8eb519e310d9896d505a7854814fd29f82da2252e0fd00aca4fc5aa5d3a081",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_B1_PROVENANCE.json": {
+     "manifest_sha": "94d524c0d9f0133256bc98667541d402c9cf06c43186ea31b645e0af5bf0fc24",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_B2_EVIDENCE_LEDGER.json": {
+     "manifest_sha": "9f798eb4ab75dd0eda637c2fec431f824317a21df448f22eb0823496c6b5e9a2",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_B3_TWELVE_CLAIMS.json": {
+     "manifest_sha": "f8098872d8291c07c9d7c54961e285a11a29ebf839f5d53ac3cf6eef8fae8384",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_B4_SYNC_MATRIX.json": {
+     "manifest_sha": "f6fc8124386b05f3b882a49d4e328a0fd3553d990b4a18f5432328bc985f89a0",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_CHECKS.json": {
+     "manifest_sha": "65adbd92071aa3daa43c1c87d626edd039fa0235e544f2f84923789bd15312ca",
+     "state": "MISSING"
+    },
+    "./Q75_RAW_EVIDENCE/Q75_TEST_RESULTS.json": {
+     "manifest_sha": "b21ba10fa6fa5a518bb3dabb0f8f15ed0e66eeda65ee12c49eb3fa54e699d7c9",
+     "state": "MISSING"
+    },
+    "./Q75_SNAPSHOT_Q73_SHA256SUMS.txt": {
+     "manifest_sha": "aa782f852694db409c98f994a91cd0c2cd94a0d8ebc78846275e7b76bb8e32f3",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_SNAPSHOT_Q74_SHA256SUMS.txt": {
+     "manifest_sha": "69e5934579b1b4053293552fc08394c3e7d78048bbdaa6ddd44642a53bc28cdb",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./Q75_UV_IR_INDEPENDENT_AUDIT.md": {
+     "manifest_sha": "d20a73fcce3432cfa6beece618e482c258b52a2d84cc9aeef9b60a190539ec12",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./README.md": {
+     "manifest_sha": "0826495a8ca2e5343044be3ab75e1cecf6a206e1eeb22603c9ccf48392d61e13",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q75_analytics.py": {
+     "manifest_sha": "33fbc1a3c88f00b3cbb6f3105e6e61ba32ced0e53c614632acd25e2c0a09caad",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q75_b_audit.py": {
+     "manifest_sha": "64c0bc548b5283afe7b6f5ebe896e48f0f64b4357d3a122360120368df02b4fd",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q75_engine.py": {
+     "manifest_sha": "ec947d5d75f555d4d6c3c820f5fa5e95cae3d304299cefce7c5cedef9bf673a8",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./code/ptum_q75_regen_registers.py": {
+     "manifest_sha": "880ea54a2e9a216d6ecd21668d70b24f0bb6d136ebb2b6952cdf2c37690d2e12",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    },
+    "./tests/test_q75_independent_reconciliation.py": {
+     "manifest_sha": "e2ef66b2159f3b781443b9c4feec81365c5f5c9d797fbb23d83c00fef7e6f90f",
+     "state": "ORIGINAL_BYTE_IDENTICAL"
+    }
+   },
+   "manifest_file": "Q75_SHA256SUMS",
+   "n_declared": 39
+  }
+ },
+ "registers": {
+  "Q73_reconstructed_registers": "four registers (CHAIN_MATRIX, ERROR_GAP_REGISTER, ORIGINALITY_MATRIX, TEST_RESULTS) were rebuilt from regenerated evidence and carry reconstructed=true; they are RECONSTRUCTED, never ORIGINAL",
+  "Q74_reconstructed_registers": "the same for Q74; two of its evidence JSONs were regenerated",
+  "policy": "a recovery result is never presented as the historical original result"
+ },
+ "states": [
+  "ORIGINAL_BYTE_IDENTICAL",
+  "RECOVERED_BYTE_IDENTICAL",
+  "RECONSTRUCTED",
+  "REGENERATED",
+  "MISSING",
+  "UNVERIFIABLE"
+ ]
+}

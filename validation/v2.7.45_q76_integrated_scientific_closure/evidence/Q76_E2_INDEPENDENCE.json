@@ -1,0 +1,186 @@
+{
+ "action_inputs_are_shared_by_construction": "the constants M_Pl, m_psi, lambda_psi, E_th, x_c, lambda_Phi are model inputs; sharing them is NOT a code dependency",
+ "constants_by_engine": {
+  "Q71": [
+   "LAM",
+   "MPL",
+   "MPSI",
+   "V0_MS"
+  ],
+  "Q72": [
+   "LAM",
+   "MPL",
+   "XC"
+  ],
+  "Q73": [
+   "ETH",
+   "LAM",
+   "LPSI",
+   "MPL",
+   "MPSI",
+   "XC"
+  ],
+  "Q74": [
+   "ARC",
+   "ETH",
+   "HS_Q73",
+   "LAM",
+   "LPSI",
+   "MPL",
+   "MPSI",
+   "XC"
+  ],
+  "Q75": [
+   "ARC",
+   "ETH",
+   "HS_Q73",
+   "LAM",
+   "LPSI",
+   "MPL",
+   "MPSI",
+   "V0_MS_Q73",
+   "XC"
+  ],
+  "Q76": [
+   "ETH",
+   "HS_Q73",
+   "LAM",
+   "LPSI",
+   "MPL",
+   "MPSI",
+   "V0_MS",
+   "XC"
+  ]
+ },
+ "cross_package_imports": {
+  "Q71": [],
+  "Q72": [],
+  "Q73": [],
+  "Q74": [],
+  "Q75": [],
+  "Q76": []
+ },
+ "imports_by_engine": {
+  "Q71": [
+   "collections",
+   "json",
+   "numpy",
+   "scipy",
+   "sympy"
+  ],
+  "Q72": [
+   "bisect",
+   "collections",
+   "json",
+   "mpmath",
+   "numpy",
+   "scipy",
+   "sympy"
+  ],
+  "Q73": [
+   "hashlib",
+   "json",
+   "math",
+   "numpy",
+   "os",
+   "ptum_q73_analytics",
+   "re",
+   "scipy",
+   "subprocess",
+   "sympy",
+   "sys",
+   "the"
+  ],
+  "Q74": [
+   "hashlib",
+   "json",
+   "math",
+   "numpy",
+   "os",
+   "ptum_q74_analytics",
+   "scipy",
+   "subprocess",
+   "sympy",
+   "sys",
+   "time"
+  ],
+  "Q75": [
+   "base64",
+   "datetime",
+   "hashlib",
+   "json",
+   "math",
+   "numpy",
+   "os",
+   "ptum_q75_analytics",
+   "ptum_q75_b_audit",
+   "re",
+   "scipy",
+   "subprocess",
+   "sympy",
+   "sys",
+   "time",
+   "zlib"
+  ],
+  "Q76": [
+   "an",
+   "hashlib",
+   "json",
+   "math",
+   "numpy",
+   "os",
+   "ptum_q76_core",
+   "re",
+   "scipy",
+   "subprocess",
+   "sympy",
+   "sys",
+   "the",
+   "time"
+  ]
+ },
+ "levels": {
+  "I0": "the same code run twice",
+  "I1": "a separate run, same engine",
+  "I2": "separate implementation, shared formula or shared data",
+  "I3": "separate implementation and different numerical method",
+  "I4": "independent analytic derivation plus numerical verification"
+ },
+ "pairs": [
+  {
+   "level": "I3",
+   "pair": "Q74 vs Q75",
+   "why": "different implementation, different solvers (RK4/linear interp vs BDF/CubicSpline/LSODA), same physical definitions and the same action inputs"
+  },
+  {
+   "level": "I3",
+   "pair": "Q75 vs Q76",
+   "why": "Q76 imports no Q75 code; Radau/DOP853 background, and a third independent formulation F2 (second-order, constraint not imposed)"
+  },
+  {
+   "level": "I3",
+   "pair": "Q74 vs Q76",
+   "why": "as above; Q76 is a third independent implementation"
+  },
+  {
+   "level": "I3",
+   "pair": "Q71 vs Q76 (variance at tau=40)",
+   "why": "Q71 used DOP853 on the physical dpsi variables with a Wronskian normalisation; Q76 solves chi''+P chi=0 with its own background.  Reproduces 6.4179e28 GeV^2"
+  },
+  {
+   "level": "I4",
+   "pair": "symbolic vs numeric (Omega_2/Omega_4, conservation)",
+   "why": "sympy derivation plus a separate numerical residual on the actual background"
+  },
+  {
+   "level": "I1",
+   "pair": "the same engine re-run (any package)",
+   "why": "determinism check only"
+  },
+  {
+   "level": "I2",
+   "pair": "Q76 engines against each other",
+   "why": "ptum_q76_renormalization.py, ptum_q76_core.py and ptum_q76_workstreams.py share the arithmetic constants (MPL, MPSI, ETH, XC, LAM) because those are PTUM inputs, not because they share code; the formulas are re-derived in each file"
+  }
+ ]
+}
