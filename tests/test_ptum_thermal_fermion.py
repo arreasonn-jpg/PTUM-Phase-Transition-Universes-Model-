@@ -128,3 +128,41 @@ def test_chiral_mass_matrix_thermal_force_matches_full_psi_difference():
         - thermal_fermion_free_energy(minus, temperature, 3)
     ) / (2.0 * step)
     assert analytic == pytest.approx(numeric, rel=3e-7, abs=1e-12)
+
+def test_thermal_force_is_invariant_under_both_flavour_basis_rotations():
+    from ptum_thermal_fermion import thermal_fermion_dV_dfield
+
+    mass = np.array([[0.8, 0.2j], [0.1, 1.1]], dtype=complex)
+    derivative = np.array([[0.3, 0.05], [-0.02j, -0.1]], dtype=complex)
+    left, _ = np.linalg.qr(
+        np.array([[1.0, 0.4j], [0.3j, 1.0]], dtype=complex)
+    )
+    right, _ = np.linalg.qr(
+        np.array([[0.2j, 1.0], [1.0, 0.3]], dtype=complex)
+    )
+
+    original = thermal_fermion_dV_dfield(mass, derivative, 1.7, 3)
+    rotated = thermal_fermion_dV_dfield(
+        left @ mass @ right.conj().T,
+        left @ derivative @ right.conj().T,
+        1.7,
+        3,
+    )
+    assert rotated == pytest.approx(original, rel=2e-11, abs=1e-12)
+
+
+def test_thermal_force_degenerate_singular_values_matches_directional_difference():
+    from ptum_thermal_fermion import thermal_fermion_dV_dfield
+
+    # M^dagger M has an exactly degenerate spectrum. The trace derivative
+    # must not depend on a choice of eigenvectors inside this eigenspace.
+    mass = 0.9 * np.eye(2, dtype=complex)
+    derivative = np.array([[0.2, 0.1j], [0.1j, -0.15]], dtype=complex)
+    temperature = 1.3
+    analytic = thermal_fermion_dV_dfield(mass, derivative, temperature, 3)
+    step = 2.0e-5
+    plus = thermal_fermion_free_energy(mass + step * derivative, temperature, 3)
+    minus = thermal_fermion_free_energy(mass - step * derivative, temperature, 3)
+    numeric = (plus - minus) / (2.0 * step)
+    assert analytic == pytest.approx(numeric, rel=3e-7, abs=1e-10)
+
