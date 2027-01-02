@@ -3648,3 +3648,14 @@ The paired full-grid artifact completed **500/500** integrations and all **400/4
 The finite-cutoff classical two-field lattice audit completed 31 unique integrations, 33 profile records, and zero failures. Its final fine-grid comparisons pass, but **five coarse adjacent spatial pairs remain above the predeclared 2% threshold**. The report explicitly retains `continuum_limit_demonstrated=false`, `quantum_vacuum_seeded=false`, `vacuum_renormalized=false`, `counterterms_applied=false`, `metric_perturbations_included=false`, `anisotropic_stress_backreaction_included=false`, `sm_sector_included=false`, and `physical_ensemble_convergence_demonstrated=false`. Lattice JSON SHA-256: `af7a61fa0c9857d502cb5d60f304f30ef9ba5562b6698bac38788dcd687bfc94`; ZIP SHA-256: `b383f222c2f41b3ebe250a9a33477828fb4bf373c006b7f22d8001cc82068955`.
 
 **Gate interpretation:** this exact-head run strengthens Gate 4's homogeneous post-threshold numerical evidence only. It does not promote Gate 5: the scan is classical and homogeneous, and the lattice lacks quantum vacuum initialization, renormalization, metric/anisotropic-stress backreaction, SM sources, full spatial-ladder convergence, and a physical ensemble. Gate 7 remains NOT MET because the high-scale benchmark has no quartic rows and the five control rows use imposed classical seeds. Gate 9 remains NOT MET because the CLASS/Cobaya archive inventory was skipped and no independent likelihood/chain reproduction occurred. Gate 10 remains PARTIAL because clean-room reproduction and LaTeX Underfull diagnostics remain open. No 10/10 claim is made.
+
+## 2027-01-02 thermal determinant regression extension
+
+Two additional regression cases exercise left/right unitary flavour-basis
+invariance of the thermal force and the exactly degenerate singular-value
+limit against a directional finite difference. They strengthen software
+coverage of the supplied-matrix determinant derivative only. They do not
+change the physical gate table: Gate 5 remains NOT MET, Gate 9 remains NOT
+MET, and Gate 10 remains PARTIAL pending exact-head CI and clean-room/no-warning
+reproduction.
+
